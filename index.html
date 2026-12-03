@@ -15,6 +15,7 @@
 .wtb-slide{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:hidden;line-height:0;opacity:0;visibility:hidden;z-index:0;pointer-events:none;transition:opacity .55s ease,visibility .55s ease}.wtb-slide.active{opacity:1;visibility:visible;z-index:1;pointer-events:auto}
 .wtb-slide>a{display:block;width:100%;height:100%;line-height:0}
 .wtb-slide .caris-banner-picture{display:block;width:100%;height:100%}.wtb-slide .caris-banner-picture img{object-fit:contain;background:#f5f0e8}
+.wtb-slide .caris-banner-picture img[src="kaldi-waterfront-desktop.webp"]{background:#201814}
 .wtb-slide img{display:block;width:100%;height:100%;object-fit:fill;object-position:center;background:#fff}
 .wtb-dots{padding-top:10px;padding-bottom:0}
 .wtb-ad-placeholder{height:100%;width:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(12px,2vw,26px);background:linear-gradient(115deg,#102a49,#1e5b91);color:#fff;line-height:1.35}
@@ -145,7 +146,8 @@ function renderAds(){
   {type:'image',src:'ihracatta-devlet-destekleri-2026.png',href:'https://ticaret.gov.tr/destekler/ihracat-destekleri',alt:'Ticaret Bakanlığı — İhracatta devlet destekleri'},
   {type:'image',src:'turkiyenin-balkanlara-ihracati-2026.png',href:'https://www.aa.com.tr/tr/ekonomi/turkiyenin-balkan-ulkelerine-ihracati-ocak-eylul-doneminde-19-milyar-dolara-yaklasti/4081867',alt:'Anadolu Ajansı — Türkiye’nin Balkanlara ihracatı, Ocak–Eylül 2026'},
   {type:'image',src:'caris-premium-desktop.webp',mobileSrc:'caris-premium-mobile.webp',href:'https://www.caris.com.tr/',alt:'Caris — Nameštaj za hotele, restorane i kafiće'},
-  ...Array.from({length:6},(_,i)=>({type:'image',src:'firmaniz-burada-banner.png',href:'https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20firmam%20reklam%20alan%C4%B1nda%20yer%20als%C4%B1n%20istiyorum.',alt:'Firmanız burada yer alsın — BridgeTurkey reklam başvurusu'}))
+  {type:'image',src:'kaldi-waterfront-desktop.webp',mobileSrc:'kaldi-waterfront-mobile.webp',href:'https://www.kaldi.rs/meni-bw',alt:'Kaldi Belgrade Waterfront | Pogledajte meni'},
+  ...Array.from({length:5},(_,i)=>({type:'image',src:'firmaniz-burada-banner.png',href:'https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20firmam%20reklam%20alan%C4%B1nda%20yer%20als%C4%B1n%20istiyorum.',alt:'Firmanız burada yer alsın — BridgeTurkey reklam başvurusu'}))
  ];
  const slides=$('wtb-slides');
  slides.innerHTML=sponsors.map((a,i)=>a.type==='image'
