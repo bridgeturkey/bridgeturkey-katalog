@@ -29,6 +29,13 @@
   }
 }
 .wtb-slide img{display:block;width:100%;height:100%;object-fit:fill;object-position:center;background:#fff}
+@media(max-width:560px){
+ .wtb-slide .caris-banner-picture:has(>img[src="bridge-suppliers-desktop.webp"]){container-type:inline-size}
+ .wtb-slide .caris-banner-picture img[src="bridge-suppliers-desktop.webp"]{
+  background:linear-gradient(to bottom,#f8f3e8 0 calc(50% - min(39.2353px,10.60976cqw)),#efc783 calc(50% - min(39.2353px,10.60976cqw)) calc(50% - min(37.43137px,10.12195cqw)),#15263a calc(50% - min(37.43137px,10.12195cqw)) 100%);
+ }
+}
+
 .wtb-dots{padding-top:10px;padding-bottom:0}
 .wtb-ad-placeholder{height:100%;width:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(12px,2vw,26px);background:linear-gradient(115deg,#102a49,#1e5b91);color:#fff;line-height:1.35}
 .wtb-ad-placeholder h3{font-size:clamp(.9rem,2vw,1.5rem);margin:0 0 5px}
@@ -159,7 +166,7 @@ function renderAds(){
   {type:'image',src:'turkiyenin-balkanlara-ihracati-2026.png',href:'https://www.aa.com.tr/tr/ekonomi/turkiyenin-balkan-ulkelerine-ihracati-ocak-eylul-doneminde-19-milyar-dolara-yaklasti/4081867',alt:'Anadolu Ajansı — Türkiye’nin Balkanlara ihracatı, Ocak–Eylül 2026'},
   {type:'image',src:'caris-premium-desktop.webp',mobileSrc:'caris-premium-mobile.webp',href:'https://www.caris.com.tr/',alt:'Caris — Nameštaj za hotele, restorane i kafiće'},
   {type:'image',src:'kaldi-waterfront-desktop.webp',mobileSrc:'kaldi-waterfront-mobile.webp',href:'https://www.kaldi.rs/meni-bw',alt:'Kaldi Belgrade Waterfront | Pogledajte meni'},
-  ...Array.from({length:5},(_,i)=>i===1?{type:'image',src:'hotel-moskva-desktop.webp',mobileSrc:'hotel-moskva-mobile.webp',href:'https://hotelmoskva.rs/',alt:'Hotel Moskva | U srcu Beograda od 1908.'}:({type:'image',src:'firmaniz-burada-banner.png',href:'https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20firmam%20reklam%20alan%C4%B1nda%20yer%20als%C4%B1n%20istiyorum.',alt:'Firmanız burada yer alsın — BridgeTurkey reklam başvurusu'}))
+  ...Array.from({length:5},(_,i)=>i===1?{type:'image',src:'hotel-moskva-desktop.webp',mobileSrc:'hotel-moskva-mobile.webp',href:'https://hotelmoskva.rs/',alt:'Hotel Moskva | U srcu Beograda od 1908.'}:i===4?{"type":"image","src":"bridge-suppliers-desktop.webp","mobileSrc":"bridge-suppliers-mobile.webp","href":"https://wa.me/381665882730?text=Zdravo%2C%20tra%C5%BEim%20dobavlja%C4%8Da%20iz%20Turske%20za%20svoj%20projekat.%20Potrebno%20mi%20je%3A%20","alt":"BridgeTurkey | Dobavljači iz Turske: povoljnije cene, viši kvalitet i pouzdani dobavljači. Pišite nam na WhatsApp."}:({type:'image',src:'firmaniz-burada-banner.png',href:'https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20firmam%20reklam%20alan%C4%B1nda%20yer%20als%C4%B1n%20istiyorum.',alt:'Firmanız burada yer alsın — BridgeTurkey reklam başvurusu'}))
  ];
  const slides=$('wtb-slides');
  slides.innerHTML=sponsors.map((a,i)=>a.type==='image'
