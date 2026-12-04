@@ -18,6 +18,16 @@
 .wtb-slide .caris-banner-picture img[src="kaldi-waterfront-desktop.webp"]{background:#201814}
 .wtb-slide .caris-banner-picture img[src="expo-2027-desktop.webp"]{background:#0b132d}
 .wtb-slide .caris-banner-picture img[src="hotel-moskva-desktop.webp"]{background:#0a201b}
+/* On phones, fit the photo collage while preserving the original text and logo. */
+@media(max-width:560px){
+ .wtb-slide:has(img[src="hotel-moskva-desktop.webp"]) .caris-banner-picture{position:relative;container-type:inline-size}
+  .wtb-slide .caris-banner-picture img[src="hotel-moskva-desktop.webp"]{background:linear-gradient(90deg,#0a1f1a calc(50% - 178.37px),#183c30 calc(50% + 178.37px))}
+  .wtb-slide:has(img[src="hotel-moskva-desktop.webp"]) .caris-banner-picture::after{
+   content:"";position:absolute;inset:0 0 auto;height:min(127.67px,calc(115px + 3.552632cqw));pointer-events:none;
+   background:url("hotel-moskva-mobile.webp") center top/100% max(230px,calc(165px + 18cqw)) no-repeat;
+   box-shadow:inset 0 -1px #c9aa6a;
+  }
+}
 .wtb-slide img{display:block;width:100%;height:100%;object-fit:fill;object-position:center;background:#fff}
 .wtb-dots{padding-top:10px;padding-bottom:0}
 .wtb-ad-placeholder{height:100%;width:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(12px,2vw,26px);background:linear-gradient(115deg,#102a49,#1e5b91);color:#fff;line-height:1.35}
