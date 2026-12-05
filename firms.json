@@ -3741,5 +3741,60 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://sivasambalaj.com.tr/uploads/b/resim-261105-271d638a18.webp",
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Kasapoğlu Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Balıkesir",
+    "location": "600 Evler Mahallesi, Atatürk Caddesi No:137/1, Bandırma, Balıkesir",
+    "phone": "+902667215014",
+    "email": "info@kasapoglubranda.com",
+    "website": "https://www.bandirmatente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bandirmatente.com.tr/wp-content/uploads/2025/03/pergule-bandirma.jpg"
+  },
+  {
+    "name": "İZLED Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Alsancak Mahallesi, Şehit Hikmet Özer Caddesi No:150/A, Etimesgut, Ankara",
+    "phone": "+903125112056",
+    "email": "",
+    "website": "https://izled.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://izled.com.tr/storage/media/2026/10/1729e7b0-ce5e-4228-bd2a-7267502dac71-800.webp",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "My Peyzaj ve Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Samsun",
+    "location": "Körfez, Mustafa Kemal Atatürk Bulvarı No:80B, Atakum, Samsun",
+    "phone": "+905304323663",
+    "email": "mypeyzajvemimarlik@gmail.com",
+    "website": "https://www.mypeyzajsamsun.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/33c127_e5fc10660d234ba28a8210452edd5936~mv2.jpeg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Esat Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mahallesi, Kenitra Caddesi A Blok No:15B, Karatay, Konya",
+    "phone": "+903325010507",
+    "email": "info@esatendustriyel.com",
+    "website": "https://esatendustriyel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://esatendustriyel.com/img/category/category-793.webp",
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

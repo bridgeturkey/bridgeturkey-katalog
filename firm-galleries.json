@@ -6541,5 +6541,109 @@
         "source": "https://sivasambalaj.com.tr/kategori-naylon-plastik-urunler"
       }
     ]
+  },
+  "kasapoglu branda|bandirmatente.com.tr": {
+    "kind": "project",
+    "source": "https://www.bandirmatente.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bandirmatente.com.tr/wp-content/uploads/2025/03/pergule-bandirma.jpg",
+        "source": "https://www.bandirmatente.com.tr/"
+      },
+      {
+        "src": "https://www.bandirmatente.com.tr/wp-content/uploads/2025/03/bandirma-tente.jpg",
+        "source": "https://www.bandirmatente.com.tr/"
+      },
+      {
+        "src": "https://www.bandirmatente.com.tr/wp-content/uploads/2025/03/cadir-bandirma.jpg",
+        "source": "https://www.bandirmatente.com.tr/"
+      },
+      {
+        "src": "https://www.bandirmatente.com.tr/wp-content/uploads/2025/03/ozel-uretim-branda-bandirma.jpg",
+        "source": "https://www.bandirmatente.com.tr/"
+      }
+    ]
+  },
+  "izled aydinlatma|izled.com.tr": {
+    "kind": "project",
+    "source": "https://izled.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://izled.com.tr/storage/media/2026/10/1729e7b0-ce5e-4228-bd2a-7267502dac71-800.webp",
+        "source": "https://izled.com.tr/projeler"
+      },
+      {
+        "src": "https://izled.com.tr/storage/media/2026/10/08214e8c-1f24-455a-91e2-f9680e9fc418-800.webp",
+        "source": "https://izled.com.tr/projeler"
+      },
+      {
+        "src": "https://izled.com.tr/storage/media/2026/10/6d6544de-fbe7-4f91-a91f-b1758ad2df71-800.webp",
+        "source": "https://izled.com.tr/projeler"
+      },
+      {
+        "src": "https://izled.com.tr/storage/media/2026/10/20810b66-6ae4-4007-bb44-a2c5dcdc48c3-800.webp",
+        "source": "https://izled.com.tr/projeler"
+      },
+      {
+        "src": "https://izled.com.tr/storage/media/2026/10/39fd6473-c707-4cb4-9c51-6ae08366ce73-800.webp",
+        "source": "https://izled.com.tr/projeler"
+      }
+    ]
+  },
+  "my peyzaj ve mimarlik|mypeyzajsamsun.com": {
+    "kind": "project",
+    "source": "https://www.mypeyzajsamsun.com/portfolio-collections/my-portfolio",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/33c127_e5fc10660d234ba28a8210452edd5936~mv2.jpeg",
+        "source": "https://www.mypeyzajsamsun.com/portfolio-collections/my-portfolio/rulo-c%CC%A7im-uygulamas%C4%B1"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/33c127_403e7bd224ae434f9d2438c8d29f85cf~mv2.jpeg",
+        "source": "https://www.mypeyzajsamsun.com/portfolio-collections/my-portfolio/rulo-c%CC%A7im-uygulamas%C4%B1"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/33c127_f1c53d0305084a8eb1420f08964ca7a7~mv2.jpg",
+        "source": "https://www.mypeyzajsamsun.com/portfolio-collections/my-portfolio/bitkilendirme-ve-tas%CC%A7-c%CC%A7al%C4%B1s%CC%A7malar%C4%B1m%C4%B1z"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/33c127_911e301245854b94aae02b648cfaab3d~mv2.jpg",
+        "source": "https://www.mypeyzajsamsun.com/portfolio-collections/my-portfolio/bitkilendirme-ve-tas%CC%A7-c%CC%A7al%C4%B1s%CC%A7malar%C4%B1m%C4%B1z"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/33c127_2ff25d42d7594eb7af23e1215f55a961~mv2.jpeg",
+        "source": "https://www.mypeyzajsamsun.com/portfolio-collections/my-portfolio/yapay-c%CC%A7im-uygulamas%C4%B1"
+      }
+    ]
+  },
+  "esat endustriyel|esatendustriyel.com": {
+    "kind": "product",
+    "source": "https://esatendustriyel.com/",
+    "photos": [
+      {
+        "src": "https://esatendustriyel.com/img/category/category-793.webp",
+        "source": "https://esatendustriyel.com/"
+      },
+      {
+        "src": "https://esatendustriyel.com/img/category/category-698.webp",
+        "source": "https://esatendustriyel.com/"
+      },
+      {
+        "src": "https://esatendustriyel.com/img/category/category-691.webp",
+        "source": "https://esatendustriyel.com/"
+      },
+      {
+        "src": "https://esatendustriyel.com/img/category/category-696.webp",
+        "source": "https://esatendustriyel.com/"
+      },
+      {
+        "src": "https://esatendustriyel.com/img/category/category-782.webp",
+        "source": "https://esatendustriyel.com/"
+      },
+      {
+        "src": "https://esatendustriyel.com/img/category/category-938.webp",
+        "source": "https://esatendustriyel.com/"
+      }
+    ]
   }
 }
