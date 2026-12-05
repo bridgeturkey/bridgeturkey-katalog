@@ -87,7 +87,9 @@ body.firm-gallery-open{overflow:hidden}
 #firm-gallery .cg-mini{width:100%;padding:2px;min-width:0;min-height:44px;border:2px solid transparent;border-radius:8px;background:#edf3f9}
 #firm-gallery .cg-mini[aria-pressed="true"]{border-color:#2865a5;background:#d6e9fb}
 #firm-gallery .cg-mini img{width:100%;aspect-ratio:1.55;display:block;object-fit:cover;border-radius:4px}
-#firm-gallery .cg-source{display:block;margin-top:10px;color:#205a90;font-size:.81rem;text-align:left;text-decoration:underline}
+#firm-gallery .cg-source,#firm-gallery .cg-profile{display:block;margin-top:10px;color:#205a90;font-size:.81rem;text-align:left;text-decoration:underline}
+#firm-gallery [hidden]{display:none!important}
+#firm-gallery .cg-empty{margin:0;padding:24px 16px;border-radius:13px;background:#f5f7fb;color:#425975;text-align:center;font-size:.95rem;line-height:1.5}
 #firm-gallery button:focus-visible,.firm-gallery-trigger:focus-visible,#firm-gallery a:focus-visible{outline:2px solid #205e9f;outline-offset:2px}
 @media(max-width:560px){#firm-gallery{width:100%;max-height:calc(100dvh - 12px);inset:auto 0 0;margin:0 auto;border-radius:20px 20px 0 0;padding:13px 12px calc(15px + env(safe-area-inset-bottom,0px))}}
 #discover-dialog::backdrop{background:rgba(16,30,49,.54)}
@@ -168,10 +170,12 @@ body.firm-gallery-open{overflow:hidden}
 </dialog>
 <dialog id="firm-gallery" aria-labelledby="cg-title">
  <header><h2 id="cg-title">Galeri</h2><button type="button" class="cg-close" id="cg-close" aria-label="Kapat" autofocus>×</button></header>
+ <p class="cg-empty" id="cg-empty" hidden></p>
  <div class="cg-stage" id="cg-stage"></div>
- <div class="cg-nav"><button type="button" class="cg-step" id="cg-prev" aria-label="Önceki fotoğraf">‹</button><div class="cg-caption" aria-live="polite"><strong id="cg-name"></strong><small id="cg-position"></small></div><button type="button" class="cg-step" id="cg-next" aria-label="Sonraki fotoğraf">›</button></div>
+ <div class="cg-nav" id="cg-nav"><button type="button" class="cg-step" id="cg-prev" aria-label="Önceki fotoğraf">‹</button><div class="cg-caption" aria-live="polite"><strong id="cg-name"></strong><small id="cg-position"></small></div><button type="button" class="cg-step" id="cg-next" aria-label="Sonraki fotoğraf">›</button></div>
  <div class="cg-miniatures" id="cg-miniatures" role="group" aria-label="Proje fotoğrafları"></div>
  <a class="cg-source" id="cg-source" target="_blank" rel="noopener noreferrer">Fotoğraf kaynağı</a>
+ <a class="cg-profile" id="cg-profile" target="_blank" rel="noopener noreferrer" hidden></a>
 </dialog>
 <footer><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p><a href="https://bridgeturkey.rs/firme/" target="_blank" rel="noopener noreferrer">BridgeTurkey web sitesi</a></footer>
 <button class="back-to-filters" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden inert><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
@@ -306,7 +310,7 @@ function renderPromoCopy(){
  });
 }
 function renderPromoStats(){const firmCount=firms.length;const sectorCount=new Set(firms.map(f=>sectorOf(f)).filter(Boolean)).size;$("stat-firms").textContent=firmCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-sectors").textContent=sectorCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-firms-label").textContent=lang==="tr"?"Türk Firma":lang==="sr"?"Turske kompanije":"Turkish Companies";$("stat-sectors-label").textContent=lang==="tr"?"Sektör Kategorisi":lang==="sr"?"Kategorije sektora":"Industry Categories"}
-function renderCards(){populateProvinces();const t=tx(),arr=visibleFirms();const hasFilter=!!($('q').value.trim()||$('sector').value||selectedProvince);const showFirms=showAllFirms||hasFilter;$('promo-section').hidden=showFirms;$('firms-section').hidden=!showFirms;queueBackToFilters();$('count').textContent=t.count(arr.length);$('firms-title').textContent=selectedSector||t.firms;if(!arr.length){$('cards').innerHTML=`<div class="empty">${t.empty}</div>`;return}const rendered=arr.map(f=>{const phone=String(f.phone||'').trim(),email=String(f.email||'').trim(),website=safeUrl(f.website),profile=safeUrl(f.profile);const action=(ok,url,label,cls='')=>ok?`<a class="${cls}" href="${esc(url)}" ${url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}>${label}</a>`:`<span class="disabled" aria-disabled="true">${label}</span>`;return `<article class="card">${companyPhotoLink(f,'company-photo',website)}<div class="tag">${esc(sectorOf(f)||'Diğer')}</div><h3>${esc(f.name)}</h3><p class="meta">📍 ${esc(f.location||'')}</p><div class="actions">${action(!!phone,phone?'tel:'+phone:'',t.call)}${action(!!email,email?'mailto:'+email:'',t.email)}${action(!!website,website,t.website,'website')}</div>${getFirmGallery(f,website)?firmGalleryTrigger(f,website):`<a class="profile-link" href="${profile||'#'}" ${profile?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"'}>${t.profile}</a>`}</article>`}).join('');$('cards').innerHTML=rendered}
+function renderCards(){populateProvinces();const t=tx(),arr=visibleFirms();const hasFilter=!!($('q').value.trim()||$('sector').value||selectedProvince);const showFirms=showAllFirms||hasFilter;$('promo-section').hidden=showFirms;$('firms-section').hidden=!showFirms;queueBackToFilters();$('count').textContent=t.count(arr.length);$('firms-title').textContent=selectedSector||t.firms;if(!arr.length){$('cards').innerHTML=`<div class="empty">${t.empty}</div>`;return}const rendered=arr.map(f=>{const phone=String(f.phone||'').trim(),email=String(f.email||'').trim(),website=safeUrl(f.website);const action=(ok,url,label,cls='')=>ok?`<a class="${cls}" href="${esc(url)}" ${url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}>${label}</a>`:`<span class="disabled" aria-disabled="true">${label}</span>`;return `<article class="card">${companyPhotoLink(f,'company-photo',website)}<div class="tag">${esc(sectorOf(f)||'Diğer')}</div><h3>${esc(f.name)}</h3><p class="meta">📍 ${esc(f.location||'')}</p><div class="actions">${action(!!phone,phone?'tel:'+phone:'',t.call)}${action(!!email,email?'mailto:'+email:'',t.email)}${action(!!website,website,t.website,'website')}</div>${firmGalleryTrigger(f)}</article>`}).join('');$('cards').innerHTML=rendered}
 function renderAds(){
  const t=tx();
  const sponsors=[
@@ -408,9 +412,9 @@ $('back-to-filters').addEventListener('click',()=>{
 
 const CARIS_GALLERY=[{"name":"Can Oba Restaurant","place":"İstanbul","src":"https://www.caris.com.tr/project/image/cache/catalog/projects/Can%20oba/SCM03929-850x443w.jpg"},{"name":"Hotel De Rêve Galata","place":"İstanbul","src":"https://www.caris.com.tr/project/image/cache/catalog/projects/Hotel%20De%20R%C3%AAve%20Galata%20Special%20Class/_MG_7398-850x443w.jpg"},{"name":"Hampton by Hilton","place":"İstanbul","src":"https://www.caris.com.tr/project/image/cache/catalog/projects/Hampton%20By%20Hilton%20Hotel/ORC03727-850x443w.JPG"},{"name":"Sortie","place":"İstanbul","src":"https://www.caris.com.tr/project/image/cache/catalog/projects/K-set%20Sortie/IMG_3770-850x443w.jpg"},{"name":"Turquoise Cafe Restaurant","place":"London","src":"https://www.caris.com.tr/project/image/cache/catalog/projects/Turquoise%20Cafe%20Restaurant/6a55cf06-373e-497a-b8c2-c8434a9d7de6-850x443w.JPG"},{"name":"Noww Croissants & Coffee","place":"İstanbul","src":"https://www.caris.com.tr/project/image/cache/catalog/projects/noww%20cafe/_MG_0913-850x443w.jpg"}];
 const FIRM_GALLERY_COPY={
- tr:{label:"Galeri",close:"Kapat",previous:"Önceki fotoğraf",next:"Sonraki fotoğraf",project:"Proje ve referans fotoğrafları",product:"Ürün fotoğrafları",source:"Fotoğraf kaynağı",error:"Fotoğraf yüklenemedi",photo:n=>`Fotoğraf ${n}`},
- en:{label:"Gallery",close:"Close",previous:"Previous photo",next:"Next photo",project:"Project and reference photos",product:"Product photos",source:"Photo source",error:"Photo could not be loaded",photo:n=>`Photo ${n}`},
- sr:{label:"Galerija",close:"Zatvori",previous:"Prethodna fotografija",next:"Sledeća fotografija",project:"Fotografije projekata i referenci",product:"Fotografije proizvoda",source:"Izvor fotografija",error:"Fotografija nije učitana",photo:n=>`Fotografija ${n}`}
+ tr:{label:"Galeri",close:"Kapat",previous:"Önceki fotoğraf",next:"Sonraki fotoğraf",project:"Proje ve referans fotoğrafları",product:"Ürün fotoğrafları",source:"Fotoğraf kaynağı",catalog:"Katalog kartı görseli",empty:"Bu firma için henüz doğrulanmış galeri fotoğrafı yok.",error:"Fotoğraf yüklenemedi",photo:n=>`Fotoğraf ${n}`},
+ en:{label:"Gallery",close:"Close",previous:"Previous photo",next:"Next photo",project:"Project and reference photos",product:"Product photos",source:"Photo source",catalog:"Catalog card photo",empty:"No verified gallery photos are available for this company yet.",error:"Photo could not be loaded",photo:n=>`Photo ${n}`},
+ sr:{label:"Galerija",close:"Zatvori",previous:"Prethodna fotografija",next:"Sledeća fotografija",project:"Fotografije projekata i referenci",product:"Fotografije proizvoda",source:"Izvor fotografija",catalog:"Fotografija iz kataloga",empty:"Za ovu firmu još nema proverenih fotografija za galeriju.",error:"Fotografija nije učitana",photo:n=>`Fotografija ${n}`}
 };
 let firmGalleries={};
 function galleryKey(name,website){
@@ -422,7 +426,7 @@ function getFirmGallery(f,website){
  const g=Object.hasOwn(firmGalleries,k)?firmGalleries[k]:null;
  return g?.photos?.length?g:null;
 }
-function firmGalleryTrigger(f,website){return `<button class="profile-link firm-gallery-trigger" type="button" data-firm-gallery="${esc(galleryKey(f.name,website))}" aria-haspopup="dialog" aria-controls="firm-gallery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 16l5-5 4 4 3-2 6 6"/><circle cx="15.5" cy="8.5" r="1"/></svg>${FIRM_GALLERY_COPY[lang].label}</button>`}
+function firmGalleryTrigger(f){return `<button class="profile-link firm-gallery-trigger" type="button" data-firm-gallery="${firms.indexOf(f)}" aria-haspopup="dialog" aria-controls="firm-gallery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 16l5-5 4 4 3-2 6 6"/><circle cx="15.5" cy="8.5" r="1"/></svg>${FIRM_GALLERY_COPY[lang].label}</button>`}
 const cgDialog=$('firm-gallery'), cgStage=$('cg-stage'), cgMini=$('cg-miniatures');
 let cgIndex=0,cgReturnFocus=null,cgFrame=0,cgPhotos=[],cgDefaultSource='';
 function paintFirmGallery(){
@@ -442,27 +446,34 @@ function gotoFirmPhoto(i){
 }
 function openFirmGallery(trigger){
  if(cgDialog.open)return;
- const key=trigger.dataset.firmGallery;
- const f=firms.find(x=>galleryKey(x.name,safeUrl(x.website))===key);
- const g=f&&getFirmGallery(f,safeUrl(f.website));
- if(!g)return;
+ const f=firms[Number(trigger.dataset.firmGallery)];
+ if(!f)return;
+ const g=getFirmGallery(f,safeUrl(f.website));
  const c=FIRM_GALLERY_COPY[lang];
- cgPhotos=g.photos.filter(x=>safeUrl(x.src).startsWith('https://')).slice(0,6);
- if(!cgPhotos.length)return;
+ cgPhotos=(g?.photos||[]).filter(x=>safeUrl(x.src).startsWith('https://')).slice(0,6);
  cgReturnFocus=trigger;cgIndex=0;
  $('cg-title').textContent=f.name+' · '+c.label;
  $('cg-close').setAttribute('aria-label',c.close);
  $('cg-prev').setAttribute('aria-label',c.previous);
  $('cg-next').setAttribute('aria-label',c.next);
- cgMini.setAttribute('aria-label',c[g.kind]||c.label);
+ const hasPhotos=!!cgPhotos.length;
+ cgStage.hidden=!hasPhotos;
+ $('cg-nav').hidden=cgPhotos.length<2;
+ cgMini.hidden=cgPhotos.length<2;
+ $('cg-empty').hidden=hasPhotos; $('cg-empty').textContent=c.empty;
+ const profile=$('cg-profile'), profileHref=safeUrl(f.profile);
+ const dedicatedProfile=profileHref && !/^https?:\/\/(?:www\.)?bridgeturkey\.rs\/?(?:[?#].*)?$/i.test(profileHref);
+ profile.hidden=!dedicatedProfile; profile.textContent=tx().profile;
+ if(dedicatedProfile)profile.href=profileHref; else profile.removeAttribute('href');
+ cgMini.setAttribute('aria-label',c[g?.kind]||c.label);
  cgMini.style.setProperty('--photos',cgPhotos.length);
- const source=$('cg-source'), href=safeUrl(g.source)||safeUrl(f.website); cgDefaultSource=href;
- source.textContent=c.source+': '+f.name;
+ const source=$('cg-source'), href=hasPhotos?(safeUrl(g?.source)||safeUrl(f.website)):''; cgDefaultSource=href;
+ source.textContent=(g?.attribution==='catalog'?c.catalog:c.source)+': '+f.name;
  source.hidden=!href; if(href)source.href=href; else source.removeAttribute('href');
  cgStage.innerHTML=cgPhotos.map((x,i)=>`<div class="cg-shot"><img src="${esc(x.src)}" alt="${esc(x.name||c.photo(i+1))}" decoding="async" referrerpolicy="no-referrer"><span class="cg-image-error" hidden>${esc(c.error)}</span></div>`).join('');
  for(const im of cgStage.querySelectorAll('img'))im.addEventListener('error',()=>{im.style.display='none';im.nextElementSibling.hidden=false},{once:true});
  cgMini.innerHTML=cgPhotos.map((x,i)=>`<button type="button" class="cg-mini" data-cg-index="${i}" aria-label="${esc(c.photo(i+1)+(x.name?' · '+x.name:''))}"><img src="${esc(x.src)}" alt="" decoding="async" referrerpolicy="no-referrer"></button>`).join('');
- cgDialog.showModal();document.body.classList.add('firm-gallery-open');cgStage.scrollLeft=0;paintFirmGallery();
+ cgDialog.showModal();document.body.classList.add('firm-gallery-open');cgStage.scrollLeft=0;if(hasPhotos)paintFirmGallery();
 }
 $('cards').addEventListener('click',e=>{const trigger=e.target.closest('[data-firm-gallery]');if(trigger)openFirmGallery(trigger)});
 $('cg-close').addEventListener('click',()=>cgDialog.close());
@@ -471,7 +482,7 @@ $('cg-next').addEventListener('click',()=>gotoFirmPhoto(cgIndex+1));
 cgMini.addEventListener('click',e=>{const b=e.target.closest('[data-cg-index]');if(b)gotoFirmPhoto(Number(b.dataset.cgIndex))});
 cgStage.addEventListener('scroll',()=>{
  if(cgFrame)return;
- cgFrame=requestAnimationFrame(()=>{cgFrame=0;if(!cgDialog.open||!cgStage.clientWidth)return;
+ cgFrame=requestAnimationFrame(()=>{cgFrame=0;if(!cgDialog.open||!cgStage.clientWidth||!cgPhotos.length)return;
  const i=Math.max(0,Math.min(cgPhotos.length-1,Math.round(cgStage.scrollLeft/cgStage.clientWidth)));
  if(i!==cgIndex){cgIndex=i;paintFirmGallery()}
  });
@@ -481,7 +492,7 @@ cgDialog.addEventListener('close',()=>{document.body.classList.remove('firm-gall
 cgDialog.addEventListener('click',e=>{if(e.target!==cgDialog)return;const r=cgDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)cgDialog.close()});
 
 function applyLanguage(){const t=tx();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;$('q').placeholder=t.search;$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
-fetch('./firm-galleries.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&typeof d==='object'&&!Array.isArray(d)){firmGalleries=d;if(firms.length)renderCards()}}).catch(()=>{});
+fetch('./firm-galleries.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&typeof d==='object'&&!Array.isArray(d)){firmGalleries=d}}).catch(()=>{});
 fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];applyLanguage()}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
 $('q').addEventListener('input',()=>{showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards()});$('sector').addEventListener('change',()=>{showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector)setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince)setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
