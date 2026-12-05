@@ -1,5 +1,5 @@
-const CACHE = 'bridgeturkey-catalog-v36';
-const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest', './rota-full.webp', './bridgeturkey-rota-192.png', './bridgeturkey-rota-512.png', './bridgeturkey-rota-splash.webp'];
+const CACHE = 'bridgeturkey-catalog-v37';
+const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest', './rota-full.webp', './bridgeturkey-rota-192.png', './bridgeturkey-rota-512.png', './bridgeturkey-rota-splash-tr-en.webp'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
