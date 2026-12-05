@@ -49,6 +49,17 @@ main{padding:20px 0 42px}.filters{display:grid;grid-template-columns:minmax(0,2f
 @media(max-width:900px){.promo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#search-filters{margin:14px auto 0!important;width:calc(100% - 22px);}.wtb-rotator{height:230px;aspect-ratio:auto;border-radius:10px}.wtb-slide img{display:block;width:100%;height:100%;object-fit:fill}.wtb-ad-wrap{padding-left:11px!important;padding-right:11px!important}.wtb-ad-placeholder{padding:8px;gap:6px}.wtb-ad-placeholder h3{font-size:clamp(.75rem,3.2vw,.95rem)}.wtb-ad-placeholder p{font-size:clamp(.58rem,2.5vw,.72rem)}.wtb-ad-placeholder .cta{padding:6px 8px;font-size:.72rem}.ad-rotator{width:100%;aspect-ratio:4/1;border-radius:10px}.ad-slide img{width:100%;height:100%;object-fit:fill}.promo-stats{padding:13px 11px;gap:8px}.promo-stat{gap:8px}.promo-stat-icon{width:36px;height:36px;flex-basis:36px;font-size:1.1rem}.promo-stat strong{font-size:1.25rem}.promo-stat small{font-size:.72rem}.promo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.promo-grid a{padding:13px 42px 15px 13px;min-height:142px;border-radius:14px}.promo-icon{width:34px;height:34px;font-size:1.05rem}.promo-grid strong{font-size:.88rem}.promo-grid small{font-size:.74rem}.promo-grid a:after{right:10px;bottom:10px;width:28px;height:28px;font-size:1.1rem}.wrap{width:min(100% - 22px,1240px)}header{padding:12px 0 12px}.brand{font-size:1.28rem}.join,.lang{padding:9px 10px;font-size:.85rem}.filters{grid-template-columns:1fr;padding:11px}.featured-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.featured-card{padding:7px 5px}.featured-card strong{font-size:.75rem}.featured-card small{font-size:.67rem}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:9px}.company-photo,.photo-placeholder{aspect-ratio:16/10}.card h3{font-size:.92rem;min-height:2.5em}.meta{font-size:.76rem;min-height:1.4em}.actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.actions a,.actions .disabled{font-size:.68rem;padding:7px 3px;min-height:35px}.profile-link{font-size:.75rem;min-height:37px}.sponsor-placeholder{padding:10px 12px;align-items:center;flex-direction:column;justify-content:center;gap:6px;text-align:center}.sponsor-placeholder h3{font-size:clamp(.82rem,3.5vw,1.05rem)}.sponsor-placeholder p{font-size:clamp(.65rem,2.6vw,.82rem)}.sponsor-placeholder .cta{width:auto;max-width:100%;text-align:center;padding:7px 12px;font-size:.82rem}.section-head h2{font-size:1.1rem}.category-card{padding:11px 9px;font-size:.82rem}.list-ad{align-items:flex-start;flex-direction:column}.list-ad a{width:100%;text-align:center}.whatsapp-float{right:12px;bottom:12px;padding:11px 14px;font-size:.9rem}}
 .company-photo-link{display:block;border-radius:11px;margin-bottom:12px}.company-photo-link>img,.company-photo-link>.photo-placeholder{margin-bottom:0}.featured-card .company-photo-link{border-radius:8px;margin-bottom:8px}.featured-card .company-photo-link>img,.featured-card .company-photo-link>.featured-placeholder{margin-bottom:0}.featured-card .featured-sector-link{display:block;text-decoration:none}.company-photo-link:focus-visible,.featured-sector-link:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+body.discover-open{overflow:hidden}
+#discover-dialog{box-sizing:border-box;width:min(100%,480px);max-width:none;max-height:calc(100vh - 14px);max-height:calc(100dvh - 14px);overflow:auto;overscroll-behavior:contain;inset:auto 0 0;margin:0 auto;border:0;border-radius:26px 26px 0 0;padding:18px 24px calc(22px + env(safe-area-inset-bottom));color:#16263a;background:#fff;box-shadow:0 -15px 46px #14294123}
+#discover-dialog::backdrop{background:rgba(16,30,49,.54)}
+#discover-dialog .discover-handle{display:block;width:43px;height:5px;margin:0 auto 16px;border-radius:999px;background:#bac1cb}
+#discover-dialog .discover-close{position:absolute;top:13px;right:16px;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:#edf1f6;color:#223348;cursor:pointer}
+#discover-dialog .discover-icon{display:grid;place-items:center;width:62px;height:62px;margin:4px 0 15px;border-radius:16px;color:#1959cf;background:#e4edff}
+#discover-dialog h2{margin:0 0 12px;color:#14243a;font-size:clamp(1.45rem,6vw,1.9rem);line-height:1.15;letter-spacing:-.025em}
+#discover-dialog p{margin:0 0 12px;color:#35475d;font-size:1rem;line-height:1.5}
+#discover-dialog .discover-action{display:flex;align-items:center;justify-content:center;gap:.65em;width:100%;min-height:48px;margin-top:19px;padding:10px 14px;border:0;border-radius:12px;background:#1d5bd2;color:white;font:inherit;font-weight:750;cursor:pointer;text-align:center}
+#discover-dialog button:focus-visible{outline:3px solid #133e99;outline-offset:3px}
 </style></head><body>
 <div id="bt-splash" role="status" aria-label="BridgeTurkey">
   <img src="bridgeturkey-splash.jpeg" alt="BridgeTurkey — Türk firmalarını Dünya ile buluşturur">
@@ -106,8 +117,17 @@ main{padding:20px 0 42px}.filters{display:grid;grid-template-columns:minmax(0,2f
 </script>
   <section class="section" id="featured-section"><div class="section-head"><h2 id="featured-title">Istaknute kompanije</h2><button class="text-link" id="show-all">Sve kompanije →</button></div><div id="featured" class="featured-grid"></div></section>
 
-  <section class="section" id="promo-section"><div class="section-head"><h2 id="promo-title">Unapredite poslovanje uz BridgeTurkey</h2></div><div class="promo-stats" aria-label="Statistika kataloga BridgeTurkey"><div class="promo-stat"><span class="promo-stat-icon" aria-hidden="true">🏢</span><div><strong id="stat-firms">—</strong><small id="stat-firms-label">Turske kompanije</small></div></div><div class="promo-stat"><span class="promo-stat-icon" aria-hidden="true">▦</span><div><strong id="stat-sectors">—</strong><small id="stat-sectors-label">Kategorije sektora</small></div></div></div><div class="promo-grid"><a href="https://bridgeturkey.rs/firme/" target="_blank" rel="noopener noreferrer"><span class="promo-icon">🌍</span><strong>Upoznajte BridgeTurkey</strong><small>Platforma koja povezuje turske kompanije sa Balkanom</small></a><a href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20firmam%C4%B1%20katalo%C4%9Fa%20eklemek%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">🤝</span><strong>Dodajte svoju kompaniju u katalog</strong><small>Pronađite nove kupce i poslovne partnere</small></a><a href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">📣</span><strong>Oglašavajte se</strong><small>Predstavite svoj brend pravoj publici</small></a><a href="https://bridgeturkey.rs/" target="_blank" rel="noopener noreferrer"><span class="promo-icon">🔗</span><strong>Posetite naš veb-sajt</strong><small>Saznajte više o platformi BridgeTurkey</small></a></div></section><section class="section" id="firms-section" hidden><div class="section-head"><h2 id="firms-title">Sve kompanije</h2><span class="count" id="count"></span></div><div id="cards" class="cards"></div></section>
+  <section class="section" id="promo-section"><div class="section-head"><h2 id="promo-title">Unapredite poslovanje uz BridgeTurkey</h2></div><div class="promo-stats" aria-label="Statistika kataloga BridgeTurkey"><div class="promo-stat"><span class="promo-stat-icon" aria-hidden="true">🏢</span><div><strong id="stat-firms">—</strong><small id="stat-firms-label">Turske kompanije</small></div></div><div class="promo-stat"><span class="promo-stat-icon" aria-hidden="true">▦</span><div><strong id="stat-sectors">—</strong><small id="stat-sectors-label">Kategorije sektora</small></div></div></div><div class="promo-grid"><a id="discover-link" href="#discover-dialog" aria-haspopup="dialog" aria-controls="discover-dialog"><span class="promo-icon">🌍</span><strong>Upoznajte BridgeTurkey</strong><small>Platforma koja povezuje turske kompanije sa Balkanom</small></a><a href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20firmam%C4%B1%20katalo%C4%9Fa%20eklemek%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">🤝</span><strong>Dodajte svoju kompaniju u katalog</strong><small>Pronađite nove kupce i poslovne partnere</small></a><a href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">📣</span><strong>Oglašavajte se</strong><small>Predstavite svoj brend pravoj publici</small></a><a href="https://bridgeturkey.rs/" target="_blank" rel="noopener noreferrer"><span class="promo-icon">🔗</span><strong>Posetite naš veb-sajt</strong><small>Saznajte više o platformi BridgeTurkey</small></a></div></section><section class="section" id="firms-section" hidden><div class="section-head"><h2 id="firms-title">Sve kompanije</h2><span class="count" id="count"></span></div><div id="cards" class="cards"></div></section>
 </main>
+<dialog id="discover-dialog" aria-labelledby="discover-title" aria-describedby="discover-intro discover-detail">
+ <span class="discover-handle" aria-hidden="true"></span>
+ <button class="discover-close" id="discover-close" type="button" aria-label="Zatvori"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/></svg></button>
+ <span class="discover-icon" aria-hidden="true"><svg width="43" height="43" viewBox="0 0 32 32"><path d="M3 23h26M3 26h26M8 26V10m16 16V10M3 20c3-1 5-5 5-10 0 5 3.5 10 8 10s8-5 8-10c0 5 2 9 5 10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ <h2 id="discover-title">Upoznajte BridgeTurkey</h2>
+ <p id="discover-intro">BridgeTurkey povezuje proizvođače i dobavljače iz Turske sa kupcima u Turskoj i na Balkanu.</p>
+ <p id="discover-detail">Pregledajte kompanije po delatnosti, istražite njihove proizvode i stupite u direktan kontakt.</p>
+ <button class="discover-action" id="discover-action" type="button"><span id="discover-action-label">Pogledajte kompanije</span><span aria-hidden="true">→</span></button>
+</dialog>
 <footer><p id="footnote">Podatke o kompanijama treba proveriti na odgovarajućim izvorima.</p><a href="https://bridgeturkey.rs/firme/" target="_blank" rel="noopener noreferrer">BridgeTurkey web sitesi</a></footer>
 <script>
 const LANGS={
@@ -265,7 +285,48 @@ function renderAds(){
 }
 function showWtbAd(i){const slides=[...document.querySelectorAll('.wtb-slide')];if(!slides.length)return;adIndex=((i%slides.length)+slides.length)%slides.length;slides.forEach((s,j)=>s.classList.toggle('active',j===adIndex));document.querySelectorAll('[data-wtb-dot]').forEach((d,j)=>d.classList.toggle('active',j===adIndex))}
 let touchStartX=0;const adBox=$('wtb-rotator');adBox.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].clientX},{passive:true});adBox.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchStartX;if(Math.abs(dx)>40)showWtbAd(adIndex+(dx<0?1:-1))},{passive:true});adBox.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')touchStartX=e.clientX});adBox.addEventListener('pointerup',e=>{if(e.pointerType==='mouse'){const dx=e.clientX-touchStartX;if(Math.abs(dx)>60)showWtbAd(adIndex+(dx<0?1:-1))}});
-function applyLanguage(){const t=tx();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;$('q').placeholder=t.search;$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderPromoStats();renderCards();renderAds()}
+const DISCOVER_COPY={"sr":["Upoznajte BridgeTurkey","BridgeTurkey povezuje proizvođače i dobavljače iz Turske sa kupcima u Turskoj i na Balkanu.","Pregledajte kompanije po delatnosti, istražite njihove proizvode i stupite u direktan kontakt.","Pogledajte kompanije","Zatvori"],"tr":["BridgeTurkey’yi Keşfet","BridgeTurkey, Türkiye’deki üretici ve tedarikçileri Türkiye ve Balkanlar’daki alıcılarla buluşturur.","Firmaları sektörlerine göre inceleyin, ürünlerini keşfedin ve doğrudan iletişime geçin.","Firmaları Keşfet","Kapat"],"en":["Discover BridgeTurkey","BridgeTurkey connects manufacturers and suppliers from Türkiye with buyers in Türkiye and the Balkans.","Browse companies by industry, explore their products, and contact them directly.","Explore companies","Close"]};
+function renderDiscover(){
+ const [title,intro,detail,action,close]=DISCOVER_COPY[lang]||DISCOVER_COPY.sr;
+ $('discover-title').textContent=title;
+ $('discover-intro').textContent=intro;
+ $('discover-detail').textContent=detail;
+ $('discover-action-label').textContent=action;
+ $('discover-close').setAttribute('aria-label',close);
+}
+const discoverDialog=$('discover-dialog');
+$('discover-link').addEventListener('click',event=>{
+ event.preventDefault();
+ if(discoverDialog.open)return;
+ renderDiscover();
+ discoverDialog.showModal();
+ document.body.classList.add('discover-open');
+ $('discover-close').focus({preventScroll:true});
+});
+$('discover-close').addEventListener('click',()=>discoverDialog.close());
+discoverDialog.addEventListener('close',()=>{if(!discoverDialog.open)document.body.classList.remove('discover-open')});
+discoverDialog.addEventListener('click',event=>{
+ if(event.target!==discoverDialog)return;
+ const r=discoverDialog.getBoundingClientRect();
+ if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)discoverDialog.close();
+});
+$('discover-action').addEventListener('click',()=>{
+ discoverDialog.close();
+ document.body.classList.remove('discover-open');
+ const heading=$('firms-title');
+ if(typeof $('show-all').onclick==='function')$('show-all').click();
+ else {
+  showAllFirms=true;
+  selectedSector='';
+  $('sector').value='';
+  $('q').value='';
+  renderCards();
+  $('firms-section').scrollIntoView({behavior:'smooth',block:'start'});
+ }
+ heading.setAttribute('tabindex','-1');
+ heading.focus({preventScroll:true});
+});
+function applyLanguage(){const t=tx();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;$('q').placeholder=t.search;$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderCards();renderAds()}
 fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];applyLanguage()}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
 $('q').addEventListener('input',()=>{showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards()});$('sector').addEventListener('change',()=>{showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector)setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
