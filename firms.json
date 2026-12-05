@@ -3068,7 +3068,7 @@
     "sector_sr": "",
     "location": "Halkalı Merkez Mahallesi, Basın Ekspres Cad. No:39/11, Küçükçekmece / İstanbul, Türkiye",
     "phone": "+90 212 698 08 55",
-    "email": "",
+    "email": "infoeticaret@fakir.com.tr",
     "website": "https://www.fakir.com.tr/",
     "profile": "",
     "note": "Türkiye’de süpürge, mutfak aletleri ve diğer küçük ev aletleri tedariki.",
@@ -3646,6 +3646,59 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://tu-door.com.tr/editorial/atelier-hero-1280.webp",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Crown Konservecilik (Fresno Valley)",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Hatay",
+    "location": "Antakya OSB, Şenbük Mah. 5 Nolu Yol Cad. No:1/6, Antakya, Hatay",
+    "phone": "+90 326 245 05 05",
+    "email": "info@crownfood.com.tr",
+    "website": "https://www.crownfood.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.crownfood.com.tr/crown/slide/slide.jpg"
+  },
+  {
+    "name": "Amesia",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Amasya",
+    "location": "Buğdaylı Mah. Zübeyde Hanım Cad. No:109, Merzifon, Amasya",
+    "phone": "+90 358 514 70 70",
+    "email": "amesia@amesia.com.tr",
+    "website": "https://www.amesia.com.tr/icerik/hakkimizda",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.amesia.com.tr/kullanici/icerik/urun_resimleri/tam-yagli-kasar-1-kg-etiketli-1656327415.jpg"
+  },
+  {
+    "name": "Yılmazlar Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Eskişehir",
+    "location": "Organize Sanayi Bölgesi 24. Cadde No:2, Odunpazarı, Eskişehir",
+    "phone": "+90 222 236 13 86",
+    "email": "yilmazlar@yilmazlarmaksan.com",
+    "website": "https://yilmazlarmaksan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yilmazlarmaksan.com/uploads/urun/large/MTYxNWU0M2E0MzgyNWI.jpg"
+  },
+  {
+    "name": "Pratik OKS",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Mersin",
+    "location": "Şevketsümer Mahallesi Turgut Özal Bulvarı No:123/A, 33010 Akdeniz, Mersin",
+    "phone": "+90 530 120 26 33",
+    "email": "info@pratikoks.com",
+    "website": "https://www.pratikoks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pratikoks.com/images/projeler/seksiyonel-garaj-kapisi-villa.webp",
     "sector_sr": "Vrata"
   }
 ]

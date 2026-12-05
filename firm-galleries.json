@@ -6375,5 +6375,105 @@
         "source": "https://tu-door.com.tr/galeri"
       }
     ]
+  },
+  "crown konservecilik (fresno valley)|crownfood.com.tr": {
+    "kind": "product",
+    "source": "https://www.crownfood.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.crownfood.com.tr/crown/slide/slide.jpg",
+        "source": "https://www.crownfood.com.tr/"
+      },
+      {
+        "src": "https://www.crownfood.com.tr/crown/slide/slide1.jpg",
+        "source": "https://www.crownfood.com.tr/"
+      },
+      {
+        "src": "https://www.crownfood.com.tr/crown/slide/slide2.jpg",
+        "source": "https://www.crownfood.com.tr/"
+      },
+      {
+        "src": "https://www.crownfood.com.tr/crown/home/side/5.jpg",
+        "source": "https://www.crownfood.com.tr/"
+      },
+      {
+        "src": "https://www.crownfood.com.tr/crown/home/side/7.jpg",
+        "source": "https://www.crownfood.com.tr/"
+      },
+      {
+        "src": "https://www.crownfood.com.tr/crown/home/side/9.jpg",
+        "source": "https://www.crownfood.com.tr/"
+      }
+    ]
+  },
+  "amesia|amesia.com.tr": {
+    "kind": "product",
+    "source": "https://www.amesia.com.tr/urunkategori/sut-urunleri",
+    "photos": [
+      {
+        "src": "https://www.amesia.com.tr/kullanici/icerik/urun_resimleri/tam-yagli-kasar-1-kg-etiketli-1656327415.jpg",
+        "source": "https://www.amesia.com.tr/urunkategori/sut-urunleri"
+      },
+      {
+        "src": "https://www.amesia.com.tr/kullanici/icerik/urun_resimleri/AMESIA-KIZARTMA-PEYNIR-200-G--resim-2133.png",
+        "source": "https://www.amesia.com.tr/urunkategori/sut-urunleri"
+      },
+      {
+        "src": "https://www.amesia.com.tr/kullanici/icerik/urun_resimleri/tel-peynir-250-gr-etiketli-2-1656316193.jpg",
+        "source": "https://www.amesia.com.tr/urunkategori/sut-urunleri"
+      },
+      {
+        "src": "https://www.amesia.com.tr/kullanici/icerik/urun_resimleri/tam-yagli-taze-kasar-2-kg-etiketli-1656327380.jpg",
+        "source": "https://www.amesia.com.tr/urunkategori/sut-urunleri"
+      },
+      {
+        "src": "https://www.amesia.com.tr/kullanici/icerik/urun_resimleri/amesia-van-otlu-peynir-200-g--resim-1244.png",
+        "source": "https://www.amesia.com.tr/urunkategori/sut-urunleri"
+      }
+    ]
+  },
+  "yilmazlar makina|yilmazlarmaksan.com": {
+    "kind": "product",
+    "source": "https://yilmazlarmaksan.com/tr/urun/tasima-sistemleri-imalati-montaji-23",
+    "photos": [
+      {
+        "src": "https://yilmazlarmaksan.com/uploads/urun/large/MTYxNWU0M2E0MzgyNWI.jpg",
+        "source": "https://yilmazlarmaksan.com/tr/urun/tasima-sistemleri-imalati-montaji-23"
+      },
+      {
+        "src": "https://yilmazlarmaksan.com/uploads/urun/large/MTYxNWU0M2E0MzgyNWI_1.jpg",
+        "source": "https://yilmazlarmaksan.com/tr/urun/tasima-sistemleri-imalati-montaji-23"
+      },
+      {
+        "src": "https://yilmazlarmaksan.com/uploads/urun/large/MTYxNWU0M2E0MzgyNWI_2.jpg",
+        "source": "https://yilmazlarmaksan.com/tr/urun/tasima-sistemleri-imalati-montaji-23"
+      }
+    ]
+  },
+  "pratik oks|pratikoks.com": {
+    "kind": "project",
+    "source": "https://www.pratikoks.com/urunler/endustriyel-kapi/",
+    "photos": [
+      {
+        "src": "https://www.pratikoks.com/images/projeler/seksiyonel-garaj-kapisi-villa.webp",
+        "source": "https://www.pratikoks.com/urunler/endustriyel-kapi/"
+      },
+      {
+        "src": "https://www.pratikoks.com/images/projeler/endustriyel-kapi-depo-ici-kapi-dizisi.webp",
+        "source": "https://www.pratikoks.com/urunler/endustriyel-kapi/"
+      },
+      {
+        "src": "https://www.pratikoks.com/images/projeler/endustriyel-seksiyonel-kapi-sari-mavi-cephe.webp",
+        "source": "https://www.pratikoks.com/urunler/endustriyel-kapi/"
+      },
+      {
+        "src": "https://www.pratikoks.com/images/projeler/endustriyel-kapi-yukleme-rampali-cephe.webp",
+        "source": "https://www.pratikoks.com/urunler/endustriyel-kapi/"
+      },
+      {
+        "src": "https://www.pratikoks.com/images/projeler/servis-kapili-seksiyonel-kapi-sari-kasa.webp",
+        "source": "https://www.pratikoks.com/urunler/endustriyel-kapi/"
+      }
+    ]
   }
 }
