@@ -53,12 +53,13 @@ main{padding:20px 0 42px}.filters{display:grid;grid-template-columns:minmax(0,2f
 #province{grid-column:2;align-self:start}
 #search-filters>#q,#search-filters>#sector{align-self:start}
 @media(max-width:560px){#province{grid-column:1}}
-.back-to-filters{position:fixed;right:20px;bottom:calc(82px + env(safe-area-inset-bottom, 0px));z-index:9998;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:9px 15px;border:1px solid #dce8f5;border-radius:999px;background:#153653;color:#fff;font:750 .9rem/1.2 system-ui,sans-serif;box-shadow:0 5px 18px #102a493d}
-.back-to-filters[hidden]{display:none}
-.back-to-filters svg{width:17px;height:17px;flex:none}
-.back-to-filters:hover{background:#1d4d78}
+.back-to-filters{position:fixed;right:20px;bottom:calc(82px + env(safe-area-inset-bottom, 0px));z-index:9998;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid #dce8f5b3;border-radius:50%;background:#153653b3;color:#fff;box-shadow:0 3px 11px #102a492e;transition:opacity .22s ease,transform .22s ease,background-color .22s ease,visibility 0s;opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-filters[hidden]{display:inline-flex;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(5px);transition:opacity .20s ease,transform .20s ease,visibility 0s linear .20s}
+.back-to-filters svg{width:18px;height:18px;flex:none}
+.back-to-filters:hover,.back-to-filters:focus-visible{background:#153653e8}
 .back-to-filters:focus-visible{outline:3px solid #2d70b1;outline-offset:3px}
 @media(max-width:560px){.back-to-filters{right:12px;bottom:calc(71px + env(safe-area-inset-bottom, 0px))}}
+@media(prefers-reduced-motion:reduce){.back-to-filters,.back-to-filters[hidden]{transition:none;transform:none}}
 .company-photo-link{display:block;border-radius:11px;margin-bottom:12px}.company-photo-link>img,.company-photo-link>.photo-placeholder{margin-bottom:0}.featured-card .company-photo-link{border-radius:8px;margin-bottom:8px}.featured-card .company-photo-link>img,.featured-card .company-photo-link>.featured-placeholder{margin-bottom:0}.featured-card .featured-sector-link{display:block;text-decoration:none}.company-photo-link:focus-visible,.featured-sector-link:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 
 body.discover-open{overflow:hidden}
@@ -140,7 +141,7 @@ body.discover-open{overflow:hidden}
  <button class="discover-action" id="discover-action" type="button"><span id="discover-action-label">Firmaları Keşfet</span><span aria-hidden="true">→</span></button>
 </dialog>
 <footer><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p><a href="https://bridgeturkey.rs/firme/" target="_blank" rel="noopener noreferrer">BridgeTurkey web sitesi</a></footer>
-<button class="back-to-filters" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg><span id="back-to-filters-text">Yukarı</span></button>
+<button class="back-to-filters" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden inert><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
 <script>
 const LANGS={
  tr:{join:"Üye Ol",headline:"Türk Firmalarını Dünya ile Buluşturur",subtitle:"Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.",search:"Firma, ürün veya şehir ara…",all:"Tüm sektörler",count:n=>`${n} firma gösteriliyor`,call:"Ara",email:"E-posta",website:"Web sitesi",profile:"Firma profili",featured:"Öne Çıkan Firmalar",showAll:"Tüm firmaları gör →",ads:"Sponsorlu Reklamlar",adLabel:"İş ortaklarımız",categories:"Kategoriler",allCats:"Tüm kategoriler",firms:"Tüm Firmalar",empty:"Eşleşen firma bulunamadı.",footnote:"Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.",sponsorTitle:"Firmanız burada yer alsın",sponsorText:"Markanızı BridgeTurkey ziyaretçilerine tanıtın.",sponsorCta:"Reklam bilgisi al",categoryCount:n=>`${n} firma`,allResults:"Tüm firmalar"},
@@ -348,14 +349,29 @@ $('discover-action').addEventListener('click',()=>{
  heading.setAttribute('tabindex','-1');
  heading.focus({preventScroll:true});
 });
-const BACK_TO_FILTERS_COPY={tr:["Yukarı","Arama ve filtrelere dön"],en:["Back up","Back to search and filters"],sr:["Na vrh","Nazad na pretragu i filtere"]};
-function renderBackToFilters(){const [label,description]=BACK_TO_FILTERS_COPY[lang];$('back-to-filters-text').textContent=label;$('back-to-filters').setAttribute('aria-label',description)}
-function syncBackToFilters(){const show=!$('firms-section').hidden&&$('search-filters').getBoundingClientRect().bottom<-150;const button=$('back-to-filters');if(button.hidden===show)button.hidden=!show}
+const BACK_TO_FILTERS_COPY={tr:"Arama ve filtrelere dön",en:"Back to search and filters",sr:"Nazad na pretragu i filtere"};
+function renderBackToFilters(){$('back-to-filters').setAttribute('aria-label',BACK_TO_FILTERS_COPY[lang])}
+function syncBackToFilters(){const show=!$('firms-section').hidden&&$('search-filters').getBoundingClientRect().bottom<-150;const button=$('back-to-filters');if(button.hidden===show){button.hidden=!show;button.inert=!show}}
 let backToFiltersFrame=0;
 function queueBackToFilters(){if(backToFiltersFrame)return;backToFiltersFrame=requestAnimationFrame(()=>{backToFiltersFrame=0;syncBackToFilters()})}
 window.addEventListener('scroll',queueBackToFilters,{passive:true});
 window.addEventListener('resize',queueBackToFilters,{passive:true});
-$('back-to-filters').addEventListener('click',()=>{const filters=$('search-filters');filters.focus({preventScroll:true});filters.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+let backScrollAnimation=0;
+function cancelBackScroll(){if(backScrollAnimation){cancelAnimationFrame(backScrollAnimation);backScrollAnimation=0}}
+for(const event of ['wheel','pointerdown','touchstart'])window.addEventListener(event,cancelBackScroll,{passive:true});
+window.addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(e.key))cancelBackScroll()});
+$('back-to-filters').addEventListener('click',()=>{
+ cancelBackScroll();
+ const filters=$('search-filters');
+ const from=window.scrollY;
+ const to=Math.max(0,from+filters.getBoundingClientRect().top-12);
+ filters.focus({preventScroll:true});
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){window.scrollTo(0,to);return}
+ const distance=to-from,duration=Math.min(1350,Math.max(500,460+Math.sqrt(Math.abs(distance))*4.3));
+ let started;
+ const tick=now=>{started??=now;const t=Math.min(1,(now-started)/duration);const eased=t*t*(3-2*t);window.scrollTo(0,from+distance*eased);backScrollAnimation=t<1?requestAnimationFrame(tick):0};
+ backScrollAnimation=requestAnimationFrame(tick);
+});
 function applyLanguage(){const t=tx();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;$('q').placeholder=t.search;$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
 fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];applyLanguage()}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
 $('q').addEventListener('input',()=>{showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards()});$('sector').addEventListener('change',()=>{showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector)setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince)setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});

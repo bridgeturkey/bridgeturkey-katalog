@@ -1,4 +1,4 @@
-const CACHE = 'bridgeturkey-catalog-v24';
+const CACHE = 'bridgeturkey-catalog-v25';
 const ASSETS = ['./', './index.html', './firms.json', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
