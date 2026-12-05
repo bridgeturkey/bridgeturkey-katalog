@@ -6029,5 +6029,49 @@
         "source": "https://peramimarlik.com.tr/"
       }
     ]
+  },
+  "aytas akin mermer|aytasakinmermer.com": {
+    "kind": "project",
+    "source": "https://aytasakinmermer.com/Sayfa/26/Projelerimiz",
+    "photos": [
+      {
+        "src": "https://aytasakinmermer.com/images/Private-Villa-Dubai-Moonstone-Cream.jpg",
+        "source": "https://aytasakinmermer.com/Sayfa/26/Projelerimiz"
+      },
+      {
+        "src": "https://aytasakinmermer.com/images/Istinye-Park-Izmir-Moonstone-Silver.jpg",
+        "source": "https://aytasakinmermer.com/Sayfa/26/Projelerimiz"
+      },
+      {
+        "src": "https://aytasakinmermer.com/images/Rixos-The-Palm-Dubai-Moonstone-Cream.jpg",
+        "source": "https://aytasakinmermer.com/Sayfa/26/Projelerimiz"
+      },
+      {
+        "src": "https://aytasakinmermer.com/images/acibadem-istanbul-kapak.jpg",
+        "source": "https://aytasakinmermer.com/Sayfa/26/Projelerimiz"
+      }
+    ]
+  },
+  "akhisar tabela|akhisartabela.com.tr": {
+    "kind": "project",
+    "source": "https://www.akhisartabela.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.akhisartabela.com.tr/uploads/fotogaleri/krom.jpg",
+        "source": "https://www.akhisartabela.com.tr/"
+      },
+      {
+        "src": "https://www.akhisartabela.com.tr/uploads/fotogaleri/krom2.jpg",
+        "source": "https://www.akhisartabela.com.tr/"
+      },
+      {
+        "src": "https://www.akhisartabela.com.tr/uploads/fotogaleri/pleksi1.jpg",
+        "source": "https://www.akhisartabela.com.tr/"
+      },
+      {
+        "src": "https://www.akhisartabela.com.tr/uploads/fotogaleri/isikli5.jpg",
+        "source": "https://www.akhisartabela.com.tr/"
+      }
+    ]
   }
 }
