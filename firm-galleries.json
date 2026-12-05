@@ -6475,5 +6475,71 @@
         "source": "https://www.pratikoks.com/urunler/endustriyel-kapi/"
       }
     ]
+  },
+  "gulcan mobilya|gulcanmobilya.com.tr": {
+    "kind": "product",
+    "source": "https://gulcanmobilya.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://gulcanmobilya.com.tr/image/cache/catalog/KOLLEKSIYON/KOLTUK%20TAKIMLARI/MODERN%20KOLTUK%20TAKIMLARI/Olive%20Koltuk/REV3/1-min-900x600h.jpg",
+        "source": "https://gulcanmobilya.com.tr/projeler"
+      },
+      {
+        "src": "https://gulcanmobilya.com.tr/image/cache/catalog/KOLLEKSIYON/YEMEK%20ODASI/CROSS%20YEMEK%20ODASI/crossymk%20%282%29-900x600h.jpg",
+        "source": "https://gulcanmobilya.com.tr/projeler"
+      },
+      {
+        "src": "https://gulcanmobilya.com.tr/image/cache/catalog/KOLLEKSIYON/Yatak%20Odas%C4%B1/Prime%20Yatak%20Odas%C4%B1/prime%20yatak1-900x600h.jpg",
+        "source": "https://gulcanmobilya.com.tr/projeler"
+      },
+      {
+        "src": "https://gulcanmobilya.com.tr/image/cache/catalog/KOLLEKSIYON/genc%CC%A7%20odas%C4%B1/OD%C4%B0N/odin3-900x600h.jpg",
+        "source": "https://gulcanmobilya.com.tr/projeler"
+      },
+      {
+        "src": "https://gulcanmobilya.com.tr/image/cache/catalog/KOLLEKSIYON/TV%20U%CC%88NI%CC%87TE/GTV-1-min-900x600w.jpg",
+        "source": "https://gulcanmobilya.com.tr/projeler"
+      }
+    ]
+  },
+  "kismet celik kapi|kismetcelikkapi.com": {
+    "kind": "product",
+    "source": "https://www.kismetcelikkapi.com/",
+    "photos": [
+      {
+        "src": "https://www.kismetcelikkapi.com/images/slider-kismet3.jpg",
+        "source": "https://www.kismetcelikkapi.com/"
+      },
+      {
+        "src": "https://www.kismetcelikkapi.com/luks-pvc/vlb_images1/100_milano.jpg",
+        "source": "https://www.kismetcelikkapi.com/luks-pvc.php"
+      },
+      {
+        "src": "https://www.kismetcelikkapi.com/luks-pvc/vlb_images1/101_koko.jpg",
+        "source": "https://www.kismetcelikkapi.com/luks-pvc.php"
+      },
+      {
+        "src": "https://www.kismetcelikkapi.com/luks-pvc/vlb_images1/102_masif_siyah.jpg",
+        "source": "https://www.kismetcelikkapi.com/luks-pvc.php"
+      },
+      {
+        "src": "https://www.kismetcelikkapi.com/luks-pvc/vlb_images1/103_koyu_naturel_ceviz_siyah.jpg",
+        "source": "https://www.kismetcelikkapi.com/luks-pvc.php"
+      },
+      {
+        "src": "https://www.kismetcelikkapi.com/luks-pvc/vlb_images1/104_antik_5_siyah.jpg",
+        "source": "https://www.kismetcelikkapi.com/luks-pvc.php"
+      }
+    ]
+  },
+  "sivas pak-is ambalaj|sivasambalaj.com.tr": {
+    "kind": "product",
+    "source": "https://sivasambalaj.com.tr/kategori-naylon-plastik-urunler",
+    "photos": [
+      {
+        "src": "https://sivasambalaj.com.tr/uploads/b/resim-261105-271d638a18.webp",
+        "source": "https://sivasambalaj.com.tr/kategori-naylon-plastik-urunler"
+      }
+    ]
   }
 }

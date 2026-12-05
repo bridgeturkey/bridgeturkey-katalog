@@ -3700,5 +3700,46 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.pratikoks.com/images/projeler/seksiyonel-garaj-kapisi-villa.webp",
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Gülcan Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kastamonu",
+    "location": "Organize Sanayi Bölgesi, 9. Cadde No:1, Kastamonu",
+    "phone": "+903662839102",
+    "email": "info@gulcanmobilya.com.tr",
+    "website": "https://gulcanmobilya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulcanmobilya.com.tr/image/cache/catalog/KOLLEKSIYON/KOLTUK%20TAKIMLARI/MODERN%20KOLTUK%20TAKIMLARI/Olive%20Koltuk/REV3/1-min-900x600h.jpg"
+  },
+  {
+    "name": "Kısmet Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi, 32. Cadde No:2/G, Melikgazi, Kayseri",
+    "phone": "+903523222177",
+    "email": "info@kismetcelikkapi.com",
+    "website": "https://www.kismetcelikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kismetcelikkapi.com/images/slider-kismet3.jpg",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Sivas Pak-İş Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Sivas",
+    "location": "Çarşıbaşı Mahallesi, 2. Sokak No:14, Merkez, Sivas",
+    "phone": "+903462210996",
+    "email": "info@sivasambalaj.com.tr",
+    "website": "https://sivasambalaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sivasambalaj.com.tr/uploads/b/resim-261105-271d638a18.webp",
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
