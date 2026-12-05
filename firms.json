@@ -2878,5 +2878,30 @@
     "profile": "",
     "note": "PE shrink film, rulo ve endüstriyel ambalaj üretimi.",
     "image": "https://www.azemplast.com/assets/images/product/web/pe-shrink-800.webp"
+  },
+  {
+    "name": "Düzce Söve Dünyası",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "location": "Şimşir Mah. Düzce Cad. No:8, Kaynaşlı / Düzce, Türkiye",
+    "phone": "+90 538 646 42 47",
+    "email": "duzcesovedunyasi@gmail.com",
+    "website": "https://duzcesovedunyasi.com/",
+    "profile": "",
+    "note": "Dış cephe söve, dekorasyon ve yalıtım ürünleri.",
+    "image": "https://duzcesovedunyasi.com/wp-content/uploads/2023/07/slide-4.jpg"
+  },
+  {
+    "name": "Karaca Tarım",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "location": "Büsan OSB Fevzi Çakmak Mah. 10634 Sok. No:6/1, Karatay / Konya, Türkiye",
+    "phone": "+90 332 342 44 21",
+    "email": "info@karacatarim.com.tr",
+    "website": "https://www.karacatarim.com.tr/",
+    "profile": "",
+    "note": "Diskaro ve toprak işleme makineleri üretimi.",
+    "image": "https://www.karacatarim.com.tr/assets/resimler/urunler/3.png"
   }
 ]
