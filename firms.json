@@ -2386,5 +2386,18 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://static.ticimax.cloud/54603/uploads/sayfatasarim/sayfa1/gida-guvenligi-ve-kalite-politikamiz-de73.jpg"
+  },
+  {
+    "name": "TERMOKROM",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "location": "Koşukavak Mahallesi, Kamil Tunca Caddesi No:272, Bornova / İzmir, Türkiye",
+    "phone": "+90 533 500 91 62",
+    "email": "info@termokrom.com.tr",
+    "website": "https://termokrom.com.tr/",
+    "profile": "",
+    "note": "Endüstriyel mutfak projelendirme, paslanmaz ekipman imalatı, kurulum ve ticari soğutma sistemleri.",
+    "image": "https://bridgeturkey.github.io/bridgeturkey-katalog/termokrom-endustriyel-mutfak.webp"
   }
 ]
