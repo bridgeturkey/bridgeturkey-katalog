@@ -2803,5 +2803,80 @@
     "profile": "",
     "note": "Ahşap kapı ve doğrama ürünleri.",
     "image": "https://tosyaahsap.com.tr/content/cache/content/upload/yeni-melamin/tanganika-001-650x380.jpg"
+  },
+  {
+    "name": "Tuğra Maksan",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "location": "Pınarçay OSB 5. Cad. No:23, Çorum, Türkiye",
+    "phone": "+90 530 770 27 33",
+    "email": "info@tugramaksan.com",
+    "website": "https://tugramaksan.com/",
+    "profile": "",
+    "note": "Un, irmik ve yem üretim hatları için değirmen makineleri.",
+    "image": "https://tugramaksan.com/wp-content/uploads/tahil-depolama-sektor.png"
+  },
+  {
+    "name": "Everest Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "location": "Organize Sanayi Bölgesi 2. Cad. No:1, Melikgazi / Kayseri, Türkiye",
+    "phone": "+90 352 321 20 18",
+    "email": "info@everestkapi.com.tr",
+    "website": "https://everestkapi.com.tr/",
+    "profile": "",
+    "note": "Çelik kapı üretimi ve tedariki.",
+    "image": "https://everestkapi.com.tr/wp-content/uploads/2026/06/Calisma-Yuzeyi-12-.png"
+  },
+  {
+    "name": "Çorum Milling",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "location": "Pınarçay OSB Mah. Org. San. 20. Cad. No:1, Çorum, Türkiye",
+    "phone": "+90 364 234 81 79",
+    "email": "info@corummilling.com",
+    "website": "https://www.corummilling.com/",
+    "profile": "",
+    "note": "Değirmen makineleri ve tahıl işleme hatları.",
+    "image": "https://www.corummilling.com/media/127"
+  },
+  {
+    "name": "Erkan Değirmen Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "location": "Akkent Mah. Ankara Yolu Bulv. 7. Km No:80, Çorum, Türkiye",
+    "phone": "+90 364 235 05 69",
+    "email": "info@erkanmakine.com.tr",
+    "website": "https://erkanmakine.com.tr/",
+    "profile": "",
+    "note": "Değirmen ekipmanları ve öğütme üniteleri imalatı.",
+    "image": "https://erkanmakine.com.tr/wp-content/uploads/2024/02/74de6a8c-e9a2-4d06-be92-d97a3e488045.jpg"
+  },
+  {
+    "name": "Duruga Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "location": "2. OSB, 83216 No’lu Cad. No:18, Şehitkâmil / Gaziantep, Türkiye",
+    "phone": "+90 533 070 74 47",
+    "email": "info@duruga.com.tr",
+    "website": "https://www.duruga.com/",
+    "profile": "",
+    "note": "Plastik torba ve film ambalajı, geri dönüştürülmüş PE ve PP granül.",
+    "image": "https://www.duruga.com/images/t-shirt-bags-1200.webp"
+  },
+  {
+    "name": "Azem Plast",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "location": "5. Organize Sanayi Bölgesi 83583 No’lu Cad. No:3, Şehitkâmil / Gaziantep, Türkiye",
+    "phone": "+90 342 230 96 96",
+    "email": "info@azemtekstil.com",
+    "website": "https://www.azemplast.com/",
+    "profile": "",
+    "note": "PE shrink film, rulo ve endüstriyel ambalaj üretimi.",
+    "image": "https://www.azemplast.com/assets/images/product/web/pe-shrink-800.webp"
   }
 ]
