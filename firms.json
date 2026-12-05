@@ -3246,5 +3246,50 @@
     "profile": "",
     "note": "Ahşap levha, yalıtım ve yapı malzemeleri toptan ve perakende tedariki.",
     "image": "https://www.aydinlartrabzon.com/img/urunler/600/osb.webp"
+  },
+  {
+    "name": "BAFF Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Güvenevler Mah., Duisburg Blv. No:20/B, Şehitkamil, Gaziantep, Türkiye",
+    "province": "Gaziantep",
+    "phone": "+90 534 644 51 15",
+    "email": "info@baffmimarlik.com",
+    "website": "https://baffmimarlik.com/",
+    "profile": "",
+    "note": "Mimari tasarım, iç mimarlık ve restorasyon projeleri.",
+    "keywords": "iç mimarlık mimari tasarım restorasyon",
+    "image": "https://i.hizliresim.com/bii5ch2.png"
+  },
+  {
+    "name": "Asil Group Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Emek Mah., Ertaş Cad. No:187/A, Odunpazarı, Eskişehir, Türkiye",
+    "province": "Eskişehir",
+    "phone": "",
+    "email": "",
+    "website": "https://asilgroupmimarlik.com/",
+    "profile": "",
+    "note": "Mimari proje, iç mimarlık ve uygulama hizmetleri.",
+    "keywords": "iç mimarlık mimari proje inşaat mühendisliği",
+    "image": "https://asilgroupmimarlik.com/images/mimari-projeler/2024/frezya-konaklari/1.jpg"
+  },
+  {
+    "name": "Statik Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Karadeniz Mah., Aziziye Cad. No:5, 55060, İlkadım, Samsun, Türkiye",
+    "province": "Samsun",
+    "phone": "+90 362 202 00 23",
+    "email": "info@statik-muhendislik.com",
+    "website": "https://www.statik-muhendislik.com/",
+    "profile": "",
+    "note": "Jeoteknik, zemin etüdü ve sondaj hizmetleri.",
+    "keywords": "zemin etüdü jeoteknik mühendislik sondaj geotechnical engineering geotehnika",
+    "image": "https://www.statik-muhendislik.com/yuklenenler/galeri/56599884bee51.JPG"
   }
 ]
