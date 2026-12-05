@@ -6301,5 +6301,79 @@
         "source": "https://www.isilpeyzaj.com/biten-projeler/"
       }
     ]
+  },
+  "bender reklam|benderreklam.com": {
+    "kind": "project",
+    "source": "https://www.benderreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.benderreklam.com/_astro/afyon-reklam-yonlendirme-tabelasi-1.r2wTzWec_ZgSEUx.webp",
+        "source": "https://www.benderreklam.com/"
+      },
+      {
+        "src": "https://www.benderreklam.com/_astro/afyon-reklam-alikor-tabela-1.DsR1fRtD_Z1e6mHn.webp",
+        "source": "https://www.benderreklam.com/"
+      },
+      {
+        "src": "https://www.benderreklam.com/_astro/afyon-reklam-isikli-tabela-1.Pob50GY7_Z1aaHtS.webp",
+        "source": "https://www.benderreklam.com/"
+      },
+      {
+        "src": "https://www.benderreklam.com/_astro/afyon-reklam-kompozit-tabela-1.DMtCGTGX_Z1Fy1Qh.webp",
+        "source": "https://www.benderreklam.com/"
+      },
+      {
+        "src": "https://www.benderreklam.com/_astro/afyon-reklam-isiksiz-tabela-1.B7U0AmA7_2mXMCY.webp",
+        "source": "https://www.benderreklam.com/"
+      },
+      {
+        "src": "https://www.benderreklam.com/_astro/afyon-reklam-neon-tabela-1.CQvo8Rov_MUmwx.webp",
+        "source": "https://www.benderreklam.com/"
+      }
+    ]
+  },
+  "mersan otomotiv|mersan.store": {
+    "kind": "product",
+    "source": "https://mersan.store/",
+    "photos": [
+      {
+        "src": "https://mersan.store/wp-content/plugins/mersan-modern-plugin/site/assets/products-excel-jpg/mrs-422vp.jpg",
+        "source": "https://mersan.store/"
+      },
+      {
+        "src": "https://mersan.store/wp-content/plugins/mersan-modern-plugin/site/assets/products-excel-jpg/mrs-422n.jpg",
+        "source": "https://mersan.store/"
+      },
+      {
+        "src": "https://mersan.store/wp-content/plugins/mersan-modern-plugin/site/assets/products-excel-jpg/mrs-433s.jpg",
+        "source": "https://mersan.store/"
+      },
+      {
+        "src": "https://mersan.store/wp-content/plugins/mersan-modern-plugin/site/assets/products-excel-jpg/mrs-439.jpg",
+        "source": "https://mersan.store/"
+      },
+      {
+        "src": "https://mersan.store/wp-content/plugins/mersan-modern-plugin/site/assets/products-excel-jpg/mrs-442n.jpg",
+        "source": "https://mersan.store/"
+      }
+    ]
+  },
+  "tudoor celik kapi sistemleri|tu-door.com.tr": {
+    "kind": "product",
+    "source": "https://tu-door.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://tu-door.com.tr/editorial/atelier-hero-1280.webp",
+        "source": "https://tu-door.com.tr/galeri"
+      },
+      {
+        "src": "https://tu-door.com.tr/editorial/atelier-plus.webp",
+        "source": "https://tu-door.com.tr/galeri"
+      },
+      {
+        "src": "https://tu-door.com.tr/editorial/atelier-alpha.webp",
+        "source": "https://tu-door.com.tr/galeri"
+      }
+    ]
   }
 }

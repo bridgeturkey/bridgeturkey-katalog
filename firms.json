@@ -3607,5 +3607,45 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.isilpeyzaj.com/wp-content/uploads/2023/08/Ekran-Resmi-2023-08-28-23.21.36.png",
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Bender Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Afyonkarahisar",
+    "location": "Dumlupınar Mah. Mehmet Ali Paşa Caddesi No:16/A, Merkez, Afyonkarahisar",
+    "phone": "+90 272 215 90 99",
+    "email": "info@benderreklam.com",
+    "website": "https://www.benderreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.benderreklam.com/_astro/afyon-reklam-yonlendirme-tabelasi-1.r2wTzWec_ZgSEUx.webp"
+  },
+  {
+    "name": "Mersan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Manisa",
+    "location": "Selvilitepe OSB, 1071 Sokak No:13, Turgutlu, Manisa",
+    "phone": "+90 236 312 30 00",
+    "email": "mersan@mersan-otomotiv.com",
+    "website": "https://mersan.store/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mersan.store/wp-content/plugins/mersan-modern-plugin/site/assets/products-excel-jpg/mrs-422vp.jpg"
+  },
+  {
+    "name": "Tudoor Çelik Kapı Sistemleri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kayseri",
+    "location": "Mimarsinan OSB, 12. Cadde No:17, 38003 Melikgazi, Kayseri",
+    "phone": "+90 850 640 09 97",
+    "email": "info@tudoor.com.tr",
+    "website": "https://tu-door.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tu-door.com.tr/editorial/atelier-hero-1280.webp",
+    "sector_sr": "Vrata"
   }
 ]
