@@ -3073,5 +3073,50 @@
     "profile": "",
     "note": "Türkiye’de süpürge, mutfak aletleri ve diğer küçük ev aletleri tedariki.",
     "image": "https://fakir.tsoftcdn.com/Data/BlockUploadData/slider/img2/971/mobil-bannerlar-tr-67.jpg?1796384691"
+  },
+  {
+    "name": "GEA Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Akdeniz Mahallesi, 1332 Sokak, Tekstil Han No:29/703, İzmir, Türkiye",
+    "province": "İzmir",
+    "phone": "+90 232 425 90 32",
+    "email": "",
+    "website": "https://www.geamimarlik.com/",
+    "profile": "",
+    "note": "Konut, otel ve ticari yapı mimarlığı.",
+    "keywords": "mimari tasarım mimari proje architectural design architecture arhitektonsko projektovanje",
+    "image": "https://static.wixstatic.com/media/7dad2a_e00bda9bc66a4baebc4a1581717da5a3~mv2.jpg/v1/fit/w_960,h_540,q_85/7dad2a_e00bda9bc66a4baebc4a1581717da5a3~mv2.jpg"
+  },
+  {
+    "name": "Stadizayn Mühendislik & Müşavirlik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Mehmet Akif Ersoy Cad., Metro Suit No:3, Yenimahalle, Ankara, Türkiye",
+    "province": "Ankara",
+    "phone": "+90 312 911 55 15",
+    "email": "info@stadizayn.com.tr",
+    "website": "https://stadizayn.com.tr/",
+    "profile": "",
+    "note": "Statik projelendirme, deprem mühendisliği ve teknik müşavirlik.",
+    "keywords": "statik proje yapısal tasarım structural engineering earthquake engineering statički proračun",
+    "image": "https://stadizayn.com.tr/upload/images/8c043c450bc491e.jpg"
+  },
+  {
+    "name": "Fil Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Meydankavağı Mahallesi, İsmail Cem Cad. No:28/1, Muratpaşa, Antalya, Türkiye",
+    "province": "Antalya",
+    "phone": "+90 850 227 32 29",
+    "email": "info@filpeyzaj.com.tr",
+    "website": "https://filpeyzaj.com.tr/",
+    "profile": "",
+    "note": "Peyzaj mimarlığı, açık alan tasarımı ve peyzaj uygulaması.",
+    "keywords": "peyzaj mimarlığı peyzaj mimarı bahçe tasarımı landscape architecture landscape design pejzažna arhitektura",
+    "image": "https://filpeyzaj.com.tr/wp-content/uploads/2022/09/5.jpg"
   }
 ]
