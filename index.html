@@ -81,7 +81,18 @@
  .bt-campaign__name{font-size:clamp(20px,3.6vw,33px)}
  .bt-campaign__desc{font-size:12px}
 }
-@media(prefers-reduced-motion:reduce){#wtb-rotator .wtb-slide{transition:none}}
+#wtb-rotator .wtb-slide{transition:none}
+#wtb-rotator .wtb-slide.bt-ad-outgoing{opacity:1;visibility:visible;z-index:1;pointer-events:none}
+#wtb-rotator .wtb-slide.active{z-index:2}
+#wtb-rotator .wtb-slide.active.bt-ad-entering{animation:bt-ad-crossfade .62s cubic-bezier(.22,.61,.36,1) both}
+@keyframes bt-ad-crossfade{from{opacity:0}to{opacity:1}}
+.wtb-dots{align-items:center}
+.bt-ad-playback{display:inline-grid;place-items:center;flex:0 0 32px;width:32px;height:32px;margin-left:4px;padding:0;border:1px solid #cad6df;border-radius:50%;background:#fff;color:#234963}
+.bt-ad-playback:hover{background:#ecf2f7}
+.bt-ad-playback:focus-visible{outline:2px solid #184c70;outline-offset:2px}
+.bt-ad-playback svg{width:13px;height:13px}
+@media(prefers-reduced-motion:reduce){#wtb-rotator .wtb-slide.active.bt-ad-entering{animation:none}}
+
 
 .wtb-ad-placeholder{height:100%;width:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(12px,2vw,26px);background:linear-gradient(115deg,#102a49,#1e5b91);color:#fff;line-height:1.35}
 .wtb-ad-placeholder h3{font-size:clamp(.9rem,2vw,1.5rem);margin:0 0 5px}
@@ -619,15 +630,49 @@ function renderAds(){
  dots.innerHTML=cards.map((_,i)=>`<button class="ad-dot${i===0?' active':''}" type="button" aria-label="${esc(c.slot(i+1))}"${i===0?' aria-current="true"':''} data-wtb-dot="${i}"></button>`).join('');
  slides.querySelector('.bt-campaign--brand').addEventListener('click',event=>{event.preventDefault();$('show-all').click()});
  dots.querySelectorAll('[data-wtb-dot]').forEach(b=>b.addEventListener('click',()=>showWtbAd(Number(b.dataset.wtbDot))));
- if(adTimer)clearInterval(adTimer);
+ dots.insertAdjacentHTML('beforeend','<button class="bt-ad-playback" id="bt-ad-playback" type="button" aria-controls="wtb-slides"></button>');
+ const playback=$('bt-ad-playback');
+ updateCampaignPlayback();
+ playback.addEventListener('click',()=>{
+  adPaused=!adPaused;
+  updateCampaignPlayback();
+  restartCampaign();
+ });
+ clearTimeout(adFadeTimer);
  adIndex=0;
  warmCampaign(1);
- adTimer=setInterval(()=>{
-  const box=$('wtb-rotator');
-  if(document.hidden||box.contains(document.activeElement)||dots.contains(document.activeElement)||box.matches(':hover')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  showWtbAd(adIndex+1);
- },6000);
+ restartCampaign();
 }
+const BT_AD_ACTION={
+ tr:{pause:"Otomatik geçişi duraklat",play:"Otomatik geçişi başlat"},
+ en:{pause:"Pause automatic rotation",play:"Start automatic rotation"},
+ sr:{pause:"Pauzirajte automatsku smenu",play:"Pokrenite automatsku smenu"}
+};
+let adPaused=false,adFadeTimer=null;
+function updateCampaignPlayback(){
+ const b=$('bt-ad-playback');if(!b)return;
+ const copy=BT_AD_ACTION[lang]||BT_AD_ACTION.tr;
+ const label=adPaused?copy.play:copy.pause;
+ b.setAttribute('aria-label',label);b.title=label;
+ b.innerHTML=adPaused
+  ? '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 2.5 13 8l-8 5.5z"/></svg>'
+  : '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="4" y="3" width="2.5" height="10" rx=".7"/><rect x="9.5" y="3" width="2.5" height="10" rx=".7"/></svg>';
+}
+function restartCampaign(delay=6000){
+ clearTimeout(adTimer);
+ if(adPaused||document.hidden||!$('wtb-slides').firstElementChild)return;
+ if($('bt-splash')){adTimer=setTimeout(()=>restartCampaign(),120);return}
+ adTimer=setTimeout(()=>{
+  const focused=document.activeElement;
+  if($('wtb-rotator').contains(focused)&&focused.matches(':focus-visible')){
+   restartCampaign(900);return;
+  }
+  showWtbAd(adIndex+1);
+ },delay);
+}
+document.addEventListener('visibilitychange',()=>restartCampaign());
+window.addEventListener('pageshow',e=>{if(e.persisted)restartCampaign()});
+
 function warmCampaign(i){
  const img=$('wtb-slides').querySelector(`[data-wtb-ad="${i}"] img[data-ad-src]`);
  if(!img||img.getAttribute('src'))return;
@@ -636,12 +681,33 @@ function warmCampaign(i){
 }
 function showWtbAd(i){
  const ss=[...$('wtb-slides').querySelectorAll('.wtb-slide')];if(!ss.length)return;
- adIndex=((i%ss.length)+ss.length)%ss.length;
+ const target=((i%ss.length)+ss.length)%ss.length;
+ if(target===adIndex){restartCampaign();return}
+ const previous=ss[adIndex],next=ss[target];
+ const fade=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+ clearTimeout(adFadeTimer);
+ ss.forEach(s=>s.classList.remove('bt-ad-outgoing','bt-ad-entering'));
+ if(fade&&previous)previous.classList.add('bt-ad-outgoing');
+ adIndex=target;
  warmCampaign(adIndex);warmCampaign((adIndex+1)%ss.length);
- ss.forEach((s,j)=>{s.classList.toggle('active',j===adIndex);s.inert=j!==adIndex;s.setAttribute('aria-hidden',String(j!==adIndex))});
- $('wtb-dots').querySelectorAll('[data-wtb-dot]').forEach((d,j)=>{d.classList.toggle('active',j===adIndex);if(j===adIndex)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});
+ ss.forEach((s,j)=>{
+  s.classList.toggle('active',j===adIndex);
+  s.inert=j!==adIndex;
+  s.setAttribute('aria-hidden',String(j!==adIndex));
+ });
+ if(fade){
+  next.classList.add('bt-ad-entering');
+  adFadeTimer=setTimeout(()=>{
+   previous?.classList.remove('bt-ad-outgoing');
+   next.classList.remove('bt-ad-entering');
+  },650);
+ }
+ $('wtb-dots').querySelectorAll('[data-wtb-dot]').forEach((d,j)=>{
+  d.classList.toggle('active',j===adIndex);
+  if(j===adIndex)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current');
+ });
+ restartCampaign();
 }
-
 let touchStartX=0;const adBox=$('wtb-rotator');adBox.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].clientX},{passive:true});adBox.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchStartX;if(Math.abs(dx)>40)showWtbAd(adIndex+(dx<0?1:-1))},{passive:true});adBox.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')touchStartX=e.clientX});adBox.addEventListener('pointerup',e=>{if(e.pointerType==='mouse'){const dx=e.clientX-touchStartX;if(Math.abs(dx)>60)showWtbAd(adIndex+(dx<0?1:-1))}});
 const DISCOVER_COPY={"sr":["Upoznajte BridgeTurkey","BridgeTurkey povezuje proizvođače i dobavljače iz Turske sa kupcima u Turskoj i širom sveta.","Pregledajte kompanije po delatnosti, istražite njihove proizvode i stupite u direktan kontakt.","Pogledajte kompanije","Zatvori"],"tr":["BridgeTurkey’yi Keşfet","BridgeTurkey, Türkiye’deki üretici ve tedarikçileri Türkiye’deki ve dünyanın dört bir yanındaki alıcılarla buluşturur.","Firmaları sektörlerine göre inceleyin, ürünlerini keşfedin ve doğrudan iletişime geçin.","Firmaları Keşfet","Kapat"],"en":["Discover BridgeTurkey","BridgeTurkey connects manufacturers and suppliers from Türkiye with buyers in Türkiye and around the world.","Browse companies by industry, explore their products, and contact them directly.","Explore companies","Close"]};
 function renderDiscover(){
