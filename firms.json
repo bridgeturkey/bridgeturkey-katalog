@@ -3118,5 +3118,63 @@
     "note": "Peyzaj mimarlığı, açık alan tasarımı ve peyzaj uygulaması.",
     "keywords": "peyzaj mimarlığı peyzaj mimarı bahçe tasarımı landscape architecture landscape design pejzažna arhitektura",
     "image": "https://filpeyzaj.com.tr/wp-content/uploads/2022/09/5.jpg"
+  },
+  {
+    "name": "Atlas Peyzaj Mimarlığı ve Kentsel Tasarım",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Gayrettepe Mah., Prof. Bülent Tarcan Cad. No:7, Beşiktaş, İstanbul, Türkiye",
+    "province": "İstanbul",
+    "phone": "+90 530 389 43 93",
+    "email": "contact@atlaslandscapeurban.com",
+    "website": "https://www.atlaslandscapeurban.com/",
+    "profile": "",
+    "note": "Peyzaj mimarlığı ve kentsel tasarım.",
+    "image": "https://static.wixstatic.com/media/b5dbc7_b341562181eb4500a476acb0825e0c43~mv2.png/v1/fit/w_1024,h_700,q_85/portfolio.jpg",
+    "keywords": "peyzaj mimarlığı peyzaj mimarı landscape architecture urban design pejzažna arhitektura"
+  },
+  {
+    "name": "Naar Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "location": "Ahmet Yesevi Mah., Piknik Cad. No:27, Nilüfer, Bursa, Türkiye",
+    "province": "Bursa",
+    "phone": "+90 542 558 77 65",
+    "email": "naar@naar.co",
+    "website": "https://naar.co/",
+    "profile": "",
+    "note": "Mimari tasarım, iç mimarlık ve yeniden işlevlendirme projeleri.",
+    "image": "https://naar.co/wp-content/uploads/2019/10/%C4%B0%C3%87-F%C4%B0DAN-HAN-14-958x600.jpg",
+    "keywords": "mimari proje iç mimarlık restorasyon architectural design interior architecture arhitektonsko projektovanje"
+  },
+  {
+    "name": "Bozhan Fıstık",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "",
+    "location": "Atatürk Mah., Cahit Tanyol Cad., Yeni Fıstıkçılar Sitesi, K Blok No:K24, Nizip, Gaziantep, Türkiye",
+    "province": "Gaziantep",
+    "phone": "+90 546 585 57 27",
+    "email": "idriscicek@bozhanfistik.com",
+    "website": "https://www.bozhanfistik.com/",
+    "profile": "",
+    "note": "Antep fıstığı işleme ve tedariki.",
+    "image": "https://www.bozhanfistik.com/wp-content/uploads/2025/06/kavrulmus-fistik-1-min-768x581.png"
+  },
+  {
+    "name": "HD Ajans",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "location": "Terakki Mah., Cumhuriyet Cad. No:77, Soğuksu, Merkez, Zonguldak, Türkiye",
+    "province": "Zonguldak",
+    "phone": "+90 372 253 44 44",
+    "email": "info@hdajans.com",
+    "website": "https://hdajans.com/",
+    "profile": "",
+    "note": "Tabela, kutu harf ve araç kaplama imalat ve uygulaması.",
+    "image": "https://hdajans.com/assets/images/hero-kutu-harf.jpg"
   }
 ]
