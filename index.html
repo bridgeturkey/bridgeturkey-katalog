@@ -603,13 +603,13 @@ const BT_CAMPAIGN_FIRMS=[
   }
 ];
 const BT_CAMPAIGN_COPY={
- tr:{region:"Katalog reklam alanı",dots:"Reklam seçimi",slot:n=>"Reklam "+n,brand:"Türkiye'den dünyaya",name:"Türk Firmalarını Keşfet",desc:"Rota ile sektörüne ve şehrine göre firma bul.",cta:"Firmaları keşfet",visit:"Web sitesini aç",invite:"BridgeTurkey reklam alanı",inviteName:"Burada Yer Alın",inviteDesc:"Firmanızı Türkiye’deki ve dünyadaki alıcılara tanıtın.",inviteCta:"Bilgi alın"},
- en:{region:"Catalogue advertising",dots:"Choose an advert",slot:n=>"Advert "+n,brand:"From Türkiye to the world",name:"Discover Turkish Companies",desc:"Find businesses by industry and city with Rota.",cta:"Explore companies",visit:"Visit website",invite:"BridgeTurkey advertising",inviteName:"Advertise Here",inviteDesc:"Introduce your company to buyers in Türkiye and worldwide.",inviteCta:"Get details"},
- sr:{region:"Oglasni prostor kataloga",dots:"Izaberite oglas",slot:n=>"Oglas "+n,brand:"Iz Turske za ceo svet",name:"Otkrijte turske kompanije",desc:"Uz Rotu pronađite firme po delatnosti i gradu.",cta:"Pogledajte firme",visit:"Posetite sajt",invite:"BridgeTurkey oglasni prostor",inviteName:"Oglašavajte se ovde",inviteDesc:"Predstavite svoju firmu kupcima u Turskoj i širom sveta.",inviteCta:"Saznajte više"}
+ tr:{region:"Katalog reklam alanı",dots:"Reklam seçimi",slot:n=>"Reklam "+n,brand:"Türkiye'den dünyaya",name:"Firmanızı Kataloğa Ekleyin",desc:"Türkiye’deki ve dünyadaki alıcılar sizi bulsun.",cta:"Üye Ol",joinMessage:"Merhaba BridgeTurkey, firma üyeliği hakkında bilgi almak istiyorum.",visit:"Web sitesini aç",invite:"BridgeTurkey reklam alanı",inviteName:"Burada Yer Alın",inviteDesc:"Firmanızı Türkiye’deki ve dünyadaki alıcılara tanıtın.",inviteCta:"Bilgi alın"},
+ en:{region:"Catalogue advertising",dots:"Choose an advert",slot:n=>"Advert "+n,brand:"From Türkiye to the world",name:"List Your Company",desc:"Help buyers in Türkiye and worldwide find your business.",cta:"Join Now",joinMessage:"Hello BridgeTurkey, I would like information about company membership.",visit:"Visit website",invite:"BridgeTurkey advertising",inviteName:"Advertise Here",inviteDesc:"Introduce your company to buyers in Türkiye and worldwide.",inviteCta:"Get details"},
+ sr:{region:"Oglasni prostor kataloga",dots:"Izaberite oglas",slot:n=>"Oglas "+n,brand:"Iz Turske za ceo svet",name:"Dodajte Svoju Firmu",desc:"Neka vas pronađu kupci u Turskoj i širom sveta.",cta:"Učlanite se",joinMessage:"Zdravo BridgeTurkey, želeo bih informacije o članstvu za firme.",visit:"Posetite sajt",invite:"BridgeTurkey oglasni prostor",inviteName:"Oglašavajte se ovde",inviteDesc:"Predstavite svoju firmu kupcima u Turskoj i širom sveta.",inviteCta:"Saznajte više"}
 };
 const BT_AD_CONTACT="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.";
 function campaignCard(c,{kind,title,desc,eyebrow,cta,href,media,style=""}){
- const ext=kind!=="brand"?' target="_blank" rel="noopener noreferrer"':'';
+ const ext=href.startsWith("https://")?' target="_blank" rel="noopener noreferrer"':'';
  return `<a class="bt-campaign bt-campaign--${kind}" href="${esc(href)}"${ext}><div class="bt-campaign__copy"><div class="bt-campaign__eyebrow"><b aria-hidden="true"></b>${esc(eyebrow)}</div><h3 class="bt-campaign__name">${esc(title)}</h3><p class="bt-campaign__desc">${esc(desc)}</p><span class="bt-campaign__cta">${esc(cta)} <span aria-hidden="true">→</span></span></div><div class="bt-campaign__media"${style?' style="'+esc(style)+'"':''} aria-hidden="true">${media}</div></a>`;
 }
 function renderAds(){
@@ -618,7 +618,7 @@ function renderAds(){
  $('wtb-rotator').setAttribute('aria-label',c.region);
  dots.setAttribute('aria-label',c.dots);
  const cards=[
-  campaignCard(c,{kind:"brand",eyebrow:c.brand,title:c.name,desc:c.desc,cta:c.cta,href:"#firms-section",media:'<img src="./rota-full.webp" alt="" decoding="async" fetchpriority="high">'}),
+  campaignCard(c,{kind:"brand",eyebrow:c.brand,title:c.name,desc:c.desc,cta:c.cta,href:"https://wa.me/381665882730?text="+encodeURIComponent(c.joinMessage),media:'<img src="./rota-full.webp" alt="" decoding="async" fetchpriority="high">'}),
   ...BT_CAMPAIGN_FIRMS.map(r=>{
    const match=firms.find(f=>safeUrl(f.website)===safeUrl(r.href));
    const place=match?sectorOf(match)+" · "+r.city:r.city;
@@ -628,7 +628,6 @@ function renderAds(){
  ];
  slides.innerHTML=cards.map((m,i)=>`<div class="wtb-slide${i===0?' active':''}" data-wtb-ad="${i}" aria-hidden="${i!==0}"${i!==0?' inert':''}>${m}</div>`).join('');
  dots.innerHTML=cards.map((_,i)=>`<button class="ad-dot${i===0?' active':''}" type="button" aria-label="${esc(c.slot(i+1))}"${i===0?' aria-current="true"':''} data-wtb-dot="${i}"></button>`).join('');
- slides.querySelector('.bt-campaign--brand').addEventListener('click',event=>{event.preventDefault();$('show-all').click()});
  dots.querySelectorAll('[data-wtb-dot]').forEach(b=>b.addEventListener('click',()=>showWtbAd(Number(b.dataset.wtbDot))));
  dots.insertAdjacentHTML('beforeend','<button class="bt-ad-playback" id="bt-ad-playback" type="button" aria-controls="wtb-slides"></button>');
  const playback=$('bt-ad-playback');
