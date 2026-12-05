@@ -3034,5 +3034,44 @@
     "profile": "",
     "note": "Toptan havlu, bornoz, peştemal ve ev tekstili üretimi.",
     "image": "https://www.yesimtekstil.com.tr/images/phocagallery/slides/slide3.jpg"
+  },
+  {
+    "name": "Technocast",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "",
+    "location": "Çerkezköy OSB, G.O. Paşa Mahallesi, 6. Cadde No:12, Çerkezköy / Tekirdağ, Türkiye",
+    "phone": "+90 282 726 44 80",
+    "email": "",
+    "website": "https://www.technocast.com.tr/",
+    "profile": "",
+    "note": "Elektrikli süpürge ve küçük ev aletlerinin tasarım ve sözleşmeli üretimi.",
+    "image": "https://www.technocast.com.tr/wp-content/uploads/2026/03/tc28-3.webp"
+  },
+  {
+    "name": "Supsan",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "",
+    "location": "Halkalı Caddesi No:158, Sefaköy, Küçükçekmece / İstanbul, Türkiye",
+    "phone": "+90 212 336 32 00",
+    "email": "supsan@supsan.com.tr",
+    "website": "https://www.supsan.com/tr/",
+    "profile": "",
+    "note": "Motor supapları, turbo ve motor yedek parçaları üretimi ve tedariği.",
+    "image": "https://www.supsan.com/content/images/turbo.png"
+  },
+  {
+    "name": "Fakir Hausgeräte Türkiye",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "",
+    "location": "Halkalı Merkez Mahallesi, Basın Ekspres Cad. No:39/11, Küçükçekmece / İstanbul, Türkiye",
+    "phone": "+90 212 698 08 55",
+    "email": "",
+    "website": "https://www.fakir.com.tr/",
+    "profile": "",
+    "note": "Türkiye’de süpürge, mutfak aletleri ve diğer küçük ev aletleri tedariki.",
+    "image": "https://fakir.tsoftcdn.com/Data/BlockUploadData/slider/img2/971/mobil-bannerlar-tr-67.jpg?1796384691"
   }
 ]
