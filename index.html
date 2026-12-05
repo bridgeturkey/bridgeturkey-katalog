@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#12345a"><meta name="description" content="BridgeTurkey: Türk firmalarını dünya ile buluşturur.">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="./bridgeturkey-global-192.png">
-<link rel="icon" type="image/png" href="./bridgeturkey-global-192.png">
+<link rel="manifest" href="manifest.webmanifest?v=rota">
+<link rel="apple-touch-icon" href="./bridgeturkey-rota-192.png">
+<link rel="icon" type="image/png" href="./bridgeturkey-rota-192.png">
 <title>BridgeTurkey | Firma Kataloğu</title>
 <style>
 :root{--navy:#12345a;--blue:#1e5b91;--gold:#e3b34b;--bg:#f3f6fa;--ink:#17283c;--muted:#617184;--line:#e2e8f0;--card:#fff}
@@ -122,7 +122,14 @@ body.firm-gallery-open{overflow:hidden}
 #rota-active:not(:empty){grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
 #rota-active button{border:1px solid #e7d7a8;background:#fffbef;color:#173451;font:750 12px system-ui;border-radius:999px;padding:5px 9px;min-height:32px;cursor:pointer}
 }
-</style></head><body>
+</style><style>
+.top .brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:0 0 auto}
+.top .brand-wordmark{font:inherit;letter-spacing:inherit}
+.top .brand-rota{display:block;flex:none;width:42px;height:44px;padding:2px;object-fit:contain;background:#fff7e2;border:1px solid #e8c56b;border-radius:10px}
+@media(max-width:560px){.top .brand{gap:6px}.top .brand-rota{width:33px;height:37px;border-radius:8px}}
+@media(max-width:355px){.top .brand{font-size:1.14rem;gap:5px}.top .brand-rota{width:30px;height:35px}.top{gap:6px}.top-actions{gap:5px}}
+</style>
+</head><body>
 <div id="bt-splash" role="status" aria-label="BridgeTurkey">
   <img src="bridgeturkey-splash.jpeg" alt="BridgeTurkey — Türk firmalarını Dünya ile buluşturur">
 </div>
@@ -151,7 +158,7 @@ body.firm-gallery-open{overflow:hidden}
 </script>
 
 
-<header><div class="wrap"><div class="top"><a class="brand" href="./" aria-label="BridgeTurkey home">Bridge<span>Turkey</span></a><div class="top-actions"><a class="join" id="join" href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20katalo%C4%9Fa%20firma%20%C3%BCyeli%C4%9Fi%20i%C3%A7in%20ba%C5%9Fvurmak%20istiyorum.%20%C3%9Cyelik%20%C5%9Fartlar%C4%B1%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">Üye Ol</a><button class="lang" id="lang">EN · SR</button></div></div><h1 id="headline">Türk Firmalarını Dünya ile Buluşturur</h1><p id="subtitle">Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.</p></div></header>
+<header><div class="wrap"><div class="top"><a class="brand" href="./" aria-label="BridgeTurkey home"><img class="brand-rota" src="./rota-full.webp" width="42" height="44" alt=""><strong class="brand-wordmark">Bridge<span>Turkey</span></strong></a><div class="top-actions"><a class="join" id="join" href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20katalo%C4%9Fa%20firma%20%C3%BCyeli%C4%9Fi%20i%C3%A7in%20ba%C5%9Fvurmak%20istiyorum.%20%C3%9Cyelik%20%C5%9Fartlar%C4%B1%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">Üye Ol</a><button class="lang" id="lang">EN · SR</button></div></div><h1 id="headline">Türk Firmalarını Dünya ile Buluşturur</h1><p id="subtitle">Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.</p></div></header>
 <div class="wrap wtb-ad-wrap" style="padding:16px 16px 0">
   <section class="wtb-rotator" id="wtb-rotator" aria-label="Sponsorlu reklamlar" aria-live="polite">
     <div class="wtb-slides" id="wtb-slides"></div>
