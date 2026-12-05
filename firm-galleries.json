@@ -5899,5 +5899,135 @@
         "source": "https://www.ngmakine.com/en/products/"
       }
     ]
+  },
+  "eser kiremit|eserkiremit.com.tr": {
+    "kind": "product",
+    "source": "https://www.eserkiremit.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.eserkiremit.com.tr/upload/manset/manset%20%282%29.jpeg",
+        "source": "https://www.eserkiremit.com.tr/"
+      },
+      {
+        "src": "https://www.eserkiremit.com.tr/upload/urunler/0d5a9290-kopya.png",
+        "source": "https://www.eserkiremit.com.tr/"
+      },
+      {
+        "src": "https://www.eserkiremit.com.tr/upload/urunler/0d5a9272-kopya.png",
+        "source": "https://www.eserkiremit.com.tr/"
+      },
+      {
+        "src": "https://www.eserkiremit.com.tr/upload/urunler/0d5a9293-kopya.png",
+        "source": "https://www.eserkiremit.com.tr/"
+      }
+    ]
+  },
+  "komurcu toprak sanayi|komurcu.com.tr": {
+    "kind": "product",
+    "source": "https://www.komurcu.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.komurcu.com.tr/images/UrunDosyalari/KMR_20-izo-tugla_3_B.jpg",
+        "source": "https://www.komurcu.com.tr/"
+      },
+      {
+        "src": "https://www.komurcu.com.tr/images/UrunDosyalari/KMR_8-5-tugla_2_B.jpg",
+        "source": "https://www.komurcu.com.tr/"
+      },
+      {
+        "src": "https://www.komurcu.com.tr/images/UrunDosyalari/6423_1_20112026233215_B.png",
+        "source": "https://www.komurcu.com.tr/"
+      }
+    ]
+  },
+  "ersin reklam tabela|ersinreklam.com.tr": {
+    "kind": "project",
+    "source": "https://ersinreklam.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://ersinreklam.com.tr/assets/images/proje/OSFF9g8oLz6UB0eA.webp",
+        "source": "https://ersinreklam.com.tr/projeler"
+      },
+      {
+        "src": "https://ersinreklam.com.tr/assets/images/proje/Yukg04t103sta9uZ.webp",
+        "source": "https://ersinreklam.com.tr/projeler"
+      },
+      {
+        "src": "https://ersinreklam.com.tr/assets/images/proje/86D14pnU9tod05HO.webp",
+        "source": "https://ersinreklam.com.tr/projeler"
+      }
+    ]
+  },
+  "arnica|arnica.com.tr": {
+    "kind": "product",
+    "source": "https://www.arnica.com.tr/arnica-meat-chef-et-kiyma-makinesi",
+    "photos": [
+      {
+        "src": "https://arnica.tsoftstatic.com/arnica-meat-chef-et-kiyma-makinesi-2669-28-O.jpg",
+        "source": "https://www.arnica.com.tr/arnica-meat-chef-et-kiyma-makinesi"
+      },
+      {
+        "src": "https://arnica.tsoftstatic.com/arnica-meat-chef-et-kiyma-makinesi-2674-28-O.jpg",
+        "source": "https://www.arnica.com.tr/arnica-meat-chef-et-kiyma-makinesi"
+      },
+      {
+        "src": "https://arnica.tsoftstatic.com/arnica-meat-chef-et-kiyma-makinesi-5847-28-O.jpg",
+        "source": "https://www.arnica.com.tr/arnica-meat-chef-et-kiyma-makinesi"
+      }
+    ]
+  },
+  "sinbo|sinbo.com.tr": {
+    "kind": "product",
+    "source": "https://www.sinbo.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.sinbo.com.tr/idea/sv/64/myassets/products/350/1-org-zoom.jpg?revision=1795791906",
+        "source": "https://www.sinbo.com.tr/"
+      },
+      {
+        "src": "https://www.sinbo.com.tr/idea/sv/64/myassets/products/362/1-org-zoom-1.jpg?revision=1795792010",
+        "source": "https://www.sinbo.com.tr/"
+      },
+      {
+        "src": "https://www.sinbo.com.tr/idea/sv/64/myassets/products/362/1-org-zoom_min.jpg?revision=1795792010",
+        "source": "https://www.sinbo.com.tr/"
+      }
+    ]
+  },
+  "fantom (fanset)|fantom.com.tr": {
+    "kind": "product",
+    "source": "https://www.fantom.com.tr/canister-dc-2800",
+    "photos": [
+      {
+        "src": "https://www.fantom.com.tr/yuklemeler/urun-gorselleri/default/canister-dc-2800-kirmizi-1.jpg",
+        "source": "https://www.fantom.com.tr/canister-dc-2800"
+      },
+      {
+        "src": "https://www.fantom.com.tr/yuklemeler/urun-gorselleri/default/canister-dc-2800-siyah-1.jpg",
+        "source": "https://www.fantom.com.tr/canister-dc-2800"
+      },
+      {
+        "src": "https://www.fantom.com.tr/yuklemeler/urun-gorselleri/default/canister-dc-2800-siyah-2.jpg",
+        "source": "https://www.fantom.com.tr/canister-dc-2800"
+      }
+    ]
+  },
+  "pera mimarlik|peramimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://peramimarlik.com.tr/",
+    "photos": [
+      {
+        "src": "https://peramimarlik.com.tr/assets/ibb-salon-1.jpg",
+        "source": "https://peramimarlik.com.tr/"
+      },
+      {
+        "src": "https://peramimarlik.com.tr/assets/lotus-2.jpg",
+        "source": "https://peramimarlik.com.tr/"
+      },
+      {
+        "src": "https://peramimarlik.com.tr/assets/lotus-3.jpg",
+        "source": "https://peramimarlik.com.tr/"
+      }
+    ]
   }
 }
