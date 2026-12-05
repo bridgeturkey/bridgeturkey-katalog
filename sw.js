@@ -1,5 +1,5 @@
-const CACHE = 'bridgeturkey-catalog-v30';
-const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest'];
+const CACHE = 'bridgeturkey-catalog-v31';
+const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest', './rota-full.webp'];
 
 self.addEventListener('install', event => {
   event.waitUntil(

@@ -100,6 +100,28 @@ body.firm-gallery-open{overflow:hidden}
 #discover-dialog p{margin:0 0 12px;color:#35475d;font-size:1rem;line-height:1.5}
 #discover-dialog .discover-action{display:flex;align-items:center;justify-content:center;gap:.65em;width:100%;min-height:48px;margin-top:19px;padding:10px 14px;border:0;border-radius:12px;background:#1d5bd2;color:white;font:inherit;font-weight:750;cursor:pointer;text-align:center}
 #discover-dialog button:focus-visible{outline:3px solid #133e99;outline-offset:3px}
+</style><style>
+#catalog-rota,#rota-active{display:none}
+@media(max-width:560px){
+#catalog-rota{display:block;grid-column:1/-1;min-width:0;border:1px solid #e7d7a8;background:#fffbef;border-radius:12px;color:#122c45}
+#catalog-rota summary{display:grid;grid-template-columns:79px minmax(0,1fr) 16px;align-items:center;gap:8px;min-height:106px;padding:5px 9px;cursor:pointer;list-style:none;border-radius:12px}
+#catalog-rota summary::-webkit-details-marker{display:none}
+#catalog-rota .rota-portrait{width:79px;height:98px;display:block;background:radial-gradient(ellipse at center,#ffeeaf66,transparent 72%)}
+#catalog-rota .rota-portrait img{display:block;width:100%;height:100%;object-fit:contain}
+#catalog-rota .rota-title{font-size:15px;line-height:1.15;color:#142f48;display:block;font-weight:850}
+#catalog-rota .rota-question{display:block;font-size:12px;line-height:1.25;margin-top:4px;color:#496075;font-weight:650}
+#catalog-rota .rota-caret{width:14px;height:14px;color:#796426;display:block}
+#catalog-rota[open] .rota-caret{transform:rotate(90deg)}
+#catalog-rota .rota-pickers{padding:0 10px 10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+#catalog-rota:not([open]) .rota-pickers{display:none}
+#catalog-rota .rota-pickers label{display:grid;min-width:0;gap:4px;color:#4c5561;font:750 11px system-ui}
+#catalog-rota .rota-pickers select{font-size:13px;min-height:44px;width:100%;padding:8px 22px 8px 8px;background-color:#fff}
+#catalog-rota .rota-results{grid-column:1/-1;min-height:44px;padding:7px 9px;border:1px solid #dec480;border-radius:8px;background:#fff;color:#153451;font:750 13px system-ui;cursor:pointer}
+#catalog-rota .rota-results:disabled{display:none}
+#catalog-rota summary:focus-visible,#catalog-rota button:focus-visible,#rota-active button:focus-visible{outline:2px solid #796426;outline-offset:2px}
+#rota-active:not(:empty){grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+#rota-active button{border:1px solid #e7d7a8;background:#fffbef;color:#173451;font:750 12px system-ui;border-radius:999px;padding:5px 9px;min-height:32px;cursor:pointer}
+}
 </style></head><body>
 <div id="bt-splash" role="status" aria-label="BridgeTurkey">
   <img src="bridgeturkey-splash.jpeg" alt="BridgeTurkey — Türk firmalarını Dünya ile buluşturur">
@@ -137,7 +159,7 @@ body.firm-gallery-open{overflow:hidden}
   <div class="ad-dots wtb-dots" id="wtb-dots" aria-label="Reklam seçimi"></div>
 </div>
 <main class="wrap">
-  <div class="filters wrap" id="search-filters" tabindex="-1"><input id="q" type="search" placeholder="Firma, ürün veya şehir ara…" aria-label="Firma ara"><select id="sector" aria-label="Kategori"><option value="">Tüm sektörler</option></select><select id="province" aria-label="İl"><option value="">Tüm iller</option></select></div>
+  <div class="filters wrap" id="search-filters" tabindex="-1"><input id="q" type="search" placeholder="Firma, ürün veya şehir ara…" aria-label="Firma ara"><span id="rota-sector-anchor" hidden></span><select id="sector" aria-label="Kategori"><option value="">Tüm sektörler</option></select><span id="rota-province-anchor" hidden></span><select id="province" aria-label="İl"><option value="">Tüm iller</option></select><details id="catalog-rota"><summary><span class="rota-portrait" aria-hidden="true"><img src="./rota-full.webp" width="79" height="98" alt="" decoding="async"></span><span><strong class="rota-title" id="rota-title">Rota ile firma bul</strong><span class="rota-question" id="rota-question">Sektöre veya ile göre ara</span></span><svg class="rota-caret" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></summary><div class="rota-pickers"><label id="rota-sector-slot"><span id="rota-sector-label">Sektör</span></label><label id="rota-province-slot"><span id="rota-province-label">İl</span></label><button class="rota-results" id="rota-results" type="button" disabled>Sonuçları göster</button></div></details><div id="rota-active" aria-label="Seçili filtreler"></div></div>
 <script>
 (function(){
   const filters = document.getElementById('search-filters');
@@ -316,7 +338,7 @@ function renderPromoCopy(){
  });
 }
 function renderPromoStats(){const firmCount=firms.length;const sectorCount=new Set(firms.map(f=>sectorOf(f)).filter(Boolean)).size;$("stat-firms").textContent=firmCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-sectors").textContent=sectorCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-firms-label").textContent=lang==="tr"?"Türk Firma":lang==="sr"?"Turske kompanije":"Turkish Companies";$("stat-sectors-label").textContent=lang==="tr"?"Sektör Kategorisi":lang==="sr"?"Kategorije sektora":"Industry Categories"}
-function renderCards(){populateProvinces();const t=tx(),arr=visibleFirms();const hasFilter=!!($('q').value.trim()||$('sector').value||selectedProvince);const showFirms=showAllFirms||hasFilter;$('promo-section').hidden=showFirms;$('firms-section').hidden=!showFirms;queueBackToFilters();$('count').textContent=t.count(arr.length);$('firms-title').textContent=selectedSector||t.firms;if(!arr.length){$('cards').innerHTML=`<div class="empty">${t.empty}</div>`;return}const rendered=arr.map(f=>{const phone=String(f.phone||'').trim(),email=String(f.email||'').trim(),website=safeUrl(f.website);const action=(ok,url,label,cls='')=>ok?`<a class="${cls}" href="${esc(url)}" ${url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}>${label}</a>`:`<span class="disabled" aria-disabled="true">${label}</span>`;return `<article class="card">${companyPhotoLink(f,'company-photo',website)}<div class="tag">${esc($('sector').value||sectorOf(f)||'Diğer')}</div><h3>${esc(f.name)}</h3><p class="meta">📍 ${esc(f.location||'')}</p><div class="actions">${action(!!phone,phone?'tel:'+phone:'',t.call)}${action(!!email,email?'mailto:'+email:'',t.email)}${action(!!website,website,t.website,'website')}</div>${firmGalleryTrigger(f)}</article>`}).join('');$('cards').innerHTML=rendered}
+function renderCards(){populateProvinces();renderRota();const t=tx(),arr=visibleFirms();const hasFilter=!!($('q').value.trim()||$('sector').value||selectedProvince);const showFirms=showAllFirms||hasFilter;$('promo-section').hidden=showFirms;$('firms-section').hidden=!showFirms;queueBackToFilters();$('count').textContent=t.count(arr.length);$('firms-title').textContent=selectedSector||t.firms;if(!arr.length){$('cards').innerHTML=`<div class="empty">${t.empty}</div>`;return}const rendered=arr.map(f=>{const phone=String(f.phone||'').trim(),email=String(f.email||'').trim(),website=safeUrl(f.website);const action=(ok,url,label,cls='')=>ok?`<a class="${cls}" href="${esc(url)}" ${url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}>${label}</a>`:`<span class="disabled" aria-disabled="true">${label}</span>`;return `<article class="card">${companyPhotoLink(f,'company-photo',website)}<div class="tag">${esc($('sector').value||sectorOf(f)||'Diğer')}</div><h3>${esc(f.name)}</h3><p class="meta">📍 ${esc(f.location||'')}</p><div class="actions">${action(!!phone,phone?'tel:'+phone:'',t.call)}${action(!!email,email?'mailto:'+email:'',t.email)}${action(!!website,website,t.website,'website')}</div>${firmGalleryTrigger(f)}</article>`}).join('');$('cards').innerHTML=rendered}
 function renderAds(){
  const t=tx();
  const sponsors=[
@@ -497,10 +519,41 @@ cgDialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRi
 cgDialog.addEventListener('close',()=>{document.body.classList.remove('firm-gallery-open');if(cgReturnFocus?.isConnected)cgReturnFocus.focus({preventScroll:true});cgReturnFocus=null;cgPhotos=[];cgStage.replaceChildren();cgMini.replaceChildren()});
 cgDialog.addEventListener('click',e=>{if(e.target!==cgDialog)return;const r=cgDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)cgDialog.close()});
 
+const ROTA_COPY={
+tr:{title:"Rota ile firma bul",desc:"Sektöre veya ile göre ara",sector:"Sektör",province:"İl",results:"Sonuçları göster",active:"Seçili filtreler",remove:v=>v+" filtresini kaldır"},
+en:{title:"Find companies with Rota",desc:"Search by industry or province",sector:"Industry",province:"Province",results:"Show results",active:"Active filters",remove:v=>"Remove "+v+" filter"},
+sr:{title:"Pronađite firme uz Rotu",desc:"Pretraga po delatnosti ili pokrajini",sector:"Delatnost",province:"Pokrajina",results:"Prikaži rezultate",active:"Aktivni filteri",remove:v=>"Ukloni filter "+v}
+};
+const rotaMobile=window.matchMedia('(max-width: 560px)');
+function rotaPicking(){return rotaMobile.matches&&$('catalog-rota').open}
+function rotaScrollToResults(){const node=$('firms-section');if(!node.hidden)node.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+function placeRotaSelectors(){
+ for(const id of ['sector','province']){
+  const select=$(id),slot=$('rota-'+id+'-slot'),anchor=$('rota-'+id+'-anchor');
+  if(rotaMobile.matches){if(select.parentNode!==slot)slot.append(select)}
+  else if(anchor.nextElementSibling!==select)anchor.after(select);
+ }
+}
+function renderRota(){
+ const c=ROTA_COPY[lang]||ROTA_COPY.tr,tags=$('rota-active');
+ $('rota-title').textContent=c.title;$('rota-question').textContent=c.desc;
+ $('rota-sector-label').textContent=c.sector;$('rota-province-label').textContent=c.province;
+ $('rota-results').textContent=c.results;$('rota-results').disabled=!(selectedSector||selectedProvince);
+ tags.setAttribute('aria-label',c.active);tags.replaceChildren();
+ for(const id of ['sector','province']){
+  const sel=$(id);if(!sel.value)continue;
+  const button=document.createElement('button');button.type='button';button.textContent=sel.value+' ×';button.setAttribute('aria-label',c.remove(sel.value));
+  button.addEventListener('click',()=>{sel.value='';sel.dispatchEvent(new Event('change'));if(rotaMobile.matches)$('catalog-rota').querySelector('summary').focus({preventScroll:true})});tags.append(button);
+ }
+}
+placeRotaSelectors();
+if(rotaMobile.addEventListener)rotaMobile.addEventListener('change',placeRotaSelectors);else rotaMobile.addListener(placeRotaSelectors);
+$('rota-results').addEventListener('click',()=>{$('catalog-rota').open=false;rotaScrollToResults()});
+
 function applyLanguage(){const t=tx();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;$('q').placeholder=t.search;$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
 fetch('./firm-galleries.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&typeof d==='object'&&!Array.isArray(d)){firmGalleries=d}}).catch(()=>{});
 fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];applyLanguage()}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
-$('q').addEventListener('input',()=>{showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards()});$('sector').addEventListener('change',()=>{showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector)setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince)setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
+$('q').addEventListener('input',()=>{showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards()});$('sector').addEventListener('change',()=>{showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 <a class="whatsapp-float" href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20katalog%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden BridgeTurkey ile iletişime geç">
