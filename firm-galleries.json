@@ -5871,5 +5871,33 @@
         "source": "https://www.dorukotomotiv.com.tr/"
       }
     ]
+  },
+  "mitmak makina|mitmak.com.tr": {
+    "kind": "product",
+    "source": "https://mitmak.com.tr/",
+    "photos": [
+      {
+        "src": "https://mitmak.com.tr/storage/site/manipulator-sahada.webp",
+        "source": "https://mitmak.com.tr/"
+      }
+    ]
+  },
+  "ng makine|ngmakine.com": {
+    "kind": "product",
+    "source": "https://www.ngmakine.com/en/products/",
+    "photos": [
+      {
+        "src": "https://www.ngmakine.com/wp-content/uploads/2018/09/porselen-paketleme-705x504.jpg",
+        "source": "https://www.ngmakine.com/en/products/"
+      },
+      {
+        "src": "https://www.ngmakine.com/wp-content/uploads/2018/09/seramik_karo_aktarma-705x504.jpg",
+        "source": "https://www.ngmakine.com/en/products/"
+      },
+      {
+        "src": "https://www.ngmakine.com/wp-content/uploads/2018/09/porselen_sirlama_makinesi_tripleks-705x504.jpg",
+        "source": "https://www.ngmakine.com/en/products/"
+      }
+    ]
   }
 }
