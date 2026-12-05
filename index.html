@@ -38,6 +38,13 @@
 
 .wtb-dots{padding-top:10px;padding-bottom:0}
 /* Matched BridgeTurkey catalogue ad cards, with responsive live text. */
+#wtb-rotator .bt-campaign--service .bt-campaign__media{display:grid;place-items:center;background:radial-gradient(ellipse at 45% 43%,var(--service-tone),#102234 120%);color:#fff5df}
+.bt-campaign--service .bt-campaign__media::before,.bt-campaign--service .bt-campaign__media::after{content:"";position:absolute;inset:12% 17%;border:1px solid #ffe5b060;border-radius:50%;transform:rotate(-22deg);pointer-events:none}
+.bt-campaign--service .bt-campaign__media::after{inset:19% 9%;transform:rotate(18deg);border-color:#ffffff24}
+.bt-service-symbol{position:relative;z-index:1;width:min(33%,115px);min-width:46px;height:auto;filter:drop-shadow(0 4px 12px #0006)}
+.bt-service-notice{position:absolute;z-index:2;bottom:9px;right:10px;max-width:calc(100% - 20px);border:1px solid #ffffff54;border-radius:20px;padding:3px 7px;background:#11283c;color:#fff;font-size:10px;font-weight:650;line-height:1.2;text-align:right}
+@media(max-width:560px){.bt-service-notice{right:7px;bottom:7px;font-size:9px;max-width:calc(100% - 14px)}}
+
 #wtb-rotator .bt-campaign{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);position:relative;isolation:isolate;line-height:1.14;overflow:hidden;color:#fff;text-decoration:none;background:#102842}
 #wtb-rotator .bt-campaign:focus-visible{outline:3px solid #fbe3a3;outline-offset:-4px}
 .bt-campaign__copy{position:relative;z-index:2;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(17px,3.5vw,50px);gap:clamp(7px,1.16vw,13px);background:linear-gradient(121deg,#0b1f37,#183f57)}
@@ -404,206 +411,54 @@ function renderPromoCopy(){
 }
 function renderPromoStats(){const firmCount=firms.length;const sectorCount=new Set(firms.map(f=>sectorOf(f)).filter(Boolean)).size;$("stat-firms").textContent=firmCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-sectors").textContent=sectorCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-firms-label").textContent=lang==="tr"?"Türk Firma":lang==="sr"?"Turske kompanije":"Turkish Companies";$("stat-sectors-label").textContent=lang==="tr"?"Sektör Kategorisi":lang==="sr"?"Kategorije sektora":"Industry Categories"}
 function renderCards(){populateProvinces();renderRota();const t=tx(),arr=visibleFirms();const hasFilter=!!($('q').value.trim()||$('sector').value||selectedProvince);const showFirms=showAllFirms||hasFilter;$('promo-section').hidden=showFirms;$('firms-section').hidden=!showFirms;queueBackToFilters();$('count').textContent=t.count(arr.length);$('firms-title').textContent=selectedSector||t.firms;if(!arr.length){$('cards').innerHTML=`<div class="empty">${t.empty}</div>`;return}const rendered=arr.map(f=>{const phone=String(f.phone||'').trim(),email=String(f.email||'').trim(),website=safeUrl(f.website);const action=(ok,url,label,cls='')=>ok?`<a class="${cls}" href="${esc(url)}" ${url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}>${label}</a>`:`<span class="disabled" aria-disabled="true">${label}</span>`;return `<article class="card">${companyPhotoLink(f,'company-photo',website)}<div class="tag">${esc($('sector').value||sectorOf(f)||'Diğer')}</div><h3>${esc(f.name)}</h3><p class="meta">📍 ${esc(f.location||'')}</p><div class="actions">${action(!!phone,phone?'tel:'+phone:'',t.call)}${action(!!email,email?'mailto:'+email:'',t.email)}${action(!!website,website,t.website,'website')}</div>${firmGalleryTrigger(f)}</article>`}).join('');$('cards').innerHTML=rendered}
-const BT_CAMPAIGN_FIRMS=[
-  {
-    "name": "Caris Design",
-    "city": "İstanbul",
-    "copy": {
-      "tr": "Otel, restoran ve kafe mobilyaları",
-      "en": "Hotel, restaurant and café furniture",
-      "sr": "Nameštaj za hotele, restorane i kafiće"
-    },
-    "src": "https://www.caris.com.tr/project/image/cache/catalog/projects/Can%20oba/SCM03929-1920x1000h.jpg",
-    "href": "https://www.caris.com.tr/",
-    "fit": "cover",
-    "bg": "#28475a",
-    "pos": "50% 57%"
-  },
-  {
-    "name": "Everest Çelik Kapı",
-    "city": "Kayseri",
-    "copy": {
-      "tr": "Çelik kapı ve proje çözümleri",
-      "en": "Steel doors and project solutions",
-      "sr": "Čelična vrata i rešenja za projekte"
-    },
-    "src": "https://everestkapi.com.tr/wp-content/uploads/2026/06/Calisma-Yuzeyi-12-.png",
-    "href": "https://everestkapi.com.tr/",
-    "fit": "cover",
-    "bg": "#473b33",
-    "pos": "50% 48%"
-  },
-  {
-    "name": "Kuba Aydınlatma",
-    "city": "İzmir",
-    "copy": {
-      "tr": "İç mekân aydınlatma koleksiyonları",
-      "en": "Interior lighting collections",
-      "sr": "Kolekcije unutrašnje rasvete"
-    },
-    "src": "https://kubaydinlatma.com/wp-content/uploads/2023/06/anvers-mermer-salon-avizesi-d74-c2.webp",
-    "href": "https://kubaydinlatma.com",
-    "fit": "cover",
-    "bg": "#443a36",
-    "pos": "50% 52%"
-  },
-  {
-    "name": "Gürün Tente",
-    "city": "Aydın",
-    "copy": {
-      "tr": "Tente ve pergola çözümleri",
-      "en": "Awnings and pergola solutions",
-      "sr": "Tende i pergole"
-    },
-    "src": "https://bridgeturkey.rs/wp-content/uploads/2026/05/Rectangle-7.png",
-    "href": "https://www.guruntente.com",
-    "fit": "cover",
-    "bg": "#283e3b",
-    "pos": "50% 48%"
-  },
-  {
-    "name": "Tofin Food",
-    "city": "Tokat",
-    "copy": {
-      "tr": "Kurutulmuş meyve ürünleri",
-      "en": "Dried fruit products",
-      "sr": "Proizvodi od sušenog voća"
-    },
-    "src": "https://www.tofinfood.com/wp-content/uploads/2026/08/kurutulmus-portakal-600x600.webp",
-    "href": "https://www.tofinfood.com",
-    "fit": "cover",
-    "bg": "#563a26",
-    "pos": "center"
-  },
-  {
-    "name": "Düzce Söve Dünyası",
-    "city": "Düzce",
-    "copy": {
-      "tr": "Dış cephe söve ve dekorasyon ürünleri",
-      "en": "Decorative façade profiles and trims",
-      "sr": "Dekorativni profili i obloge za fasade"
-    },
-    "src": "https://duzcesovedunyasi.com/wp-content/uploads/2023/07/slide-4.jpg",
-    "href": "https://duzcesovedunyasi.com/",
-    "fit": "cover",
-    "bg": "#46443d",
-    "pos": "50% 55%"
-  },
-  {
-    "name": "HD Ajans",
-    "city": "Zonguldak",
-    "copy": {
-      "tr": "Tabela, kutu harf ve reklam uygulamaları",
-      "en": "Signs, channel letters and branding",
-      "sr": "Reklamne table, 3D slova i brendiranje"
-    },
-    "src": "https://hdajans.com/assets/images/hero-kutu-harf.jpg",
-    "href": "https://hdajans.com/",
-    "fit": "cover",
-    "bg": "#25404a",
-    "pos": "center"
-  },
-  {
-    "name": "Qlux Ideas",
-    "city": "Tekirdağ",
-    "copy": {
-      "tr": "Plastik ev ve mutfak gereçleri",
-      "en": "Plastic home and kitchenware",
-      "sr": "Plastični proizvodi za dom i kuhinju"
-    },
-    "src": "https://www.qluxideas.com/Upload/Dosyalar/resim-jpg/l-00995-b68bd0a1-11db-4a3f-9f74-09e3b1b91e71.jpg?width=575&height=280&mode=crop&format=webx&quality=80",
-    "href": "https://www.qluxideas.com/",
-    "fit": "cover",
-    "bg": "#4d3e47",
-    "pos": "center"
-  },
-  {
-    "name": "Akdağlı Tekstil",
-    "city": "Denizli",
-    "copy": {
-      "tr": "Buldan dokuması ve peştemal",
-      "en": "Buldan woven textiles and towels",
-      "sr": "Tkanine i peškiri iz Buldana"
-    },
-    "src": "https://bridgeturkey.github.io/bridgeturkey-katalog/akdagli-tekstil-dokuma.webp",
-    "href": "https://buldanpestemal.com/",
-    "fit": "cover",
-    "bg": "#4c3d38",
-    "pos": "center"
-  },
-  {
-    "name": "Supsan",
-    "city": "İstanbul",
-    "copy": {
-      "tr": "Motor bileşenleri ve yedek parçalar",
-      "en": "Engine components and spare parts",
-      "sr": "Delovi motora i rezervni delovi"
-    },
-    "src": "https://www.supsan.com/content/images/turbo.png",
-    "href": "https://www.supsan.com/tr/",
-    "fit": "contain",
-    "bg": "#dce5ec",
-    "pos": "center"
-  },
-  {
-    "name": "Hidrokon",
-    "city": "Konya",
-    "copy": {
-      "tr": "Vinç ve kaldırma sistemleri",
-      "en": "Cranes and lifting systems",
-      "sr": "Dizalice i sistemi za podizanje"
-    },
-    "src": "https://www.hidrokon.com/upload/bannerDBTR/18373197_HK270.jpg",
-    "href": "https://www.hidrokon.com/",
-    "fit": "cover",
-    "bg": "#263f49",
-    "pos": "50% 56%"
-  },
-  {
-    "name": "Termokrom",
-    "city": "İzmir",
-    "copy": {
-      "tr": "Profesyonel mutfak ve soğutma",
-      "en": "Professional kitchens and refrigeration",
-      "sr": "Profesionalne kuhinje i rashladna oprema"
-    },
-    "src": "https://termokrom.com.tr/wp-content/uploads/2026/04/endustriyel-mutfak-cafe-9-768x568.jpg",
-    "href": "https://termokrom.com.tr/",
-    "fit": "cover",
-    "bg": "#30444a",
-    "pos": "50% 51%"
-  },
-  {
-    "name": "Technocast",
-    "city": "Tekirdağ",
-    "copy": {
-      "tr": "Küçük ev aletleri ve OEM üretim",
-      "en": "Small appliances and OEM manufacturing",
-      "sr": "Mali kućni aparati i OEM proizvodnja"
-    },
-    "src": "https://www.technocast.com.tr/wp-content/uploads/2026/03/tc28-3.webp",
-    "href": "https://www.technocast.com.tr/",
-    "fit": "contain",
-    "bg": "#e9eef1",
-    "pos": "center"
-  },
-  {
-    "name": "GEA Mimarlık",
-    "city": "İzmir",
-    "copy": {
-      "tr": "Konut, otel ve ticari yapı projeleri",
-      "en": "Homes, hotels and commercial architecture",
-      "sr": "Stambeni, hotelski i poslovni projekti"
-    },
-    "src": "https://static.wixstatic.com/media/7dad2a_e00bda9bc66a4baebc4a1581717da5a3~mv2.jpg/v1/fit/w_960,h_540,q_85/7dad2a_e00bda9bc66a4baebc4a1581717da5a3~mv2.jpg",
-    "href": "https://www.geamimarlik.com/",
-    "fit": "cover",
-    "bg": "#364338",
-    "pos": "center"
-  }
+const BT_SERVICE_ART={
+ plane:'<path d="M22 12 2 5l3 6 7 1-2 7 2 2 4-8 4 1z"/><path d="M3 16h4m-5 4h5"/>',
+ parcel:'<path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10M8 5l9 4"/>',
+ payment:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4m5 0h1"/>',
+ ledger:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h3m2 0h3m-8 4h3m2 0h3m-8 3h8"/>',
+ truck:'<path d="M3 5h11v12H3zM14 9h4l3 4v4h-7M14 13h7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ office:'<path d="M5 20V4h10v16M15 9h4v11M3 20h18"/><path d="M8 7h1m2 0h1m-4 4h1m2 0h1m-4 4h1m2 0h1"/>',
+ shield:'<path d="m12 3 7 3v5c0 4-2.7 7.2-7 10-4.3-2.8-7-6-7-10V6zM9 12l2 2 4-4"/>',
+ car:'<path d="m5 11 2-5h10l2 5M4 12l1-1h14l1 1v5H4zM6 17v2m12-2v2M7 14h2m6 0h2"/>',
+ wifi:'<path d="M3 8a15 15 0 0 1 18 0M6 12a10 10 0 0 1 12 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="20" r=".65"/>',
+ cart:'<path d="M3 5h3l2.3 10H18l2.4-7H7M10 19h.1m7 0h.1"/><circle cx="10" cy="19" r="1"/><circle cx="17" cy="19" r="1"/>',
+ bank:'<path d="m3 9 9-5 9 5H3zM4 20h16M5 17h14M7 10v7m5-7v7m5-7v7"/>',
+ fair:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4m-8 8h2m4 0h2m-8 3h2"/>',
+ meal:'<path d="M6 3v6m-2-6v4c0 2 1 3 2 3s2-1 2-3V3m-2 7v11m11-18c-3 2-3 5-3 9h3m0-9v18"/>'
+};
+const BT_SERVICE_COPY={
+ tr:{notice:"Sponsorlu değil",visit:"Hizmeti İncele"},
+ en:{notice:"Not sponsored",visit:"View Service"},
+ sr:{notice:"Nije sponzorisano",visit:"Pogledajte uslugu"}
+};
+const BT_SERVICE_LIST=[
+ ["ENUYGUN Kurumsal","https://www.enuygun.com/kurumsal/","plane","#17665b",["İş Seyahati","Şirketler için uçuş, otel ve seyahat yönetimi."],["Business travel","Flights, hotels and business travel management."],["Poslovna putovanja","Letovi, hoteli i upravljanje poslovnim putovanjima."]],
+ ["DHL Express","https://www.dhl.com/tr-tr/home/isletmeler-icin-dhl.html","parcel","#805407",["Uluslararası Kargo","İşletmeler için uluslararası gönderi seçenekleri."],["International shipping","International shipping options for businesses."],["Međunarodne pošiljke","Opcije međunarodne dostave za firme."]],
+ ["iyzico","https://www.iyzico.com/isim-icin/link-ile-odeme-al","payment","#244b8a",["Dijital Tahsilat","Ödeme bağlantısı oluşturma ve paylaşma."],["Digital payments","Create and share payment links."],["Digitalna naplata","Kreirajte i delite linkove za plaćanje."]],
+ ["Logo İşbaşı","https://www.logo.com.tr/urun/logo-isbasi","ledger","#8b3c36",["İşletme Yazılımı","E-fatura ve bulut tabanlı ön muhasebe."],["Business software","E-invoicing and cloud accounting tools."],["Poslovni softver","E-fakture i alati za računovodstvo u oblaku."]],
+ ["Tüyap Fuarcılık","https://tuyap.com.tr/fuar-takvimi","fair","#95283b",["Fuar ve Etkinlikler","Sektörünüze uygun fuarları takvimden inceleyin."],["Trade fairs and events","Explore the calendar for fairs in your industry."],["Sajmovi i događaji","Pogledajte kalendar sajmova za svoju delatnost."]],
+ ["Euroway Lojistik","https://eurowaylojistik.com/","truck","#33556a",["Karayolu Taşımacılığı","Türkiye ile Avrupa arasında uluslararası lojistik."],["Road freight","International logistics between Türkiye and Europe."],["Drumski transport","Međunarodna logistika između Turske i Evrope."]],
+ ["Katılımevim","https://www.katilimevim.com.tr/urunler/isyeri-finansmani/","office","#176457",["İş Yeri Finansmanı","İş yeri edinimine yönelik tasarruf finansmanı."],["Workplace financing","Savings-based financing for business premises."],["Finansiranje poslovnog prostora","Finansiranje poslovnog prostora na osnovu štednje."]],
+ ["Anadolu Sigorta","https://www.anadolusigorta.com.tr/urunler/ticari-ve-kurumsal-sigortalar/isyeri-ve-kobi-sigortalari","shield","#1c4e7e",["İş Yeri Sigortası","İş yerleri için sigorta paketleri."],["Business insurance","Insurance packages for business premises."],["Poslovno osiguranje","Paketi osiguranja za poslovne prostore."]],
+ ["Enterprise Türkiye","https://www.enterprise.com.tr/kurumsal-sozlesme-avantajlari","car","#315e47",["Kurumsal Araç Kiralama","Şirketler için araç kiralama seçenekleri."],["Business car rental","Vehicle rental options for companies."],["Poslovni najam vozila","Opcije najma vozila za kompanije."]],
+ ["Türk Telekom","https://kurumsal.turktelekom.com.tr/iste-internet/isyerim-internet","wifi","#23637f",["İş Yeri İnterneti","İşletmelere yönelik kurumsal internet paketleri."],["Business internet","Internet packages for businesses."],["Poslovni internet","Internet paketi za preduzeća."]],
+ ["Ticimax","https://www.ticimax.com/e-ticaret-paketleri/","cart","#7e4a1c",["E-ticaret Altyapısı","Çevrimiçi mağaza kurma ve sipariş yönetimi."],["E-commerce tools","Build online shops and manage orders."],["E-trgovina","Pokretanje onlajn prodavnice i upravljanje porudžbinama."]],
+ ["İş Bankası","https://www.isbank.com.tr/is-ticari/dijital-dis-ticaret-islemleri-listesi","bank","#284883",["Dijital Dış Ticaret","İhracat işlemlerine yönelik dijital bankacılık hizmetleri."],["Digital foreign trade","Digital banking services for export transactions."],["Digitalna spoljna trgovina","Digitalne bankarske usluge za izvoz."]],
+ ["Multinet Up","https://multinet.com.tr/multinet-yemek-karti","meal","#7a395a",["Çalışan Yan Hakları","İşverenler için yemek kartı çözümleri."],["Employee benefits","Meal card solutions for employers."],["Pogodnosti za zaposlene","Kartice za obroke za poslodavce."]]
 ];
+function serviceCampaign(row){
+ const [title,href,icon,tone,...local]=row;
+ const locale=Math.max(0,order.indexOf(lang));
+ const [eyebrow,desc]=local[locale];
+ const {notice,visit}=BT_SERVICE_COPY[lang]||BT_SERVICE_COPY.tr;
+ return `<a class="bt-campaign bt-campaign--service" href="${esc(href)}" target="_blank" rel="noopener noreferrer">
+ <div class="bt-campaign__copy"><div class="bt-campaign__eyebrow"><b aria-hidden="true"></b>${esc(eyebrow)}</div><h3 class="bt-campaign__name">${esc(title)}</h3><p class="bt-campaign__desc">${esc(desc)}</p><span class="bt-campaign__cta">${esc(visit)} <span aria-hidden="true">→</span></span></div>
+ <div class="bt-campaign__media" style="--service-tone:${esc(tone)}">
+ <svg class="bt-service-symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">${BT_SERVICE_ART[icon]}</svg><span class="bt-service-notice">${esc(notice)}</span></div></a>`;
+}
+
 const BT_CAMPAIGN_COPY={
- tr:{region:"Katalog reklam alanı",dots:"Reklam seçimi",slot:n=>"Reklam "+n,brand:"Türkiye'den dünyaya",name:"Firmanızı Kataloğa Ekleyin",desc:"Türkiye’deki ve dünyadaki alıcılar sizi bulsun.",cta:"Üye Ol",joinMessage:"Merhaba BridgeTurkey, firma üyeliği hakkında bilgi almak istiyorum.",visit:"Web sitesini aç",invite:"BridgeTurkey reklam alanı",inviteName:"Burada Yer Alın",inviteDesc:"Firmanızı Türkiye’deki ve dünyadaki alıcılara tanıtın.",inviteCta:"Bilgi alın"},
+ tr:{region:"Katalog reklam alanı",dots:"Reklam seçimi",slot:n=>"Reklam "+n,brand:"Türkiye'den dünyaya",name:"Firmanızı Kataloğa Ekleyin",desc:"Türkiye’deki ve dünyadaki alıcılar sizi bulsun.",cta:"Üye Ol",joinMessage:"Merhaba BridgeTurkey, firma üyeliği hakkında bilgi almak istiyorum.",visit:"Web sitesini aç",invite:"BridgeTurkey reklam alanı",inviteName:"Reklam Verin",inviteDesc:"Firmanızı Türkiye’deki ve dünyadaki alıcılara tanıtın.",inviteCta:"Bilgi alın"},
  en:{region:"Catalogue advertising",dots:"Choose an advert",slot:n=>"Advert "+n,brand:"From Türkiye to the world",name:"List Your Company",desc:"Help buyers in Türkiye and worldwide find your business.",cta:"Join Now",joinMessage:"Hello BridgeTurkey, I would like information about company membership.",visit:"Visit website",invite:"BridgeTurkey advertising",inviteName:"Advertise Here",inviteDesc:"Introduce your company to buyers in Türkiye and worldwide.",inviteCta:"Get details"},
  sr:{region:"Oglasni prostor kataloga",dots:"Izaberite oglas",slot:n=>"Oglas "+n,brand:"Iz Turske za ceo svet",name:"Dodajte Svoju Firmu",desc:"Neka vas pronađu kupci u Turskoj i širom sveta.",cta:"Učlanite se",joinMessage:"Zdravo BridgeTurkey, želeo bih informacije o članstvu za firme.",visit:"Posetite sajt",invite:"BridgeTurkey oglasni prostor",inviteName:"Oglašavajte se ovde",inviteDesc:"Predstavite svoju firmu kupcima u Turskoj i širom sveta.",inviteCta:"Saznajte više"}
 };
@@ -617,14 +472,13 @@ function renderAds(){
  const slides=$('wtb-slides'),dots=$('wtb-dots');
  $('wtb-rotator').setAttribute('aria-label',c.region);
  dots.setAttribute('aria-label',c.dots);
+ const invite=()=>campaignCard(c,{kind:"invite",eyebrow:c.invite,title:c.inviteName,desc:c.inviteDesc,cta:c.inviteCta,href:BT_AD_CONTACT,media:'<span class="bt-campaign__frame">+</span>'});
  const cards=[
   campaignCard(c,{kind:"brand",eyebrow:c.brand,title:c.name,desc:c.desc,cta:c.cta,href:"https://wa.me/381665882730?text="+encodeURIComponent(c.joinMessage),media:'<img src="./rota-full.webp" alt="" decoding="async" fetchpriority="high">'}),
-  ...BT_CAMPAIGN_FIRMS.map(r=>{
-   const match=firms.find(f=>safeUrl(f.website)===safeUrl(r.href));
-   const place=match?sectorOf(match)+" · "+r.city:r.city;
-   return campaignCard(c,{kind:"firm",eyebrow:place,title:r.name,desc:r.copy[lang]||r.copy.tr,cta:c.visit,href:safeUrl(r.href),style:`--ad-surface:${r.bg};--ad-fit:${r.fit};--ad-position:${r.pos}`,media:`<img data-ad-src="${esc(safeUrl(r.src))}" alt="" decoding="async" referrerpolicy="no-referrer">`});
-  }),
-  campaignCard(c,{kind:"invite",eyebrow:c.invite,title:c.inviteName,desc:c.inviteDesc,cta:c.inviteCta,href:BT_AD_CONTACT,media:'<span class="bt-campaign__frame">+</span>'})
+  ...BT_SERVICE_LIST.slice(0,6).map(serviceCampaign),
+  invite(),
+  ...BT_SERVICE_LIST.slice(6).map(serviceCampaign),
+  invite()
  ];
  slides.innerHTML=cards.map((m,i)=>`<div class="wtb-slide${i===0?' active':''}" data-wtb-ad="${i}" aria-hidden="${i!==0}"${i!==0?' inert':''}>${m}</div>`).join('');
  dots.innerHTML=cards.map((_,i)=>`<button class="ad-dot${i===0?' active':''}" type="button" aria-label="${esc(c.slot(i+1))}"${i===0?' aria-current="true"':''} data-wtb-dot="${i}"></button>`).join('');
