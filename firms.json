@@ -3475,5 +3475,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.akhisartabela.com.tr/uploads/fotogaleri/krom.jpg"
+  },
+  {
+    "name": "Danam Sucukları",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Afyonkarahisar",
+    "location": "Organize Sanayi Bölgesi 1. Cad. No:5, Şuhut, Afyonkarahisar, Türkiye",
+    "phone": "+90 272 718 39 40",
+    "email": "bilgi@danamsucuklari.com",
+    "website": "https://www.danamsucuklari.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://platincdn.com/3938/pictures/IWNTZLMJZR48202622233_kangal-sucuk-1.jpg"
+  },
+  {
+    "name": "Afkar Et ve Et Ürünleri",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Afyonkarahisar",
+    "location": "Organize Sanayi Bölgesi 2. Cad., Merkez, Afyonkarahisar, Türkiye",
+    "phone": "+90 533 397 56 43",
+    "email": "",
+    "website": "https://www.afkaretveeturunleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.afkaretveeturunleri.com/wp-content/uploads/2016/12/klasik_sucuk_uretim.jpg"
+  },
+  {
+    "name": "Arsan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Trabzon",
+    "location": "Büyük Sanayi Sitesi 13. Blok A/4, Değirmendere, Trabzon, Türkiye",
+    "phone": "+90 533 656 15 61",
+    "email": "info@arsanotomotiv.com",
+    "website": "https://arsanotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arsanotomotiv.com/wp-content/uploads/2019/11/ford-4136-tampon-rtm-01.jpg"
   }
 ]

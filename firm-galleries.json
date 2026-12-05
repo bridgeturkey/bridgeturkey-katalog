@@ -6073,5 +6073,51 @@
         "source": "https://www.akhisartabela.com.tr/"
       }
     ]
+  },
+  "danam sucuklari|danamsucuklari.com": {
+    "kind": "product",
+    "source": "https://www.danamsucuklari.com/danam-dana-kangal-sucuk-1-kg-2-kangal-pmu5",
+    "photos": [
+      {
+        "src": "https://platincdn.com/3938/pictures/IWNTZLMJZR48202622233_kangal-sucuk-1.jpg",
+        "source": "https://www.danamsucuklari.com/danam-dana-kangal-sucuk-1-kg-2-kangal-pmu5"
+      },
+      {
+        "src": "https://platincdn.com/3938/pictures/LGMGVKMMGO48202622235_kangal-sucuk-3.jpg",
+        "source": "https://www.danamsucuklari.com/danam-dana-kangal-sucuk-1-kg-2-kangal-pmu5"
+      },
+      {
+        "src": "https://platincdn.com/3938/pictures/LZLPGSZYCU48202622234_sucuk-4.jpg",
+        "source": "https://www.danamsucuklari.com/danam-dana-kangal-sucuk-1-kg-2-kangal-pmu5"
+      }
+    ]
+  },
+  "afkar et ve et urunleri|afkaretveeturunleri.com": {
+    "kind": "product",
+    "source": "https://www.afkaretveeturunleri.com/",
+    "photos": [
+      {
+        "src": "https://www.afkaretveeturunleri.com/wp-content/uploads/2016/12/klasik_sucuk_uretim.jpg",
+        "source": "https://www.afkaretveeturunleri.com/"
+      },
+      {
+        "src": "https://www.afkaretveeturunleri.com/wp-content/uploads/2016/12/dovme_sucuk_one_cikan.jpg",
+        "source": "https://www.afkaretveeturunleri.com/"
+      }
+    ]
+  },
+  "arsan otomotiv|arsanotomotiv.com": {
+    "kind": "product",
+    "source": "https://arsanotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://arsanotomotiv.com/wp-content/uploads/2019/11/ford-4136-tampon-rtm-01.jpg",
+        "source": "https://arsanotomotiv.com/"
+      },
+      {
+        "src": "https://arsanotomotiv.com/wp-content/uploads/2021/08/mercedes-yeni-model-yanlik-sag-1-1.jpg",
+        "source": "https://arsanotomotiv.com/"
+      }
+    ]
   }
 }
