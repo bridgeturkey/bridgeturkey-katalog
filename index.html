@@ -195,11 +195,16 @@ body.firm-gallery-open{overflow:hidden}
 @media(max-width:355px){.top .brand{font-size:1.14rem;gap:5px}.top .brand-rota{width:30px;height:35px}.top{gap:6px}.top-actions{gap:5px}}
 </style>
 </head><body>
+<noscript><style>#bt-splash{display:none!important}</style></noscript>
 <div id="bt-splash" role="status" aria-label="BridgeTurkey">
-  <img src="bridgeturkey-rota-splash-tr-en.webp" alt="BridgeTurkey ve Rota: Türk Firmalarını Keşfet / Discover Turkish Companies" width="941" height="1672" fetchpriority="high">
+  <picture>
+    <source media="(min-width: 768px) and (any-pointer: fine)" srcset="bridgeturkey-rota-splash-pc.webp" width="1672" height="941">
+    <img src="bridgeturkey-rota-splash-tr-en.webp" alt="BridgeTurkey ve Rota: Türk Firmalarını Keşfet / Discover Turkish Companies" width="941" height="1672" fetchpriority="high">
+  </picture>
 </div>
 <style>
 #bt-splash{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;background:#020b1d;opacity:1;visibility:visible;transition:opacity .25s ease,visibility .25s ease;overflow:hidden}
+#bt-splash picture{display:block;width:100%;height:100%}
 #bt-splash img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 #bt-splash.bt-splash-hide{opacity:0;visibility:hidden;pointer-events:none}
 @media(prefers-reduced-motion:reduce){#bt-splash{transition:none}}
@@ -209,15 +214,36 @@ body.firm-gallery-open{overflow:hidden}
   var splash=document.getElementById("bt-splash");
   if(!splash)return;
 
-  if(window.matchMedia("(max-width: 767px)").matches){
+  function dismiss(){
+    splash.classList.add("bt-splash-hide");
     window.setTimeout(function(){
-      splash.classList.add("bt-splash-hide");
-      window.setTimeout(function(){
-        if(splash.parentNode)splash.parentNode.removeChild(splash);
-      },280);
-    },3500);
-  }else{
-    splash.parentNode.removeChild(splash);
+      if(splash.parentNode)splash.parentNode.removeChild(splash);
+    },280);
+  }
+
+  if(!window.matchMedia("(min-width: 768px)").matches){
+    window.setTimeout(dismiss,3500);
+    return;
+  }
+  if(!window.matchMedia("(any-pointer: fine)").matches){
+    splash.remove();
+    return;
+  }
+
+  var art=splash.querySelector("img");
+  var waiting=true;
+  function ready(){
+    if(!waiting)return;
+    waiting=false;
+    window.clearTimeout(loadLimit);
+    if(art.naturalWidth)window.setTimeout(dismiss,2500);
+    else dismiss();
+  }
+  var loadLimit=window.setTimeout(ready,1800);
+  if(art.complete)ready();
+  else {
+    art.addEventListener("load",ready,{once:true});
+    art.addEventListener("error",ready,{once:true});
   }
 })();
 </script>
