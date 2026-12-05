@@ -1,5 +1,5 @@
-const CACHE = 'bridgeturkey-catalog-v27';
-const ASSETS = ['./', './index.html', './firms.json', './manifest.webmanifest'];
+const CACHE = 'bridgeturkey-catalog-v28';
+const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -25,17 +25,18 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.endsWith('/firms.json')) {
+  const freshPath = ['./firms.json','./firm-galleries.json'].find(path => url.pathname.endsWith(path.slice(1)));
+  if (freshPath) {
     event.respondWith(
       fetch(event.request, { cache: 'no-store' })
         .then(response => {
           if (response.ok) {
             const copy = response.clone();
-            caches.open(CACHE).then(cache => cache.put('./firms.json', copy));
+            caches.open(CACHE).then(cache => cache.put(freshPath, copy));
           }
           return response;
         })
-        .catch(() => caches.match('./firms.json'))
+        .catch(() => caches.match(freshPath))
     );
     return;
   }
