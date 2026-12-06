@@ -3945,5 +3945,58 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://betosanprefabrik.com.tr/images/sanayi-yapilar/10.jpg",
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Burdur Doğal Ürünler",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Burdur",
+    "location": "Özgür Mahallesi, İsmet İnönü Bulvarı No:15, Burdur",
+    "phone": "+908505323233",
+    "email": "",
+    "website": "https://www.burdurdogalurunler.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.burdurdogalurunler.com/wp-content/uploads/2025/12/burdurcevizezmesi-1.avif"
+  },
+  {
+    "name": "Kuyucak Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi, 103. Cadde No:179, Uşak",
+    "phone": "+902762667121",
+    "email": "iletisim@kuyucak.com.tr",
+    "website": "https://www.kuyucak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kuyucak.com.tr/assets/img/yarn-spools.webp"
+  },
+  {
+    "name": "Kahraman Çelik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Yozgat",
+    "location": "Saray Mahallesi, Organize Sanayi Bölgesi, 2. Cadde, 2. Sokak, 66900 Yerköy, Yozgat",
+    "phone": "+903545581036",
+    "email": "iletisim@kahramancelik.com",
+    "website": "https://kahramancelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kahramancelik.com/wp-content/uploads/2026/06/Kahraman-Celik-Yatay-Yayli-Kultivator-Kazayagi-.webp"
+  },
+  {
+    "name": "Akbaş Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Giresun",
+    "location": "Çınarlar Mahallesi, Fevzi Paşa Caddesi, Öndin Pasajı No:32/20, Merkez, Giresun",
+    "phone": "+905412118700",
+    "email": "",
+    "website": "https://www.akbasreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akbasreklam.com/wp-content/uploads/2025/12/472787855_583594730966927_1995182217995708416_n.jpg",
+    "sector_sr": "Reklame i natpisi"
   }
 ]

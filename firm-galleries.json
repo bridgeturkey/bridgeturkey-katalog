@@ -6923,5 +6923,105 @@
         "source": "https://betosanprefabrik.com.tr/duzce-kopru-kiris-tesis-kurulumu.html"
       }
     ]
+  },
+  "burdur dogal urunler|burdurdogalurunler.com": {
+    "kind": "product",
+    "source": "https://www.burdurdogalurunler.com/",
+    "photos": [
+      {
+        "src": "https://www.burdurdogalurunler.com/wp-content/uploads/2025/12/burdurcevizezmesi-1.avif",
+        "source": "https://www.burdurdogalurunler.com/"
+      },
+      {
+        "src": "https://www.burdurdogalurunler.com/wp-content/uploads/2024/01/burdur-ceviz-ezmesi.jpg",
+        "source": "https://www.burdurdogalurunler.com/"
+      },
+      {
+        "src": "https://www.burdurdogalurunler.com/wp-content/uploads/2025/12/hashas-helvasi.avif",
+        "source": "https://www.burdurdogalurunler.com/"
+      },
+      {
+        "src": "https://www.burdurdogalurunler.com/wp-content/uploads/2025/12/burdur-tahin.avif",
+        "source": "https://www.burdurdogalurunler.com/"
+      },
+      {
+        "src": "https://www.burdurdogalurunler.com/wp-content/uploads/2025/12/hashasezmesi1.avif",
+        "source": "https://www.burdurdogalurunler.com/"
+      }
+    ]
+  },
+  "kuyucak tekstil|kuyucak.com.tr": {
+    "kind": "product",
+    "source": "https://www.kuyucak.com.tr/urunler/",
+    "photos": [
+      {
+        "src": "https://www.kuyucak.com.tr/assets/img/yarn-spools.webp",
+        "source": "https://www.kuyucak.com.tr/"
+      },
+      {
+        "src": "https://www.kuyucak.com.tr/assets/img/yarn/3036_turqouse.webp",
+        "source": "https://www.kuyucak.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.kuyucak.com.tr/assets/img/yarn/3001_blanco.webp",
+        "source": "https://www.kuyucak.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.kuyucak.com.tr/assets/img/yarn/3003_beige.webp",
+        "source": "https://www.kuyucak.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.kuyucak.com.tr/assets/img/yarn/3010_giallo.webp",
+        "source": "https://www.kuyucak.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.kuyucak.com.tr/assets/img/yarn/3013_rossa.webp",
+        "source": "https://www.kuyucak.com.tr/urunler/"
+      }
+    ]
+  },
+  "kahraman celik|kahramancelik.com": {
+    "kind": "product",
+    "source": "https://kahramancelik.com/",
+    "photos": [
+      {
+        "src": "https://kahramancelik.com/wp-content/uploads/2026/06/Kahraman-Celik-Yatay-Yayli-Kultivator-Kazayagi-.webp",
+        "source": "https://kahramancelik.com/"
+      },
+      {
+        "src": "https://kahramancelik.com/wp-content/uploads/2026/06/Kahraman-Celik-Tam-otomatik-Yayli-Pulluk.webp",
+        "source": "https://kahramancelik.com/"
+      },
+      {
+        "src": "https://kahramancelik.com/wp-content/uploads/2026/06/Kahraman-Celik-Baski-Yayli-Kultivator-Kazayagi-.webp",
+        "source": "https://kahramancelik.com/"
+      },
+      {
+        "src": "https://kahramancelik.com/wp-content/uploads/2026/09/Adsiz-tasarim-90.webp",
+        "source": "https://kahramancelik.com/"
+      },
+      {
+        "src": "https://kahramancelik.com/wp-content/uploads/2026/06/Kahraman-Celik-Bagimsiz-Yayli-Goble.webp",
+        "source": "https://kahramancelik.com/"
+      }
+    ]
+  },
+  "akbas reklam|akbasreklam.com": {
+    "kind": "project",
+    "source": "https://www.akbasreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.akbasreklam.com/wp-content/uploads/2025/12/472787855_583594730966927_1995182217995708416_n.jpg",
+        "source": "https://www.akbasreklam.com/"
+      },
+      {
+        "src": "https://www.akbasreklam.com/wp-content/uploads/2025/12/469519674_560537849939282_7970637783982770567_n.jpg",
+        "source": "https://www.akbasreklam.com/"
+      },
+      {
+        "src": "https://www.akbasreklam.com/wp-content/uploads/2025/12/gorele-kemenceli-park-scaled.jpg",
+        "source": "https://www.akbasreklam.com/"
+      }
+    ]
   }
 }
