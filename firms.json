@@ -4473,5 +4473,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.hhbgida.com/assets/images/cilekli-cikolatali-tortillas.jpg"
+  },
+  {
+    "name": "Akyol Branda Metal",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Denizli",
+    "location": "Aşağı Mahallesi, Atatürk 100. Yıl Bulvarı No:115, Serinhisar, Denizli",
+    "phone": "+90 538 362 47 06",
+    "email": "info@akyolbranda.com.tr",
+    "website": "https://www.akyolbranda.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akyolbranda.com.tr/cdn/162b59e4302589.jpg"
+  },
+  {
+    "name": "Onur Tente Pergole",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Samsun",
+    "location": "Çay Mahallesi, Çamlık Caddesi No:110/1, Terme, Samsun",
+    "phone": "+90 850 304 34 55",
+    "email": "info@onurtente.com",
+    "website": "https://onurtente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://onurtente.com/wp-content/uploads/2025/01/otamatik-pergole.ONUR-TENTE-2.webp"
+  },
+  {
+    "name": "Anıl Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Tahtalı Mahallesi, Bursa Yolu Caddesi No:13/4, 16110 Nilüfer, Bursa",
+    "phone": "+90 224 482 44 11",
+    "email": "info@aniloto.net",
+    "website": "https://www.aniloto.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aniloto.net/images/proxy.php?url=https://aniloto.net/images/portfolio/thumbs/large/yeni/mk484837.jpg",
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]

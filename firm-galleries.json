@@ -7865,5 +7865,59 @@
         "source": "https://www.hhbgida.com/"
       }
     ]
+  },
+  "akyol branda metal|akyolbranda.com.tr": {
+    "kind": "project",
+    "source": "https://www.akyolbranda.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.akyolbranda.com.tr/cdn/162b59e4302589.jpg",
+        "source": "https://www.akyolbranda.com.tr/"
+      },
+      {
+        "src": "https://www.akyolbranda.com.tr/cdn/162b59eefaeaad.jpg",
+        "source": "https://www.akyolbranda.com.tr/"
+      },
+      {
+        "src": "https://www.akyolbranda.com.tr/cdn/162b59ddb52e8c.jpg",
+        "source": "https://www.akyolbranda.com.tr/"
+      }
+    ]
+  },
+  "onur tente pergole|onurtente.com": {
+    "kind": "project",
+    "source": "https://onurtente.com/",
+    "photos": [
+      {
+        "src": "https://onurtente.com/wp-content/uploads/2025/01/otamatik-pergole.ONUR-TENTE-2.webp",
+        "source": "https://onurtente.com/"
+      },
+      {
+        "src": "https://onurtente.com/wp-content/uploads/2025/01/otamatik-pergole.ONUR-TENTE.jpg",
+        "source": "https://onurtente.com/"
+      }
+    ]
+  },
+  "anil otomotiv|aniloto.net": {
+    "kind": "product",
+    "source": "https://www.aniloto.net/",
+    "photos": [
+      {
+        "src": "https://aniloto.net/images/proxy.php?url=https://aniloto.net/images/portfolio/thumbs/large/yeni/mk484837.jpg",
+        "source": "https://www.aniloto.net/"
+      },
+      {
+        "src": "https://aniloto.net/images/proxy.php?url=http://aniloto.net/images/b2b/urun/OQ8okNSJkq.jpg",
+        "source": "https://www.aniloto.net/"
+      },
+      {
+        "src": "https://aniloto.net/images/proxy.php?url=https://aniloto.net/images/portfolio/thumbs/large/daily/504277459-new.jpg",
+        "source": "https://www.aniloto.net/"
+      },
+      {
+        "src": "https://aniloto.net/images/proxy.php?url=https://aniloto.net/images/portfolio/thumbs/large/daily/504024647-new.jpg",
+        "source": "https://www.aniloto.net/"
+      }
+    ]
   }
 }
