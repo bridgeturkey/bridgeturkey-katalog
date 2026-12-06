@@ -7235,5 +7235,75 @@
         "source": "https://www.kass.com.tr/"
       }
     ]
+  },
+  "altay branda|altaybranda.com": {
+    "kind": "project",
+    "source": "https://altaybranda.com/",
+    "photos": [
+      {
+        "src": "https://altaybranda.com/img/projects/altay_branda_004.jpg",
+        "source": "https://altaybranda.com/"
+      },
+      {
+        "src": "https://altaybranda.com/img/projects/altay_branda_001.jpg",
+        "source": "https://altaybranda.com/"
+      },
+      {
+        "src": "https://altaybranda.com/img/projects/altay_branda_003.jpg",
+        "source": "https://altaybranda.com/"
+      },
+      {
+        "src": "https://altaybranda.com/img/projects/altay_branda_005.jpg",
+        "source": "https://altaybranda.com/"
+      },
+      {
+        "src": "https://altaybranda.com/img/projects/project-3.jpg",
+        "source": "https://altaybranda.com/"
+      },
+      {
+        "src": "https://altaybranda.com/img/projects/project-8.jpg",
+        "source": "https://altaybranda.com/"
+      }
+    ]
+  },
+  "kamera reklam & dekorasyon|kamerareklam.com": {
+    "kind": "project",
+    "source": "https://kamerareklam.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://kamerareklam.com/wp-content/uploads/2024/10/SPX-SARIKAMIS-MAGAZASI.jpg",
+        "source": "https://kamerareklam.com/projelerimiz/"
+      },
+      {
+        "src": "https://kamerareklam.com/wp-content/uploads/2024/08/Ekran-Resmi-2024-08-29-16.20.46.png",
+        "source": "https://kamerareklam.com/projelerimiz/"
+      },
+      {
+        "src": "https://kamerareklam.com/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-11-at-09.36.03.jpeg",
+        "source": "https://kamerareklam.com/projelerimiz/"
+      },
+      {
+        "src": "https://kamerareklam.com/wp-content/uploads/2024/10/FINAL-OKULLARI-SAHNE-CALISMASI.jpg",
+        "source": "https://kamerareklam.com/projelerimiz/"
+      }
+    ]
+  },
+  "adais aydinlatma ve elektrik|adais.com.tr": {
+    "kind": "project",
+    "source": "https://adais.com.tr/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://adais.com.tr/wp-content/uploads/2018/09/IMG-20220104-WA0027.jpg",
+        "source": "https://adais.com.tr/projects/abdulhamid-han-camii/"
+      },
+      {
+        "src": "https://adais.com.tr/wp-content/uploads/2022/01/IMG-20220104-WA0001.jpg",
+        "source": "https://adais.com.tr/projects/fabrika-ic-aydinlatma/"
+      },
+      {
+        "src": "https://adais.com.tr/wp-content/uploads/2016/08/IMG-20220104-WA0007.jpg",
+        "source": "https://adais.com.tr/projects/is-merkezi-dis-aydinlatma/"
+      }
+    ]
   }
 }

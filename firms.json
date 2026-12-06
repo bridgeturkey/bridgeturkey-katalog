@@ -4134,5 +4134,46 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.kass.com.tr/IMG-20240529-WA0117.jpg"
+  },
+  {
+    "name": "Altay Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Sakarya",
+    "location": "Zirai Aletler Sanayi Sitesi, 1265. Sokak, C Blok No:10–12, Adapazarı, Sakarya",
+    "phone": "+90 532 776 28 90",
+    "email": "info@altaybranda.com",
+    "website": "https://altaybranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://altaybranda.com/img/projects/altay_branda_004.jpg"
+  },
+  {
+    "name": "Kamera Reklam & Dekorasyon",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Erzurum",
+    "location": "Saltuklu Mahallesi, Atalay Caddesi, Balsoy 2 Apartmanı Altı No:62A, Aziziye, Erzurum",
+    "phone": "+90 532 466 09 55",
+    "email": "ajanskamera@gmail.com",
+    "website": "https://kamerareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kamerareklam.com/wp-content/uploads/2024/10/SPX-SARIKAMIS-MAGAZASI.jpg",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Adais Aydınlatma ve Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Adana",
+    "location": "Onur Mahallesi, Turhan Cemal Beriker Bulvarı, Kiza İş Merkezi No:437/3, A2 Blok İşyeri No:11, Seyhan, Adana",
+    "phone": "+90 322 429 50 00",
+    "email": "",
+    "website": "https://adais.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adais.com.tr/wp-content/uploads/2018/09/IMG-20220104-WA0027.jpg",
+    "sector_sr": "Rasveta i elektrika"
   }
 ]
