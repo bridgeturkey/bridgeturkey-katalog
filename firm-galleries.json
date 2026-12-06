@@ -7955,5 +7955,35 @@
         "source": "https://www.iparsan.com/uretim"
       }
     ]
+  },
+  "royal garden peyzaj mimarlik|royalcim.com": {
+    "kind": "project",
+    "source": "https://www.royalcim.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.royalcim.com/assets/lake-look-sapanca.webp",
+        "source": "https://www.royalcim.com/projeler/"
+      },
+      {
+        "src": "https://www.royalcim.com/assets/hayat-holding.webp",
+        "source": "https://www.royalcim.com/projeler/"
+      },
+      {
+        "src": "https://www.royalcim.com/assets/nils-dome-sapanca.webp",
+        "source": "https://www.royalcim.com/projeler/"
+      },
+      {
+        "src": "https://www.royalcim.com/assets/sapanca-kirkpinar.webp",
+        "source": "https://www.royalcim.com/projeler/"
+      },
+      {
+        "src": "https://www.royalcim.com/assets/projects/esentepe-01.webp",
+        "source": "https://www.royalcim.com/projeler/"
+      },
+      {
+        "src": "https://www.royalcim.com/assets/projects/happy-01.webp",
+        "source": "https://www.royalcim.com/projeler/"
+      }
+    ]
   }
 }
