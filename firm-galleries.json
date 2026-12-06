@@ -8481,5 +8481,23 @@
         "source": "https://bivanreklam.com/"
       }
     ]
+  },
+  "talyum endustriyel mutfak ekipmanlari|talyummutfak.com": {
+    "kind": "product",
+    "source": "https://www.talyummutfak.com/",
+    "photos": [
+      {
+        "src": "https://www.talyummutfak.com/wp-content/uploads/2021/06/talyum-fritoz-sepetleri-768x576.jpeg",
+        "source": "https://www.talyummutfak.com/"
+      },
+      {
+        "src": "https://www.talyummutfak.com/wp-content/uploads/2021/06/kalayli-fritoz-tepsi-imalathanesi-768x576.jpeg",
+        "source": "https://www.talyummutfak.com/"
+      },
+      {
+        "src": "https://www.talyummutfak.com/wp-content/uploads/2021/06/talyum-endustriyel-fabrika-uretim-tesisi-768x576.jpeg",
+        "source": "https://www.talyummutfak.com/"
+      }
+    ]
   }
 }
