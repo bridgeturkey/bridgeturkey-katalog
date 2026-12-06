@@ -8587,5 +8587,23 @@
         "source": "https://otomatikkapikastamonu.com.tr/"
       }
     ]
+  },
+  "ozkara mobilya|ozkaramobilya.com": {
+    "kind": "project",
+    "source": "https://www.ozkaramobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.ozkaramobilya.com/assets/img/gallery/speech-client1.jpg",
+        "source": "https://www.ozkaramobilya.com/"
+      },
+      {
+        "src": "https://www.ozkaramobilya.com/assets/img/gallery/speech-client2.jpg",
+        "source": "https://www.ozkaramobilya.com/"
+      },
+      {
+        "src": "https://www.ozkaramobilya.com/assets/img/gallery/speech-client4.jpg",
+        "source": "https://www.ozkaramobilya.com/"
+      }
+    ]
   }
 }
