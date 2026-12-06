@@ -8633,5 +8633,27 @@
         "source": "https://www.mebasan.com.tr/elektronik-baskul-imalati/"
       }
     ]
+  },
+  "trabzon tente pergole|tentetrabzon.com": {
+    "kind": "project",
+    "source": "https://tentetrabzon.com/",
+    "photos": [
+      {
+        "src": "https://tentetrabzon.com/wp-content/uploads/2025/06/IMG-20250604-WA0027-1-scaled.jpg",
+        "source": "https://tentetrabzon.com/"
+      },
+      {
+        "src": "https://tentetrabzon.com/wp-content/uploads/2025/06/2024-05-10.webp",
+        "source": "https://tentetrabzon.com/"
+      },
+      {
+        "src": "https://tentetrabzon.com/wp-content/uploads/2025/06/2024-01-05.webp",
+        "source": "https://tentetrabzon.com/"
+      },
+      {
+        "src": "https://tentetrabzon.com/wp-content/uploads/2025/06/IMG-20250604-WA0022-scaled.jpg",
+        "source": "https://tentetrabzon.com/"
+      }
+    ]
   }
 }
