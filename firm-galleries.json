@@ -9519,5 +9519,49 @@
         "source": "https://www.neiwel.com/ahsap-oymali-mobilya/oymali-mobilya/dolap-ve-vitrin"
       }
     ]
+  },
+  "ozturk branda|ozturkbranda.com": {
+    "kind": "project",
+    "source": "https://www.ozturkbranda.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.ozturkbranda.com/_next/image?url=https%3A%2F%2Fozturkbranda-media.tolgaberk.workers.dev%2Fm%2Fu1794598798%2F02.jpg&w=3840&q=75",
+        "source": "https://www.ozturkbranda.com/galeri"
+      },
+      {
+        "src": "https://www.ozturkbranda.com/_next/image?url=%2Fgaleri%2Fpergola-tente-94.jpg&w=3840&q=75",
+        "source": "https://www.ozturkbranda.com/"
+      },
+      {
+        "src": "https://www.ozturkbranda.com/_next/image?url=%2Fgaleri%2Fmafsalli-tente-16.jpg&w=3840&q=75",
+        "source": "https://www.ozturkbranda.com/"
+      },
+      {
+        "src": "https://www.ozturkbranda.com/_next/image?url=%2Fgaleri%2Fpergola-tente-24.jpg&w=3840&q=75",
+        "source": "https://www.ozturkbranda.com/"
+      }
+    ]
+  },
+  "goltas hazir beton|goltasbeton.com.tr": {
+    "kind": "project",
+    "source": "https://www.goltasbeton.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://kntnt.goltasbeton.com.tr/storage/sayfalar/23_1777038483.webp",
+        "source": "https://www.goltasbeton.com.tr/galeri"
+      },
+      {
+        "src": "https://kntnt.goltasbeton.com.tr/storage/sayfalar/24_1777038486.webp",
+        "source": "https://www.goltasbeton.com.tr/galeri"
+      },
+      {
+        "src": "https://kntnt.goltasbeton.com.tr/storage/sayfalar/25_1777038489.webp",
+        "source": "https://www.goltasbeton.com.tr/galeri"
+      },
+      {
+        "src": "https://kntnt.goltasbeton.com.tr/storage/sayfalar/IMG-20200702-WA0027%402x_1742818731.webp",
+        "source": "https://www.goltasbeton.com.tr/galeri"
+      }
+    ]
   }
 }
