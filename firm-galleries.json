@@ -4615,28 +4615,6 @@
       }
     ]
   },
-  "bahce urunleri aydinlatma|yakanaydinlatma.com": {
-    "kind": "product",
-    "source": "https://www.yakanaydinlatma.com/kazikli-sise-cam-prizmatik",
-    "photos": [
-      {
-        "src": "https://www.yakanaydinlatma.com/yuklemeler/urun/7316-kazikli-sise-cam-prizmatik-gorsel-2-aksam-peyzaj-ana-v1.jpg",
-        "source": "https://www.yakanaydinlatma.com/kazikli-sise-cam-prizmatik"
-      },
-      {
-        "src": "https://www.yakanaydinlatma.com/yuklemeler/d-urun/7316-kazikli-sise-cam-prizmatik-gorsel-1-gunduz-yeni-kazik-v2.jpg",
-        "source": "https://www.yakanaydinlatma.com/kazikli-sise-cam-prizmatik"
-      },
-      {
-        "src": "https://www.yakanaydinlatma.com/yuklemeler/d-urun/ya-87024-garden-path-led-lighting-application-20261119.webp",
-        "source": "https://www.yakanaydinlatma.com/modern-konik-armaturlu-led-aydinlatma-diregi"
-      },
-      {
-        "src": "https://www.yakanaydinlatma.com/yuklemeler/d-urun/ya-87024-conical-led-luminaire-head-optical-lens-detail-20261119.webp",
-        "source": "https://www.yakanaydinlatma.com/modern-konik-armaturlu-led-aydinlatma-diregi"
-      }
-    ]
-  },
   "comm led|comm.com.tr": {
     "kind": "project",
     "source": "https://www.comm.com.tr/tr/uygulamalarimiz",
@@ -8897,6 +8875,90 @@
       {
         "src": "https://www.ar-daplastik.com/assets/files/widgets/widget-0-831.png",
         "source": "https://www.ar-daplastik.com/"
+      }
+    ]
+  },
+  "kahve dunyasi|kahvedunyasi.com": {
+    "kind": "product",
+    "source": "https://www.kahvedunyasi.com/",
+    "photos": [
+      {
+        "src": "https://kd-prod.sm.mncdn.com/product/image/47322f9.jpg",
+        "source": "https://www.kahvedunyasi.com/"
+      },
+      {
+        "src": "https://kd-prod.sm.mncdn.com/product/image/c9d44ff.jpg",
+        "source": "https://www.kahvedunyasi.com/"
+      },
+      {
+        "src": "https://kd-prod.sm.mncdn.com/product/image/03b414a.jpg",
+        "source": "https://www.kahvedunyasi.com/"
+      }
+    ]
+  },
+  "fonelight | bahce urunleri aydinlatma|fonelight.com": {
+    "kind": "product",
+    "source": "https://fonelight.com/tr/kurumsal/referanslar/",
+    "photos": [
+      {
+        "src": "https://fonelight.com/_astro/fonelight-references-breadcrumb.CMvOjd_O.webp",
+        "source": "https://fonelight.com/tr/kurumsal/referanslar/"
+      }
+    ]
+  },
+  "sanko tekstil|sankotextile.com": {
+    "kind": "product",
+    "source": "https://www.sankotextile.com/tr/hakkimizda/uretim/",
+    "photos": [
+      {
+        "src": "https://www.sankotextile.com/img/production_banner.jpg",
+        "source": "https://www.sankotextile.com/tr/hakkimizda/uretim/"
+      },
+      {
+        "src": "https://www.sankotextile.com/img/sanko_production_spinning.jpg",
+        "source": "https://www.sankotextile.com/tr/hakkimizda/uretim/"
+      },
+      {
+        "src": "https://www.sankotextile.com/img/sanko_production_circular-knitting.jpg",
+        "source": "https://www.sankotextile.com/tr/hakkimizda/uretim/"
+      },
+      {
+        "src": "https://www.sankotextile.com/img/production-detail_fabric-dyehouse.jpg",
+        "source": "https://www.sankotextile.com/tr/hakkimizda/uretim/"
+      },
+      {
+        "src": "https://www.sankotextile.com/img/sanko_production_printing.jpg",
+        "source": "https://www.sankotextile.com/tr/hakkimizda/uretim/"
+      }
+    ]
+  },
+  "arsan textile|arsantextile.com": {
+    "kind": "product",
+    "source": "https://www.arsantextile.com/hizmet/textil",
+    "photos": [
+      {
+        "src": "https://www.arsantextile.com/tema/genel/assets/img/l424242.jpg",
+        "source": "https://www.arsantextile.com/hizmet/textil"
+      },
+      {
+        "src": "https://www.arsantextile.com/tema/genel/assets/img/l141414.jpg",
+        "source": "https://www.arsantextile.com/hizmet/textil"
+      },
+      {
+        "src": "https://www.arsantextile.com/tema/genel/assets/img/l4444444444.jpg",
+        "source": "https://www.arsantextile.com/hizmet/textil"
+      },
+      {
+        "src": "https://www.arsantextile.com/tema/genel/assets/img/orguterbiyekumass.jpg",
+        "source": "https://www.arsantextile.com/hizmet/textil"
+      },
+      {
+        "src": "https://www.arsantextile.com/tema/genel/assets/img/dokumakumastebiyse.jpg",
+        "source": "https://www.arsantextile.com/hizmet/textil"
+      },
+      {
+        "src": "https://www.arsantextile.com/tema/genel/assets/img/iplik%20boya%202.jpg",
+        "source": "https://www.arsantextile.com/hizmet/textil"
       }
     ]
   }
