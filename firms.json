@@ -4555,5 +4555,46 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.royalcim.com/assets/lake-look-sapanca.webp",
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "EMS Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Dudullu Organize Sanayi Bölgesi, Baraj Yolu Caddesi No:7 Kat:1, 34775 Ümraniye, İstanbul",
+    "phone": "+90 216 661 55 66",
+    "email": "satis@emselektronik.com",
+    "website": "https://www.emselektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emselektronik.com/wp-content/uploads/2016/05/ems-urun-2-1.jpg"
+  },
+  {
+    "name": "PeyzajTrabzon",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Trabzon",
+    "location": "Namık Kemal Mahallesi, 1451. Sokak No:5, 61250 Yomra, Trabzon",
+    "phone": "+90 535 481 76 24",
+    "email": "info@peyzajtrabzon.com",
+    "website": "https://www.peyzajtrabzon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.peyzajtrabzon.com/wp-content/uploads/2026/11/IMG20240705082912-1024x457.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Krom Türk",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Antalya",
+    "location": "S.S. Antalya Esnaflar Küçük Sanayi Sitesi, Gaziler Mahallesi, 256. Sokak No:4G, Kepez, Antalya",
+    "phone": "+90 533 947 46 64",
+    "email": "",
+    "website": "https://kromturk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kromturk.com.tr/wp-content/uploads/on-yikama-ve-ozonlu-yikama-cift-750x750.webp",
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

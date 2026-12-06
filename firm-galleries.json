@@ -7985,5 +7985,75 @@
         "source": "https://www.royalcim.com/projeler/"
       }
     ]
+  },
+  "ems elektronik|emselektronik.com": {
+    "kind": "product",
+    "source": "https://www.emselektronik.com/uretim/",
+    "photos": [
+      {
+        "src": "https://www.emselektronik.com/wp-content/uploads/2016/05/ems-urun-2-1.jpg",
+        "source": "https://www.emselektronik.com/uretim/"
+      },
+      {
+        "src": "https://www.emselektronik.com/wp-content/uploads/2016/05/ems-urun-1-1.jpg",
+        "source": "https://www.emselektronik.com/uretim/"
+      },
+      {
+        "src": "https://www.emselektronik.com/wp-content/uploads/2016/05/ems-urun-3-1.jpg",
+        "source": "https://www.emselektronik.com/uretim/"
+      },
+      {
+        "src": "https://www.emselektronik.com/wp-content/uploads/2016/05/ems-urun-4-1.jpg",
+        "source": "https://www.emselektronik.com/uretim/"
+      },
+      {
+        "src": "https://www.emselektronik.com/wp-content/uploads/2016/05/ems-urun-5-1.jpg",
+        "source": "https://www.emselektronik.com/uretim/"
+      }
+    ]
+  },
+  "peyzajtrabzon|peyzajtrabzon.com": {
+    "kind": "project",
+    "source": "https://www.peyzajtrabzon.com/",
+    "photos": [
+      {
+        "src": "https://www.peyzajtrabzon.com/wp-content/uploads/2026/11/IMG20240705082912-1024x457.jpg",
+        "source": "https://www.peyzajtrabzon.com/"
+      },
+      {
+        "src": "https://www.peyzajtrabzon.com/wp-content/uploads/2026/11/20240408_163409-1024x461.jpg",
+        "source": "https://www.peyzajtrabzon.com/"
+      },
+      {
+        "src": "https://www.peyzajtrabzon.com/wp-content/uploads/2026/11/IMG20240810124544-1024x457.jpg",
+        "source": "https://www.peyzajtrabzon.com/"
+      },
+      {
+        "src": "https://www.peyzajtrabzon.com/wp-content/uploads/2026/11/IMG20241011152915-1024x457.jpg",
+        "source": "https://www.peyzajtrabzon.com/"
+      },
+      {
+        "src": "https://www.peyzajtrabzon.com/wp-content/uploads/2026/11/20230517_173527-1024x461.jpg",
+        "source": "https://www.peyzajtrabzon.com/"
+      },
+      {
+        "src": "https://www.peyzajtrabzon.com/wp-content/uploads/2026/11/20240521_180503-1024x461.jpg",
+        "source": "https://www.peyzajtrabzon.com/"
+      }
+    ]
+  },
+  "krom turk|kromturk.com.tr": {
+    "kind": "product",
+    "source": "https://kromturk.com.tr/",
+    "photos": [
+      {
+        "src": "https://kromturk.com.tr/wp-content/uploads/on-yikama-ve-ozonlu-yikama-cift-750x750.webp",
+        "source": "https://kromturk.com.tr/product/ozonlu-sebze-meyve-yikama-ozonlama-sistemi-cift-evyeli-140x90x85cm-280cm-lik-set/"
+      },
+      {
+        "src": "https://kromturk.com.tr/wp-content/uploads/on-yikama-ve-ozonlu-yikama-tekli-paslanmaz-metal-750x750.webp",
+        "source": "https://kromturk.com.tr/product/ozonlu-sebze-meyve-yikama-ozonlama-sistemi-tek-evyeli-160x90x85cm/"
+      }
+    ]
   }
 }
