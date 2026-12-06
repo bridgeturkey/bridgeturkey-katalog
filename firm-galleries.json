@@ -8655,5 +8655,27 @@
         "source": "https://tentetrabzon.com/"
       }
     ]
+  },
+  "adl tabela reklam ajansi|malatyareklamtabela.com": {
+    "kind": "project",
+    "source": "https://www.malatyareklamtabela.com/",
+    "photos": [
+      {
+        "src": "https://www.malatyareklamtabela.com/src/assets/images/tabela/led-totem-tabela.jpg",
+        "source": "https://www.malatyareklamtabela.com/"
+      },
+      {
+        "src": "https://www.malatyareklamtabela.com/src/assets/images/tabela/neon-led-tabela.jpg",
+        "source": "https://www.malatyareklamtabela.com/"
+      },
+      {
+        "src": "https://www.malatyareklamtabela.com/src/assets/images/tabela/dijital-ekran-tabela.jpg",
+        "source": "https://www.malatyareklamtabela.com/"
+      },
+      {
+        "src": "https://www.malatyareklamtabela.com/src/assets/images/tabela/plexi-tabela.jpg",
+        "source": "https://www.malatyareklamtabela.com/"
+      }
+    ]
   }
 }
