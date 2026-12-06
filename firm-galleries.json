@@ -8085,5 +8085,31 @@
         "source": "https://tanaydinlatma.com/proje/aksaray-belediyesi/"
       }
     ]
+  },
+  "bilsel plastik|bilselplastik.com": {
+    "kind": "product",
+    "source": "https://bilselplastik.com/",
+    "photos": [
+      {
+        "src": "https://bilselplastik.com/uploads/images/laguna/peurunlerslider1.png",
+        "source": "https://bilselplastik.com/"
+      },
+      {
+        "src": "https://bilselplastik.com/uploads/images/laguna/kesimindex.png",
+        "source": "https://bilselplastik.com/"
+      },
+      {
+        "src": "https://bilselplastik.com/uploads/images/laguna/pplevhaindex.png",
+        "source": "https://bilselplastik.com/"
+      },
+      {
+        "src": "https://bilselplastik.com/uploads/images/laguna/pom.png",
+        "source": "https://bilselplastik.com/"
+      },
+      {
+        "src": "https://bilselplastik.com/uploads/images/urunler/kesim2.jpg",
+        "source": "https://bilselplastik.com/"
+      }
+    ]
   }
 }
