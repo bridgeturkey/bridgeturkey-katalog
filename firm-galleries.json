@@ -8775,5 +8775,49 @@
         "source": "https://konyaevranevdenevenakliye.com/#galeri"
       }
     ]
+  },
+  "es nakliyat|esnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.esnakliyat.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.esnakliyat.com.tr/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-01-at-20.23.27.jpeg",
+        "source": "https://www.esnakliyat.com.tr/"
+      },
+      {
+        "src": "https://www.esnakliyat.com.tr/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-01-at-20.23.31.jpeg",
+        "source": "https://www.esnakliyat.com.tr/"
+      },
+      {
+        "src": "https://www.esnakliyat.com.tr/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-01-at-20.23.28.jpeg",
+        "source": "https://www.esnakliyat.com.tr/"
+      }
+    ]
+  },
+  "seven nakliyat|sevennakliyat.com": {
+    "kind": "project",
+    "source": "https://www.sevennakliyat.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.sevennakliyat.com/wp-content/uploads/2025/10/c91ea7e7-ddc4-4859-83ff-baa9a36f9528.jpeg",
+        "source": "https://www.sevennakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.sevennakliyat.com/wp-content/uploads/2025/10/5-1.jpg",
+        "source": "https://www.sevennakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.sevennakliyat.com/wp-content/uploads/2025/10/c12aaffd-022d-4dfb-99ab-1791cb7c3cab.jpeg",
+        "source": "https://www.sevennakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.sevennakliyat.com/wp-content/uploads/2025/10/918d0ab0-8585-41be-80c2-d82427dfd492.jpeg",
+        "source": "https://www.sevennakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.sevennakliyat.com/wp-content/uploads/2025/10/10636026-17b0-4ccb-9728-a15095c10026.jpeg",
+        "source": "https://www.sevennakliyat.com/galeri/"
+      }
+    ]
   }
 }

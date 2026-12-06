@@ -5055,5 +5055,43 @@
       "en": "Home moves · Furniture lift · Intercity moves",
       "sr": "Selidbe · Spoljni lift · Međugradske selidbe"
     }
+  },
+  {
+    "name": "ES Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İzmir",
+    "location": "Fırat Mahallesi, Buca, İzmir",
+    "phone": "+90 532 602 00 33",
+    "email": "info@esnakliyat.com.tr",
+    "website": "https://www.esnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.esnakliyat.com.tr/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-01-at-20.23.27.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehirler arası parça eşya taşıma · Eşya depolama",
+      "en": "Intercity small moves · Furniture storage",
+      "sr": "Međugradski prevoz pojedinačnih stvari · Skladištenje stvari"
+    }
+  },
+  {
+    "name": "Seven Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Aydın",
+    "location": "Kemer Mahallesi, Turgut Özal Bulvarı No:42, Efeler, Aydın",
+    "phone": "+90 552 341 30 00",
+    "email": "info@sevennakliyat.com",
+    "website": "https://www.sevennakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sevennakliyat.com/wp-content/uploads/2025/10/c91ea7e7-ddc4-4859-83ff-baa9a36f9528.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve nakliye · Ofis taşıma · Asansör kiralama",
+      "en": "Home moves · Office moves · Furniture lift hire",
+      "sr": "Selidbe stanova · Selidbe kancelarija · Iznajmljivanje lifta za nameštaj"
+    }
   }
 ]
