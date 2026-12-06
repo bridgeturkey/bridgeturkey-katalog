@@ -8055,5 +8055,35 @@
         "source": "https://kromturk.com.tr/product/ozonlu-sebze-meyve-yikama-ozonlama-sistemi-tek-evyeli-160x90x85cm/"
       }
     ]
+  },
+  "tan aydinlatma|tanaydinlatma.com": {
+    "kind": "project",
+    "source": "https://tanaydinlatma.com/projeler/",
+    "photos": [
+      {
+        "src": "https://tanaydinlatma.com/wp-content/uploads/2020/02/atasehir-belediyesi-8.png",
+        "source": "https://tanaydinlatma.com/proje/atasehir-belediyesi/"
+      },
+      {
+        "src": "https://tanaydinlatma.com/wp-content/uploads/2020/02/babaeski-belediyesi-3.jpg",
+        "source": "https://tanaydinlatma.com/proje/babaeski-belediyesi/"
+      },
+      {
+        "src": "https://tanaydinlatma.com/wp-content/uploads/2020/02/balikesir-belediyesi-3.jpg",
+        "source": "https://tanaydinlatma.com/projeler/"
+      },
+      {
+        "src": "https://tanaydinlatma.com/wp-content/uploads/2020/02/bahcesehir-belediyesi-1.jpg",
+        "source": "https://tanaydinlatma.com/projeler/"
+      },
+      {
+        "src": "https://tanaydinlatma.com/wp-content/uploads/2020/02/besiktas-belediyesi-2.jpg",
+        "source": "https://tanaydinlatma.com/proje/besiktas-belediyesi/"
+      },
+      {
+        "src": "https://tanaydinlatma.com/wp-content/uploads/2020/02/aksaray-belediyesi-10.jpg",
+        "source": "https://tanaydinlatma.com/proje/aksaray-belediyesi/"
+      }
+    ]
   }
 }
