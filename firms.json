@@ -4691,5 +4691,32 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ercansoy.com.tr/storage/2026/03/verim.jpg"
+  },
+  {
+    "name": "MCE Ahşap",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Konya",
+    "location": "Fevziçakmak Mahallesi, Özkafa Sokak No:109, Karatay, Konya",
+    "phone": "+90 531 902 54 92",
+    "email": "info@mcewoodencrafts.com",
+    "website": "https://mcewoodencrafts.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mcewoodencrafts.com/Resimler/mce-proje-gorsel_2.webp",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Hilas Elektrikli Ev Aletleri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Tekirdağ",
+    "location": "Sağlık Mahallesi, Kabak Sokak No:71, 59950 Ergene, Tekirdağ",
+    "phone": "+90 505 127 38 25",
+    "email": "info@hilas.com.tr",
+    "website": "https://www.hilas.com.tr/urunler",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hilas.com.tr/tema/genel/uploads/urunler/katagoriler/VESUS%20TOST.png"
   }
 ]

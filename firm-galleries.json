@@ -8241,5 +8241,49 @@
         "source": "https://ercansoy.com.tr/uretim/"
       }
     ]
+  },
+  "mce ahsap|mcewoodencrafts.com": {
+    "kind": "project",
+    "source": "https://mcewoodencrafts.com/tr/",
+    "photos": [
+      {
+        "src": "https://mcewoodencrafts.com/Resimler/mce-proje-gorsel_2.webp",
+        "source": "https://mcewoodencrafts.com/tr/projelerimiz"
+      },
+      {
+        "src": "https://mcewoodencrafts.com/Resimler/KAPI%2010.webp",
+        "source": "https://mcewoodencrafts.com/tr/"
+      },
+      {
+        "src": "https://mcewoodencrafts.com/Resimler/KAPI%205.webp",
+        "source": "https://mcewoodencrafts.com/tr/"
+      },
+      {
+        "src": "https://mcewoodencrafts.com/Resimler/IMG_0210.webp",
+        "source": "https://mcewoodencrafts.com/tr/projelerimiz"
+      },
+      {
+        "src": "https://mcewoodencrafts.com/Resimler/IMG_7902.webp",
+        "source": "https://mcewoodencrafts.com/tr/"
+      },
+      {
+        "src": "https://mcewoodencrafts.com/Resimler/KAPI%206.webp",
+        "source": "https://mcewoodencrafts.com/tr/"
+      }
+    ]
+  },
+  "hilas elektrikli ev aletleri|hilas.com.tr": {
+    "kind": "product",
+    "source": "https://www.hilas.com.tr/urunler",
+    "photos": [
+      {
+        "src": "https://www.hilas.com.tr/tema/genel/uploads/urunler/katagoriler/VESUS%20TOST.png",
+        "source": "https://www.hilas.com.tr/urunler"
+      },
+      {
+        "src": "https://www.hilas.com.tr/tema/genel/uploads/kategoriler/kapak/soba4.png",
+        "source": "https://www.hilas.com.tr/urunler"
+      }
+    ]
   }
 }
