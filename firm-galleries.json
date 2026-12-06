@@ -8111,5 +8111,95 @@
         "source": "https://bilselplastik.com/"
       }
     ]
+  },
+  "som tekstil|somtextile.com": {
+    "kind": "product",
+    "source": "https://somtextile.com/tr/urunler/",
+    "photos": [
+      {
+        "src": "https://somtextile.com/wp-content/uploads/2024/04/0301_Dokuma_Ambalaj-Battaniyesi-990x990.jpg",
+        "source": "https://somtextile.com/tr/urunler/"
+      },
+      {
+        "src": "https://somtextile.com/wp-content/uploads/2024/04/0101_Nonwoven_Ambalaj_Battaniyesi-990x990.jpg",
+        "source": "https://somtextile.com/tr/urunler/"
+      },
+      {
+        "src": "https://somtextile.com/wp-content/uploads/2024/04/0401_Hurc_Ambalaj_Battaniyesi-990x990.jpg",
+        "source": "https://somtextile.com/tr/urunler/"
+      },
+      {
+        "src": "https://somtextile.com/wp-content/uploads/2024/04/0501_Temizlik_Bezi-990x990.jpg",
+        "source": "https://somtextile.com/tr/urunler/"
+      },
+      {
+        "src": "https://somtextile.com/wp-content/uploads/2024/04/0601_Boyaci_Kecesi-990x990.jpg",
+        "source": "https://somtextile.com/tr/urunler/"
+      },
+      {
+        "src": "https://somtextile.com/wp-content/uploads/2024/04/0701_Sungerli_Kece-990x990.jpg",
+        "source": "https://somtextile.com/tr/urunler/"
+      }
+    ]
+  },
+  "oskar reklam|oskarreklam.com": {
+    "kind": "project",
+    "source": "https://oskarreklam.com/",
+    "photos": [
+      {
+        "src": "https://oskarreklam.com/media/slider/uploads/whatsapp-image-2026-09-10-at-200821-1-gnmhfk3t.jpeg",
+        "source": "https://oskarreklam.com/"
+      },
+      {
+        "src": "https://oskarreklam.com/media/slider/uploads/whatsapp-image-2026-08-15-at-125955-1-q7omq9gc.jpeg",
+        "source": "https://oskarreklam.com/"
+      },
+      {
+        "src": "https://oskarreklam.com/media/slider/uploads/whatsapp-image-2026-11-28-at-175028-1-ebf1vl72.jpeg",
+        "source": "https://oskarreklam.com/"
+      },
+      {
+        "src": "https://oskarreklam.com/media/slider/uploads/img-0737-igejyvjv.jpg",
+        "source": "https://oskarreklam.com/"
+      },
+      {
+        "src": "https://oskarreklam.com/media/slider/uploads/7518f296-8b53-4f17-8376-541736421f56-br4hksss.jpg",
+        "source": "https://oskarreklam.com/"
+      },
+      {
+        "src": "https://oskarreklam.com/media/slider/uploads/c8d44e01-2a83-4004-9bbb-ef88dc729ed7-hs13y9xc.jpg",
+        "source": "https://oskarreklam.com/"
+      }
+    ]
+  },
+  "hartama mobilya|hartama.com.tr": {
+    "kind": "project",
+    "source": "https://www.hartama.com.tr/referanslar",
+    "photos": [
+      {
+        "src": "https://www.hartama.com.tr/uploads/projects/regnum-carya-golf-spa-resort-01-md.webp",
+        "source": "https://www.hartama.com.tr/referans/regnum-carya-golf-spa-resort"
+      },
+      {
+        "src": "https://www.hartama.com.tr/uploads/projects/regnum-carya-golf-spa-resort-04-sm.webp",
+        "source": "https://www.hartama.com.tr/referans/regnum-carya-golf-spa-resort"
+      },
+      {
+        "src": "https://www.hartama.com.tr/uploads/projects/regnum-carya-golf-spa-resort-06-sm.webp",
+        "source": "https://www.hartama.com.tr/referans/regnum-carya-golf-spa-resort"
+      },
+      {
+        "src": "https://www.hartama.com.tr/uploads/projects/regnum-carya-golf-spa-resort-07-sm.webp",
+        "source": "https://www.hartama.com.tr/referans/regnum-carya-golf-spa-resort"
+      },
+      {
+        "src": "https://www.hartama.com.tr/uploads/projects/amadi-park-amsterdam-04-sm.webp",
+        "source": "https://www.hartama.com.tr/referans/amadi-park-amsterdam"
+      },
+      {
+        "src": "https://www.hartama.com.tr/uploads/projects/amadi-park-amsterdam-02-sm.webp",
+        "source": "https://www.hartama.com.tr/referans/amadi-park-amsterdam"
+      }
+    ]
   }
 }

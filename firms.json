@@ -4624,5 +4624,45 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://bilselplastik.com/uploads/images/laguna/peurunlerslider1.png",
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Som Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi, 101. Cadde No:33, Uşak",
+    "phone": "+90 276 266 72 38",
+    "email": "info@somtextile.com",
+    "website": "https://somtextile.com/tr/urunler/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://somtextile.com/wp-content/uploads/2024/04/0301_Dokuma_Ambalaj-Battaniyesi-990x990.jpg"
+  },
+  {
+    "name": "Oskar Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Konya",
+    "location": "Hacı Yusuf Mescit Mahallesi, Efsaneli Sokak No:5, Konya",
+    "phone": "+90 332 342 26 03",
+    "email": "info@oskarreklam.com",
+    "website": "https://oskarreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oskarreklam.com/media/slider/uploads/whatsapp-image-2026-09-10-at-200821-1-gnmhfk3t.jpeg",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Hartama Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Seyrantepe Mahallesi, Keklik Sokak No:8, Kağıthane, İstanbul",
+    "phone": "+90 212 278 74 82",
+    "email": "info@hartama.com.tr",
+    "website": "https://www.hartama.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hartama.com.tr/uploads/projects/regnum-carya-golf-spa-resort-01-md.webp"
   }
 ]
