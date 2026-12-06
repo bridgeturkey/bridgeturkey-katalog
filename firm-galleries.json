@@ -9479,5 +9479,45 @@
         "source": "https://www.otoconta.com.tr/"
       }
     ]
+  },
+  "ulukal · ulutas kalsit|ulutaskalsit.com": {
+    "kind": "project",
+    "source": "https://ulutaskalsit.com/galeri",
+    "photos": [
+      {
+        "src": "https://ulutaskalsit.com/uploads/2026/10/dEkTfNAIUwNRYOM-.webp",
+        "source": "https://ulutaskalsit.com/galeri"
+      },
+      {
+        "src": "https://ulutaskalsit.com/uploads/2026/09/d9lhR--bs4NabmRj.webp",
+        "source": "https://ulutaskalsit.com/galeri"
+      },
+      {
+        "src": "https://ulutaskalsit.com/uploads/2026/10/0JtEE-mo_fgcswqP.jpg",
+        "source": "https://ulutaskalsit.com/galeri"
+      },
+      {
+        "src": "https://ulutaskalsit.com/uploads/2026/09/HfPx4wwl9JjsHRJN.webp",
+        "source": "https://ulutaskalsit.com/galeri"
+      },
+      {
+        "src": "https://ulutaskalsit.com/uploads/2026/10/XF2VxEKCOuNm1z0y.webp",
+        "source": "https://ulutaskalsit.com/galeri"
+      }
+    ]
+  },
+  "neiwel ahsap mobilya|neiwel.com": {
+    "kind": "product",
+    "source": "https://www.neiwel.com/ahsap-oymali-mobilya/oymali-mobilya/dolap-ve-vitrin",
+    "photos": [
+      {
+        "src": "https://www.neiwel.com/img/products/small/neiweldk4001-neiwel-hun-dolap--2-_22.01.2024_d480305.jpg",
+        "source": "https://www.neiwel.com/ahsap-oymali-mobilya/oymali-mobilya/dolap-ve-vitrin"
+      },
+      {
+        "src": "https://www.neiwel.com/img/products/small/neiweldk4001-neiwel-hun-dolap_22.01.2024_aefba2b.jpg",
+        "source": "https://www.neiwel.com/ahsap-oymali-mobilya/oymali-mobilya/dolap-ve-vitrin"
+      }
+    ]
   }
 }
