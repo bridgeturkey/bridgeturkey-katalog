@@ -9045,5 +9045,45 @@
         "source": "https://www.tunahanmobilya.com.tr/calismalar"
       }
     ]
+  },
+  "yucel celik kapi|yucelcelikkapi.com.tr": {
+    "kind": "product",
+    "source": "https://www.yucelcelikkapi.com.tr/gallery.php?i=1&lang=tr",
+    "photos": [
+      {
+        "src": "https://www.yucelcelikkapi.com.tr/images/gallery/1/1-8-l.jpg",
+        "source": "https://www.yucelcelikkapi.com.tr/gallery.php?i=1&lang=tr"
+      },
+      {
+        "src": "https://www.yucelcelikkapi.com.tr/images/gallery/1/1-11-l.jpg",
+        "source": "https://www.yucelcelikkapi.com.tr/gallery.php?i=1&lang=tr"
+      },
+      {
+        "src": "https://www.yucelcelikkapi.com.tr/images/gallery/1/1-12-l.jpg",
+        "source": "https://www.yucelcelikkapi.com.tr/gallery.php?i=1&lang=tr"
+      }
+    ]
+  },
+  "dogan yapi market|xn--doankereste-utb.com.tr": {
+    "kind": "product",
+    "source": "https://xn--doankereste-utb.com.tr/",
+    "photos": [
+      {
+        "src": "https://xn--doankereste-utb.com.tr/images/kereste-sevkiyat-1.jpg",
+        "source": "https://xn--doankereste-utb.com.tr/"
+      },
+      {
+        "src": "https://xn--doankereste-utb.com.tr/images/kereste-sevkiyat-2.jpg",
+        "source": "https://xn--doankereste-utb.com.tr/"
+      },
+      {
+        "src": "https://xn--doankereste-utb.com.tr/images/demir-sevkiyat.jpg",
+        "source": "https://xn--doankereste-utb.com.tr/"
+      },
+      {
+        "src": "https://xn--doankereste-utb.com.tr/images/plywood-sevkiyat-a.jpg",
+        "source": "https://xn--doankereste-utb.com.tr/"
+      }
+    ]
   }
 }

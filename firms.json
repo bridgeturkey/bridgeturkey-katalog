@@ -5200,5 +5200,32 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.tunahanmobilya.com.tr/Uploads/1024x768/c14bebf8-3bc0-4cc6-a47a-d1d44c5b8415.png"
+  },
+  {
+    "name": "Yücel Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kahramanmaraş",
+    "location": "Yavuz Selim Mahallesi, 73084. Cadde No:12/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 22 65",
+    "email": "info@yucelcelikkapi.com.tr",
+    "website": "https://www.yucelcelikkapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yucelcelikkapi.com.tr/images/gallery/1/1-8-l.jpg",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Doğan Yapı Market",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kırşehir",
+    "location": "Kılıçözü Sanayi Sitesi, Hizarcılar Sitesi 5. Blok Sokak No:5, Merkez, Kırşehir",
+    "phone": "+90 386 252 64 44",
+    "email": "doganyapitasarim@outlook.com.tr",
+    "website": "https://xn--doankereste-utb.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://xn--doankereste-utb.com.tr/images/kereste-sevkiyat-1.jpg"
   }
 ]
