@@ -8201,5 +8201,45 @@
         "source": "https://www.hartama.com.tr/referans/amadi-park-amsterdam"
       }
     ]
+  },
+  "rnz parke|rnzparke.com": {
+    "kind": "product",
+    "source": "https://www.rnzparke.com/beton-parke",
+    "photos": [
+      {
+        "src": "https://www.rnzparke.com/userFiles/upload/kuptasi.jpg",
+        "source": "https://www.rnzparke.com/beton-parke"
+      },
+      {
+        "src": "https://www.rnzparke.com/userFiles/upload/asiktasi.jpg",
+        "source": "https://www.rnzparke.com/beton-parke"
+      }
+    ]
+  },
+  "ercansoy tekstil|ercansoy.com.tr": {
+    "kind": "product",
+    "source": "https://ercansoy.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://ercansoy.com.tr/storage/2026/03/verim.jpg",
+        "source": "https://ercansoy.com.tr/uretim/"
+      },
+      {
+        "src": "https://ercansoy.com.tr/storage/2026/04/ure.jpg",
+        "source": "https://ercansoy.com.tr/uretim/"
+      },
+      {
+        "src": "https://ercansoy.com.tr/storage/2026/03/tekno.jpg",
+        "source": "https://ercansoy.com.tr/uretim/"
+      },
+      {
+        "src": "https://ercansoy.com.tr/storage/2026/04/u2.jpg",
+        "source": "https://ercansoy.com.tr/uretim/"
+      },
+      {
+        "src": "https://ercansoy.com.tr/storage/2026/04/u9-400x284.jpg",
+        "source": "https://ercansoy.com.tr/uretim/"
+      }
+    ]
   }
 }

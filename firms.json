@@ -4664,5 +4664,32 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.hartama.com.tr/uploads/projects/regnum-carya-golf-spa-resort-01-md.webp"
+  },
+  {
+    "name": "RNZ Parke",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sivas",
+    "location": "Organize Sanayi Bölgesi, 2. Kısım, 4. Cadde No:7, Sivas",
+    "phone": "+90 346 502 48 47",
+    "email": "info@rnzparke.com",
+    "website": "https://www.rnzparke.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rnzparke.com/userFiles/upload/kuptasi.jpg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Ercansoy Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Konak Organize Sanayi Bölgesi, 102. Cadde No:54, Karahallı, Uşak",
+    "phone": "+90 276 517 11 19",
+    "email": "info@ercansoy.com.tr",
+    "website": "https://ercansoy.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ercansoy.com.tr/storage/2026/03/verim.jpg"
   }
 ]
