@@ -4053,5 +4053,59 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://e2dmimarlik.com/images/e2d-mimarlik-dedeman-otel-ordu.jpg",
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Kaptan Tekstil Döşeme",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kütahya",
+    "location": "Cemalettin Mahallesi, Kıbrıs Caddesi No:18, 43030 Merkez, Kütahya",
+    "phone": "+90 537 687 65 40",
+    "email": "info@kaptantekstil.com",
+    "website": "https://www.kaptantekstildoseme.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kaptantekstildoseme.com/images/d%C3%B6%C5%9Fenmi%C5%9F%20koltuklar%20google%20i%C5%9Fletmeler/kurumasal%20yenilemeler/yoncali-otel-yenileme-2025/kutahya-otel-mobilya-yenileme-1.jpeg"
+  },
+  {
+    "name": "Birenk Sandalye",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "Mahmudiye Mahallesi, Küçük Sanayi Sitesi, 24. Mobilya Sokak, Ağaç İşleri Bölgesi No:16, 16400 İnegöl, Bursa",
+    "phone": "+90 224 718 50 59",
+    "email": "info@birenk.com.tr",
+    "website": "https://birenksandalye.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://birenksandalye.com/data/img/home-hero-projects/boston-kutahya-2.webp"
+  },
+  {
+    "name": "Namtek Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Manisa",
+    "location": "Muradiye Mahallesi, 5 OSB Sokak No:10, 45000 Yunusemre, Manisa",
+    "phone": "+90 236 214 05 72",
+    "email": "info@namtek.com.tr",
+    "website": "https://namtek.com.tr/public/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://namtek.com.tr/public/uploads/products/620e1dc31acaa.jpg",
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Zirve Plast Fırça",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Gaziantep",
+    "location": "Başpınar OSB 4. Bölge, M. Lütfullah Bilgin Bulvarı No:7, Şehitkamil, Gaziantep",
+    "phone": "+90 342 503 00 27",
+    "email": "info@zirvefirca.com",
+    "website": "https://www.zirvefirca.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zirvefirca.com/resim/400.jpg",
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]

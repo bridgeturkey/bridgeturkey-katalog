@@ -7107,5 +7107,93 @@
         "source": "https://e2dmimarlik.com/projeler/ordu-dedeman-otel/"
       }
     ]
+  },
+  "kaptan tekstil doseme|kaptantekstildoseme.com": {
+    "kind": "project",
+    "source": "https://www.kaptantekstildoseme.com/",
+    "photos": [
+      {
+        "src": "https://www.kaptantekstildoseme.com/images/d%C3%B6%C5%9Fenmi%C5%9F%20koltuklar%20google%20i%C5%9Fletmeler/kurumasal%20yenilemeler/yoncali-otel-yenileme-2025/kutahya-otel-mobilya-yenileme-1.jpeg",
+        "source": "https://www.kaptantekstildoseme.com/"
+      },
+      {
+        "src": "https://www.kaptantekstildoseme.com/images/d%C3%B6%C5%9Fenmi%C5%9F%20koltuklar%20google%20i%C5%9Fletmeler/kurumasal%20yenilemeler/lise-konferans-salonu-restorasyon-2025/kutahya-lise-konferans-salonu-yenileme-2025-1.webp",
+        "source": "https://www.kaptantekstildoseme.com/"
+      },
+      {
+        "src": "https://www.kaptantekstildoseme.com/images/d%C3%B6%C5%9Fenmi%C5%9F%20koltuklar%20google%20i%C5%9Fletmeler/kurumasal%20yenilemeler/seckin-saat-magaza-restorasyon-2026/kutahya-seckin-saat-magaza-restorasyon-sonrasi-1.jpeg",
+        "source": "https://www.kaptantekstildoseme.com/"
+      },
+      {
+        "src": "https://www.kaptantekstildoseme.com/images/d%C3%B6%C5%9Fenmi%C5%9F%20koltuklar%20google%20i%C5%9Fletmeler/kurumasal%20yenilemeler/baldan-kafe-kutahya-2025/kutahya-kafe-koltuk-yenileme-1.jpeg",
+        "source": "https://www.kaptantekstildoseme.com/"
+      },
+      {
+        "src": "https://www.kaptantekstildoseme.com/images/d%C3%B6%C5%9Fenmi%C5%9F%20koltuklar%20google%20i%C5%9Fletmeler/kurumasal%20yenilemeler/belediye-cay-bahcesi-sandalyeleri-restorasyonu/belediye%20%C3%A7ay%20bah%C3%A7esi%20sandalyeleri%20restorasyonu.webp",
+        "source": "https://www.kaptantekstildoseme.com/"
+      }
+    ]
+  },
+  "birenk sandalye|birenksandalye.com": {
+    "kind": "project",
+    "source": "https://birenksandalye.com/",
+    "photos": [
+      {
+        "src": "https://birenksandalye.com/data/img/home-hero-projects/boston-kutahya-2.webp",
+        "source": "https://birenksandalye.com/proje/boston-kutahya"
+      },
+      {
+        "src": "https://birenksandalye.com/data/img/home-hero-projects/emir-et-sivrihisar-1.webp",
+        "source": "https://birenksandalye.com/proje/emir-et-sivrihisar"
+      },
+      {
+        "src": "https://birenksandalye.com/data/img/home-hero-projects/ala-sariyer-1.webp",
+        "source": "https://birenksandalye.com/proje/ala-restaurant-sariyer"
+      }
+    ]
+  },
+  "namtek otomotiv|namtek.com.tr": {
+    "kind": "product",
+    "source": "https://namtek.com.tr/public/",
+    "photos": [
+      {
+        "src": "https://namtek.com.tr/public/uploads/products/620e1dc31acaa.jpg",
+        "source": "https://namtek.com.tr/public/urun/kitler/ntk0039a"
+      },
+      {
+        "src": "https://namtek.com.tr/public/uploads/products/61ab57605a2c7.jpg",
+        "source": "https://namtek.com.tr/public/"
+      },
+      {
+        "src": "https://namtek.com.tr/public/uploads/categories/624460e24ae5e.jpeg",
+        "source": "https://namtek.com.tr/public/"
+      },
+      {
+        "src": "https://namtek.com.tr/public/uploads/categories/6250436912527.jpg",
+        "source": "https://namtek.com.tr/public/"
+      }
+    ]
+  },
+  "zirve plast firca|zirvefirca.com": {
+    "kind": "product",
+    "source": "https://www.zirvefirca.com/",
+    "photos": [
+      {
+        "src": "https://www.zirvefirca.com/resim/400.jpg",
+        "source": "https://www.zirvefirca.com/"
+      },
+      {
+        "src": "https://www.zirvefirca.com/resim/500.jpg",
+        "source": "https://www.zirvefirca.com/"
+      },
+      {
+        "src": "https://www.zirvefirca.com/resim/203.jpg",
+        "source": "https://www.zirvefirca.com/"
+      },
+      {
+        "src": "https://www.zirvefirca.com/resim/201.jpg",
+        "source": "https://www.zirvefirca.com/"
+      }
+    ]
   }
 }
