@@ -8521,5 +8521,31 @@
         "source": "https://www.eskaplan.com.tr/urun/9/otomotiv-sanayi-yedek-parca-imalati"
       }
     ]
+  },
+  "lider & zirve grup celik prefabrik|liderprefabrik.com.tr": {
+    "kind": "project",
+    "source": "https://www.liderprefabrik.com.tr/projeler1.html",
+    "photos": [
+      {
+        "src": "https://www.liderprefabrik.com.tr/upload/kirsehirkaman-800x570.jpg",
+        "source": "https://www.liderprefabrik.com.tr/projeler1.html"
+      },
+      {
+        "src": "https://www.liderprefabrik.com.tr/upload/ankaragolbasi6-800x570.jpg",
+        "source": "https://www.liderprefabrik.com.tr/projeler1.html"
+      },
+      {
+        "src": "https://www.liderprefabrik.com.tr/upload/yozgat1-800x570.jpg",
+        "source": "https://www.liderprefabrik.com.tr/projeler1.html"
+      },
+      {
+        "src": "https://www.liderprefabrik.com.tr/upload/ankaraelmadag1-800x570.jpg",
+        "source": "https://www.liderprefabrik.com.tr/projeler1.html"
+      },
+      {
+        "src": "https://www.liderprefabrik.com.tr/upload/mus-800x570.jpg",
+        "source": "https://www.liderprefabrik.com.tr/projeler1.html"
+      }
+    ]
   }
 }
