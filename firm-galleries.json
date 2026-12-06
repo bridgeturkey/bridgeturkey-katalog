@@ -9369,5 +9369,41 @@
         "source": "https://www.fnfmetal.com/tr/home"
       }
     ]
+  },
+  "keten pnomatik|ketenpnomatik.com": {
+    "kind": "project",
+    "source": "https://ketenpnomatik.com/",
+    "photos": [
+      {
+        "src": "https://ketenpnomatik.com/wp-content/uploads/slider-03.webp",
+        "source": "https://ketenpnomatik.com/"
+      }
+    ]
+  },
+  "kastas sizdirmazlik teknolojileri|kastas.com": {
+    "kind": "project",
+    "source": "https://www.kastas.com/tr/uzmanlik/uretim",
+    "photos": [
+      {
+        "src": "https://www.kastas.com/media/uploads/editor/images/uzmanlik/uretim/kaucuk-uretim.webp",
+        "source": "https://www.kastas.com/tr/uzmanlik/uretim"
+      },
+      {
+        "src": "https://www.kastas.com/media/uploads/editor/images/uzmanlik/uretim/termo-plastik.webp",
+        "source": "https://www.kastas.com/tr/uzmanlik/uretim"
+      },
+      {
+        "src": "https://www.kastas.com/media/uploads/editor/images/uzmanlik/uretim/kalip-uretimi.webp",
+        "source": "https://www.kastas.com/tr/uzmanlik/uretim"
+      },
+      {
+        "src": "https://www.kastas.com/media/uploads/editor/images/uzmanlik/uretim/hamur-karisim.webp",
+        "source": "https://www.kastas.com/tr/uzmanlik/uretim"
+      },
+      {
+        "src": "https://www.kastas.com/media/uploads/editor/images/uzmanlik/uretim/hijyen-uretim.webp",
+        "source": "https://www.kastas.com/tr/uzmanlik/uretim"
+      }
+    ]
   }
 }
