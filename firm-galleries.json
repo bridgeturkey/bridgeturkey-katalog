@@ -8547,5 +8547,45 @@
         "source": "https://www.liderprefabrik.com.tr/projeler1.html"
       }
     ]
+  },
+  "ozturk tarim peyzaj|ozturktarimpeyzaj.com": {
+    "kind": "project",
+    "source": "https://ozturktarimpeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://ozturktarimpeyzaj.com/assets/images/galeri/WhatsApp-Gorsel-2023-05-13-saat-15.14.01-kopya.webp",
+        "source": "https://ozturktarimpeyzaj.com/"
+      },
+      {
+        "src": "https://ozturktarimpeyzaj.com/assets/images/yeni/edirne-cim-bitki-sustasi-peyzaj-proje-uygulama-ozturk-tarim-soner-ceker-1.webp",
+        "source": "https://ozturktarimpeyzaj.com/"
+      },
+      {
+        "src": "https://ozturktarimpeyzaj.com/assets/images/yeni/Taner-Bahar4-1.webp",
+        "source": "https://ozturktarimpeyzaj.com/"
+      },
+      {
+        "src": "https://ozturktarimpeyzaj.com/assets/images/yeni/Yilmaz-1.webp",
+        "source": "https://ozturktarimpeyzaj.com/"
+      }
+    ]
+  },
+  "sahanoglu otomatik kapi sistemleri|otomatikkapikastamonu.com.tr": {
+    "kind": "project",
+    "source": "https://otomatikkapikastamonu.com.tr/",
+    "photos": [
+      {
+        "src": "https://otomatikkapikastamonu.com.tr/media/projects/seksiyonel-kapi-grubu-1400.webp",
+        "source": "https://otomatikkapikastamonu.com.tr/"
+      },
+      {
+        "src": "https://otomatikkapikastamonu.com.tr/media/projects/lojistik-pvc-kapi-1400.webp",
+        "source": "https://otomatikkapikastamonu.com.tr/"
+      },
+      {
+        "src": "https://otomatikkapikastamonu.com.tr/media/projects/villa-giyotin-cam-1400.webp",
+        "source": "https://otomatikkapikastamonu.com.tr/"
+      }
+    ]
   }
 }

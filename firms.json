@@ -4867,5 +4867,33 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.liderprefabrik.com.tr/upload/kirsehirkaman-800x570.jpg",
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Öztürk Tarım Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Tekirdağ",
+    "location": "Kızılpınar Mahallesi, Çerkezköy, Tekirdağ",
+    "phone": "+90 538 256 66 32",
+    "email": "info@ozturkmimarlik.com",
+    "website": "https://ozturktarimpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozturktarimpeyzaj.com/assets/images/galeri/WhatsApp-Gorsel-2023-05-13-saat-15.14.01-kopya.webp",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Şahanoğlu Otomatik Kapı Sistemleri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kastamonu",
+    "location": "Candaroğulları Mahallesi, Miralay Halitbey Caddesi No:49/B, 37100 Merkez, Kastamonu",
+    "phone": "+90 506 752 62 12",
+    "email": "info@otomatikkapikastamonu.com.tr",
+    "website": "https://otomatikkapikastamonu.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://otomatikkapikastamonu.com.tr/media/projects/seksiyonel-kapi-grubu-1400.webp",
+    "sector_sr": "Vrata"
   }
 ]
