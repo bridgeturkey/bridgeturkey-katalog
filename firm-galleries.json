@@ -7415,5 +7415,35 @@
         "source": "https://rehatekstil.com/fabrikalarimiz"
       }
     ]
+  },
+  "herparts otomotiv|herpartsotomotiv.com": {
+    "kind": "product",
+    "source": "https://herpartsotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://herpartsotomotiv.com/image/katalog/slider/anasayfa-hero.png",
+        "source": "https://herpartsotomotiv.com/"
+      },
+      {
+        "src": "https://herpartsotomotiv.com/image/katalog/urunler/HTS-4201.jpg",
+        "source": "https://herpartsotomotiv.com/"
+      },
+      {
+        "src": "https://herpartsotomotiv.com/image/katalog/urunler/HTS-4202.jpg",
+        "source": "https://herpartsotomotiv.com/"
+      },
+      {
+        "src": "https://herpartsotomotiv.com/image/katalog/urunler/HTS-4203.jpg",
+        "source": "https://herpartsotomotiv.com/"
+      },
+      {
+        "src": "https://herpartsotomotiv.com/image/katalog/urunler/HTS-4205.jpg",
+        "source": "https://herpartsotomotiv.com/"
+      },
+      {
+        "src": "https://herpartsotomotiv.com/image/katalog/urunler/HTS-4207.jpg",
+        "source": "https://herpartsotomotiv.com/"
+      }
+    ]
   }
 }
