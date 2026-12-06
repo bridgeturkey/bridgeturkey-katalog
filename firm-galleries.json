@@ -8605,5 +8605,33 @@
         "source": "https://www.ozkaramobilya.com/"
       }
     ]
+  },
+  "dizgitronik|dizgitronik.com": {
+    "kind": "product",
+    "source": "https://dizgitronik.com/",
+    "photos": [
+      {
+        "src": "https://dizgitronik.com/wp-content/uploads/2025/08/tht-dizgi-d-760x404.jpg",
+        "source": "https://dizgitronik.com/"
+      }
+    ]
+  },
+  "mebasan tarti sistemleri|mebasan.com.tr": {
+    "kind": "product",
+    "source": "https://www.mebasan.com.tr/elektronik-baskul-imalati/",
+    "photos": [
+      {
+        "src": "https://www.mebasan.com.tr/wp-content/uploads/2018/05/elektronik-bask%C3%BCl-fiyatlar%C4%B1-fiyat-listesi.jpg",
+        "source": "https://www.mebasan.com.tr/elektronik-baskul-imalati/"
+      },
+      {
+        "src": "https://www.mebasan.com.tr/wp-content/uploads/2018/05/elektronik-bask%C3%BCl-%C3%A7e%C5%9Fitleri-fiyat-listesi.jpg",
+        "source": "https://www.mebasan.com.tr/elektronik-baskul-imalati/"
+      },
+      {
+        "src": "https://www.mebasan.com.tr/wp-content/uploads/2018/05/elektronik-bask%C3%BCl-imalat%C4%B1-ve-imalat%C4%B1-%C3%A7e%C5%9Fitleri.jpg",
+        "source": "https://www.mebasan.com.tr/elektronik-baskul-imalati/"
+      }
+    ]
   }
 }
