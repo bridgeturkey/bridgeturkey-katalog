@@ -5307,5 +5307,47 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://itokilit.com.tr/ortak/urun/itokilit/2024/10/154TK.jpg",
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Liva Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Diyarbakır",
+    "location": "Kayapınar, Diyarbakır",
+    "phone": "+90 543 572 89 52",
+    "email": "info@livapeyzaj.com",
+    "website": "https://www.livapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.livapeyzaj.com/wp-content/uploads/2026/10/IMG_20260721_234748.jpg-1024x816.jpeg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Atsız Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Diyarbakır",
+    "location": "Fırat Mahallesi, Yukarı Karakuyu No:11, Kayapınar, Diyarbakır",
+    "phone": "+90 554 119 67 73",
+    "email": "info@atsizpeyzaj.com.tr",
+    "website": "https://atsizpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atsizpeyzaj.com/uploads/blog/44/1681c6985cdaa6.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Erkaya Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Erzurum",
+    "location": "Muratpaşa Mahallesi, Saray Bosna Caddesi, İstanbulluoğlu Konutları C Blok Altı 76/A, Yakutiye, Erzurum",
+    "phone": "+90 532 794 28 58",
+    "email": "erkayainsaatt@gmail.com",
+    "website": "https://www.erkayamimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erkayamimarlik.com/_next/image?url=%2Fprojects%2Ferkaya%2F1.webp&w=3840&q=85",
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

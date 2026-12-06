@@ -9217,5 +9217,71 @@
         "source": "https://itokilit.com.tr/tum-urunler/"
       }
     ]
+  },
+  "liva peyzaj|livapeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.livapeyzaj.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.livapeyzaj.com/wp-content/uploads/2026/10/IMG_20260721_234748.jpg-1024x816.jpeg",
+        "source": "https://www.livapeyzaj.com/projeler/"
+      },
+      {
+        "src": "https://www.livapeyzaj.com/wp-content/uploads/2026/10/IMG-20260823-WA0016.jpg-1024x767.jpeg",
+        "source": "https://www.livapeyzaj.com/projeler/"
+      },
+      {
+        "src": "https://www.livapeyzaj.com/wp-content/uploads/2026/10/IMG-20250503-WA0032.jpg-1024x771.jpeg",
+        "source": "https://www.livapeyzaj.com/projeler/"
+      },
+      {
+        "src": "https://www.livapeyzaj.com/wp-content/uploads/2026/10/IMG-20260623-WA0008.jpg-1024x768.jpeg",
+        "source": "https://www.livapeyzaj.com/projeler/"
+      }
+    ]
+  },
+  "atsiz peyzaj|atsizpeyzaj.com": {
+    "kind": "project",
+    "source": "https://atsizpeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://atsizpeyzaj.com/uploads/blog/44/1681c6985cdaa6.jpg",
+        "source": "https://atsizpeyzaj.com/"
+      },
+      {
+        "src": "https://atsizpeyzaj.com/uploads/blog/44/1681c69ab2b5e0.jpg",
+        "source": "https://atsizpeyzaj.com/"
+      },
+      {
+        "src": "https://atsizpeyzaj.com/uploads/blog/44/1681c6973ce17b.jpg",
+        "source": "https://atsizpeyzaj.com/"
+      },
+      {
+        "src": "https://atsizpeyzaj.com/uploads/blog/44/1681c6962cbfe6.jpg",
+        "source": "https://atsizpeyzaj.com/"
+      }
+    ]
+  },
+  "erkaya mimarlik|erkayamimarlik.com": {
+    "kind": "project",
+    "source": "https://www.erkayamimarlik.com/projects/erkaya",
+    "photos": [
+      {
+        "src": "https://www.erkayamimarlik.com/_next/image?url=%2Fprojects%2Ferkaya%2F1.webp&w=3840&q=85",
+        "source": "https://www.erkayamimarlik.com/projects/erkaya"
+      },
+      {
+        "src": "https://www.erkayamimarlik.com/_next/image?url=%2Fprojects%2Ferkaya%2F3.webp&w=3840&q=85",
+        "source": "https://www.erkayamimarlik.com/projects/erkaya"
+      },
+      {
+        "src": "https://www.erkayamimarlik.com/_next/image?url=%2Fprojects%2Ferkaya%2F10.webp&w=3840&q=85",
+        "source": "https://www.erkayamimarlik.com/projects/erkaya"
+      },
+      {
+        "src": "https://www.erkayamimarlik.com/_next/image?url=%2Fprojects%2Ferkaya%2F13.webp&w=3840&q=85",
+        "source": "https://www.erkayamimarlik.com/projects/erkaya"
+      }
+    ]
   }
 }
