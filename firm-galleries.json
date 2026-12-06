@@ -9147,5 +9147,53 @@
         "source": "https://tarhana.com.tr/urun/organik-tarhana-1-kg-tatli/"
       }
     ]
+  },
+  "ordel ortadogu elektronik|ordel.com.tr": {
+    "kind": "product",
+    "source": "https://ordel.com.tr/sirketimiz/",
+    "photos": [
+      {
+        "src": "https://ordel.com.tr/wp-content/uploads/2024/06/d8.jpg",
+        "source": "https://ordel.com.tr/sirketimiz/"
+      },
+      {
+        "src": "https://ordel.com.tr/wp-content/uploads/2024/06/d9.jpg",
+        "source": "https://ordel.com.tr/sirketimiz/"
+      },
+      {
+        "src": "https://ordel.com.tr/wp-content/uploads/2024/06/d3.jpg",
+        "source": "https://ordel.com.tr/sirketimiz/"
+      },
+      {
+        "src": "https://ordel.com.tr/wp-content/uploads/2024/06/d4.jpg",
+        "source": "https://ordel.com.tr/sirketimiz/"
+      }
+    ]
+  },
+  "essan elektronik tasarim|essantasarim.com.tr": {
+    "kind": "product",
+    "source": "https://www.essantasarim.com.tr/urunler",
+    "photos": [
+      {
+        "src": "https://www.essantasarim.com.tr/img/content/9256cb4a6669106de454.jpg?w=960&s=27936fdc2dc4cc4afbbff1c8268295bf",
+        "source": "https://www.essantasarim.com.tr/"
+      },
+      {
+        "src": "https://www.essantasarim.com.tr/img/content/6bfebce7ccd871adf861.jpg?w=560&h=340&fit=contain&s=5d98dc9c530cd509299ed9ffd93239e0",
+        "source": "https://www.essantasarim.com.tr/urunler"
+      },
+      {
+        "src": "https://www.essantasarim.com.tr/img/content/7aeb4d5e65ad7f61fe7f.jpg?w=560&h=340&fit=contain&s=97743c17125d33a74c3e9e183a3f0681",
+        "source": "https://www.essantasarim.com.tr/urunler"
+      },
+      {
+        "src": "https://www.essantasarim.com.tr/img/content/7acea58839e0c8fd19b6.jpg?w=560&h=340&fit=contain&s=46b71adc7cd5cd2c8a944fe4a09fc9a8",
+        "source": "https://www.essantasarim.com.tr/urunler"
+      },
+      {
+        "src": "https://www.essantasarim.com.tr/img/content/7ffe9bb4d2ff8933b1b5.png?w=560&h=340&fit=contain&s=60db59cf634345fcaf7b106838b87647",
+        "source": "https://www.essantasarim.com.tr/urunler"
+      }
+    ]
   }
 }
