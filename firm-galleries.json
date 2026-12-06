@@ -7089,5 +7089,23 @@
         "source": "https://www.emkmegalight.com/"
       }
     ]
+  },
+  "e2d mimarlik|e2dmimarlik.com": {
+    "kind": "project",
+    "source": "https://e2dmimarlik.com/projeler/ordu-dedeman-otel/",
+    "photos": [
+      {
+        "src": "https://e2dmimarlik.com/images/e2d-mimarlik-dedeman-otel-ordu.jpg",
+        "source": "https://e2dmimarlik.com/projeler/ordu-dedeman-otel/"
+      },
+      {
+        "src": "https://e2dmimarlik.com/wp-content/uploads/2026/06/IMG_2706.jpg",
+        "source": "https://e2dmimarlik.com/projeler/ordu-dedeman-otel/"
+      },
+      {
+        "src": "https://e2dmimarlik.com/wp-content/uploads/2026/06/IMG_8947.jpeg",
+        "source": "https://e2dmimarlik.com/projeler/ordu-dedeman-otel/"
+      }
+    ]
   }
 }
