@@ -9195,5 +9195,27 @@
         "source": "https://www.essantasarim.com.tr/urunler"
       }
     ]
+  },
+  "ito kilit|itokilit.com.tr": {
+    "kind": "product",
+    "source": "https://itokilit.com.tr/tum-urunler/",
+    "photos": [
+      {
+        "src": "https://itokilit.com.tr/ortak/urun/itokilit/2024/10/154TK.jpg",
+        "source": "https://itokilit.com.tr/tum-urunler/"
+      },
+      {
+        "src": "https://itokilit.com.tr/ortak/urun/itokilit/2024/08/ito-trajli-kilit-170k-70-140-mm-demir-kapi-kilidi-siyah1667028443-img-1000x1000w.jpg",
+        "source": "https://itokilit.com.tr/tum-urunler/"
+      },
+      {
+        "src": "https://itokilit.com.tr/ortak/urun/itokilit/2024/10/1161-FK.jpg",
+        "source": "https://itokilit.com.tr/tum-urunler/"
+      },
+      {
+        "src": "https://itokilit.com.tr/ortak/urun/itokilit/2024/10/156-E.jpg",
+        "source": "https://itokilit.com.tr/tum-urunler/"
+      }
+    ]
   }
 }
