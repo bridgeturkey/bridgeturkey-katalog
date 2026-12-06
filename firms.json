@@ -4718,5 +4718,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.hilas.com.tr/tema/genel/uploads/urunler/katagoriler/VESUS%20TOST.png"
+  },
+  {
+    "name": "Torunoğlu Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi, 2. Sokak No:3, Karaman",
+    "phone": "+90 338 224 16 10",
+    "email": "torunoglu@torunoglumakina.com",
+    "website": "https://www.torunoglumakina.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.torunoglumakina.com/storage/galleries/OZzP3sQYmsFTvEIX7P0oAcdkPQoZqjs5egiORghg.webp"
+  },
+  {
+    "name": "Elibol Tarım",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mahallesi, Ayyıldız Caddesi, A Blok Sitesi A Blok No:42AA, Karatay, Konya",
+    "phone": "+90 532 428 39 39",
+    "email": "info@eliboltarim.com",
+    "website": "https://www.eliboltarim.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eliboltarim.com/storage/homepage-modules/1775026363_4.jpg"
+  },
+  {
+    "name": "Koçhan Süt",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Ardahan",
+    "location": "Kazım Karabekir Mahallesi, Kars Caddesi No:13, Göle, Ardahan",
+    "phone": "+90 539 746 44 26",
+    "email": "info@kochansut.com",
+    "website": "https://www.kochansut.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kochansut.com/image/catalog/urunler4/BLOK.jpg"
+  },
+  {
+    "name": "Vurallar Peynircilik",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kars",
+    "location": "Paşaçayır Mahallesi, Organize Sanayi Bölgesi, 4. Cadde No:16, Kars",
+    "phone": "+90 474 242 66 44",
+    "email": "bilgi@vurallarpeynircilik.com",
+    "website": "https://vurallarpeynircilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vurallarpeynircilik.com/files/.thumbs/slider/1920x1000a/xyz.jpg"
   }
 ]

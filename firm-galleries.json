@@ -8285,5 +8285,101 @@
         "source": "https://www.hilas.com.tr/urunler"
       }
     ]
+  },
+  "torunoglu makine|torunoglumakina.com": {
+    "kind": "product",
+    "source": "https://www.torunoglumakina.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.torunoglumakina.com/storage/galleries/OZzP3sQYmsFTvEIX7P0oAcdkPQoZqjs5egiORghg.webp",
+        "source": "https://www.torunoglumakina.com/tr/galeri"
+      },
+      {
+        "src": "https://www.torunoglumakina.com/storage/galleries/nUpseu9Eoet5zhCgWTBTJbyYwg9zpmbTxF81mYwx.webp",
+        "source": "https://www.torunoglumakina.com/tr/galeri"
+      },
+      {
+        "src": "https://www.torunoglumakina.com/storage/galleries/tgYLkLAID12orM3fx3njv0EE47SRrFqVAAEAYBPC.webp",
+        "source": "https://www.torunoglumakina.com/tr/galeri"
+      },
+      {
+        "src": "https://www.torunoglumakina.com/storage/galleries/NTrmDFkIynvkybldScJbNjEaDzkDcn8jXnlKApNO.webp",
+        "source": "https://www.torunoglumakina.com/tr/galeri"
+      },
+      {
+        "src": "https://www.torunoglumakina.com/storage/galleries/m4SfSzPd0AzDC1uOGI0vTeVEsT4R59KLpExi7le5.webp",
+        "source": "https://www.torunoglumakina.com/tr/galeri"
+      },
+      {
+        "src": "https://www.torunoglumakina.com/storage/galleries/fFR7RwHbWPLtHDyGW6stWabSh3SxjLnFILoZxpA3.webp",
+        "source": "https://www.torunoglumakina.com/tr/galeri"
+      }
+    ]
+  },
+  "elibol tarim|eliboltarim.com": {
+    "kind": "product",
+    "source": "https://www.eliboltarim.com/tr/fotograf-galerisi",
+    "photos": [
+      {
+        "src": "https://eliboltarim.com/storage/homepage-modules/1775026363_4.jpg",
+        "source": "https://www.eliboltarim.com/tr"
+      }
+    ]
+  },
+  "kochan sut|kochansut.com": {
+    "kind": "product",
+    "source": "https://www.kochansut.com/",
+    "photos": [
+      {
+        "src": "https://www.kochansut.com/image/catalog/urunler4/BLOK.jpg",
+        "source": "https://www.kochansut.com/"
+      },
+      {
+        "src": "https://www.kochansut.com/image/catalog/urunler4/G%C3%96BEK1.jpg",
+        "source": "https://www.kochansut.com/"
+      },
+      {
+        "src": "https://www.kochansut.com/image/catalog/urunler4/TEREYA%C4%9EI.jpg",
+        "source": "https://www.kochansut.com/"
+      },
+      {
+        "src": "https://www.kochansut.com/image/catalog/Ya%C4%9Fl%C4%B1%20%C3%87e%C3%A7il.jpg",
+        "source": "https://www.kochansut.com/"
+      },
+      {
+        "src": "https://www.kochansut.com/image/catalog/urunler4/TAZE%202KG.jpg",
+        "source": "https://www.kochansut.com/"
+      }
+    ]
+  },
+  "vurallar peynircilik|vurallarpeynircilik.com": {
+    "kind": "product",
+    "source": "https://vurallarpeynircilik.com/",
+    "photos": [
+      {
+        "src": "https://vurallarpeynircilik.com/files/.thumbs/slider/1920x1000a/xyz.jpg",
+        "source": "https://vurallarpeynircilik.com/"
+      },
+      {
+        "src": "https://vurallarpeynircilik.com/files/.thumbs/slider/1920x1000a/sliii.jpg",
+        "source": "https://vurallarpeynircilik.com/"
+      },
+      {
+        "src": "https://vurallarpeynircilik.com/files/.thumbs/slider/1920x1000a/1111.jpg",
+        "source": "https://vurallarpeynircilik.com/"
+      },
+      {
+        "src": "https://vurallarpeynircilik.com/files/.thumbs/sonurun/x353/1234567890.png",
+        "source": "https://vurallarpeynircilik.com/"
+      },
+      {
+        "src": "https://vurallarpeynircilik.com/files/.thumbs/sonurun/x353/a.png",
+        "source": "https://vurallarpeynircilik.com/"
+      },
+      {
+        "src": "https://vurallarpeynircilik.com/files/.thumbs/sonurun/tkasar/x353/image0_4.png",
+        "source": "https://vurallarpeynircilik.com/"
+      }
+    ]
   }
 }
