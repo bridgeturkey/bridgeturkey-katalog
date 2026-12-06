@@ -5455,5 +5455,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.kastas.com/media/uploads/editor/images/uzmanlik/uretim/kaucuk-uretim.webp"
+  },
+  {
+    "name": "Karalar Dorse",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Horozluhan Mah., Ardıç Kuşu Sk. No:21, Zafer Sanayi, Selçuklu, Konya",
+    "phone": "+90 546 665 05 42",
+    "email": "bilgi@karalartreyler.com",
+    "website": "https://karalardorse.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karalardorse.com.tr/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-05-at-22.58.55-1.jpeg"
+  },
+  {
+    "name": "UKS Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Anadolu Mah., 2. Zambak Sk. No:31, Yıldırım, Bursa",
+    "phone": "+90 539 373 19 63",
+    "email": "info@uksotomotiv.com",
+    "website": "https://uksotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uksotomotiv.com/uploads/product/list/50135.jpg"
+  },
+  {
+    "name": "Oto Conta",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "İstanbul",
+    "location": "Çevre Sanayi Sitesi 5. Blok No:3, İkitelli, Başakşehir, İstanbul",
+    "phone": "+90 212 485 89 02",
+    "email": "info@otoconta.com.tr",
+    "website": "https://www.otoconta.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.otoconta.com.tr/assets/images/mls.jpg"
   }
 ]

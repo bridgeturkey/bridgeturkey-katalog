@@ -9405,5 +9405,79 @@
         "source": "https://www.kastas.com/tr/uzmanlik/uretim"
       }
     ]
+  },
+  "karalar dorse|karalardorse.com.tr": {
+    "kind": "product",
+    "source": "https://karalardorse.com.tr/",
+    "photos": [
+      {
+        "src": "https://karalardorse.com.tr/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-05-at-22.58.55-1.jpeg",
+        "source": "https://karalardorse.com.tr/"
+      },
+      {
+        "src": "https://karalardorse.com.tr/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-05-at-22.32.22.jpeg",
+        "source": "https://karalardorse.com.tr/"
+      },
+      {
+        "src": "https://karalardorse.com.tr/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-05-at-22.34.56.jpeg",
+        "source": "https://karalardorse.com.tr/"
+      },
+      {
+        "src": "https://karalardorse.com.tr/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-05-at-22.36.46.jpeg",
+        "source": "https://karalardorse.com.tr/"
+      }
+    ]
+  },
+  "uks otomotiv|uksotomotiv.com": {
+    "kind": "product",
+    "source": "https://uksotomotiv.com/urunler",
+    "photos": [
+      {
+        "src": "https://uksotomotiv.com/uploads/product/list/50135.jpg",
+        "source": "https://uksotomotiv.com/urunler"
+      },
+      {
+        "src": "https://uksotomotiv.com/uploads/product/list/10389.jpg",
+        "source": "https://uksotomotiv.com/urunler"
+      },
+      {
+        "src": "https://uksotomotiv.com/uploads/product/list/70167-T1.jpg",
+        "source": "https://uksotomotiv.com/urunler"
+      },
+      {
+        "src": "https://uksotomotiv.com/uploads/product/list/10048-1.jpg",
+        "source": "https://uksotomotiv.com/urunler"
+      },
+      {
+        "src": "https://uksotomotiv.com/uploads/product/list/80118.jpg",
+        "source": "https://uksotomotiv.com/urunler"
+      },
+      {
+        "src": "https://uksotomotiv.com/uploads/product/list/70168.jpg",
+        "source": "https://uksotomotiv.com/urunler"
+      }
+    ]
+  },
+  "oto conta|otoconta.com.tr": {
+    "kind": "product",
+    "source": "https://www.otoconta.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.otoconta.com.tr/assets/images/mls.jpg",
+        "source": "https://www.otoconta.com.tr/"
+      },
+      {
+        "src": "https://www.otoconta.com.tr/assets/images/metal.jpg",
+        "source": "https://www.otoconta.com.tr/"
+      },
+      {
+        "src": "https://www.otoconta.com.tr/assets/images/kece.jpg",
+        "source": "https://www.otoconta.com.tr/"
+      },
+      {
+        "src": "https://www.otoconta.com.tr/assets/images/silindir.jpg",
+        "source": "https://www.otoconta.com.tr/"
+      }
+    ]
   }
 }
