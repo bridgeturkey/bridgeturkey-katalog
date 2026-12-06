@@ -4513,5 +4513,33 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://aniloto.net/images/proxy.php?url=https://aniloto.net/images/portfolio/thumbs/large/yeni/mk484837.jpg",
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "GMAC Industrial",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Konya",
+    "location": "Fevziçakmak Mahallesi, 10758. Sokak No:19/K, Konya",
+    "phone": "+90 505 802 79 00",
+    "email": "satis@gmacindustrial.com.tr",
+    "website": "https://gmacindustrial.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gmacindustrial.com.tr/wp-content/uploads/2025/11/0001_gmac_f_10.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "İparsan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mahallesi, Şehit Mustafa Tünel Caddesi No:2M, Karatay, Konya",
+    "phone": "+90 541 332 06 42",
+    "email": "bilgi@iparsan.com",
+    "website": "https://www.iparsan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.iparsan.com/assets/img/uretim-gorsel-1.jpeg",
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]

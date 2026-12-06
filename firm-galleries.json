@@ -7919,5 +7919,41 @@
         "source": "https://www.aniloto.net/"
       }
     ]
+  },
+  "gmac industrial|gmacindustrial.com.tr": {
+    "kind": "product",
+    "source": "https://gmacindustrial.com.tr/hizmetler/hijyen-grubu/",
+    "photos": [
+      {
+        "src": "https://gmacindustrial.com.tr/wp-content/uploads/2025/11/0001_gmac_f_10.jpg",
+        "source": "https://gmacindustrial.com.tr/hizmetler/hijyen-grubu/"
+      },
+      {
+        "src": "https://gmacindustrial.com.tr/wp-content/uploads/2025/11/0000_gmac_f_11.jpg",
+        "source": "https://gmacindustrial.com.tr/hizmetler/hijyen-grubu/"
+      }
+    ]
+  },
+  "iparsan otomotiv|iparsan.com": {
+    "kind": "product",
+    "source": "https://www.iparsan.com/urun/yag-sogutucu-alt-boru-ips120031",
+    "photos": [
+      {
+        "src": "https://www.iparsan.com/assets/img/uretim-gorsel-1.jpeg",
+        "source": "https://www.iparsan.com/uretim"
+      },
+      {
+        "src": "https://www.iparsan.com/uploads/products/thumbs/IPS120031-568723138a-900.webp",
+        "source": "https://www.iparsan.com/urun/yag-sogutucu-alt-boru-ips120031"
+      },
+      {
+        "src": "https://www.iparsan.com/uploads/products/thumbs/IPS120030-327db49f1f-400.webp",
+        "source": "https://www.iparsan.com/urun/yag-sogutucu-alt-boru-ips120031"
+      },
+      {
+        "src": "https://www.iparsan.com/assets/img/uretim-gorsel-6.jpeg",
+        "source": "https://www.iparsan.com/uretim"
+      }
+    ]
   }
 }
