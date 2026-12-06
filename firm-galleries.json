@@ -7725,5 +7725,35 @@
         "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14"
       }
     ]
+  },
+  "berkay tekstil|berkaytekstil.com.tr": {
+    "kind": "product",
+    "source": "https://www.berkaytekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.berkaytekstil.com.tr/images/col-dijital-1200.webp",
+        "source": "https://www.berkaytekstil.com.tr/"
+      },
+      {
+        "src": "https://www.berkaytekstil.com.tr/images/col-jakar-1100.webp",
+        "source": "https://www.berkaytekstil.com.tr/"
+      },
+      {
+        "src": "https://www.berkaytekstil.com.tr/images/col-keten-1100.webp",
+        "source": "https://www.berkaytekstil.com.tr/"
+      },
+      {
+        "src": "https://www.berkaytekstil.com.tr/images/col-pamuk-1000.webp",
+        "source": "https://www.berkaytekstil.com.tr/"
+      },
+      {
+        "src": "https://www.berkaytekstil.com.tr/images/col-etnik-1100.webp",
+        "source": "https://www.berkaytekstil.com.tr/"
+      },
+      {
+        "src": "https://www.berkaytekstil.com.tr/images/prod-design-1200.webp",
+        "source": "https://www.berkaytekstil.com.tr/"
+      }
+    ]
   }
 }
