@@ -8863,5 +8863,41 @@
         "source": "https://denizlipano.com.tr/portfolio/"
       }
     ]
+  },
+  "akyol plastik|akyolplastik.com.tr": {
+    "kind": "product",
+    "source": "https://akyolplastik.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://akyolplastik.com.tr/assets/img/galeri/08.webp",
+        "source": "https://akyolplastik.com.tr/uretim"
+      },
+      {
+        "src": "https://akyolplastik.com.tr/assets/img/galeri/04.webp",
+        "source": "https://akyolplastik.com.tr/uretim"
+      },
+      {
+        "src": "https://akyolplastik.com.tr/assets/img/galeri/01.webp",
+        "source": "https://akyolplastik.com.tr/uretim"
+      }
+    ]
+  },
+  "ar-da plastik|ar-daplastik.com": {
+    "kind": "product",
+    "source": "https://www.ar-daplastik.com/",
+    "photos": [
+      {
+        "src": "https://www.ar-daplastik.com/assets/files/widgets/widget-0-811.png",
+        "source": "https://www.ar-daplastik.com/"
+      },
+      {
+        "src": "https://www.ar-daplastik.com/assets/files/widgets/widget-0-821.png",
+        "source": "https://www.ar-daplastik.com/"
+      },
+      {
+        "src": "https://www.ar-daplastik.com/assets/files/widgets/widget-0-831.png",
+        "source": "https://www.ar-daplastik.com/"
+      }
+    ]
   }
 }
