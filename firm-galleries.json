@@ -7305,5 +7305,71 @@
         "source": "https://adais.com.tr/projects/is-merkezi-dis-aydinlatma/"
       }
     ]
+  },
+  "my makina|mymakina.com.tr": {
+    "kind": "product",
+    "source": "https://mymakina.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://mymakina.com.tr/assets/images/mymakina/galeri/8.jpg",
+        "source": "https://mymakina.com.tr/galeri.html"
+      },
+      {
+        "src": "https://mymakina.com.tr/assets/images/mymakina/galeri/2.jpg",
+        "source": "https://mymakina.com.tr/galeri.html"
+      },
+      {
+        "src": "https://mymakina.com.tr/assets/images/mymakina/galeri/3.jpg",
+        "source": "https://mymakina.com.tr/galeri.html"
+      },
+      {
+        "src": "https://mymakina.com.tr/assets/images/mymakina/galeri/5.jpg",
+        "source": "https://mymakina.com.tr/galeri.html"
+      },
+      {
+        "src": "https://mymakina.com.tr/assets/images/mymakina/galeri/6.jpg",
+        "source": "https://mymakina.com.tr/galeri.html"
+      }
+    ]
+  },
+  "devrekani deva gida|devrekanideva.com": {
+    "kind": "product",
+    "source": "https://devrekanideva.com/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://devasiyez.com/wp-content/uploads/2026/11/Fitella-Siyez-Atistirmalik-Kampanyasi-2.png",
+        "source": "https://devasiyez.com/"
+      },
+      {
+        "src": "https://devasiyez.com/wp-content/uploads/2026/11/Eriste-300g-1128-800.jpg",
+        "source": "https://devasiyez.com/"
+      },
+      {
+        "src": "https://devrekanideva.com/wp-content/uploads/2024/09/Prod02-1.jpg",
+        "source": "https://devrekanideva.com/urunlerimiz/"
+      },
+      {
+        "src": "https://devrekanideva.com/wp-content/uploads/2024/10/Prod18-1.jpg",
+        "source": "https://devrekanideva.com/urunlerimiz/"
+      }
+    ]
+  },
+  "erkale bims|erkaleinsaat.com": {
+    "kind": "product",
+    "source": "https://erkaleinsaat.com/urunlerimiz.html",
+    "photos": [
+      {
+        "src": "https://erkaleinsaat.com/images_up/cimtasi.jpg",
+        "source": "https://erkaleinsaat.com/urun-39-6-cim-tasi.html"
+      },
+      {
+        "src": "https://erkaleinsaat.com/images_up/betonborul.jpg",
+        "source": "https://erkaleinsaat.com/urun-45-7-beton-borular.html"
+      },
+      {
+        "src": "https://erkaleinsaat.com/images_up/bordurtasi.jpg",
+        "source": "https://erkaleinsaat.com/urun-42-6-bordur-taslari.html"
+      }
+    ]
   }
 }

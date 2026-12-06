@@ -4175,5 +4175,45 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://adais.com.tr/wp-content/uploads/2018/09/IMG-20220104-WA0027.jpg",
     "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "MY Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Balıkesir",
+    "location": "Gümüşçeşme Mahallesi, 8072. Sokak No:11, Altıeylül, Balıkesir",
+    "phone": "+90 537 636 43 64",
+    "email": "info@mymakina.com.tr",
+    "website": "https://mymakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mymakina.com.tr/assets/images/mymakina/galeri/8.jpg"
+  },
+  {
+    "name": "Devrekani Deva Gıda",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kastamonu",
+    "location": "İsmail Bey Mahallesi, Şehit Şerife Bacı Caddesi No:26/A-1, 37700 Devrekani, Kastamonu",
+    "phone": "+90 552 599 28 30",
+    "email": "info@devrekanideva.com",
+    "website": "https://devrekanideva.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://devasiyez.com/wp-content/uploads/2026/11/Fitella-Siyez-Atistirmalik-Kampanyasi-2.png"
+  },
+  {
+    "name": "Erkale Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Erzincan",
+    "location": "Saztepe Köyü, Çobangerekmez Sokak No:2/1, Merkez, Erzincan",
+    "phone": "+90 446 246 11 20",
+    "email": "info@erkaleinsaat.com",
+    "website": "https://erkaleinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erkaleinsaat.com/images_up/cimtasi.jpg",
+    "sector_sr": "Građevinarstvo"
   }
 ]
