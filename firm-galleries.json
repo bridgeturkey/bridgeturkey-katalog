@@ -7665,5 +7665,65 @@
         "source": "https://altac.com.tr/"
       }
     ]
+  },
+  "egeay makine|egeaymakina.com": {
+    "kind": "project",
+    "source": "https://www.egeaymakina.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.egeaymakina.com/wp-content/uploads/2023/03/8-1.jpg",
+        "source": "https://www.egeaymakina.com/projeler/"
+      },
+      {
+        "src": "https://www.egeaymakina.com/wp-content/uploads/2023/03/1-1.jpg",
+        "source": "https://www.egeaymakina.com/projeler/"
+      },
+      {
+        "src": "https://www.egeaymakina.com/wp-content/uploads/2023/03/2-1.jpg",
+        "source": "https://www.egeaymakina.com/projeler/"
+      },
+      {
+        "src": "https://www.egeaymakina.com/wp-content/uploads/2023/03/3-1.jpg",
+        "source": "https://www.egeaymakina.com/projeler/"
+      },
+      {
+        "src": "https://www.egeaymakina.com/wp-content/uploads/2023/03/6-1.jpg",
+        "source": "https://www.egeaymakina.com/projeler/"
+      },
+      {
+        "src": "https://www.egeaymakina.com/wp-content/uploads/2023/03/9.jpg",
+        "source": "https://www.egeaymakina.com/projeler/"
+      }
+    ]
+  },
+  "gumussan dogal urunler (asir pestil)|gumussanpestil.com": {
+    "kind": "product",
+    "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14",
+    "photos": [
+      {
+        "src": "https://www.gumussanpestil.com/uploads/Albumler/pestil-090220161655.jpg",
+        "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14"
+      },
+      {
+        "src": "https://www.gumussanpestil.com/uploads/Albumler/kalem-sarma-090220161655.jpg",
+        "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14"
+      },
+      {
+        "src": "https://www.gumussanpestil.com/uploads/Albumler/asrin-tatlisi-y-090220161655.jpg",
+        "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14"
+      },
+      {
+        "src": "https://www.gumussanpestil.com/uploads/Albumler/cokopestilfindi-090220161655.jpg",
+        "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14"
+      },
+      {
+        "src": "https://www.gumussanpestil.com/uploads/Albumler/53-copy-090220161655.jpg",
+        "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14"
+      },
+      {
+        "src": "https://www.gumussanpestil.com/uploads/Albumler/7-090220161655.jpg",
+        "source": "https://www.gumussanpestil.com/tr/albumcategory/foto-galeri/14"
+      }
+    ]
   }
 }
