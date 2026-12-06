@@ -8433,5 +8433,31 @@
         "source": "https://asterenerji.com.tr/"
       }
     ]
+  },
+  "giresun tente 1986|giresuntente.com": {
+    "kind": "project",
+    "source": "https://www.giresuntente.com/",
+    "photos": [
+      {
+        "src": "https://www.giresuntente.com/images/projects/tatlises-lahmacun.jpg",
+        "source": "https://www.giresuntente.com/"
+      },
+      {
+        "src": "https://www.giresuntente.com/images/projects/altug-dondurma.jpg",
+        "source": "https://www.giresuntente.com/"
+      },
+      {
+        "src": "https://www.giresuntente.com/images/projects/jakamen.jpg",
+        "source": "https://www.giresuntente.com/"
+      },
+      {
+        "src": "https://www.giresuntente.com/images/projects/gloria-jeans.jpg",
+        "source": "https://www.giresuntente.com/"
+      },
+      {
+        "src": "https://www.giresuntente.com/images/projects/bolulu-hasan-usta.jpg",
+        "source": "https://www.giresuntente.com/"
+      }
+    ]
   }
 }
