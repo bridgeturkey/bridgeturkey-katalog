@@ -7755,5 +7755,35 @@
         "source": "https://www.berkaytekstil.com.tr/"
       }
     ]
+  },
+  "mira reklam|mirafikirevi.com": {
+    "kind": "project",
+    "source": "https://mirafikirevi.com/projeler",
+    "photos": [
+      {
+        "src": "https://mirafikirevi.com/uploads/isler/krom-harf/ymc-group-krom-harf-montaj.webp",
+        "source": "https://mirafikirevi.com/projeler"
+      },
+      {
+        "src": "https://mirafikirevi.com/uploads/isler/isik-patlamasi/sengul-insaat-seramik-gayrimenkul-isik-patlamasi.webp",
+        "source": "https://mirafikirevi.com/projeler"
+      },
+      {
+        "src": "https://mirafikirevi.com/uploads/isler/eczane-tabelasi/umran-eczane-tabelasi.webp",
+        "source": "https://mirafikirevi.com/projeler"
+      },
+      {
+        "src": "https://mirafikirevi.com/uploads/isler/isik-patlamasi/vilinze-isik-patlamasi.webp",
+        "source": "https://mirafikirevi.com/projeler"
+      },
+      {
+        "src": "https://mirafikirevi.com/uploads/isler/eczane-tabelasi/eczane-yesim-eczane-tabelasi.webp",
+        "source": "https://mirafikirevi.com/projeler"
+      },
+      {
+        "src": "https://mirafikirevi.com/uploads/isler/foreks-plkesi-uygulama/ifade-tasarim-dekote-pleksi.webp",
+        "source": "https://mirafikirevi.com/projeler"
+      }
+    ]
   }
 }
