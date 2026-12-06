@@ -4215,5 +4215,32 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://erkaleinsaat.com/images_up/cimtasi.jpg",
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Söz Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Trabzon",
+    "location": "Namıkkemal Mahallesi, Devlet Karayolu Caddesi No:260, Yomra, Trabzon",
+    "phone": "+90 544 447 65 54",
+    "email": "info@sozpeyzaj.com",
+    "website": "https://www.sozpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sozpeyzaj.com/images/projeler/20190905092116.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Reha Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tokat",
+    "location": "2. Kısım, 7. Cadde No:21, Tokat",
+    "phone": "+90 356 501 03 33",
+    "email": "",
+    "website": "https://rehatekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rehatekstil.com/uploads/1-%5B31894%5D.jpg"
   }
 ]

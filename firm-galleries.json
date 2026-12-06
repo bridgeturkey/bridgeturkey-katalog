@@ -7371,5 +7371,49 @@
         "source": "https://erkaleinsaat.com/urun-42-6-bordur-taslari.html"
       }
     ]
+  },
+  "soz peyzaj|sozpeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.sozpeyzaj.com/Projeler",
+    "photos": [
+      {
+        "src": "https://www.sozpeyzaj.com/images/projeler/20190905092116.jpg",
+        "source": "https://www.sozpeyzaj.com/Projeler"
+      },
+      {
+        "src": "https://www.sozpeyzaj.com/images/projeler/20190905090229.jpg",
+        "source": "https://www.sozpeyzaj.com/Projeler"
+      },
+      {
+        "src": "https://www.sozpeyzaj.com/images/projeler/20190905085013.jpg",
+        "source": "https://www.sozpeyzaj.com/Projeler"
+      },
+      {
+        "src": "https://www.sozpeyzaj.com/images/projeler/20190905085324.jpg",
+        "source": "https://www.sozpeyzaj.com/Projeler"
+      }
+    ]
+  },
+  "reha tekstil|rehatekstil.com": {
+    "kind": "product",
+    "source": "https://rehatekstil.com/fabrikalarimiz",
+    "photos": [
+      {
+        "src": "https://rehatekstil.com/uploads/1-%5B31894%5D.jpg",
+        "source": "https://rehatekstil.com/fabrikalarimiz"
+      },
+      {
+        "src": "https://rehatekstil.com/uploads/2-%5B75598%5D.jpg",
+        "source": "https://rehatekstil.com/fabrikalarimiz"
+      },
+      {
+        "src": "https://rehatekstil.com/uploads/4-%5B88602%5D.jpg",
+        "source": "https://rehatekstil.com/fabrikalarimiz"
+      },
+      {
+        "src": "https://rehatekstil.com/uploads/7-%5B87433%5D.jpg",
+        "source": "https://rehatekstil.com/fabrikalarimiz"
+      }
+    ]
   }
 }
