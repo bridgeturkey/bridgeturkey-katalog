@@ -7445,5 +7445,91 @@
         "source": "https://herpartsotomotiv.com/"
       }
     ]
+  },
+  "itimat makina|itimat.com.tr": {
+    "kind": "product",
+    "source": "https://itimat.com.tr/categoryid/koseli-firinlar/3",
+    "photos": [
+      {
+        "src": "https://itimat.com.tr/yonetim/dimg/category/636b75b9992b0.jpg",
+        "source": "https://itimat.com.tr/categoryid/koseli-firinlar/3"
+      },
+      {
+        "src": "https://itimat.com.tr/yonetim/dimg/category/636b79abccd1f.jpg",
+        "source": "https://itimat.com.tr/categoryid/koseli-firinlar/3"
+      },
+      {
+        "src": "https://itimat.com.tr/yonetim/dimg/category/636b792a2120e.jpg",
+        "source": "https://itimat.com.tr/categoryid/koseli-firinlar/3"
+      },
+      {
+        "src": "https://itimat.com.tr/images/yuvarlak.png",
+        "source": "https://itimat.com.tr/"
+      },
+      {
+        "src": "https://itimat.com.tr/images/katmer.png",
+        "source": "https://itimat.com.tr/"
+      },
+      {
+        "src": "https://itimat.com.tr/images/ocak.png",
+        "source": "https://itimat.com.tr/"
+      }
+    ]
+  },
+  "bollu plastik|bolluplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.bolluplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bolluplastik.com.tr/uploads/categories/7feaa0ce0adb5387a30b678ba1fc37-c4f8c19f.jpg?v=1792642893",
+        "source": "https://www.bolluplastik.com.tr/"
+      },
+      {
+        "src": "https://www.bolluplastik.com.tr/uploads/categories/473d829592f53701f7b43ad33f1d8c-04f285ce.jpg?v=1792642893",
+        "source": "https://www.bolluplastik.com.tr/"
+      },
+      {
+        "src": "https://www.bolluplastik.com.tr/uploads/categories/06b4b44932ed7b103ef6b7c08ea4fc-a1594d24.jpg?v=1792642893",
+        "source": "https://www.bolluplastik.com.tr/"
+      },
+      {
+        "src": "https://www.bolluplastik.com.tr/uploads/categories/618ee9cbdac07e7059218a2eb97462-d1964345.jpg?v=1792642893",
+        "source": "https://www.bolluplastik.com.tr/"
+      },
+      {
+        "src": "https://www.bolluplastik.com.tr/uploads/categories/ddd6f24aa30f065e307cfea0940876-449d53a1.jpg?v=1792642893",
+        "source": "https://www.bolluplastik.com.tr/"
+      },
+      {
+        "src": "https://www.bolluplastik.com.tr/uploads/categories/183c83fa10800fedd29d0b1ebc7341-5cc987db.jpg?v=1792642893",
+        "source": "https://www.bolluplastik.com.tr/"
+      }
+    ]
+  },
+  "htn plast|htnplast.com.tr": {
+    "kind": "project",
+    "source": "https://htnplast.com.tr/foto-galeri/powerfix-urunler-14",
+    "photos": [
+      {
+        "src": "https://htnplast.com.tr/admin/uploads/images/14_683d3ecdc71d2_683d3ecdc7c12.webp",
+        "source": "https://htnplast.com.tr/foto-galeri/powerfix-urunler-14"
+      },
+      {
+        "src": "https://htnplast.com.tr/admin/uploads/images/11_683d3e2095077_683d3e20959b8.webp",
+        "source": "https://htnplast.com.tr/foto-galeri/powerfix-urunler-14"
+      },
+      {
+        "src": "https://htnplast.com.tr/admin/uploads/images/8_683d3e1f977be_683d3e1f984d8.webp",
+        "source": "https://htnplast.com.tr/foto-galeri/powerfix-urunler-14"
+      },
+      {
+        "src": "https://htnplast.com.tr/admin/uploads/images/13_683d3ecd38653_683d3ecd3900c.webp",
+        "source": "https://htnplast.com.tr/foto-galeri/powerfix-urunler-14"
+      },
+      {
+        "src": "https://htnplast.com.tr/admin/uploads/images/6_683d3e1ef2506_683d3e1ef2e8a.webp",
+        "source": "https://htnplast.com.tr/foto-galeri/powerfix-urunler-14"
+      }
+    ]
   }
 }

@@ -4256,5 +4256,46 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://herpartsotomotiv.com/image/katalog/slider/anasayfa-hero.png",
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "İtimat Makina",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi, 6. Cadde No:28, 38070 Kayseri",
+    "phone": "+90 352 321 26 26",
+    "email": "itimat@itimat.com.tr",
+    "website": "https://itimat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://itimat.com.tr/yonetim/dimg/category/636b75b9992b0.jpg"
+  },
+  {
+    "name": "Bollu Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "BOSB Mahallesi, Birlik Sanayi Sitesi, 5. Cadde No:37, Beylikdüzü, İstanbul",
+    "phone": "+90 212 875 27 13",
+    "email": "info@bolluplastik.com.tr",
+    "website": "https://www.bolluplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bolluplastik.com.tr/uploads/categories/7feaa0ce0adb5387a30b678ba1fc37-c4f8c19f.jpg?v=1792642893",
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "HTN Plast",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Kayseri",
+    "location": "Mimarsinan OSB, 19. Cadde, 38350 Melikgazi, Kayseri",
+    "phone": "+90 352 513 34 86",
+    "email": "info@htnplast.com",
+    "website": "https://htnplast.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://htnplast.com.tr/admin/uploads/images/14_683d3ecdc71d2_683d3ecdc7c12.webp",
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
