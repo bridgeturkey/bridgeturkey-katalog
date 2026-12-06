@@ -8819,5 +8819,49 @@
         "source": "https://www.sevennakliyat.com/galeri/"
       }
     ]
+  },
+  "aras peyzaj|araspeyzaj.com": {
+    "kind": "project",
+    "source": "https://araspeyzaj.com/galeri",
+    "photos": [
+      {
+        "src": "https://araspeyzaj.com/yonetim/resimler/fotogaleri/34202616217.jpeg",
+        "source": "https://araspeyzaj.com/galeri"
+      },
+      {
+        "src": "https://araspeyzaj.com/yonetim/resimler/fotogaleri/3420261627.jpeg",
+        "source": "https://araspeyzaj.com/galeri"
+      },
+      {
+        "src": "https://araspeyzaj.com/yonetim/resimler/fotogaleri/34202616226.jpeg",
+        "source": "https://araspeyzaj.com/galeri"
+      },
+      {
+        "src": "https://araspeyzaj.com/yonetim/resimler/fotogaleri/34202616245.jpeg",
+        "source": "https://araspeyzaj.com/galeri"
+      }
+    ]
+  },
+  "denizli pano|denizlipano.com.tr": {
+    "kind": "product",
+    "source": "https://denizlipano.com.tr/portfolio/",
+    "photos": [
+      {
+        "src": "https://denizlipano.com.tr/wp-content/uploads/2024/04/AKILL-EV-PANO-34.-SAYFA-1.webp",
+        "source": "https://denizlipano.com.tr/portfolio/"
+      },
+      {
+        "src": "https://denizlipano.com.tr/wp-content/uploads/2024/04/MAKINA-KONTROL-PANEL-36.-SAYFA-1.webp",
+        "source": "https://denizlipano.com.tr/portfolio/"
+      },
+      {
+        "src": "https://denizlipano.com.tr/wp-content/uploads/2024/04/TELEKOM-TV-AYDINLATMA-28.-SAYFA-1.webp",
+        "source": "https://denizlipano.com.tr/portfolio/"
+      },
+      {
+        "src": "https://denizlipano.com.tr/wp-content/uploads/2024/04/MONOBLOK-15.-SAYFA-1.webp",
+        "source": "https://denizlipano.com.tr/portfolio/"
+      }
+    ]
   }
 }

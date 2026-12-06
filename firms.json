@@ -5093,5 +5093,32 @@
       "en": "Home moves · Office moves · Furniture lift hire",
       "sr": "Selidbe stanova · Selidbe kancelarija · Iznajmljivanje lifta za nameštaj"
     }
+  },
+  {
+    "name": "Aras Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Eskişehir",
+    "location": "Aşağı Söğütönü Mahallesi, 1500. Bulvar No:19/C, Tepebaşı, Eskişehir",
+    "phone": "+90 553 617 24 68",
+    "email": "info@araspeyzaj.com",
+    "website": "https://araspeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://araspeyzaj.com/yonetim/resimler/fotogaleri/34202616217.jpeg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Denizli Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Denizli",
+    "location": "Akçeşme Mahallesi, 2008. Sokak No:15, Merkezefendi, Denizli",
+    "phone": "+90 552 476 77 85",
+    "email": "info@denizlipano.com",
+    "website": "https://denizlipano.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://denizlipano.com.tr/wp-content/uploads/2024/04/AKILL-EV-PANO-34.-SAYFA-1.webp"
   }
 ]
