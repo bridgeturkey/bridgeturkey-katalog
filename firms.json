@@ -3876,5 +3876,60 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ditas.com.tr/uploads/urunler-v-ceki-kolu-2.jpg",
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Çanakkale Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Balıkesir",
+    "location": "Gümüşçeşme Mahallesi, Eski Kepsut Caddesi No:197, Altıeylül, Balıkesir",
+    "phone": "+905321723835",
+    "email": "info@canakkalekapi.com.tr",
+    "website": "https://www.canakkalekapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.canakkalekapi.com.tr/resimler/mLjzmjfr5GD4JEWelA6N.jpg",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Atak Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Düzce",
+    "location": "Merkez Mahallesi, Işık Sokak No:12A, Kaynaşlı, Düzce",
+    "phone": "+905535382040",
+    "email": "info@atakprefabrik.com",
+    "website": "https://www.atakprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atakprefabrik.com/wp-content/uploads/2021/11/tek-katli-prefabrik-ev-06-1-1024x576.jpg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Durhas Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Nevşehir",
+    "location": "Nevşehir",
+    "phone": "+905444531505",
+    "email": "",
+    "website": "https://durhasplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://durhasplastik.com/images/mavi_granul.jpeg",
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Saylar Hidrolik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Karabük",
+    "location": "Yeşil Mahallesi, Piri Reis Caddesi No:36, Merkez, Karabük",
+    "phone": "+903704244040",
+    "email": "saylar@saylarhidrolik.com",
+    "website": "https://saylarhidrolik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://saylarhidrolik.com/upload/hidrolik_/mag/hidrolik_bloklar.jpg"
   }
 ]

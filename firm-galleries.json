@@ -6793,5 +6793,105 @@
         "source": "https://www.ditas.com.tr/salincak-kolu"
       }
     ]
+  },
+  "canakkale kapi|canakkalekapi.com.tr": {
+    "kind": "product",
+    "source": "https://www.canakkalekapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.canakkalekapi.com.tr/resimler/mLjzmjfr5GD4JEWelA6N.jpg",
+        "source": "https://www.canakkalekapi.com.tr/"
+      },
+      {
+        "src": "https://www.canakkalekapi.com.tr/resimler/9grRJfXUkhdkZpAuBnjr.webp",
+        "source": "https://www.canakkalekapi.com.tr/"
+      },
+      {
+        "src": "https://www.canakkalekapi.com.tr/resimler/7XUHjeJanvN8B3ctZGG6.webp",
+        "source": "https://www.canakkalekapi.com.tr/"
+      },
+      {
+        "src": "https://www.canakkalekapi.com.tr/resimler/yruyvdanj3A9kFt2B4eW.webp",
+        "source": "https://www.canakkalekapi.com.tr/"
+      },
+      {
+        "src": "https://www.canakkalekapi.com.tr/resimler/J3ZRF9aSvFA3RFpKnPmX.webp",
+        "source": "https://www.canakkalekapi.com.tr/"
+      },
+      {
+        "src": "https://www.canakkalekapi.com.tr/resimler/6cnM6grs5beyWBwBPGBL.jpg",
+        "source": "https://www.canakkalekapi.com.tr/"
+      }
+    ]
+  },
+  "atak prefabrik|atakprefabrik.com": {
+    "kind": "project",
+    "source": "https://www.atakprefabrik.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.atakprefabrik.com/wp-content/uploads/2021/11/tek-katli-prefabrik-ev-06-1-1024x576.jpg",
+        "source": "https://www.atakprefabrik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.atakprefabrik.com/wp-content/uploads/2021/11/tek-katli-prefabrik-ev-04-1024x576.jpg",
+        "source": "https://www.atakprefabrik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.atakprefabrik.com/wp-content/uploads/2021/11/tek-katli-prefabrik-ev-03-1024x576.jpg",
+        "source": "https://www.atakprefabrik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.atakprefabrik.com/wp-content/uploads/2021/11/tek-katli-prefabrik-ev-02-1024x576.jpg",
+        "source": "https://www.atakprefabrik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.atakprefabrik.com/wp-content/uploads/2021/11/tek-katli-prefabrik-ev-05-1024x576.jpg",
+        "source": "https://www.atakprefabrik.com/projelerimiz/"
+      }
+    ]
+  },
+  "durhas plastik|durhasplastik.com": {
+    "kind": "product",
+    "source": "https://durhasplastik.com/",
+    "photos": [
+      {
+        "src": "https://durhasplastik.com/images/mavi_granul.jpeg",
+        "source": "https://durhasplastik.com/"
+      },
+      {
+        "src": "https://durhasplastik.com/images/bal_kopuk.jpeg",
+        "source": "https://durhasplastik.com/"
+      },
+      {
+        "src": "https://durhasplastik.com/images/siyah-granul.jpeg",
+        "source": "https://durhasplastik.com/"
+      }
+    ]
+  },
+  "saylar hidrolik|saylarhidrolik.com": {
+    "kind": "product",
+    "source": "https://saylarhidrolik.com/urunler",
+    "photos": [
+      {
+        "src": "https://saylarhidrolik.com/upload/hidrolik_/mag/hidrolik_bloklar.jpg",
+        "source": "https://saylarhidrolik.com/urunler"
+      },
+      {
+        "src": "https://saylarhidrolik.com/upload/hidrolik_/mag/sert-krom-kapli-miller-b.jpg",
+        "source": "https://saylarhidrolik.com/urunler"
+      },
+      {
+        "src": "https://saylarhidrolik.com/upload/hidrolik_/mag/honlanmis-b.jpg",
+        "source": "https://saylarhidrolik.com/urunler"
+      },
+      {
+        "src": "https://saylarhidrolik.com/upload/hidrolik_/mag/teleskobik_hidrolik_silindir.jpg",
+        "source": "https://saylarhidrolik.com/urunler"
+      },
+      {
+        "src": "https://saylarhidrolik.com/upload/pnomatik/mag_/is__serisi_32-100_pnomatik_silindirler.jpg",
+        "source": "https://saylarhidrolik.com/urunler"
+      }
+    ]
   }
 }
