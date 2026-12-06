@@ -4325,5 +4325,46 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://bursamendustriyelmutfak.com.tr/assets/img/hero-bursa-endustriyel-mutfak-2000.webp",
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Ertürk Metal",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Zafer Mahallesi, 2372 Sokak No:20/1, Buca, İzmir",
+    "phone": "+90 232 253 04 60",
+    "email": "info@erturkmetal.com.tr",
+    "website": "https://www.erturkmetal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erturkmetal.com.tr/_astro/bahce-kapilari-02.q6nC5BDj_Z19c6cJ.webp",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Konpet Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Büyükkayacık OSB, 513. Sokak No:15/1, 42050 Selçuklu, Konya",
+    "phone": "+90 332 342 27 79",
+    "email": "info@konpet.com.tr",
+    "website": "https://konpet.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konpet.com.tr/assets/img/category/kavanozlar.jpg",
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Altaç Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bartın",
+    "location": "Gölbucağı Mahallesi, Yeni Sanayi Sitesi, 126. Sokak No:7, Merkez, Bartın",
+    "phone": "+90 378 227 06 51",
+    "email": "info@altac.com.tr",
+    "website": "https://altac.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://altac.com.tr/images/sliders/thumbs/1687026077.jpg.webp"
   }
 ]

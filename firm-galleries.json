@@ -7591,5 +7591,79 @@
         "source": "https://bursamendustriyelmutfak.com.tr/projeler"
       }
     ]
+  },
+  "erturk metal|erturkmetal.com.tr": {
+    "kind": "project",
+    "source": "https://www.erturkmetal.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.erturkmetal.com.tr/_astro/bahce-kapilari-02.q6nC5BDj_Z19c6cJ.webp",
+        "source": "https://www.erturkmetal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.erturkmetal.com.tr/_astro/bahce-kapilari-05.BIwyPy7j_Z1kSS8V.webp",
+        "source": "https://www.erturkmetal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.erturkmetal.com.tr/_astro/bahce-kapilari-01.CufFte5I_Z1QAk5i.webp",
+        "source": "https://www.erturkmetal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.erturkmetal.com.tr/_astro/giris-kapilari-01.COg57Gp8_ZTDibL.webp",
+        "source": "https://www.erturkmetal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.erturkmetal.com.tr/_astro/motorlu-kepenkler-03.CrT0p-yw_XUk3y.webp",
+        "source": "https://www.erturkmetal.com.tr/galeri"
+      }
+    ]
+  },
+  "konpet plastik|konpet.com.tr": {
+    "kind": "product",
+    "source": "https://konpet.com.tr/",
+    "photos": [
+      {
+        "src": "https://konpet.com.tr/assets/img/category/kavanozlar.jpg",
+        "source": "https://konpet.com.tr/"
+      },
+      {
+        "src": "https://konpet.com.tr/assets/img/category/kapak.jpg",
+        "source": "https://konpet.com.tr/"
+      },
+      {
+        "src": "https://konpet.com.tr/assets/img/category/siseler.jpg",
+        "source": "https://konpet.com.tr/"
+      }
+    ]
+  },
+  "altac mobilya|altac.com.tr": {
+    "kind": "project",
+    "source": "https://altac.com.tr/",
+    "photos": [
+      {
+        "src": "https://altac.com.tr/images/sliders/thumbs/1687026077.jpg.webp",
+        "source": "https://altac.com.tr/"
+      },
+      {
+        "src": "https://altac.com.tr/images/photos/thumbs/1689275676.jpg.webp",
+        "source": "https://altac.com.tr/"
+      },
+      {
+        "src": "https://altac.com.tr/images/photos/thumbs/1689317396.jpg.webp",
+        "source": "https://altac.com.tr/"
+      },
+      {
+        "src": "https://altac.com.tr/images/photos/thumbs/1689276768.jpg.webp",
+        "source": "https://altac.com.tr/"
+      },
+      {
+        "src": "https://altac.com.tr/images/photos/thumbs/1689274478.jpg.webp",
+        "source": "https://altac.com.tr/"
+      },
+      {
+        "src": "https://altac.com.tr/photo-gallery/album/images/thumbs/653447.jpg.webp",
+        "source": "https://altac.com.tr/"
+      }
+    ]
   }
 }
