@@ -4297,5 +4297,33 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://htnplast.com.tr/admin/uploads/images/14_683d3ecdc71d2_683d3ecdc7c12.webp",
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "MKM Grup Metal",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İstanbul",
+    "location": "İOSB Demirciler Sanayi Sitesi, B8 Blok No:175/B, Başakşehir, İstanbul",
+    "phone": "+90 212 671 11 15",
+    "email": "info@mkmgrupmetal.com.tr",
+    "website": "https://www.mkmgrupmetal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mkmgrupmetal.com.tr/gallery/kapilar/009.webp",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Bursam Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Kayhan Mahallesi, Demirciler Çarşısı No:56, Osmangazi, Bursa",
+    "phone": "+90 224 224 12 26",
+    "email": "info@bursamendustriyelmutfak.com.tr",
+    "website": "https://bursamendustriyelmutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bursamendustriyelmutfak.com.tr/assets/img/hero-bursa-endustriyel-mutfak-2000.webp",
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

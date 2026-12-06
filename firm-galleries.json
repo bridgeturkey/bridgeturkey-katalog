@@ -7531,5 +7531,65 @@
         "source": "https://htnplast.com.tr/foto-galeri/powerfix-urunler-14"
       }
     ]
+  },
+  "mkm grup metal|mkmgrupmetal.com.tr": {
+    "kind": "project",
+    "source": "https://www.mkmgrupmetal.com.tr/kapilar",
+    "photos": [
+      {
+        "src": "https://www.mkmgrupmetal.com.tr/gallery/kapilar/009.webp",
+        "source": "https://www.mkmgrupmetal.com.tr/kapilar"
+      },
+      {
+        "src": "https://www.mkmgrupmetal.com.tr/gallery/kapilar/021.webp",
+        "source": "https://www.mkmgrupmetal.com.tr/kapilar"
+      },
+      {
+        "src": "https://www.mkmgrupmetal.com.tr/gallery/kapilar/003.webp",
+        "source": "https://www.mkmgrupmetal.com.tr/kapilar"
+      },
+      {
+        "src": "https://www.mkmgrupmetal.com.tr/gallery/kapilar/026.webp",
+        "source": "https://www.mkmgrupmetal.com.tr/kapilar"
+      },
+      {
+        "src": "https://www.mkmgrupmetal.com.tr/gallery/kapilar/025.webp",
+        "source": "https://www.mkmgrupmetal.com.tr/kapilar"
+      },
+      {
+        "src": "https://www.mkmgrupmetal.com.tr/gallery/kapilar/005.webp",
+        "source": "https://www.mkmgrupmetal.com.tr/kapilar"
+      }
+    ]
+  },
+  "bursam endustriyel mutfak|bursamendustriyelmutfak.com.tr": {
+    "kind": "project",
+    "source": "https://bursamendustriyelmutfak.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://bursamendustriyelmutfak.com.tr/assets/img/hero-bursa-endustriyel-mutfak-2000.webp",
+        "source": "https://bursamendustriyelmutfak.com.tr/"
+      },
+      {
+        "src": "https://bursamendustriyelmutfak.com.tr/assets/img/galeri/bursa-endustriyel-mutfak-proje-04-1400.webp",
+        "source": "https://bursamendustriyelmutfak.com.tr/projeler"
+      },
+      {
+        "src": "https://bursamendustriyelmutfak.com.tr/assets/img/galeri/bursa-endustriyel-mutfak-proje-13-1400.webp",
+        "source": "https://bursamendustriyelmutfak.com.tr/projeler"
+      },
+      {
+        "src": "https://bursamendustriyelmutfak.com.tr/assets/img/galeri/bursa-endustriyel-mutfak-proje-28-1400.webp",
+        "source": "https://bursamendustriyelmutfak.com.tr/projeler"
+      },
+      {
+        "src": "https://bursamendustriyelmutfak.com.tr/assets/img/galeri/bursa-endustriyel-mutfak-proje-50-1400.webp",
+        "source": "https://bursamendustriyelmutfak.com.tr/projeler"
+      },
+      {
+        "src": "https://bursamendustriyelmutfak.com.tr/assets/img/galeri/bursa-endustriyel-mutfak-proje-64-1400.webp",
+        "source": "https://bursamendustriyelmutfak.com.tr/projeler"
+      }
+    ]
   }
 }
