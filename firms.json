@@ -3796,5 +3796,57 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://esatendustriyel.com/img/category/category-793.webp",
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Emsa Et",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Afyonkarahisar",
+    "location": "Organize Sanayi Bölgesi, 4. Cadde, 4. Sokak No:20, Merkez, Afyonkarahisar",
+    "phone": "+902722211375",
+    "email": "info@emsaet.com.tr",
+    "website": "https://emsaet.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emsaet.com.tr/wp-content/uploads/2024/08/sucuk-1-min-jpg.webp"
+  },
+  {
+    "name": "Kalender Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kırklareli",
+    "location": "Cumhuriyet Mahallesi, 557. Sokak No:6, Babaeski, Kırklareli",
+    "phone": "+902885020214",
+    "email": "info@kalendertekstil.com",
+    "website": "https://kalendertekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kalendertekstil.com/wp-content/uploads/2026/05/urunler1002-.webp"
+  },
+  {
+    "name": "BakgörLife Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Yozgat",
+    "location": "Emek Mahallesi, Terminal Dükkanları No:64, Akdağmadeni, Yozgat",
+    "phone": "+903543145566",
+    "email": "bilgi@bakgorlife.com.tr",
+    "website": "https://bakgorlife.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bakgorlife.com.tr/assets/uploads/urunler/6a90501563d65162456143_1787842581.webp"
+  },
+  {
+    "name": "Conti Ev Aletleri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Halkalı Merkez Mahallesi, Atlas Sokak, Digicom Plaza Sitesi No:12/10, Küçükçekmece, İstanbul",
+    "phone": "4447642",
+    "email": "info@contievaletleri.com.tr",
+    "website": "https://www.contievaletleri.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.contievaletleri.com.tr/wp-content/uploads/2024/11/conti-ckc-340-fortune-cezve-1.png"
   }
 ]

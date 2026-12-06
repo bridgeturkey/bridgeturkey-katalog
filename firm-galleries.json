@@ -6645,5 +6645,105 @@
         "source": "https://esatendustriyel.com/"
       }
     ]
+  },
+  "emsa et|emsaet.com.tr": {
+    "kind": "product",
+    "source": "https://emsaet.com.tr/",
+    "photos": [
+      {
+        "src": "https://emsaet.com.tr/wp-content/uploads/2024/08/sucuk-1-min-jpg.webp",
+        "source": "https://emsaet.com.tr/"
+      },
+      {
+        "src": "https://emsaet.com.tr/wp-content/uploads/2023/03/sirt-pastirma.jpg",
+        "source": "https://emsaet.com.tr/"
+      },
+      {
+        "src": "https://emsaet.com.tr/wp-content/uploads/2023/03/bonfile1.jpg",
+        "source": "https://emsaet.com.tr/"
+      },
+      {
+        "src": "https://emsaet.com.tr/wp-content/uploads/2023/03/dana-antrikot.jpg",
+        "source": "https://emsaet.com.tr/"
+      },
+      {
+        "src": "https://emsaet.com.tr/wp-content/uploads/2023/03/t-bone-1.jpg",
+        "source": "https://emsaet.com.tr/"
+      }
+    ]
+  },
+  "kalender tekstil|kalendertekstil.com": {
+    "kind": "product",
+    "source": "https://kalendertekstil.com/#urunlerimiz",
+    "photos": [
+      {
+        "src": "https://kalendertekstil.com/wp-content/uploads/2026/05/urunler1002-.webp",
+        "source": "https://kalendertekstil.com/#urunlerimiz"
+      },
+      {
+        "src": "https://kalendertekstil.com/wp-content/uploads/2026/05/urunler1005.webp",
+        "source": "https://kalendertekstil.com/#urunlerimiz"
+      },
+      {
+        "src": "https://kalendertekstil.com/wp-content/uploads/2026/03/Kalender-Tekstil-Lookbook_Page_19_Image_0001.webp",
+        "source": "https://kalendertekstil.com/#urunlerimiz"
+      },
+      {
+        "src": "https://kalendertekstil.com/wp-content/uploads/2026/03/Kalender-Tekstil-Lookbook_Page_07_Image_0001.webp",
+        "source": "https://kalendertekstil.com/#urunlerimiz"
+      },
+      {
+        "src": "https://kalendertekstil.com/wp-content/uploads/2026/03/Kalender-Tekstil-Lookbook_Page_24_Image_0001.webp",
+        "source": "https://kalendertekstil.com/#urunlerimiz"
+      },
+      {
+        "src": "https://kalendertekstil.com/wp-content/uploads/2026/03/Kalender-Tekstil-Lookbook_Page_11_Image_0001.webp",
+        "source": "https://kalendertekstil.com/#urunlerimiz"
+      }
+    ]
+  },
+  "bakgorlife mobilya|bakgorlife.com.tr": {
+    "kind": "product",
+    "source": "https://bakgorlife.com.tr/urunler",
+    "photos": [
+      {
+        "src": "https://bakgorlife.com.tr/assets/uploads/urunler/6a90501563d65162456143_1787842581.webp",
+        "source": "https://bakgorlife.com.tr/urun/duru-koltuk-takimi"
+      },
+      {
+        "src": "https://bakgorlife.com.tr/assets/uploads/urunler/6a9052da520c9730196883_1787843290.webp",
+        "source": "https://bakgorlife.com.tr/urun/inci-koltuk-takimi"
+      }
+    ]
+  },
+  "conti ev aletleri|contievaletleri.com.tr": {
+    "kind": "product",
+    "source": "https://www.contievaletleri.com.tr/urunler/",
+    "photos": [
+      {
+        "src": "https://www.contievaletleri.com.tr/wp-content/uploads/2024/11/conti-ckc-340-fortune-cezve-1.png",
+        "source": "https://www.contievaletleri.com.tr/urun-kategori/mutfak-tr/kahve-makineleri-tr/"
+      },
+      {
+        "src": "https://www.contievaletleri.com.tr/wp-content/uploads/2024/11/conti-cfk-300-kafellia-filtre-kahve-makinesi-1.png",
+        "source": "https://www.contievaletleri.com.tr/urun-kategori/mutfak-tr/kahve-makineleri-tr/"
+      },
+      {
+        "src": "https://www.contievaletleri.com.tr/wp-content/uploads/2024/11/conti-ckc-325-kallavi-elektrikli-celik-cezve-antrasit-4.png",
+        "source": "https://www.contievaletleri.com.tr/urun-kategori/mutfak-tr/kahve-makineleri-tr/"
+      },
+      {
+        "src": "https://www.contievaletleri.com.tr/wp-content/uploads/2024/11/conti-ckm-100-kahveci-kahve-makinesi-bordo-1.png",
+        "source": "https://www.contievaletleri.com.tr/urun-kategori/mutfak-tr/kahve-makineleri-tr/"
+      },
+      {
+        "src": "https://www.contievaletleri.com.tr/wp-content/uploads/2025/04/conti-ck-300-therma-su-isitici-kettle-beyaz-1.png",
+        "source": "https://www.contievaletleri.com.tr/urun-kategori/mutfak-tr/su-isiticilari-ve-kettle-tr/"
+      },
+      {
+        "src": "https://www.contievaletleri.com.tr/wp-content/uploads/2026/11/conti-ck-285-pyra-celik-kettle.jpg",
+        "source": "https://www.contievaletleri.com.tr/urun-kategori/mutfak-tr/su-isiticilari-ve-kettle-tr/"
+      }
+    ]
   }
 }
