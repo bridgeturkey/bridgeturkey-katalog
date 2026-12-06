@@ -1,5 +1,5 @@
-const CACHE = 'bridgeturkey-catalog-v50';
-const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest', './rota-full.webp', './bridgeturkey-rota-192.png', './bridgeturkey-rota-512.png', './bridgeturkey-rota-splash-tr-en.webp', './bridgeturkey-rota-splash-pc.webp'];
+const CACHE = 'rotafirma-catalog-v51';
+const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest', './manifest.webmanifest?v=rotafirma', './rota-full.webp', './bridgeturkey-rota-192.png', './bridgeturkey-rota-512.png', './bridgeturkey-rota-splash-tr-en.webp', './bridgeturkey-rota-splash-pc.webp'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -13,7 +13,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(
-        keys.filter(key => key.startsWith('bridgeturkey-catalog-') && key !== CACHE)
+        keys.filter(key => (key.startsWith('bridgeturkey-catalog-') || key.startsWith('rotafirma-catalog-')) && key !== CACHE)
           .map(key => caches.delete(key))
       ))
       .then(() => self.clients.claim())

@@ -1,2 +1,3 @@
-# bridgeturkey-katalog
-BridgeTurkey company directory — Turkish companies, products and business contacts in one place.
+# RotaFirma
+
+RotaFirma, Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını Türkiye’deki ve dünyadaki alıcılarla buluşturan firma kataloğudur.

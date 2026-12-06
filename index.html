@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#12345a"><meta name="description" content="BridgeTurkey: Türk firmalarını dünya ile buluşturur.">
-<link rel="manifest" href="manifest.webmanifest?v=rota">
+<meta name="theme-color" content="#12345a"><meta name="description" content="RotaFirma: Türk firmalarını dünya ile buluşturur.">
+<link rel="manifest" href="manifest.webmanifest?v=rotafirma">
+<meta name="apple-mobile-web-app-title" content="RotaFirma"><meta property="og:site_name" content="RotaFirma"><meta property="og:title" content="RotaFirma | Türk Firmalarını Keşfet"><meta property="og:description" content="Türkiye’deki üretici, tedarikçi ve hizmet sağlayıcılarını tek katalogda keşfedin.">
 <link rel="apple-touch-icon" href="./bridgeturkey-rota-192.png">
 <link rel="icon" type="image/png" href="./bridgeturkey-rota-192.png">
-<title>BridgeTurkey | Firma Kataloğu</title>
+<title>RotaFirma | Firma Kataloğu</title>
 <style>
 :root{--navy:#12345a;--blue:#1e5b91;--gold:#e3b34b;--bg:#f3f6fa;--ink:#17283c;--muted:#617184;--line:#e2e8f0;--card:#fff}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}a{color:inherit}button,select,input{font:inherit}button{cursor:pointer}
@@ -37,7 +38,7 @@
 }
 
 .wtb-dots{padding-top:10px;padding-bottom:0}
-/* Matched BridgeTurkey catalogue ad cards, with responsive live text. */
+/* Matched RotaFirma catalogue ad cards, with responsive live text. */
 #wtb-rotator .bt-campaign--service .bt-campaign__media{display:block;background:var(--service-bg,#eef2f4)}
 #wtb-rotator .bt-campaign--service .bt-service-photo{display:block;position:absolute;inset:0;width:100%;height:100%;background:transparent;object-fit:var(--service-fit,cover);object-position:var(--service-position,center)}
 #wtb-rotator .bt-campaign--service .bt-service-photo[data-ad-broken]{display:none}
@@ -217,15 +218,24 @@ body.firm-gallery-open{overflow:hidden}
 </style>
 </head><body>
 <noscript><style>#bt-splash{display:none!important}</style></noscript>
-<div id="bt-splash" role="status" aria-label="BridgeTurkey">
-  <picture>
+<div id="bt-splash" role="status" aria-label="RotaFirma. Türk Firmalarını Keşfet. Discover Turkish Companies.">
+  <div class="rotafirma-splash-art"><picture>
     <source media="(min-width: 768px) and (any-pointer: fine)" srcset="bridgeturkey-rota-splash-pc.webp" width="1672" height="941">
-    <img src="bridgeturkey-rota-splash-tr-en.webp" alt="BridgeTurkey ve Rota: Türk Firmalarını Keşfet / Discover Turkish Companies" width="941" height="1672" fetchpriority="high">
-  </picture>
+    <img src="bridgeturkey-rota-splash-tr-en.webp" alt="" width="941" height="1672" fetchpriority="high">
+  </picture><div class="rotafirma-splash-mark" aria-hidden="true"><b>Rota<span>Firma</span></b></div></div>
 </div>
 <style>
 #bt-splash{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;background:#020b1d;opacity:1;visibility:visible;transition:opacity .25s ease,visibility .25s ease;overflow:hidden}
-#bt-splash picture{display:block;width:100%;height:100%}
+#bt-splash .rotafirma-splash-art{position:relative;container-type:inline-size;width:min(100vw,56.279905dvh);aspect-ratio:941/1672;flex:none}
+#bt-splash picture{display:block;position:absolute;inset:0;width:100%;height:100%}
+#bt-splash .rotafirma-splash-mark{position:absolute;isolation:isolate;left:12.7%;right:12.7%;top:12%;height:7.3%;display:grid;place-items:center;color:#f9fcff;font:800 12.2cqw/.95 system-ui,sans-serif;letter-spacing:-.055em;white-space:nowrap;text-shadow:0 2px 3px #0002}
+#bt-splash .rotafirma-splash-mark::before{position:absolute;inset:-3% -2%;content:"";z-index:-1;background:linear-gradient(110deg,#001232 0%,#001632 52%,#011431 100%);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+#bt-splash .rotafirma-splash-mark span{color:#f4c355}
+@media(min-width:768px) and (any-pointer:fine){
+ #bt-splash .rotafirma-splash-art{width:min(100vw,177.6833156dvh);aspect-ratio:1672/941}
+ #bt-splash .rotafirma-splash-mark{left:7.6%;right:50.3%;top:40%;height:13.4%;font-size:6.85cqw}
+ #bt-splash .rotafirma-splash-mark::before{background:linear-gradient(95deg,#00122f 0%,#001432 55%,#002447 100%)}
+}
 #bt-splash img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 #bt-splash.bt-splash-hide{opacity:0;visibility:hidden;pointer-events:none}
 @media(prefers-reduced-motion:reduce){#bt-splash{transition:none}}
@@ -270,7 +280,7 @@ body.firm-gallery-open{overflow:hidden}
 </script>
 
 
-<header><div class="wrap"><div class="top"><a class="brand" href="./" aria-label="BridgeTurkey home"><img class="brand-rota" src="./rota-full.webp" width="42" height="44" alt=""><strong class="brand-wordmark">Bridge<span>Turkey</span></strong></a><div class="top-actions"><a class="join" id="join" href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20katalo%C4%9Fa%20firma%20%C3%BCyeli%C4%9Fi%20i%C3%A7in%20ba%C5%9Fvurmak%20istiyorum.%20%C3%9Cyelik%20%C5%9Fartlar%C4%B1%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">Üye Ol</a><button class="lang" id="lang">EN · SR</button></div></div><h1 id="headline">Türk Firmalarını Dünya ile Buluşturur</h1><p id="subtitle">Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.</p></div></header>
+<header><div class="wrap"><div class="top"><a class="brand" href="./" aria-label="RotaFirma ana sayfa"><img class="brand-rota" src="./rota-full.webp" width="42" height="44" alt=""><strong class="brand-wordmark">Rota<span>Firma</span></strong></a><div class="top-actions"><a class="join" id="join" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalo%C4%9Fa%20firma%20%C3%BCyeli%C4%9Fi%20i%C3%A7in%20ba%C5%9Fvurmak%20istiyorum.%20%C3%9Cyelik%20%C5%9Fartlar%C4%B1%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">Üye Ol</a><button class="lang" id="lang">EN · SR</button></div></div><h1 id="headline">Türk Firmalarını Keşfet</h1><p id="subtitle">Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.</p></div></header>
   <div class="filters wrap" id="search-filters" tabindex="-1"><input id="q" type="search" placeholder="Firma, ürün veya şehir ara…" aria-label="Firma ara"><details id="catalog-rota"><summary><span class="rota-portrait" aria-hidden="true"><img src="./rota-full.webp" width="79" height="98" alt="" decoding="async"></span><span><strong class="rota-title" id="rota-title">Rota ile firma bul</strong><span class="rota-question" id="rota-question">Sektöre veya ile göre ara</span></span><svg class="rota-caret" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></summary><div class="rota-pickers"><div class="rota-sector-field"><label id="rota-sector-label" for="sector">Sektör</label><select id="sector" aria-label="Kategori"><option value="">Tüm sektörler</option></select><button id="rota-sector-trigger" type="button" aria-haspopup="dialog" aria-controls="rota-sector-dialog" aria-labelledby="rota-sector-label rota-sector-value" hidden><span id="rota-sector-value" class="rota-sector-choice no-emoji"><span class="rota-sector-emoji" aria-hidden="true"></span><span id="rota-sector-value-text">Tüm sektörler</span></span></button></div><label id="rota-province-slot"><span id="rota-province-label">İl</span><select id="province" aria-label="İl"><option value="">Tüm iller</option></select></label><button class="rota-results" id="rota-results" type="button" disabled>Sonuçları göster</button></div></details><div id="rota-active" aria-label="Seçili filtreler"></div></div>
 <div class="wrap wtb-ad-wrap" style="padding:16px 16px 0">
   <section class="wtb-rotator" id="wtb-rotator" aria-label="Katalog reklam alanı">
@@ -281,15 +291,15 @@ body.firm-gallery-open{overflow:hidden}
 <main class="wrap">
   <section class="section" id="featured-section"><div class="section-head"><h2 id="featured-title">Öne Çıkan Firmalar</h2><button class="text-link" id="show-all">Tüm firmaları gör →</button></div><div id="featured" class="featured-grid"></div></section>
 
-  <section class="section" id="promo-section"><div class="section-head"><h2 id="promo-title">BridgeTurkey ile İşinizi Büyütün</h2></div><div class="promo-stats" aria-label="BridgeTurkey katalog istatistikleri"><button type="button" class="promo-stat" id="stat-firms-open" aria-controls="firms-section" disabled><span class="promo-stat-icon" aria-hidden="true">🏢</span><span><strong id="stat-firms">—</strong><small id="stat-firms-label">Türk Firma</small></span></button><div class="promo-stat"><span class="promo-stat-icon" aria-hidden="true">▦</span><div><strong id="stat-sectors">—</strong><small id="stat-sectors-label">Sektör Kategorisi</small></div></div></div><div class="promo-grid"><a id="discover-link" href="#discover-dialog" aria-haspopup="dialog" aria-controls="discover-dialog"><span class="promo-icon">🌍</span><strong>BridgeTurkey'yi Keşfet</strong><small>Türk firmalarını Türkiye ve dünyadaki alıcılarla buluşturan platform</small></a><a href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20firmam%C4%B1%20katalo%C4%9Fa%20eklemek%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">🤝</span><strong>Firmanı Kataloğa Ekle</strong><small>Yeni müşterilere ve iş ortaklarına ulaş</small></a><a href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">📣</span><strong>Reklam Ver</strong><small>Markanı hedef kitlene tanıt</small></a></div></section><section class="section" id="firms-section" hidden><div class="section-head"><h2 id="firms-title" tabindex="-1">Tüm Firmalar</h2><span class="count" id="count"></span></div><div id="cards" class="cards"></div></section>
+  <section class="section" id="promo-section"><div class="section-head"><h2 id="promo-title">RotaFirma ile İşinizi Büyütün</h2></div><div class="promo-stats" aria-label="RotaFirma katalog istatistikleri"><button type="button" class="promo-stat" id="stat-firms-open" aria-controls="firms-section" disabled><span class="promo-stat-icon" aria-hidden="true">🏢</span><span><strong id="stat-firms">—</strong><small id="stat-firms-label">Türk Firma</small></span></button><div class="promo-stat"><span class="promo-stat-icon" aria-hidden="true">▦</span><div><strong id="stat-sectors">—</strong><small id="stat-sectors-label">Sektör Kategorisi</small></div></div></div><div class="promo-grid"><a id="discover-link" href="#discover-dialog" aria-haspopup="dialog" aria-controls="discover-dialog"><span class="promo-icon">🌍</span><strong>RotaFirma’yı Keşfet</strong><small>Türk firmalarını Türkiye ve dünyadaki alıcılarla buluşturan platform</small></a><a href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20firmam%C4%B1%20katalo%C4%9Fa%20eklemek%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">🤝</span><strong>Firmanı Kataloğa Ekle</strong><small>Yeni müşterilere ve iş ortaklarına ulaş</small></a><a href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">📣</span><strong>Reklam Ver</strong><small>Markanı hedef kitlene tanıt</small></a></div></section><section class="section" id="firms-section" hidden><div class="section-head"><h2 id="firms-title" tabindex="-1">Tüm Firmalar</h2><span class="count" id="count"></span></div><div id="cards" class="cards"></div></section>
 </main>
 <dialog id="rota-sector-dialog" aria-labelledby="rota-sector-dialog-title"><div class="rota-sector-dialog-head"><h2 id="rota-sector-dialog-title">Sektör</h2><button type="button" id="rota-sector-close" aria-label="Kapat">×</button></div><div id="rota-sector-options"></div></dialog>
 <dialog id="discover-dialog" aria-labelledby="discover-title" aria-describedby="discover-intro discover-detail">
  <span class="discover-handle" aria-hidden="true"></span>
  <button class="discover-close" id="discover-close" type="button" aria-label="Kapat"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/></svg></button>
  <span class="discover-icon" aria-hidden="true"><svg width="43" height="43" viewBox="0 0 32 32"><path d="M3 23h26M3 26h26M8 26V10m16 16V10M3 20c3-1 5-5 5-10 0 5 3.5 10 8 10s8-5 8-10c0 5 2 9 5 10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
- <h2 id="discover-title">BridgeTurkey’yi Keşfet</h2>
- <p id="discover-intro">BridgeTurkey, Türkiye’deki üretici ve tedarikçileri Türkiye’deki ve dünyanın dört bir yanındaki alıcılarla buluşturur.</p>
+ <h2 id="discover-title">RotaFirma’yı Keşfet</h2>
+ <p id="discover-intro">RotaFirma, Türkiye’deki üretici ve tedarikçileri Türkiye’deki ve dünyanın dört bir yanındaki alıcılarla buluşturur.</p>
  <p id="discover-detail">Firmaları sektörlerine göre inceleyin, ürünlerini keşfedin ve doğrudan iletişime geçin.</p>
  <button class="discover-action" id="discover-action" type="button"><span id="discover-action-label">Firmaları Keşfet</span><span aria-hidden="true">→</span></button>
 </dialog>
@@ -306,9 +316,9 @@ body.firm-gallery-open{overflow:hidden}
 <button class="back-to-filters" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden inert><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
 <script>
 const LANGS={
- tr:{join:"Üye Ol",headline:"Türk Firmalarını Dünya ile Buluşturur",subtitle:"Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.",search:"Firma, ürün veya şehir ara…",all:"Tüm sektörler",count:n=>`${n} firma gösteriliyor`,call:"Ara",email:"E-posta",website:"Web sitesi",profile:"Firma profili",featured:"Öne Çıkan Firmalar",showAll:"Tüm firmaları gör →",ads:"Sponsorlu Reklamlar",adLabel:"İş ortaklarımız",categories:"Kategoriler",allCats:"Tüm kategoriler",firms:"Tüm Firmalar",empty:"Eşleşen firma bulunamadı.",footnote:"Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.",sponsorTitle:"Firmanız burada yer alsın",sponsorText:"Markanızı BridgeTurkey ziyaretçilerine tanıtın.",sponsorCta:"Reklam bilgisi al",categoryCount:n=>`${n} firma`,allResults:"Tüm firmalar"},
- en:{join:"Register",headline:"Connecting Turkish Companies with the World",subtitle:"Discover Turkish manufacturers, suppliers and service providers.",search:"Search company, product or city…",all:"All industries",count:n=>`Showing ${n} companies`,call:"Call",email:"Email",website:"Website",profile:"Company profile",featured:"Featured Companies",showAll:"View all companies →",ads:"Sponsored Ads",adLabel:"Our partners",categories:"Categories",allCats:"All categories",firms:"All Companies",empty:"No matching companies found.",footnote:"Company details should be verified against the relevant company sources.",sponsorTitle:"Promote your company here",sponsorText:"Introduce your brand to BridgeTurkey visitors.",sponsorCta:"Ask about advertising",categoryCount:n=>`${n} companies`,allResults:"All companies"},
- sr:{join:"Registracija",headline:"Povezujemo turske kompanije sa svetom",subtitle:"Otkrijte turske proizvođače, dobavljače i pružaoce usluga.",search:"Pretražite firmu, proizvod ili grad…",all:"Sve delatnosti",count:n=>`Prikazano kompanija: ${n}`,call:"Pozovi",email:"E-pošta",website:"Veb-sajt",profile:"Profil kompanije",featured:"Istaknute kompanije",showAll:"Sve kompanije →",ads:"Sponzorisani oglasi",adLabel:"Naši partneri",categories:"Kategorije",allCats:"Sve kategorije",firms:"Sve kompanije",empty:"Nema rezultata pretrage.",footnote:"Podatke o kompanijama treba proveriti na odgovarajućim izvorima.",sponsorTitle:"Predstavite svoju kompaniju",sponsorText:"Predstavite brend posetiocima BridgeTurkey platforme.",sponsorCta:"Informacije o oglašavanju",categoryCount:n=>`${n} kompanija`,allResults:"Sve kompanije"}
+ tr:{join:"Üye Ol",headline:"Türk Firmalarını Keşfet",subtitle:"Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.",search:"Firma, ürün veya şehir ara…",all:"Tüm sektörler",count:n=>`${n} firma gösteriliyor`,call:"Ara",email:"E-posta",website:"Web sitesi",profile:"Firma profili",featured:"Öne Çıkan Firmalar",showAll:"Tüm firmaları gör →",ads:"Sponsorlu Reklamlar",adLabel:"İş ortaklarımız",categories:"Kategoriler",allCats:"Tüm kategoriler",firms:"Tüm Firmalar",empty:"Eşleşen firma bulunamadı.",footnote:"Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.",sponsorTitle:"Firmanız burada yer alsın",sponsorText:"Markanızı RotaFirma ziyaretçilerine tanıtın.",sponsorCta:"Reklam bilgisi al",categoryCount:n=>`${n} firma`,allResults:"Tüm firmalar"},
+ en:{join:"Register",headline:"Discover Turkish Companies",subtitle:"Discover Turkish manufacturers, suppliers and service providers.",search:"Search company, product or city…",all:"All industries",count:n=>`Showing ${n} companies`,call:"Call",email:"Email",website:"Website",profile:"Company profile",featured:"Featured Companies",showAll:"View all companies →",ads:"Sponsored Ads",adLabel:"Our partners",categories:"Categories",allCats:"All categories",firms:"All Companies",empty:"No matching companies found.",footnote:"Company details should be verified against the relevant company sources.",sponsorTitle:"Promote your company here",sponsorText:"Introduce your brand to RotaFirma visitors.",sponsorCta:"Ask about advertising",categoryCount:n=>`${n} companies`,allResults:"All companies"},
+ sr:{join:"Registracija",headline:"Otkrijte turske kompanije",subtitle:"Otkrijte turske proizvođače, dobavljače i pružaoce usluga.",search:"Pretražite firmu, proizvod ili grad…",all:"Sve delatnosti",count:n=>`Prikazano kompanija: ${n}`,call:"Pozovi",email:"E-pošta",website:"Veb-sajt",profile:"Profil kompanije",featured:"Istaknute kompanije",showAll:"Sve kompanije →",ads:"Sponzorisani oglasi",adLabel:"Naši partneri",categories:"Kategorije",allCats:"Sve kategorije",firms:"Sve kompanije",empty:"Nema rezultata pretrage.",footnote:"Podatke o kompanijama treba proveriti na odgovarajućim izvorima.",sponsorTitle:"Predstavite svoju kompaniju",sponsorText:"Predstavite brend posetiocima RotaFirma platforme.",sponsorCta:"Informacije o oglašavanju",categoryCount:n=>`${n} kompanija`,allResults:"Sve kompanije"}
 };
 const order=["tr","en","sr"];let lang="tr",firms=[],selectedSector="",selectedProvince="",showAllFirms=false,adIndex=0,adTimer=null;const $=id=>document.getElementById(id);function tx(){return LANGS[lang]}
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -382,17 +392,17 @@ function populateProvinces(){
  select.value=selectedProvince;
 }
 function visibleFirms(){const q=foldSearch($("q").value),s=$("sector").value;return firms.filter(f=>{const label=sectorOf(f);return matchesSector(f,s)&&(!selectedProvince||provinceOf(f)===selectedProvince)&&foldSearch([f.name,f.sector,f.sector_en,f.sector_sr,f.location,label,additionalSectorOf(f),f.keywords,f.services?.tr,f.services?.en,f.services?.sr].filter(Boolean).join(" ")).includes(q)})}
-function companyImage(f,cls){const u=safeUrl(f.image);return u?`<img class="${cls}" src="${esc(u)}" alt="${esc(f.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}&quot;>BRIDGETURKEY</div>'">`:`<div class="${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}" aria-hidden="true">BT</div>`}
+function companyImage(f,cls){const u=safeUrl(f.image);return u?`<img class="${cls}" src="${esc(u)}" alt="${esc(f.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}&quot;>ROTAFIRMA</div>'">`:`<div class="${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}" aria-hidden="true">RF</div>`}
 function companyPhotoLink(f,cls,website=safeUrl(f.website)){const photo=companyImage(f,cls);if(!website||!safeUrl(f.image))return photo;const label={tr:n=>`${n} web sitesi`,en:n=>`${n} website`,sr:n=>`Veb-sajt: ${n}`}[lang](f.name);return `<a class="company-photo-link" href="${esc(website)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)}">${photo}</a>`}
 function renderFeatured(){const t=tx();const wanted=[{"match":["HERPARTS Otomotiv"]},{"match":["Kamera Reklam & Dekorasyon"]},{"match":["Saylar Hidrolik"]},{"match":["İtimat Makina"]},{"match":["Kasapoğlu Branda"]},{"match":["E2D Mimarlık"]},{"match":["Kaptan Tekstil Döşeme"]},{"match":["Adais Aydınlatma ve Elektrik"]},{"match":["Atak Prefabrik"]}];const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleUpperCase('tr-TR').replace(/İ/g,'I').trim();const candidates=wanted.map(w=>{const f=firms.find(x=>w.match.some(n=>norm(x.name)===norm(n)));return f?{...f,featuredLabel:w.label||f.name}:null}).filter(Boolean);$('featured').innerHTML=candidates.map(f=>`<div class="featured-card">${companyPhotoLink(f,'featured-image')}<a class="featured-sector-link" href="#firms-section" data-featured-sector="${esc(sectorOf(f)||'')}" title="${esc(f.name)}"><strong>${esc(f.featuredLabel||f.name)}</strong><small>${esc(sectorOf(f)||'')}</small></a></div>`).join("");$('featured-title').textContent=t.featured;$('show-all').textContent=t.showAll;$('show-all').onclick=()=>{showAllFirms=true;selectedSector="";selectedProvince="";$('sector').value="";$('q').value="";renderCards();$('firms-section').hidden=false;$('firms-section').scrollIntoView({behavior:'smooth',block:'start'})};document.querySelectorAll('[data-featured-sector]').forEach(el=>el.addEventListener('click',()=>{const s=el.dataset.featuredSector;if(s){showAllFirms=false;selectedSector=s;populateSectors();$('q').value="";renderCards()}}))}
 function renderCategories(){}
 const PROMO_COPY={
   "sr": {
-    "title": "Unapredite poslovanje uz BridgeTurkey",
-    "stats": "Statistika kataloga BridgeTurkey",
+    "title": "Unapredite poslovanje uz RotaFirma",
+    "stats": "Statistika kataloga RotaFirma",
     "cards": [
       [
-        "Upoznajte BridgeTurkey",
+        "Upoznajte RotaFirma",
         "Turske kompanije za kupce u Turskoj i širom sveta"
       ],
       [
@@ -406,11 +416,11 @@ const PROMO_COPY={
     ]
   },
   "tr": {
-    "title": "BridgeTurkey ile İşinizi Büyütün",
-    "stats": "BridgeTurkey katalog istatistikleri",
+    "title": "RotaFirma ile İşinizi Büyütün",
+    "stats": "RotaFirma katalog istatistikleri",
     "cards": [
       [
-        "BridgeTurkey'yi Keşfet",
+        "RotaFirma’yı Keşfet",
         "Türk firmalarını Türkiye ve dünyadaki alıcılarla buluşturan platform"
       ],
       [
@@ -424,11 +434,11 @@ const PROMO_COPY={
     ]
   },
   "en": {
-    "title": "Grow Your Business with BridgeTurkey",
-    "stats": "BridgeTurkey catalog statistics",
+    "title": "Grow Your Business with RotaFirma",
+    "stats": "RotaFirma catalog statistics",
     "cards": [
       [
-        "Discover BridgeTurkey",
+        "Discover RotaFirma",
         "Connecting Turkish companies with buyers in Türkiye and worldwide"
       ],
       [
@@ -564,11 +574,11 @@ function serviceCampaign(row){
  <div class="bt-campaign__media" aria-hidden="true" style="--service-bg:${esc(bg)};--service-fit:${esc(fit)};--service-position:${esc(position)}"><img class="bt-service-photo${fit==='contain'?' bt-service-photo--contain':''}" data-ad-src="${esc(src)}" alt="" decoding="async"></div></a>`;
 }
 const BT_CAMPAIGN_COPY={
- tr:{region:"Katalog reklam alanı",dots:"Reklam seçimi",slot:n=>"Reklam "+n,brand:"Türkiye'den dünyaya",name:"Firmanızı Kataloğa Ekleyin",desc:"Türkiye’deki ve dünyadaki alıcılar sizi bulsun.",cta:"Üye Ol",joinMessage:"Merhaba BridgeTurkey, firma üyeliği hakkında bilgi almak istiyorum.",visit:"Web sitesini aç",invite:"BridgeTurkey reklam alanı",inviteName:"Reklam Verin",inviteDesc:"Firmanızı Türkiye’deki ve dünyadaki alıcılara tanıtın.",inviteCta:"Bilgi alın"},
- en:{region:"Catalogue advertising",dots:"Choose an advert",slot:n=>"Advert "+n,brand:"From Türkiye to the world",name:"List Your Company",desc:"Help buyers in Türkiye and worldwide find your business.",cta:"Join Now",joinMessage:"Hello BridgeTurkey, I would like information about company membership.",visit:"Visit website",invite:"BridgeTurkey advertising",inviteName:"Advertise Here",inviteDesc:"Introduce your company to buyers in Türkiye and worldwide.",inviteCta:"Get details"},
- sr:{region:"Oglasni prostor kataloga",dots:"Izaberite oglas",slot:n=>"Oglas "+n,brand:"Iz Turske za ceo svet",name:"Dodajte Svoju Firmu",desc:"Neka vas pronađu kupci u Turskoj i širom sveta.",cta:"Učlanite se",joinMessage:"Zdravo BridgeTurkey, želeo bih informacije o članstvu za firme.",visit:"Posetite sajt",invite:"BridgeTurkey oglasni prostor",inviteName:"Oglašavajte se ovde",inviteDesc:"Predstavite svoju firmu kupcima u Turskoj i širom sveta.",inviteCta:"Saznajte više"}
+ tr:{region:"Katalog reklam alanı",dots:"Reklam seçimi",slot:n=>"Reklam "+n,brand:"Türkiye'den dünyaya",name:"Firmanızı Kataloğa Ekleyin",desc:"Türkiye’deki ve dünyadaki alıcılar sizi bulsun.",cta:"Üye Ol",joinMessage:"Merhaba RotaFirma, firma üyeliği hakkında bilgi almak istiyorum.",visit:"Web sitesini aç",invite:"RotaFirma reklam alanı",inviteName:"Reklam Verin",inviteDesc:"Firmanızı Türkiye’deki ve dünyadaki alıcılara tanıtın.",inviteCta:"Bilgi alın"},
+ en:{region:"Catalogue advertising",dots:"Choose an advert",slot:n=>"Advert "+n,brand:"From Türkiye to the world",name:"List Your Company",desc:"Help buyers in Türkiye and worldwide find your business.",cta:"Join Now",joinMessage:"Hello RotaFirma, I would like information about company membership.",visit:"Visit website",invite:"RotaFirma advertising",inviteName:"Advertise Here",inviteDesc:"Introduce your company to buyers in Türkiye and worldwide.",inviteCta:"Get details"},
+ sr:{region:"Oglasni prostor kataloga",dots:"Izaberite oglas",slot:n=>"Oglas "+n,brand:"Iz Turske za ceo svet",name:"Dodajte Svoju Firmu",desc:"Neka vas pronađu kupci u Turskoj i širom sveta.",cta:"Učlanite se",joinMessage:"Zdravo RotaFirma, želeo bih informacije o članstvu za firme.",visit:"Posetite sajt",invite:"RotaFirma oglasni prostor",inviteName:"Oglašavajte se ovde",inviteDesc:"Predstavite svoju firmu kupcima u Turskoj i širom sveta.",inviteCta:"Saznajte više"}
 };
-const BT_AD_CONTACT="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.";
+const BT_AD_CONTACT="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.";
 function campaignCard(c,{kind,title,desc,eyebrow,cta,href,media,style=""}){
  const ext=href.startsWith("https://")?' target="_blank" rel="noopener noreferrer"':'';
  return `<a class="bt-campaign bt-campaign--${kind}" href="${esc(href)}"${ext}><div class="bt-campaign__copy"><div class="bt-campaign__eyebrow"><b aria-hidden="true"></b>${esc(eyebrow)}</div><h3 class="bt-campaign__name">${esc(title)}</h3><p class="bt-campaign__desc">${esc(desc)}</p><span class="bt-campaign__cta">${esc(cta)} <span aria-hidden="true">→</span></span></div><div class="bt-campaign__media"${style?' style="'+esc(style)+'"':''} aria-hidden="true">${media}</div></a>`;
@@ -668,7 +678,7 @@ function showWtbAd(i){
  restartCampaign();
 }
 let touchStartX=0;const adBox=$('wtb-rotator');adBox.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].clientX},{passive:true});adBox.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchStartX;if(Math.abs(dx)>40)showWtbAd(adIndex+(dx<0?1:-1))},{passive:true});adBox.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')touchStartX=e.clientX});adBox.addEventListener('pointerup',e=>{if(e.pointerType==='mouse'){const dx=e.clientX-touchStartX;if(Math.abs(dx)>60)showWtbAd(adIndex+(dx<0?1:-1))}});
-const DISCOVER_COPY={"sr":["Upoznajte BridgeTurkey","BridgeTurkey povezuje proizvođače i dobavljače iz Turske sa kupcima u Turskoj i širom sveta.","Pregledajte kompanije po delatnosti, istražite njihove proizvode i stupite u direktan kontakt.","Pogledajte kompanije","Zatvori"],"tr":["BridgeTurkey’yi Keşfet","BridgeTurkey, Türkiye’deki üretici ve tedarikçileri Türkiye’deki ve dünyanın dört bir yanındaki alıcılarla buluşturur.","Firmaları sektörlerine göre inceleyin, ürünlerini keşfedin ve doğrudan iletişime geçin.","Firmaları Keşfet","Kapat"],"en":["Discover BridgeTurkey","BridgeTurkey connects manufacturers and suppliers from Türkiye with buyers in Türkiye and around the world.","Browse companies by industry, explore their products, and contact them directly.","Explore companies","Close"]};
+const DISCOVER_COPY={"sr":["Upoznajte RotaFirma","RotaFirma povezuje proizvođače i dobavljače iz Turske sa kupcima u Turskoj i širom sveta.","Pregledajte kompanije po delatnosti, istražite njihove proizvode i stupite u direktan kontakt.","Pogledajte kompanije","Zatvori"],"tr":["RotaFirma’yı Keşfet","RotaFirma, Türkiye’deki üretici ve tedarikçileri Türkiye’deki ve dünyanın dört bir yanındaki alıcılarla buluşturur.","Firmaları sektörlerine göre inceleyin, ürünlerini keşfedin ve doğrudan iletişime geçin.","Firmaları Keşfet","Kapat"],"en":["Discover RotaFirma","RotaFirma connects manufacturers and suppliers from Türkiye with buyers in Türkiye and around the world.","Browse companies by industry, explore their products, and contact them directly.","Explore companies","Close"]};
 function renderDiscover(){
  const [title,intro,detail,action,close]=DISCOVER_COPY[lang]||DISCOVER_COPY.sr;
  $('discover-title').textContent=title;
@@ -875,7 +885,7 @@ fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).th
 $('q').addEventListener('input',()=>{showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards()});$('sector').addEventListener('change',()=>{showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
-<a class="whatsapp-float" href="https://wa.me/381665882730?text=Merhaba%20BridgeTurkey%2C%20katalog%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden BridgeTurkey ile iletişime geç">
+<a class="whatsapp-float" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalog%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden RotaFirma ile iletişime geç">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.75 6.46L3 29l6.82-1.79a12.95 12.95 0 0 0 6.21 1.58h.01c7.13 0 12.94-5.79 12.94-12.91 0-3.46-1.35-6.71-3.8-9.16A12.86 12.86 0 0 0 16.04 3zm0 23.6h-.01a10.7 10.7 0 0 1-5.45-1.5l-.39-.23-4.05 1.06 1.08-3.95-.25-.41a10.7 10.7 0 0 1-1.64-5.67c0-5.9 4.81-10.7 10.72-10.7 2.86 0 5.55 1.12 7.57 3.14a10.63 10.63 0 0 1 3.14 7.57c0 5.9-4.81 10.69-10.72 10.69zm5.88-8.01c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.32c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.37z"/></svg>
 <span>İletişim</span>
 </a>
