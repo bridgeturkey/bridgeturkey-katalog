@@ -4419,5 +4419,59 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://mirafikirevi.com/uploads/isler/krom-harf/ymc-group-krom-harf-montaj.webp",
     "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Doğan Tel Örgü",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Çankırı",
+    "location": "Tüney Köyü Organize Sanayi Bölgesi, 4. Cadde No:4, Çankırı",
+    "phone": "444 1 232",
+    "email": "dto@dogantel.com",
+    "website": "https://www.dogantel.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dogantel.com.tr/images/glr/montaj/panel-cit-uygulamasi/01.jpg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "HM Group Metal Alüminyum",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çankırı",
+    "location": "Yakınkent Organize Sanayi Bölgesi, 3. Cadde No:19, Çankırı",
+    "phone": "444 77 46",
+    "email": "sales@hmgroupmetal.com",
+    "website": "https://www.hmgroupmetal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hmgroupmetal.com/img/extrusion-profiles.webp"
+  },
+  {
+    "name": "SemcoLed",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kayseri",
+    "location": "Oymaağaç Mahallesi, Mobilyakent Sanayi Sitesi, 5079. Sokak No:13/A, 38090 Kocasinan, Kayseri",
+    "phone": "+90 532 560 09 71",
+    "email": "info@semcoled.com",
+    "website": "https://semcoled.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://semcoled.com/file/2020/04/SLCKLGNSparkuyg2_1.jpg",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "HHB Gıda",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "İzmir",
+    "location": "Organize Sanayi Bölgesi Mahallesi, Mustafa Kemal Bulvarı No:3, Pancar OSB, Torbalı, İzmir",
+    "phone": "+90 232 503 80 01",
+    "email": "info@hhbgida.com",
+    "website": "https://www.hhbgida.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hhbgida.com/assets/images/cilekli-cikolatali-tortillas.jpg"
   }
 ]

@@ -7785,5 +7785,85 @@
         "source": "https://mirafikirevi.com/projeler"
       }
     ]
+  },
+  "dogan tel orgu|dogantel.com.tr": {
+    "kind": "project",
+    "source": "https://www.dogantel.com.tr/uygulamalar/panel-cit-uygulamasi",
+    "photos": [
+      {
+        "src": "https://www.dogantel.com.tr/images/glr/montaj/panel-cit-uygulamasi/01.jpg",
+        "source": "https://www.dogantel.com.tr/uygulamalar/panel-cit-uygulamasi"
+      },
+      {
+        "src": "https://www.dogantel.com.tr/images/glr/montaj/panel-cit-uygulamasi/03.jpg",
+        "source": "https://www.dogantel.com.tr/uygulamalar/panel-cit-uygulamasi"
+      },
+      {
+        "src": "https://www.dogantel.com.tr/images/glr/montaj/panel-cit-uygulamasi/06.jpg",
+        "source": "https://www.dogantel.com.tr/uygulamalar/panel-cit-uygulamasi"
+      },
+      {
+        "src": "https://www.dogantel.com.tr/images/glr/montaj/panel-cit-uygulamasi/10.jpg",
+        "source": "https://www.dogantel.com.tr/uygulamalar/panel-cit-uygulamasi"
+      },
+      {
+        "src": "https://www.dogantel.com.tr/images/glr/uygulamalar/panel-cit-uygulamasi/dsc00272-res.JPG",
+        "source": "https://www.dogantel.com.tr/uygulamalar/panel-cit-uygulamasi"
+      },
+      {
+        "src": "https://www.dogantel.com.tr/images/glr/uygulamalar/panel-cit-uygulamasi/dsc00291-res.JPG",
+        "source": "https://www.dogantel.com.tr/uygulamalar/panel-cit-uygulamasi"
+      }
+    ]
+  },
+  "hm group metal aluminyum|hmgroupmetal.com": {
+    "kind": "product",
+    "source": "https://www.hmgroupmetal.com/",
+    "photos": [
+      {
+        "src": "https://www.hmgroupmetal.com/img/extrusion-profiles.webp",
+        "source": "https://www.hmgroupmetal.com/"
+      },
+      {
+        "src": "https://www.hmgroupmetal.com/img/line-detail.webp",
+        "source": "https://www.hmgroupmetal.com/"
+      },
+      {
+        "src": "https://www.hmgroupmetal.com/img/press-hall.webp",
+        "source": "https://www.hmgroupmetal.com/"
+      }
+    ]
+  },
+  "semcoled|semcoled.com": {
+    "kind": "product",
+    "source": "https://semcoled.com/dis-mekan-aydinlatma",
+    "photos": [
+      {
+        "src": "https://semcoled.com/file/2020/04/SLCKLGNSparkuyg2_1.jpg",
+        "source": "https://semcoled.com/dis-mekan-aydinlatma"
+      },
+      {
+        "src": "https://semcoled.com/file/2021/03/sokak03SMRYOL50M.jpg",
+        "source": "https://semcoled.com/dis-mekan-aydinlatma"
+      }
+    ]
+  },
+  "hhb gida|hhbgida.com": {
+    "kind": "product",
+    "source": "https://www.hhbgida.com/",
+    "photos": [
+      {
+        "src": "https://www.hhbgida.com/assets/images/cilekli-cikolatali-tortillas.jpg",
+        "source": "https://www.hhbgida.com/"
+      },
+      {
+        "src": "https://www.hhbgida.com/assets/images/lava.jpg",
+        "source": "https://www.hhbgida.com/"
+      },
+      {
+        "src": "https://www.hhbgida.com/assets/images/ince-pizza-taban-1.jpg",
+        "source": "https://www.hhbgida.com/"
+      }
+    ]
   }
 }
