@@ -4960,5 +4960,100 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.malatyareklamtabela.com/src/assets/images/tabela/led-totem-tabela.jpg"
+  },
+  {
+    "name": "Özgür Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İzmir",
+    "location": "Yeşilçam, Ambarlar Sitesi No:10, Bornova, İzmir",
+    "phone": "+90 232 479 20 17",
+    "email": "ozgur@ozgurtasimacilik.com.tr",
+    "website": "https://ozgurtasimacilik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozgurtasimacilik.com.tr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.07.38.jpeg.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi nakliye · Parsiyel / parça yük",
+      "en": "Domestic freight · Part loads",
+      "sr": "Domaći prevoz · Delimični tereti"
+    }
+  },
+  {
+    "name": "Gençer Nakliye",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İzmir",
+    "location": "Çiçek Mahallesi, 1637/22 Sokak No:43, Kat:1, Daire:1, Bayraklı, İzmir",
+    "phone": "+90 536 443 35 69",
+    "email": "",
+    "website": "https://www.gencernakliye.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gencernakliye.com.tr/assets/img/fabrika-sanayi-parca-yuk-tasima-800.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve · Şehirler arası nakliye · Parsiyel / parça yük",
+      "en": "Home moves · Intercity freight · Part loads",
+      "sr": "Selidbe · Međugradski prevoz · Delimični tereti"
+    }
+  },
+  {
+    "name": "Akif Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ankara",
+    "location": "Ankara",
+    "phone": "+90 546 868 37 45",
+    "email": "info@ankaraakifnakliyat.com",
+    "website": "https://www.ankaraakifnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ankaraakifnakliyat.com/_next/image/?url=%2Fimages%2Fgaleri%2F7.webp&w=1536&q=75",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve · Asansörlü nakliye · Parça eşya",
+      "en": "Home moves · Furniture lift · Small moves",
+      "sr": "Selidbe · Spoljni lift · Prevoz pojedinačnih stvari"
+    }
+  },
+  {
+    "name": "Özgür Trans Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mersin",
+    "location": "Çankaya Mahallesi, 4726 Sokak No:2/16, Akdeniz, Mersin",
+    "phone": "+90 324 999 18 41",
+    "email": "info@ozgurtranslojistik.com.tr",
+    "website": "https://www.ozgurtranslojistik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozgurtranslojistik.com.tr/wp-content/uploads/2022/03/e88e8adf-0bf4-498c-be85-ea7d23404f77-600x450.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi ve uluslararası nakliye · Parsiyel / parça yük",
+      "en": "Domestic and international freight · Part loads",
+      "sr": "Domaći i međunarodni prevoz · Delimični tereti"
+    }
+  },
+  {
+    "name": "Konya Evran Evden Eve Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Konya",
+    "location": "Konya",
+    "phone": "+90 545 875 42 42",
+    "email": "",
+    "website": "https://konyaevranevdenevenakliye.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konyaevranevdenevenakliye.com/images/whatsapp_image_2026-07-08_at_20.08.34.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve · Asansörlü nakliye · Şehirler arası taşıma",
+      "en": "Home moves · Furniture lift · Intercity moves",
+      "sr": "Selidbe · Spoljni lift · Međugradske selidbe"
+    }
   }
 ]

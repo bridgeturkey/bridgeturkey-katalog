@@ -8677,5 +8677,103 @@
         "source": "https://www.malatyareklamtabela.com/"
       }
     ]
+  },
+  "ozgur tasimacilik|ozgurtasimacilik.com.tr": {
+    "kind": "project",
+    "source": "https://ozgurtasimacilik.com.tr/",
+    "photos": [
+      {
+        "src": "https://ozgurtasimacilik.com.tr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.07.38.jpeg.webp",
+        "source": "https://ozgurtasimacilik.com.tr/"
+      },
+      {
+        "src": "https://ozgurtasimacilik.com.tr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.05.49.jpeg.webp",
+        "source": "https://ozgurtasimacilik.com.tr/"
+      },
+      {
+        "src": "https://ozgurtasimacilik.com.tr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.03.39.jpeg.webp",
+        "source": "https://ozgurtasimacilik.com.tr/"
+      }
+    ]
+  },
+  "gencer nakliye|gencernakliye.com.tr": {
+    "kind": "project",
+    "source": "https://www.gencernakliye.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.gencernakliye.com.tr/assets/img/fabrika-sanayi-parca-yuk-tasima-800.jpg",
+        "source": "https://www.gencernakliye.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.gencernakliye.com.tr/assets/img/buzdolabi-paketleme-detay-800.jpg",
+        "source": "https://www.gencernakliye.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.gencernakliye.com.tr/assets/img/sehirler-arasi-kapi-panel-tasimaciligi-800.jpg",
+        "source": "https://www.gencernakliye.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.gencernakliye.com.tr/assets/img/hassas-esya-kasali-tasima-800.jpg",
+        "source": "https://www.gencernakliye.com.tr/galeri/"
+      }
+    ]
+  },
+  "akif nakliyat|ankaraakifnakliyat.com": {
+    "kind": "project",
+    "source": "https://www.ankaraakifnakliyat.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.ankaraakifnakliyat.com/_next/image/?url=%2Fimages%2Fgaleri%2F7.webp&w=1536&q=75",
+        "source": "https://www.ankaraakifnakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.ankaraakifnakliyat.com/_next/image/?url=%2Fimages%2Fgaleri%2F8.webp&w=1536&q=75",
+        "source": "https://www.ankaraakifnakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.ankaraakifnakliyat.com/_next/image/?url=%2Fimages%2Fgaleri%2F15.webp&w=1536&q=75",
+        "source": "https://www.ankaraakifnakliyat.com/galeri/"
+      }
+    ]
+  },
+  "ozgur trans lojistik|ozgurtranslojistik.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozgurtranslojistik.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.ozgurtranslojistik.com.tr/wp-content/uploads/2022/03/e88e8adf-0bf4-498c-be85-ea7d23404f77-600x450.jpg",
+        "source": "https://www.ozgurtranslojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.ozgurtranslojistik.com.tr/wp-content/uploads/2022/03/1d1c19f3-76dd-488c-ad17-1c44decb1dab-600x450.jpg",
+        "source": "https://www.ozgurtranslojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.ozgurtranslojistik.com.tr/wp-content/uploads/2022/03/5f1089f2-60ce-40ce-9b1a-18d3e14df024-600x450.jpg",
+        "source": "https://www.ozgurtranslojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.ozgurtranslojistik.com.tr/wp-content/uploads/2022/03/5784a7ae-1b7b-46c3-b78f-07e5d7fa31d3-600x450.jpg",
+        "source": "https://www.ozgurtranslojistik.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "konya evran evden eve nakliyat|konyaevranevdenevenakliye.com": {
+    "kind": "project",
+    "source": "https://konyaevranevdenevenakliye.com/#galeri",
+    "photos": [
+      {
+        "src": "https://konyaevranevdenevenakliye.com/images/whatsapp_image_2026-07-08_at_20.08.34.webp",
+        "source": "https://konyaevranevdenevenakliye.com/#galeri"
+      },
+      {
+        "src": "https://konyaevranevdenevenakliye.com/images/whatsapp_image_2026-07-08_at_20.07.53.webp",
+        "source": "https://konyaevranevdenevenakliye.com/#galeri"
+      },
+      {
+        "src": "https://konyaevranevdenevenakliye.com/images/whatsapp_image_2026-07-08_at_20.08.10_1.webp",
+        "source": "https://konyaevranevdenevenakliye.com/#galeri"
+      }
+    ]
   }
 }
