@@ -7195,5 +7195,45 @@
         "source": "https://www.zirvefirca.com/"
       }
     ]
+  },
+  "sundoor celik kapi|sundoorcelikkapi.com": {
+    "kind": "product",
+    "source": "https://sundoorcelikkapi.com/",
+    "photos": [
+      {
+        "src": "https://sundoorcelikkapi.com/media/catalog/ceviz-01.webp",
+        "source": "https://sundoorcelikkapi.com/"
+      },
+      {
+        "src": "https://sundoorcelikkapi.com/media/catalog/mese-02.webp",
+        "source": "https://sundoorcelikkapi.com/"
+      },
+      {
+        "src": "https://sundoorcelikkapi.com/media/catalog/antrasit-04.webp",
+        "source": "https://sundoorcelikkapi.com/"
+      },
+      {
+        "src": "https://sundoorcelikkapi.com/media/catalog/siyah-01.webp",
+        "source": "https://sundoorcelikkapi.com/"
+      }
+    ]
+  },
+  "kass ev gerecleri|kass.com.tr": {
+    "kind": "product",
+    "source": "https://www.kass.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kass.com.tr/IMG-20240529-WA0117.jpg",
+        "source": "https://www.kass.com.tr/"
+      },
+      {
+        "src": "https://www.kass.com.tr/Kass%20%C3%9Ct%C3%BC%20Beyaz.png",
+        "source": "https://www.kass.com.tr/"
+      },
+      {
+        "src": "https://www.kass.com.tr/IMG-20240529-WA0136.jpg",
+        "source": "https://www.kass.com.tr/"
+      }
+    ]
   }
 }
