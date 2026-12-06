@@ -7023,5 +7023,27 @@
         "source": "https://www.akbasreklam.com/"
       }
     ]
+  },
+  "osmanli cephe|osmanlicephe.com": {
+    "kind": "project",
+    "source": "https://www.osmanlicephe.com/projelerimiz.html",
+    "photos": [
+      {
+        "src": "https://www.osmanlicephe.com/images/phocagallery/1-5971/thumbs/phoca_thumb_l_kbkz2770.jpg",
+        "source": "https://www.osmanlicephe.com/projelerimiz.html"
+      },
+      {
+        "src": "https://www.osmanlicephe.com/images/phocagallery/1-5279/thumbs/phoca_thumb_l_image00059.jpeg",
+        "source": "https://www.osmanlicephe.com/projelerimiz.html"
+      },
+      {
+        "src": "https://www.osmanlicephe.com/images/phocagallery/1-5279/thumbs/phoca_thumb_l_image00072.jpeg",
+        "source": "https://www.osmanlicephe.com/projelerimiz.html"
+      },
+      {
+        "src": "https://www.osmanlicephe.com/images/phocagallery/1-5279/thumbs/phoca_thumb_l_image00058.jpeg",
+        "source": "https://www.osmanlicephe.com/projelerimiz.html"
+      }
+    ]
   }
 }
