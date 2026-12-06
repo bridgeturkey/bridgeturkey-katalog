@@ -1,4 +1,4 @@
-const CACHE = 'bridgeturkey-catalog-v46';
+const CACHE = 'bridgeturkey-catalog-v47';
 const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest', './rota-full.webp', './bridgeturkey-rota-192.png', './bridgeturkey-rota-512.png', './bridgeturkey-rota-splash-tr-en.webp', './bridgeturkey-rota-splash-pc.webp'];
 
 self.addEventListener('install', event => {

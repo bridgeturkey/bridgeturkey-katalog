@@ -290,6 +290,17 @@ const LANGS={
 const order=["tr","en","sr"];let lang="tr",firms=[],selectedSector="",selectedProvince="",showAllFirms=false,adIndex=0,adTimer=null;const $=id=>document.getElementById(id);function tx(){return LANGS[lang]}
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function safeUrl(s){try{const u=new URL(String(s||""));return ["http:","https:"].includes(u.protocol)?u.href:""}catch{return ""}}
+const SECTOR_LABELS={
+ tr:{architectureEngineering:"Mimarlık ve Mühendislik",industrialKitchen:"Endüstriyel Mutfak Ekipmanları",doors:"Kapı",furniture:"Mobilya ve Dekorasyon",construction:"İnşaat ve Yapı",lighting:"Aydınlatma ve Elektrik",electronics:"Elektronik ve Ev Aletleri",food:"Gıda ve İçecek",textile:"Tekstil ve Giyim",machinery:"Makine ve Sanayi",automotive:"Otomotiv ve Ulaşım",outdoor:"Tente ve Dış Mekân",advertising:"Reklam ve Tabela",plastic:"Plastik ve Ev Gereçleri",other:"Diğer Sektörler"},
+ en:{architectureEngineering:"Architecture & Engineering",industrialKitchen:"Industrial Kitchen Equipment",doors:"Doors",furniture:"Furniture & Decoration",construction:"Construction & Building",lighting:"Lighting & Electrical",electronics:"Electronics & Home Appliances",food:"Food & Beverage",textile:"Textiles & Clothing",machinery:"Machinery & Industry",automotive:"Automotive & Transport",outdoor:"Awnings & Outdoor",advertising:"Advertising & Signage",plastic:"Plastic & Household Goods",other:"Other Industries"},
+ sr:{architectureEngineering:"Arhitektura i inženjerstvo",industrialKitchen:"Oprema za industrijske kuhinje",doors:"Vrata",furniture:"Nameštaj i dekoracija",construction:"Građevinarstvo",lighting:"Rasveta i elektrika",electronics:"Elektronika i kućni aparati",food:"Hrana i piće",textile:"Tekstil i odeća",machinery:"Mašine i industrija",automotive:"Automobilska industrija i transport",outdoor:"Tende i eksterijer",advertising:"Reklame i natpisi",plastic:"Plastika i kućni proizvodi",other:"Ostale delatnosti"}
+ };
+const SECTOR_OPTION_EMOJI={"architectureEngineering":"📐","industrialKitchen":"🍽️","doors":"🚪","furniture":"🪑","construction":"🏗️","lighting":"💡","electronics":"🔌","food":"🍎","textile":"👕","machinery":"⚙️","automotive":"🚗","outdoor":"⛱️","advertising":"📣","plastic":"🧴"};
+function sectorOptionLabel(label){
+ const key=Object.keys(SECTOR_LABELS[lang]).find(key=>SECTOR_LABELS[lang][key]===label);
+ const icon=SECTOR_OPTION_EMOJI[key];
+ return icon ? icon+" "+label : label;
+}
 function sectorOf(f){
  const norm = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("tr-TR");
  const raw = norm(lang === "tr" ? f.sector : (lang === "en" ? (f.sector_en || f.sector) : (f.sector_sr || f.sector_en || f.sector)));
@@ -312,12 +323,7 @@ function sectorOf(f){
  else if (/advertising|signage|reklam|tabela/.test(raw)) key = "advertising";
  else if (/plastic|plastik|household|ev gerec/.test(raw)) key = "plastic";
  else key = "other";
- const names={
- tr:{architectureEngineering:"Mimarlık ve Mühendislik",industrialKitchen:"Endüstriyel Mutfak Ekipmanları",doors:"Kapı",furniture:"Mobilya ve Dekorasyon",construction:"İnşaat ve Yapı",lighting:"Aydınlatma ve Elektrik",electronics:"Elektronik ve Ev Aletleri",food:"Gıda ve İçecek",textile:"Tekstil ve Giyim",machinery:"Makine ve Sanayi",automotive:"Otomotiv ve Ulaşım",outdoor:"Tente ve Dış Mekân",advertising:"Reklam ve Tabela",plastic:"Plastik ve Ev Gereçleri",other:"Diğer Sektörler"},
- en:{architectureEngineering:"Architecture & Engineering",industrialKitchen:"Industrial Kitchen Equipment",doors:"Doors",furniture:"Furniture & Decoration",construction:"Construction & Building",lighting:"Lighting & Electrical",electronics:"Electronics & Home Appliances",food:"Food & Beverage",textile:"Textiles & Clothing",machinery:"Machinery & Industry",automotive:"Automotive & Transport",outdoor:"Awnings & Outdoor",advertising:"Advertising & Signage",plastic:"Plastic & Household Goods",other:"Other Industries"},
- sr:{architectureEngineering:"Arhitektura i inženjerstvo",industrialKitchen:"Oprema za industrijske kuhinje",doors:"Vrata",furniture:"Nameštaj i dekoracija",construction:"Građevinarstvo",lighting:"Rasveta i elektrika",electronics:"Elektronika i kućni aparati",food:"Hrana i piće",textile:"Tekstil i odeća",machinery:"Mašine i industrija",automotive:"Automobilska industrija i transport",outdoor:"Tende i eksterijer",advertising:"Reklame i natpisi",plastic:"Plastika i kućni proizvodi",other:"Ostale delatnosti"}
- };
- return names[lang][key] || names.tr.other;
+ return SECTOR_LABELS[lang][key] || SECTOR_LABELS.tr.other;
 }
 function additionalSectorOf(f){
  if(foldSearch(f.name)!=='everest celik kapi')return "";
@@ -325,7 +331,7 @@ function additionalSectorOf(f){
  return {tr:"Mobilya ve Dekorasyon",en:"Furniture & Decoration",sr:"Nameštaj i dekoracija"}[lang]||"";
 }
 function matchesSector(f,sector){return !sector||sectorOf(f)===sector||additionalSectorOf(f)===sector}
-function populateSectors(){const locale=lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US";const collator=new Intl.Collator(locale,{sensitivity:"base",numeric:true});const names=lang==="tr"?{doors:"Kapı",industrialKitchen:"Endüstriyel Mutfak Ekipmanları"}:lang==="sr"?{doors:"Vrata",industrialKitchen:"Oprema za industrijske kuhinje"}:{doors:"Doors",industrialKitchen:"Industrial Kitchen Equipment"};const vals=[...new Set([...firms.flatMap(f=>[sectorOf(f),additionalSectorOf(f)]).filter(Boolean),names.doors,names.industrialKitchen])].sort((a,b)=>collator.compare(a,b));$('sector').innerHTML=`<option value="">${tx().all}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join("");$('sector').value=selectedSector}
+function populateSectors(){const locale=lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US";const collator=new Intl.Collator(locale,{sensitivity:"base",numeric:true});const names=lang==="tr"?{doors:"Kapı",industrialKitchen:"Endüstriyel Mutfak Ekipmanları"}:lang==="sr"?{doors:"Vrata",industrialKitchen:"Oprema za industrijske kuhinje"}:{doors:"Doors",industrialKitchen:"Industrial Kitchen Equipment"};const vals=[...new Set([...firms.flatMap(f=>[sectorOf(f),additionalSectorOf(f)]).filter(Boolean),names.doors,names.industrialKitchen])].sort((a,b)=>collator.compare(a,b));$('sector').innerHTML=`<option value="">${tx().all}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(sectorOptionLabel(v))}</option>`).join("");$('sector').value=selectedSector}
 function foldSearch(value){return String(value??"").toLowerCase().normalize("NFD").replace(/\p{M}+/gu,"").replace(/ı/g,"i").replace(/đ/g,"dj").trim()}
 const PROVINCE_COPY={tr:{all:"Tüm iller",label:"İl"},en:{all:"All provinces",label:"Province"},sr:{all:"Sve pokrajine",label:"Pokrajina"}};
 const PROVINCES=new Map("Adana|Adıyaman|Afyonkarahisar|Ağrı|Aksaray|Amasya|Ankara|Antalya|Ardahan|Artvin|Aydın|Balıkesir|Bartın|Batman|Bayburt|Bilecik|Bingöl|Bitlis|Bolu|Burdur|Bursa|Çanakkale|Çankırı|Çorum|Denizli|Diyarbakır|Düzce|Edirne|Elazığ|Erzincan|Erzurum|Eskişehir|Gaziantep|Giresun|Gümüşhane|Hakkâri|Hatay|Iğdır|Isparta|İstanbul|İzmir|Kahramanmaraş|Karabük|Karaman|Kars|Kastamonu|Kayseri|Kilis|Kırıkkale|Kırklareli|Kırşehir|Kocaeli|Konya|Kütahya|Malatya|Manisa|Mardin|Mersin|Muğla|Muş|Nevşehir|Niğde|Ordu|Osmaniye|Rize|Sakarya|Samsun|Siirt|Sinop|Sivas|Şanlıurfa|Şırnak|Tekirdağ|Tokat|Trabzon|Tunceli|Uşak|Van|Yalova|Yozgat|Zonguldak".split("|").map(name=>[foldSearch(name),name]));
