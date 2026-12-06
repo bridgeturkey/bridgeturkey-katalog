@@ -4011,5 +4011,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.osmanlicephe.com/images/phocagallery/1-5971/thumbs/phoca_thumb_l_kbkz2770.jpg"
+  },
+  {
+    "name": "Başak Krom",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Mersin",
+    "location": "İhsaniye Mahallesi, G.M.K. Bulvarı No:175/A, Mersin",
+    "phone": "+90 324 326 76 73",
+    "email": "info@basakkrom.com",
+    "website": "https://www.basakkrom.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.basakkrom.com/wp-content/uploads/2019/01/endustriyel-mutfak-1920x1080.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "EMK Megalight (Konya Emek Elektrik)",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Fevziçakmak Mahallesi, Medcezir Caddesi No:39/J, 42050 Karatay, Konya",
+    "phone": "+90 332 501 32 32",
+    "email": "info@konyaemekelektrik.com",
+    "website": "https://www.emkmegalight.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emkmegalight.com/upload/medya/MTVkNWE0ZmRkYTM3NWY.png",
+    "sector_sr": "Rasveta i elektrika"
   }
 ]

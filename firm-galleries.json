@@ -7045,5 +7045,49 @@
         "source": "https://www.osmanlicephe.com/projelerimiz.html"
       }
     ]
+  },
+  "basak krom|basakkrom.com": {
+    "kind": "product",
+    "source": "https://www.basakkrom.com/",
+    "photos": [
+      {
+        "src": "https://www.basakkrom.com/wp-content/uploads/2019/01/endustriyel-mutfak-1920x1080.jpg",
+        "source": "https://www.basakkrom.com/"
+      },
+      {
+        "src": "https://www.basakkrom.com/wp-content/uploads/2019/01/banner1_deneme-1920x1080.jpg",
+        "source": "https://www.basakkrom.com/"
+      },
+      {
+        "src": "https://www.basakkrom.com/wp-content/uploads/2019/04/tantuni_tezgah%C4%B1.jpg",
+        "source": "https://www.basakkrom.com/"
+      }
+    ]
+  },
+  "emk megalight (konya emek elektrik)|emkmegalight.com": {
+    "kind": "product",
+    "source": "https://www.emkmegalight.com/",
+    "photos": [
+      {
+        "src": "https://www.emkmegalight.com/upload/medya/MTVkNWE0ZmRkYTM3NWY.png",
+        "source": "https://www.emkmegalight.com/"
+      },
+      {
+        "src": "https://www.emkmegalight.com/upload/medya/MTVmNzQ3MDUzYmI1MmU.png",
+        "source": "https://www.emkmegalight.com/"
+      },
+      {
+        "src": "https://www.emkmegalight.com/upload/medya/MTVkNTdiZTQ2Njk5YWE.jpg",
+        "source": "https://www.emkmegalight.com/"
+      },
+      {
+        "src": "https://www.emkmegalight.com/upload/medya/MTVkNTdjNjVhMGMzOGM.jpg",
+        "source": "https://www.emkmegalight.com/"
+      },
+      {
+        "src": "https://www.emkmegalight.com/upload/medya/MTVkNjM4ODE5MjBhNjE.png",
+        "source": "https://www.emkmegalight.com/"
+      }
+    ]
   }
 }
