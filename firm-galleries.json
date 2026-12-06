@@ -9283,5 +9283,91 @@
         "source": "https://www.erkayamimarlik.com/projects/erkaya"
       }
     ]
+  },
+  "kyteks tekstil|kytekstekstil.com": {
+    "kind": "project",
+    "source": "https://kytekstekstil.com/",
+    "photos": [
+      {
+        "src": "https://kytekstekstil.com/images/portfolio/gallery/g-Tosya2.jpg",
+        "source": "https://kytekstekstil.com/"
+      },
+      {
+        "src": "https://kytekstekstil.com/images/portfolio/gallery/g-Tosya1.jpg",
+        "source": "https://kytekstekstil.com/"
+      },
+      {
+        "src": "https://kytekstekstil.com/images/portfolio/gallery/g-Tosya3.jpg",
+        "source": "https://kytekstekstil.com/"
+      }
+    ]
+  },
+  "newtex hazir giyim|newtex.com.tr": {
+    "kind": "project",
+    "source": "https://www.newtex.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.newtex.com.tr/wp-content/uploads/2022/09/newtext-1-scaled.jpg",
+        "source": "https://www.newtex.com.tr/"
+      }
+    ]
+  },
+  "cevikoglu lojistik|cevikoglulojistik.com": {
+    "kind": "project",
+    "source": "https://cevikoglulojistik.com/",
+    "photos": [
+      {
+        "src": "https://cevikoglulojistik.com/public/image/galeri/foto-6.jpg",
+        "source": "https://cevikoglulojistik.com/"
+      },
+      {
+        "src": "https://cevikoglulojistik.com/public/image/galeri/foto-5.jpg",
+        "source": "https://cevikoglulojistik.com/"
+      },
+      {
+        "src": "https://cevikoglulojistik.com/public/image/galeri/foto-8.jpg",
+        "source": "https://cevikoglulojistik.com/"
+      }
+    ]
+  },
+  "mazlum trans|mazlumtrans.com.tr": {
+    "kind": "project",
+    "source": "https://mazlumtrans.com.tr/filomuz",
+    "photos": [
+      {
+        "src": "https://mazlumtrans.com.tr/img/modern/operations.jpg",
+        "source": "https://mazlumtrans.com.tr/filomuz"
+      },
+      {
+        "src": "https://mazlumtrans.com.tr/img/modern/international.jpg",
+        "source": "https://mazlumtrans.com.tr/filomuz"
+      },
+      {
+        "src": "https://mazlumtrans.com.tr/img/galeri/galeri14.jpeg",
+        "source": "https://mazlumtrans.com.tr/filomuz"
+      }
+    ]
+  },
+  "fnf metal & karelli|fnfmetal.com": {
+    "kind": "project",
+    "source": "https://www.fnfmetal.com/tr/home",
+    "photos": [
+      {
+        "src": "https://www.fnfmetal.com/uploads/slides/VGhm450NpccGBH4.jpg",
+        "source": "https://www.fnfmetal.com/tr/home"
+      },
+      {
+        "src": "https://www.fnfmetal.com/uploads/slides/IajJDrFroB43E5b.jpg",
+        "source": "https://www.fnfmetal.com/tr/home"
+      },
+      {
+        "src": "https://www.fnfmetal.com/uploads/slides/Pjc15oRy9pns6yn.JPG",
+        "source": "https://www.fnfmetal.com/tr/home"
+      },
+      {
+        "src": "https://www.fnfmetal.com/uploads/slides/GV0VrE0G87r35xO.jpg",
+        "source": "https://www.fnfmetal.com/tr/home"
+      }
+    ]
   }
 }

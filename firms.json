@@ -5349,5 +5349,85 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.erkayamimarlik.com/_next/image?url=%2Fprojects%2Ferkaya%2F1.webp&w=3840&q=85",
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Kyteks Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kastamonu",
+    "location": "Kurtbeli OSB Mevkii, 1. Cadde No:11/1, Tosya, Kastamonu",
+    "phone": "+90 366 502 20 77",
+    "email": "info@kytekstekstil.com",
+    "website": "https://kytekstekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kytekstekstil.com/images/portfolio/gallery/g-Tosya2.jpg",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "NewTex Hazır Giyim",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Çorum",
+    "location": "Eymir Mah., 1. Cad. No:14, Osmancık Organize Sanayi Bölgesi, Osmancık, Çorum",
+    "phone": "+90 364 611 92 03",
+    "email": "newtex@newtex.com.tr",
+    "website": "https://www.newtex.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.newtex.com.tr/wp-content/uploads/2022/09/newtext-1-scaled.jpg",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Çevikoğlu Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Hatay",
+    "location": "Sarıseki Mah., Ertuğrul Gazi Cad. No:88, İskenderun, Hatay",
+    "phone": "+90 532 569 70 25",
+    "email": "info@cevikoglulojistik.com",
+    "website": "https://cevikoglulojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cevikoglulojistik.com/public/image/galeri/foto-6.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi karayolu taşımacılığı, ticari parsiyel yük ve komple araç.",
+      "en": "Domestic road freight, commercial part loads and full truckloads.",
+      "sr": "Domaći drumski prevoz, zbirni teret i puni kamionski utovar."
+    }
+  },
+  {
+    "name": "Mazlum Trans",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mersin",
+    "location": "Yeni Mah., 5310 Sok., Taşdemir İş Merkezi No:5 Kat:4 Daire:13, Merkez, Mersin",
+    "phone": "+90 324 239 08 73",
+    "email": "",
+    "website": "https://mazlumtrans.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mazlumtrans.com.tr/img/modern/operations.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi ticari parsiyel yük, uluslararası karayolu taşımacılığı ve gıda lojistiği.",
+      "en": "Domestic commercial part loads, international road freight and food logistics.",
+      "sr": "Domaći zbirni teret, međunarodni drumski prevoz i logistika hrane."
+    }
+  },
+  {
+    "name": "FNF Metal & Karelli",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Alaşar Mah., Ada Sok. No:9, 16240 Osmangazi, Bursa",
+    "phone": "+90 224 267 10 80",
+    "email": "",
+    "website": "https://www.fnfmetal.com/tr/home",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fnfmetal.com/uploads/slides/VGhm450NpccGBH4.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
