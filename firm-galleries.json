@@ -6893,5 +6893,35 @@
         "source": "https://saylarhidrolik.com/urunler"
       }
     ]
+  },
+  "betosan prefabrik|betosanprefabrik.com.tr": {
+    "kind": "project",
+    "source": "https://betosanprefabrik.com.tr/duzce-sanayi-yapilar.html",
+    "photos": [
+      {
+        "src": "https://betosanprefabrik.com.tr/images/sanayi-yapilar/10.jpg",
+        "source": "https://betosanprefabrik.com.tr/duzce-sanayi-yapilar.html"
+      },
+      {
+        "src": "https://betosanprefabrik.com.tr/images/sanayi-yapilar/5.jpg",
+        "source": "https://betosanprefabrik.com.tr/duzce-sanayi-yapilar.html"
+      },
+      {
+        "src": "https://betosanprefabrik.com.tr/images/sanayi-yapilar/4.jpg",
+        "source": "https://betosanprefabrik.com.tr/duzce-sanayi-yapilar.html"
+      },
+      {
+        "src": "https://betosanprefabrik.com.tr/images/sanayi-yapilar/16.jpg",
+        "source": "https://betosanprefabrik.com.tr/duzce-sanayi-yapilar.html"
+      },
+      {
+        "src": "https://betosanprefabrik.com.tr/images/prekast-desenli-cephe-islemleri/2.jpg",
+        "source": "https://betosanprefabrik.com.tr/duzce-prekast-desenli-cephe-isleri.html"
+      },
+      {
+        "src": "https://betosanprefabrik.com.tr/images/kopru-kiris-tesis-kurulumu/15.jpg",
+        "source": "https://betosanprefabrik.com.tr/duzce-kopru-kiris-tesis-kurulumu.html"
+      }
+    ]
   }
 }
