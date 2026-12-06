@@ -5146,5 +5146,59 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ar-daplastik.com/assets/files/widgets/widget-0-811.png"
+  },
+  {
+    "name": "Korucu Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Kayseri",
+    "location": "Eski Sanayi Mahallesi, 6022. Sokak No:12, Kocasinan, Kayseri",
+    "phone": "+90 531 491 47 67",
+    "email": "info@kayseriendustriyelmutfak.com.tr",
+    "website": "https://kayseriendustriyelmutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayseriendustriyelmutfak.com.tr/wp-content/uploads/2025/02/slider2.png",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Sümaş Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Hacıeyüplü Mahallesi, 3125 Sokak No:8, Merkezefendi, Denizli",
+    "phone": "+90 258 371 10 13",
+    "email": "info@sumastekstil.com.tr",
+    "website": "https://www.sumastekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sumastekstil.com.tr/img/categories/complete-set.jpg",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Mervan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Kayapa Mahallesi, Dubekli Sokak No:7, Nilüfer, Bursa",
+    "phone": "+90 224 411 06 46",
+    "email": "mervan@mervanotomotiv.com",
+    "website": "https://mervanotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mervanotomotiv.com/wp-content/uploads/2025/10/kaucuk-ekstruzyon.jpg"
+  },
+  {
+    "name": "Tunahan Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Tokat",
+    "location": "Meydan, Gaziosmanpaşa Caddesi, Tokat Yolu Üzeri, 60300 Turhal, Tokat",
+    "phone": "+90 544 383 62 34",
+    "email": "info@tunahanmobilya.com.tr",
+    "website": "https://www.tunahanmobilya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tunahanmobilya.com.tr/Uploads/1024x768/c14bebf8-3bc0-4cc6-a47a-d1d44c5b8415.png"
   }
 ]

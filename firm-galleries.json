@@ -8961,5 +8961,89 @@
         "source": "https://www.arsantextile.com/hizmet/textil"
       }
     ]
+  },
+  "korucu endustriyel mutfak|kayseriendustriyelmutfak.com.tr": {
+    "kind": "product",
+    "source": "https://kayseriendustriyelmutfak.com.tr/",
+    "photos": [
+      {
+        "src": "https://kayseriendustriyelmutfak.com.tr/wp-content/uploads/2025/02/slider2.png",
+        "source": "https://kayseriendustriyelmutfak.com.tr/"
+      },
+      {
+        "src": "https://kayseriendustriyelmutfak.com.tr/wp-content/uploads/2025/02/slider11.png",
+        "source": "https://kayseriendustriyelmutfak.com.tr/"
+      }
+    ]
+  },
+  "sumas tekstil|sumastekstil.com.tr": {
+    "kind": "product",
+    "source": "https://www.sumastekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.sumastekstil.com.tr/img/categories/complete-set.jpg",
+        "source": "https://www.sumastekstil.com.tr/"
+      },
+      {
+        "src": "https://www.sumastekstil.com.tr/img/categories/pike-takim.jpg",
+        "source": "https://www.sumastekstil.com.tr/"
+      },
+      {
+        "src": "https://www.sumastekstil.com.tr/img/categories/yorgan.jpg",
+        "source": "https://www.sumastekstil.com.tr/"
+      },
+      {
+        "src": "https://www.sumastekstil.com.tr/img/categories/bebek.jpg",
+        "source": "https://www.sumastekstil.com.tr/"
+      },
+      {
+        "src": "https://www.sumastekstil.com.tr/img/categories/banyo.jpg",
+        "source": "https://www.sumastekstil.com.tr/"
+      }
+    ]
+  },
+  "mervan otomotiv|mervanotomotiv.com": {
+    "kind": "product",
+    "source": "https://mervanotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://mervanotomotiv.com/wp-content/uploads/2025/10/kaucuk-ekstruzyon.jpg",
+        "source": "https://mervanotomotiv.com/"
+      },
+      {
+        "src": "https://mervanotomotiv.com/wp-content/uploads/2025/10/kaucuk-enjeksiyon-kompresyon.jpg",
+        "source": "https://mervanotomotiv.com/"
+      },
+      {
+        "src": "https://mervanotomotiv.com/wp-content/uploads/2025/10/montaj.jpg",
+        "source": "https://mervanotomotiv.com/"
+      },
+      {
+        "src": "https://mervanotomotiv.com/wp-content/uploads/2025/10/kalip-tasarim-uretim.jpg",
+        "source": "https://mervanotomotiv.com/"
+      }
+    ]
+  },
+  "tunahan mobilya|tunahanmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://www.tunahanmobilya.com.tr/calismalar",
+    "photos": [
+      {
+        "src": "https://www.tunahanmobilya.com.tr/Uploads/1024x768/c14bebf8-3bc0-4cc6-a47a-d1d44c5b8415.png",
+        "source": "https://www.tunahanmobilya.com.tr/calismalar"
+      },
+      {
+        "src": "https://www.tunahanmobilya.com.tr/Uploads/1024x768/2f3b08ed-6678-44c4-a73b-0736a39f7f1a.png",
+        "source": "https://www.tunahanmobilya.com.tr/calismalar"
+      },
+      {
+        "src": "https://www.tunahanmobilya.com.tr/Uploads/1024x768/4d819cc0-b1ff-4a6f-87f2-9d2884b309e0.png",
+        "source": "https://www.tunahanmobilya.com.tr/calismalar"
+      },
+      {
+        "src": "https://www.tunahanmobilya.com.tr/Uploads/1024x768/69a17235-31b6-4e17-a84d-d228d3d849d7.png",
+        "source": "https://www.tunahanmobilya.com.tr/calismalar"
+      }
+    ]
   }
 }
