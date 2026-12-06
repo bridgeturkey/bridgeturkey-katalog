@@ -6745,5 +6745,53 @@
         "source": "https://www.contievaletleri.com.tr/urun-kategori/mutfak-tr/su-isiticilari-ve-kettle-tr/"
       }
     ]
+  },
+  "dda ajans|ddaajans.com": {
+    "kind": "project",
+    "source": "https://www.ddaajans.com/referanslar",
+    "photos": [
+      {
+        "src": "https://www.ddaajans.com/public/img/referanslar/lee-wrangler-soke-tabela.jpg",
+        "source": "https://www.ddaajans.com/referanslar"
+      },
+      {
+        "src": "https://www.ddaajans.com/public/img/referanslar/bhu-manisameydan-tabela745.jpg",
+        "source": "https://www.ddaajans.com/referanslar"
+      },
+      {
+        "src": "https://www.ddaajans.com/public/img/referanslar/boyner-kahramanmaras-tabela.jpg",
+        "source": "https://www.ddaajans.com/referanslar"
+      },
+      {
+        "src": "https://www.ddaajans.com/public/img/referanslar/klastpak-tabela-icmekangorsel.jpg",
+        "source": "https://www.ddaajans.com/referanslar"
+      },
+      {
+        "src": "https://www.ddaajans.com/public/img/referanslar/royal-balcova-genel.jpg",
+        "source": "https://www.ddaajans.com/referanslar"
+      }
+    ]
+  },
+  "ditas|ditas.com.tr": {
+    "kind": "product",
+    "source": "https://www.ditas.com.tr/urunler",
+    "photos": [
+      {
+        "src": "https://www.ditas.com.tr/uploads/urunler-v-ceki-kolu-2.jpg",
+        "source": "https://www.ditas.com.tr/v-ceki-kolu"
+      },
+      {
+        "src": "https://www.ditas.com.tr/uploads/ceki-kolu2.jpg",
+        "source": "https://www.ditas.com.tr/ceki-kolu"
+      },
+      {
+        "src": "https://www.ditas.com.tr/uploads/rot-basi.jpg",
+        "source": "https://www.ditas.com.tr/rot-basi"
+      },
+      {
+        "src": "https://www.ditas.com.tr/uploads/salincak-kolu.jpg",
+        "source": "https://www.ditas.com.tr/salincak-kolu"
+      }
+    ]
   }
 }

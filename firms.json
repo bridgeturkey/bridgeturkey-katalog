@@ -3848,5 +3848,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.contievaletleri.com.tr/wp-content/uploads/2024/11/conti-ckc-340-fortune-cezve-1.png"
+  },
+  {
+    "name": "DDA Ajans",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İzmir",
+    "location": "Anadolu Caddesi No:41, Megapol Tower Kat:8, Bayraklı, İzmir",
+    "phone": "+902327002624",
+    "email": "info@ddaajans.com",
+    "website": "https://www.ddaajans.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ddaajans.com/public/img/referanslar/lee-wrangler-soke-tabela.jpg",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Ditaş",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Niğde",
+    "location": "İlhanlı Mahallesi, Kayseri Yolu 3. km, Merkez, Niğde",
+    "phone": "+903882324100",
+    "email": "marketing@ditas.com.tr",
+    "website": "https://www.ditas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ditas.com.tr/uploads/urunler-v-ceki-kolu-2.jpg",
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]
