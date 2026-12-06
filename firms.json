@@ -5227,5 +5227,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://xn--doankereste-utb.com.tr/images/kereste-sevkiyat-1.jpg"
+  },
+  {
+    "name": "Tek Çadır Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Eskişehir",
+    "location": "Gündoğdu Mahallesi, Sanayi Çarşısı, Soylular Sokak No:18, Odunpazarı, Eskişehir",
+    "phone": "+90 505 977 67 60",
+    "email": "info@eskisehircadirtente.com",
+    "website": "https://www.eskisehircadirtente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eskisehircadirtente.com/upload/pergola-tente_2.jpg"
+  },
+  {
+    "name": "Atlas Reklam Uşak",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Uşak",
+    "location": "Durak Mahallesi, 11. Sanayi Sokak No:7/A, 64400 Merkez, Uşak",
+    "phone": "+90 532 067 00 64",
+    "email": "info@usakatlasreklam.com",
+    "website": "https://usakatlasreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://usakatlasreklam.com/uploads/2026/10/4f605d087e96b8526b41.webp",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Tarhana.com.tr Uşak Tarhanası",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Uşak",
+    "location": "İslice Mahallesi, Merkez, Uşak",
+    "phone": "+90 555 055 32 64",
+    "email": "info@tarhana.com.tr",
+    "website": "https://tarhana.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tarhana.com.tr/wp-content/uploads/2019/05/tarhana-paket-ici-bez-cuval.jpg"
   }
 ]

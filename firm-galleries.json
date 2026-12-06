@@ -9085,5 +9085,67 @@
         "source": "https://xn--doankereste-utb.com.tr/"
       }
     ]
+  },
+  "tek cadir tente|eskisehircadirtente.com": {
+    "kind": "project",
+    "source": "https://www.eskisehircadirtente.com/pergola-tente",
+    "photos": [
+      {
+        "src": "https://www.eskisehircadirtente.com/upload/pergola-tente_2.jpg",
+        "source": "https://www.eskisehircadirtente.com/pergola-tente"
+      },
+      {
+        "src": "https://www.eskisehircadirtente.com/upload/pergola-tente_12.jpg",
+        "source": "https://www.eskisehircadirtente.com/pergola-tente"
+      },
+      {
+        "src": "https://www.eskisehircadirtente.com/upload/pergola-tente_5.jpg",
+        "source": "https://www.eskisehircadirtente.com/pergola-tente"
+      },
+      {
+        "src": "https://www.eskisehircadirtente.com/upload/pergola-tente_9.jpg",
+        "source": "https://www.eskisehircadirtente.com/pergola-tente"
+      },
+      {
+        "src": "https://www.eskisehircadirtente.com/upload/pergola-tente_1.jpg",
+        "source": "https://www.eskisehircadirtente.com/pergola-tente"
+      }
+    ]
+  },
+  "atlas reklam usak|usakatlasreklam.com": {
+    "kind": "project",
+    "source": "https://usakatlasreklam.com/referanslar",
+    "photos": [
+      {
+        "src": "https://usakatlasreklam.com/uploads/2026/10/4f605d087e96b8526b41.webp",
+        "source": "https://usakatlasreklam.com/referanslar/pizzarro-sallama-tabela"
+      },
+      {
+        "src": "https://usakatlasreklam.com/uploads/2026/10/d816421a38eb7e115e3a.webp",
+        "source": "https://usakatlasreklam.com/referanslar/arca-muhendislik-aluminyum-cephe"
+      }
+    ]
+  },
+  "tarhana.com.tr usak tarhanasi|tarhana.com.tr": {
+    "kind": "product",
+    "source": "https://tarhana.com.tr/urun/organik-tarhana-1-kg-tatli/",
+    "photos": [
+      {
+        "src": "https://tarhana.com.tr/wp-content/uploads/2019/05/tarhana-paket-ici-bez-cuval.jpg",
+        "source": "https://tarhana.com.tr/urun/organik-tarhana-1-kg-tatli/"
+      },
+      {
+        "src": "https://tarhana.com.tr/wp-content/uploads/2019/02/tarhana-1kg-tatli-usak-tarhana-corbasi.jpg",
+        "source": "https://tarhana.com.tr/urun/organik-tarhana-1-kg-tatli/"
+      },
+      {
+        "src": "https://tarhana.com.tr/wp-content/uploads/2019/05/tarhana-paket-bez-cuval.jpg",
+        "source": "https://tarhana.com.tr/urun/organik-tarhana-1-kg-tatli/"
+      },
+      {
+        "src": "https://tarhana.com.tr/wp-content/uploads/2019/05/tarhana-corbasi-usak.jpg",
+        "source": "https://tarhana.com.tr/urun/organik-tarhana-1-kg-tatli/"
+      }
+    ]
   }
 }
