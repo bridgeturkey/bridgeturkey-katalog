@@ -8381,5 +8381,57 @@
         "source": "https://vurallarpeynircilik.com/"
       }
     ]
+  },
+  "cem aydinlatma|cemaydinlatma.com": {
+    "kind": "project",
+    "source": "https://www.cemaydinlatma.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.cemaydinlatma.com/resimler/projekategori/img-7730-jpg1742906088.92235.webp",
+        "source": "https://www.cemaydinlatma.com/projeler"
+      },
+      {
+        "src": "https://www.cemaydinlatma.com/resimler/projekategori/img-7721-jpg1742905888.95288.webp",
+        "source": "https://www.cemaydinlatma.com/projeler"
+      },
+      {
+        "src": "https://www.cemaydinlatma.com/resimler/projekategori/whatsapp-image-2025-12-06-at-09-2-jpg1765003787.14572.webp",
+        "source": "https://www.cemaydinlatma.com/projeler"
+      },
+      {
+        "src": "https://www.cemaydinlatma.com/resimler/projekategori/img-0310-jpeg1792661458.15393.webp",
+        "source": "https://www.cemaydinlatma.com/projeler"
+      },
+      {
+        "src": "https://www.cemaydinlatma.com/resimler/projekategori/77664ed7-887a-4ee7-82c2-d3c640cd70a8-jpg1753699173.72055.webp",
+        "source": "https://www.cemaydinlatma.com/projeler"
+      },
+      {
+        "src": "https://www.cemaydinlatma.com/resimler/projekategori/3184825c-9bbe-4671-8670-af22c7c1ce17-jpg1753743566.33395.webp",
+        "source": "https://www.cemaydinlatma.com/projeler"
+      }
+    ]
+  },
+  "aster enerji|asterenerji.com.tr": {
+    "kind": "project",
+    "source": "https://asterenerji.com.tr/",
+    "photos": [
+      {
+        "src": "https://asterenerji.com.tr/resimler/galeriler/2021830104502.png",
+        "source": "https://asterenerji.com.tr/"
+      },
+      {
+        "src": "https://asterenerji.com.tr/resimler/galeriler/2021830093444.png",
+        "source": "https://asterenerji.com.tr/"
+      },
+      {
+        "src": "https://asterenerji.com.tr/resimler/galeriler/2021830093929.png",
+        "source": "https://asterenerji.com.tr/"
+      },
+      {
+        "src": "https://asterenerji.com.tr/resimler/galeriler/2021830094644.png",
+        "source": "https://asterenerji.com.tr/"
+      }
+    ]
   }
 }

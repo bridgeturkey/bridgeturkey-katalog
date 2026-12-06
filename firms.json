@@ -4770,5 +4770,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://vurallarpeynircilik.com/files/.thumbs/slider/1920x1000a/xyz.jpg"
+  },
+  {
+    "name": "Cem Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Denizli",
+    "location": "Topraklık Mahallesi, Halk Caddesi No:125/A, Pamukkale, Denizli",
+    "phone": "+90 258 265 65 96",
+    "email": "info@cemaydinlatma.com",
+    "website": "https://www.cemaydinlatma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cemaydinlatma.com/resimler/projekategori/img-7730-jpg1742906088.92235.webp",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Aster Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İzmir",
+    "location": "Halkapınar Mahallesi, 1203/4. Sokak No:10-L, M ve N, Konak, İzmir",
+    "phone": "+90 232 433 07 09",
+    "email": "info@asterenerji.com",
+    "website": "https://asterenerji.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asterenerji.com.tr/resimler/galeriler/2021830104502.png",
+    "sector_sr": "Rasveta i elektrika"
   }
 ]
