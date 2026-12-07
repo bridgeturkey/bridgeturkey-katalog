@@ -6055,5 +6055,103 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.karsdogal.com/image/cache/catalog/urun/blok-kasar-1-kg-530x618.jpg"
+  },
+  {
+    "name": "Bolu Burak Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bolu",
+    "location": "İhsaniye Mah. Ertuğrul Sok. Üzeyirbey Apt. No:21/ABC, Merkez, Bolu",
+    "phone": "+90 374 212 87 43",
+    "email": "info@burakreklam.com",
+    "website": "https://www.burakreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.burakreklam.com/resimler/genel/4bd219b2a740ac20ae288abd9e210a5bn.jpg"
+  },
+  {
+    "name": "Ondört Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bolu",
+    "location": "Borazanlar Mah. Mehmet Akif Ersoy Bulvarı, Ata Konutlar B Blok No:24/C, Merkez, Bolu",
+    "phone": "+90 374 222 72 22",
+    "email": "info@ondortreklam.com",
+    "website": "https://www.ondortreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ondortreklam.com/gallery/M98276m210/ondort-reklam-bolu-reklam-2_1533048510.png"
+  },
+  {
+    "name": "Dovi Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Amasya",
+    "location": "Kümbet Hatun Mah. Organize Sanayi Bölgesi 2. Cad. No:15/1, Merzifon, Amasya",
+    "phone": "+90 358 513 99 34",
+    "email": "dovi@dovi.com.tr",
+    "website": "https://dovi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dovi.com.tr/ImageResize.ashx?src=%2fResimDosyasi%2fresimler%2fcff626b3-e33b-47b8-83c8-0521106c8aea.jpg&w=1200"
+  },
+  {
+    "name": "Elifya Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Samsun",
+    "location": "Doğankaya Mah. OSB 2. Cad. No:36, Bafra, Samsun",
+    "phone": "+90 554 991 70 29",
+    "email": "elifya@outlook.com.tr",
+    "website": "https://www.elifya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elifya.com.tr/uploads/products/detail_4d7fb131f43e455aa9362c10f2dfd0bf.webp"
+  },
+  {
+    "name": "Özgür Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Amasya",
+    "location": "Atatürk Bulvarı No:2, Taşova, Amasya",
+    "phone": "+90 358 212 32 22",
+    "email": "info@ozgurmobilya.com",
+    "website": "https://www.ozgurmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozgurmobilya.com/storage/1737020581/slider/1792767607.webp"
+  },
+  {
+    "name": "Derinoks",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Kayseri",
+    "location": "Oymaağaç Mah. Erciyes Sanayi Sitesi 5072. Sok. No:14/A, Kocasinan, Kayseri",
+    "phone": "+90 352 320 67 81",
+    "email": "info@derinoks.com",
+    "website": "https://www.derinoks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.derinoks.com/d/r/dosya-soutma-ekipmanlar.png",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Seyyah Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Eskişehir",
+    "location": "75. Yıl Mah. OSB Teknoloji Bulvarı, İş Ticaret Merkezi No:14/15, Odunpazarı, Eskişehir",
+    "phone": "+90 222 315 15 55",
+    "email": "seyyah@seyyah.com.tr",
+    "website": "https://www.seyyah.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/cd8217_497be11996404c43b5bd196d39f1febd.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Uluslararası komple ve parsiyel yük · Depolama · Gümrükleme",
+      "en": "International full and part loads · Warehousing · Customs",
+      "sr": "Međunarodni prevoz punih i delimičnih tereta · Skladištenje · Carinjenje"
+    }
   }
 ]
