@@ -11981,5 +11981,75 @@
         "source": "https://kordontip.com/tr/products/paketleme-rulolari-ve-cihazlari/pxs-400"
       }
     ]
+  },
+  "demirel makine vinc|demirelmakinevinc.com": {
+    "kind": "product",
+    "source": "https://www.demirelmakinevinc.com/",
+    "photos": [
+      {
+        "src": "https://www.demirelmakinevinc.com/products/pergel-vinc.jpeg",
+        "source": "https://www.demirelmakinevinc.com/"
+      },
+      {
+        "src": "https://www.demirelmakinevinc.com/images/atolye.jpeg",
+        "source": "https://www.demirelmakinevinc.com/"
+      },
+      {
+        "src": "https://www.demirelmakinevinc.com/products/apron-feeder.jpeg",
+        "source": "https://www.demirelmakinevinc.com/"
+      },
+      {
+        "src": "https://www.demirelmakinevinc.com/products/wobbler-feeder.jpeg",
+        "source": "https://www.demirelmakinevinc.com/"
+      }
+    ]
+  },
+  "cnrmak|cnrmak.com": {
+    "kind": "product",
+    "source": "https://cnrmak.com/",
+    "photos": [
+      {
+        "src": "https://cnrmak.com/assets/img/urun-20260618164231-a358c4.webp",
+        "source": "https://cnrmak.com/"
+      },
+      {
+        "src": "https://cnrmak.com/assets/img/urun-20260618164423-b667bd.webp",
+        "source": "https://cnrmak.com/"
+      },
+      {
+        "src": "https://cnrmak.com/assets/img/urun-20260717082115-83f8bd.webp",
+        "source": "https://cnrmak.com/"
+      }
+    ]
+  },
+  "baksan makina|baksan.com": {
+    "kind": "project",
+    "source": "https://baksan.com/",
+    "photos": [
+      {
+        "src": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-5.webp",
+        "source": "https://baksan.com/"
+      },
+      {
+        "src": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-6.webp",
+        "source": "https://baksan.com/"
+      },
+      {
+        "src": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-4.webp",
+        "source": "https://baksan.com/"
+      },
+      {
+        "src": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-3.webp",
+        "source": "https://baksan.com/"
+      },
+      {
+        "src": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-2.webp",
+        "source": "https://baksan.com/"
+      },
+      {
+        "src": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-1.webp",
+        "source": "https://baksan.com/"
+      }
+    ]
   }
 }

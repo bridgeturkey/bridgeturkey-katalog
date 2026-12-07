@@ -6909,5 +6909,44 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://kordontip.com/cms/uploads/PXS_400_9fc09fbb83.jpg",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Demirel Makine Vinç",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çorum",
+    "location": "Mimarsinan Mahallesi, Ankara Yolu 5. Cadde No:38/3, Merkez / Çorum",
+    "phone": "+90 541 773 48 40",
+    "email": "demirelmakina@hotmail.com",
+    "website": "https://www.demirelmakinevinc.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.demirelmakinevinc.com/products/pergel-vinc.jpeg"
+  },
+  {
+    "name": "CNRMAK",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Fevziçakmak Mahallesi, Ünen Caddesi No:40/1D, Karatay / Konya",
+    "phone": "+90 552 730 64 74",
+    "email": "info@cnrmak.com",
+    "website": "https://cnrmak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cnrmak.com/assets/img/urun-20260618164231-a358c4.webp"
+  },
+  {
+    "name": "Baksan Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Tekirdağ",
+    "location": "Avrupa Sanayi Sitesi, Mimarsinan Mahallesi, 101. Cadde 7B Blok No:4, Kapaklı / Tekirdağ",
+    "phone": "+90 282 758 25 71",
+    "email": "info@baksan.com",
+    "website": "https://baksan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-5.webp"
   }
 ]
