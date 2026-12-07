@@ -5964,5 +5964,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://kazcioglu.com.tr/assets/img/slider/h2-slider-02.png"
+  },
+  {
+    "name": "TAMPAK Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Erzincan",
+    "location": "Organize Sanayi Bölgesi 2. Cadde No:34, Merkez/Erzincan",
+    "phone": "+90 446 502 57 37",
+    "email": "info@tampak.com.tr",
+    "website": "https://tampak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tampak.com.tr/api/media/file/tampak-tesis-647x713.jpg"
+  },
+  {
+    "name": "VLT Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Diyarbakır",
+    "location": "Şanlıurfa Yolu 10. km, Akyıl Tekstil içi, Bağlar/Diyarbakır",
+    "phone": "+90 533 223 11 77",
+    "email": "info@vltplastik.com",
+    "website": "https://www.vltplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vltplastik.com/img/vlt-plastik-3.jpeg"
+  },
+  {
+    "name": "Norpak Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Şanlıurfa",
+    "location": "Batıkent Mah. Evren 31. Sokak No:26, Eyyübiye/Şanlıurfa",
+    "phone": "+90 553 682 48 63",
+    "email": "info@norpak.com.tr",
+    "website": "https://norpak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://norpak.com.tr/images/slider/profesyonel-cozum-AnaResim-05112021-022019-96816300.jpg"
+  },
+  {
+    "name": "Erze Flexible",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Şanlıurfa",
+    "location": "2. Organize Sanayi Bölgesi, 14. Cadde No:30, Eyyübiye/Şanlıurfa",
+    "phone": "+90 232 878 14 62",
+    "email": "info@erzeflexible.com",
+    "website": "https://erzeflexible.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erzeflexible.com/wp-content/uploads/2023/04/slider6.jpg"
   }
 ]

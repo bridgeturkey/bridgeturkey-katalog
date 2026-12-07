@@ -10275,5 +10275,101 @@
         "source": "https://kazcioglu.com.tr/"
       }
     ]
+  },
+  "tampak plastik|tampak.com.tr": {
+    "kind": "product",
+    "source": "https://tampak.com.tr/urun-gruplari/",
+    "photos": [
+      {
+        "src": "https://tampak.com.tr/api/media/file/tampak-tesis-647x713.jpg",
+        "source": "https://tampak.com.tr/"
+      },
+      {
+        "src": "https://tampak.com.tr/api/media/file/tam030yv-kapak.png",
+        "source": "https://tampak.com.tr/urun-gruplari/"
+      },
+      {
+        "src": "https://tampak.com.tr/api/media/file/tam090yv-kapak.png",
+        "source": "https://tampak.com.tr/urun-gruplari/"
+      },
+      {
+        "src": "https://tampak.com.tr/api/media/file/tam180yv-kapak.png",
+        "source": "https://tampak.com.tr/urun-gruplari/"
+      }
+    ]
+  },
+  "vlt plastik|vltplastik.com": {
+    "kind": "product",
+    "source": "https://www.vltplastik.com/",
+    "photos": [
+      {
+        "src": "https://www.vltplastik.com/img/vlt-plastik-3.jpeg",
+        "source": "https://www.vltplastik.com/"
+      },
+      {
+        "src": "https://www.vltplastik.com/img/vlt-plastik-5.jpeg",
+        "source": "https://www.vltplastik.com/"
+      },
+      {
+        "src": "https://www.vltplastik.com/img/vlt-plastik-6.jpeg",
+        "source": "https://www.vltplastik.com/"
+      }
+    ]
+  },
+  "norpak plastik ambalaj|norpak.com.tr": {
+    "kind": "product",
+    "source": "https://norpak.com.tr/",
+    "photos": [
+      {
+        "src": "https://norpak.com.tr/images/slider/profesyonel-cozum-AnaResim-05112021-022019-96816300.jpg",
+        "source": "https://norpak.com.tr/"
+      },
+      {
+        "src": "https://norpak.com.tr/images/haber/norpak-plastik-ambalaj-AnaResim-06112021-110710-80329900.jpg",
+        "source": "https://norpak.com.tr/"
+      },
+      {
+        "src": "https://norpak.com.tr/images/galeri/gubre.jpg",
+        "source": "https://norpak.com.tr/"
+      },
+      {
+        "src": "https://norpak.com.tr/images/urun/4-kg-11022025-18-073929.jpg",
+        "source": "https://norpak.com.tr/"
+      },
+      {
+        "src": "https://norpak.com.tr/images/galeri/uretim-05112021-20-012501.jpg",
+        "source": "https://norpak.com.tr/url_foto-galeri"
+      }
+    ]
+  },
+  "erze flexible|erzeflexible.com": {
+    "kind": "product",
+    "source": "https://erzeflexible.com/",
+    "photos": [
+      {
+        "src": "https://erzeflexible.com/wp-content/uploads/2023/04/slider6.jpg",
+        "source": "https://erzeflexible.com/"
+      },
+      {
+        "src": "https://erzeflexible.com/wp-content/uploads/2023/04/slider3.jpg",
+        "source": "https://erzeflexible.com/"
+      },
+      {
+        "src": "https://erzeflexible.com/wp-content/uploads/2023/04/slider88.jpg",
+        "source": "https://erzeflexible.com/"
+      },
+      {
+        "src": "https://erzeflexible.com/wp-content/uploads/2025/11/erze-front-4.jpg",
+        "source": "https://erzeflexible.com/"
+      },
+      {
+        "src": "https://erzeflexible.com/wp-content/uploads/2025/11/erze-front-1.jpg",
+        "source": "https://erzeflexible.com/"
+      },
+      {
+        "src": "https://erzeflexible.com/wp-content/uploads/2025/11/erze-front-3.jpg",
+        "source": "https://erzeflexible.com/"
+      }
+    ]
   }
 }
