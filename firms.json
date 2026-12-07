@@ -5658,5 +5658,61 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.gmtplastik.com/panel/uploads/products_v/20260318051504_bCgZ3.jpg"
+  },
+  {
+    "name": "Oma İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tokat",
+    "location": "Kelkit OSB Mah., Beylikbükü Cad. No:32/B, Erbaa, Tokat",
+    "phone": "+90 356 502 60 61",
+    "email": "info@omatekstil.com",
+    "website": "https://www.omatekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.omatekstil.com/wp-content/uploads/2023/08/omafil-uretim-bandi-04.jpg",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Beypazarı Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Ankara",
+    "location": "Beytepe Mah., İrfan Gümüşel Cad., Dr. İsmet Bilgiç İş Merkezi No:46-47-39, Beypazarı, Ankara",
+    "phone": "+90 533 701 80 57",
+    "email": "",
+    "website": "https://beypazaritabela.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://beypazaritabela.com/assets/instagram/okus-aluminyum.jpeg",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Başkan Reklam Aksaray",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Aksaray",
+    "location": "Yeni Sanayi Sitesi, 8602. Sokak, A4, Merkez, Aksaray",
+    "phone": "+90 555 166 68 02",
+    "email": "info@baskanreklam.com",
+    "website": "https://baskanreklamaksaray.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baskanreklamaksaray.com/uploads/project_banner_2395929900-500x333.png",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Nasa Aydınlatma · Treluce",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Tekirdağ",
+    "location": "Velimeşe OSB Küme Evleri, Ak Bayır Cad. No:113/1, Ergene, Tekirdağ",
+    "phone": "+90 212 256 12 18",
+    "email": "info@nasa.com.tr",
+    "website": "https://www.nasa.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nasa.com.tr/assets/images/about/hakk%C4%B1m%C4%B1zda_nasa.png",
+    "sector_sr": "Rasveta i elektrika"
   }
 ]

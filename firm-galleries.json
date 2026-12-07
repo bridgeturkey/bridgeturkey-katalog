@@ -9723,5 +9723,93 @@
         "source": "https://www.gmtplastik.com/tr/urunler/48/koseli-urunler"
       }
     ]
+  },
+  "oma iplik|omatekstil.com": {
+    "kind": "project",
+    "source": "https://www.omatekstil.com/yeni-fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://www.omatekstil.com/wp-content/uploads/2023/08/omafil-uretim-bandi-04.jpg",
+        "source": "https://www.omatekstil.com/yeni-fabrikamiz/"
+      },
+      {
+        "src": "https://www.omatekstil.com/wp-content/uploads/2023/08/omafil-uretim-bandi-01.jpg",
+        "source": "https://www.omatekstil.com/yeni-fabrikamiz/"
+      },
+      {
+        "src": "https://www.omatekstil.com/wp-content/uploads/2023/08/omafil-yeni-fabrika-01.jpg",
+        "source": "https://www.omatekstil.com/yeni-fabrikamiz/"
+      },
+      {
+        "src": "https://www.omatekstil.com/wp-content/uploads/2023/08/omafil-uretim-bandi-07.jpg",
+        "source": "https://www.omatekstil.com/yeni-fabrikamiz/"
+      },
+      {
+        "src": "https://www.omatekstil.com/wp-content/uploads/2023/08/omafil-uretim-bandi-08.jpg",
+        "source": "https://www.omatekstil.com/yeni-fabrikamiz/"
+      }
+    ]
+  },
+  "beypazari tabela|beypazaritabela.com": {
+    "kind": "project",
+    "source": "https://beypazaritabela.com/#projeler",
+    "photos": [
+      {
+        "src": "https://beypazaritabela.com/assets/instagram/okus-aluminyum.jpeg",
+        "source": "https://beypazaritabela.com/#projeler"
+      },
+      {
+        "src": "https://beypazaritabela.com/assets/instagram/beypazari-belediyesi.jpeg",
+        "source": "https://beypazaritabela.com/#projeler"
+      },
+      {
+        "src": "https://beypazaritabela.com/assets/proje-arac-giydirme.jpeg",
+        "source": "https://beypazaritabela.com/#projeler"
+      },
+      {
+        "src": "https://beypazaritabela.com/assets/instagram/bilkoc-sigorta.jpeg",
+        "source": "https://beypazaritabela.com/#projeler"
+      },
+      {
+        "src": "https://beypazaritabela.com/assets/instagram/alli-gullu.jpeg",
+        "source": "https://beypazaritabela.com/#projeler"
+      }
+    ]
+  },
+  "baskan reklam aksaray|baskanreklamaksaray.com": {
+    "kind": "project",
+    "source": "https://baskanreklamaksaray.com/",
+    "photos": [
+      {
+        "src": "https://baskanreklamaksaray.com/uploads/project_banner_2395929900-500x333.png",
+        "source": "https://baskanreklamaksaray.com/"
+      },
+      {
+        "src": "https://baskanreklamaksaray.com/uploads/project_banner_3042520649-500x333.png",
+        "source": "https://baskanreklamaksaray.com/"
+      },
+      {
+        "src": "https://baskanreklamaksaray.com/uploads/project_banner_2352627306-500x333.png",
+        "source": "https://baskanreklamaksaray.com/"
+      },
+      {
+        "src": "https://baskanreklamaksaray.com/uploads/project_banner_3033022633-500x333.png",
+        "source": "https://baskanreklamaksaray.com/"
+      },
+      {
+        "src": "https://baskanreklamaksaray.com/uploads/services_banner_2428529260-500x333.png",
+        "source": "https://baskanreklamaksaray.com/"
+      }
+    ]
+  },
+  "nasa aydinlatma · treluce|nasa.com.tr": {
+    "kind": "project",
+    "source": "https://www.nasa.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.nasa.com.tr/assets/images/about/hakk%C4%B1m%C4%B1zda_nasa.png",
+        "source": "https://www.nasa.com.tr/"
+      }
+    ]
   }
 }
