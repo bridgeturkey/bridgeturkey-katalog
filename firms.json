@@ -7138,5 +7138,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.yildizpolietilen.com/wp-content/uploads/2025/07/fabrikamakine.jpg"
+  },
+  {
+    "name": "Archem Diagnostics",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Mahmutbey Mah., Halkalı Cad. No:124, Bağcılar/İstanbul",
+    "phone": "+90 212 444 08 92",
+    "email": "globaloperation@archem.com.tr",
+    "website": "https://www.archem.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.archem.com.tr/images/thumbs/0076065_1200.jpeg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Eraser Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Kemalpaşa Mah., Pınar Cad. No:78, Pınarbaşı, Bornova/İzmir",
+    "phone": "+90 232 479 80 60",
+    "email": "info@eraser.com.tr",
+    "website": "https://eraser.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eraser.com.tr/images2/03.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

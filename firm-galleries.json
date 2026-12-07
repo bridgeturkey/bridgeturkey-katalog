@@ -12383,5 +12383,37 @@
         "source": "https://www.yildizpolietilen.com/"
       }
     ]
+  },
+  "archem diagnostics|archem.com.tr": {
+    "kind": "project",
+    "source": "https://www.archem.com.tr/fuarlar/expomed-eurasia-2026-16509",
+    "photos": [
+      {
+        "src": "https://www.archem.com.tr/images/thumbs/0076065_1200.jpeg",
+        "source": "https://www.archem.com.tr/fuarlar/expomed-eurasia-2026-16509"
+      }
+    ]
+  },
+  "eraser medikal|eraser.com.tr": {
+    "kind": "project",
+    "source": "https://eraser.com.tr/tr/haberler/33-uluslararasi-expomed-eurasia-medikal-fuari/",
+    "photos": [
+      {
+        "src": "https://eraser.com.tr/images2/03.jpg",
+        "source": "https://eraser.com.tr/"
+      },
+      {
+        "src": "https://eraser.com.tr/images2/05_3.jpg",
+        "source": "https://eraser.com.tr/"
+      },
+      {
+        "src": "https://eraser.com.tr/images2/1776672634826.jpg",
+        "source": "https://eraser.com.tr/tr/haberler/33-uluslararasi-expomed-eurasia-medikal-fuari/"
+      },
+      {
+        "src": "https://eraser.com.tr/images2/1776672634371.jpg",
+        "source": "https://eraser.com.tr/tr/haberler/33-uluslararasi-expomed-eurasia-medikal-fuari/"
+      }
+    ]
   }
 }
