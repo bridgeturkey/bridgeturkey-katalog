@@ -11495,5 +11495,131 @@
         "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar"
       }
     ]
+  },
+  "atese saglik hizmetleri|atese.com.tr": {
+    "kind": "product",
+    "source": "https://www.atese.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.atese.com.tr/tema/genel/uploads/urunler/ATESE-ET-300C.jpg",
+        "source": "https://www.atese.com.tr/"
+      },
+      {
+        "src": "https://www.atese.com.tr/tema/genel/uploads/urunler/ssad.jpg",
+        "source": "https://www.atese.com.tr/"
+      },
+      {
+        "src": "https://www.atese.com.tr/tema/genel/uploads/urunler/3.png",
+        "source": "https://www.atese.com.tr/"
+      },
+      {
+        "src": "https://www.atese.com.tr/tema/genel/uploads/urunler/hasat-yatak-copy.jpg",
+        "source": "https://www.atese.com.tr/"
+      },
+      {
+        "src": "https://www.atese.com.tr/tema/genel/uploads/urunler/ameliyathane-dolab%C4%B1-paslanmaz-celik-370.jpg",
+        "source": "https://www.atese.com.tr/"
+      }
+    ]
+  },
+  "milled aydinlatma|milled.com.tr": {
+    "kind": "project",
+    "source": "https://www.milled.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.milled.com.tr/gorseller/projeler/portal-celik-kapi-10.webp",
+        "source": "https://www.milled.com.tr/"
+      },
+      {
+        "src": "https://www.milled.com.tr/gorseller/projeler/tuna-avm-satis-ofisi-peyzaj-8.webp",
+        "source": "https://www.milled.com.tr/"
+      },
+      {
+        "src": "https://www.milled.com.tr/gorseller/projeler/portal-celik-kapi-3.webp",
+        "source": "https://www.milled.com.tr/"
+      },
+      {
+        "src": "https://www.milled.com.tr/gorseller/projeler/quakka-cafe-1.webp",
+        "source": "https://www.milled.com.tr/"
+      },
+      {
+        "src": "https://www.milled.com.tr/gorseller/projeler/tuna-mall-1.webp",
+        "source": "https://www.milled.com.tr/"
+      }
+    ]
+  },
+  "aktas kapi|aktaskapi.com": {
+    "kind": "product",
+    "source": "https://www.aktaskapi.com/",
+    "photos": [
+      {
+        "src": "https://www.aktaskapi.com/wp-content/uploads/2025/03/slide-banner.webp",
+        "source": "https://www.aktaskapi.com/"
+      },
+      {
+        "src": "https://www.aktaskapi.com/wp-content/uploads/2025/05/aktasakadoor_44448153_251924469015714_4435792917835795796_n-640x800.jpg",
+        "source": "https://www.aktaskapi.com/galeri/"
+      },
+      {
+        "src": "https://www.aktaskapi.com/wp-content/uploads/2025/05/aktasakadoor_58409873_2205926292830181_4509703391566280732_n-800x800.jpg",
+        "source": "https://www.aktaskapi.com/galeri/"
+      },
+      {
+        "src": "https://www.aktaskapi.com/wp-content/uploads/2025/05/aktasakadoor_58453654_160338968329760_3124232144136147261_n-640x800.jpg",
+        "source": "https://www.aktaskapi.com/galeri/"
+      },
+      {
+        "src": "https://www.aktaskapi.com/wp-content/uploads/2025/05/aktasakadoor_68928137_495162924605758_3794050054048161611_n-640x800.jpg",
+        "source": "https://www.aktaskapi.com/galeri/"
+      }
+    ]
+  },
+  "ceka muhendislik|cekayapi.com": {
+    "kind": "project",
+    "source": "https://www.cekayapi.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/cec03b_417924e534104e3d901c3687f131e7f9~mv2.jpg/v1/fit/w_960,h_960,q_90,enc_avif,quality_auto/cec03b_417924e534104e3d901c3687f131e7f9~mv2.jpg",
+        "source": "https://www.cekayapi.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/cec03b_c845f32bf23248598b89747cdd874251~mv2.jpg/v1/fit/w_900,h_900,q_90,enc_avif,quality_auto/cec03b_c845f32bf23248598b89747cdd874251~mv2.jpg",
+        "source": "https://www.cekayapi.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/cec03b_6887cfef603f44f9820f7f32b483a831~mv2.jpg/v1/fit/w_960,h_960,q_90,enc_avif,quality_auto/cec03b_6887cfef603f44f9820f7f32b483a831~mv2.jpg",
+        "source": "https://www.cekayapi.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/cec03b_24366ec743ec412686f2fdb9e2b06b86~mv2.jpg/v1/fit/w_900,h_900,q_90,enc_avif,quality_auto/cec03b_24366ec743ec412686f2fdb9e2b06b86~mv2.jpg",
+        "source": "https://www.cekayapi.com/"
+      }
+    ]
+  },
+  "lumenmax aydinlatma|lumenmax.com.tr": {
+    "kind": "product",
+    "source": "https://www.lumenmax.com.tr/urunler/",
+    "photos": [
+      {
+        "src": "https://www.lumenmax.com.tr/wp-content/uploads/2025/10/24m-1000w-700x798.png",
+        "source": "https://www.lumenmax.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.lumenmax.com.tr/wp-content/uploads/2025/10/120w-yuksek-tavan-700x798.png",
+        "source": "https://www.lumenmax.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.lumenmax.com.tr/wp-content/uploads/2025/10/160w-yuksek-tavan-700x798.png",
+        "source": "https://www.lumenmax.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.lumenmax.com.tr/wp-content/uploads/2025/10/4m-200w-1-700x798.png",
+        "source": "https://www.lumenmax.com.tr/urunler/"
+      },
+      {
+        "src": "https://www.lumenmax.com.tr/wp-content/uploads/2025/10/8m-350w-700x798.png",
+        "source": "https://www.lumenmax.com.tr/urunler/"
+      }
+    ]
   }
 }
