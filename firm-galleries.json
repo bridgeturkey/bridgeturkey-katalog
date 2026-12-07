@@ -12547,5 +12547,15 @@
         "source": "https://ayyildizorman.com.tr/"
       }
     ]
+  },
+  "welldoor|welldoor.com.tr": {
+    "kind": "product",
+    "source": "https://www.welldoor.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.welldoor.com.tr/wp-content/uploads/2021/01/WhatsApp-Image-2020-12-31-at-22.07.41-1-1200x900.jpeg",
+        "source": "https://www.welldoor.com.tr/"
+      }
+    ]
   }
 }
