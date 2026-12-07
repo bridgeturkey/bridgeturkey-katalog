@@ -6719,5 +6719,45 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.reklamdukkani.com.tr/resimler/1068384.png",
     "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Dumanlar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tokat",
+    "location": "Organize Sanayi Bölgesi No:8, Erbaa / Tokat",
+    "phone": "+90 356 715 82 83",
+    "email": "info@dumanlartekstil.com.tr",
+    "website": "https://www.dumanlartekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dumanlartekstil.com.tr/assets/img/bitkekurumsal/corporate-production-line.png",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Nevten",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Yalova",
+    "location": "Taşköprü Merkez Mahallesi, Yalova-İzmit Yolu Caddesi No:17/1, 77600 Çiftlikköy / Yalova",
+    "phone": "+90 850 244 37 58",
+    "email": "info@nevten.com",
+    "website": "https://nevten.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nevten.com/tema/genel/uploads/urunler/diger/PERGOLA1.jpg"
+  },
+  {
+    "name": "Yalova Branda Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Yalova",
+    "location": "Bayraktepe, D575, 77100 Merkez / Yalova",
+    "phone": "+90 226 812 87 71",
+    "email": "info@yalovabrandatente.com",
+    "website": "https://yalovabrandatente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yalovabrandatente.com/img/slide1.jpg"
   }
 ]

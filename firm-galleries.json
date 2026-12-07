@@ -11673,5 +11673,59 @@
         "source": "https://www.reklamdukkani.com.tr/"
       }
     ]
+  },
+  "dumanlar tekstil|dumanlartekstil.com.tr": {
+    "kind": "product",
+    "source": "https://www.dumanlartekstil.com.tr/uretim.html",
+    "photos": [
+      {
+        "src": "https://www.dumanlartekstil.com.tr/assets/img/bitkekurumsal/corporate-production-line.png",
+        "source": "https://www.dumanlartekstil.com.tr/uretim.html"
+      }
+    ]
+  },
+  "nevten|nevten.com": {
+    "kind": "project",
+    "source": "https://nevten.com/",
+    "photos": [
+      {
+        "src": "https://nevten.com/tema/genel/uploads/urunler/diger/PERGOLA1.jpg",
+        "source": "https://nevten.com/"
+      },
+      {
+        "src": "https://nevten.com/tema/genel/uploads/kategoriler/galeri-3.jpg",
+        "source": "https://nevten.com/"
+      },
+      {
+        "src": "https://nevten.com/tema/genel/uploads/urunler/diger/zip.jpg",
+        "source": "https://nevten.com/"
+      },
+      {
+        "src": "https://nevten.com/tema/genel/uploads/urunler/acilir-cam-cover.jpg",
+        "source": "https://nevten.com/"
+      },
+      {
+        "src": "https://nevten.com/tema/genel/uploads/urunler/surme-cover.jpg",
+        "source": "https://nevten.com/"
+      }
+    ]
+  },
+  "yalova branda tente|yalovabrandatente.com": {
+    "kind": "project",
+    "source": "https://yalovabrandatente.com/#galeri",
+    "photos": [
+      {
+        "src": "https://yalovabrandatente.com/img/slide1.jpg",
+        "source": "https://yalovabrandatente.com/#galeri"
+      },
+      {
+        "src": "https://yalovabrandatente.com/img/slide2.jpg",
+        "source": "https://yalovabrandatente.com/#galeri"
+      },
+      {
+        "src": "https://yalovabrandatente.com/img/slide4.jpg",
+        "source": "https://yalovabrandatente.com/#galeri"
+      }
+    ]
   }
 }
