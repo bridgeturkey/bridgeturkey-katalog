@@ -352,7 +352,7 @@ function sectorOptionLabel(label){
  return icon ? icon+" "+label : label;
 }
 function sectorKeyOf(f){
- const norm = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("tr-TR");
+ const norm = foldSearch;
  const raw = norm(lang === "tr" ? f.sector : (lang === "en" ? (f.sector_en || f.sector) : (f.sector_sr || f.sector_en || f.sector)));
  const name = norm(f.name);
  const sectorText = norm([f.sector, f.sector_en, f.sector_sr].filter(Boolean).join(" "));
