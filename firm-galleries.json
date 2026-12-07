@@ -11289,5 +11289,113 @@
         "source": "https://www.canerled.com/"
       }
     ]
+  },
+  "hunkar medikal · nimo|hunkarmedikal.com": {
+    "kind": "product",
+    "source": "https://www.hunkarmedikal.com/",
+    "photos": [
+      {
+        "src": "https://www.hunkarmedikal.com/images/slider/slider7.jpg",
+        "source": "https://www.hunkarmedikal.com/"
+      },
+      {
+        "src": "https://www.hunkarmedikal.com/images/slider/slider5Yeni.jpg",
+        "source": "https://www.hunkarmedikal.com/"
+      },
+      {
+        "src": "https://www.hunkarmedikal.com/images/anasayfaurunKategorileri/nebulizator.png",
+        "source": "https://www.hunkarmedikal.com/"
+      },
+      {
+        "src": "https://www.hunkarmedikal.com/images/anasayfaurunKategorileri/dijitalatesolcer.png",
+        "source": "https://www.hunkarmedikal.com/"
+      },
+      {
+        "src": "https://www.hunkarmedikal.com/images/anaSayfaUrunKategorileri/pulseoksimetre.png",
+        "source": "https://www.hunkarmedikal.com/"
+      },
+      {
+        "src": "https://www.hunkarmedikal.com/images/anasayfaurunKategorileri/dijitaltansiyonaletleri.png",
+        "source": "https://www.hunkarmedikal.com/"
+      }
+    ]
+  },
+  "nuve|nuve.com.tr": {
+    "kind": "product",
+    "source": "https://nuve.com.tr/index.php/tr/urunler",
+    "photos": [
+      {
+        "src": "https://nuve.com.tr/images/2024/04/16/runleri-hepsi-1.png",
+        "source": "https://nuve.com.tr/index.php/tr/urunler"
+      },
+      {
+        "src": "https://nuve.com.tr/images/2024/04/24/fr490.png",
+        "source": "https://nuve.com.tr/index.php/tr/urunler"
+      },
+      {
+        "src": "https://nuve.com.tr/images/2024/01/04/ana-ekran-urunler_en400.png",
+        "source": "https://nuve.com.tr/index.php/tr/urunler"
+      },
+      {
+        "src": "https://nuve.com.tr/images/2023/12/26/5.png",
+        "source": "https://nuve.com.tr/index.php/tr/urunler"
+      },
+      {
+        "src": "https://nuve.com.tr/images/2024/01/10/artboard-1.png",
+        "source": "https://nuve.com.tr/index.php/tr/urunler"
+      },
+      {
+        "src": "https://nuve.com.tr/images/2023/12/26/8.png",
+        "source": "https://nuve.com.tr/index.php/tr/urunler"
+      }
+    ]
+  },
+  "sterilmed medical|sterilmed.com.tr": {
+    "kind": "product",
+    "source": "https://sterilmed.com.tr/",
+    "photos": [
+      {
+        "src": "https://sterilmed.com.tr/image/catalog/slider/slider0012.jpg",
+        "source": "https://sterilmed.com.tr/"
+      },
+      {
+        "src": "https://sterilmed.com.tr/image/catalog/urunler/SS001.jpg",
+        "source": "https://sterilmed.com.tr/"
+      },
+      {
+        "src": "https://sterilmed.com.tr/image/catalog/slider/SL2%20PL.jpg",
+        "source": "https://sterilmed.com.tr/"
+      },
+      {
+        "src": "https://sterilmed.com.tr/image/catalog/urunler/SL3%20WD.png",
+        "source": "https://sterilmed.com.tr/"
+      },
+      {
+        "src": "https://sterilmed.com.tr/image/catalog/slider/SLOP02.png",
+        "source": "https://sterilmed.com.tr/"
+      },
+      {
+        "src": "https://sterilmed.com.tr/image/catalog/slider/SL2SS.png",
+        "source": "https://sterilmed.com.tr/"
+      }
+    ]
+  },
+  "medster|medster.com.tr": {
+    "kind": "product",
+    "source": "https://medster.com.tr/",
+    "photos": [
+      {
+        "src": "https://medster.com.tr/cms-uploads/2023/03/slider-2.jpg",
+        "source": "https://medster.com.tr/"
+      },
+      {
+        "src": "https://medster.com.tr/cms-uploads/2023/03/slider-4.jpg",
+        "source": "https://medster.com.tr/"
+      },
+      {
+        "src": "https://medster.com.tr/cms-uploads/2023/03/slider-5.jpg",
+        "source": "https://medster.com.tr/"
+      }
+    ]
   }
 }
