@@ -12231,5 +12231,57 @@
         "source": "https://bayraktarmutfak.com/"
       }
     ]
+  },
+  "antik garden|antikgarden.com.tr": {
+    "kind": "project",
+    "source": "https://www.antikgarden.com.tr/sayfa/galeri",
+    "photos": [
+      {
+        "src": "https://www.antikgarden.com.tr/class/INNOVAEditor/assets/c29d7a37-dbd1-4276-99fa-6de078bb3ea4.jpg",
+        "source": "https://www.antikgarden.com.tr/sayfa/galeri"
+      },
+      {
+        "src": "https://www.antikgarden.com.tr/class/INNOVAEditor/assets/ae5459c8-cf3a-4449-bb55-d89abe92ecd4.jpg",
+        "source": "https://www.antikgarden.com.tr/sayfa/galeri"
+      },
+      {
+        "src": "https://www.antikgarden.com.tr/class/INNOVAEditor/assets/bc2ec008-7e79-48f2-af83-7db6e977498c.jpg",
+        "source": "https://www.antikgarden.com.tr/sayfa/galeri"
+      },
+      {
+        "src": "https://antikgarden.myideasoft.com/class/INNOVAEditor/assets/f5000b9f-5851-4f40-9c67-6f274a50e937.jpg",
+        "source": "https://www.antikgarden.com.tr/sayfa/galeri"
+      },
+      {
+        "src": "https://www.antikgarden.com.tr/class/INNOVAEditor/assets/ef2a2d93-4460-478a-8cbf-539443e16201.jpg",
+        "source": "https://www.antikgarden.com.tr/sayfa/galeri"
+      },
+      {
+        "src": "https://www.antikgarden.com.tr/class/INNOVAEditor/assets/70d6f396-00c6-4399-ad82-116be65d4469.jpg",
+        "source": "https://www.antikgarden.com.tr/sayfa/galeri"
+      }
+    ]
+  },
+  "mirduy bulgur|mirduybulgur.com": {
+    "kind": "product",
+    "source": "https://www.mirduybulgur.com/galeri.aspx",
+    "photos": [
+      {
+        "src": "https://www.mirduybulgur.com/images/f728b57d381eb2f9f728b57d381eb2f9IMG_2550-min.jpg",
+        "source": "https://www.mirduybulgur.com/galeri.aspx"
+      },
+      {
+        "src": "https://www.mirduybulgur.com/images/%C3%9CR%C3%9CN%202.jpg",
+        "source": "https://www.mirduybulgur.com/galeri.aspx"
+      },
+      {
+        "src": "https://www.mirduybulgur.com/images/56775b3032c30db556775b3032c30db5IMG_20210118_093535-min.jpg",
+        "source": "https://www.mirduybulgur.com/galeri.aspx"
+      },
+      {
+        "src": "https://www.mirduybulgur.com/images/dji_export_1663935305726.jpg",
+        "source": "https://www.mirduybulgur.com/galeri.aspx"
+      }
+    ]
   }
 }

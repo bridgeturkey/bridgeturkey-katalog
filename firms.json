@@ -7060,5 +7060,31 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://bayraktarmutfak.com/storage/seed/fabrika/cephe-04.jpg",
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Antik Garden",
+    "sector": "Mobilya",
+    "sector_en": "Furniture",
+    "province": "Sinop",
+    "location": "Karacaören Mevki, Fevzi Çakmak Mah., Boyabat/Sinop",
+    "phone": "+90 368 333 04 00",
+    "email": "info@antikgarden.com.tr",
+    "website": "https://www.antikgarden.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.antikgarden.com.tr/class/INNOVAEditor/assets/c29d7a37-dbd1-4276-99fa-6de078bb3ea4.jpg"
+  },
+  {
+    "name": "Mirduy Bulgur",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Mardin",
+    "location": "Yukarıazıklı OSB Mah., 1. Bulvar No:39, Kızıltepe/Mardin",
+    "phone": "+90 532 599 51 69",
+    "email": "mirduy@mirduybulgur.com",
+    "website": "https://www.mirduybulgur.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mirduybulgur.com/images/f728b57d381eb2f9f728b57d381eb2f9IMG_2550-min.jpg"
   }
 ]
