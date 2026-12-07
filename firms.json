@@ -7032,5 +7032,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.saraydoors.com/wp-content/uploads/2023/07/saraydoors-showroom.jpg"
+  },
+  {
+    "name": "Somtaş Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Kayseri",
+    "location": "Osman Kavuncu Mahallesi, Mensucat Caddesi No:8/A, 38070 Melikgazi / Kayseri",
+    "phone": "+90 352 320 73 19",
+    "email": "info@somtastemizlik.com",
+    "website": "https://www.somtasendustriyel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.somtasendustriyel.com/assets/projeler/01-papyon-burger/wp-gorsel-2.jpeg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Bayraktar Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Halkalı Merkez Mahallesi, Burcu Sokak No:10, Küçükçekmece / İstanbul",
+    "phone": "+90 212 659 78 00",
+    "email": "info@bayraktarmutfak.com",
+    "website": "https://bayraktarmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bayraktarmutfak.com/storage/seed/fabrika/cephe-04.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

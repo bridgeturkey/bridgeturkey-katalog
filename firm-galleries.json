@@ -12191,5 +12191,45 @@
         "source": "https://www.saraydoors.com/"
       }
     ]
+  },
+  "somtas endustriyel|somtasendustriyel.com": {
+    "kind": "project",
+    "source": "https://www.somtasendustriyel.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://www.somtasendustriyel.com/assets/projeler/01-papyon-burger/wp-gorsel-2.jpeg",
+        "source": "https://www.somtasendustriyel.com/projelerimiz/papyon-burger"
+      },
+      {
+        "src": "https://www.somtasendustriyel.com/assets/projeler/01-papyon-burger/wp-gorsel-1.jpeg",
+        "source": "https://www.somtasendustriyel.com/projelerimiz/papyon-burger"
+      },
+      {
+        "src": "https://res.cloudinary.com/dsu2ww3on/image/upload/v1778344002/somtas/woajfpgruijwslp5arfv.png",
+        "source": "https://www.somtasendustriyel.com/projelerimiz/sersim-endustriyel-mutfak-projesi"
+      },
+      {
+        "src": "https://res.cloudinary.com/dsu2ww3on/image/upload/v1778665751/somtas/vhssuihznx2irnlu7asb.png",
+        "source": "https://www.somtasendustriyel.com/projelerimiz/meha-agro-endustriyel-mutfak-projesi"
+      }
+    ]
+  },
+  "bayraktar mutfak|bayraktarmutfak.com": {
+    "kind": "project",
+    "source": "https://bayraktarmutfak.com/",
+    "photos": [
+      {
+        "src": "https://bayraktarmutfak.com/storage/seed/fabrika/cephe-04.jpg",
+        "source": "https://bayraktarmutfak.com/"
+      },
+      {
+        "src": "https://bayraktarmutfak.com/storage/seed/store.jpg",
+        "source": "https://bayraktarmutfak.com/"
+      },
+      {
+        "src": "https://bayraktarmutfak.com/storage/seed/projects/floransa-mutfak.jpg",
+        "source": "https://bayraktarmutfak.com/"
+      }
+    ]
   }
 }
