@@ -12353,5 +12353,35 @@
         "source": "https://www.mefsan.com.tr/"
       }
     ]
+  },
+  "yildiz polietilen|yildizpolietilen.com": {
+    "kind": "product",
+    "source": "https://www.yildizpolietilen.com/",
+    "photos": [
+      {
+        "src": "https://www.yildizpolietilen.com/wp-content/uploads/2025/07/fabrikamakine.jpg",
+        "source": "https://www.yildizpolietilen.com/"
+      },
+      {
+        "src": "https://www.yildizpolietilen.com/wp-content/uploads/2025/07/fabrika-personel2-e1751366125237.jpg",
+        "source": "https://www.yildizpolietilen.com/"
+      },
+      {
+        "src": "https://www.yildizpolietilen.com/wp-content/uploads/2025/06/Ef-gurubu.jpg",
+        "source": "https://www.yildizpolietilen.com/"
+      },
+      {
+        "src": "https://www.yildizpolietilen.com/wp-content/uploads/2025/06/enjeksiyon.jpg",
+        "source": "https://www.yildizpolietilen.com/"
+      },
+      {
+        "src": "https://www.yildizpolietilen.com/wp-content/uploads/2025/06/konfeksiyon.jpg",
+        "source": "https://www.yildizpolietilen.com/"
+      },
+      {
+        "src": "https://www.yildizpolietilen.com/wp-content/uploads/2025/06/Princ-Gecis.jpg",
+        "source": "https://www.yildizpolietilen.com/"
+      }
+    ]
   }
 }
