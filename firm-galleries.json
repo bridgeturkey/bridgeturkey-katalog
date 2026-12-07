@@ -9859,5 +9859,31 @@
         "source": "https://eyup.com.tr/foto-galeri.html"
       }
     ]
+  },
+  "umaysan makina|umaysan.com": {
+    "kind": "project",
+    "source": "https://umaysan.com/",
+    "photos": [
+      {
+        "src": "https://umaysan.com/wp-content/uploads/2026/11/photo-58.webp",
+        "source": "https://umaysan.com/"
+      },
+      {
+        "src": "https://umaysan.com/wp-content/uploads/2026/11/photo-13.webp",
+        "source": "https://umaysan.com/"
+      },
+      {
+        "src": "https://umaysan.com/wp-content/uploads/2026/11/photo-28.webp",
+        "source": "https://umaysan.com/"
+      },
+      {
+        "src": "https://umaysan.com/wp-content/uploads/2026/11/photo-29.webp",
+        "source": "https://umaysan.com/"
+      },
+      {
+        "src": "https://umaysan.com/wp-content/uploads/2026/11/photo-54-1024x768.webp",
+        "source": "https://umaysan.com/"
+      }
+    ]
   }
 }
