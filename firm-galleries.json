@@ -9585,5 +9585,121 @@
         "source": "https://aketroniks.com.tr/"
       }
     ]
+  },
+  "helta gida|helta.com.tr": {
+    "kind": "product",
+    "source": "https://www.helta.com.tr/urunlerimiz",
+    "photos": [
+      {
+        "src": "https://www.helta.com.tr/resimler/kategori/-1649747822.26602.png",
+        "source": "https://www.helta.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.helta.com.tr/resimler/kategori/-1649747834.98897.png",
+        "source": "https://www.helta.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.helta.com.tr/resimler/kategori/-1649747848.14089.png",
+        "source": "https://www.helta.com.tr/urunlerimiz"
+      }
+    ]
+  },
+  "halis helva|helva.com.tr": {
+    "kind": "project",
+    "source": "https://www.helva.com.tr/iletisim",
+    "photos": [
+      {
+        "src": "https://static.ticimax.cloud/52100/uploads/editoruploads/halishelva.jpg",
+        "source": "https://www.helva.com.tr/iletisim"
+      }
+    ]
+  },
+  "es endustriyel mutfak|es-endustriyel.com": {
+    "kind": "project",
+    "source": "https://es-endustriyel.com/galeri/",
+    "photos": [
+      {
+        "src": "https://es-endustriyel.com/wp-content/uploads/2020/12/WhatsApp-Image-2020-12-03-at-13.07.12-1045-x-600-1024x588.jpg",
+        "source": "https://es-endustriyel.com/galeri/"
+      },
+      {
+        "src": "https://es-endustriyel.com/wp-content/uploads/2020/12/WhatsApp-Image-2020-12-03-at-13.07.13-1-1045-x-600-1024x588.jpg",
+        "source": "https://es-endustriyel.com/galeri/"
+      },
+      {
+        "src": "https://es-endustriyel.com/wp-content/uploads/2020/12/WhatsApp-Image-2020-12-03-at-13.07.13-1045-x-600-1024x588.jpg",
+        "source": "https://es-endustriyel.com/galeri/"
+      },
+      {
+        "src": "https://es-endustriyel.com/wp-content/uploads/2020/12/WhatsApp-Image-2020-12-17-at-15.50.21-1-1024x576.jpeg",
+        "source": "https://es-endustriyel.com/galeri/"
+      }
+    ]
+  },
+  "kaftum · konzade|kaftum.com": {
+    "kind": "project",
+    "source": "https://kaftum.com/",
+    "photos": [
+      {
+        "src": "https://kaftum.com/storage/projects/July2024/zFv6OufTRy10Jpq8ReW9.jpg",
+        "source": "https://kaftum.com/"
+      },
+      {
+        "src": "https://kaftum.com/storage/projects/July2024/acaipE7jjkqUrAU44AHe.jpg",
+        "source": "https://kaftum.com/"
+      },
+      {
+        "src": "https://kaftum.com/storage/projects/July2024/6ZHr6ZbyHB0iZR4TLfJ2.jpg",
+        "source": "https://kaftum.com/"
+      },
+      {
+        "src": "https://kaftum.com/storage/projects/July2024/pqy5eAo80bq0Y8Gn9mj0.jpg",
+        "source": "https://kaftum.com/"
+      },
+      {
+        "src": "https://kaftum.com/storage/projects/July2024/9bXjlvEo701Z3CRrLGZn.jpg",
+        "source": "https://kaftum.com/"
+      }
+    ]
+  },
+  "mf astas lojistik|mfastas.com": {
+    "kind": "project",
+    "source": "https://www.mfastas.com/hizmetlerimiz",
+    "photos": [
+      {
+        "src": "https://www.mfastas.com/uploads/sehirlerarasi-nakliyat.webp",
+        "source": "https://www.mfastas.com/hizmetlerimiz"
+      },
+      {
+        "src": "https://www.mfastas.com/uploads/evden-eve-nakliyat.webp",
+        "source": "https://www.mfastas.com/hizmetlerimiz"
+      },
+      {
+        "src": "https://www.mfastas.com/uploads/asansorlu-nakliyat.webp",
+        "source": "https://www.mfastas.com/hizmetlerimiz"
+      }
+    ]
+  },
+  "fms plastik kalip|fmsplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.fmsplastik.com.tr/index.html",
+    "photos": [
+      {
+        "src": "https://www.fmsplastik.com.tr/images/2.jpg",
+        "source": "https://www.fmsplastik.com.tr/index.html"
+      },
+      {
+        "src": "https://www.fmsplastik.com.tr/images/3.jpg",
+        "source": "https://www.fmsplastik.com.tr/index.html"
+      },
+      {
+        "src": "https://www.fmsplastik.com.tr/images/4.jpg",
+        "source": "https://www.fmsplastik.com.tr/index.html"
+      },
+      {
+        "src": "https://www.fmsplastik.com.tr/images/7.jpg",
+        "source": "https://www.fmsplastik.com.tr/index.html"
+      }
+    ]
   }
 }

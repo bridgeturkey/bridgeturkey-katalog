@@ -5559,5 +5559,91 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://aketroniks.com.tr/resimler/urunler/bulasik-yikama-makinesi-kontrol-uniteleri/ake-324-501/ake-324-501-2.jpg?w=500&h=389&fit=crop&q=95&s=uFwx1dSzwHcXuwqfxw7ACUwCyQwDexbpWDhO9j1v"
+  },
+  {
+    "name": "Helta Gıda",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Denizli",
+    "location": "İzmir Asfaltı, 1. Sanayi Sitesi karşısı, 2489. Sk. No:7, Denizli",
+    "phone": "+90 258 261 10 98",
+    "email": "bilgi@helta.com.tr",
+    "website": "https://www.helta.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.helta.com.tr/resimler/kategori/-1649747822.26602.png"
+  },
+  {
+    "name": "Halis Helva",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Manisa",
+    "location": "Güzelyurt Mah., 5746. Sk. No:43, Yunusemre, Manisa",
+    "phone": "+90 236 233 30 36",
+    "email": "halis@halishelva.com",
+    "website": "https://www.helva.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.ticimax.cloud/52100/uploads/editoruploads/halishelva.jpg"
+  },
+  {
+    "name": "ES Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Antalya",
+    "location": "Siteler Mah., 1321. Sk., Ayten Kartal Sitesi B Blok No:15/A, Konyaaltı, Antalya",
+    "phone": "+90 242 227 00 04",
+    "email": "info@es-endustriyel.com",
+    "website": "https://es-endustriyel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://es-endustriyel.com/wp-content/uploads/2020/12/WhatsApp-Image-2020-12-03-at-13.07.12-1045-x-600-1024x588.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Kaftum · Konzade",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah., Çelik Cad. No:87, Karatay, Konya",
+    "phone": "+90 332 502 62 68",
+    "email": "info@kaftum.com.tr",
+    "website": "https://kaftum.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaftum.com/storage/projects/July2024/zFv6OufTRy10Jpq8ReW9.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "MF Astaş Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Samsun",
+    "location": "Cumhuriyet Mah., İsmet İnönü Blv., Cumhuriyet Apt. No:252 B, Atakum, Samsun",
+    "phone": "+90 507 231 09 33",
+    "email": "info@mfastaslojistik.com",
+    "website": "https://www.mfastas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mfastas.com/uploads/sehirlerarasi-nakliyat.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve nakliyat, şehirler arası eşya taşıma ve ofis taşımacılığı.",
+      "en": "Home and office moves, including intercity household moves.",
+      "sr": "Selidbe domova i poslovnih prostora, uključujući međugradske selidbe."
+    }
+  },
+  {
+    "name": "FMS Plastik Kalıp",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Balıkesir",
+    "location": "Paşalanı Mah., 441. Sk. No:2, Karesi, Balıkesir",
+    "phone": "+90 532 139 46 35",
+    "email": "info@fmsplastik.com.tr",
+    "website": "https://www.fmsplastik.com.tr/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fmsplastik.com.tr/images/2.jpg"
   }
 ]
