@@ -10245,5 +10245,35 @@
         "source": "https://www.eskisehirhanedanpeyzaj.com/foto-galeri"
       }
     ]
+  },
+  "ismet kazcioglu otomotiv|kzctr.com": {
+    "kind": "product",
+    "source": "https://kazcioglu.com.tr/",
+    "photos": [
+      {
+        "src": "https://kazcioglu.com.tr/assets/img/slider/h2-slider-02.png",
+        "source": "https://kazcioglu.com.tr/"
+      },
+      {
+        "src": "https://kazcioglu.com.tr/assets/img/slider/h2-slider-03.png",
+        "source": "https://kazcioglu.com.tr/"
+      },
+      {
+        "src": "https://kazcioglu.com.tr/assets/img/slider/h2-slider-01.png",
+        "source": "https://kazcioglu.com.tr/"
+      },
+      {
+        "src": "https://www.kzctr.com/assets/images/about/03.jpg",
+        "source": "https://www.kzctr.com/"
+      },
+      {
+        "src": "https://kazcioglu.com.tr/assets/img/home-02/slider-03.jpg",
+        "source": "https://kazcioglu.com.tr/"
+      },
+      {
+        "src": "https://kazcioglu.com.tr/assets/img/home-02/kaplama.jpg",
+        "source": "https://kazcioglu.com.tr/"
+      }
+    ]
   }
 }
