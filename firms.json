@@ -6773,5 +6773,59 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://detrox.com.tr/wp-content/uploads/2023/12/about-2-copy.webp",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Set-San Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "location": "Atatürk Organize Sanayi Bölgesi, 10001 Sokak No:21, Çiğli / İzmir",
+    "phone": "+90 232 328 22 11",
+    "email": "info@setsanelektronik.com.tr",
+    "website": "https://setsanelektronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://setsanelektronik.com.tr/admin/grp_resim/kucuk/2032019170335_elektronik_kart_uretimi.jpg"
+  },
+  {
+    "name": "Dağdeviren Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Denizli",
+    "location": "Saraylar Mahallesi, 357. Sokak No:9/D, Merkez / Denizli",
+    "phone": "+90 258 264 06 53",
+    "email": "info@dagdevirenelektronik.com.tr",
+    "website": "https://www.dagdevirenelektronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dagdevirenelektronik.com.tr/resimler/kategori/11617891082.25119.jpg"
+  },
+  {
+    "name": "Beta Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Oruçreis Mahallesi, Tekstilkent Caddesi, Koza Plaza No:12B/31 Kat:3, 34235 Esenler / İstanbul",
+    "phone": "+90 212 438 00 88",
+    "email": "info@beta-medikal.com",
+    "website": "https://beta-medikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://beta-medikal.com/wp-content/uploads/2024/05/Beta-Medikal_Expomed-3-768x1024.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "KLC Biyoteknoloji",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Orta Mahallesi, Marifet Sokak No:4 Kat:1, Kartal / İstanbul",
+    "phone": "+90 216 208 55 55",
+    "email": "info@klcbio.com.tr",
+    "website": "https://klcbio.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://klcbio.com.tr/wp-content/uploads/2026/10/orthocross_slider_klc_2.png",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

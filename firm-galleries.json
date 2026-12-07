@@ -11753,5 +11753,101 @@
         "source": "https://detrox.com.tr/"
       }
     ]
+  },
+  "set-san elektronik|setsanelektronik.com.tr": {
+    "kind": "product",
+    "source": "https://setsanelektronik.com.tr/",
+    "photos": [
+      {
+        "src": "https://setsanelektronik.com.tr/admin/grp_resim/kucuk/2032019170335_elektronik_kart_uretimi.jpg",
+        "source": "https://setsanelektronik.com.tr/"
+      },
+      {
+        "src": "https://setsanelektronik.com.tr/admin/grp_resim/kucuk/2032019170346_ir_kumandalar.jpg",
+        "source": "https://setsanelektronik.com.tr/"
+      },
+      {
+        "src": "https://setsanelektronik.com.tr/admin/grp_resim/kucuk/2032019170420_rf_kumandalar.jpg",
+        "source": "https://setsanelektronik.com.tr/"
+      },
+      {
+        "src": "https://setsanelektronik.com.tr/admin/grp_resim/kucuk/2032019170431_saat_derece_nem_panolari.jpg",
+        "source": "https://setsanelektronik.com.tr/"
+      },
+      {
+        "src": "https://setsanelektronik.com.tr/admin/grp_resim/kucuk/2032019170445_scoreboard.jpg",
+        "source": "https://setsanelektronik.com.tr/"
+      }
+    ]
+  },
+  "dagdeviren elektronik|dagdevirenelektronik.com.tr": {
+    "kind": "product",
+    "source": "https://www.dagdevirenelektronik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.dagdevirenelektronik.com.tr/resimler/kategori/11617891082.25119.jpg",
+        "source": "https://www.dagdevirenelektronik.com.tr/"
+      },
+      {
+        "src": "https://www.dagdevirenelektronik.com.tr/resimler/kategori/-1716150465.08430.jpg",
+        "source": "https://www.dagdevirenelektronik.com.tr/"
+      },
+      {
+        "src": "https://www.dagdevirenelektronik.com.tr/resimler/kategori/endustriyel-pil1716151660.47657.jpg",
+        "source": "https://www.dagdevirenelektronik.com.tr/"
+      },
+      {
+        "src": "https://www.dagdevirenelektronik.com.tr/resimler/kategori/11617892892.80564.jpg",
+        "source": "https://www.dagdevirenelektronik.com.tr/"
+      },
+      {
+        "src": "https://www.dagdevirenelektronik.com.tr/resimler/kategori/-1618412719.88859.jpg",
+        "source": "https://www.dagdevirenelektronik.com.tr/"
+      },
+      {
+        "src": "https://www.dagdevirenelektronik.com.tr/resimler/kategori/11744022609.61443.jpg",
+        "source": "https://www.dagdevirenelektronik.com.tr/"
+      }
+    ]
+  },
+  "beta medikal|beta-medikal.com": {
+    "kind": "project",
+    "source": "https://beta-medikal.com/expomed-eurasia-2024/",
+    "photos": [
+      {
+        "src": "https://beta-medikal.com/wp-content/uploads/2024/05/Beta-Medikal_Expomed-3-768x1024.jpg",
+        "source": "https://beta-medikal.com/expomed-eurasia-2024/"
+      },
+      {
+        "src": "https://beta-medikal.com/wp-content/uploads/2024/05/Beta-Medikal_Expomed-1.jpg",
+        "source": "https://beta-medikal.com/expomed-eurasia-2024/"
+      },
+      {
+        "src": "https://beta-medikal.com/wp-content/uploads/2024/05/Beta-Medikal_Expomed-4.jpg",
+        "source": "https://beta-medikal.com/expomed-eurasia-2024/"
+      },
+      {
+        "src": "https://beta-medikal.com/wp-content/uploads/2023/03/IMG_3832-scaled.jpg",
+        "source": "https://beta-medikal.com/expomed-eurasia-2023/"
+      }
+    ]
+  },
+  "klc biyoteknoloji|klcbio.com.tr": {
+    "kind": "product",
+    "source": "https://klcbio.com.tr/",
+    "photos": [
+      {
+        "src": "https://klcbio.com.tr/wp-content/uploads/2026/10/orthocross_slider_klc_2.png",
+        "source": "https://klcbio.com.tr/"
+      },
+      {
+        "src": "https://klcbio.com.tr/wp-content/uploads/2026/10/KLC_Biyoteknoloji_orthocross.jpg",
+        "source": "https://klcbio.com.tr/"
+      },
+      {
+        "src": "https://klcbio.com.tr/wp-content/uploads/2025/02/oem_1_10.jpg",
+        "source": "https://klcbio.com.tr/"
+      }
+    ]
   }
 }
