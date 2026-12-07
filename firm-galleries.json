@@ -11953,5 +11953,33 @@
         "source": "https://www.sabuncular.com.tr/"
       }
     ]
+  },
+  "lia mimarlik|liamimarlik.com": {
+    "kind": "project",
+    "source": "https://www.liamimarlik.com/",
+    "photos": [
+      {
+        "src": "https://www.liamimarlik.com/img/projects/1648207177_ynje7s_orj_ef5919d586151bf9cc135b15bc5aa84668de7cb88127c.webp",
+        "source": "https://www.liamimarlik.com/"
+      },
+      {
+        "src": "https://www.liamimarlik.com/img/projects/1_bochum_architecture_8be0c6ecc6671fad005e7b7759f9acf768a46c59cf380.webp",
+        "source": "https://www.liamimarlik.com/"
+      },
+      {
+        "src": "https://www.liamimarlik.com/img/projects/1_eskisehir_mimar__199740490e6e0fa3062559afed66a95d68d54fb150937.webp",
+        "source": "https://www.liamimarlik.com/"
+      }
+    ]
+  },
+  "kordon tip|kordontip.com": {
+    "kind": "product",
+    "source": "https://kordontip.com/tr/products/paketleme-rulolari-ve-cihazlari/pxs-400",
+    "photos": [
+      {
+        "src": "https://kordontip.com/cms/uploads/PXS_400_9fc09fbb83.jpg",
+        "source": "https://kordontip.com/tr/products/paketleme-rulolari-ve-cihazlari/pxs-400"
+      }
+    ]
   }
 }

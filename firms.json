@@ -6881,5 +6881,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sabuncular.com.tr/wp-content/uploads/2022/03/C10-PLASTIK-KASA-SABUNCULAR-PLASTIK-KASA-1.jpg"
+  },
+  {
+    "name": "LIA Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Eskişehir",
+    "location": "Akarbaşı Mahallesi, Atatürk Bulvarı No:95 A, Odunpazarı / Eskişehir",
+    "phone": "+90 222 225 25 87",
+    "email": "info@liamimarlik.com",
+    "website": "https://www.liamimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.liamimarlik.com/img/projects/1648207177_ynje7s_orj_ef5919d586151bf9cc135b15bc5aa84668de7cb88127c.webp",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Kordon Tıp",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Atatürk Organize Sanayi Bölgesi, 10006/1 Sokak No:43, 35620 Çiğli / İzmir",
+    "phone": "+90 232 348 60 60",
+    "email": "info@kordontip.com",
+    "website": "https://kordontip.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kordontip.com/cms/uploads/PXS_400_9fc09fbb83.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
