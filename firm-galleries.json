@@ -12639,5 +12639,31 @@
         "source": "https://babosanpano.com/galeri"
       }
     ]
+  },
+  "firat prefabrik|balkar.co": {
+    "kind": "project",
+    "source": "https://balkar.co/our-companies/firat-prefabrik",
+    "photos": [
+      {
+        "src": "https://balkar.co/img/companies/firat-prefabrik/1.jpg",
+        "source": "https://balkar.co/our-companies/firat-prefabrik"
+      },
+      {
+        "src": "https://balkar.co/img/companies/firat-prefabrik/2.jpg",
+        "source": "https://balkar.co/our-companies/firat-prefabrik"
+      },
+      {
+        "src": "https://balkar.co/img/companies/firat-prefabrik/4.jpg",
+        "source": "https://balkar.co/our-companies/firat-prefabrik"
+      },
+      {
+        "src": "https://balkar.co/img/companies/firat-prefabrik/6.jpg",
+        "source": "https://balkar.co/our-companies/firat-prefabrik"
+      },
+      {
+        "src": "https://balkar.co/img/contact/contact-fabrika.jpg",
+        "source": "https://balkar.co/our-companies/firat-prefabrik"
+      }
+    ]
   }
 }
