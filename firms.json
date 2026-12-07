@@ -6840,5 +6840,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cdn.myikas.com/images/theme-images/f0462290-fc8a-485f-986d-6909c1b1e239/image_3840.webp"
+  },
+  {
+    "name": "Yayla-Med",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Mansuroğlu Mahallesi, 295/1 Sokak No:2/A, Bayraklı / İzmir",
+    "phone": "+90 232 339 88 98",
+    "email": "info@yaylamed.com.tr",
+    "website": "https://yaylamed.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yaylamed.com.tr/dosyalar/Haber/expomed-eurasia-2026_578.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Meditech İmplant Teknolojileri",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Bursa",
+    "location": "Ahmet İpekçi İş Hanı No:5 Kat:1 Daire:101–102, Osmangazi / Bursa",
+    "phone": "+90 224 221 28 81",
+    "email": "",
+    "website": "https://meditechimplant.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://meditechimplant.com/files/cor_mesh_3.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

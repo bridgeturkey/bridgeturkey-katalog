@@ -11879,5 +11879,49 @@
         "source": "https://semsioglu.com.tr/"
       }
     ]
+  },
+  "yayla-med|yaylamed.com.tr": {
+    "kind": "project",
+    "source": "https://yaylamed.com.tr/haber/14/expomed-eurasia-2026",
+    "photos": [
+      {
+        "src": "https://yaylamed.com.tr/dosyalar/Haber/expomed-eurasia-2026_578.webp",
+        "source": "https://yaylamed.com.tr/haber/14/expomed-eurasia-2026"
+      },
+      {
+        "src": "https://yaylamed.com.tr/dosyalar/Haber/expomed-eurasia-2026_577.webp",
+        "source": "https://yaylamed.com.tr/haber/14/expomed-eurasia-2026"
+      },
+      {
+        "src": "https://yaylamed.com.tr/dosyalar/Haber/expomed-eurasia-2026_579.webp",
+        "source": "https://yaylamed.com.tr/haber/14/expomed-eurasia-2026"
+      },
+      {
+        "src": "https://yaylamed.com.tr/dosyalar/Haber/expomed-eurasia-2026_580.webp",
+        "source": "https://yaylamed.com.tr/haber/14/expomed-eurasia-2026"
+      },
+      {
+        "src": "https://yaylamed.com.tr/images/hakkimizda.webp",
+        "source": "https://yaylamed.com.tr/"
+      }
+    ]
+  },
+  "meditech implant teknolojileri|meditechimplant.com": {
+    "kind": "product",
+    "source": "https://meditechimplant.com/",
+    "photos": [
+      {
+        "src": "https://meditechimplant.com/files/cor_mesh_3.jpg",
+        "source": "https://meditechimplant.com/"
+      },
+      {
+        "src": "https://meditechimplant.com/files/0001.png",
+        "source": "https://meditechimplant.com/"
+      },
+      {
+        "src": "https://meditechimplant.com/files/srvkdscprt.jpg",
+        "source": "https://meditechimplant.com/"
+      }
+    ]
   }
 }
