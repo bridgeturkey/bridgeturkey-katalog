@@ -11621,5 +11621,57 @@
         "source": "https://www.lumenmax.com.tr/urunler/"
       }
     ]
+  },
+  "isarch mimarlik ofisi|isarchmimarlik.com": {
+    "kind": "project",
+    "source": "https://isarchmimarlik.com/",
+    "photos": [
+      {
+        "src": "https://isarchmimarlik.com/uploads/kuratorlu/proje-behramkale.jpg",
+        "source": "https://isarchmimarlik.com/"
+      },
+      {
+        "src": "https://isarchmimarlik.com/uploads/kuratorlu/proje-kayalar.jpg",
+        "source": "https://isarchmimarlik.com/"
+      },
+      {
+        "src": "https://isarchmimarlik.com/uploads/kuratorlu/proje-tastepe.jpg",
+        "source": "https://isarchmimarlik.com/"
+      },
+      {
+        "src": "https://isarchmimarlik.com/uploads/kuratorlu/proje-mezelia.jpg",
+        "source": "https://isarchmimarlik.com/"
+      },
+      {
+        "src": "https://isarchmimarlik.com/uploads/kuratorlu/proje-babakale-otel.jpg",
+        "source": "https://isarchmimarlik.com/"
+      }
+    ]
+  },
+  "reklam dukkani|reklamdukkani.com.tr": {
+    "kind": "project",
+    "source": "https://www.reklamdukkani.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.reklamdukkani.com.tr/resimler/1068384.png",
+        "source": "https://www.reklamdukkani.com.tr/"
+      },
+      {
+        "src": "https://www.reklamdukkani.com.tr/resimler/7596704.png",
+        "source": "https://www.reklamdukkani.com.tr/"
+      },
+      {
+        "src": "https://www.reklamdukkani.com.tr/resimler/6441766.png",
+        "source": "https://www.reklamdukkani.com.tr/"
+      },
+      {
+        "src": "https://www.reklamdukkani.com.tr/resimler/7542078.png",
+        "source": "https://www.reklamdukkani.com.tr/"
+      },
+      {
+        "src": "https://www.reklamdukkani.com.tr/resimler/2237971.png",
+        "source": "https://www.reklamdukkani.com.tr/"
+      }
+    ]
   }
 }

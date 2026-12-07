@@ -6691,5 +6691,33 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.lumenmax.com.tr/wp-content/uploads/2025/10/24m-1000w-700x798.png",
     "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "İsArch Mimarlık Ofisi",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Çanakkale",
+    "location": "Ayvacık, Çanakkale",
+    "phone": "+90 544 463 92 42",
+    "email": "info@isarchmimarlik.com",
+    "website": "https://isarchmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://isarchmimarlik.com/uploads/kuratorlu/proje-behramkale.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Reklam Dükkanı",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kastamonu",
+    "location": "Aktekke Mah. Bakımevi Cad., Pamukçuoğlu İş Merkezi No:10, Merkez, Kastamonu",
+    "phone": "+90 542 120 53 58",
+    "email": "info@reklamdukkani.com.tr",
+    "website": "https://www.reklamdukkani.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.reklamdukkani.com.tr/resimler/1068384.png",
+    "sector_sr": "Reklame i natpisi"
   }
 ]
