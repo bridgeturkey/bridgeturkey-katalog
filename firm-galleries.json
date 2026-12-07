@@ -12121,5 +12121,35 @@
         "source": "https://ytlojistik.com/galeri/"
       }
     ]
+  },
+  "luciole aydinlatma · rize neon tabela|rizeneontabela.com": {
+    "kind": "project",
+    "source": "https://rizeneontabela.com/referanslar",
+    "photos": [
+      {
+        "src": "https://rizeneontabela.com/referanslar/kuzu-doner/kuzu-doner-02.jpeg",
+        "source": "https://rizeneontabela.com/referanslar"
+      },
+      {
+        "src": "https://rizeneontabela.com/referanslar/cozum/cozum-02.jpeg",
+        "source": "https://rizeneontabela.com/referanslar"
+      },
+      {
+        "src": "https://rizeneontabela.com/referanslar/fen-bilimleri/fen-bilimleri-01.jpeg",
+        "source": "https://rizeneontabela.com/referanslar"
+      },
+      {
+        "src": "https://rizeneontabela.com/referanslar/genclik-spor-merkezi/genclik-spor-merkezi-01.jpeg",
+        "source": "https://rizeneontabela.com/referanslar"
+      },
+      {
+        "src": "https://rizeneontabela.com/referanslar/ramada-otel-satis-noktasi/ramada-otel-satis-noktasi-01.jpeg",
+        "source": "https://rizeneontabela.com/referanslar"
+      },
+      {
+        "src": "https://rizeneontabela.com/referanslar/rize-medya/rize-medya-01.jpeg",
+        "source": "https://rizeneontabela.com/referanslar"
+      }
+    ]
   }
 }
