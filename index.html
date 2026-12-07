@@ -407,15 +407,25 @@ function populateProvinces(){
  select.innerHTML='<option value="">'+copy.all+'</option>'+[...names].sort((a,b)=>a.localeCompare(b,"tr-TR")).map(name=>'<option value="'+esc(name)+'">'+esc(name)+'</option>').join("");
  select.value=selectedProvince;
 }
+// Format labels only: raw names still identify records, galleries and search aliases.
+const DOTLESS_COMPANY_WORDS=new Set(["AKIM","AYAKKABI","AYDINLATMA","BAKIŞ","BİNBAŞIOĞLU","DÜNYASI","EKİPMANLARI","GIDA","KAPI","MIZRAK","MOBİLYALARI","PAZARI","SARAYI","YAPI","ÇALIŞKAN","ÇAĞRI"]);
+function companyDisplayName(f){
+ return String(f.name??"").normalize("NFC").trim().replace(/\p{L}+(?:['’]\p{L}+)*|\p{N}+[\p{L}\p{N}]*/gu,word=>{
+  const useTurkishI=DOTLESS_COMPANY_WORDS.has(word.toLocaleUpperCase("tr"))||/[ÇĞÖŞÜ]/u.test(word);
+  const first=word[0]===word[0].toUpperCase()?word[0]:word[0].toLocaleUpperCase("tr");
+  const rest=word.slice(1).replace(/İ/g,"i");
+  return first+(useTurkishI?rest.toLocaleLowerCase("tr"):rest.toLowerCase());
+ });
+}
 let selectedSearchFirm=null;
 function visibleFirms(){
- if(selectedSearchFirm&&$("q").value===selectedSearchFirm.name)return [selectedSearchFirm];
+ if(selectedSearchFirm&&$("q").value===companyDisplayName(selectedSearchFirm))return [selectedSearchFirm];
  const q=suggestNormalize($("q").value),sector=$("sector").value;
  return firms.filter(f=>matchesSector(f,sector)&&(!selectedProvince||provinceOf(f)===selectedProvince)&&(!q||firmSearchScore(q,f)>0));
 }
-function companyImage(f,cls){const u=safeUrl(f.image);return u?`<img class="${cls}" src="${esc(u)}" alt="${esc(f.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}&quot;>ROTAFIRMA</div>'">`:`<div class="${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}" aria-hidden="true">RF</div>`}
-function companyPhotoLink(f,cls,website=safeUrl(f.website)){const photo=companyImage(f,cls);if(!website||!safeUrl(f.image))return photo;const label={tr:n=>`${n} web sitesi`,en:n=>`${n} website`,sr:n=>`Veb-sajt: ${n}`}[lang](f.name);return `<a class="company-photo-link" href="${esc(website)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)}">${photo}</a>`}
-function renderFeatured(){const t=tx();const wanted=[{"match":["Hopa Çay Kooperatifi"]},{"match":["Dovi Mobilya"]},{"match":["Balkan Endüstriyel Mutfak"]},{"match":["Vita Peyzaj & Mimarlık"]},{"match":["Bektaş Tente Sistemleri"]},{"match":["OTP Otomotiv · Aksaray"]},{"match":["Borled Aydınlatma"]},{"match":["Helka Beton · Safranbolu"]},{"match":["Seyyah Lojistik"]}];const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleUpperCase('tr-TR').replace(/İ/g,'I').trim();const candidates=wanted.map(w=>{const f=firms.find(x=>w.match.some(n=>norm(x.name)===norm(n)));return f?{...f,featuredLabel:w.label||f.name}:null}).filter(Boolean);$('featured').innerHTML=candidates.map(f=>`<div class="featured-card">${companyPhotoLink(f,'featured-image')}<a class="featured-sector-link" href="#firms-section" data-featured-sector="${esc(sectorOf(f)||'')}" title="${esc(f.name)}"><strong>${esc(f.featuredLabel||f.name)}</strong><small>${esc(sectorOf(f)||'')}</small></a></div>`).join("");$('featured-title').textContent=t.featured;$('show-all').textContent=t.showAll;$('show-all').onclick=()=>{showAllFirms=true;selectedSector="";selectedProvince="";$('sector').value="";$('q').value="";renderCards();$('firms-section').hidden=false;$('firms-section').scrollIntoView({behavior:'smooth',block:'start'})};document.querySelectorAll('[data-featured-sector]').forEach(el=>el.addEventListener('click',()=>{const s=el.dataset.featuredSector;if(s){showAllFirms=false;selectedSector=s;populateSectors();$('q').value="";renderCards()}}))}
+function companyImage(f,cls){const u=safeUrl(f.image);return u?`<img class="${cls}" src="${esc(u)}" alt="${esc(companyDisplayName(f))}" loading="lazy" onerror="this.outerHTML='<div class=&quot;${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}&quot;>ROTAFIRMA</div>'">`:`<div class="${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}" aria-hidden="true">RF</div>`}
+function companyPhotoLink(f,cls,website=safeUrl(f.website)){const photo=companyImage(f,cls);if(!website||!safeUrl(f.image))return photo;const label={tr:n=>`${n} web sitesi`,en:n=>`${n} website`,sr:n=>`Veb-sajt: ${n}`}[lang](companyDisplayName(f));return `<a class="company-photo-link" href="${esc(website)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)}">${photo}</a>`}
+function renderFeatured(){const t=tx();const wanted=[{"match":["Hopa Çay Kooperatifi"]},{"match":["Dovi Mobilya"]},{"match":["Balkan Endüstriyel Mutfak"]},{"match":["Vita Peyzaj & Mimarlık"]},{"match":["Bektaş Tente Sistemleri"]},{"match":["OTP Otomotiv · Aksaray"]},{"match":["Borled Aydınlatma"]},{"match":["Helka Beton · Safranbolu"]},{"match":["Seyyah Lojistik"]}];const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleUpperCase('tr-TR').replace(/İ/g,'I').trim();const candidates=wanted.map(w=>{const f=firms.find(x=>w.match.some(n=>norm(x.name)===norm(n)));return f?{...f,featuredLabel:w.label||companyDisplayName(f)}:null}).filter(Boolean);$('featured').innerHTML=candidates.map(f=>`<div class="featured-card">${companyPhotoLink(f,'featured-image')}<a class="featured-sector-link" href="#firms-section" data-featured-sector="${esc(sectorOf(f)||'')}" title="${esc(companyDisplayName(f))}"><strong>${esc(f.featuredLabel||companyDisplayName(f))}</strong><small>${esc(sectorOf(f)||'')}</small></a></div>`).join("");$('featured-title').textContent=t.featured;$('show-all').textContent=t.showAll;$('show-all').onclick=()=>{showAllFirms=true;selectedSector="";selectedProvince="";$('sector').value="";$('q').value="";renderCards();$('firms-section').hidden=false;$('firms-section').scrollIntoView({behavior:'smooth',block:'start'})};document.querySelectorAll('[data-featured-sector]').forEach(el=>el.addEventListener('click',()=>{const s=el.dataset.featuredSector;if(s){showAllFirms=false;selectedSector=s;populateSectors();$('q').value="";renderCards()}}))}
 function renderCategories(){}
 const PROMO_COPY={
   "sr": {
@@ -487,7 +497,7 @@ $('stat-firms-open').addEventListener('click',()=>{
  $('firms-title').focus({preventScroll:true});
 });
 function renderPromoStats(){const firmCount=firms.length;const sectorCount=new Set(firms.map(f=>sectorOf(f)).filter(Boolean)).size;$("stat-firms").textContent=firmCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-sectors").textContent=sectorCount.toLocaleString(lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US");$("stat-firms-label").textContent=lang==="tr"?"Türk Firma":lang==="sr"?"Turske kompanije":"Turkish Companies";$("stat-sectors-label").textContent=lang==="tr"?"Sektör Kategorisi":lang==="sr"?"Kategorije sektora":"Industry Categories";const countButton=$('stat-firms-open');countButton.disabled=false;const openCopy={tr:'Tüm firmaları gör',en:'View all companies',sr:'Pogledajte sve kompanije'};countButton.setAttribute('aria-label',$("stat-firms").textContent+' '+$("stat-firms-label").textContent+'. '+openCopy[lang]);const sectorButton=$('stat-sectors-open'),openCategories={tr:'Sektörleri gör',en:'View industries',sr:'Pogledajte delatnosti'};sectorButton.disabled=!sectorCount;sectorButton.setAttribute('aria-label',$('stat-sectors').textContent+' '+$('stat-sectors-label').textContent+'. '+openCategories[lang])}
-function renderCards(){populateProvinces();renderRota();const t=tx(),arr=visibleFirms();const hasFilter=!!($('q').value.trim()||$('sector').value||selectedProvince);const showFirms=showAllFirms||hasFilter;$('promo-section').hidden=showFirms;$('firms-section').hidden=!showFirms;queueBackToFilters();$('count').textContent=t.count(arr.length);$('firms-title').textContent=selectedSector||t.firms;if(!arr.length){$('cards').innerHTML=`<div class="empty">${t.empty}</div>`;return}const picked=selectedSearchFirm&&$('q').value===selectedSearchFirm.name?selectedSearchFirm:null;const rendered=arr.map(f=>{const phone=String(f.phone||'').trim(),email=String(f.email||'').trim(),website=safeUrl(f.website);const action=(ok,url,label,cls='')=>ok?`<a class="${cls}" href="${esc(url)}" ${url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}>${label}</a>`:`<span class="disabled" aria-disabled="true">${label}</span>`;return `<article class="card${f===picked?" search-picked-card":""}"${f===picked?' tabindex="-1" aria-label="'+esc(f.name)+'"':''}>${companyPhotoLink(f,'company-photo',website)}<div class="tag">${esc($('sector').value||sectorOf(f)||'Diğer')}</div><h3>${esc(f.name)}</h3>${f.services?.[lang]?`<p class="logistics-services">${esc(f.services[lang])}</p>`:""}<p class="meta">📍 ${esc(f.location||'')}</p><div class="actions">${action(!!phone,phone?'tel:'+phone:'',t.call)}${action(!!email,email?'mailto:'+email:'',t.email)}${action(!!website,website,t.website,'website')}</div>${firmGalleryTrigger(f)}</article>`}).join('');$('cards').innerHTML=rendered}
+function renderCards(){populateProvinces();renderRota();const t=tx(),arr=visibleFirms();const hasFilter=!!($('q').value.trim()||$('sector').value||selectedProvince);const showFirms=showAllFirms||hasFilter;$('promo-section').hidden=showFirms;$('firms-section').hidden=!showFirms;queueBackToFilters();$('count').textContent=t.count(arr.length);$('firms-title').textContent=selectedSector||t.firms;if(!arr.length){$('cards').innerHTML=`<div class="empty">${t.empty}</div>`;return}const picked=selectedSearchFirm&&$('q').value===companyDisplayName(selectedSearchFirm)?selectedSearchFirm:null;const rendered=arr.map(f=>{const phone=String(f.phone||'').trim(),email=String(f.email||'').trim(),website=safeUrl(f.website);const action=(ok,url,label,cls='')=>ok?`<a class="${cls}" href="${esc(url)}" ${url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}>${label}</a>`:`<span class="disabled" aria-disabled="true">${label}</span>`;return `<article class="card${f===picked?" search-picked-card":""}"${f===picked?' tabindex="-1" aria-label="'+esc(companyDisplayName(f))+'"':''}>${companyPhotoLink(f,'company-photo',website)}<div class="tag">${esc($('sector').value||sectorOf(f)||'Diğer')}</div><h3>${esc(companyDisplayName(f))}</h3>${f.services?.[lang]?`<p class="logistics-services">${esc(f.services[lang])}</p>`:""}<p class="meta">📍 ${esc(f.location||'')}</p><div class="actions">${action(!!phone,phone?'tel:'+phone:'',t.call)}${action(!!email,email?'mailto:'+email:'',t.email)}${action(!!website,website,t.website,'website')}</div>${firmGalleryTrigger(f)}</article>`}).join('');$('cards').innerHTML=rendered}
 const BT_SERVICE_COPY={tr:"Hizmeti İncele",en:"View Service",sr:"Pogledajte uslugu"};
 const BT_SERVICE_PHOTOS={
   "ENUYGUN Kurumsal": [
@@ -807,7 +817,7 @@ function openFirmGallery(trigger){
  const c=FIRM_GALLERY_COPY[lang];
  cgPhotos=(g?.photos||[]).filter(x=>safeUrl(x.src).startsWith('https://')).slice(0,6);
  cgReturnFocus=trigger;cgIndex=0;
- $('cg-title').textContent=f.name+' · '+c.label;
+ $('cg-title').textContent=companyDisplayName(f)+' · '+c.label;
  $('cg-close').setAttribute('aria-label',c.close);
  $('cg-prev').setAttribute('aria-label',c.previous);
  $('cg-next').setAttribute('aria-label',c.next);
@@ -823,7 +833,7 @@ function openFirmGallery(trigger){
  cgMini.setAttribute('aria-label',c[g?.kind]||c.label);
  cgMini.style.setProperty('--photos',cgPhotos.length);
  const source=$('cg-source'), href=hasPhotos?(safeUrl(g?.source)||safeUrl(f.website)):''; cgDefaultSource=href;
- source.textContent=(g?.attribution==='catalog'?c.catalog:c.source)+': '+f.name;
+ source.textContent=(g?.attribution==='catalog'?c.catalog:c.source) +': '+companyDisplayName(f);
  source.hidden=!href; if(href)source.href=href; else source.removeAttribute('href');
  cgStage.innerHTML=cgPhotos.map((x,i)=>`<div class="cg-shot"><img src="${esc(x.src)}" alt="${esc(x.name||c.photo(i+1))}" decoding="async" referrerpolicy="no-referrer"><span class="cg-image-error" hidden>${esc(c.error)}</span></div>`).join('');
  for(const im of cgStage.querySelectorAll('img'))im.addEventListener('error',()=>{im.style.display='none';im.nextElementSibling.hidden=false},{once:true});
@@ -991,13 +1001,13 @@ function suggestionsFor(input){
   const host=companySearchHost(f);
   if(host&&!providers.has(host))providers.set(host,f);
   const score=firmSearchScore(q,f,host);
-  if(score)companies.push({title:f.name,sub:[sectorOf(f),provinceOf(f)].filter(Boolean).join(" · "),index,kind:"company",score});
+  if(score)companies.push({title:companyDisplayName(f),sub:[sectorOf(f),provinceOf(f)].filter(Boolean).join(" · "),index,kind:"company",score});
  }
  const products=PRODUCT_PAGES.flatMap(p=>{
   const f=providers.get(p.host);
   if(!f)return [];
   const score=matchingProductScore(q,p,f);
-  return score?[{title:p.names[lang],sub:f.name,href:p.urls[lang]||p.urls.tr,kind:"product",score}]:[];
+  return score?[{title:p.names[lang],sub:companyDisplayName(f),href:p.urls[lang]||p.urls.tr,kind:"product",score}]:[];
  });
  return [...companies,...products].sort((a,b)=>b.score-a.score||a.title.localeCompare(b.title,lang));
 }
@@ -1059,7 +1069,7 @@ function openSearchFirm(index){
  const firm=firms[index];
  if(!firm)return;
  hideSuggestions();
- selectedSearchFirm=firm;showAllFirms=false;qBox.value=firm.name;
+ selectedSearchFirm=firm;showAllFirms=false;qBox.value=companyDisplayName(firm);
  renderCards();
  const card=$('cards').querySelector('.search-picked-card');
  if(card){
