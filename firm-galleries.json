@@ -10115,5 +10115,135 @@
         "source": "https://www.sanliaydinlatma.com.tr/"
       }
     ]
+  },
+  "mimart yapi|mimartyapi.com.tr": {
+    "kind": "project",
+    "source": "https://mimartyapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://mimartyapi.com.tr/_astro/18096308549399483.BZGA7Cqt_ZVoHjA.webp",
+        "source": "https://mimartyapi.com.tr/"
+      },
+      {
+        "src": "https://mimartyapi.com.tr/_astro/17975627141940517.CaZSAAAt_HtE5I.webp",
+        "source": "https://mimartyapi.com.tr/"
+      }
+    ]
+  },
+  "bektas tente sistemleri|bektastente.com": {
+    "kind": "project",
+    "source": "https://www.bektastente.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.bektastente.com/Management/Resource/Photos/Large/2372021153024872.jpg",
+        "source": "https://www.bektastente.com/projeler"
+      },
+      {
+        "src": "https://www.bektastente.com/Management/Resource/Photos/Large/2372021145721523.jpg",
+        "source": "https://www.bektastente.com/projeler"
+      },
+      {
+        "src": "https://www.bektastente.com/Management/Resource/Photos/Large/237202115622213.jpg",
+        "source": "https://www.bektastente.com/projeler"
+      },
+      {
+        "src": "https://www.bektastente.com/Management/Resource/Photos/Large/237202115527350.jpg",
+        "source": "https://www.bektastente.com/projeler"
+      },
+      {
+        "src": "https://www.bektastente.com/Management/Resource/Photos/Large/2372021151328636.jpg",
+        "source": "https://www.bektastente.com/projeler"
+      },
+      {
+        "src": "https://www.bektastente.com/Management/Resource/Photos/Large/2372021151631223.jpg",
+        "source": "https://www.bektastente.com/projeler"
+      }
+    ]
+  },
+  "armasa tente|armasagiyotin.com": {
+    "kind": "product",
+    "source": "https://armasagiyotin.com/",
+    "photos": [
+      {
+        "src": "https://armasagiyotin.com/images/motorlu-pergole.jpg",
+        "source": "https://armasagiyotin.com/"
+      },
+      {
+        "src": "https://armasagiyotin.com/images/kurumsal.jpg",
+        "source": "https://armasagiyotin.com/"
+      },
+      {
+        "src": "https://armasagiyotin.com/images/rolling-roof.jpg",
+        "source": "https://armasagiyotin.com/"
+      },
+      {
+        "src": "https://armasagiyotin.com/images/rayli-pergole.jpg",
+        "source": "https://armasagiyotin.com/"
+      },
+      {
+        "src": "https://armasagiyotin.com/images/ferme-zip-perde.jpg",
+        "source": "https://armasagiyotin.com/"
+      },
+      {
+        "src": "https://armasagiyotin.com/images/wintent.jpg",
+        "source": "https://armasagiyotin.com/"
+      }
+    ]
+  },
+  "e-kart elektronik kart sistemleri|ekart.com.tr": {
+    "kind": "product",
+    "source": "https://www.ekart.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ekart.com.tr/images/ekart/galeri/524704529_1.jpg",
+        "source": "https://www.ekart.com.tr/"
+      },
+      {
+        "src": "https://www.ekart.com.tr/images/ekart/galeri/1246386916_5.jpg",
+        "source": "https://www.ekart.com.tr/"
+      },
+      {
+        "src": "https://www.ekart.com.tr/images/ekart/galeri/1600933566_2.jpg",
+        "source": "https://www.ekart.com.tr/"
+      },
+      {
+        "src": "https://www.ekart.com.tr/images/ekart/galeri/1776253291_07.jpg",
+        "source": "https://www.ekart.com.tr/"
+      },
+      {
+        "src": "https://www.ekart.com.tr/images/ekart/galeri/1898598820_010.jpg",
+        "source": "https://www.ekart.com.tr/"
+      },
+      {
+        "src": "https://www.ekart.com.tr/images/ekart/galeri/388918549_3.jpg",
+        "source": "https://www.ekart.com.tr/"
+      }
+    ]
+  },
+  "hanedan peyzaj|eskisehirhanedanpeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.eskisehirhanedanpeyzaj.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.eskisehirhanedanpeyzaj.com/yonetim/resimler/fotogaleri/9520241538223.jpg",
+        "source": "https://www.eskisehirhanedanpeyzaj.com/foto-galeri"
+      },
+      {
+        "src": "https://www.eskisehirhanedanpeyzaj.com/yonetim/resimler/fotogaleri/9520241538172.jpg",
+        "source": "https://www.eskisehirhanedanpeyzaj.com/foto-galeri"
+      },
+      {
+        "src": "https://www.eskisehirhanedanpeyzaj.com/yonetim/resimler/fotogaleri/9520241537393.jpg",
+        "source": "https://www.eskisehirhanedanpeyzaj.com/foto-galeri"
+      },
+      {
+        "src": "https://www.eskisehirhanedanpeyzaj.com/yonetim/resimler/fotogaleri/9520241537584.jpg",
+        "source": "https://www.eskisehirhanedanpeyzaj.com/foto-galeri"
+      },
+      {
+        "src": "https://www.eskisehirhanedanpeyzaj.com/yonetim/resimler/fotogaleri/9520241538139.jpg",
+        "source": "https://www.eskisehirhanedanpeyzaj.com/foto-galeri"
+      }
+    ]
   }
 }

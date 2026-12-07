@@ -5885,5 +5885,71 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sanliaydinlatma.com.tr/images/service-item-image-1-royal.jpg",
     "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "MİMART YAPI",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Rize",
+    "location": "Müftü Mah. Yenişehir Cad. No:51, Merkez/Rize",
+    "phone": "+90 507 774 53 16",
+    "email": "iletisim@mimartyapi.com.tr",
+    "website": "https://mimartyapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mimartyapi.com.tr/_astro/18096308549399483.BZGA7Cqt_ZVoHjA.webp"
+  },
+  {
+    "name": "Bektaş Tente Sistemleri",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Trabzon",
+    "location": "Yalı Mah. Devlet Sahil Yolu Cad. No:205, Ortahisar/Trabzon",
+    "phone": "+90 462 666 33 33",
+    "email": "info@bektastente.com",
+    "website": "https://www.bektastente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bektastente.com/Management/Resource/Photos/Large/2372021153024872.jpg"
+  },
+  {
+    "name": "Armasa Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Trabzon",
+    "location": "Sulaklı Mah. Tomurcuk Sokak No:21B, Of/Trabzon",
+    "phone": "+90 533 026 39 61",
+    "email": "info@armasatente.com",
+    "website": "https://armasagiyotin.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://armasagiyotin.com/images/motorlu-pergole.jpg"
+  },
+  {
+    "name": "E-Kart Elektronik Kart Sistemleri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kocaeli",
+    "location": "Gebze Organize Sanayi Bölgesi, Kemal Nehrozoğlu Cad. No:503, 41480 Gebze/Kocaeli",
+    "phone": "+90 262 648 58 00",
+    "email": "info_ekart@gi-de.com",
+    "website": "https://www.ekart.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekart.com.tr/images/ekart/galeri/524704529_1.jpg"
+  },
+  {
+    "name": "Hanedan Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Eskişehir",
+    "location": "Yenikent Mah. Zümrüt Cad. No:13, Odunpazarı/Eskişehir",
+    "phone": "+90 532 581 94 08",
+    "email": "info@eskisehirhanedanpeyzaj.com",
+    "website": "https://www.eskisehirhanedanpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eskisehirhanedanpeyzaj.com/yonetim/resimler/fotogaleri/9520241538223.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]
