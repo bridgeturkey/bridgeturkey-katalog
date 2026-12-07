@@ -9701,5 +9701,27 @@
         "source": "https://www.fmsplastik.com.tr/index.html"
       }
     ]
+  },
+  "gmt plastik|gmtplastik.com": {
+    "kind": "product",
+    "source": "https://www.gmtplastik.com/tr/urunler/48/koseli-urunler",
+    "photos": [
+      {
+        "src": "https://www.gmtplastik.com/panel/uploads/products_v/20260318051504_bCgZ3.jpg",
+        "source": "https://www.gmtplastik.com/tr/urunler/48/koseli-urunler"
+      },
+      {
+        "src": "https://www.gmtplastik.com/panel/uploads/products_v/20251223100511_hF3Na.jpg",
+        "source": "https://www.gmtplastik.com/tr/urunler/48/koseli-urunler"
+      },
+      {
+        "src": "https://www.gmtplastik.com/panel/uploads/products_v/20251204112203_P1ugC.jpg",
+        "source": "https://www.gmtplastik.com/tr/urunler/48/koseli-urunler"
+      },
+      {
+        "src": "https://www.gmtplastik.com/panel/uploads/products_v/20210825014417_B2Z57.jpg",
+        "source": "https://www.gmtplastik.com/tr/urunler/48/koseli-urunler"
+      }
+    ]
   }
 }
