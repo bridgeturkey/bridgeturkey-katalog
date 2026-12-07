@@ -10643,5 +10643,35 @@
         "source": "https://www.seyyah.com.tr/resimler"
       }
     ]
+  },
+  "helka beton · safranbolu|helkabeton.com": {
+    "kind": "project",
+    "source": "https://www.helkabeton.com/",
+    "photos": [
+      {
+        "src": "https://www.helkabeton.com/gallery/karabuk/safranbolu03.webp",
+        "source": "https://www.helkabeton.com/"
+      },
+      {
+        "src": "https://www.helkabeton.com/gallery/karabuk/safranbolu01.webp",
+        "source": "https://www.helkabeton.com/"
+      },
+      {
+        "src": "https://www.helkabeton.com/gallery/karabuk/safranbolu04.webp",
+        "source": "https://www.helkabeton.com/"
+      },
+      {
+        "src": "https://www.helkabeton.com/gallery/karabuk/safranbolu05.webp",
+        "source": "https://www.helkabeton.com/"
+      },
+      {
+        "src": "https://www.helkabeton.com/gallery/karabuk/safranbolu06.webp",
+        "source": "https://www.helkabeton.com/"
+      },
+      {
+        "src": "https://www.helkabeton.com/gallery/karabuk/safranbolu07.webp",
+        "source": "https://www.helkabeton.com/"
+      }
+    ]
   }
 }
