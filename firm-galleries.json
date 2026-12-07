@@ -10855,5 +10855,23 @@
         "source": "https://smddizgi.com/galeri.php"
       }
     ]
+  },
+  "agri-mac · corum|agrimac.com.tr": {
+    "kind": "project",
+    "source": "https://www.agrimac.com.tr/agri-mac-idma-2024-fuarinda-buyuk-ilgi-gordu/",
+    "photos": [
+      {
+        "src": "https://www.agrimac.com.tr/wp-content/uploads/2026/04/1486f2_2fc4d1cfd0fc4aa996fe244f500a58bcmv2.jpeg",
+        "source": "https://www.agrimac.com.tr/agri-mac-idma-2024-fuarinda-buyuk-ilgi-gordu/"
+      },
+      {
+        "src": "https://www.agrimac.com.tr/wp-content/uploads/2026/04/1486f2_2dc2548b25374d678c63ba1f66d0b7famv2.jpeg",
+        "source": "https://www.agrimac.com.tr/agri-mac-idma-2024-fuarinda-buyuk-ilgi-gordu/"
+      },
+      {
+        "src": "https://www.agrimac.com.tr/wp-content/uploads/2026/04/1486f2_9f8fc36f0b934a4db3c3341fc36758b6mv2.avif",
+        "source": "https://www.agrimac.com.tr/agri-mac-idma-2024-fuarinda-buyuk-ilgi-gordu/"
+      }
+    ]
   }
 }
