@@ -12557,5 +12557,35 @@
         "source": "https://www.welldoor.com.tr/"
       }
     ]
+  },
+  "cengizbey sut urunleri|cengizbeysut.com": {
+    "kind": "product",
+    "source": "https://cengizbeysut.com/",
+    "photos": [
+      {
+        "src": "https://cengizbeysut.com/Resim/Minik/500x500_thumb_cbmk10.jpg",
+        "source": "https://cengizbeysut.com/"
+      },
+      {
+        "src": "https://cengizbeysut.com/Resim/Minik/500x500_thumb_0031.jpg",
+        "source": "https://cengizbeysut.com/"
+      },
+      {
+        "src": "https://cengizbeysut.com/Resim/Minik/500x500_thumb_0005.jpg",
+        "source": "https://cengizbeysut.com/"
+      },
+      {
+        "src": "https://cengizbeysut.com/Resim/Minik/500x500_thumb_0002.jpg",
+        "source": "https://cengizbeysut.com/"
+      },
+      {
+        "src": "https://cengizbeysut.com/Resim/Minik/500x500_thumb_0133.jpg",
+        "source": "https://cengizbeysut.com/"
+      },
+      {
+        "src": "https://cengizbeysut.com/Resim/Minik/500x500_thumb_0007.jpg",
+        "source": "https://cengizbeysut.com/"
+      }
+    ]
   }
 }
