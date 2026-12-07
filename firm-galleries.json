@@ -9811,5 +9811,53 @@
         "source": "https://www.nasa.com.tr/"
       }
     ]
+  },
+  "gumus botanik peyzaj|gumusbotanik.com": {
+    "kind": "project",
+    "source": "https://www.gumusbotanik.com/",
+    "photos": [
+      {
+        "src": "https://www.gumusbotanik.com/img/gallery/5b930212-66f5-4d00-a2a2-7016c976953d.jpeg",
+        "source": "https://www.gumusbotanik.com/"
+      },
+      {
+        "src": "https://www.gumusbotanik.com/img/gallery/281e10e8-6fb9-48d0-b526-135f29260465.jpg",
+        "source": "https://www.gumusbotanik.com/"
+      },
+      {
+        "src": "https://www.gumusbotanik.com/img/gallery/9f175389-0ff8-4d4b-9700-789eb5d42a8f.jpg",
+        "source": "https://www.gumusbotanik.com/"
+      },
+      {
+        "src": "https://www.gumusbotanik.com/img/gallery/4b3217ec-749c-40e8-9c12-df282f840272.jpeg",
+        "source": "https://www.gumusbotanik.com/"
+      }
+    ]
+  },
+  "eyup lojistik|eyup.com.tr": {
+    "kind": "project",
+    "source": "https://eyup.com.tr/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://eyup.com.tr/upload/galeri/temp/Depo-kiralama-545_h1200.png",
+        "source": "https://eyup.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://eyup.com.tr/upload/galeri/temp/Whatsapp-image-2023-08-07-at-8-563_h1200.jpg",
+        "source": "https://eyup.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://eyup.com.tr/upload/galeri/temp/Dji_0899-6166_h1200.jpg",
+        "source": "https://eyup.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://eyup.com.tr/upload/galeri/temp/Dsc_0248-7005_h1200.jpg",
+        "source": "https://eyup.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://eyup.com.tr/upload/galeri/temp/Hizmetlerimiz_komple_yuk_tasimaciligi-5465_h1200.jpg",
+        "source": "https://eyup.com.tr/foto-galeri.html"
+      }
+    ]
   }
 }

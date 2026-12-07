@@ -5714,5 +5714,38 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.nasa.com.tr/assets/images/about/hakk%C4%B1m%C4%B1zda_nasa.png",
     "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Gümüş Botanik Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Çorum",
+    "location": "Buharaevler Mah., Kamışlı Evler 3. Sk. No:1, Merkez, Çorum",
+    "phone": "+90 544 429 56 97",
+    "email": "info@gumusbotanik.com",
+    "website": "https://www.gumusbotanik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gumusbotanik.com/img/gallery/5b930212-66f5-4d00-a2a2-7016c976953d.jpeg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Eyüp Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Gaziantep",
+    "location": "Başpınar OSB Mah., 1. Bölge, 83107 No.lu Cad. No:2, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 13 13",
+    "email": "info@eyup.com.tr",
+    "website": "https://eyup.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eyup.com.tr/upload/galeri/temp/Depo-kiralama-545_h1200.png",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Ticari parsiyel yük, karayolu taşımacılığı, depolama ve gümrükleme.",
+      "en": "Commercial part loads, road freight, warehousing and customs services.",
+      "sr": "Zbirni komercijalni teret, drumski prevoz, skladištenje i carinjenje."
+    }
   }
 ]
