@@ -5830,5 +5830,60 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.rakepsa.com/wp-content/uploads/2023/08/rakepsa-anasayfa-6.jpg",
     "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Kapısan Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi 8. Sokak No:3, Merkez/Karaman",
+    "phone": "+90 338 224 11 70",
+    "email": "kapisan@kapisan.com.tr",
+    "website": "https://www.kapisan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kapisan.com.tr/Image/Genel/sli2.png",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "HPS Hydraulic Power Systems",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Ortakonak Mah. Aksaray Cad. No:363, Karatay/Konya",
+    "phone": "+90 332 397 00 67",
+    "email": "info@hpsystems.com.tr",
+    "website": "https://hpsystems.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hpsystems.com.tr/images/gallery/g-IMG_1434.webp"
+  },
+  {
+    "name": "Borled Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Samsun",
+    "location": "OSB Vali M. Erdoğan Cebeci Bulvarı No:54, Tekkeköy/Samsun",
+    "phone": "+90 362 266 99 14",
+    "email": "info@borled.com.tr",
+    "website": "https://borled.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://borled.com.tr/wp-content/uploads/2024/10/2-1024x559.png",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Şanlı Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Cumhuriyet Mah. (Hilal) Dersaadet Cad. No:12 Elmabahçesi, Sultangazi/İstanbul",
+    "phone": "+90 212 668 53 23",
+    "email": "info@sanliaydinlatma.com.tr",
+    "website": "https://www.sanliaydinlatma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sanliaydinlatma.com.tr/images/service-item-image-1-royal.jpg",
+    "sector_sr": "Rasveta i elektrika"
   }
 ]

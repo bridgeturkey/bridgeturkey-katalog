@@ -9999,5 +9999,121 @@
         "source": "https://www.rakepsa.com/"
       }
     ]
+  },
+  "kapisan celik kapi|kapisan.com.tr": {
+    "kind": "project",
+    "source": "https://www.kapisan.com.tr/Home/Projeler",
+    "photos": [
+      {
+        "src": "https://www.kapisan.com.tr/Image/Genel/sli2.png",
+        "source": "https://www.kapisan.com.tr/"
+      },
+      {
+        "src": "https://www.kapisan.com.tr/Image/Projeler/proje1.png",
+        "source": "https://www.kapisan.com.tr/Home/Projeler"
+      },
+      {
+        "src": "https://www.kapisan.com.tr/Image/Projeler/proje3.png",
+        "source": "https://www.kapisan.com.tr/Home/Projeler"
+      },
+      {
+        "src": "https://www.kapisan.com.tr/Image/Projeler/proje4.png",
+        "source": "https://www.kapisan.com.tr/Home/Projeler"
+      },
+      {
+        "src": "https://www.kapisan.com.tr/Image/Urunler/GoldSeri/G-8011.png",
+        "source": "https://www.kapisan.com.tr/"
+      },
+      {
+        "src": "https://www.kapisan.com.tr/Image/Urunler/OzelSeri/K-501.png",
+        "source": "https://www.kapisan.com.tr/"
+      }
+    ]
+  },
+  "hps hydraulic power systems|hpsystems.com.tr": {
+    "kind": "product",
+    "source": "https://hpsystems.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://hpsystems.com.tr/images/gallery/g-IMG_1434.webp",
+        "source": "https://hpsystems.com.tr/galeri/"
+      },
+      {
+        "src": "https://hpsystems.com.tr/images/gallery/g-IMG_8706.webp",
+        "source": "https://hpsystems.com.tr/galeri/"
+      },
+      {
+        "src": "https://hpsystems.com.tr/images/gallery/g-IMG_8743.webp",
+        "source": "https://hpsystems.com.tr/galeri/"
+      },
+      {
+        "src": "https://hpsystems.com.tr/images/gallery/g-IMG_8813.webp",
+        "source": "https://hpsystems.com.tr/galeri/"
+      },
+      {
+        "src": "https://hpsystems.com.tr/images/gallery/g-IMG_8816.webp",
+        "source": "https://hpsystems.com.tr/galeri/"
+      },
+      {
+        "src": "https://hpsystems.com.tr/images/gallery/g-IMG_8801.webp",
+        "source": "https://hpsystems.com.tr/galeri/"
+      }
+    ]
+  },
+  "borled aydinlatma|borled.com.tr": {
+    "kind": "product",
+    "source": "https://borled.com.tr/urunler/",
+    "photos": [
+      {
+        "src": "https://borled.com.tr/wp-content/uploads/2024/10/2-1024x559.png",
+        "source": "https://borled.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://borled.com.tr/wp-content/uploads/2026/05/BL-KB-00XX-KRISTAL-BEYAZ-600x600.jpg",
+        "source": "https://borled.com.tr/urunler/"
+      },
+      {
+        "src": "https://borled.com.tr/wp-content/uploads/2026/03/GoldProjektor-1-600x600.webp",
+        "source": "https://borled.com.tr/urunler/"
+      },
+      {
+        "src": "https://borled.com.tr/wp-content/uploads/2026/03/PlatinProjektorRender-600x600.webp",
+        "source": "https://borled.com.tr/urunler/"
+      },
+      {
+        "src": "https://borled.com.tr/wp-content/uploads/2026/03/100w-dob-sokak-armaturu-2-1-600x600.webp",
+        "source": "https://borled.com.tr/urunler/"
+      }
+    ]
+  },
+  "sanli aydinlatma|sanliaydinlatma.com.tr": {
+    "kind": "product",
+    "source": "https://www.sanliaydinlatma.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.sanliaydinlatma.com.tr/images/service-item-image-1-royal.jpg",
+        "source": "https://www.sanliaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.sanliaydinlatma.com.tr/images/product-lights/072-on.png",
+        "source": "https://www.sanliaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.sanliaydinlatma.com.tr/images/product-lights/397-on.png",
+        "source": "https://www.sanliaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.sanliaydinlatma.com.tr/images/product-lights/484-on.png",
+        "source": "https://www.sanliaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.sanliaydinlatma.com.tr/images/product-lights/244-off.png",
+        "source": "https://www.sanliaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.sanliaydinlatma.com.tr/images/product-lights/312-off.png",
+        "source": "https://www.sanliaydinlatma.com.tr/"
+      }
+    ]
   }
 }
