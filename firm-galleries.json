@@ -11849,5 +11849,35 @@
         "source": "https://klcbio.com.tr/"
       }
     ]
+  },
+  "semsioglu gida|semsioglu.com.tr": {
+    "kind": "product",
+    "source": "https://semsioglu.com.tr/",
+    "photos": [
+      {
+        "src": "https://cdn.myikas.com/images/theme-images/f0462290-fc8a-485f-986d-6909c1b1e239/image_3840.webp",
+        "source": "https://semsioglu.com.tr/"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/7f09e128-5d7d-411f-aba3-fda7590728e6/51965122-fe71-4f3e-8bbe-dd1e97600e04/3840/t100t-700x500.webp",
+        "source": "https://semsioglu.com.tr/"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/7f09e128-5d7d-411f-aba3-fda7590728e6/f2f33e1a-393b-4e1d-8bbd-a3ea852e558f/3840/t500a-700x500.webp",
+        "source": "https://semsioglu.com.tr/"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/theme-images/6fe1a09f-8e79-478d-a953-b8da0c9e02ee/image_3840.webp",
+        "source": "https://semsioglu.com.tr/"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/7f09e128-5d7d-411f-aba3-fda7590728e6/5570cf2a-f04e-4112-9784-602e113177e1/3840/tahin-1-kg-400x400.webp",
+        "source": "https://semsioglu.com.tr/"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/7f09e128-5d7d-411f-aba3-fda7590728e6/25baf198-159e-4c7e-858e-e9f3d65f611f/3840/katmer-hashasli-tahinli-400x400.webp",
+        "source": "https://semsioglu.com.tr/"
+      }
+    ]
   }
 }
