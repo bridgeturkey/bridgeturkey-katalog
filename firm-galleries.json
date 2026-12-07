@@ -10371,5 +10371,79 @@
         "source": "https://erzeflexible.com/"
       }
     ]
+  },
+  "hopa cay kooperatifi|hopacay.org": {
+    "kind": "product",
+    "source": "https://hopacay.org/",
+    "photos": [
+      {
+        "src": "https://hopacay.org/wp-content/uploads/2018/04/D-HOPA3-Cay3.jpg",
+        "source": "https://hopacay.org/"
+      },
+      {
+        "src": "https://hopacay.org/wp-content/uploads/2020/12/hopa-cay-kooperatifi-halk-uretiyor-halk-kazanacak-356789-5.jpg",
+        "source": "https://hopacay.org/"
+      },
+      {
+        "src": "https://hopacay.org/wp-content/uploads/2019/02/CoruhHarmaniHopaCay-300x300.jpg",
+        "source": "https://hopacay.org/"
+      },
+      {
+        "src": "https://hopacay.org/wp-content/uploads/2020/12/5KgCoruhHarmani1-300x300.jpeg",
+        "source": "https://hopacay.org/"
+      },
+      {
+        "src": "https://hopacay.org/wp-content/uploads/2019/02/500GrKAfkasFilizi-300x300.jpg",
+        "source": "https://hopacay.org/"
+      },
+      {
+        "src": "https://hopacay.org/wp-content/uploads/2019/02/LivaneCicegiHopaCay1Kg-300x300.jpg",
+        "source": "https://hopacay.org/"
+      }
+    ]
+  },
+  "karsay · erge sut|karsaysut.com": {
+    "kind": "product",
+    "source": "https://karsaysut.com/",
+    "photos": [
+      {
+        "src": "https://karsaysut.com/wp-content/uploads/2026/02/5B7F11B9-64A5-49F2-B3E5-9E50E3A53ECD-600x900.png",
+        "source": "https://karsaysut.com/"
+      },
+      {
+        "src": "https://karsaysut.com/wp-content/uploads/2026/02/IMG-20211221-WA0067.jpg",
+        "source": "https://karsaysut.com/"
+      },
+      {
+        "src": "https://karsaysut.com/wp-content/uploads/2026/02/IMG-20211221-WA0058-600x800.jpg",
+        "source": "https://karsaysut.com/"
+      },
+      {
+        "src": "https://karsaysut.com/wp-content/uploads/2026/02/5f4424b8-3d92-4463-9209-c61557bf3ca5-600x900.png",
+        "source": "https://karsaysut.com/"
+      },
+      {
+        "src": "https://karsaysut.com/wp-content/uploads/2026/02/269752990_596415501466276_3777178657235445954_n-600x450.jpg",
+        "source": "https://karsaysut.com/"
+      }
+    ]
+  },
+  "acar sut urunleri · kars dogal|karsdogal.com": {
+    "kind": "product",
+    "source": "https://www.karsdogal.com/",
+    "photos": [
+      {
+        "src": "https://www.karsdogal.com/image/cache/catalog/urun/blok-kasar-1-kg-530x618.jpg",
+        "source": "https://www.karsdogal.com/blok-kasar-1000-g"
+      },
+      {
+        "src": "https://www.karsdogal.com/image/cache/catalog/urun/photoroom-20251020-170809-530x618.jpeg",
+        "source": "https://www.karsdogal.com/cografi-isaretli-kars-kasari-1000-g"
+      },
+      {
+        "src": "https://www.karsdogal.com/image/cache/catalog/urun/photoroom-20251019-174034-530x618.jpeg",
+        "source": "https://www.karsdogal.com/taze-kasar-1-kg"
+      }
+    ]
   }
 }

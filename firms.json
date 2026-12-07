@@ -6016,5 +6016,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://erzeflexible.com/wp-content/uploads/2023/04/slider6.jpg"
+  },
+  {
+    "name": "Hopa Çay Kooperatifi",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Artvin",
+    "location": "Köprücü Köyü, Taşköprü Mevkii, Köprücü Cad., Kemalpaşa/Artvin",
+    "phone": "+90 466 351 22 10",
+    "email": "bilgi@hopacay.org",
+    "website": "https://hopacay.org/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hopacay.org/wp-content/uploads/2018/04/D-HOPA3-Cay3.jpg"
+  },
+  {
+    "name": "Karsay · Erge Süt",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kars",
+    "location": "Organize Sanayi Bölgesi 5. Cadde No:9, Merkez/Kars",
+    "phone": "+90 474 223 42 03",
+    "email": "info@karsaysut.com",
+    "website": "https://karsaysut.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karsaysut.com/wp-content/uploads/2026/02/5B7F11B9-64A5-49F2-B3E5-9E50E3A53ECD-600x900.png"
+  },
+  {
+    "name": "Acar Süt Ürünleri · Kars Doğal",
+    "sector": "Gıda ve yiyecek",
+    "sector_en": "Food & Beverage",
+    "province": "Ardahan",
+    "location": "Kazım Karabekir Mah. Olgunlar Sokak No:87, Göle/Ardahan",
+    "phone": "+90 478 411 23 10",
+    "email": "info@karsdogal.com",
+    "website": "https://www.karsdogal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karsdogal.com/image/cache/catalog/urun/blok-kasar-1-kg-530x618.jpg"
   }
 ]
