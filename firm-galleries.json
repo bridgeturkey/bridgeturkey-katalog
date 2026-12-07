@@ -11397,5 +11397,103 @@
         "source": "https://medster.com.tr/"
       }
     ]
+  },
+  "ases medikal|asesmedikal.com.tr": {
+    "kind": "product",
+    "source": "https://www.asesmedikal.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.asesmedikal.com.tr/uploads/pages/1olGVyUAUOHIhBDbcUPs.jpg",
+        "source": "https://www.asesmedikal.com.tr/"
+      },
+      {
+        "src": "https://www.asesmedikal.com.tr/uploads/pages/0NlmROYTHd1Qi6qCe6iI.jpg",
+        "source": "https://www.asesmedikal.com.tr/"
+      },
+      {
+        "src": "https://www.asesmedikal.com.tr/uploads/pages/jyUa1teZCdTLbH2OIraz.jpg",
+        "source": "https://www.asesmedikal.com.tr/"
+      }
+    ]
+  },
+  "foras medikal|foras.com.tr": {
+    "kind": "product",
+    "source": "https://www.foras.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.foras.com.tr/wp-content/uploads/2023/11/anasayfa_konsantrator--scaled.jpg",
+        "source": "https://www.foras.com.tr/"
+      },
+      {
+        "src": "https://www.foras.com.tr/wp-content/uploads/2023/11/anasayfa_ventilator--scaled.jpg",
+        "source": "https://www.foras.com.tr/"
+      },
+      {
+        "src": "https://www.foras.com.tr/wp-content/uploads/2023/11/anasayfa_uyku_cihazlari-1-scaled.jpg",
+        "source": "https://www.foras.com.tr/"
+      }
+    ]
+  },
+  "otta medical|ottamedical.com.tr": {
+    "kind": "product",
+    "source": "https://www.ottamedical.com.tr/tr/urunler",
+    "photos": [
+      {
+        "src": "https://www.ottamedical.com.tr/storage/productcategories/July2024/00CthFfOJAYKVgroaGab.png",
+        "source": "https://www.ottamedical.com.tr/tr/urunler"
+      },
+      {
+        "src": "https://www.ottamedical.com.tr/storage/productcategories/July2024/KvUvpf9YLmtXFPtHirV1.png",
+        "source": "https://www.ottamedical.com.tr/tr/urunler"
+      }
+    ]
+  },
+  "respo2 medikal|respo2.com": {
+    "kind": "product",
+    "source": "https://respo2.com/",
+    "photos": [
+      {
+        "src": "https://respo2.com/wp-content/uploads/2023/11/Oxihome--1000x1000_c.jpg",
+        "source": "https://respo2.com/"
+      },
+      {
+        "src": "https://respo2.com/wp-content/uploads/2023/11/Oxivent-Life-1000x1000_c.jpg",
+        "source": "https://respo2.com/"
+      },
+      {
+        "src": "https://respo2.com/wp-content/uploads/2023/11/525.jpg",
+        "source": "https://respo2.com/"
+      }
+    ]
+  },
+  "uzumcu hastane ekipmanlari|uzumcu.com.tr": {
+    "kind": "product",
+    "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar",
+    "photos": [
+      {
+        "src": "https://www.uzumcu.com.tr/application/files/8217/6821/7863/tibbi-cihazlar-1.webp",
+        "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar"
+      },
+      {
+        "src": "https://www.uzumcu.com.tr/application/files/3417/7140/7044/ameliyat-masasi-aksesuarlari-list.webp",
+        "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar"
+      },
+      {
+        "src": "https://www.uzumcu.com.tr/application/files/4917/7140/5229/jinekolojik-masalar-list.webp",
+        "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar"
+      },
+      {
+        "src": "https://www.uzumcu.com.tr/application/files/9317/7140/7208/ameliyat-lambalari-list.webp",
+        "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar"
+      },
+      {
+        "src": "https://www.uzumcu.com.tr/application/files/6717/7157/4087/muayene-lambalari_list.webp",
+        "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar"
+      },
+      {
+        "src": "https://www.uzumcu.com.tr/application/files/6917/7140/5887/paslanmaz-celik-hastane-ekipmanlari-list.webp",
+        "source": "https://www.uzumcu.com.tr/urunler-ve-hizmetler/tibbi-cihazlar"
+      }
+    ]
   }
 }
