@@ -351,7 +351,7 @@ function sectorOptionLabel(label){
  const icon=sectorEmoji(label);
  return icon ? icon+" "+label : label;
 }
-function sectorOf(f){
+function sectorKeyOf(f){
  const norm = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("tr-TR");
  const raw = norm(lang === "tr" ? f.sector : (lang === "en" ? (f.sector_en || f.sector) : (f.sector_sr || f.sector_en || f.sector)));
  const name = norm(f.name);
@@ -375,12 +375,13 @@ function sectorOf(f){
  else if (/advertising|signage|reklam|tabela/.test(raw)) key = "advertising";
  else if (/plastic|plastik|household|ev gerec/.test(raw)) key = "plastic";
  else key = "other";
- return SECTOR_LABELS[lang][key] || SECTOR_LABELS.tr.other;
+ return key;
 }
-function additionalSectorOf(f){
+function sectorOf(f){return SECTOR_LABELS[lang][sectorKeyOf(f)]||SECTOR_LABELS.tr.other}
+function additionalSectorOf(f,language=lang){
  if(foldSearch(f.name)!=='everest celik kapi')return "";
  try{if(new URL(f.website).hostname.replace(/^www\./i,'').toLowerCase()!=='everestkapi.com.tr')return ""}catch{return ""}
- return {tr:"Mobilya ve Dekorasyon",en:"Furniture & Decoration",sr:"Nameštaj i dekoracija"}[lang]||"";
+ return {tr:"Mobilya ve Dekorasyon",en:"Furniture & Decoration",sr:"Nameštaj i dekoracija"}[language]||"";
 }
 function matchesSector(f,sector){return !sector||sectorOf(f)===sector||additionalSectorOf(f)===sector}
 function populateSectors(){const locale=lang==="tr"?"tr-TR":lang==="sr"?"sr-RS":"en-US";const collator=new Intl.Collator(locale,{sensitivity:"base",numeric:true});const names=lang==="tr"?{doors:"Kapı",industrialKitchen:"Endüstriyel Mutfak Ekipmanları"}:lang==="sr"?{doors:"Vrata",industrialKitchen:"Oprema za industrijske kuhinje"}:{doors:"Doors",industrialKitchen:"Industrial Kitchen Equipment"};const vals=[...new Set([...firms.flatMap(f=>[sectorOf(f),additionalSectorOf(f)]).filter(Boolean),names.doors,names.industrialKitchen])].sort((a,b)=>collator.compare(a,b));$('sector').innerHTML=`<option value="">${tx().all}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(sectorOptionLabel(v))}</option>`).join("");$('sector').value=selectedSector}
@@ -407,7 +408,11 @@ function populateProvinces(){
  select.value=selectedProvince;
 }
 let selectedSearchFirm=null;
-function visibleFirms(){if(selectedSearchFirm&&$("q").value===selectedSearchFirm.name)return [selectedSearchFirm];const q=foldSearch($("q").value),s=$("sector").value;return firms.filter(f=>{const label=sectorOf(f);return matchesSector(f,s)&&(!selectedProvince||provinceOf(f)===selectedProvince)&&(!q||foldSearch([f.name,f.sector,f.sector_en,f.sector_sr,f.location,label,additionalSectorOf(f),f.keywords,f.services?.tr,f.services?.en,f.services?.sr].filter(Boolean).join(" ")).includes(q)||listSearchExtra(f,q))})}
+function visibleFirms(){
+ if(selectedSearchFirm&&$("q").value===selectedSearchFirm.name)return [selectedSearchFirm];
+ const q=suggestNormalize($("q").value),sector=$("sector").value;
+ return firms.filter(f=>matchesSector(f,sector)&&(!selectedProvince||provinceOf(f)===selectedProvince)&&(!q||firmSearchScore(q,f)>0));
+}
 function companyImage(f,cls){const u=safeUrl(f.image);return u?`<img class="${cls}" src="${esc(u)}" alt="${esc(f.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}&quot;>ROTAFIRMA</div>'">`:`<div class="${cls==='company-photo'?'photo-placeholder':'featured-placeholder'}" aria-hidden="true">RF</div>`}
 function companyPhotoLink(f,cls,website=safeUrl(f.website)){const photo=companyImage(f,cls);if(!website||!safeUrl(f.image))return photo;const label={tr:n=>`${n} web sitesi`,en:n=>`${n} website`,sr:n=>`Veb-sajt: ${n}`}[lang](f.name);return `<a class="company-photo-link" href="${esc(website)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)}">${photo}</a>`}
 function renderFeatured(){const t=tx();const wanted=[{"match":["Hopa Çay Kooperatifi"]},{"match":["Dovi Mobilya"]},{"match":["Balkan Endüstriyel Mutfak"]},{"match":["Vita Peyzaj & Mimarlık"]},{"match":["Bektaş Tente Sistemleri"]},{"match":["OTP Otomotiv · Aksaray"]},{"match":["Borled Aydınlatma"]},{"match":["Helka Beton · Safranbolu"]},{"match":["Seyyah Lojistik"]}];const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleUpperCase('tr-TR').replace(/İ/g,'I').trim();const candidates=wanted.map(w=>{const f=firms.find(x=>w.match.some(n=>norm(x.name)===norm(n)));return f?{...f,featuredLabel:w.label||f.name}:null}).filter(Boolean);$('featured').innerHTML=candidates.map(f=>`<div class="featured-card">${companyPhotoLink(f,'featured-image')}<a class="featured-sector-link" href="#firms-section" data-featured-sector="${esc(sectorOf(f)||'')}" title="${esc(f.name)}"><strong>${esc(f.featuredLabel||f.name)}</strong><small>${esc(sectorOf(f)||'')}</small></a></div>`).join("");$('featured-title').textContent=t.featured;$('show-all').textContent=t.showAll;$('show-all').onclick=()=>{showAllFirms=true;selectedSector="";selectedProvince="";$('sector').value="";$('q').value="";renderCards();$('firms-section').hidden=false;$('firms-section').scrollIntoView({behavior:'smooth',block:'start'})};document.querySelectorAll('[data-featured-sector]').forEach(el=>el.addEventListener('click',()=>{const s=el.dataset.featuredSector;if(s){showAllFirms=false;selectedSector=s;populateSectors();$('q').value="";renderCards()}}))}
@@ -957,31 +962,36 @@ function matchingProductScore(query,p,f){
  const companyOnly=!!suggestionScore(query,f.name);
  return Math.max(exact?exact+48:0,broad?broad+31:0,combined&&!companyOnly?combined+28:0);
 }
-function listSearchExtra(f,input){
- const query=suggestNormalize(input);
- if(query.length<2)return false;
- const m=[f.name,f.sector,f.sector_en,f.sector_sr,sectorOf(f),additionalSectorOf(f),provinceOf(f),f.keywords,f.services?.tr,f.services?.en,f.services?.sr].filter(Boolean).join(' ');
- if(suggestionScore(query,m))return true;
+function firmSearchScore(query,f,host=companySearchHost(f)){
+ // Only searchable firm information and the province count. Street addresses may contain
+ // generic terms such as "İç Kapı No", which are not evidence of selling doors.
+ const name=suggestionScore(query,f.name);
+ const key=sectorKeyOf(f);
+ const sectorFields=[f.sector,f.sector_en,f.sector_sr,...Object.keys(SECTOR_LABELS).flatMap(language=>[SECTOR_LABELS[language][key],additionalSectorOf(f,language)])].filter(Boolean);
+ const sector=Math.max(0,...sectorFields.map(v=>suggestionScore(query,v)));
+ const serviceFields=[f.keywords,f.services?.tr,f.services?.en,f.services?.sr].filter(Boolean);
+ const services=Math.max(0,...serviceFields.map(v=>suggestionScore(query,v)));
+ const province=provinceOf(f);
+ const city=province?suggestionScore(query,province):0;
+ const combined=query.includes(' ')?suggestionScore(query,[f.name,...sectorFields,...serviceFields,province].filter(Boolean).join(' ')):0;
+ const product=host&&query.length>=2&&PRODUCT_PAGES.some(p=>p.host===host&&matchingProductScore(query,p,f)>0);
+ return Math.max(name?name+65:0,sector?sector+20:0,services?services+25:0,city?city+10:0,combined?combined-12:0,product?15:0);
+}
+function companySearchHost(f){
  const href=safeUrl(f.website);
- if(!href)return false;
- const host=new URL(href).hostname.replace(/^www\./i,'');
- return PRODUCT_PAGES.some(p=>p.host===host&&matchingProductScore(query,p,f)>0);
+ return href?new URL(href).hostname.replace(/^www\./i,''):'';
 }
 function suggestionsFor(input){
  const q=suggestNormalize(input);
  if(q.length<2)return [];
- const providers=new Map(), companies=[], listed=new Set(visibleFirms());
+ const providers=new Map(), companies=[];
  for(const [index,f] of firms.entries()){
   if(selectedProvince&&provinceOf(f)!==selectedProvince)continue;
   if(!matchesSector(f,$('sector').value))continue;
-  const href=safeUrl(f.website);
-  if(href){const host=new URL(href).hostname.replace(/^www\./i,'');if(!providers.has(host))providers.set(host,f)}
-  const name=suggestionScore(q,f.name);
-  const services=suggestionScore(q,[f.keywords,f.services?.tr,f.services?.en,f.services?.sr].filter(Boolean).join(" "));
-  const related=suggestionScore(q,[f.sector,f.sector_en,f.sector_sr,sectorOf(f),additionalSectorOf(f),provinceOf(f),f.location].filter(Boolean).join(" "));
-  const combined=q.includes(" ")&&suggestionScore(q,[f.name,f.location,f.keywords,f.services?.[lang],sectorOf(f)].filter(Boolean).join(" "));
-  const score=Math.max(name?name+65:0,services?services+25:0,related?related-10:0,combined?combined-12:0);
-  if(score||listed.has(f))companies.push({title:f.name,sub:[sectorOf(f),provinceOf(f)].filter(Boolean).join(" · "),index,kind:"company",score});
+  const host=companySearchHost(f);
+  if(host&&!providers.has(host))providers.set(host,f);
+  const score=firmSearchScore(q,f,host);
+  if(score)companies.push({title:f.name,sub:[sectorOf(f),provinceOf(f)].filter(Boolean).join(" · "),index,kind:"company",score});
  }
  const products=PRODUCT_PAGES.flatMap(p=>{
   const f=providers.get(p.host);
