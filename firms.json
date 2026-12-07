@@ -7166,5 +7166,66 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://eraser.com.tr/images2/03.jpg",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "GBL Gül Biyoloji Laboratuvarı",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Hattat Sokak No:10, Şerifali, Ümraniye/İstanbul",
+    "phone": "+90 216 364 15 00",
+    "email": "info@gbl.com.tr",
+    "website": "https://www.gbl.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gbl.com.tr/Upload/1718083459969%203%20-%20Kopya.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "VIP Tasarım Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Osmaniye",
+    "location": "Adnan Menderes Mah., Mehmet Zahit Kotku Sk. No:36/1, Merkez/Osmaniye",
+    "phone": "+90 551 183 09 18",
+    "email": "info@vipreklamdekorasyon.com",
+    "website": "https://vipreklamdekorasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vipreklamdekorasyon.com/images/totemt/t.webp",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Yağız Usta Edirne Oto Tamir",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Edirne",
+    "location": "İstasyon Mah., Yeni Sanayi Sitesi 19. Sk. No:5, Merkez/Edirne",
+    "phone": "+90 507 946 26 22",
+    "email": "edirneototamir@gmail.com",
+    "website": "https://www.edirneoto.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://resmim.net/cdn/2026/04/04/CCY1n8.jpg",
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Özyücel Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Adıyaman",
+    "location": "Merkez/Adıyaman",
+    "phone": "+90 542 625 45 60",
+    "email": "info@adiyamanozyucelnakliyat.com.tr",
+    "website": "https://www.adiyamanozyucelnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adiyamanozyucelnakliyat.com.tr/resim/48.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve nakliyat, ofis taşıma, şehir içi ve şehirler arası asansörlü taşıma.",
+      "en": "Home and office moves, local and intercity moving, furniture lift.",
+      "sr": "Selidbe stanova i kancelarija, lokalni i međugradski prevoz, lift za nameštaj."
+    }
   }
 ]

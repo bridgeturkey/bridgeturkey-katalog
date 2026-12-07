@@ -12415,5 +12415,93 @@
         "source": "https://eraser.com.tr/tr/haberler/33-uluslararasi-expomed-eurasia-medikal-fuari/"
       }
     ]
+  },
+  "gbl gul biyoloji laboratuvari|gbl.com.tr": {
+    "kind": "project",
+    "source": "https://www.gbl.com.tr/tr/serifali-tesis",
+    "photos": [
+      {
+        "src": "https://www.gbl.com.tr/Upload/1718083459969%203%20-%20Kopya.jpg",
+        "source": "https://www.gbl.com.tr/tr/serifali-tesis"
+      },
+      {
+        "src": "https://www.gbl.com.tr/assets/imgs/page/trackyourparcel/tesis-3.png",
+        "source": "https://www.gbl.com.tr/tr/serifali-tesis"
+      },
+      {
+        "src": "https://www.gbl.com.tr/Upload/1718101766888.jpg",
+        "source": "https://www.gbl.com.tr/tr/serifali-tesis"
+      }
+    ]
+  },
+  "vip tasarim reklam|vipreklamdekorasyon.com": {
+    "kind": "project",
+    "source": "https://vipreklamdekorasyon.com/",
+    "photos": [
+      {
+        "src": "https://vipreklamdekorasyon.com/images/totemt/t.webp",
+        "source": "https://vipreklamdekorasyon.com/"
+      },
+      {
+        "src": "https://vipreklamdekorasyon.com/images/projeler/canoglu-insaat-kompozit-cephe/canoglu-insaat-siyah-kompozit-cephe-on.webp",
+        "source": "https://vipreklamdekorasyon.com/"
+      },
+      {
+        "src": "https://vipreklamdekorasyon.com/images/projeler/erkul-insaat-konut-kompozit-cephe/erkul-insaat-kompozit-cephe.webp",
+        "source": "https://vipreklamdekorasyon.com/"
+      },
+      {
+        "src": "https://vipreklamdekorasyon.com/images/projeler/city-328-konutlari-site-girisi/city-328-kompozit-giris-taki-on.webp",
+        "source": "https://vipreklamdekorasyon.com/"
+      },
+      {
+        "src": "https://vipreklamdekorasyon.com/images/projeler/villa-kompozit-sacak-ve-detay/villa-kompozit-sacak-genel.webp",
+        "source": "https://vipreklamdekorasyon.com/"
+      },
+      {
+        "src": "https://vipreklamdekorasyon.com/images/totemt/2.webp",
+        "source": "https://vipreklamdekorasyon.com/"
+      }
+    ]
+  },
+  "yagiz usta edirne oto tamir|edirneoto.com.tr": {
+    "kind": "project",
+    "source": "https://www.edirneoto.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://resmim.net/cdn/2026/04/04/CCY1n8.jpg",
+        "source": "https://www.edirneoto.com.tr/#galeri"
+      },
+      {
+        "src": "https://resmim.net/cdn/2026/04/04/CCYRD2.jpg",
+        "source": "https://www.edirneoto.com.tr/#galeri"
+      },
+      {
+        "src": "https://resmim.net/cdn/2026/04/04/CCYbgD.jpg",
+        "source": "https://www.edirneoto.com.tr/#galeri"
+      }
+    ]
+  },
+  "ozyucel nakliyat|adiyamanozyucelnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.adiyamanozyucelnakliyat.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.adiyamanozyucelnakliyat.com.tr/resim/48.jpg",
+        "source": "https://www.adiyamanozyucelnakliyat.com.tr/galeri"
+      },
+      {
+        "src": "https://www.adiyamanozyucelnakliyat.com.tr/resim/52.jpg",
+        "source": "https://www.adiyamanozyucelnakliyat.com.tr/galeri"
+      },
+      {
+        "src": "https://www.adiyamanozyucelnakliyat.com.tr/resim/14.jpg",
+        "source": "https://www.adiyamanozyucelnakliyat.com.tr/galeri"
+      },
+      {
+        "src": "https://www.adiyamanozyucelnakliyat.com.tr/resim/12.jpg",
+        "source": "https://www.adiyamanozyucelnakliyat.com.tr/galeri"
+      }
+    ]
   }
 }
