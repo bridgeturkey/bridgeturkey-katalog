@@ -6272,5 +6272,109 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.agrimac.com.tr/wp-content/uploads/2026/04/1486f2_2fc4d1cfd0fc4aa996fe244f500a58bcmv2.jpeg"
+  },
+  {
+    "name": "BTZ Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi 105. Cad. No:263/1, Uşak",
+    "phone": "+90 276 502 10 44",
+    "email": "info@btztekstil.com",
+    "website": "https://www.btztekstil.com/uretim",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.btztekstil.com/uploads/540e0b12e5644619aece38beb5a9e83f.jpg"
+  },
+  {
+    "name": "Gülçağ Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi 102. Cad. No:93, Uşak",
+    "phone": "+90 276 266 75 53",
+    "email": "info@gulcag.com.tr",
+    "website": "https://www.gulcag.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gulcag.com/img/12.jpeg"
+  },
+  {
+    "name": "Haksa Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi 104. Cad. No:154, Uşak",
+    "phone": "+90 276 266 73 68",
+    "email": "info@haksatekstil.com.tr",
+    "website": "https://haksatekstil.com.tr/iletisim/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://haksatekstil.com.tr/static/img/iplik-1.jpg"
+  },
+  {
+    "name": "Balkan Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Denizli",
+    "location": "İncilipınar Mah. 1244. Sok. No:29/A, Pamukkale, Denizli",
+    "phone": "+90 258 410 36 20",
+    "email": "info@balkanmutfak.com",
+    "website": "https://www.balkanmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.balkanmutfak.com/wp-content/uploads/2025/08/DSC09651-Gelistirilmis-NR-2000x3000-1-850x540.webp",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Bitlis Star Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bitlis",
+    "location": "5 Minare Mah. Ahmet Eren Bulvarı, KYK karşısı, Öğretmenevi altı, Merkez, Bitlis",
+    "phone": "+90 507 740 71 13",
+    "email": "bilgi@bitlisevdeneve.com",
+    "website": "https://www.bitlisevdeneve.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bitlisevdeneve.com/wp-content/uploads/2018/09/5-kata-asansorlu-tasima-1.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve · Asansörlü nakliye",
+      "en": "Home moves · Furniture lift",
+      "sr": "Selidbe · Spoljni lift"
+    }
+  },
+  {
+    "name": "Bitlis Umut Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bitlis",
+    "location": "Kültür Mah. Bitlis Yolu Cad. No:50, Tatvan, Bitlis",
+    "phone": "+90 434 827 46 66",
+    "email": "",
+    "website": "https://www.bitlisumutevdeneve.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bitlisumutevdeneve.com/wp-content/uploads/2016/03/bitlis-umut-paketleme11-1.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve · Asansörlü nakliye · Parça eşya",
+      "en": "Home moves · Furniture lift · Small moves",
+      "sr": "Selidbe · Spoljni lift · Prevoz pojedinačnih stvari"
+    }
+  },
+  {
+    "name": "Teknik Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Güllübağlar Mah. Yaşar Doğu Cad. No:5 İç Kapı No:2, Pendik, İstanbul",
+    "phone": "+90 537 810 47 62",
+    "email": "info@tekniktente.com",
+    "website": "https://tekniktente.com/iletisim/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tekniktente.com/wp-content/uploads/2020/12/teknik-roof1.jpeg"
   }
 ]
