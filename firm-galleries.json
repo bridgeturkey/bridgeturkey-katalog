@@ -12617,5 +12617,27 @@
         "source": "https://www.bayburttas.net/"
       }
     ]
+  },
+  "babosan pano|babosanpano.com": {
+    "kind": "product",
+    "source": "https://babosanpano.com/galeri",
+    "photos": [
+      {
+        "src": "https://babosanpano.com/Uploads/Slider/babosan-uretim-tesisi.jpg",
+        "source": "https://babosanpano.com/"
+      },
+      {
+        "src": "https://babosanpano.com/Uploads/Hizmet/elektrik-pano-montaji.jpg",
+        "source": "https://babosanpano.com/"
+      },
+      {
+        "src": "https://babosanpano.com/Uploads/Hizmet/elektrik-pano-imalati.jpg",
+        "source": "https://babosanpano.com/"
+      },
+      {
+        "src": "https://babosanpano.com/Uploads/Galeri/uretim-tesisi-06.jpg",
+        "source": "https://babosanpano.com/galeri"
+      }
+    ]
   }
 }
