@@ -12151,5 +12151,45 @@
         "source": "https://rizeneontabela.com/referanslar"
       }
     ]
+  },
+  "kardesler branda|kardeslerbranda.com.tr": {
+    "kind": "project",
+    "source": "https://www.kardeslerbranda.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kardeslerbranda.com.tr/wp-content/uploads/2018/01/KARDESLER-BRANDA-5.jpg",
+        "source": "https://www.kardeslerbranda.com.tr/"
+      },
+      {
+        "src": "https://www.kardeslerbranda.com.tr/wp-content/uploads/2018/01/kardesler-branda-3-2.jpg",
+        "source": "https://www.kardeslerbranda.com.tr/"
+      },
+      {
+        "src": "https://www.kardeslerbranda.com.tr/wp-content/uploads/2018/01/Ni%C4%9Fde-Bizim-AVM-2.jpg",
+        "source": "https://www.kardeslerbranda.com.tr/"
+      },
+      {
+        "src": "https://www.kardeslerbranda.com.tr/wp-content/uploads/2018/01/kardesler-branda-2-7.jpg",
+        "source": "https://www.kardeslerbranda.com.tr/"
+      },
+      {
+        "src": "https://www.kardeslerbranda.com.tr/wp-content/uploads/2018/01/KARDESLER-BRANDA-4.jpg",
+        "source": "https://www.kardeslerbranda.com.tr/"
+      }
+    ]
+  },
+  "saray doors|saraydoors.com": {
+    "kind": "project",
+    "source": "https://www.saraydoors.com/",
+    "photos": [
+      {
+        "src": "https://www.saraydoors.com/wp-content/uploads/2023/07/saraydoors-showroom.jpg",
+        "source": "https://www.saraydoors.com/"
+      },
+      {
+        "src": "https://www.saraydoors.com/wp-content/uploads/2024/03/bandirma-kapi.jpeg",
+        "source": "https://www.saraydoors.com/"
+      }
+    ]
   }
 }
