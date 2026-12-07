@@ -223,7 +223,8 @@ body.firm-gallery-open{overflow:hidden}
 #q-options :is(a,button) strong,#q-options :is(a,button) small{display:block;overflow-wrap:anywhere}
 #q-options :is(a,button) strong{font-size:.92rem;line-height:1.25}
 #q-options :is(a,button) small{font-size:.76rem;color:#425b74;line-height:1.35;margin-top:2px}
-#q-options .q-open{color:#315777;font-size:1rem}
+#q-options .q-open{color:#315777;font-size:.75rem;text-align:end;line-height:1.25;max-width:8.3em}
+#q-options .q-open-card{color:#163958;background:#eaf2fa;border-radius:6px;padding:5px 7px;font-weight:750}
 .card.search-picked-card{scroll-margin-top:18px}.card.search-picked-card:focus{outline:2px solid #b17917;outline-offset:3px}
 @media(max-width:560px){#search-filters #q{font-size:16px}}
 </style>
@@ -904,9 +905,9 @@ function renderRota(){
 $('rota-results').addEventListener('click',()=>{$('catalog-rota').open=false;rotaScrollToResults()});
 
 const SUGGEST_COPY={
- tr:{search:"Firma, ürün veya şehir ara",label:"Arama önerileri",product:"Ürün",company:"Firma",results:"Tüm sonuçları gör"},
- en:{search:"Search company, product or city",label:"Search suggestions",product:"Product",company:"Company",results:"See all results"},
- sr:{search:"Pretražite firmu, proizvod ili grad",label:"Predlozi za pretragu",product:"Proizvod",company:"Kompanija",results:"Prikaži sve rezultate"}
+ tr:{search:"Firma, ürün veya şehir ara",label:"Arama önerileri",product:"Ürün",company:"Firma",results:"Tüm sonuçları gör",card:"Kartı aç",productPage:"Ürün sayfası"},
+ en:{search:"Search company, product or city",label:"Search suggestions",product:"Product",company:"Company",results:"See all results",card:"Open card",productPage:"Product page"},
+ sr:{search:"Pretražite firmu, proizvod ili grad",label:"Predlozi za pretragu",product:"Proizvod",company:"Kompanija",results:"Prikaži sve rezultate",card:"Otvori karticu",productPage:"Stranica proizvoda"}
 };
 const PRODUCT_PAGES=[
  {"host":"turkaztrade.com","urls":{"tr":"https://www.turkaztrade.com/tr/products/tk-koz-001","en":"https://www.turkaztrade.com/en/products/tk-koz-001"},"names":{"tr":"Spa Masaj Yağı · 300 ml","en":"Spa Massage Oil · 300 ml","sr":"Ulje za masažu · 300 ml"},"words":"spa masaj yagi ulje za masažu tk koz 001"},
@@ -991,8 +992,8 @@ function drawSuggestions(){
   const label=`<span><strong>${esc(item.title)}</strong><small>${esc(copy[item.kind])} · ${esc(item.sub)}</small></span>`;
   const attributes=`id="q-match-${i}" role="option" aria-selected="false" tabindex="-1"`;
   const option=item.kind==="company"
-    ? `<button type="button" ${attributes} data-q-firm="${item.index}">${label}<span class="q-open" aria-hidden="true">↓</span></button>`
-    : `<a ${attributes} href="${esc(item.href)}">${label}<span class="q-open" aria-hidden="true">↗</span></a>`;
+    ? `<button type="button" ${attributes} data-q-firm="${item.index}">${label}<span class="q-open q-open-card">${esc(copy.card)} <span aria-hidden="true">↓</span></span></button>`
+    : `<a ${attributes} href="${esc(item.href)}">${label}<span class="q-open q-open-product">${esc(copy.productPage)} <span aria-hidden="true">↗</span></span></a>`;
   return `<li role="presentation">${option}</li>`;
  }).join('');
  qOptions.scrollTop=0;qOptions.hidden=false;qBox.setAttribute('aria-expanded','true');
@@ -1051,7 +1052,7 @@ function applyLanguage(){const t=tx();document.documentElement.lang=lang;$('join
 fetch('./firm-galleries.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&typeof d==='object'&&!Array.isArray(d)){firmGalleries=d}}).catch(()=>{});
 fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];applyLanguage();drawSuggestions()}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
 $('q').addEventListener('input',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards();drawSuggestions()});$('sector').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
 </script>
 <a class="whatsapp-float" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalog%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden RotaFirma ile iletişime geç">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.75 6.46L3 29l6.82-1.79a12.95 12.95 0 0 0 6.21 1.58h.01c7.13 0 12.94-5.79 12.94-12.91 0-3.46-1.35-6.71-3.8-9.16A12.86 12.86 0 0 0 16.04 3zm0 23.6h-.01a10.7 10.7 0 0 1-5.45-1.5l-.39-.23-4.05 1.06 1.08-3.95-.25-.41a10.7 10.7 0 0 1-1.64-5.67c0-5.9 4.81-10.7 10.72-10.7 2.86 0 5.55 1.12 7.57 3.14a10.63 10.63 0 0 1 3.14 7.57c0 5.9-4.81 10.69-10.72 10.69zm5.88-8.01c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.32c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.37z"/></svg>
