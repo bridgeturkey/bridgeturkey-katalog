@@ -9885,5 +9885,119 @@
         "source": "https://umaysan.com/"
       }
     ]
+  },
+  "ay-ka door & kitchen|aykadoor.com": {
+    "kind": "products",
+    "source": "https://aykadoor.com/",
+    "photos": [
+      {
+        "src": "https://aykadoor.com/api/media/file/FUAR-2023-1000x667.webp",
+        "source": "https://aykadoor.com/"
+      },
+      {
+        "src": "https://aykadoor.com/api/media/file/%C4%B0C-ODA-KAP%C4%B0-1000x667.webp",
+        "source": "https://aykadoor.com/"
+      },
+      {
+        "src": "https://aykadoor.com/api/media/file/ahsap-ayka-celik-kapi-1000x1312.webp",
+        "source": "https://aykadoor.com/"
+      },
+      {
+        "src": "https://aykadoor.com/api/media/file/Modern%20Giri%C5%9Fte%20Zarafet%20ve%20S%C4%B1cak%20I%C5%9F%C4%B1k-1000x1333.webp",
+        "source": "https://aykadoor.com/"
+      },
+      {
+        "src": "https://aykadoor.com/api/media/file/Modern%20ah%C5%9Fap%20kap%C4%B1l%C4%B1%20giri%C5%9F%2044-1000x1172.webp",
+        "source": "https://aykadoor.com/"
+      }
+    ]
+  },
+  "musabeyli celik kapi|musabeylicelikkapi.net": {
+    "kind": "products",
+    "source": "https://www.musabeylicelikkapi.net/",
+    "photos": [
+      {
+        "src": "https://www.musabeylicelikkapi.net/wp-content/uploads/2017/12/mck-004.jpg",
+        "source": "https://www.musabeylicelikkapi.net/"
+      },
+      {
+        "src": "https://www.musabeylicelikkapi.net/wp-content/uploads/2017/12/mck-007.jpg",
+        "source": "https://www.musabeylicelikkapi.net/"
+      },
+      {
+        "src": "https://www.musabeylicelikkapi.net/wp-content/uploads/2017/12/mck-010.jpg",
+        "source": "https://www.musabeylicelikkapi.net/"
+      },
+      {
+        "src": "https://www.musabeylicelikkapi.net/wp-content/uploads/2017/12/mck-012.jpg",
+        "source": "https://www.musabeylicelikkapi.net/"
+      },
+      {
+        "src": "https://www.musabeylicelikkapi.net/wp-content/uploads/2017/12/mck-013.jpg",
+        "source": "https://www.musabeylicelikkapi.net/"
+      }
+    ]
+  },
+  "serhat celik kapi|serhatcelikkapi.com": {
+    "kind": "products",
+    "source": "https://serhatcelikkapi.com/",
+    "photos": [
+      {
+        "src": "https://serhatcelikkapi.com/images/slider.jpg",
+        "source": "https://serhatcelikkapi.com/"
+      },
+      {
+        "src": "https://serhatcelikkapi.com/images/1hakkimizda.jpg",
+        "source": "https://serhatcelikkapi.com/"
+      }
+    ]
+  },
+  "yunus iplik · yunus tekstil|yunusteks.com": {
+    "kind": "products",
+    "source": "https://www.yunusteks.com/",
+    "photos": [
+      {
+        "src": "https://www.yunusteks.com/assets/img/iplik.jpg",
+        "source": "https://www.yunusteks.com/"
+      },
+      {
+        "src": "https://www.yunusteks.com/assets/video/module2.jpg",
+        "source": "https://www.yunusteks.com/"
+      },
+      {
+        "src": "https://www.yunusteks.com/assets/img/orme.jpg",
+        "source": "https://www.yunusteks.com/"
+      }
+    ]
+  },
+  "rakepsa tekstil|rakepsa.com": {
+    "kind": "products",
+    "source": "https://www.rakepsa.com/",
+    "photos": [
+      {
+        "src": "https://www.rakepsa.com/wp-content/uploads/2023/08/rakepsa-anasayfa-6.jpg",
+        "source": "https://www.rakepsa.com/"
+      },
+      {
+        "src": "https://www.rakepsa.com/wp-content/uploads/2024/06/rakepsa-tekstil-hizmetler-rejenere-elyaf-iplik-image.jpg",
+        "source": "https://www.rakepsa.com/"
+      },
+      {
+        "src": "https://www.rakepsa.com/wp-content/uploads/2024/06/rakepsa-tekstil-hizmetler-pamuk-polyester-image.jpg",
+        "source": "https://www.rakepsa.com/"
+      },
+      {
+        "src": "https://www.rakepsa.com/wp-content/uploads/2024/06/rakepsa-tekstil-hizmetler-istege-ozel-uretim-image.jpg",
+        "source": "https://www.rakepsa.com/"
+      },
+      {
+        "src": "https://www.rakepsa.com/wp-content/uploads/2023/08/rakepsa-anasayfa-1.jpg",
+        "source": "https://www.rakepsa.com/"
+      },
+      {
+        "src": "https://www.rakepsa.com/wp-content/uploads/2023/08/rakepsa-anasayfa-2.jpg",
+        "source": "https://www.rakepsa.com/"
+      }
+    ]
   }
 }
