@@ -6948,5 +6948,50 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://baksan.com/wp-content/uploads/2023/02/baksan-konveyor-5.webp"
+  },
+  {
+    "name": "Bağcılar Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Karaman",
+    "location": "Hamidiye Mahallesi, Tekmersan Sanayi Sitesi, 2166. Sokak No:1/1B, Merkez / Karaman",
+    "phone": "+90 545 468 60 18",
+    "email": "info@bagcilarmobilya.com",
+    "website": "https://www.bagcilarmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bagcilarmobilya.com/productcategory/image/1725/mutfak-dolabi-kategori-jpg?optimize=True"
+  },
+  {
+    "name": "Balıkesir Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Balıkesir",
+    "location": "Gümüşçeşme Mahallesi, Marangozlar Sitesi, Tuna Sokak No:5, Altıeylül / Balıkesir",
+    "phone": "+90 540 110 69 10",
+    "email": "10balikesirmobilya@gmail.com",
+    "website": "https://balikesirmobilya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://balikesirmobilya.com.tr/wp-content/uploads/2015/07/yukluk-gardrop-mobilya-750x499.jpg"
+  },
+  {
+    "name": "YT Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kocaeli",
+    "location": "Mimarsinan Mahallesi, Gül Sokak No:10/9, Körfez / Kocaeli",
+    "phone": "+90 262 528 14 15",
+    "email": "info@ytlojistik.com",
+    "website": "https://ytlojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ytlojistik.com/wp-content/uploads/2023/12/yt-lojistik-11.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Parsiyel yük, konteyner ve ağır yük taşımacılığı; transit aktarma.",
+      "en": "Part-load, container and heavy cargo transport; transit transshipment.",
+      "sr": "Zbirni, kontejnerski i teški teret; tranzitni pretovar."
+    }
   }
 ]

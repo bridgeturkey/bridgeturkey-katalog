@@ -12051,5 +12051,75 @@
         "source": "https://baksan.com/"
       }
     ]
+  },
+  "bagcilar mobilya|bagcilarmobilya.com": {
+    "kind": "product",
+    "source": "https://www.bagcilarmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.bagcilarmobilya.com/productcategory/image/1725/mutfak-dolabi-kategori-jpg?optimize=True",
+        "source": "https://www.bagcilarmobilya.com/"
+      },
+      {
+        "src": "https://www.bagcilarmobilya.com/productcategory/image/1721/gardrop-kategori-jpg?optimize=True",
+        "source": "https://www.bagcilarmobilya.com/"
+      },
+      {
+        "src": "https://www.bagcilarmobilya.com/productcategory/image/1724/kitaplik-jpg?optimize=True",
+        "source": "https://www.bagcilarmobilya.com/"
+      },
+      {
+        "src": "https://www.bagcilarmobilya.com/productcategory/image/1726/ozel-tasarim-yatak-jpg?optimize=True",
+        "source": "https://www.bagcilarmobilya.com/"
+      },
+      {
+        "src": "https://www.bagcilarmobilya.com/productcategory/image/1728/tv-unitesi-katalog-jpg?optimize=True",
+        "source": "https://www.bagcilarmobilya.com/"
+      },
+      {
+        "src": "https://www.bagcilarmobilya.com/productcategory/image/1720/kamelya-giris-jpg?optimize=True",
+        "source": "https://www.bagcilarmobilya.com/"
+      }
+    ]
+  },
+  "balikesir mobilya|balikesirmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://balikesirmobilya.com.tr/tum-projeler/",
+    "photos": [
+      {
+        "src": "https://balikesirmobilya.com.tr/wp-content/uploads/2015/07/yukluk-gardrop-mobilya-750x499.jpg",
+        "source": "https://balikesirmobilya.com.tr/tum-projeler/"
+      },
+      {
+        "src": "https://balikesirmobilya.com.tr/wp-content/uploads/2015/07/mutfak-dolabi-secerken-dikkat-edilmesi-gerekenler-750x499.jpg",
+        "source": "https://balikesirmobilya.com.tr/tum-projeler/"
+      }
+    ]
+  },
+  "yt lojistik|ytlojistik.com": {
+    "kind": "project",
+    "source": "https://ytlojistik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://ytlojistik.com/wp-content/uploads/2023/12/yt-lojistik-11.jpg",
+        "source": "https://ytlojistik.com/galeri/"
+      },
+      {
+        "src": "https://ytlojistik.com/wp-content/uploads/2023/12/yt-lojistik-15.jpg",
+        "source": "https://ytlojistik.com/galeri/"
+      },
+      {
+        "src": "https://ytlojistik.com/wp-content/uploads/2023/12/yt-lojistik-17.jpg",
+        "source": "https://ytlojistik.com/galeri/"
+      },
+      {
+        "src": "https://ytlojistik.com/wp-content/uploads/2023/12/yt-lojistik-3.jpg",
+        "source": "https://ytlojistik.com/galeri/"
+      },
+      {
+        "src": "https://ytlojistik.com/wp-content/uploads/2023/12/yt-lojistik-12.jpg",
+        "source": "https://ytlojistik.com/galeri/"
+      }
+    ]
   }
 }
