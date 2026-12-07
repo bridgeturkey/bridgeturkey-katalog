@@ -12309,5 +12309,49 @@
         "source": "https://aribasmetal.com/tr/uygulamalar"
       }
     ]
+  },
+  "kilizi|kilizi.org": {
+    "kind": "product",
+    "source": "https://www.kilizi.org/hakkimizda",
+    "photos": [
+      {
+        "src": "https://cdn.qukasoft.com/f/366704/bzR6WWFuWTM5SzQ4TmkwZ0g0TnI/images/uploads/hakkimizda1.jpg",
+        "source": "https://www.kilizi.org/hakkimizda"
+      },
+      {
+        "src": "https://cdn.qukasoft.com/f/366704/bzR6WWFuWTM5SzQ4TmkwZ0g0TnI/images/uploads/hakkimizda2.jpg",
+        "source": "https://www.kilizi.org/hakkimizda"
+      },
+      {
+        "src": "https://cdn.qukasoft.com/f/366704/bzR6WWFuWTM5SzQ4TmkwZ0g0TnI/images/uploads/ILIZI_ORGANIK_KULPLU_500ML_GORUNUM-01.webp",
+        "source": "https://www.kilizi.org/hakkimizda"
+      },
+      {
+        "src": "https://cdn.qukasoft.com/f/366704/bzR6WWFuWTM5SzQ4TmkwZ0g0TnI/images/uploads/ORGANIK_SPREY_150ML_TR_01.jpg",
+        "source": "https://www.kilizi.org/"
+      }
+    ]
+  },
+  "mefsan otomasyon enerji|mefsan.com.tr": {
+    "kind": "project",
+    "source": "https://www.mefsan.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.mefsan.com.tr/wp-content/uploads/2022/07/4444.jpg",
+        "source": "https://www.mefsan.com.tr/"
+      },
+      {
+        "src": "https://www.mefsan.com.tr/wp-content/uploads/2022/07/3.jpg",
+        "source": "https://www.mefsan.com.tr/"
+      },
+      {
+        "src": "https://www.mefsan.com.tr/wp-content/uploads/2022/07/2.jpg",
+        "source": "https://www.mefsan.com.tr/"
+      },
+      {
+        "src": "https://www.mefsan.com.tr/wp-content/uploads/2022/07/1.jpg",
+        "source": "https://www.mefsan.com.tr/"
+      }
+    ]
   }
 }
