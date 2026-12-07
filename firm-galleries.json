@@ -11727,5 +11727,31 @@
         "source": "https://yalovabrandatente.com/#galeri"
       }
     ]
+  },
+  "detro healthcare|detrox.com.tr": {
+    "kind": "product",
+    "source": "https://detrox.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://detrox.com.tr/wp-content/uploads/2023/12/about-2-copy.webp",
+        "source": "https://detrox.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://detrox.com.tr/wp-content/uploads/2023/12/about-3.webp",
+        "source": "https://detrox.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://detrox.com.tr/wp-content/uploads/2023/12/anasayfa-01.webp",
+        "source": "https://detrox.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://detrox.com.tr/wp-content/uploads/2026/09/detrowash-aer3-touch-1.webp",
+        "source": "https://detrox.com.tr/"
+      },
+      {
+        "src": "https://detrox.com.tr/wp-content/uploads/2023/10/San-HP-Wipes-Cift.webp",
+        "source": "https://detrox.com.tr/"
+      }
+    ]
   }
 }
