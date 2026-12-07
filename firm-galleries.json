@@ -12503,5 +12503,23 @@
         "source": "https://www.adiyamanozyucelnakliyat.com.tr/galeri"
       }
     ]
+  },
+  "trend yapi ic mimarlik|trendyapimimarlik.com": {
+    "kind": "project",
+    "source": "https://trendyapimimarlik.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://trendyapimimarlik.com/assets/img/_t/projects__west-gym__01.jpeg",
+        "source": "https://trendyapimimarlik.com/projeler/west-gym"
+      },
+      {
+        "src": "https://trendyapimimarlik.com/assets/img/_t/projects__dr-garip-klinigi__01.jpeg",
+        "source": "https://trendyapimimarlik.com/projeler/dr-garip-klinigi"
+      },
+      {
+        "src": "https://trendyapimimarlik.com/assets/img/_t/projects__ihlamur-dugun-salonu__01.jpeg",
+        "source": "https://trendyapimimarlik.com/projeler/ihlamur-dugun-salonu"
+      }
+    ]
   }
 }
