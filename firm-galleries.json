@@ -12521,5 +12521,31 @@
         "source": "https://trendyapimimarlik.com/projeler/ihlamur-dugun-salonu"
       }
     ]
+  },
+  "ayyildiz orman urunleri|ayyildizorman.com.tr": {
+    "kind": "project",
+    "source": "https://ayyildizorman.com.tr/",
+    "photos": [
+      {
+        "src": "https://ayyildizorman.com.tr/images/depo-04.webp",
+        "source": "https://ayyildizorman.com.tr/"
+      },
+      {
+        "src": "https://ayyildizorman.com.tr/images/magaza.webp",
+        "source": "https://ayyildizorman.com.tr/"
+      },
+      {
+        "src": "https://ayyildizorman.com.tr/images/depo-02.webp",
+        "source": "https://ayyildizorman.com.tr/"
+      },
+      {
+        "src": "https://ayyildizorman.com.tr/images/depo-08.webp",
+        "source": "https://ayyildizorman.com.tr/"
+      },
+      {
+        "src": "https://ayyildizorman.com.tr/images/depo-09.webp",
+        "source": "https://ayyildizorman.com.tr/"
+      }
+    ]
   }
 }
