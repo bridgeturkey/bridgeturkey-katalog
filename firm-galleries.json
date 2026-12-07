@@ -11067,5 +11067,61 @@
         "source": "https://tekniktente.com/foto-galeri/"
       }
     ]
+  },
+  "emmac endustriyel mutfak makinalari|emmac.com.tr": {
+    "kind": "product",
+    "source": "https://www.emmac.com.tr/urunler/karistiricilar-4.html",
+    "photos": [
+      {
+        "src": "https://www.emmac.com.tr/upload/urun/temp/resim-575816_w850_h700.png",
+        "source": "https://www.emmac.com.tr/urunler/karistiricilar-4.html"
+      },
+      {
+        "src": "https://www.emmac.com.tr/upload/urun/temp/shufflemixer-100-resim-670975_w850_h700.jpg",
+        "source": "https://www.emmac.com.tr/urunler/karistiricilar-4.html"
+      },
+      {
+        "src": "https://www.emmac.com.tr/upload/urun/temp/resim-958353_w850_h700.png",
+        "source": "https://www.emmac.com.tr/urunler/karistiricilar-4.html"
+      },
+      {
+        "src": "https://www.emmac.com.tr/upload/urun/temp/resim-21066_w850_h700.png",
+        "source": "https://www.emmac.com.tr/urunler/karistiricilar-4.html"
+      },
+      {
+        "src": "https://www.emmac.com.tr/upload/urun/temp/resim-858546_w850_h700.png",
+        "source": "https://www.emmac.com.tr/urunler/karistiricilar-4.html"
+      }
+    ]
+  },
+  "demirsan mutfak|demirsanmutfak.com": {
+    "kind": "product",
+    "source": "https://www.demirsanmutfak.com/",
+    "photos": [
+      {
+        "src": "https://www.demirsanmutfak.com/idea/sa/48/myassets/products/253/whatsapp-image-2026-02-12-at-16-51-38_min.jpeg?revision=1771321860",
+        "source": "https://www.demirsanmutfak.com/"
+      },
+      {
+        "src": "https://www.demirsanmutfak.com/idea/sa/48/myassets/products/130/whatsapp-image-2026-02-11-at-18-40-46_min.jpeg?revision=1781251221",
+        "source": "https://www.demirsanmutfak.com/"
+      },
+      {
+        "src": "https://www.demirsanmutfak.com/idea/sa/48/myassets/products/251/whatsapp-image-2026-02-12-at-17-20-44-2_min.jpeg?revision=1781247470",
+        "source": "https://www.demirsanmutfak.com/"
+      },
+      {
+        "src": "https://www.demirsanmutfak.com/idea/sa/48/myassets/products/244/whatsapp-image-2026-02-12-at-17-20-40-2_min.jpeg?revision=1771317819",
+        "source": "https://www.demirsanmutfak.com/"
+      },
+      {
+        "src": "https://www.demirsanmutfak.com/idea/sa/48/myassets/products/242/whatsapp-image-2026-02-12-at-17-20-37-3_min.jpeg?revision=1781164375",
+        "source": "https://www.demirsanmutfak.com/"
+      },
+      {
+        "src": "https://www.demirsanmutfak.com/idea/sa/48/myassets/products/240/whatsapp-image-2026-02-12-at-17-20-10_min.jpeg?revision=1781246858",
+        "source": "https://www.demirsanmutfak.com/"
+      }
+    ]
   }
 }
