@@ -16295,5 +16295,31 @@
         "source": "https://luxoramutfakmobilya.com/galeri/"
       }
     ]
+  },
+  "koc parke|kocemek.com.tr": {
+    "kind": "product",
+    "source": "https://kocemek.com.tr/foto/koc-parke",
+    "photos": [
+      {
+        "src": "https://kocemek.com.tr/tema/kocgrubu/uploads/fotogaleri/diger/koc-parke-02.jpeg",
+        "source": "https://kocemek.com.tr/foto/koc-parke"
+      },
+      {
+        "src": "https://kocemek.com.tr/tema/kocgrubu/uploads/fotogaleri/diger/koc-parke-06.jpeg",
+        "source": "https://kocemek.com.tr/foto/koc-parke"
+      },
+      {
+        "src": "https://kocemek.com.tr/tema/kocgrubu/uploads/fotogaleri/diger/koc-parke-08.jpeg",
+        "source": "https://kocemek.com.tr/foto/koc-parke"
+      },
+      {
+        "src": "https://kocemek.com.tr/tema/kocgrubu/uploads/fotogaleri/diger/koc-parke-14.jpeg",
+        "source": "https://kocemek.com.tr/foto/koc-parke"
+      },
+      {
+        "src": "https://kocemek.com.tr/tema/kocgrubu/uploads/fotogaleri/diger/koc-parke-18.jpeg",
+        "source": "https://kocemek.com.tr/foto/koc-parke"
+      }
+    ]
   }
 }
