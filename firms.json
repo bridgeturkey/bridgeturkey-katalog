@@ -7741,5 +7741,24 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://gozdeototokat.com.tr/images/galeri/h7.jpeg"
+  },
+  {
+    "name": "Karaman Yılmazlar Asansörlü Taşıma",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Karaman",
+    "location": "Eski, Odun Pazarı No:24, Merkez/Karaman",
+    "phone": "+90 537 650 37 13",
+    "email": "info@karamanyilmazlarnakliyat.com",
+    "website": "https://karamanyilmazlarnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karamanyilmazlarnakliyat.com.tr/wp-content/uploads/2026/05/galeri-karaman-11.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve nakliye, asansörlü taşıma, ofis ve parça eşya taşımacılığı.",
+      "en": "Local and intercity household removals, lift-assisted moves, office moves and small household-item consignments.",
+      "sr": "Lokalne i međugradske selidbe, prevoz liftom, selidbe kancelarija i prevoz pojedinačnih kućnih stvari."
+    }
   }
 ]
