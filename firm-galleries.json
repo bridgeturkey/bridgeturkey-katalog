@@ -15993,5 +15993,27 @@
         "source": "https://yigitlergida.com/"
       }
     ]
+  },
+  "peksan kapi|peksankapi.com": {
+    "kind": "project",
+    "source": "https://peksankapi.com/projeler",
+    "photos": [
+      {
+        "src": "https://peksankapi.com/images/projects/my-home-resort-alanya-3.webp",
+        "source": "https://peksankapi.com/projeler/my-home-resort-alanya"
+      },
+      {
+        "src": "https://peksankapi.com/images/projects/atakent-konaklari-burdur-1.webp",
+        "source": "https://peksankapi.com/projeler/atakent-konaklari-burdur"
+      },
+      {
+        "src": "https://peksankapi.com/images/projects/atakent-konaklari-burdur-3.webp",
+        "source": "https://peksankapi.com/projeler/atakent-konaklari-burdur"
+      },
+      {
+        "src": "https://peksankapi.com/images/projects/my-home-resort-alanya-2.webp",
+        "source": "https://peksankapi.com/projeler/my-home-resort-alanya"
+      }
+    ]
   }
 }
