@@ -16851,5 +16851,31 @@
         "source": "https://www.avrasyamed.com.tr/marka/medione"
       }
     ]
+  },
+  "dekoramod · keskin mobilya|dekoramod.com": {
+    "kind": "project",
+    "source": "https://www.dekoramod.com/",
+    "photos": [
+      {
+        "src": "https://www.dekoramod.com/tema/genel/uploads/urunler/kralpestilkome-dekoramod-2.jpg",
+        "source": "https://www.dekoramod.com/urun/kral-pestil-kome-magaza-dekorasyonu"
+      },
+      {
+        "src": "https://www.dekoramod.com/tema/genel/uploads/urunler/dekoramod-magaza-dekarosyon-24.jpeg",
+        "source": "https://www.dekoramod.com/urun/ecemix-corap-camasir-dunyasi"
+      },
+      {
+        "src": "https://www.dekoramod.com/tema/genel/uploads/urunler/kelkit-gumus-eczanesi-5.jpg",
+        "source": "https://www.dekoramod.com/urun/gumus-eczanesi-mobilya-ve-dekorasyon-isleri"
+      },
+      {
+        "src": "https://www.dekoramod.com/tema/genel/uploads/urunler/lake-mutfak-dolabi-dekoramod-3.jpg",
+        "source": "https://www.dekoramod.com/urun/lake-mutfak-dolablari"
+      },
+      {
+        "src": "https://www.dekoramod.com/tema/genel/uploads/urunler/ahsap_sedir-2.jpeg",
+        "source": "https://www.dekoramod.com/"
+      }
+    ]
   }
 }
