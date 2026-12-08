@@ -15281,5 +15281,59 @@
         "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/"
       }
     ]
+  },
+  "adikoglu gida|adikoglu.com": {
+    "kind": "product",
+    "source": "https://www.adikoglu.com/#galeri",
+    "photos": [
+      {
+        "src": "https://www.adikoglu.com/assets/images/uretim-sahasi.jpeg",
+        "source": "https://www.adikoglu.com/#galeri"
+      },
+      {
+        "src": "https://www.adikoglu.com/assets/images/resources/etk3.jpg",
+        "source": "https://www.adikoglu.com/#galeri"
+      },
+      {
+        "src": "https://www.adikoglu.com/assets/images/resources/etk4.jpg",
+        "source": "https://www.adikoglu.com/#galeri"
+      },
+      {
+        "src": "https://www.adikoglu.com/assets/images/resources/kusburnu-marmelati1.jpg",
+        "source": "https://www.adikoglu.com/#galeri"
+      }
+    ]
+  },
+  "zentek makina kalip ve plastik|zentekmakina.com": {
+    "kind": "project",
+    "source": "https://www.zentekmakina.com/medya",
+    "photos": [
+      {
+        "src": "https://www.zentekmakina.com/uploads/zntk_69e2b1489c0fc.jpg",
+        "source": "https://www.zentekmakina.com/medya"
+      },
+      {
+        "src": "https://www.zentekmakina.com/uploads/zntk_69e2b399182b5.jpg",
+        "source": "https://www.zentekmakina.com/medya"
+      }
+    ]
+  },
+  "pipe master plastik|pipemasterplastik.com.tr": {
+    "kind": "product",
+    "source": "https://pipemasterplastik.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://pipemasterplastik.com.tr/wp-content/uploads/2026/01/nnn.jpeg",
+        "source": "https://pipemasterplastik.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://pipemasterplastik.com.tr/wp-content/uploads/2022/12/dirsek902-1.jpg",
+        "source": "https://pipemasterplastik.com.tr/"
+      },
+      {
+        "src": "https://pipemasterplastik.com.tr/wp-content/uploads/2022/12/distandislidirseku.jpg",
+        "source": "https://pipemasterplastik.com.tr/"
+      }
+    ]
   }
 }

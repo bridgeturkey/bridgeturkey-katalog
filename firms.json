@@ -8781,5 +8781,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.uid.com.tr/wp-content/uploads/2019/09/tsclub08.jpg"
+  },
+  {
+    "name": "Adıkoğlu Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Amasya",
+    "location": "Kümbet Hatun Mah., Altay Sokak No:7, Merzifon, Amasya",
+    "phone": "+90 545 427 12 00",
+    "email": "adikoglu05@gmail.com",
+    "website": "https://www.adikoglu.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adikoglu.com/assets/images/uretim-sahasi.jpeg"
+  },
+  {
+    "name": "Zentek Makina Kalıp ve Plastik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Amasya",
+    "location": "Kümbet Hatun Mah., Organize Sanayi Bölgesi, 6. Cadde No:18, 05300 Merzifon, Amasya",
+    "phone": "+90 358 514 23 55",
+    "email": "info@zentekmakina.com",
+    "website": "https://www.zentekmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zentekmakina.com/uploads/zntk_69e2b1489c0fc.jpg"
+  },
+  {
+    "name": "Pipe Master Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Mardin",
+    "location": "Yukarıazıklı OSB Mah., 25. Sokak No:5, Kızıltepe, Mardin",
+    "phone": "+90 482 502 47 48",
+    "email": "pipemasterplastik@gmail.com",
+    "website": "https://pipemasterplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pipemasterplastik.com.tr/wp-content/uploads/2026/01/nnn.jpeg"
   }
 ]
