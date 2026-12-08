@@ -12693,5 +12693,35 @@
         "source": "https://www.aksayapimalzemeleri.com/"
       }
     ]
+  },
+  "zumrut seker|zumrutseker.com": {
+    "kind": "product",
+    "source": "https://www.zumrutseker.com/",
+    "photos": [
+      {
+        "src": "https://www.zumrutseker.com/Upload/Sayfa/sargili_kup_seker_961e24ae-26db-479b-a892-8c0da3c74f35.jpg",
+        "source": "https://www.zumrutseker.com/"
+      },
+      {
+        "src": "https://www.zumrutseker.com/Upload/Urun/kup_seker_kutu_5_kg_20b80cf2-3a71-4f78-85c6-ce3e66d760ec.jpg",
+        "source": "https://www.zumrutseker.com/"
+      },
+      {
+        "src": "https://www.zumrutseker.com/Upload/Urun/sargili_seker_1_kg_d2035f16-1de0-425c-ae50-f0ccfe28aa06.jpg",
+        "source": "https://www.zumrutseker.com/"
+      },
+      {
+        "src": "https://www.zumrutseker.com/Upload/Urun/sargili_seker_5_kg_8fdbbdcd-28c6-4998-b7d1-94e19c4cbbec.JPG",
+        "source": "https://www.zumrutseker.com/"
+      },
+      {
+        "src": "https://www.zumrutseker.com/Upload/Urun/toz_seker_5_kg_c64230c5-2977-45c8-9e38-2d42129494f6.jpg",
+        "source": "https://www.zumrutseker.com/"
+      },
+      {
+        "src": "https://www.zumrutseker.com/Upload/Sayfa/kitlama_seker_5c7191ad-531e-4bd6-8aec-d4aa293b3741.jpg",
+        "source": "https://www.zumrutseker.com/"
+      }
+    ]
   }
 }
