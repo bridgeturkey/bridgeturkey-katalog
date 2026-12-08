@@ -12723,5 +12723,57 @@
         "source": "https://www.zumrutseker.com/"
       }
     ]
+  },
+  "guclu grup plastik|guclugrp.com": {
+    "kind": "project",
+    "source": "https://www.guclugrp.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.guclugrp.com/wp-content/uploads/2024/03/guclu-grup-4.webp",
+        "source": "https://www.guclugrp.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.guclugrp.com/wp-content/uploads/2024/03/guclu-grup-1.webp",
+        "source": "https://www.guclugrp.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.guclugrp.com/wp-content/uploads/2024/03/guclu-grup-6.webp",
+        "source": "https://www.guclugrp.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.guclugrp.com/wp-content/uploads/2024/03/guclu-grup-2.webp",
+        "source": "https://www.guclugrp.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.guclugrp.com/wp-content/uploads/2024/03/guclu-grup-8.webp",
+        "source": "https://www.guclugrp.com/hakkimizda/"
+      }
+    ]
+  },
+  "nesil bal|nesilbal.com": {
+    "kind": "product",
+    "source": "https://www.nesilbal.com/",
+    "photos": [
+      {
+        "src": "https://www.nesilbal.com/cdn/shop/files/Screenshot_1_142de714-19ab-4d6f-9473-54d7d137b649.jpg",
+        "source": "https://www.nesilbal.com/"
+      },
+      {
+        "src": "https://www.nesilbal.com/cdn/shop/files/Screenshot_7.png",
+        "source": "https://www.nesilbal.com/"
+      },
+      {
+        "src": "https://www.nesilbal.com/cdn/shop/files/KRKVAN3.jpg",
+        "source": "https://www.nesilbal.com/"
+      },
+      {
+        "src": "https://www.nesilbal.com/cdn/shop/files/preview_images/dfdb33edf9804b96af835947d33d1f60.thumbnail.0000000000.jpg",
+        "source": "https://www.nesilbal.com/"
+      },
+      {
+        "src": "https://www.nesilbal.com/cdn/shop/files/KARAKOVAN.jpg",
+        "source": "https://www.nesilbal.com/"
+      }
+    ]
   }
 }
