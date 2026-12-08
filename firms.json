@@ -10070,5 +10070,32 @@
       "en": "Logistics and customs advisory.",
       "sr": "Logistika i carinsko savetovanje."
     }
+  },
+  {
+    "name": "Varto Beton",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Muş",
+    "location": "Gümgüm Mah., Hınıs Cad. No:27/1, Varto, Muş",
+    "phone": "+90 436 711 38 89",
+    "email": "info@vartobeton.com",
+    "website": "https://www.vartobeton.com/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vartobeton.com/img/varto-2.webp",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Sofuoğlu Ahşap Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Giresun",
+    "location": "Hacı Miktat Mah., Suat Akgün Sok. No:77/B, Merkez, Giresun",
+    "phone": "+90 454 211 00 34",
+    "email": "info@sofuoglumobilya.com",
+    "website": "https://www.sofuogluahsapmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sofuogluahsapmobilya.com/wp-content/uploads/2025/12/mutfaklar-11.jpeg"
   }
 ]

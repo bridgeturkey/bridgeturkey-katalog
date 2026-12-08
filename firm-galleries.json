@@ -17105,5 +17105,41 @@
         "source": "https://temtekticaret.com/hakkinda/"
       }
     ]
+  },
+  "varto beton|vartobeton.com": {
+    "kind": "project",
+    "source": "https://www.vartobeton.com/index.html",
+    "photos": [
+      {
+        "src": "https://www.vartobeton.com/img/varto-2.webp",
+        "source": "https://www.vartobeton.com/index.html"
+      },
+      {
+        "src": "https://www.vartobeton.com/img/varto-3.webp",
+        "source": "https://www.vartobeton.com/index.html"
+      },
+      {
+        "src": "https://www.vartobeton.com/img/varto-5.webp",
+        "source": "https://www.vartobeton.com/index.html"
+      }
+    ]
+  },
+  "sofuoglu ahsap mobilya|sofuogluahsapmobilya.com": {
+    "kind": "project",
+    "source": "https://www.sofuogluahsapmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.sofuogluahsapmobilya.com/wp-content/uploads/2025/12/mutfaklar-11.jpeg",
+        "source": "https://www.sofuogluahsapmobilya.com/"
+      },
+      {
+        "src": "https://www.sofuogluahsapmobilya.com/wp-content/uploads/2018/11/slayt1.jpg",
+        "source": "https://www.sofuogluahsapmobilya.com/"
+      },
+      {
+        "src": "https://www.sofuogluahsapmobilya.com/wp-content/uploads/2016/11/ahsap-restorasyon-calismalari-3-1000x600.jpg",
+        "source": "https://www.sofuogluahsapmobilya.com/"
+      }
+    ]
   }
 }
