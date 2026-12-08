@@ -15589,5 +15589,45 @@
         "source": "https://yasirplastik.com.tr/"
       }
     ]
+  },
+  "sinmez pen|sinmezpen.com": {
+    "kind": "project",
+    "source": "https://www.sinmezpen.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.sinmezpen.com/uploads/projeler/p17.jpg",
+        "source": "https://www.sinmezpen.com/projeler"
+      },
+      {
+        "src": "https://www.sinmezpen.com/uploads/projeler/p13.jpg",
+        "source": "https://www.sinmezpen.com/projeler"
+      },
+      {
+        "src": "https://www.sinmezpen.com/uploads/projeler/p16.jpg",
+        "source": "https://www.sinmezpen.com/projeler"
+      }
+    ]
+  },
+  "urfa tabela|urfatabela.com": {
+    "kind": "project",
+    "source": "https://urfatabela.com/",
+    "photos": [
+      {
+        "src": "https://urfatabela.com/wp-content/uploads/2024/04/totem-tabela.png",
+        "source": "https://urfatabela.com/"
+      },
+      {
+        "src": "https://urfatabela.com/wp-content/uploads/2024/04/led-tabela.png",
+        "source": "https://urfatabela.com/"
+      },
+      {
+        "src": "https://urfatabela.com/wp-content/uploads/2024/04/eczane-tabela.png",
+        "source": "https://urfatabela.com/"
+      },
+      {
+        "src": "https://urfatabela.com/wp-content/uploads/2024/04/kutu-harf-tabela.png",
+        "source": "https://urfatabela.com/"
+      }
+    ]
   }
 }
