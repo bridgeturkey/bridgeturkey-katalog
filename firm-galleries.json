@@ -14931,5 +14931,101 @@
         "source": "https://tiomedikal.com/haberler/arab-health-2024/"
       }
     ]
+  },
+  "cetin polimer|cetinpolimer.com": {
+    "kind": "product",
+    "source": "https://www.cetinpolimer.com/",
+    "photos": [
+      {
+        "src": "https://www.cetinpolimer.com/wp-content/uploads/2021/12/DSCF0567-1024x683-1.jpg",
+        "source": "https://www.cetinpolimer.com/"
+      },
+      {
+        "src": "https://www.cetinpolimer.com/wp-content/uploads/2021/12/DSCF0542-1024x683-1.jpg",
+        "source": "https://www.cetinpolimer.com/"
+      },
+      {
+        "src": "https://www.cetinpolimer.com/wp-content/uploads/2021/12/DSCF0518-1024x683-1.jpg",
+        "source": "https://www.cetinpolimer.com/"
+      },
+      {
+        "src": "https://www.cetinpolimer.com/wp-content/uploads/2021/12/DSCF0381-1024x683-1.jpg",
+        "source": "https://www.cetinpolimer.com/"
+      },
+      {
+        "src": "https://www.cetinpolimer.com/wp-content/uploads/2021/12/DSCF0616-scaled-2.jpg",
+        "source": "https://www.cetinpolimer.com/"
+      },
+      {
+        "src": "https://www.cetinpolimer.com/wp-content/uploads/2021/12/DSCF0613-1024x683-1.jpg",
+        "source": "https://www.cetinpolimer.com/"
+      }
+    ]
+  },
+  "alfe mobilya|alfemobilya.com": {
+    "kind": "product",
+    "source": "https://www.alfemobilya.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.alfemobilya.com/uploads/factory/41.jpg",
+        "source": "https://www.alfemobilya.com/hakkimizda"
+      },
+      {
+        "src": "https://www.alfemobilya.com/uploads/factory/07.jpg",
+        "source": "https://www.alfemobilya.com/hakkimizda"
+      },
+      {
+        "src": "https://www.alfemobilya.com/uploads/factory/02.jpg",
+        "source": "https://www.alfemobilya.com/hakkimizda"
+      }
+    ]
+  },
+  "deniz avize|denizavize.com": {
+    "kind": "project",
+    "source": "https://denizavize.com/",
+    "photos": [
+      {
+        "src": "https://denizavize.com/wp-content/uploads/2025/05/yatay-02.jpg",
+        "source": "https://denizavize.com/"
+      },
+      {
+        "src": "https://denizavize.com/wp-content/uploads/2025/05/deniz-avize-home-01.jpg",
+        "source": "https://denizavize.com/"
+      },
+      {
+        "src": "https://denizavize.com/wp-content/uploads/2025/05/deniz-avize-home-02.jpg",
+        "source": "https://denizavize.com/"
+      },
+      {
+        "src": "https://denizavize.com/wp-content/uploads/2025/05/magaza-izmir-yolu.jpg",
+        "source": "https://denizavize.com/magazalarimiz#izmiryolu"
+      },
+      {
+        "src": "https://denizavize.com/wp-content/uploads/2025/05/mudanya-yolu.jpg",
+        "source": "https://denizavize.com/magazalarimiz#mudanyayolu"
+      }
+    ]
+  },
+  "sende tat · gumusdoga gida|sendetat.com": {
+    "kind": "product",
+    "source": "https://www.sendetat.com/magaza/",
+    "photos": [
+      {
+        "src": "https://www.sendetat.com/wp-content/uploads/2020/10/WhatsApp-Image-2021-03-24-at-13.26.49-e1616581997745.jpeg",
+        "source": "https://www.sendetat.com/urun/findik-sarma-ici-de-disi-da-bol-findikli/"
+      },
+      {
+        "src": "https://www.sendetat.com/wp-content/uploads/2020/10/WhatsApp-Image-2020-11-03-at-01.06.47-1.jpeg",
+        "source": "https://www.sendetat.com/urun/cevizli-pestil/"
+      },
+      {
+        "src": "https://www.sendetat.com/wp-content/uploads/2020/10/balli_kome.jpg",
+        "source": "https://www.sendetat.com/urun/balli-kome/"
+      },
+      {
+        "src": "https://www.sendetat.com/wp-content/uploads/2021/02/muska-tatlisi-pestil-tatlilari.jpg",
+        "source": "https://www.sendetat.com/"
+      }
+    ]
   }
 }
