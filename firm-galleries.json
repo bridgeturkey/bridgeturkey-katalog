@@ -13677,5 +13677,63 @@
         "source": "https://aniplastik.com.tr/"
       }
     ]
+  },
+  "pehlivan endustriyel mutfak · karabuk|pehlivanendustriyelmutfak.com": {
+    "kind": "project",
+    "source": "https://www.pehlivanendustriyelmutfak.com/referans-galeri",
+    "photos": [
+      {
+        "src": "https://www.pehlivanendustriyelmutfak.com/site/sized/95636/2019/04/234711ea7151d970d09c0c190566cd3d-1440x9000.webp",
+        "source": "https://www.pehlivanendustriyelmutfak.com/referans-galeri"
+      },
+      {
+        "src": "https://www.pehlivanendustriyelmutfak.com/site/sized/95636/2019/04/a54f790df0efd162a60680b3758b8824-1440x9000.webp",
+        "source": "https://www.pehlivanendustriyelmutfak.com/referans-galeri"
+      },
+      {
+        "src": "https://www.pehlivanendustriyelmutfak.com/site/sized/95636/2019/04/fb8ab38ef4d399ae59f7e49441559840-1440x9000.webp",
+        "source": "https://www.pehlivanendustriyelmutfak.com/referans-galeri"
+      }
+    ]
+  },
+  "vinola ankastre|vinola.com.tr": {
+    "kind": "product",
+    "source": "https://vinola.com.tr/tr/products",
+    "photos": [
+      {
+        "src": "https://vinola.com.tr/files/products/images/cdb38df9-51bd-49d3-8335-83a7d3a96986_grid.png",
+        "source": "https://vinola.com.tr/"
+      },
+      {
+        "src": "https://vinola.com.tr/files/products/images/e37d7bd5-c1e8-4cb3-b7ae-070951bdbe9c_grid.png",
+        "source": "https://vinola.com.tr/"
+      },
+      {
+        "src": "https://vinola.com.tr/files/products/images/52b0b83f-32f8-4cc4-9c86-0d304dbc92fd_grid.png",
+        "source": "https://vinola.com.tr/"
+      },
+      {
+        "src": "https://vinola.com.tr/files/products/images/117c9e01-21d5-42d9-a090-88943d2b251b_grid.png",
+        "source": "https://vinola.com.tr/"
+      },
+      {
+        "src": "https://vinola.com.tr/files/products/images/4bb78b48-bc29-4dd0-be0f-a0672b69a8a0_grid.png",
+        "source": "https://vinola.com.tr/tr/products"
+      },
+      {
+        "src": "https://vinola.com.tr/files/products/images/f79fcf2e-e485-4110-b222-6741766135fd_grid.png",
+        "source": "https://vinola.com.tr/"
+      }
+    ]
+  },
+  "nigde plastik|nigdeplastik.com": {
+    "kind": "product",
+    "source": "https://www.nigdeplastik.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.nigdeplastik.com/upload/167853654319578351.png",
+        "source": "https://www.nigdeplastik.com/tr/galeri"
+      }
+    ]
   }
 }

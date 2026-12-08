@@ -7683,7 +7683,7 @@
     "province": "Van",
     "location": "Kurubaş Mahallesi, 1009. Sokak, Dış Kapı No:3H, Edremit/Van",
     "phone": "+90 432 502 35 36",
-    "email": "",
+    "email": "info@ermoda.com.tr",
     "website": "https://www.ermoda.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -7868,6 +7868,47 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://aniplastik.com.tr/assets/img/urun/pet-1001.webp",
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Pehlivan Endüstriyel Mutfak · Karabük",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Karabük",
+    "location": "Hürriyet Mahallesi, İnönü Cad. No:36, Merkez/Karabük",
+    "phone": "+90 370 415 76 72",
+    "email": "info@pehlivanendustriyelmutfak.com",
+    "website": "https://www.pehlivanendustriyelmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pehlivanendustriyelmutfak.com/site/sized/95636/2019/04/234711ea7151d970d09c0c190566cd3d-1440x9000.webp",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Vinola Ankastre",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Amasya",
+    "location": "Kümbethatun OSB, 05300 Merzifon/Amasya",
+    "phone": "+90 358 514 92 52",
+    "email": "",
+    "website": "https://vinola.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vinola.com.tr/files/products/images/cdb38df9-51bd-49d3-8335-83a7d3a96986_grid.png"
+  },
+  {
+    "name": "Niğde Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastics & Household Goods",
+    "province": "Niğde",
+    "location": "Karma OSB, Ankara Yolu 9. Km, Bor/Niğde",
+    "phone": "+90 388 315 00 40",
+    "email": "info@nigdeplastik.com",
+    "website": "https://www.nigdeplastik.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nigdeplastik.com/upload/167853654319578351.png",
     "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
