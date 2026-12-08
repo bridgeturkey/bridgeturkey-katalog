@@ -8091,5 +8091,24 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://dermapak.com.tr/storage/media/wp/1610541029.webp"
+  },
+  {
+    "name": "Han Express",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İstanbul",
+    "location": "Kaynarca E5 Yan Yol, Serçecik Sok. No:9 Kat:5, Pendik, İstanbul",
+    "phone": "+90 212 920 06 20",
+    "email": "info@hanexpress.com.tr",
+    "website": "https://hanexpress.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hanexpress.com.tr/wp-content/uploads/2024/08/uluslararasi-depolama.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Uluslararası ev ve ofis taşımacılığı, parça ev eşyası taşıma ve depolama.",
+      "en": "International household and office removals, small household shipments and storage.",
+      "sr": "Međunarodne selidbe domaćinstava i kancelarija, prevoz pojedinačnih kućnih predmeta i skladištenje."
+    }
   }
 ]

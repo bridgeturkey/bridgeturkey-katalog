@@ -14089,5 +14089,15 @@
         "source": "https://dermapak.com.tr/foto-galeri/"
       }
     ]
+  },
+  "han express|hanexpress.com.tr": {
+    "kind": "project",
+    "source": "https://hanexpress.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://hanexpress.com.tr/wp-content/uploads/2024/08/uluslararasi-depolama.jpg",
+        "source": "https://hanexpress.com.tr/foto-galeri/"
+      }
+    ]
   }
 }
