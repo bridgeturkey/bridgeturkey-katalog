@@ -16825,5 +16825,31 @@
         "source": "https://ozpancar.com/tr/kurumsal"
       }
     ]
+  },
+  "avrasyamed medikal · medione|avrasyamed.com.tr": {
+    "kind": "product",
+    "source": "https://www.avrasyamed.com.tr/marka/medione",
+    "photos": [
+      {
+        "src": "https://www.avrasyamed.com.tr/Upload/Acil%20Arabalar%C4%B1%20-%20Medical%20Carts.jpg",
+        "source": "https://www.avrasyamed.com.tr/"
+      },
+      {
+        "src": "https://www.avrasyamed.com.tr/Upload/Malzeme%20Ta%C5%9F%C4%B1ma%20Arabalar%C4%B1%20-%20Utility%20Trolleys.jpg",
+        "source": "https://www.avrasyamed.com.tr/"
+      },
+      {
+        "src": "https://www.avrasyamed.com.tr/Upload/crash%20cart%20acil%20arabas%C4%B1%202.jpg",
+        "source": "https://www.avrasyamed.com.tr/marka/medione"
+      },
+      {
+        "src": "https://www.avrasyamed.com.tr/Upload/anestezi%20arabas%C4%B1.jpg",
+        "source": "https://www.avrasyamed.com.tr/marka/medione"
+      },
+      {
+        "src": "https://www.avrasyamed.com.tr/Upload/utility%20trolleys%20drawer%20%283%29.jpg",
+        "source": "https://www.avrasyamed.com.tr/marka/medione"
+      }
+    ]
   }
 }
