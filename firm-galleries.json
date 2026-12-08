@@ -15133,5 +15133,75 @@
         "source": "https://www.balikesirreklam.com.tr/"
       }
     ]
+  },
+  "seher mensucat|sehermensucat.com": {
+    "kind": "project",
+    "source": "https://sehermensucat.com/pages/kutahya",
+    "photos": [
+      {
+        "src": "https://cdn.myikas.com/images/theme-images/a5470e72-e937-46c8-a997-a88593ae0f74/image_1080.webp",
+        "source": "https://sehermensucat.com/pages/kutahya"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/theme-images/66fba459-fd7d-4d06-adf2-220c13aef6f2/image_1296.webp",
+        "source": "https://sehermensucat.com/pages/kutahya"
+      }
+    ]
+  },
+  "olcerler tekstil|olcerlertekstil.com": {
+    "kind": "product",
+    "source": "https://www.olcerlertekstil.com/#about",
+    "photos": [
+      {
+        "src": "https://www.olcerlertekstil.com/assets/p02_uretim_makinesi-BaHs4Q8j.jpg",
+        "source": "https://www.olcerlertekstil.com/#about"
+      },
+      {
+        "src": "https://www.olcerlertekstil.com/assets/p02_fabrika_dis_gorunum-nWm819Za.jpg",
+        "source": "https://www.olcerlertekstil.com/#about"
+      },
+      {
+        "src": "https://www.olcerlertekstil.com/assets/p02_depo_kumas_stoklari-CAe48ET3.jpg",
+        "source": "https://www.olcerlertekstil.com/#about"
+      },
+      {
+        "src": "https://www.olcerlertekstil.com/assets/p06_checks-CjWU44H_.jpg",
+        "source": "https://www.olcerlertekstil.com/#collection"
+      },
+      {
+        "src": "https://www.olcerlertekstil.com/assets/p06_cotton_linen-JwCWwSvC.jpg",
+        "source": "https://www.olcerlertekstil.com/#collection"
+      },
+      {
+        "src": "https://www.olcerlertekstil.com/assets/p06_flannel-Cj4Ok-Na.jpg",
+        "source": "https://www.olcerlertekstil.com/#collection"
+      }
+    ]
+  },
+  "sefinox endustriyel mutfak|sefinox.com": {
+    "kind": "product",
+    "source": "https://sefinox.com/Kategori/pisiriciler/lacivert-lux-tepe-erd-111",
+    "photos": [
+      {
+        "src": "https://sefinox.com/Upload/urun/uclu-lokanta-ocagi-kisa-ayak-dogalgazli-lpg/sefinox%20(33)-5639.JPG",
+        "source": "https://sefinox.com/Kategori/pisiriciler/lacivert-lux-tepe-erd-111"
+      },
+      {
+        "src": "https://sefinox.com/Upload/urun/uclu-lokanta-ocagi-yuksek-ayak-dogalgazli-lpg/sefinox%20(19)-3362.JPG",
+        "source": "https://sefinox.com/Kategori/pisiriciler/lacivert-lux-tepe-erd-111"
+      },
+      {
+        "src": "https://sefinox.com/Upload/urun/iki-kapili-tek-rafli-tezgah/dolapli-2571.jpg",
+        "source": "https://sefinox.com/Kategori/calisma-tezgahlari/calisma-tezgahlari-1"
+      },
+      {
+        "src": "https://sefinox.com/Upload/urun/iki-kuvetli-tezgah-dolapli/kuvetli2-8919.jpg",
+        "source": "https://sefinox.com/Kategori/calisma-tezgahlari/calisma-tezgahlari-1"
+      },
+      {
+        "src": "https://sefinox.com/Upload/urun/calisma-tezgahi-dolapli-ara-rafli/tezgah1-4317.jpg",
+        "source": "https://sefinox.com/Kategori/calisma-tezgahlari/calisma-tezgahlari-1"
+      }
+    ]
   }
 }
