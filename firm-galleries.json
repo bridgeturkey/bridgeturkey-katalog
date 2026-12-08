@@ -17055,5 +17055,55 @@
         "source": "https://www.genoray.com/en/products/medical/mammography/hestia"
       }
     ]
+  },
+  "eymer madencilik|eymermadencilik.com": {
+    "kind": "product",
+    "source": "https://www.eymermadencilik.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.eymermadencilik.com/File_Uploadx/Sayfa/buyuk/eymer-madencilik-foto-galeri-371175.JPG",
+        "source": "https://www.eymermadencilik.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.eymermadencilik.com/File_Uploadx/Sayfa/buyuk/eymer-madencilik-foto-galeri-357472.JPG",
+        "source": "https://www.eymermadencilik.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.eymermadencilik.com/File_Uploadx/Sayfa/buyuk/eymer-madencilik-foto-galeri-889897.JPG",
+        "source": "https://www.eymermadencilik.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.eymermadencilik.com/File_Uploadx/Sayfa/buyuk/eymer-madencilik-camel-bej-796193.JPG",
+        "source": "https://www.eymermadencilik.com/camel-bej/"
+      }
+    ]
+  },
+  "azizoglu lojistik|azizogluas.com": {
+    "kind": "project",
+    "source": "https://azizogluas.com/urunler/azizoglu-lojistik-2595",
+    "photos": [
+      {
+        "src": "https://azizogluas.com/uploads/whatsapp-image-2021-02-26-at-115526-603a01432698d.jpeg",
+        "source": "https://azizogluas.com/urunler/azizoglu-lojistik-2595"
+      },
+      {
+        "src": "https://azizogluas.com/uploads/whatsapp-image-2021-02-26-at-115524-3-603a01431bc3a.jpeg",
+        "source": "https://azizogluas.com/urunler/azizoglu-lojistik-2595"
+      },
+      {
+        "src": "https://azizogluas.com/uploads/whatsapp-image-2021-02-26-at-115526-1-603a01431e8ab.jpeg",
+        "source": "https://azizogluas.com/urunler/azizoglu-lojistik-2595"
+      }
+    ]
+  },
+  "temtek ticaret ve gumrukleme|temtekticaret.com": {
+    "kind": "project",
+    "source": "https://temtekticaret.com/hakkinda/",
+    "photos": [
+      {
+        "src": "https://temtekticaret.com/wp-content/uploads/2024/10/KAMRAN-SECILDI-28-min-scaled.webp",
+        "source": "https://temtekticaret.com/hakkinda/"
+      }
+    ]
   }
 }

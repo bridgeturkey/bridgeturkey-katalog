@@ -10018,5 +10018,57 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cdn.prod.website-files.com/6a55a2abe26e45d3d57f4d0f/6a62d4f7248cc8e4b018afbf_summary_detail_2%201.png",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Eymer Madencilik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Şırnak",
+    "location": "Sur Mah., Mem U Zin Bulv. No:178/2/2, Cizre, Şırnak",
+    "phone": "+90 544 463 22 03",
+    "email": "info@eymermadencilik.com",
+    "website": "https://www.eymermadencilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eymermadencilik.com/File_Uploadx/Sayfa/buyuk/eymer-madencilik-foto-galeri-371175.JPG",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Azizoğlu Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Şırnak",
+    "location": "Nusaybin Cad., Güneş Otel karşısı No:40, Cizre, Şırnak",
+    "phone": "+90 486 616 59 54",
+    "email": "info@azizogluas.com",
+    "website": "https://azizogluas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://azizogluas.com/uploads/whatsapp-image-2021-02-26-at-115526-603a01432698d.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi ve uluslararası yük taşımacılığı.",
+      "en": "Domestic and international freight transport.",
+      "sr": "Domaći i međunarodni teretni transport."
+    }
+  },
+  {
+    "name": "Temtek Ticaret ve Gümrükleme",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ağrı",
+    "location": "İshakpaşa Mah., Gülveren Sok. No:32/C, Doğubayazıt, Ağrı",
+    "phone": "+90 850 550 44 04",
+    "email": "info@temtekticaret.com",
+    "website": "https://temtekticaret.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://temtekticaret.com/wp-content/uploads/2024/10/KAMRAN-SECILDI-28-min-scaled.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Lojistik ve gümrük danışmanlığı.",
+      "en": "Logistics and customs advisory.",
+      "sr": "Logistika i carinsko savetovanje."
+    }
   }
 ]
