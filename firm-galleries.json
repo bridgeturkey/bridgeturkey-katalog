@@ -12775,5 +12775,23 @@
         "source": "https://www.nesilbal.com/"
       }
     ]
+  },
+  "ovacik dogal|ovacikdogal.com": {
+    "kind": "product",
+    "source": "https://ovacikdogal.com/",
+    "photos": [
+      {
+        "src": "https://ovacikdogal.com/images/urunler/168d6bd4aa0d7b.png",
+        "source": "https://ovacikdogal.com/urun/petekli-bal-1-kg"
+      },
+      {
+        "src": "https://ovacikdogal.com/images/urunler/168d67da256ce8.png",
+        "source": "https://ovacikdogal.com/urun/dogal-suzme-bal-950-gr"
+      },
+      {
+        "src": "https://ovacikdogal.com/images/urunler/169353fe4706ba.png",
+        "source": "https://ovacikdogal.com/urun/nohut-1-kg"
+      }
+    ]
   }
 }
