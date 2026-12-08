@@ -13341,5 +13341,35 @@
         "source": "https://cysaplast.com/kategori/kaynak-teli-makaralari"
       }
     ]
+  },
+  "atasoy endustriyel mutfak|atasoygroup.com": {
+    "kind": "project",
+    "source": "https://www.atasoygroup.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.atasoygroup.com/upload/projeler/1jpg-3a8.jpg",
+        "source": "https://www.atasoygroup.com/projeler"
+      },
+      {
+        "src": "https://www.atasoygroup.com/upload/projeler/1jpg-b6e.jpg",
+        "source": "https://www.atasoygroup.com/projeler"
+      },
+      {
+        "src": "https://www.atasoygroup.com/upload/projeler/1jpg-81c.jpg",
+        "source": "https://www.atasoygroup.com/projeler"
+      },
+      {
+        "src": "https://www.atasoygroup.com/upload/projeler/1jpg-8b5.jpg",
+        "source": "https://www.atasoygroup.com/projeler"
+      },
+      {
+        "src": "https://www.atasoygroup.com/upload/projeler/1jpg-68a.jpg",
+        "source": "https://www.atasoygroup.com/projeler"
+      },
+      {
+        "src": "https://www.atasoygroup.com/upload/projeler/1jpg-b3a.jpg",
+        "source": "https://www.atasoygroup.com/projeler"
+      }
+    ]
   }
 }
