@@ -9797,5 +9797,56 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://algcup.com/images/4K8A6883.jpg"
+  },
+  {
+    "name": "Zed İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bingöl",
+    "location": "Yenişehir Mah., Hal Sok., Devranlar Apt. No:1/1, Merkez, Bingöl",
+    "phone": "",
+    "email": "",
+    "website": "https://www.zedinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/5caae6_d3652658528442fbbc34fe7021f8770df000.jpg"
+  },
+  {
+    "name": "Aydın Global Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Iğdır",
+    "location": "Söğütlü Mah., 227. Sok. No:2, Aydın Global Tır Parkı, Merkez, Iğdır",
+    "phone": "+90 536 698 09 27",
+    "email": "operasyon@aydinglobal.com.tr",
+    "website": "https://aydinglobal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aydinglobal.com.tr/tema/genel/uploads/fotogaleri/diger/IMG-20240507-WA0004.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Uluslararası yük ve proje taşımacılığı, depolama, yurt içi konteyner taşıma.",
+      "en": "International freight and project transport, warehousing, and domestic container transport.",
+      "sr": "Međunarodni teretni i projektni transport, skladištenje i domaći kontejnerski prevoz."
+    }
+  },
+  {
+    "name": "Çamgülüm Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Iğdır",
+    "location": "Söğütlü Mah., Mevlana Sok. No:30, Merkez, Iğdır",
+    "phone": "+90 476 226 48 15",
+    "email": "",
+    "website": "https://www.camgulum.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.camgulum.com/tema/genel/uploads/fotogaleri/diger/311783514_483218810507101_5416423095882389276_n.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Uluslararası parsiyel ve multimodal ticari yük taşımacılığı, depolama.",
+      "en": "International groupage and multimodal commercial freight, and warehousing.",
+      "sr": "Međunarodni zbirni i multimodalni teretni prevoz i skladištenje."
+    }
   }
 ]

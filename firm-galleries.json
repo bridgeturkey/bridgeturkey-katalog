@@ -16745,5 +16745,67 @@
         "source": "https://algcup.com/"
       }
     ]
+  },
+  "zed insaat|zedinsaat.com": {
+    "kind": "project",
+    "source": "https://www.zedinsaat.com/projeler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/5caae6_d3652658528442fbbc34fe7021f8770df000.jpg",
+        "source": "https://www.zedinsaat.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/5caae6_491773cdd6e941508d5ad1ba9a9f7e61~mv2.jpg",
+        "source": "https://www.zedinsaat.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/5caae6_cf278fb921e14f53976fa53ff32c6648~mv2.jpg",
+        "source": "https://www.zedinsaat.com/"
+      }
+    ]
+  },
+  "aydin global lojistik|aydinglobal.com.tr": {
+    "kind": "project",
+    "source": "https://aydinglobal.com.tr/foto/bizden-foto%C4%9Fraflar",
+    "photos": [
+      {
+        "src": "https://aydinglobal.com.tr/tema/genel/uploads/fotogaleri/diger/IMG-20240507-WA0004.jpg",
+        "source": "https://aydinglobal.com.tr/foto/bizden-foto%C4%9Fraflar"
+      },
+      {
+        "src": "https://aydinglobal.com.tr/tema/genel/uploads/fotogaleri/diger/IMG-20240507-WA0002.jpg",
+        "source": "https://aydinglobal.com.tr/foto/bizden-foto%C4%9Fraflar"
+      },
+      {
+        "src": "https://aydinglobal.com.tr/tema/genel/uploads/fotogaleri/diger/IMG-20240507-WA0006.jpg",
+        "source": "https://aydinglobal.com.tr/foto/bizden-foto%C4%9Fraflar"
+      },
+      {
+        "src": "https://aydinglobal.com.tr/tema/genel/uploads/fotogaleri/diger/IMG-20240507-WA0012.jpg",
+        "source": "https://aydinglobal.com.tr/foto/bizden-foto%C4%9Fraflar"
+      }
+    ]
+  },
+  "camgulum lojistik|camgulum.com": {
+    "kind": "project",
+    "source": "https://www.camgulum.com/foto/araclarimiz",
+    "photos": [
+      {
+        "src": "https://www.camgulum.com/tema/genel/uploads/fotogaleri/diger/311783514_483218810507101_5416423095882389276_n.jpg",
+        "source": "https://www.camgulum.com/foto/araclarimiz"
+      },
+      {
+        "src": "https://www.camgulum.com/tema/genel/uploads/fotogaleri/diger/129292945_2779901925615485_8847887850700023266_n.jpg",
+        "source": "https://www.camgulum.com/foto/araclarimiz"
+      },
+      {
+        "src": "https://www.camgulum.com/tema/genel/uploads/fotogaleri/diger/129527597_2779902972282047_9214106421708691260_n.jpg",
+        "source": "https://www.camgulum.com/foto/araclarimiz"
+      },
+      {
+        "src": "https://www.camgulum.com/tema/genel/uploads/fotogaleri/diger/275903451_291600306423416_4187949201032900409_n.jpg",
+        "source": "https://www.camgulum.com/foto/araclarimiz"
+      }
+    ]
   }
 }
