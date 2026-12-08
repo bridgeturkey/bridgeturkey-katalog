@@ -16563,5 +16563,27 @@
         "source": "https://www.spreyzeytinyagi.com/"
       }
     ]
+  },
+  "serhat sut urunleri|serhatsuturunleri.com": {
+    "kind": "product",
+    "source": "https://www.serhatsuturunleri.com/product-category/kasar/",
+    "photos": [
+      {
+        "src": "https://www.serhatsuturunleri.com/wp-content/uploads/2025/03/Skype_Picture_2021_02_19T19_28_56_100Z.jpeg",
+        "source": "https://www.serhatsuturunleri.com/product-category/kasar/"
+      },
+      {
+        "src": "https://www.serhatsuturunleri.com/wp-content/uploads/2025/03/KASAR1.jpg",
+        "source": "https://www.serhatsuturunleri.com/product-category/kasar/"
+      },
+      {
+        "src": "https://www.serhatsuturunleri.com/wp-content/uploads/2025/03/KASAR5.jpg",
+        "source": "https://www.serhatsuturunleri.com/product-category/kasar/"
+      },
+      {
+        "src": "https://www.serhatsuturunleri.com/wp-content/uploads/2025/03/KASAR4.jpg",
+        "source": "https://www.serhatsuturunleri.com/product-category/kasar/"
+      }
+    ]
   }
 }
