@@ -13813,5 +13813,35 @@
         "source": "https://www.porlanmaz.com/u_spiral-mikser-mobil-kazanli-spiral-mikserler_37_tr.html"
       }
     ]
+  },
+  "ekol tabela|ekoltabela.com.tr": {
+    "kind": "project",
+    "source": "https://ekoltabela.com.tr/services/",
+    "photos": [
+      {
+        "src": "https://ekoltabela.com.tr/wp-content/gallery/neon-led-tabela/WhatsApp-Image-2022-08-09-at-15.03.38.jpeg",
+        "source": "https://ekoltabela.com.tr/services/neon-led-tabela/"
+      },
+      {
+        "src": "https://ekoltabela.com.tr/wp-content/gallery/kutu-harf/5d55276a-486c-4e4a-92e6-f4ab25ef32ee.JPG",
+        "source": "https://ekoltabela.com.tr/services/kutu-harf/"
+      },
+      {
+        "src": "https://ekoltabela.com.tr/wp-content/gallery/totem/DSUU2977.JPG",
+        "source": "https://ekoltabela.com.tr/services/totem-tabela/"
+      },
+      {
+        "src": "https://ekoltabela.com.tr/wp-content/gallery/arac-kaplama/IMG_8577.jpeg",
+        "source": "https://ekoltabela.com.tr/services/arac-kaplama/"
+      },
+      {
+        "src": "https://ekoltabela.com.tr/wp-content/gallery/kutu-harf/0891cc4f-61cd-4d78-a844-622c22667351.JPG",
+        "source": "https://ekoltabela.com.tr/services/kutu-harf/"
+      },
+      {
+        "src": "https://ekoltabela.com.tr/wp-content/gallery/totem/IMG_2250.jpg",
+        "source": "https://ekoltabela.com.tr/services/totem-tabela/"
+      }
+    ]
   }
 }
