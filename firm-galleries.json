@@ -13255,5 +13255,61 @@
         "source": "https://www.eretna.eu/2026/04/18/expomed_2026/"
       }
     ]
+  },
+  "ozde reklam ve tabela|ozdereklamtabela.com": {
+    "kind": "project",
+    "source": "https://www.ozdereklamtabela.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.ozdereklamtabela.com/site/sized/80604/2016/12/69c684b1621fa8fa97b992e706630b8b-800x9000.jpg",
+        "source": "https://www.ozdereklamtabela.com/galeri"
+      },
+      {
+        "src": "https://www.ozdereklamtabela.com/site/sized/80604/2016/12/6df3e8df4fc227903903afedfdf5f0e7-800x9000.jpg",
+        "source": "https://www.ozdereklamtabela.com/galeri"
+      },
+      {
+        "src": "https://www.ozdereklamtabela.com/site/sized/80604/2016/12/767983f5d884188276445c0ba01f9404-800x9000.jpg",
+        "source": "https://www.ozdereklamtabela.com/galeri"
+      },
+      {
+        "src": "https://www.ozdereklamtabela.com/site/sized/80604/2016/12/d8b166f3a59027bf747913a7f183a652-800x9000.jpg",
+        "source": "https://www.ozdereklamtabela.com/galeri"
+      },
+      {
+        "src": "https://www.ozdereklamtabela.com/site/sized/80604/2016/12/10a53c9550812f3ff31043e04390d2c4-800x9000.jpg",
+        "source": "https://www.ozdereklamtabela.com/galeri"
+      },
+      {
+        "src": "https://www.ozdereklamtabela.com/site/sized/80604/2016/12/b4c0e22c72f8f1bf9a01db7c201186b3-800x9000.jpg",
+        "source": "https://www.ozdereklamtabela.com/galeri"
+      }
+    ]
+  },
+  "ermoda tekstil|ermoda.com.tr": {
+    "kind": "product",
+    "source": "https://www.ermoda.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ermoda.com.tr/u/i/bizden-kareler/20230705_112519-scaled.jpg",
+        "source": "https://www.ermoda.com.tr/"
+      },
+      {
+        "src": "https://www.ermoda.com.tr/u/i/onsayfa-tasarim-goruntu-1.jpeg",
+        "source": "https://www.ermoda.com.tr/"
+      },
+      {
+        "src": "https://www.ermoda.com.tr/u/i/lisans-goruntu-1.jpg",
+        "source": "https://www.ermoda.com.tr/"
+      },
+      {
+        "src": "https://www.ermoda.com.tr/u/i/bizden-kareler/IMG-20250114-WA0009.jpg",
+        "source": "https://www.ermoda.com.tr/"
+      },
+      {
+        "src": "https://www.ermoda.com.tr/u/i/bizden-kareler/IMG-20250114-WA0011.jpg",
+        "source": "https://www.ermoda.com.tr/"
+      }
+    ]
   }
 }
