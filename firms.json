@@ -8299,5 +8299,52 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://innovres.com.tr/api/media/media/2026/374594eb22084a8580262452.webp",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Mardin Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mardin",
+    "location": "Ortaköy Mah. Nusaybin Cad. No:26/1, Artuklu, Mardin",
+    "phone": "+90 482 236 10 33",
+    "email": "talip@mardinlojistik.com",
+    "website": "https://mardinlojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mardinlojistik.com/tema/genel/uploads/fotogaleri/kapak/WhatsApp_Image_2019-12-10_at_12.20.37.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi şehirlerarası ve uluslararası yük taşımacılığı.",
+      "en": "Domestic intercity and international freight transport.",
+      "sr": "Domaći međugradski i međunarodni prevoz tereta."
+    }
+  },
+  {
+    "name": "Erduran Proje Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İzmir",
+    "location": "Adalet Mah. Anadolu Cad. No:41/1 Kat:14, Bayraklı, İzmir",
+    "phone": "+90 232 683 24 35",
+    "email": "info@erduran.com.tr",
+    "website": "https://erduran.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erduran.com.tr/wp-content/uploads/2023/06/foti-02-scaled.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Konca Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Ankara",
+    "location": "Ostim OSB Mah. 100. Yıl Blv. No:55 A İç Kapı No:20, Yenimahalle, Ankara",
+    "phone": "+90 534 798 91 34",
+    "email": "koncapeyzaj@gmail.com",
+    "website": "https://www.koncapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/51f1d3_8172f85179394a368bee88cf05d06030.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

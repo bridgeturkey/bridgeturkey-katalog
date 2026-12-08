@@ -14483,5 +14483,87 @@
         "source": "https://innovres.com.tr/blog/innovres-expomed-euraisa-fuarinda"
       }
     ]
+  },
+  "mardin lojistik|mardinlojistik.com": {
+    "kind": "project",
+    "source": "https://mardinlojistik.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://mardinlojistik.com/tema/genel/uploads/fotogaleri/kapak/WhatsApp_Image_2019-12-10_at_12.20.37.jpeg",
+        "source": "https://mardinlojistik.com/foto-galeri.html"
+      },
+      {
+        "src": "https://mardinlojistik.com/tema/genel/uploads/slider/slayt4.png",
+        "source": "https://mardinlojistik.com/"
+      },
+      {
+        "src": "https://mardinlojistik.com/tema/genel/uploads/slider/slayt2.png",
+        "source": "https://mardinlojistik.com/"
+      },
+      {
+        "src": "https://mardinlojistik.com/tema/genel/uploads/fotogaleri/kapak/20190619_125833_IMG_3312.jpg",
+        "source": "https://mardinlojistik.com/foto-galeri.html"
+      }
+    ]
+  },
+  "erduran proje peyzaj|erduran.com.tr": {
+    "kind": "project",
+    "source": "https://erduran.com.tr/uygulama-projeleri/",
+    "photos": [
+      {
+        "src": "https://erduran.com.tr/wp-content/uploads/2023/06/foti-02-scaled.jpg",
+        "source": "https://erduran.com.tr/portfolio/nuba-by-dilmun-peyzaj-tasarim-uygulama-projesi/"
+      },
+      {
+        "src": "https://erduran.com.tr/wp-content/uploads/2023/04/DJI_0862-scaled.jpg",
+        "source": "https://erduran.com.tr/portfolio/gsb-balikesir-il-mudurlugu-ismail-akcay-olimpik-atletizm-pisti/"
+      },
+      {
+        "src": "https://erduran.com.tr/wp-content/uploads/2023/06/uygulama_yatay.00_01_15_13.Still006.jpg",
+        "source": "https://erduran.com.tr/portfolio/villa-peyzaj-tasarim-uygulama-projesi/"
+      },
+      {
+        "src": "https://erduran.com.tr/wp-content/uploads/2023/04/DSC_1194-scaled.jpg",
+        "source": "https://erduran.com.tr/uygulama-projeleri/"
+      },
+      {
+        "src": "https://erduran.com.tr/wp-content/uploads/2023/06/DJI_0520-scaled.jpg",
+        "source": "https://erduran.com.tr/portfolio/nuba-by-dilmun-peyzaj-tasarim-uygulama-projesi/"
+      },
+      {
+        "src": "https://erduran.com.tr/wp-content/uploads/2023/04/DJI_0800-scaled.jpg",
+        "source": "https://erduran.com.tr/portfolio/gsb-balikesir-il-mudurlugu-ismail-akcay-olimpik-atletizm-pisti/"
+      }
+    ]
+  },
+  "konca peyzaj|koncapeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.koncapeyzaj.com/calismalarimiz",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/51f1d3_8172f85179394a368bee88cf05d06030.jpg",
+        "source": "https://www.koncapeyzaj.com/calismalarimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/51f1d3_2b750346485c4ed7a94da43fc648e4da~mv2.jpg",
+        "source": "https://www.koncapeyzaj.com/calismalarimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/51f1d3_f38127e0bbff4b2897320ef7e9e519cd.jpg",
+        "source": "https://www.koncapeyzaj.com/calismalarimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/51f1d3_a14be47fcf94495c9ee13b8d481b1007~mv2.jpg",
+        "source": "https://www.koncapeyzaj.com/calismalarimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/51f1d3_2ea0744ab9d4442195d63cd7696675d0~mv2.jpg",
+        "source": "https://www.koncapeyzaj.com/calismalarimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/51f1d3_04f00f4dd80944db9a87ea8509073a2c~mv2.jpg",
+        "source": "https://www.koncapeyzaj.com/calismalarimiz"
+      }
+    ]
   }
 }
