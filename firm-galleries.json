@@ -15499,5 +15499,31 @@
         "source": "https://www.hpotech.com/medical-hyperbaric-chambers/"
       }
     ]
+  },
+  "merzifon elektro motor|electro-motor.com": {
+    "kind": "project",
+    "source": "https://electro-motor.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://electro-motor.com/wp-content/uploads/electro-motor-fabrika.jpg",
+        "source": "https://electro-motor.com/hakkimizda/"
+      },
+      {
+        "src": "https://electro-motor.com/wp-content/uploads/merzifon-electromotor-about-us01mn.jpg",
+        "source": "https://electro-motor.com/hakkimizda/"
+      },
+      {
+        "src": "https://electro-motor.com/wp-content/uploads/merzifon-electromotor-about-us03.jpeg",
+        "source": "https://electro-motor.com/hakkimizda/"
+      },
+      {
+        "src": "https://electro-motor.com/wp-content/uploads/merzifon-electromotor-about-us02.jpeg",
+        "source": "https://electro-motor.com/hakkimizda/"
+      },
+      {
+        "src": "https://electro-motor.com/wp-content/uploads/elektromotor-uretim1.jpg",
+        "source": "https://electro-motor.com/uretim-analiz-prototipleme/"
+      }
+    ]
   }
 }
