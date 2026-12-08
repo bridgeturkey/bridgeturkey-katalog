@@ -13843,5 +13843,65 @@
         "source": "https://ekoltabela.com.tr/services/totem-tabela/"
       }
     ]
+  },
+  "turkarslan celik kapi|turkarslan.com": {
+    "kind": "project",
+    "source": "https://turkarslan.com/galeri/23/villa-apartman-kapilari",
+    "photos": [
+      {
+        "src": "https://turkarslan.com/uploads/legacy/galeri/villa-apartman-kapilari-cc0770.jpg",
+        "source": "https://turkarslan.com/galeri/23/villa-apartman-kapilari"
+      },
+      {
+        "src": "https://turkarslan.com/uploads/legacy/galeri/villa-apartman-kapilari-65b5a1.jpg",
+        "source": "https://turkarslan.com/galeri/23/villa-apartman-kapilari"
+      },
+      {
+        "src": "https://turkarslan.com/uploads/legacy/galeri/villa-apartman-kapilari-d0de12.jpg",
+        "source": "https://turkarslan.com/galeri/23/villa-apartman-kapilari"
+      },
+      {
+        "src": "https://turkarslan.com/uploads/legacy/galeri/villa-apartman-kapilari-c4b3a4.jpg",
+        "source": "https://turkarslan.com/galeri/23/villa-apartman-kapilari"
+      },
+      {
+        "src": "https://turkarslan.com/uploads/legacy/galeri/villa-apartman-kapilari-26df5c.jpg",
+        "source": "https://turkarslan.com/galeri/23/villa-apartman-kapilari"
+      },
+      {
+        "src": "https://turkarslan.com/uploads/legacy/galeri/villa-apartman-kapilari-942889.jpg",
+        "source": "https://turkarslan.com/galeri/23/villa-apartman-kapilari"
+      }
+    ]
+  },
+  "seref concept|serefkoltuk.com.tr": {
+    "kind": "product",
+    "source": "https://www.serefkoltuk.com.tr/tr/collections",
+    "photos": [
+      {
+        "src": "https://www.serefkoltuk.com.tr/img/product/s/Lagos-seref-concept-klasik-mobilya-classic-furniture.jpg",
+        "source": "https://www.serefkoltuk.com.tr/tr/collection_detail/4"
+      },
+      {
+        "src": "https://www.serefkoltuk.com.tr/img/product/s/Classic-Furniture-Klasik-mobilya40.jpg",
+        "source": "https://www.serefkoltuk.com.tr/tr/collection_detail/1"
+      },
+      {
+        "src": "https://www.serefkoltuk.com.tr/img/product/s/Classic-Furniture-Klasik-mobilya35_1.jpg",
+        "source": "https://www.serefkoltuk.com.tr/tr/collection_detail/1"
+      },
+      {
+        "src": "https://www.serefkoltuk.com.tr/img/product/s/Payidar-seref-concept-klasik-mobilya-classic-furniture13_1.jpg",
+        "source": "https://www.serefkoltuk.com.tr/tr/collection_detail/8"
+      },
+      {
+        "src": "https://www.serefkoltuk.com.tr/img/product/s/Payidar-seref-concept-klasik-mobilya-classic-furniture36.jpg",
+        "source": "https://www.serefkoltuk.com.tr/tr/collection_detail/8"
+      },
+      {
+        "src": "https://www.serefkoltuk.com.tr/img/product/s/Lagos-seref-concept-klasik-mobilya-classic-furniture8.jpg",
+        "source": "https://www.serefkoltuk.com.tr/tr/collection_detail/4"
+      }
+    ]
   }
 }
