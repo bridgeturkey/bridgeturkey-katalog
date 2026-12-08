@@ -14159,5 +14159,65 @@
         "source": "https://www.ersoytente.com/#galeri"
       }
     ]
+  },
+  "ikon aydinlatma|ikonaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://www.ikonaydinlatma.com.tr/tr/projeler-s7",
+    "photos": [
+      {
+        "src": "https://www.ikonaydinlatma.com.tr/folder/90/reference/big/55-1-kirman-calyptus-resort-hotel-ic-aydinlatma-projesi.jpg",
+        "source": "https://www.ikonaydinlatma.com.tr/tr/projeler-s7"
+      },
+      {
+        "src": "https://www.ikonaydinlatma.com.tr/folder/90/reference/big/122-1-natura-vadi-satis-ofisi-dis-cephe-aydinlatma-projesi.jpg",
+        "source": "https://www.ikonaydinlatma.com.tr/tr/projeler-s7"
+      },
+      {
+        "src": "https://www.ikonaydinlatma.com.tr/folder/90/reference/big/75-1-kumsmall-factory-ic-mekan-led-aydinlatma-projesi.jpg",
+        "source": "https://www.ikonaydinlatma.com.tr/tr/projeler-s7"
+      },
+      {
+        "src": "https://www.ikonaydinlatma.com.tr/folder/90/reference/big/58-1-caycuma-sarikas-koprusu.jpg",
+        "source": "https://www.ikonaydinlatma.com.tr/tr/projeler-s7"
+      },
+      {
+        "src": "https://www.ikonaydinlatma.com.tr/folder/90/reference/big/6-1-kayseri-buyuksehir-belediyesi-peyzaj-led-aydinlatma-projesi.jpg",
+        "source": "https://www.ikonaydinlatma.com.tr/tr/projeler-s7"
+      },
+      {
+        "src": "https://www.ikonaydinlatma.com.tr/folder/90/reference/big/23-1-misbasak-pastaneleri-teknik-aydinlatma.jpg",
+        "source": "https://www.ikonaydinlatma.com.tr/tr/projeler-s7"
+      }
+    ]
+  },
+  "biosys|biosysmed.com": {
+    "kind": "product",
+    "source": "https://biosysmed.com/urunler/",
+    "photos": [
+      {
+        "src": "https://biosysmed.com/wp-content/uploads/biosys-optimized/395-5b3d4a7530c7cf39-1024.webp",
+        "source": "https://biosysmed.com/"
+      },
+      {
+        "src": "https://biosysmed.com/wp-content/uploads/biosys-optimized/604-325dff4985b0cf8c-480.webp",
+        "source": "https://biosysmed.com/urunler/"
+      },
+      {
+        "src": "https://biosysmed.com/wp-content/uploads/biosys-optimized/43-4c97e61531afa216-480.webp",
+        "source": "https://biosysmed.com/urunler/"
+      },
+      {
+        "src": "https://biosysmed.com/wp-content/uploads/biosys-optimized/44-292021966e885111-480.webp",
+        "source": "https://biosysmed.com/urunler/"
+      },
+      {
+        "src": "https://biosysmed.com/wp-content/uploads/biosys-optimized/47-027826a2148cec50-480.webp",
+        "source": "https://biosysmed.com/urunler/"
+      },
+      {
+        "src": "https://biosysmed.com/wp-content/uploads/biosys-optimized/45-181eae5b5d88a38f-480.webp",
+        "source": "https://biosysmed.com/urunler/"
+      }
+    ]
   }
 }

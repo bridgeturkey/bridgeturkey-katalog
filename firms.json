@@ -8137,5 +8137,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ersoytente.com/media/uygulamalar/pergola-30.webp"
+  },
+  {
+    "name": "İkon Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kayseri",
+    "location": "Mimarsinan OSB 25. Cad. No:19, Melikgazi, Kayseri",
+    "phone": "+90 352 503 06 26",
+    "email": "info@ikonaydinlatma.com.tr",
+    "website": "https://www.ikonaydinlatma.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ikonaydinlatma.com.tr/folder/90/reference/big/55-1-kirman-calyptus-resort-hotel-ic-aydinlatma-projesi.jpg",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Biosys",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Batman",
+    "location": "Organize Sanayi Bölgesi Mevkii 23. Cad. No:4, Beşiri, Batman",
+    "phone": "+90 444 72 18",
+    "email": "info@biosys.com.tr",
+    "website": "https://biosysmed.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://biosysmed.com/wp-content/uploads/biosys-optimized/395-5b3d4a7530c7cf39-1024.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
