@@ -9055,5 +9055,83 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://brochemedikal.com/images/3.png",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Star Kiremit",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kırklareli",
+    "location": "Turist Mah., Demiryolualtı Caddesi No:14, Kavaklı, Merkez, Kırklareli",
+    "phone": "+90 288 246 21 21",
+    "email": "star_kiremit@hotmail.com",
+    "website": "https://starkiremit.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.starkiremit.com/files/app/2025-07/menulu_sayfa_galerisi_1525677225_h2jpg_BcTZQ.jpg"
+  },
+  {
+    "name": "Elmacılar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Aksaray",
+    "location": "Kırımlı OSB Mah., Zeytin Dalı Bulvarı No:34, 68100 Merkez, Aksaray",
+    "phone": "+90 382 266 21 83",
+    "email": "info@elmacilar.com.tr",
+    "website": "https://www.elmacilar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elmacilar.com.tr/wp-content/uploads/2023/07/Kapali-ve-Frigo-Kasa.png"
+  },
+  {
+    "name": "Sarım Yaprak",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Tokat",
+    "location": "Yavuz Sultan Selim Mah., Kazım Karabekir Cad. No:168, Erbaa, Tokat",
+    "phone": "+90 553 805 60 60",
+    "email": "info@sarimyaprak.com",
+    "website": "https://www.sarimyaprak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sarimyaprak.com/assets/katalog/sarim-urun-ailesi.webp"
+  },
+  {
+    "name": "Venüs Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Kocatepe Mah., Cicoz Deresi Sokak, Cengiz Apt. No:4–6/B, Bayrampaşa, İstanbul",
+    "phone": "+90 212 640 66 20",
+    "email": "info@venustente.com.tr",
+    "website": "https://venustente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://venustente.com.tr/assets/images/seffaf-mika-kapama/3.webp"
+  },
+  {
+    "name": "Pergolanas",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Zafer Mah., Doğan Araslı Bulvarı No:97–99, Özyurtlar Ncadde Business, Kat:4 D:25, 34513 Esenyurt, İstanbul",
+    "phone": "+90 533 501 61 36",
+    "email": "info@pergolanas.com.tr",
+    "website": "https://www.pergolanas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pergolanas.com.tr/tema/genel/uploads/urunler/3_BahceYehir_BaYakYehir.png"
+  },
+  {
+    "name": "Drk Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Abdurrahman Gazi Mah., Osman Bedrettin Sokak No:21–23B, Sultanbeyli, İstanbul",
+    "phone": "+90 552 411 73 43",
+    "email": "info@drkpeyzaj.com",
+    "website": "https://drkpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://drkpeyzaj.com/wp-content/uploads/2025/07/Bodrum-Villa-Bahcesi-Bitkisel-Peyzaj-Uygulamasi-5.png"
   }
 ]
