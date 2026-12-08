@@ -16133,5 +16133,23 @@
         "source": "https://www.netromak.com.tr/foto-galeri"
       }
     ]
+  },
+  "siriner tulum peynirleri|sirinerzincanciftligi.com.tr": {
+    "kind": "product",
+    "source": "https://sirinerzincanciftligi.com.tr/",
+    "photos": [
+      {
+        "src": "https://sirinerzincanciftligi.com.tr/data/uploads/siriner400gr.jpg",
+        "source": "https://sirinerzincanciftligi.com.tr/urun/tulum-peyniri-400gr"
+      },
+      {
+        "src": "https://sirinerzincanciftligi.com.tr/data/uploads/sirin1kg.jpg",
+        "source": "https://sirinerzincanciftligi.com.tr/urun/tulum-peyniri-1kg"
+      },
+      {
+        "src": "https://sirinerzincanciftligi.com.tr/data/uploads/cerkezpeyniri1000gr.jpg",
+        "source": "https://sirinerzincanciftligi.com.tr/urun/cerkez-peyniri-1000gr"
+      }
+    ]
   }
 }
