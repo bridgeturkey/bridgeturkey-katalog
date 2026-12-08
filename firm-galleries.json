@@ -16713,5 +16713,37 @@
         "source": "https://bey.com.tr/"
       }
     ]
+  },
+  "kama pres · medikal tekerler|kama.com.tr": {
+    "kind": "product",
+    "source": "https://www.kama.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kama.com.tr/uploads/WEB_SLIDER_KOYU_Medical_.jpg",
+        "source": "https://www.kama.com.tr/"
+      }
+    ]
+  },
+  "alg cup|algcup.com": {
+    "kind": "project",
+    "source": "https://algcup.com/",
+    "photos": [
+      {
+        "src": "https://algcup.com/images/4K8A6883.jpg",
+        "source": "https://algcup.com/"
+      },
+      {
+        "src": "https://algcup.com/images/4K8A6868-B.jpg",
+        "source": "https://algcup.com/"
+      },
+      {
+        "src": "https://algcup.com/images/4K8A6942.jpg",
+        "source": "https://algcup.com/"
+      },
+      {
+        "src": "https://algcup.com/images/4K8A6890.jpg",
+        "source": "https://algcup.com/"
+      }
+    ]
   }
 }
