@@ -15897,5 +15897,27 @@
         "source": "https://www.gureltekstil.com/"
       }
     ]
+  },
+  "hasbek plastik|hasbekplastik.com": {
+    "kind": "project",
+    "source": "https://www.hasbekplastik.com/foto.html",
+    "photos": [
+      {
+        "src": "https://www.hasbekplastik.com/galeri/4.jpg",
+        "source": "https://www.hasbekplastik.com/foto.html"
+      },
+      {
+        "src": "https://www.hasbekplastik.com/galeri/3.jpg",
+        "source": "https://www.hasbekplastik.com/foto.html"
+      },
+      {
+        "src": "https://www.hasbekplastik.com/galeri/8.jpg",
+        "source": "https://www.hasbekplastik.com/foto.html"
+      },
+      {
+        "src": "https://www.hasbekplastik.com/urunler/u6.jpg",
+        "source": "https://www.hasbekplastik.com/urunler.html"
+      }
+    ]
   }
 }
