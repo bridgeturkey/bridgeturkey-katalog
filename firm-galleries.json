@@ -16807,5 +16807,23 @@
         "source": "https://www.camgulum.com/foto/araclarimiz"
       }
     ]
+  },
+  "ozpancar iplik|ozpancar.com": {
+    "kind": "product",
+    "source": "https://ozpancar.com/tr/kurumsal",
+    "photos": [
+      {
+        "src": "https://ozpancar.com/app/Images/kurumsal_1736437776.webp",
+        "source": "https://ozpancar.com/tr/kurumsal"
+      },
+      {
+        "src": "https://ozpancar.com/app/Images/iplik-cesitlerimiz_1736506165.webp",
+        "source": "https://ozpancar.com/tr/kurumsal"
+      },
+      {
+        "src": "https://ozpancar.com/app/Images/kurumsal4_1736438713.webp",
+        "source": "https://ozpancar.com/tr/kurumsal"
+      }
+    ]
   }
 }
