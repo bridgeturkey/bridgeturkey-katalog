@@ -16899,5 +16899,27 @@
         "source": "https://www.kuscuoglubeton.com/"
       }
     ]
+  },
+  "ozgun insaat|ozguntasarim.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozguntasarim.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ozguntasarim.com.tr/images/work/4.jpg",
+        "source": "https://www.ozguntasarim.com.tr/"
+      },
+      {
+        "src": "https://www.ozguntasarim.com.tr/images/work/5.jpg",
+        "source": "https://www.ozguntasarim.com.tr/"
+      },
+      {
+        "src": "https://www.ozguntasarim.com.tr/images/work/2.jpg",
+        "source": "https://www.ozguntasarim.com.tr/"
+      },
+      {
+        "src": "https://www.ozguntasarim.com.tr/images/work/3.jpg",
+        "source": "https://www.ozguntasarim.com.tr/"
+      }
+    ]
   }
 }
