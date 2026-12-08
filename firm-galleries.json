@@ -13557,5 +13557,35 @@
         "source": "https://www.ikizleraydinlatma.com/referanslar"
       }
     ]
+  },
+  "arte peyzaj mimarlik|artepeyzaj.com": {
+    "kind": "project",
+    "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html",
+    "photos": [
+      {
+        "src": "https://artepeyzaj.com/upload/sayfa/sayfa_806586c31b5395fdea13daebcd33b60f.jpg",
+        "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html"
+      },
+      {
+        "src": "https://artepeyzaj.com/upload/sayfa/sayfa_e76b7e45d3facbd4f98d84d7b5ea784b.jpg",
+        "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html"
+      },
+      {
+        "src": "https://artepeyzaj.com/upload/sayfa/sayfa_6bd70b48dd1ab92471b906f5e89b8b55.jpg",
+        "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html"
+      },
+      {
+        "src": "https://artepeyzaj.com/upload/sayfa/sayfa_d7b31ddd297a8c78fc549d5ef32272e0.jpg",
+        "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html"
+      },
+      {
+        "src": "https://artepeyzaj.com/upload/sayfa/sayfa_8d171bb07ce511eb1b1e7bc199a9098a.jpg",
+        "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html"
+      },
+      {
+        "src": "https://artepeyzaj.com/upload/sayfa/sayfa_6a97adfaf5d3231bf1e96f980fe6a58a.jpg",
+        "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html"
+      }
+    ]
   }
 }
