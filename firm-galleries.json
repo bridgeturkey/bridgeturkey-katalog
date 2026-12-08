@@ -15335,5 +15335,89 @@
         "source": "https://pipemasterplastik.com.tr/"
       }
     ]
+  },
+  "polatsan pano|polatsanpano.com": {
+    "kind": "product",
+    "source": "https://polatsanpano.com/projeler/",
+    "photos": [
+      {
+        "src": "https://polatsanpano.com/wp-content/uploads/revslider/home/WhatsApp-Image-2021-06-08-at-15.24.04-4.jpeg",
+        "source": "https://polatsanpano.com/"
+      },
+      {
+        "src": "https://polatsanpano.com/wp-content/uploads/2017/11/dagitim-panolari.jpg",
+        "source": "https://polatsanpano.com/projeler/"
+      },
+      {
+        "src": "https://polatsanpano.com/wp-content/uploads/2017/10/kompanzasyon.jpeg",
+        "source": "https://polatsanpano.com/projeler/"
+      },
+      {
+        "src": "https://polatsanpano.com/wp-content/uploads/2017/09/elektrik-sayac-panolari-1b.jpg",
+        "source": "https://polatsanpano.com/projeler/"
+      },
+      {
+        "src": "https://polatsanpano.com/wp-content/uploads/2017/08/kat_Panolari_02.jpg",
+        "source": "https://polatsanpano.com/projeler/"
+      }
+    ]
+  },
+  "gezer elektrik|gezerelektrik.com": {
+    "kind": "project",
+    "source": "https://www.gezerelektrik.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.gezerelektrik.com/uploads/mf__20210212110508.0img3315jpg.JPG",
+        "source": "https://www.gezerelektrik.com/foto-galeri"
+      },
+      {
+        "src": "https://www.gezerelektrik.com/uploads/mf__20210212110542.0img4023jpg.JPG",
+        "source": "https://www.gezerelektrik.com/foto-galeri"
+      },
+      {
+        "src": "https://www.gezerelektrik.com/uploads/mf__20210212110447.0img20160326143305jpg.jpg",
+        "source": "https://www.gezerelektrik.com/foto-galeri"
+      }
+    ]
+  },
+  "boluform yapi|boluform.com.tr": {
+    "kind": "project",
+    "source": "https://boluform.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://boluform.com.tr/tema/genel/uploads/fotogaleri/ali%C5%9Fahin1-1.jpg",
+        "source": "https://boluform.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://boluform.com.tr/tema/genel/uploads/fotogaleri/Ba%C5%9Fl%C4%B1ks%C4%B1z-3.jpg",
+        "source": "https://boluform.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://boluform.com.tr/tema/genel/uploads/hizmetler/akrilik-esasl%C4%B1-renkli-s%C4%B1va-harc%C4%B1.jpg",
+        "source": "https://boluform.com.tr/"
+      }
+    ]
+  },
+  "mer-nak tasimacilik|mernak.com.tr": {
+    "kind": "project",
+    "source": "https://www.mernak.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/33aaaf_276897e3b7024cf6bf9c94b2e1720b41~mv2.jpg",
+        "source": "https://www.mernak.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/33aaaf_220af423f3d64277a76df96626cae445~mv2.png",
+        "source": "https://www.mernak.com.tr/galeri"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/33aaaf_a7d58c173a574e268e30f3337c0fd24d~mv2.jpg",
+        "source": "https://www.mernak.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/33aaaf_1d4b089b24f84305b59bac541c234042~mv2.jpeg",
+        "source": "https://www.mernak.com.tr/"
+      }
+    ]
   }
 }

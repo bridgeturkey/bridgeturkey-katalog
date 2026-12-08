@@ -8820,5 +8820,62 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://pipemasterplastik.com.tr/wp-content/uploads/2026/01/nnn.jpeg"
+  },
+  {
+    "name": "Polatsan Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Batman",
+    "location": "Örmegöze Köyü, Organize Sanayi Bölgesi, Necat Nasıroğlu Cad. No:14, Beşiri, Batman",
+    "phone": "+90 488 502 80 81",
+    "email": "polatsanpano72@gmail.com",
+    "website": "https://polatsanpano.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://polatsanpano.com/wp-content/uploads/revslider/home/WhatsApp-Image-2021-06-08-at-15.24.04-4.jpeg"
+  },
+  {
+    "name": "Gezer Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kırklareli",
+    "location": "Yeni Sanayi Sitesi, A-3 Blok No:50, Lüleburgaz, Kırklareli",
+    "phone": "+90 288 412 76 84",
+    "email": "gezer@gezerelektrik.com",
+    "website": "https://www.gezerelektrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gezerelektrik.com/uploads/mf__20210212110508.0img3315jpg.JPG"
+  },
+  {
+    "name": "Boluform Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bolu",
+    "location": "Alpagutbey Mah., Zerdali Sokak, Kanal Yolu No:92, Merkez, Bolu",
+    "phone": "+90 374 243 88 87",
+    "email": "info@boluform.com.tr",
+    "website": "https://boluform.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://boluform.com.tr/tema/genel/uploads/fotogaleri/ali%C5%9Fahin1-1.jpg"
+  },
+  {
+    "name": "Mer-Nak Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Sivas",
+    "location": "Gültepe Mah., 3. Toptancılar Sokak No:2C, MAQAM Ofis, 58080 Merkez, Sivas",
+    "phone": "+90 506 645 77 26",
+    "email": "mer-nak@hotmail.com",
+    "website": "https://www.mernak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/33aaaf_276897e3b7024cf6bf9c94b2e1720b41~mv2.jpg",
+    "services": {
+      "tr": "Yurt içi ve yurt dışı karayolu ticari yük taşımacılığı: komple ve parsiyel yük, açık dorse.",
+      "en": "Domestic and international commercial road freight: full and less-than-truckload freight, open trailers.",
+      "sr": "Domaći i međunarodni drumski prevoz komercijalnog tereta: puni i delimični utovar i otvorene prikolice."
+    }
   }
 ]
