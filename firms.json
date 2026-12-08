@@ -8528,5 +8528,59 @@
       "en": "Household moves, external furniture lifts and intercity moving",
       "sr": "Selidbe domaćinstava, prevoz nameštaja spoljnim liftom i međugradske selidbe"
     }
+  },
+  {
+    "name": "Sarıyıldız Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Yalova",
+    "location": "Süleyman Bey Mah. İstiklal Cad. Turnalar Apt. No:26E, Merkez, Yalova",
+    "phone": "+90 226 812 55 55",
+    "email": "reklam@sariyildiz.com.tr",
+    "website": "https://www.sariyildiz.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sariyildiz.com.tr/data/uploads/gallery/img_6a638536a4f835.94677057_1784907062.jpeg",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Kaditeks",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Adana",
+    "location": "Acıdere OSB Mah. Karacaoğlan Cad. No:4, Sarıçam, Adana",
+    "phone": "+90 322 394 33 34",
+    "email": "info@kaditeks.com.tr",
+    "website": "https://kaditeks.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaditeks.com.tr/images/galeri/kaditeks8-2.jpg"
+  },
+  {
+    "name": "Özkurt Tarım Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi 11. Cadde No:6, Merkez, Karaman",
+    "phone": "+90 338 212 41 61",
+    "email": "ozkurttarim@hotmail.com",
+    "website": "https://ozkurttarim.com.tr/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozkurttarim.com.tr/images/makineler-orta/8.jpg"
+  },
+  {
+    "name": "Tio Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Buca OSB Mah. 2/20 Sokak No:53, Buca, İzmir",
+    "phone": "+90 232 484 33 11",
+    "email": "info@tiomedikal.com",
+    "website": "https://tiomedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tiomedikal.com/assets/video/tio-medikal-tanitim-poster.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

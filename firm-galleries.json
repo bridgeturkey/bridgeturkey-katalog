@@ -14827,5 +14827,109 @@
         "source": "https://guvenevdeneve.com.tr/#galeri"
       }
     ]
+  },
+  "sariyildiz reklam|sariyildiz.com.tr": {
+    "kind": "project",
+    "source": "https://www.sariyildiz.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.sariyildiz.com.tr/data/uploads/gallery/img_6a638536a4f835.94677057_1784907062.jpeg",
+        "source": "https://www.sariyildiz.com.tr/galeri"
+      },
+      {
+        "src": "https://www.sariyildiz.com.tr/data/uploads/gallery/img_6a70680e003168.27018680_1785751566.jpg",
+        "source": "https://www.sariyildiz.com.tr/galeri"
+      },
+      {
+        "src": "https://www.sariyildiz.com.tr/data/uploads/gallery/img_6a5f79fa8a1683.12071340_1784642042.jpg",
+        "source": "https://www.sariyildiz.com.tr/galeri"
+      },
+      {
+        "src": "https://www.sariyildiz.com.tr/data/uploads/gallery/img_6a5f44c3b55961.72530666_1784628419.jpg",
+        "source": "https://www.sariyildiz.com.tr/galeri"
+      },
+      {
+        "src": "https://www.sariyildiz.com.tr/data/uploads/gallery/img_6a9c1b75937713.18230075_1788615541.jpg",
+        "source": "https://www.sariyildiz.com.tr/galeri"
+      }
+    ]
+  },
+  "kaditeks|kaditeks.com.tr": {
+    "kind": "product",
+    "source": "https://kaditeks.com.tr/uretimtesisimiz.html",
+    "photos": [
+      {
+        "src": "https://kaditeks.com.tr/images/galeri/kaditeks8-2.jpg",
+        "source": "https://kaditeks.com.tr/uretimtesisimiz.html"
+      },
+      {
+        "src": "https://kaditeks.com.tr/images/galeri/kaditeks6-2.jpg",
+        "source": "https://kaditeks.com.tr/uretimtesisimiz.html"
+      },
+      {
+        "src": "https://kaditeks.com.tr/images/galeri/kaditeks10-2.jpg",
+        "source": "https://kaditeks.com.tr/uretimtesisimiz.html"
+      },
+      {
+        "src": "https://kaditeks.com.tr/images/galeri/kaditeks12-2.jpg",
+        "source": "https://kaditeks.com.tr/uretimtesisimiz.html"
+      },
+      {
+        "src": "https://kaditeks.com.tr/images/galeri/kaditeks14-2.jpg",
+        "source": "https://kaditeks.com.tr/uretimtesisimiz.html"
+      },
+      {
+        "src": "https://kaditeks.com.tr/images/galeri/kaditeks15-2.jpg",
+        "source": "https://kaditeks.com.tr/uretimtesisimiz.html"
+      }
+    ]
+  },
+  "ozkurt tarim makina|ozkurttarim.com.tr": {
+    "kind": "product",
+    "source": "https://ozkurttarim.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://ozkurttarim.com.tr/images/makineler-orta/8.jpg",
+        "source": "https://ozkurttarim.com.tr/index.html"
+      },
+      {
+        "src": "https://ozkurttarim.com.tr/images/makineler-orta/4.jpg",
+        "source": "https://ozkurttarim.com.tr/index.html"
+      },
+      {
+        "src": "https://ozkurttarim.com.tr/images/makineler-orta/6.jpg",
+        "source": "https://ozkurttarim.com.tr/index.html"
+      },
+      {
+        "src": "https://ozkurttarim.com.tr/images/makineler-orta/7.jpg",
+        "source": "https://ozkurttarim.com.tr/index.html"
+      }
+    ]
+  },
+  "tio medikal|tiomedikal.com": {
+    "kind": "product",
+    "source": "https://tiomedikal.com/",
+    "photos": [
+      {
+        "src": "https://tiomedikal.com/assets/video/tio-medikal-tanitim-poster.jpg",
+        "source": "https://tiomedikal.com/"
+      },
+      {
+        "src": "https://tiomedikal.com/assets/img/urunler/standart-onluk/hero.webp",
+        "source": "https://tiomedikal.com/urunler/onlukler/standart-onluk/"
+      },
+      {
+        "src": "https://tiomedikal.com/assets/img/urunler/kaseler/gallipot-60ml.webp",
+        "source": "https://tiomedikal.com/"
+      },
+      {
+        "src": "https://tiomedikal.com/assets/img/urunler/tepsiler/tray-1000ml.webp",
+        "source": "https://tiomedikal.com/"
+      },
+      {
+        "src": "https://tiomedikal.com/assets/img/haberler/arab-health-2024/hero.webp",
+        "source": "https://tiomedikal.com/haberler/arab-health-2024/"
+      }
+    ]
   }
 }
