@@ -12819,5 +12819,25 @@
         "source": "https://www.arkoz.com.tr/misyon-ve-vizyon/"
       }
     ]
+  },
+  "duzce star reklam|duzcestarreklam.com": {
+    "kind": "project",
+    "source": "https://duzcestarreklam.com/",
+    "photos": [
+      {
+        "src": "https://duzcestarreklam.com/wp-content/themes/starreklam/assets/current/hero/starreklam-magaza-desktop.webp",
+        "source": "https://duzcestarreklam.com/"
+      }
+    ]
+  },
+  "cinar nakliyat|cinarnak.com": {
+    "kind": "project",
+    "source": "https://www.cinarnak.com/",
+    "photos": [
+      {
+        "src": "https://www.cinarnak.com/assets/images/about/2.jpg",
+        "source": "https://www.cinarnak.com/"
+      }
+    ]
   }
 }

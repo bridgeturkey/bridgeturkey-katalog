@@ -7416,5 +7416,38 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.arkoz.com.tr/wp-content/uploads/2019/10/ark_slid_a14.jpg",
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Düzce Star Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Düzce",
+    "location": "Uzunmustafa Mah., Kuyumcuzade Bulvarı, As Taksi Mevkii No:2D, Merkez/Düzce",
+    "phone": "+90 535 211 50 41",
+    "email": "starreklam81@gmail.com",
+    "website": "https://duzcestarreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://duzcestarreklam.com/wp-content/themes/starreklam/assets/current/hero/starreklam-magaza-desktop.webp",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Çınar Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Çorum",
+    "location": "Akkent Mah., Gimat 19. Sok., Nakliyeciler Sitesi D. No:14, Merkez/Çorum",
+    "phone": "+90 364 333 00 27",
+    "email": "merkez@cinarnak.com",
+    "website": "https://www.cinarnak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cinarnak.com/assets/images/about/2.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi karayolu yük taşımacılığı ve parsiyel yük taşıma.",
+      "en": "Domestic road freight and partial-load transport.",
+      "sr": "Domaći drumski prevoz tereta i zbirni transport."
+    }
   }
 ]
