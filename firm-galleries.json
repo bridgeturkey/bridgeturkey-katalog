@@ -17259,5 +17259,41 @@
         "source": "https://gozdemed.com/product/elastik-5-parmak-egzersiz-bant/"
       }
     ]
+  },
+  "nova steel metal|novasteelmetal.com": {
+    "kind": "project",
+    "source": "https://www.novasteelmetal.com/fabrikalarimiz/osmaniye-fabrikasi/",
+    "photos": [
+      {
+        "src": "https://www.novasteelmetal.com/wp-content/uploads/2022/01/Osmaniye-1.jpg",
+        "source": "https://www.novasteelmetal.com/fabrikalarimiz/osmaniye-fabrikasi/"
+      },
+      {
+        "src": "https://www.novasteelmetal.com/wp-content/uploads/2022/01/Osmaniye-11.jpg",
+        "source": "https://www.novasteelmetal.com/fabrikalarimiz/osmaniye-fabrikasi/"
+      },
+      {
+        "src": "https://www.novasteelmetal.com/wp-content/uploads/2022/01/Osmaniye-6.jpg",
+        "source": "https://www.novasteelmetal.com/fabrikalarimiz/osmaniye-fabrikasi/"
+      }
+    ]
+  },
+  "beyteks tekstil|beyteks.com": {
+    "kind": "product",
+    "source": "https://www.beyteks.com/fotograflar.php",
+    "photos": [
+      {
+        "src": "https://www.beyteks.com/beyteks/ambar/koca_fotogal_189dd86d60a150e9530a706bee249c07.jpg",
+        "source": "https://www.beyteks.com/fotograflar.php"
+      },
+      {
+        "src": "https://www.beyteks.com/beyteks/ambar/koca_fotogal_4ae765dd03bcc4028930127ba4f91412.jpg",
+        "source": "https://www.beyteks.com/fotograflar.php"
+      },
+      {
+        "src": "https://www.beyteks.com/beyteks/ambar/koca_fotogal_068b08b6ca02c3580023e4431973113a.jpg",
+        "source": "https://www.beyteks.com/fotograflar.php"
+      }
+    ]
   }
 }
