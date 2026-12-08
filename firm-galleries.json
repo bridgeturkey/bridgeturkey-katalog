@@ -17141,5 +17141,59 @@
         "source": "https://www.sofuogluahsapmobilya.com/"
       }
     ]
+  },
+  "gmd group medikal|gmdgroup.com.tr": {
+    "kind": "product",
+    "source": "https://gmdgroup.com.tr/products/",
+    "photos": [
+      {
+        "src": "https://gmdgroup.com.tr/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-27-at-13.34.34.jpeg",
+        "source": "https://gmdgroup.com.tr/"
+      },
+      {
+        "src": "https://gmdgroup.com.tr/wp-content/uploads/2026/04/Damacryl.png",
+        "source": "https://gmdgroup.com.tr/product/damacryl/"
+      },
+      {
+        "src": "https://gmdgroup.com.tr/wp-content/uploads/2026/04/Damasilk.png",
+        "source": "https://gmdgroup.com.tr/product/damasilk/"
+      }
+    ]
+  },
+  "realstone granit eviye|realstone.com.tr": {
+    "kind": "product",
+    "source": "https://realstone.com.tr/urun-detay/p011-assos-86-xl",
+    "photos": [
+      {
+        "src": "https://realstone.com.tr/admin/uploads/portfolio/thumbs/1000/assos-861.jpg",
+        "source": "https://realstone.com.tr/urun-detay/p011-assos-86-xl"
+      },
+      {
+        "src": "https://realstone.com.tr/admin/uploads/home_abouts/asd.jpg",
+        "source": "https://realstone.com.tr/"
+      }
+    ]
+  },
+  "erz dizayn|erzdizayn.com": {
+    "kind": "project",
+    "source": "https://www.erzdizayn.com/neler-yapiyoruz/",
+    "photos": [
+      {
+        "src": "https://www.erzdizayn.com/wp-content/uploads/2026/11/erzdizayn-proje-26-768x768.webp",
+        "source": "https://www.erzdizayn.com/neler-yapiyoruz/"
+      },
+      {
+        "src": "https://www.erzdizayn.com/wp-content/uploads/2026/11/erzdizayn-proje-27-768x768.webp",
+        "source": "https://www.erzdizayn.com/neler-yapiyoruz/"
+      },
+      {
+        "src": "https://www.erzdizayn.com/wp-content/uploads/2026/11/erzdizayn-proje-32.jpg",
+        "source": "https://www.erzdizayn.com/neler-yapiyoruz/"
+      },
+      {
+        "src": "https://www.erzdizayn.com/wp-content/uploads/2026/11/erzdizayn-proje-9.jpg",
+        "source": "https://www.erzdizayn.com/neler-yapiyoruz/"
+      }
+    ]
   }
 }

@@ -10097,5 +10097,47 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sofuogluahsapmobilya.com/wp-content/uploads/2025/12/mutfaklar-11.jpeg"
+  },
+  {
+    "name": "GMD Group Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "İkitelli OSB Mah., İŞDÖK Sanayi Sitesi 2. Sok., B Blok No:1 B 7, Başakşehir, İstanbul",
+    "phone": "+90 534 644 75 38",
+    "email": "info@gmdgroup.com.tr",
+    "website": "https://gmdgroup.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gmdgroup.com.tr/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-27-at-13.34.34.jpeg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Realstone Granit Eviye",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kırşehir",
+    "location": "Gölhisar Mah., Organize Sanayi Bölgesi, Ahievran Bulv. No:25, Merkez, Kırşehir",
+    "phone": "+90 386 272 10 80",
+    "email": "info@realstone.com.tr",
+    "website": "https://realstone.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://realstone.com.tr/admin/uploads/portfolio/thumbs/1000/assos-861.jpg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Erz Dizayn",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Erzurum",
+    "location": "Kazım Karabekir Paşa Mah., Evliya Çelebi Cad. No:43/A, Yakutiye, Erzurum",
+    "phone": "+90 544 354 47 45",
+    "email": "",
+    "website": "https://www.erzdizayn.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erzdizayn.com/wp-content/uploads/2026/11/erzdizayn-proje-26-768x768.webp",
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]
