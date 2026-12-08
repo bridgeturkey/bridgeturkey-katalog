@@ -8110,5 +8110,32 @@
       "en": "International household and office removals, small household shipments and storage.",
       "sr": "Međunarodne selidbe domaćinstava i kancelarija, prevoz pojedinačnih kućnih predmeta i skladištenje."
     }
+  },
+  {
+    "name": "Özmay Group Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kütahya",
+    "location": "Esenevler Mah. Şehit Erdem Arslan Sok. No:3, Simav, Kütahya",
+    "phone": "+90 546 678 14 12",
+    "email": "info@ozmaygroup.com",
+    "website": "https://ozmaygroup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozmaygroup.com/assets/img/nasa/2.jpeg",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Ersoy Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Adana",
+    "location": "Dağlıoğlu Mah. Şehit Komando Binbaşı Mehmet Duman Blv. No:26 İç Kapı No:21, Seyhan, Adana",
+    "phone": "+90 541 225 84 42",
+    "email": "info@ersoytente.com",
+    "website": "https://www.ersoytente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ersoytente.com/media/uygulamalar/pergola-30.webp"
   }
 ]

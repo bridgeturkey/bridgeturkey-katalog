@@ -14099,5 +14099,65 @@
         "source": "https://hanexpress.com.tr/foto-galeri/"
       }
     ]
+  },
+  "ozmay group tekstil|ozmaygroup.com": {
+    "kind": "project",
+    "source": "https://ozmaygroup.com/",
+    "photos": [
+      {
+        "src": "https://ozmaygroup.com/assets/img/nasa/2.jpeg",
+        "source": "https://ozmaygroup.com/"
+      },
+      {
+        "src": "https://ozmaygroup.com/assets/img/tesis1/2.jpeg",
+        "source": "https://ozmaygroup.com/"
+      },
+      {
+        "src": "https://ozmaygroup.com/assets/img/tesis1/5.jpeg",
+        "source": "https://ozmaygroup.com/"
+      },
+      {
+        "src": "https://ozmaygroup.com/assets/img/tesis1/6.jpeg",
+        "source": "https://ozmaygroup.com/"
+      },
+      {
+        "src": "https://ozmaygroup.com/assets/img/nasa/1.jpeg",
+        "source": "https://ozmaygroup.com/"
+      },
+      {
+        "src": "https://ozmaygroup.com/assets/img/nasa/4.jpeg",
+        "source": "https://ozmaygroup.com/"
+      }
+    ]
+  },
+  "ersoy tente|ersoytente.com": {
+    "kind": "project",
+    "source": "https://www.ersoytente.com/#galeri",
+    "photos": [
+      {
+        "src": "https://www.ersoytente.com/media/uygulamalar/pergola-30.webp",
+        "source": "https://www.ersoytente.com/"
+      },
+      {
+        "src": "https://www.ersoytente.com/media/uygulamalar/pergola-24.webp",
+        "source": "https://www.ersoytente.com/"
+      },
+      {
+        "src": "https://www.ersoytente.com/media/gal-deniz.jpg",
+        "source": "https://www.ersoytente.com/#galeri"
+      },
+      {
+        "src": "https://www.ersoytente.com/media/gal-kafe.jpg",
+        "source": "https://www.ersoytente.com/#galeri"
+      },
+      {
+        "src": "https://www.ersoytente.com/media/gal-ahsap.jpg",
+        "source": "https://www.ersoytente.com/#galeri"
+      },
+      {
+        "src": "https://www.ersoytente.com/media/gal-camcephe.jpg",
+        "source": "https://www.ersoytente.com/#galeri"
+      }
+    ]
   }
 }
