@@ -12891,5 +12891,35 @@
         "source": "https://osimo.com.tr/tr/"
       }
     ]
+  },
+  "eoc mimarlik|eocmimarlik.com": {
+    "kind": "project",
+    "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/",
+    "photos": [
+      {
+        "src": "https://eocmimarlik.com/wp-content/uploads/2026/10/cemilusta-meydan-7542.webp",
+        "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/"
+      },
+      {
+        "src": "https://eocmimarlik.com/wp-content/uploads/2026/10/cemilusta-meydan-7543.webp",
+        "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/"
+      },
+      {
+        "src": "https://eocmimarlik.com/wp-content/uploads/2026/10/cemilusta-meydan-7550.webp",
+        "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/"
+      },
+      {
+        "src": "https://eocmimarlik.com/wp-content/uploads/2026/10/cemilusta-meydan-7540.webp",
+        "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/"
+      },
+      {
+        "src": "https://eocmimarlik.com/wp-content/uploads/2026/10/cemilusta-meydan-7555.webp",
+        "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/"
+      },
+      {
+        "src": "https://eocmimarlik.com/wp-content/uploads/2026/10/cemilusta-meydan-7511.webp",
+        "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/"
+      }
+    ]
   }
 }
