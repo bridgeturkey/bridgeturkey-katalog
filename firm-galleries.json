@@ -16363,5 +16363,23 @@
         "source": "https://kumcuahsap.com/ahsap-kapilar/"
       }
     ]
+  },
+  "sevincler saglik urunleri · giggles|giggles.com.tr": {
+    "kind": "product",
+    "source": "https://giggles.com.tr/urunler/yetiskin-bakim",
+    "photos": [
+      {
+        "src": "https://giggles.com.tr/images/adult-pants/jumbo-family.webp",
+        "source": "https://giggles.com.tr/urunler/yetiskin-bakim/yetiskin-emici-kulot"
+      },
+      {
+        "src": "https://giggles.com.tr/images/adult-care/hasta-bezi.png",
+        "source": "https://giggles.com.tr/urunler/yetiskin-bakim"
+      },
+      {
+        "src": "https://giggles.com.tr/images/adult-care/yatak-ortu.png",
+        "source": "https://giggles.com.tr/urunler/yetiskin-bakim"
+      }
+    ]
   }
 }
