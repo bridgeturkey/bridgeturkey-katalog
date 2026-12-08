@@ -16273,5 +16273,27 @@
         "source": "https://bytat.com.tr/urun-detay/geleneksel-bayburt-kavurma"
       }
     ]
+  },
+  "luxora mutfak mobilya|luxoramutfakmobilya.com": {
+    "kind": "project",
+    "source": "https://luxoramutfakmobilya.com/galeri/",
+    "photos": [
+      {
+        "src": "https://luxoramutfakmobilya.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-11.20.39-1.jpeg",
+        "source": "https://luxoramutfakmobilya.com/galeri/"
+      },
+      {
+        "src": "https://luxoramutfakmobilya.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-11.20.36-2.jpeg",
+        "source": "https://luxoramutfakmobilya.com/galeri/"
+      },
+      {
+        "src": "https://luxoramutfakmobilya.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-11.20.35-1.jpeg",
+        "source": "https://luxoramutfakmobilya.com/galeri/"
+      },
+      {
+        "src": "https://luxoramutfakmobilya.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-10-at-11.20.35.jpeg",
+        "source": "https://luxoramutfakmobilya.com/galeri/"
+      }
+    ]
   }
 }
