@@ -15629,5 +15629,23 @@
         "source": "https://urfatabela.com/"
       }
     ]
+  },
+  "point · nisantasi ortopedi|pointortopedi.com": {
+    "kind": "product",
+    "source": "https://pointortopedi.com/ortopedik",
+    "photos": [
+      {
+        "src": "https://pointortopedi.com/image/catalog/point/knee-hip-group-02.png",
+        "source": "https://pointortopedi.com/ortopedik"
+      },
+      {
+        "src": "https://pointortopedi.com/image/catalog/ayak-bilek-grubu-01.jpg",
+        "source": "https://pointortopedi.com/ortopedik"
+      },
+      {
+        "src": "https://pointortopedi.com/image/catalog/knee-hip-group-01.jpg",
+        "source": "https://pointortopedi.com/ortopedik"
+      }
+    ]
   }
 }
