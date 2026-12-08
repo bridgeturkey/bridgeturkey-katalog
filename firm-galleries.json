@@ -16381,5 +16381,59 @@
         "source": "https://giggles.com.tr/urunler/yetiskin-bakim"
       }
     ]
+  },
+  "olcabey mimarlik muhendislik|olcabey.com": {
+    "kind": "project",
+    "source": "https://www.olcabey.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.olcabey.com/modules/portfolio/dataimages/IMG_FA82F1-9F6E98-C1EF80-730658-F7BF49-BD655C.jpg",
+        "source": "https://www.olcabey.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.olcabey.com/modules/portfolio/dataimages/IMG_3D3759-50A36B-AF4263-8C1A9E-3AA5FA-8D75F5.jpg",
+        "source": "https://www.olcabey.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.olcabey.com/modules/portfolio/dataimages/IMG_87DC8E-D2588D-5234F0-1BEE41-490CFB-B7379F.jpg",
+        "source": "https://www.olcabey.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.olcabey.com/modules/portfolio/dataimages/IMG_7FCCCF-6328AA-549906-C249B4-1AE02A-073883.jpg",
+        "source": "https://www.olcabey.com/projelerimiz/"
+      }
+    ]
+  },
+  "elteksan elektronik|elteksanelektronik.com.tr": {
+    "kind": "project",
+    "source": "https://www.elteksanelektronik.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.elteksanelektronik.com.tr/assets/img/elektronik-kart-tamiri-gallery-category-133.webp",
+        "source": "https://www.elteksanelektronik.com.tr/galeri"
+      },
+      {
+        "src": "https://www.elteksanelektronik.com.tr/assets/img/motor-surucu-tamiri-gallery-category-437.webp",
+        "source": "https://www.elteksanelektronik.com.tr/galeri"
+      },
+      {
+        "src": "https://www.elteksanelektronik.com.tr/assets/img/kontrol-panel-tamiri-bakimi-ve-onarimi-gallery-category-299.webp",
+        "source": "https://www.elteksanelektronik.com.tr/galeri"
+      },
+      {
+        "src": "https://www.elteksanelektronik.com.tr/assets/img/ups-kesintisiz-guc-kaynagi-tamiri-gallery-category-662.webp",
+        "source": "https://www.elteksanelektronik.com.tr/galeri"
+      }
+    ]
+  },
+  "donmaksan|donmaksan.com.tr": {
+    "kind": "project",
+    "source": "https://www.donmaksan.com.tr/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/9f6563_f8fbb23326d64bdea92cfcd43ff215d7~mv2.png",
+        "source": "https://www.donmaksan.com.tr/"
+      }
+    ]
   }
 }

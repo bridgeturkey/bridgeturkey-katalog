@@ -9533,5 +9533,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://giggles.com.tr/images/adult-pants/jumbo-family.webp"
+  },
+  {
+    "name": "Olçabey Mimarlık Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Niğde",
+    "location": "Kale Mah., Dr. Sami Yağız Cad., Akkaş Apt. Daire:1, Merkez, Niğde",
+    "phone": "+90 506 035 51 51",
+    "email": "info@olcabey.com",
+    "website": "https://www.olcabey.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.olcabey.com/modules/portfolio/dataimages/IMG_FA82F1-9F6E98-C1EF80-730658-F7BF49-BD655C.jpg"
+  },
+  {
+    "name": "Elteksan Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "Ostim OSB, Cevat Dündar Cad., Kavacıklı İş Merkezi No:15/27, Yenimahalle, Ankara",
+    "phone": "+90 312 385 85 37",
+    "email": "info@elteksanelektronik.com.tr",
+    "website": "https://www.elteksanelektronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elteksanelektronik.com.tr/assets/img/elektronik-kart-tamiri-gallery-category-133.webp"
+  },
+  {
+    "name": "Dönmaksan",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "4. Organize Sanayi Bölgesi, Büyükkayacık Mah., 416. Sok., Selçuklu, Konya",
+    "phone": "+90 332 444 44 05",
+    "email": "info@donmaksan.com.tr",
+    "website": "https://www.donmaksan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/9f6563_f8fbb23326d64bdea92cfcd43ff215d7~mv2.png"
   }
 ]
