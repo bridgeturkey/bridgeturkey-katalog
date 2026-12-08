@@ -14565,5 +14565,85 @@
         "source": "https://www.koncapeyzaj.com/calismalarimiz"
       }
     ]
+  },
+  "kalenur branda tente|kalenurbrandatente.com.tr": {
+    "kind": "project",
+    "source": "https://www.kalenurbrandatente.com.tr/uygulamalar",
+    "photos": [
+      {
+        "src": "https://www.kalenurbrandatente.com.tr/storage/applications/web/uyg-0035/uyg-0035-img-0010-md.webp",
+        "source": "https://www.kalenurbrandatente.com.tr/uygulamalar"
+      },
+      {
+        "src": "https://www.kalenurbrandatente.com.tr/storage/applications/web/uyg-0006/uyg-0006-img-0041-md.webp",
+        "source": "https://www.kalenurbrandatente.com.tr/uygulamalar"
+      },
+      {
+        "src": "https://www.kalenurbrandatente.com.tr/storage/applications/web/uyg-0003/uyg-0003-img-0017-lg.webp",
+        "source": "https://www.kalenurbrandatente.com.tr/uygulamalar/hande-eczanesi-mafsalli-tente-uygulamasi"
+      },
+      {
+        "src": "https://www.kalenurbrandatente.com.tr/storage/applications/web/uyg-0020/uyg-0020-img-0087-md.webp",
+        "source": "https://www.kalenurbrandatente.com.tr/uygulamalar"
+      },
+      {
+        "src": "https://www.kalenurbrandatente.com.tr/storage/applications/web/uyg-0024/uyg-0024-img-0101-md.webp",
+        "source": "https://www.kalenurbrandatente.com.tr/uygulamalar"
+      },
+      {
+        "src": "https://www.kalenurbrandatente.com.tr/storage/applications/web/uyg-0022/uyg-0022-img-0089-md.webp",
+        "source": "https://www.kalenurbrandatente.com.tr/uygulamalar"
+      }
+    ]
+  },
+  "gokkan oto|gokkanotomotiv.com": {
+    "kind": "project",
+    "source": "https://gokkanotomotiv.com/#gallery",
+    "photos": [
+      {
+        "src": "https://gokkanotomotiv.com/assets/hero_pc.webp",
+        "source": "https://gokkanotomotiv.com/#gallery"
+      }
+    ]
+  },
+  "gencer tekstil|gencertekstil.com": {
+    "kind": "product",
+    "source": "https://gencertekstil.com/",
+    "photos": [
+      {
+        "src": "https://gencertekstil.com//uploads/slider_1777142291_48aba031.jpg",
+        "source": "https://gencertekstil.com/"
+      },
+      {
+        "src": "https://gencertekstil.com//uploads/news_1777272083_cc130ab2.jpg",
+        "source": "https://gencertekstil.com/"
+      },
+      {
+        "src": "https://gencertekstil.com//uploads/branch_1777031432_b22935a5.jpg",
+        "source": "https://gencertekstil.com/sube-detay.php?id=2"
+      }
+    ]
+  },
+  "gokhan elektronik|gokhanelektronik.com.tr": {
+    "kind": "product",
+    "source": "https://www.gokhanelektronik.com.tr/tr/kurumsal",
+    "photos": [
+      {
+        "src": "https://www.gokhanelektronik.com.tr/images/IMG-1893.jpg",
+        "source": "https://www.gokhanelektronik.com.tr/tr/kurumsal"
+      },
+      {
+        "src": "https://www.gokhanelektronik.com.tr/images/2016zuch1.jpg",
+        "source": "https://www.gokhanelektronik.com.tr/tr/kurumsal"
+      },
+      {
+        "src": "https://www.gokhanelektronik.com.tr/images/2017.jpg",
+        "source": "https://www.gokhanelektronik.com.tr/tr/kurumsal"
+      },
+      {
+        "src": "https://www.gokhanelektronik.com.tr/images/2017HOMEX.jpg",
+        "source": "https://www.gokhanelektronik.com.tr/tr/kurumsal"
+      }
+    ]
   }
 }
