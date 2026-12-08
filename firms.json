@@ -7449,5 +7449,19 @@
       "en": "Domestic road freight and partial-load transport.",
       "sr": "Domaći drumski prevoz tereta i zbirni transport."
     }
+  },
+  {
+    "name": "Lida İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Tekstil OSB, 101. Cad. No:23, Merkez/Uşak",
+    "phone": "+90 276 266 80 66",
+    "email": "info@lidaiplik.com",
+    "website": "https://www.lidaiplik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lidaiplik.com/ykimg/slider/ekran-alintisi_1.jpg",
+    "sector_sr": "Tekstil i odeća"
   }
 ]

@@ -12839,5 +12839,35 @@
         "source": "https://www.cinarnak.com/"
       }
     ]
+  },
+  "lida iplik|lidaiplik.com": {
+    "kind": "product",
+    "source": "https://www.lidaiplik.com/",
+    "photos": [
+      {
+        "src": "https://www.lidaiplik.com/ykimg/slider/ekran-alintisi_1.jpg",
+        "source": "https://www.lidaiplik.com/"
+      },
+      {
+        "src": "https://www.lidaiplik.com/ykimg/slider/ekran-alintisi.jpg",
+        "source": "https://www.lidaiplik.com/"
+      },
+      {
+        "src": "https://www.lidaiplik.com/ykimg/gallery/tanitim-filmi-00-00-00-00-still001.jpg",
+        "source": "https://www.lidaiplik.com/"
+      },
+      {
+        "src": "https://www.lidaiplik.com/ykimg/gallery/tanitim-filmi-00-02-27-42-still010.jpg",
+        "source": "https://www.lidaiplik.com/"
+      },
+      {
+        "src": "https://www.lidaiplik.com/ykimg/gallery/ekran-alintisi63.jpg",
+        "source": "https://www.lidaiplik.com/"
+      },
+      {
+        "src": "https://www.lidaiplik.com/ykimg/products/m_16.jpg",
+        "source": "https://www.lidaiplik.com/"
+      }
+    ]
   }
 }
