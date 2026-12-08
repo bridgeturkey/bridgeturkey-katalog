@@ -13527,5 +13527,35 @@
         "source": "https://www.enginbranda.com.tr/galeri.html"
       }
     ]
+  },
+  "ikizler aydinlatma|ikizleraydinlatma.com": {
+    "kind": "project",
+    "source": "https://www.ikizleraydinlatma.com/referanslar",
+    "photos": [
+      {
+        "src": "https://www.ikizleraydinlatma.com/upload/orta_otel.jpg",
+        "source": "https://www.ikizleraydinlatma.com/"
+      },
+      {
+        "src": "https://www.ikizleraydinlatma.com/upload/orta_temizoda.jpg",
+        "source": "https://www.ikizleraydinlatma.com/"
+      },
+      {
+        "src": "https://www.ikizleraydinlatma.com/upload/orta_DSC8279.jpg",
+        "source": "https://www.ikizleraydinlatma.com/"
+      },
+      {
+        "src": "https://www.ikizleraydinlatma.com/upload/orta_perakende.png",
+        "source": "https://www.ikizleraydinlatma.com/"
+      },
+      {
+        "src": "https://www.ikizleraydinlatma.com/upload/orta_RF_TR-Gaziantep-%C5%9Eehir-hastanesi-HO_%C4%B0Q-Eminent3.jpg",
+        "source": "https://www.ikizleraydinlatma.com/referanslar"
+      },
+      {
+        "src": "https://www.ikizleraydinlatma.com/upload/orta_RF_TR-Gaziantep-%C5%9Eehir-hastanesi-HO_%C4%B0Q-Eminent.jpg",
+        "source": "https://www.ikizleraydinlatma.com/referanslar"
+      }
+    ]
   }
 }
