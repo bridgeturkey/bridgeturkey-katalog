@@ -13371,5 +13371,41 @@
         "source": "https://www.atasoygroup.com/projeler"
       }
     ]
+  },
+  "oto deniz|arabaparca.tr": {
+    "kind": "project",
+    "source": "https://arabaparca.tr/",
+    "photos": [
+      {
+        "src": "https://arabaparca.tr/assets/images/dukkan-dis-1.png",
+        "source": "https://arabaparca.tr/"
+      },
+      {
+        "src": "https://arabaparca.tr/assets/images/malzemeler-1.jpeg",
+        "source": "https://arabaparca.tr/"
+      }
+    ]
+  },
+  "gozde oto|gozdeototokat.com.tr": {
+    "kind": "project",
+    "source": "https://gozdeototokat.com.tr/",
+    "photos": [
+      {
+        "src": "https://gozdeototokat.com.tr/images/galeri/h7.jpeg",
+        "source": "https://gozdeototokat.com.tr/"
+      },
+      {
+        "src": "https://gozdeototokat.com.tr/images/galeri/h2.jpeg",
+        "source": "https://gozdeototokat.com.tr/"
+      },
+      {
+        "src": "https://gozdeototokat.com.tr/images/galeri/h4.jpeg",
+        "source": "https://gozdeototokat.com.tr/"
+      },
+      {
+        "src": "https://gozdeototokat.com.tr/images/galeri/h1-2-.jpg",
+        "source": "https://gozdeototokat.com.tr/"
+      }
+    ]
   }
 }

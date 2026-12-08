@@ -7715,5 +7715,31 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.atasoygroup.com/upload/projeler/1jpg-3a8.jpg",
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Oto Deniz",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sivas",
+    "location": "Gültepe Mahallesi, 35. Sanayi Sokak No:6B, Merkez/Sivas",
+    "phone": "+90 346 228 17 18",
+    "email": "otodenizmuhendislikyedekparca@gmail.com",
+    "website": "https://arabaparca.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arabaparca.tr/assets/images/dukkan-dis-1.png"
+  },
+  {
+    "name": "Gözde Oto",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Tokat",
+    "location": "Yeniyurt Mahallesi, Sanayi Sitesi, Acentalar Blok No:54, Merkez/Tokat",
+    "phone": "+90 356 214 99 17",
+    "email": "",
+    "website": "https://gozdeototokat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gozdeototokat.com.tr/images/galeri/h7.jpeg"
   }
 ]
