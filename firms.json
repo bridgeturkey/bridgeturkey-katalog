@@ -8272,5 +8272,32 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.trabzontarim.com.tr/upload/1733745942.jpg"
+  },
+  {
+    "name": "Tabela Türk",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kocaeli",
+    "location": "Köşklü Çeşme Mah. İstanbul Cad. No:63, Gebze, Kocaeli",
+    "phone": "+90 262 642 13 42",
+    "email": "tt@tabelaturk.com.tr",
+    "website": "https://tabelaturk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tabelaturk.com.tr/assets/images/tabelaturk/tabela/1930-x-media-art-museum-aluminyum-isikli-kutu-harf-805.jpg"
+  },
+  {
+    "name": "Innovres",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Kazlıçeşme Mah. 245. Sok. No:5, Biruni Teknopark, Zeytinburnu, İstanbul",
+    "phone": "+90 546 930 95 20",
+    "email": "info@innovres.com.tr",
+    "website": "https://innovres.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://innovres.com.tr/api/media/media/2026/374594eb22084a8580262452.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

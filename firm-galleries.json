@@ -14447,5 +14447,41 @@
         "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz"
       }
     ]
+  },
+  "tabela turk|tabelaturk.com.tr": {
+    "kind": "project",
+    "source": "https://tabelaturk.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://tabelaturk.com.tr/assets/images/tabelaturk/tabela/1930-x-media-art-museum-aluminyum-isikli-kutu-harf-805.jpg",
+        "source": "https://tabelaturk.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://tabelaturk.com.tr/assets/images/tabelaturk/tabela/1768-the-stay-hotel-aluminyum-isikli-kutu-harf-943.jpg",
+        "source": "https://tabelaturk.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://tabelaturk.com.tr/assets/images/tabelaturk/about/tesis-bina-cephe-1791539950.webp",
+        "source": "https://tabelaturk.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "innovres|innovres.com.tr": {
+    "kind": "project",
+    "source": "https://innovres.com.tr/blog/innovres-expomed-euraisa-fuarinda",
+    "photos": [
+      {
+        "src": "https://innovres.com.tr/api/media/media/2026/374594eb22084a8580262452.webp",
+        "source": "https://innovres.com.tr/blog/innovres-expomed-euraisa-fuarinda"
+      },
+      {
+        "src": "https://innovres.com.tr/api/media/media/2026/cc05bb4b87f34c778d247ceb.webp",
+        "source": "https://innovres.com.tr/blog/innovres-expomed-euraisa-fuarinda"
+      },
+      {
+        "src": "https://innovres.com.tr/api/media/media/2026/1d12b16bb6a7475587055a37.webp",
+        "source": "https://innovres.com.tr/blog/innovres-expomed-euraisa-fuarinda"
+      }
+    ]
   }
 }
