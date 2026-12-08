@@ -8877,5 +8877,19 @@
       "en": "Domestic and international commercial road freight: full and less-than-truckload freight, open trailers.",
       "sr": "Domaći i međunarodni drumski prevoz komercijalnog tereta: puni i delimični utovar i otvorene prikolice."
     }
+  },
+  {
+    "name": "Medikaliste · Helvacıoğlu",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Edirne",
+    "location": "Büyük Cami Mah., Efes Ticaret Merkezi A/14, Keşan, Edirne",
+    "phone": "444 2 132",
+    "email": "info@medikaliste.com",
+    "website": "https://medikaliste.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.myikas.com/images/theme-images/c18e6387-a3a8-4e42-a243-10f5debf9bbe/image_1080.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

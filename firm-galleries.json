@@ -15419,5 +15419,15 @@
         "source": "https://www.mernak.com.tr/"
       }
     ]
+  },
+  "medikaliste · helvacioglu|medikaliste.com": {
+    "kind": "project",
+    "source": "https://medikaliste.com/pages/hakkimizda",
+    "photos": [
+      {
+        "src": "https://cdn.myikas.com/images/theme-images/c18e6387-a3a8-4e42-a243-10f5debf9bbe/image_1080.webp",
+        "source": "https://medikaliste.com/pages/hakkimizda"
+      }
+    ]
   }
 }
