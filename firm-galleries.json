@@ -13037,5 +13037,61 @@
         "source": "https://karemkaucuk.com/otomotiv"
       }
     ]
+  },
+  "ferre · femas metal|ferre.com.tr": {
+    "kind": "product",
+    "source": "https://ferreinternational.com/en/products/built-in-hobs",
+    "photos": [
+      {
+        "src": "https://ferreinternational.com/uploads/Products/Build%20in%20Hobs/BASIC/60/294158f8-17f3-4c9d-8acd-51bad62344aeBL021W2P002-1.jpg",
+        "source": "https://ferreinternational.com/en/products/built-in-hobs"
+      },
+      {
+        "src": "https://ferreinternational.com/uploads/Products/Build%20in%20Hobs/SQUARE/60/435650a5-effe-4655-931e-eeaeebadd25eSC205W2P029-1.jpg",
+        "source": "https://ferreinternational.com/en/products/built-in-hobs"
+      },
+      {
+        "src": "https://ferreinternational.com/uploads/Products/Build%20in%20Hobs/ROUND/60/858c44f3-0bbc-4bef-a079-c3416bb3a99aCC3852P021-1.jpg",
+        "source": "https://ferreinternational.com/en/products/built-in-hobs"
+      },
+      {
+        "src": "https://ferreinternational.com/uploads/Products/Built%20in%20Ovens/LINEA/QX/6c2720fd-ed9e-4e79-895c-ca3cb544cca9QX-LINEAELITE-TIMER-1.jpg",
+        "source": "https://ferreinternational.com/en/products/built-in-ovens"
+      },
+      {
+        "src": "https://ferreinternational.com/uploads/Products/Built%20in%20Ovens/LOTUS/QG/3d3095bd-640b-4350-845f-3f1454435ea8QGLOTUS2DG-GPRIME-ECO-TIMER-1.jpg",
+        "source": "https://ferreinternational.com/en/products/built-in-ovens"
+      }
+    ]
+  },
+  "rize ahsap|rizeahsap.com": {
+    "kind": "project",
+    "source": "https://www.rizeahsap.com/referanslarimiz/",
+    "photos": [
+      {
+        "src": "https://www.rizeahsap.com/resim/IMG_0052.jpg",
+        "source": "https://www.rizeahsap.com/referanslarimiz/"
+      },
+      {
+        "src": "https://www.rizeahsap.com/resim/rize-cayeli-160m2-ahsap-ev-1.jpg",
+        "source": "https://www.rizeahsap.com/referanslarimiz/"
+      },
+      {
+        "src": "https://www.rizeahsap.com/resim/rize-cayeli-kaptanpasa-ahsap-ev-1.jpg",
+        "source": "https://www.rizeahsap.com/referanslarimiz/"
+      },
+      {
+        "src": "https://www.rizeahsap.com/resim/artvin-savsat-ahsap-ev-1.jpg",
+        "source": "https://www.rizeahsap.com/referanslarimiz/"
+      },
+      {
+        "src": "https://www.rizeahsap.com/resim/IMG_0044.jpg",
+        "source": "https://www.rizeahsap.com/referanslarimiz/"
+      },
+      {
+        "src": "https://www.rizeahsap.com/resim/camlihemsin-ahsap-ev.jpg",
+        "source": "https://www.rizeahsap.com/referanslarimiz/"
+      }
+    ]
   }
 }
