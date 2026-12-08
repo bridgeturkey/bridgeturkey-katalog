@@ -14711,5 +14711,27 @@
         "source": "https://www.turevmedikal.com.tr/haberler/expomed-eurasia-2026.php"
       }
     ]
+  },
+  "ortonom medikal|ortonom.com.tr": {
+    "kind": "project",
+    "source": "https://ortonommedical.com/new/expomed-2026-fuar/",
+    "photos": [
+      {
+        "src": "https://ortonommedical.com/wp-content/uploads/2026/05/27b4f5f1-4303-4ff9-b571-6dc9865bba0a.jpeg",
+        "source": "https://ortonommedical.com/new/expomed-2026-fuar/"
+      },
+      {
+        "src": "https://ortonommedical.com/wp-content/uploads/2026/05/a1788239-52c9-4d60-a082-134a13a6410e-1024x768.jpeg",
+        "source": "https://ortonommedical.com/new/expomed-2026-fuar/"
+      },
+      {
+        "src": "https://ortonommedical.com/wp-content/uploads/2026/05/d2102d5f-1b26-4254-b9d2-bff26e3cd682-1024x768.jpeg",
+        "source": "https://ortonommedical.com/new/expomed-2026-fuar/"
+      },
+      {
+        "src": "https://ortonommedical.com/wp-content/uploads/2026/05/2ccce9f7-a71d-4c28-b9fc-04dcb6c4acad-1024x768.jpeg",
+        "source": "https://ortonommedical.com/new/expomed-2026-fuar/"
+      }
+    ]
   }
 }
