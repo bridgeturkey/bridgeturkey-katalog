@@ -16475,5 +16475,33 @@
         "source": "https://www.kalereklamajans.com/"
       }
     ]
+  },
+  "sekuro plastik ambalaj|sekuro.com.tr": {
+    "kind": "project",
+    "source": "https://sekuro.com.tr/tr/yeni-fabrikamiz-bozuyuk-te",
+    "photos": [
+      {
+        "src": "https://sekuro.com.tr/uploads/1496056370.jpg",
+        "source": "https://sekuro.com.tr/tr/yeni-fabrikamiz-bozuyuk-te"
+      },
+      {
+        "src": "https://sekuro.com.tr/uploads/1496057453.jpg",
+        "source": "https://sekuro.com.tr/tr/urunler"
+      },
+      {
+        "src": "https://sekuro.com.tr/uploads/1496057552.jpg",
+        "source": "https://sekuro.com.tr/tr/urunler"
+      }
+    ]
+  },
+  "baypa mobilya|baypamobilya.com": {
+    "kind": "project",
+    "source": "https://baypamobilya.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://baypamobilya.com/wp-content/uploads/2026/05/IMG_1214-1024x576.jpg",
+        "source": "https://baypamobilya.com/hakkimizda/"
+      }
+    ]
   }
 }
