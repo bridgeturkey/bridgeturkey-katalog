@@ -16975,5 +16975,85 @@
         "source": "https://yuksekovaevdeneve.com.tr/galeri"
       }
     ]
+  },
+  "tandogan tugla|tandogantoprak.com.tr": {
+    "kind": "product",
+    "source": "https://www.tandogantoprak.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.tandogantoprak.com.tr/tema/kurumsal/uploads/fotogaleri/diger/tt2.jpeg",
+        "source": "https://www.tandogantoprak.com.tr/"
+      },
+      {
+        "src": "https://www.tandogantoprak.com.tr/tema/kurumsal/uploads/fotogaleri/diger/tt1_1.jpeg",
+        "source": "https://www.tandogantoprak.com.tr/"
+      },
+      {
+        "src": "https://www.tandogantoprak.com.tr/tema/kurumsal/uploads/fotogaleri/diger/tt10.jpeg",
+        "source": "https://www.tandogantoprak.com.tr/"
+      },
+      {
+        "src": "https://www.tandogantoprak.com.tr/tema/kurumsal/uploads/fotogaleri/diger/tt4.jpeg",
+        "source": "https://www.tandogantoprak.com.tr/"
+      }
+    ]
+  },
+  "cakir insaat · boyabat|sinopcakirinsaat.com": {
+    "kind": "project",
+    "source": "https://www.sinopcakirinsaat.com/Kategori/tamamlanan-projeler.html",
+    "photos": [
+      {
+        "src": "https://www.sinopcakirinsaat.com/tema/insaat/uploads/projeler/IMG-20200522-WA0037.jpg",
+        "source": "https://www.sinopcakirinsaat.com/Proje/mumin-aga-sitesi.html"
+      },
+      {
+        "src": "https://www.sinopcakirinsaat.com/tema/insaat/uploads/projeler/5877fa1e59.jpg",
+        "source": "https://www.sinopcakirinsaat.com/Proje/camlica-a-blok.html"
+      },
+      {
+        "src": "https://www.sinopcakirinsaat.com/tema/insaat/uploads/projeler/76dab45c6f.jpg",
+        "source": "https://www.sinopcakirinsaat.com/Proje/dsi-insaat.html"
+      },
+      {
+        "src": "https://www.sinopcakirinsaat.com/tema/insaat/uploads/projeler/WhatsApp_Image_2021-01-08_at_10.16.13.jpeg",
+        "source": "https://www.sinopcakirinsaat.com/Kategori/tamamlanan-projeler.html"
+      }
+    ]
+  },
+  "basari plastik|basariplastik.com.tr": {
+    "kind": "product",
+    "source": "https://basariplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://basariplastik.com.tr/uploads/urunler/large/1_15.jpg",
+        "source": "https://basariplastik.com.tr/urun-detay-BP-1650-Kristal-Kutu"
+      },
+      {
+        "src": "https://basariplastik.com.tr/uploads/urunler/diger/large/60edfd2a9de67.jpg",
+        "source": "https://basariplastik.com.tr/urun-detay-BP-1500-Kristal-Kutu"
+      },
+      {
+        "src": "https://basariplastik.com.tr/uploads/urunler/large/1_12.jpg",
+        "source": "https://basariplastik.com.tr/urun-detay-2-Lt-Desenli-Pet-Kavanoz-Agiz-Capi-110mm-"
+      }
+    ]
+  },
+  "genoray turkiye|tur.genoray.com": {
+    "kind": "product",
+    "source": "https://tur.genoray.com/product",
+    "photos": [
+      {
+        "src": "https://cdn.prod.website-files.com/6a55a2abe26e45d3d57f4d0f/6a62d4f7248cc8e4b018afbf_summary_detail_2%201.png",
+        "source": "https://www.genoray.com/en/products/medical/c-arm/belliger-ace"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/6a55a2abe26e45d3d57f4d0f/6a5db1fd5ac4b1774d614dd7_img_easy_content.png",
+        "source": "https://www.genoray.com/en/products/medical/c-arm/oscar-prime"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/6a55a2abe26e45d3d57f4d0f/6a62d62af55a11e63fdba5c0_summary_detail_3%201.png",
+        "source": "https://www.genoray.com/en/products/medical/mammography/hestia"
+      }
+    ]
   }
 }

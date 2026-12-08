@@ -9962,5 +9962,61 @@
       "en": "Household removals, intercity moves, office moves and small household-item transport.",
       "sr": "Selidbe domaćinstava i kancelarija, međugradske selidbe i prevoz manjih količina kućnih stvari."
     }
+  },
+  {
+    "name": "Tandoğan Tuğla",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sinop",
+    "location": "Salar Köyü mevkii, Kastamonu Karayolu 13. km, Boyabat, Sinop",
+    "phone": "+90 505 783 96 14",
+    "email": "",
+    "website": "https://www.tandogantoprak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tandogantoprak.com.tr/tema/kurumsal/uploads/fotogaleri/diger/tt2.jpeg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Çakır İnşaat · Boyabat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sinop",
+    "location": "Zincirlikuyu Mah., Eski Belediye arkası No:6, Boyabat, Sinop",
+    "phone": "+90 546 407 66 73",
+    "email": "info@sinopcakirinsaat.com",
+    "website": "https://www.sinopcakirinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sinopcakirinsaat.com/tema/insaat/uploads/projeler/IMG-20200522-WA0037.jpg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Başarı Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Çankırı",
+    "location": "Organize Sanayi Bölgesi, 3. Cad. No:12, Şabanözü, Çankırı",
+    "phone": "+90 376 518 18 02",
+    "email": "info@basariplastik.com.tr",
+    "website": "https://basariplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://basariplastik.com.tr/uploads/urunler/large/1_15.jpg",
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Genoray Türkiye",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "İçerenköy Mah., Eryılmazlar Sok., Şişikler İş Hanı No:10/4, 34752 Ataşehir, İstanbul",
+    "phone": "+90 216 463 57 37",
+    "email": "genorayturkiye@genoray.com",
+    "website": "https://tur.genoray.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.prod.website-files.com/6a55a2abe26e45d3d57f4d0f/6a62d4f7248cc8e4b018afbf_summary_detail_2%201.png",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
