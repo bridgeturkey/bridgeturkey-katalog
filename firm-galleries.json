@@ -15525,5 +15525,69 @@
         "source": "https://electro-motor.com/uretim-analiz-prototipleme/"
       }
     ]
+  },
+  "cakmakoglu mobilya|cakmakoglumobilya.com": {
+    "kind": "project",
+    "source": "https://cakmakoglumobilya.com/#galeri",
+    "photos": [
+      {
+        "src": "https://cakmakoglumobilya.com/images/isyeri-dekorasyon3.webp",
+        "source": "https://cakmakoglumobilya.com/#galeri"
+      },
+      {
+        "src": "https://cakmakoglumobilya.com/images/salon-dekorasyon.webp",
+        "source": "https://cakmakoglumobilya.com/#galeri"
+      },
+      {
+        "src": "https://cakmakoglumobilya.com/images/yatak-odasi-dekorasyon.webp",
+        "source": "https://cakmakoglumobilya.com/#galeri"
+      }
+    ]
+  },
+  "somay plastik|somayplastik.com.tr": {
+    "kind": "project",
+    "source": "https://somayplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://somayplastik.com.tr/wp-content/uploads/2018/06/asdas.jpg",
+        "source": "https://somayplastik.com.tr/"
+      },
+      {
+        "src": "https://somayplastik.com.tr/wp-content/uploads/2018/05/smysl11.jpg",
+        "source": "https://somayplastik.com.tr/"
+      }
+    ]
+  },
+  "sivas akdogan vinc|akdoganvinc.com.tr": {
+    "kind": "project",
+    "source": "https://www.akdoganvinc.com.tr/hizmetlerimiz/agir-nakliyat",
+    "photos": [
+      {
+        "src": "https://www.akdoganvinc.com.tr/uploads/b/agirnakliyat-261106-d0a9e12ca3.webp",
+        "source": "https://www.akdoganvinc.com.tr/hizmetlerimiz/agir-nakliyat"
+      },
+      {
+        "src": "https://www.akdoganvinc.com.tr/uploads/b/agirnakliyat-261106-64140df5da.webp",
+        "source": "https://www.akdoganvinc.com.tr/hizmetlerimiz/agir-nakliyat"
+      },
+      {
+        "src": "https://www.akdoganvinc.com.tr/uploads/b/agirnakliyat-261106-2b809fd205.webp",
+        "source": "https://www.akdoganvinc.com.tr/hizmetlerimiz/agir-nakliyat"
+      }
+    ]
+  },
+  "yasir plastik|yasirplastik.com.tr": {
+    "kind": "project",
+    "source": "https://yasirplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://yasirplastik.com.tr/wp-content/plugins/yasir-site/assets/img/home-export.jpg",
+        "source": "https://yasirplastik.com.tr/"
+      },
+      {
+        "src": "https://yasirplastik.com.tr/wp-content/plugins/yasir-site/assets/img/home-lab.jpg",
+        "source": "https://yasirplastik.com.tr/"
+      }
+    ]
   }
 }

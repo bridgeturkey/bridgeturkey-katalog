@@ -8944,5 +8944,62 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://electro-motor.com/wp-content/uploads/electro-motor-fabrika.jpg"
+  },
+  {
+    "name": "Çakmakoğlu Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bartın",
+    "location": "Bartın",
+    "phone": "+90 532 178 34 71",
+    "email": "",
+    "website": "https://cakmakoglumobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cakmakoglumobilya.com/images/isyeri-dekorasyon3.webp"
+  },
+  {
+    "name": "Somay Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Malatya",
+    "location": "1. Organize Sanayi Bölgesi, 2. Cadde No:20, Yeşilyurt, Malatya",
+    "phone": "+90 422 237 53 75",
+    "email": "info@somayplastik.com.tr",
+    "website": "https://somayplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://somayplastik.com.tr/wp-content/uploads/2018/06/asdas.jpg"
+  },
+  {
+    "name": "Sivas Akdoğan Vinç",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Sivas",
+    "location": "Mehmet Akif Ersoy Mah., Yeni Ata Sanayi, 9. Sokak No:38, Merkez, Sivas",
+    "phone": "+90 346 215 12 46",
+    "email": "sivasakdoganvinc@hotmail.com",
+    "website": "https://www.akdoganvinc.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akdoganvinc.com.tr/uploads/b/agirnakliyat-261106-d0a9e12ca3.webp",
+    "services": {
+      "tr": "Yurt içi ağır yük ve proje taşımacılığı, ticari araç ve iş makinesi taşıma.",
+      "en": "Domestic heavy and project cargo transport, including commercial vehicles and machinery.",
+      "sr": "Domaći prevoz teškog i projektnog tereta, komercijalnih vozila i radnih mašina."
+    }
+  },
+  {
+    "name": "Yasir Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Malatya",
+    "location": "2. Organize Sanayi Bölgesi, 9. Cadde No:10, Malatya",
+    "phone": "+90 422 244 02 06",
+    "email": "bilgi@yasirplastik.com.tr",
+    "website": "https://yasirplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yasirplastik.com.tr/wp-content/plugins/yasir-site/assets/img/home-export.jpg"
   }
 ]
