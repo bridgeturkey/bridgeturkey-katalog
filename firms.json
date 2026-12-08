@@ -10139,5 +10139,38 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.erzdizayn.com/wp-content/uploads/2026/11/erzdizayn-proje-26-768x768.webp",
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Zondoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Zonguldak",
+    "location": "Velioğlu OSB, 13. Sok. No:6, Çaycuma, Zonguldak",
+    "phone": "+90 372 266 66 66",
+    "email": "info@zondoor.com.tr",
+    "website": "https://zondoor.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zondoor.com.tr/storageznd/2025/09/bg_06jpg_zgghfjpg_RkP0d.jpeg",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Muş Kartal Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Muş",
+    "location": "İst. Cad., Sevgi Evleri karşısı No:35, Merkez, Muş",
+    "phone": "+90 538 405 33 34",
+    "email": "iletisim@muskartalnakliyat.com",
+    "website": "https://www.muskartalnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.muskartalnakliyat.com/upload/galeri/tas%C4%B14.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve nakliyat; eşya paketleme ve asansörlü taşıma.",
+      "en": "Local and intercity household removals, packing and furniture-lift service.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava, pakovanje i prevoz pomoću spoljnog lifta."
+    }
   }
 ]

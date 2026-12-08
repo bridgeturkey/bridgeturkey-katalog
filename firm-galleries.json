@@ -17195,5 +17195,41 @@
         "source": "https://www.erzdizayn.com/neler-yapiyoruz/"
       }
     ]
+  },
+  "zondoor|zondoor.com.tr": {
+    "kind": "product",
+    "source": "https://zondoor.com.tr/projeye-ozel/",
+    "photos": [
+      {
+        "src": "https://zondoor.com.tr/storageznd/2025/09/bg_06jpg_zgghfjpg_RkP0d.jpeg",
+        "source": "https://zondoor.com.tr/projeye-ozel/"
+      },
+      {
+        "src": "https://zondoor.com.tr/storageznd/2025/09/bg_07jpg_q9rgkjpg_rRLiz.jpeg",
+        "source": "https://zondoor.com.tr/projeye-ozel/"
+      },
+      {
+        "src": "https://zondoor.com.tr/storageznd/2025/09/bg_05jpg_lbuvpjpg_WV4KG.jpeg",
+        "source": "https://zondoor.com.tr/projeye-ozel/"
+      }
+    ]
+  },
+  "mus kartal nakliyat|muskartalnakliyat.com": {
+    "kind": "project",
+    "source": "https://www.muskartalnakliyat.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.muskartalnakliyat.com/upload/galeri/tas%C4%B14.jpg",
+        "source": "https://www.muskartalnakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.muskartalnakliyat.com/upload/galeri/tas%C4%B15.jpg",
+        "source": "https://www.muskartalnakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.muskartalnakliyat.com/upload/galeri/tas%C4%B13.jpg",
+        "source": "https://www.muskartalnakliyat.com/galeri"
+      }
+    ]
   }
 }
