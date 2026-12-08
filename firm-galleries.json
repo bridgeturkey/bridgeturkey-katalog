@@ -16037,5 +16037,15 @@
         "source": "https://hillanddale.com.tr/collections/all"
       }
     ]
+  },
+  "10k elektronik|10kelektronik.com": {
+    "kind": "project",
+    "source": "https://www.10kelektronik.com/tr",
+    "photos": [
+      {
+        "src": "https://www.10kelektronik.com/media/hero-poster.jpg",
+        "source": "https://www.10kelektronik.com/tr"
+      }
+    ]
   }
 }
