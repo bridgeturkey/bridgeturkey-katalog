@@ -16503,5 +16503,31 @@
         "source": "https://baypamobilya.com/hakkimizda/"
       }
     ]
+  },
+  "munzur et urunleri|munzuret.com": {
+    "kind": "product",
+    "source": "https://munzuret.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://munzuret.com/wp-content/uploads/photo-gallery/imported_from_media_libray/SUCUK7.jpg",
+        "source": "https://munzuret.com/foto-galeri"
+      },
+      {
+        "src": "https://munzuret.com/wp-content/uploads/photo-gallery/imported_from_media_libray/master_KAVURMAcccc.jpg",
+        "source": "https://munzuret.com/foto-galeri"
+      },
+      {
+        "src": "https://munzuret.com/wp-content/uploads/photo-gallery/imported_from_media_libray/PASTIRMA3.jpg",
+        "source": "https://munzuret.com/foto-galeri"
+      },
+      {
+        "src": "https://munzuret.com/wp-content/uploads/photo-gallery/imported_from_media_libray/SALAM2.jpg",
+        "source": "https://munzuret.com/foto-galeri"
+      },
+      {
+        "src": "https://munzuret.com/wp-content/uploads/photo-gallery/imported_from_media_libray/SOSIS5.jpg",
+        "source": "https://munzuret.com/foto-galeri"
+      }
+    ]
   }
 }
