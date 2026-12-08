@@ -15941,5 +15941,57 @@
         "source": "https://doganaykrom.com/galeri"
       }
     ]
+  },
+  "maxinox endustriyel mutfak|maxinoxmutfak.com": {
+    "kind": "project",
+    "source": "https://maxinoxmutfak.com/referanslarimiz/",
+    "photos": [
+      {
+        "src": "https://maxinoxmutfak.com/wp-content/uploads/2021/04/WhatsApp-Image-2021-02-23-at-22.05.30-16.jpeg",
+        "source": "https://maxinoxmutfak.com/referanslarimiz/"
+      },
+      {
+        "src": "https://maxinoxmutfak.com/wp-content/uploads/2021/04/WhatsApp-Image-2021-02-23-at-22.04.59-2.jpeg",
+        "source": "https://maxinoxmutfak.com/referanslarimiz/"
+      },
+      {
+        "src": "https://maxinoxmutfak.com/wp-content/uploads/2021/04/WhatsApp-Image-2021-02-23-at-22.07.23-4.jpeg",
+        "source": "https://maxinoxmutfak.com/referanslarimiz/"
+      },
+      {
+        "src": "https://maxinoxmutfak.com/wp-content/uploads/2021/04/WhatsApp-Image-2021-02-23-at-22.05.30-14.jpeg",
+        "source": "https://maxinoxmutfak.com/referanslarimiz/"
+      },
+      {
+        "src": "https://maxinoxmutfak.com/wp-content/uploads/2021/04/WhatsApp-Image-2021-02-23-at-22.06.32-2.jpeg",
+        "source": "https://maxinoxmutfak.com/referanslarimiz/"
+      },
+      {
+        "src": "https://maxinoxmutfak.com/wp-content/uploads/2021/04/WhatsApp-Image-2021-02-23-at-22.06.32.jpeg",
+        "source": "https://maxinoxmutfak.com/referanslarimiz/"
+      }
+    ]
+  },
+  "yigitler gida|yigitlergida.com": {
+    "kind": "product",
+    "source": "https://yigitlergida.com/",
+    "photos": [
+      {
+        "src": "https://yigitlergida.com/gunkurusu-1.jpg",
+        "source": "https://yigitlergida.com/"
+      },
+      {
+        "src": "https://yigitlergida.com/incir-1.jpg",
+        "source": "https://yigitlergida.com/"
+      },
+      {
+        "src": "https://yigitlergida.com/kurudut-1.jpg",
+        "source": "https://yigitlergida.com/"
+      },
+      {
+        "src": "https://yigitlergida.com/kayisicekirdegi-1.jpg",
+        "source": "https://yigitlergida.com/"
+      }
+    ]
   }
 }
