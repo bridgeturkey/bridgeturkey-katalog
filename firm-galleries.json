@@ -15919,5 +15919,27 @@
         "source": "https://www.hasbekplastik.com/urunler.html"
       }
     ]
+  },
+  "doganay krom|doganaykrom.com": {
+    "kind": "project",
+    "source": "https://doganaykrom.com/galeri",
+    "photos": [
+      {
+        "src": "https://doganaykrom.com/public/uploads/imported/gallery/galeri-12/01-5102015160741.jpg",
+        "source": "https://doganaykrom.com/galeri"
+      },
+      {
+        "src": "https://doganaykrom.com/public/uploads/imported/gallery/galeri-18/01-23122015173704.jpg",
+        "source": "https://doganaykrom.com/galeri"
+      },
+      {
+        "src": "https://doganaykrom.com/public/uploads/imported/gallery/galeri-22/01-23122015174050.jpg",
+        "source": "https://doganaykrom.com/galeri"
+      },
+      {
+        "src": "https://doganaykrom.com/public/uploads/imported/gallery/galeri-23/01-23122015174140.jpg",
+        "source": "https://doganaykrom.com/galeri"
+      }
+    ]
   }
 }
