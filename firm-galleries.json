@@ -16015,5 +16015,27 @@
         "source": "https://peksankapi.com/projeler/my-home-resort-alanya"
       }
     ]
+  },
+  "hill&dale · atiz grup|hillanddale.com.tr": {
+    "kind": "product",
+    "source": "https://hillanddale.com.tr/collections/all",
+    "photos": [
+      {
+        "src": "https://hillanddale.com.tr/media/products/el-bilek-ateli-sag-sol/1.webp",
+        "source": "https://hillanddale.com.tr/collections/all"
+      },
+      {
+        "src": "https://hillanddale.com.tr/media/products/elastik-sekiz-bandaji/1.webp",
+        "source": "https://hillanddale.com.tr/collections/all"
+      },
+      {
+        "src": "https://hillanddale.com.tr/media/products/flex-spor-dirsekligi/2.webp",
+        "source": "https://hillanddale.com.tr/collections/all"
+      },
+      {
+        "src": "https://hillanddale.com.tr/media/products/menteseli-dizlik-bandaji/1.webp",
+        "source": "https://hillanddale.com.tr/collections/all"
+      }
+    ]
   }
 }
