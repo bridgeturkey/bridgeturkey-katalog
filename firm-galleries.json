@@ -14645,5 +14645,45 @@
         "source": "https://www.gokhanelektronik.com.tr/tr/kurumsal"
       }
     ]
+  },
+  "elazig panel|elazigpanel.com": {
+    "kind": "project",
+    "source": "https://www.elazigpanel.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.elazigpanel.com/uploads/galerikategori/large/WhatsApp_Image_2022_06_27_at_104700_18.jpeg",
+        "source": "https://www.elazigpanel.com/galeri.html"
+      },
+      {
+        "src": "https://www.elazigpanel.com/uploads/galeri/large/62DAl5I1AgqOIorU9LcL.jpg",
+        "source": "https://www.elazigpanel.com/GaleriKategori-Ferforje-kapilar"
+      },
+      {
+        "src": "https://www.elazigpanel.com/uploads/galeri/large/DSCN2144_1024x768.jpg",
+        "source": "https://www.elazigpanel.com/GaleriKategori-Seksiyonel-kapi"
+      }
+    ]
+  },
+  "enelsis|enelsis.com": {
+    "kind": "product",
+    "source": "https://www.enelsis.com/aboutUs",
+    "photos": [
+      {
+        "src": "https://www.enelsis.com/images/gallery/6.webp",
+        "source": "https://www.enelsis.com/aboutUs"
+      },
+      {
+        "src": "https://www.enelsis.com/images/gallery/5.webp",
+        "source": "https://www.enelsis.com/aboutUs"
+      },
+      {
+        "src": "https://www.enelsis.com/images/gallery/3.webp",
+        "source": "https://www.enelsis.com/aboutUs"
+      },
+      {
+        "src": "https://www.enelsis.com/images/gallery/7.webp",
+        "source": "https://www.enelsis.com/aboutUs"
+      }
+    ]
   }
 }
