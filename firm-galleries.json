@@ -14357,5 +14357,95 @@
         "source": "https://www.bosscelikkapi.com/cekmekoy-elysium-park-evleri-kompakt-villa-kapisi-montaji/"
       }
     ]
+  },
+  "rgb aydinlatma|rgb.com.tr": {
+    "kind": "project",
+    "source": "https://www.rgb.com.tr/tr/projeler",
+    "photos": [
+      {
+        "src": "https://www.rgb.com.tr/uploads/images/6872852dc3558.jpg",
+        "source": "https://www.rgb.com.tr/tr/2025-quick-china-fine-dine-restoran-aydinlatma-projesi-projesi"
+      },
+      {
+        "src": "https://www.rgb.com.tr/uploads/images/68722696613d7.jpg",
+        "source": "https://www.rgb.com.tr/tr/2023-bergiz-holding-binasi-aydinlatma-projesi-projesi"
+      },
+      {
+        "src": "https://www.rgb.com.tr/uploads/images/687280c7d8cd6.jpg",
+        "source": "https://www.rgb.com.tr/tr/2021-dr-buket-yildirim-dermatoloji-klinigi-aydinlatma-projesi-projesi"
+      },
+      {
+        "src": "https://www.rgb.com.tr/uploads/images/6862226ebab57.jpg",
+        "source": "https://www.rgb.com.tr/tr/2021-vatan-bilgisayar-yonetim-binasi-aydinlatma-projesi-projesi"
+      },
+      {
+        "src": "https://www.rgb.com.tr/uploads/images/68621ea35ba18.jpg",
+        "source": "https://www.rgb.com.tr/tr/2020-beysu-konaklari-villa-projesi-projesi"
+      },
+      {
+        "src": "https://www.rgb.com.tr/uploads/images/687a1afc71fe6.jpg",
+        "source": "https://www.rgb.com.tr/tr/2018-hukuk-burosu-projesi-knx-otomasyonlu-aydinlatma-ve-elektrik-sistemleri-projesi"
+      }
+    ]
+  },
+  "ems mermer|emsmermer.com": {
+    "kind": "product",
+    "source": "https://emsmermer.com/",
+    "photos": [
+      {
+        "src": "https://emsmermer.com/wp-content/uploads/2022/10/mermer_blok_maden_burdur_ems_marble_24.jpg",
+        "source": "https://emsmermer.com/"
+      },
+      {
+        "src": "https://emsmermer.com/wp-content/uploads/2022/10/mermer_blok_maden_burdur_ems_marble_23.jpg",
+        "source": "https://emsmermer.com/"
+      },
+      {
+        "src": "https://emsmermer.com/wp-content/uploads/2022/10/mermer_blok_maden_burdur_ems_marble_21.jpg",
+        "source": "https://emsmermer.com/"
+      },
+      {
+        "src": "https://emsmermer.com/wp-content/uploads/2022/10/mermer_maden_burdur_ems_marble_03.jpg",
+        "source": "https://emsmermer.com/"
+      },
+      {
+        "src": "https://emsmermer.com/wp-content/uploads/2022/10/mermer_maden_burdur_ems_marble_01.jpg",
+        "source": "https://emsmermer.com/"
+      },
+      {
+        "src": "https://emsmermer.com/wp-content/uploads/2022/10/mermer_pencere_denizligi_burdur_ems_marble_44.jpg",
+        "source": "https://emsmermer.com/"
+      }
+    ]
+  },
+  "trabzon tarim|trabzontarim.com.tr": {
+    "kind": "product",
+    "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz",
+    "photos": [
+      {
+        "src": "https://www.trabzontarim.com.tr/upload/1733745942.jpg",
+        "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz"
+      },
+      {
+        "src": "https://www.trabzontarim.com.tr/upload/6756dd8122608.jpg",
+        "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz"
+      },
+      {
+        "src": "https://www.trabzontarim.com.tr/upload/6756dd80ee6f7.jpg",
+        "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz"
+      },
+      {
+        "src": "https://www.trabzontarim.com.tr/upload/6756dd8081397.jpg",
+        "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz"
+      },
+      {
+        "src": "https://www.trabzontarim.com.tr/upload/6756dd802154f.jpg",
+        "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz"
+      },
+      {
+        "src": "https://www.trabzontarim.com.tr/upload/6756dd7f5da43.jpg",
+        "source": "https://www.trabzontarim.com.tr/sayfa/5/entegre-ve-kirma-tesisimiz"
+      }
+    ]
   }
 }

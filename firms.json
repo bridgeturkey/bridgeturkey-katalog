@@ -8232,5 +8232,45 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.bosscelikkapi.com/wp-content/uploads/2026/11/beykoz-beyaz-ferforjeli-ozel-tasarim-villa-kapisi-boss-celik-kapi-1.webp",
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "RGB Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Sanayi Cad. Çavuş Sok. No:3 D:2, Ulus, Altındağ, Ankara",
+    "phone": "+90 312 312 12 12",
+    "email": "info@rgb.com.tr",
+    "website": "https://www.rgb.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rgb.com.tr/uploads/images/6872852dc3558.jpg",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "EMS Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Burdur",
+    "location": "Pazar Mah. Ulu Cami Cad. No:1, Merkez, Burdur",
+    "phone": "+90 533 748 64 37",
+    "email": "info@emsmermer.com",
+    "website": "https://emsmermer.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emsmermer.com/wp-content/uploads/2022/10/mermer_blok_maden_burdur_ems_marble_24.jpg"
+  },
+  {
+    "name": "Trabzon Tarım",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Trabzon",
+    "location": "Yeşilyalı Mah. Arsin Organize Sanayi Bölgesi 8. Cad. No:1/B, Arsin, Trabzon",
+    "phone": "+90 462 711 15 51",
+    "email": "info@trabzontarim.com.tr",
+    "website": "https://www.trabzontarim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.trabzontarim.com.tr/upload/1733745942.jpg"
   }
 ]
