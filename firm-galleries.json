@@ -13185,5 +13185,45 @@
         "source": "https://rvkmobilya.com/blogs/haberler/wooden-doors-hospitals-schools-public-buildings"
       }
     ]
+  },
+  "fay pano|faypano.com": {
+    "kind": "product",
+    "source": "https://www.faypano.com/",
+    "photos": [
+      {
+        "src": "https://www.faypano.com/wp-content/uploads/2025/07/elektrikpanolari.jpg",
+        "source": "https://www.faypano.com/"
+      },
+      {
+        "src": "https://www.faypano.com/wp-content/uploads/2025/08/resim2.png",
+        "source": "https://www.faypano.com/"
+      },
+      {
+        "src": "https://www.faypano.com/wp-content/uploads/2025/08/resim5.png",
+        "source": "https://www.faypano.com/"
+      }
+    ]
+  },
+  "alea makina|aleamakina.com": {
+    "kind": "product",
+    "source": "https://www.aleamakina.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.aleamakina.com/assets/gallery/DSC05267.jpg",
+        "source": "https://www.aleamakina.com/galeri.html"
+      },
+      {
+        "src": "https://www.aleamakina.com/assets/gallery/DSC03460.jpg",
+        "source": "https://www.aleamakina.com/galeri.html"
+      },
+      {
+        "src": "https://www.aleamakina.com/assets/gallery/DSC03504.jpg",
+        "source": "https://www.aleamakina.com/galeri.html"
+      },
+      {
+        "src": "https://www.aleamakina.com/assets/gallery/DSC05283.jpg",
+        "source": "https://www.aleamakina.com/galeri.html"
+      }
+    ]
   }
 }
