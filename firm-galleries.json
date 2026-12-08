@@ -15203,5 +15203,83 @@
         "source": "https://sefinox.com/Kategori/calisma-tezgahlari/calisma-tezgahlari-1"
       }
     ]
+  },
+  "ada art tasarim|adaartdesign.com": {
+    "kind": "project",
+    "source": "https://adaartdesign.com/",
+    "photos": [
+      {
+        "src": "https://adaartdesign.com/images/kitchen-1.jpg",
+        "source": "https://adaartdesign.com/"
+      },
+      {
+        "src": "https://adaartdesign.com/images/store-front.jpg",
+        "source": "https://adaartdesign.com/"
+      },
+      {
+        "src": "https://adaartdesign.com/images/kitchen-5.jpg",
+        "source": "https://adaartdesign.com/"
+      },
+      {
+        "src": "https://adaartdesign.com/images/wardrobe-1.jpg",
+        "source": "https://adaartdesign.com/"
+      },
+      {
+        "src": "https://adaartdesign.com/images/bookshelf-wood.jpg",
+        "source": "https://adaartdesign.com/"
+      }
+    ]
+  },
+  "ordu tente ve pergola|ordutente.com.tr": {
+    "kind": "project",
+    "source": "https://ordutente.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://ordutente.com.tr/pergola_foto/1.webp",
+        "source": "https://ordutente.com.tr/#galeri"
+      },
+      {
+        "src": "https://ordutente.com.tr/pergola_foto/5.webp",
+        "source": "https://ordutente.com.tr/#galeri"
+      },
+      {
+        "src": "https://ordutente.com.tr/tente_foto/wintent/1.webp",
+        "source": "https://ordutente.com.tr/#galeri"
+      },
+      {
+        "src": "https://ordutente.com.tr/cam_foto/4.webp",
+        "source": "https://ordutente.com.tr/#galeri"
+      }
+    ]
+  },
+  "ui design grup mimarlik|uid.com.tr": {
+    "kind": "project",
+    "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/",
+    "photos": [
+      {
+        "src": "https://www.uid.com.tr/wp-content/uploads/2019/09/tsclub08.jpg",
+        "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/"
+      },
+      {
+        "src": "https://www.uid.com.tr/wp-content/uploads/2019/09/tsclub05.jpg",
+        "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/"
+      },
+      {
+        "src": "https://www.uid.com.tr/wp-content/uploads/2019/09/tsclub07.jpg",
+        "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/"
+      },
+      {
+        "src": "https://www.uid.com.tr/wp-content/uploads/2019/09/tsclub04.jpg",
+        "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/"
+      },
+      {
+        "src": "https://www.uid.com.tr/wp-content/uploads/2019/09/tsclub03.jpg",
+        "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/"
+      },
+      {
+        "src": "https://www.uid.com.tr/wp-content/uploads/2019/09/tsclub09.jpg",
+        "source": "https://www.uid.com.tr/projeler/trabzonspor-ts-club-magazasi-tasarim-ve-uygulama-projeleri/"
+      }
+    ]
   }
 }
