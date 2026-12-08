@@ -15647,5 +15647,31 @@
         "source": "https://pointortopedi.com/ortopedik"
       }
     ]
+  },
+  "broche medikal · nurteks|brochemedikal.com": {
+    "kind": "project",
+    "source": "https://brochemedikal.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://brochemedikal.com/images/3.png",
+        "source": "https://brochemedikal.com/kurumsal/"
+      },
+      {
+        "src": "https://brochemedikal.com/images/velikoy-2.png",
+        "source": "https://brochemedikal.com/kurumsal/"
+      },
+      {
+        "src": "https://brochemedikal.com/images/velikoy-3.png",
+        "source": "https://brochemedikal.com/kurumsal/"
+      },
+      {
+        "src": "https://brochemedikal.com/img/RDh3z1aA.png",
+        "source": "https://brochemedikal.com/kurumsal/"
+      },
+      {
+        "src": "https://brochemedikal.com/img/IqegmfXl.png",
+        "source": "https://brochemedikal.com/kurumsal/"
+      }
+    ]
   }
 }
