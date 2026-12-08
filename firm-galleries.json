@@ -13007,5 +13007,35 @@
         "source": "https://maccraftdesign.com/"
       }
     ]
+  },
+  "karem kaucuk|karemkaucuk.com": {
+    "kind": "product",
+    "source": "https://karemkaucuk.com/otomotiv",
+    "photos": [
+      {
+        "src": "https://karemkaucuk.com/media/gallery/otomotiv-106.jpg",
+        "source": "https://karemkaucuk.com/otomotiv"
+      },
+      {
+        "src": "https://karemkaucuk.com/media/gallery/otomotiv-75.jpg",
+        "source": "https://karemkaucuk.com/otomotiv"
+      },
+      {
+        "src": "https://karemkaucuk.com/media/gallery/otomotiv-78.jpg",
+        "source": "https://karemkaucuk.com/otomotiv"
+      },
+      {
+        "src": "https://karemkaucuk.com/media/gallery/otomotiv-76.jpg",
+        "source": "https://karemkaucuk.com/otomotiv"
+      },
+      {
+        "src": "https://karemkaucuk.com/media/gallery/otomotiv-93.jpg",
+        "source": "https://karemkaucuk.com/otomotiv"
+      },
+      {
+        "src": "https://karemkaucuk.com/media/gallery/otomotiv-97.jpg",
+        "source": "https://karemkaucuk.com/otomotiv"
+      }
+    ]
   }
 }
