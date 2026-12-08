@@ -16321,5 +16321,47 @@
         "source": "https://kocemek.com.tr/foto/koc-parke"
       }
     ]
+  },
+  "bingol dijital tasarim|bingoldijitaltasarim.com": {
+    "kind": "project",
+    "source": "https://www.bingoldijitaltasarim.com/",
+    "photos": [
+      {
+        "src": "https://www.bingoldijitaltasarim.com/wp-content/uploads/2018/02/krom1-800x600.jpg",
+        "source": "https://www.bingoldijitaltasarim.com/"
+      },
+      {
+        "src": "https://www.bingoldijitaltasarim.com/wp-content/uploads/2018/02/26171781_195229664388191_1647611614396832439_o-800x600.jpg",
+        "source": "https://www.bingoldijitaltasarim.com/"
+      }
+    ]
+  },
+  "be-ka tekstil|be-katekstil.com.tr": {
+    "kind": "project",
+    "source": "https://www.be-katekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.be-katekstil.com.tr/wp-content/uploads/2022/12/beka-video-pre.jpg",
+        "source": "https://www.be-katekstil.com.tr/"
+      },
+      {
+        "src": "https://www.be-katekstil.com.tr/wp-content/uploads/2022/12/beka-factory-sl.jpg",
+        "source": "https://www.be-katekstil.com.tr/"
+      }
+    ]
+  },
+  "kumcu ahsap · ahsap kapi|kumcuahsap.com": {
+    "kind": "product",
+    "source": "https://kumcuahsap.com/ahsap-kapilar/",
+    "photos": [
+      {
+        "src": "https://kumcuahsap.com/wp-content/uploads/2025/08/c22.webp",
+        "source": "https://kumcuahsap.com/ahsap-kapilar/"
+      },
+      {
+        "src": "https://kumcuahsap.com/wp-content/uploads/2025/08/c44.webp",
+        "source": "https://kumcuahsap.com/ahsap-kapilar/"
+      }
+    ]
   }
 }
