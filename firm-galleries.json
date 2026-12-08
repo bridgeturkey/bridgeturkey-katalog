@@ -17231,5 +17231,33 @@
         "source": "https://www.muskartalnakliyat.com/galeri"
       }
     ]
+  },
+  "sem bims|sembims.com": {
+    "kind": "product",
+    "source": "https://sembims.com/galeri/uretim-sahamiz-3",
+    "photos": [
+      {
+        "src": "https://sembims.com/Upload/Sayfa/uretim_sahamiz_7997d7e9-304b-46dd-8244-1c381ce9b624.jpg",
+        "source": "https://sembims.com/galeri/uretim-sahamiz-3"
+      },
+      {
+        "src": "https://sembims.com/Upload/Sayfa/fabrikamiz_710a3b18-066d-4a24-ad0a-7f8e42ddc7c7.jpg",
+        "source": "https://sembims.com/galeri/uretim-hattimiz-2"
+      }
+    ]
+  },
+  "gozde tibbi malzeme · minion|gozdemed.com": {
+    "kind": "product",
+    "source": "https://gozdemed.com/product/silikon-tabanlik/",
+    "photos": [
+      {
+        "src": "https://gozdemed.com/wp-content/uploads/2025/06/tabanlikkk.jpg",
+        "source": "https://gozdemed.com/product/silikon-tabanlik/"
+      },
+      {
+        "src": "https://gozdemed.com/wp-content/uploads/2025/07/elastik_5_parmak.jpg",
+        "source": "https://gozdemed.com/product/elastik-5-parmak-egzersiz-bant/"
+      }
+    ]
   }
 }

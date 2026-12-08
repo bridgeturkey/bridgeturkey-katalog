@@ -10172,5 +10172,33 @@
       "en": "Local and intercity household removals, packing and furniture-lift service.",
       "sr": "Lokalne i međugradske selidbe domaćinstava, pakovanje i prevoz pomoću spoljnog lifta."
     }
+  },
+  {
+    "name": "Sem Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bitlis",
+    "location": "Erkizan Mah., Mazlum Yegül Cad., Ovakışla Yolu üzeri No:69/B, Ahlat, Bitlis",
+    "phone": "+90 539 436 40 13",
+    "email": "sembims@gmail.com",
+    "website": "https://sembims.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sembims.com/Upload/Sayfa/uretim_sahamiz_7997d7e9-304b-46dd-8244-1c381ce9b624.jpg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Gözde Tıbbi Malzeme · Minion",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Menderes Mah., Piri Reis Cad. No:9/B, Esenler, İstanbul",
+    "phone": "+90 212 506 11 11",
+    "email": "info@gozdemed.com",
+    "website": "https://gozdemed.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gozdemed.com/wp-content/uploads/2025/06/tabanlikkk.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
