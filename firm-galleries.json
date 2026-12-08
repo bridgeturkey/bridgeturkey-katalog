@@ -16097,5 +16097,41 @@
         "source": "https://tasmimarlikmuhendislik.com/projeler/villa-becen-tasarim-uygulama/"
       }
     ]
+  },
+  "demsa makina|demsamakina.com": {
+    "kind": "product",
+    "source": "https://demsamakina.com/resim_galerimiz.html",
+    "photos": [
+      {
+        "src": "https://demsamakina.com/data0/images/29.jpg",
+        "source": "https://demsamakina.com/resim_galerimiz.html"
+      },
+      {
+        "src": "https://demsamakina.com/data0/images/21.jpg",
+        "source": "https://demsamakina.com/resim_galerimiz.html"
+      },
+      {
+        "src": "https://demsamakina.com/data0/images/26.jpg",
+        "source": "https://demsamakina.com/resim_galerimiz.html"
+      }
+    ]
+  },
+  "netromak makina|netromak.com.tr": {
+    "kind": "product",
+    "source": "https://www.netromak.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.netromak.com.tr/uploads/images/929a788365296bbcff0795bc2f4cff3883840c50.webp",
+        "source": "https://www.netromak.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.netromak.com.tr/uploads/images/8ec40286da1133ca2010bd8d8123286d0de862b4.webp",
+        "source": "https://www.netromak.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.netromak.com.tr/uploads/images/c3ff189ad93db0139a62dcc35ab7eb006c6d69a8.webp",
+        "source": "https://www.netromak.com.tr/foto-galeri"
+      }
+    ]
   }
 }
