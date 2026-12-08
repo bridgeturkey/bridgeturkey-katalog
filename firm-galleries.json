@@ -14733,5 +14733,99 @@
         "source": "https://ortonommedical.com/new/expomed-2026-fuar/"
       }
     ]
+  },
+  "senox endustriyel mutfak|senox.com.tr": {
+    "kind": "product",
+    "source": "https://www.senox.com.tr/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/83fc5f_9ef7945d4b9b47a898e3b6caedc44231~mv2.png",
+        "source": "https://www.senox.com.tr/"
+      }
+    ]
+  },
+  "sengun makina · senoven|senoven.com": {
+    "kind": "product",
+    "source": "https://www.senoven.com/tr/hostech-by-tusid-10-14-kasim-2026-istanbul--tuyap-fuar-katilimi-h57",
+    "photos": [
+      {
+        "src": "https://www.senoven.com/upload_images/hostech-by-tusid-participation-at-istanbul-tuyap-fair-now-10-14-2026-18112026-152947.jpg",
+        "source": "https://www.senoven.com/tr/hostech-by-tusid-10-14-kasim-2026-istanbul--tuyap-fuar-katilimi-h57"
+      },
+      {
+        "src": "https://www.senoven.com/upload_images/hostech-by-tusid-participation-at-istanbul-tuyap-fair-now-10-14-2026-18112026-152929.jpg",
+        "source": "https://www.senoven.com/tr/hostech-by-tusid-10-14-kasim-2026-istanbul--tuyap-fuar-katilimi-h57"
+      },
+      {
+        "src": "https://www.senoven.com/upload_images/k/hostech-by-tusid-participation-at-istanbul-tuyap-fair-may-27-31-202-4062025-101945.jpg",
+        "source": "https://www.senoven.com/tr/hostech-by-tusid-27-31-mayis-2025-istanbul--tuyap-fuar-katilimi-h51"
+      }
+    ]
+  },
+  "guven yapi plastik|guvenyapi.net": {
+    "kind": "project",
+    "source": "https://guvenyapi.net/tamamlanan-projeler.php",
+    "photos": [
+      {
+        "src": "https://guvenyapi.net/uploads/20260626-064510-28d12a2b7eca.jpg",
+        "source": "https://guvenyapi.net/tamamlanan-projeler.php"
+      },
+      {
+        "src": "https://guvenyapi.net/uploads/20260630-104158-2aafa86ce298.jpg",
+        "source": "https://guvenyapi.net/"
+      },
+      {
+        "src": "https://guvenyapi.net/uploads/20260625-203521-8b71afdf5d56.jpg",
+        "source": "https://guvenyapi.net/"
+      },
+      {
+        "src": "https://guvenyapi.net/uploads/20260626-065637-14f2f8ef2baa.jpg",
+        "source": "https://guvenyapi.net/"
+      },
+      {
+        "src": "https://guvenyapi.net/uploads/20260625-211843-0646a42f89fd.jpg",
+        "source": "https://guvenyapi.net/tamamlanan-projeler.php"
+      }
+    ]
+  },
+  "kivanc cam|kivanccam.com.tr": {
+    "kind": "project",
+    "source": "https://kivanccam.com.tr/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://kivanccam.com.tr/wp-content/uploads/2025/10/kivanc-cam-kurumsal.webp",
+        "source": "https://kivanccam.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://kivanccam.com.tr/wp-content/uploads/2025/10/kivanccam-projeler-img7.webp",
+        "source": "https://kivanccam.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://kivanccam.com.tr/wp-content/uploads/2025/10/kivanccam-projeler-img1.webp",
+        "source": "https://kivanccam.com.tr/projelerimiz/"
+      }
+    ]
+  },
+  "kutahya guven nakliyat|guvenevdeneve.com.tr": {
+    "kind": "project",
+    "source": "https://guvenevdeneve.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://guvenevdeneve.com.tr/wp-content/themes/guven-asansorlu/assets/images/galeri-02.jpeg",
+        "source": "https://guvenevdeneve.com.tr/#galeri"
+      },
+      {
+        "src": "https://guvenevdeneve.com.tr/wp-content/themes/guven-asansorlu/assets/images/galeri-03.jpeg",
+        "source": "https://guvenevdeneve.com.tr/#galeri"
+      },
+      {
+        "src": "https://guvenevdeneve.com.tr/wp-content/themes/guven-asansorlu/assets/images/galeri-01.jpeg",
+        "source": "https://guvenevdeneve.com.tr/#galeri"
+      },
+      {
+        "src": "https://guvenevdeneve.com.tr/wp-content/themes/guven-asansorlu/assets/images/galeri-06.jpeg",
+        "source": "https://guvenevdeneve.com.tr/#galeri"
+      }
+    ]
   }
 }

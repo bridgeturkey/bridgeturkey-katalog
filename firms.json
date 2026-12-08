@@ -8453,5 +8453,80 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ortonommedical.com/wp-content/uploads/2026/05/27b4f5f1-4303-4ff9-b571-6dc9865bba0a.jpeg",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Senox Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İzmir",
+    "location": "Sasalı Mahallesi 46. Sokak No:18/A, Çiğli, İzmir",
+    "phone": "+90 232 457 47 78",
+    "email": "info@senox.com.tr",
+    "website": "https://www.senox.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/83fc5f_9ef7945d4b9b47a898e3b6caedc44231~mv2.png",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Şengün Makina · Senoven",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "İkitelli OSB Mah. 8. Cad. Pufa Plaza No:1 B, Başakşehir, İstanbul",
+    "phone": "+90 212 671 23 23",
+    "email": "info@senoven.com",
+    "website": "https://www.senoven.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.senoven.com/upload_images/hostech-by-tusid-participation-at-istanbul-tuyap-fair-now-10-14-2026-18112026-152947.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Güven Yapı Plastik",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Uşak",
+    "location": "Dilek Mahallesi 2. Sanayi Sokak No:60/D, Banaz, Uşak",
+    "phone": "+90 276 606 04 95",
+    "email": "info@guvenyapi.net",
+    "website": "https://guvenyapi.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guvenyapi.net/uploads/20260626-064510-28d12a2b7eca.jpg",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Kıvanç Cam",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Uşak",
+    "location": "Karma OSB Mah. 1. Cad. No:6 İç Kapı No:1, Merkez, Uşak",
+    "phone": "+90 276 213 13 14",
+    "email": "info@kivanccam.com.tr",
+    "website": "https://kivanccam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kivanccam.com.tr/wp-content/uploads/2025/10/kivanc-cam-kurumsal.webp",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Kütahya Güven Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kütahya",
+    "location": "Akkent Mah. Gülizarferdane Sk. No:8 B Blok, Merkez, Kütahya",
+    "phone": "+90 545 615 83 24",
+    "email": "guvenevdeneve43@gmail.com",
+    "website": "https://guvenevdeneve.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guvenevdeneve.com.tr/wp-content/themes/guven-asansorlu/assets/images/galeri-02.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve, asansörlü ve şehirlerarası eşya taşıma",
+      "en": "Household moves, external furniture lifts and intercity moving",
+      "sr": "Selidbe domaćinstava, prevoz nameštaja spoljnim liftom i međugradske selidbe"
+    }
   }
 ]
