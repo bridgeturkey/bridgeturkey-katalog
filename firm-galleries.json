@@ -14007,5 +14007,87 @@
         "source": "https://www.variteks.com/"
       }
     ]
+  },
+  "emmak makina|emmakmakine.com": {
+    "kind": "project",
+    "source": "https://www.emmakmakine.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.emmakmakine.com/resimler/baslik/whatsapp-image-2023-06-08-at-16-27-22-1686233107.842531.jpeg",
+        "source": "https://www.emmakmakine.com/galeri"
+      },
+      {
+        "src": "https://www.emmakmakine.com/resimler/baslik/whatsapp-image-2023-06-08-at-16-35-45-1686233194.791481.jpeg",
+        "source": "https://www.emmakmakine.com/galeri"
+      },
+      {
+        "src": "https://www.emmakmakine.com/resimler/baslik/whatsapp-image-2023-06-08-at-16-32-13-1686233213.911931.jpeg",
+        "source": "https://www.emmakmakine.com/galeri"
+      },
+      {
+        "src": "https://www.emmakmakine.com/resimler/baslik/whatsapp-image-2023-06-08-at-16-32-14-1686233142.947771.jpeg",
+        "source": "https://www.emmakmakine.com/galeri"
+      }
+    ]
+  },
+  "ates milling|atesmilling.com": {
+    "kind": "project",
+    "source": "https://www.atesmilling.com/",
+    "photos": [
+      {
+        "src": "https://www.atesmilling.com/assets/1.jpg",
+        "source": "https://www.atesmilling.com/"
+      },
+      {
+        "src": "https://www.atesmilling.com/assets/2.jpg",
+        "source": "https://www.atesmilling.com/"
+      },
+      {
+        "src": "https://www.atesmilling.com/assets/3.jpg",
+        "source": "https://www.atesmilling.com/"
+      },
+      {
+        "src": "https://www.atesmilling.com/assets/4.jpg",
+        "source": "https://www.atesmilling.com/"
+      },
+      {
+        "src": "https://www.atesmilling.com/assets/5.jpg",
+        "source": "https://www.atesmilling.com/"
+      },
+      {
+        "src": "https://www.atesmilling.com/assets/6.jpg",
+        "source": "https://www.atesmilling.com/"
+      }
+    ]
+  },
+  "dermapak|dermapak.com.tr": {
+    "kind": "product",
+    "source": "https://dermapak.com.tr/",
+    "photos": [
+      {
+        "src": "https://dermapak.com.tr/storage/media/wp/1610541029.webp",
+        "source": "https://dermapak.com.tr/"
+      },
+      {
+        "src": "https://dermapak.com.tr/storage/media/wp/1612790567.webp",
+        "source": "https://dermapak.com.tr/"
+      },
+      {
+        "src": "https://dermapak.com.tr/storage/media/wp/1610541210-1.webp",
+        "source": "https://dermapak.com.tr/"
+      },
+      {
+        "src": "https://dermapak.com.tr/storage/media/wp/1610539375.webp",
+        "source": "https://dermapak.com.tr/"
+      },
+      {
+        "src": "https://dermapak.com.tr/storage/media/wp/1612790265.webp",
+        "source": "https://dermapak.com.tr/"
+      },
+      {
+        "src": "https://dermapak.com.tr/storage/media/wp/galeri-2.webp",
+        "source": "https://dermapak.com.tr/foto-galeri/"
+      }
+    ]
   }
 }

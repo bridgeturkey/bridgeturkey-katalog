@@ -8052,5 +8052,44 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.variteks.com/Content/upload/etkinlik/web-Kapak-G%C3%96rsel.jpg",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Emmak Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Denizli",
+    "location": "Zafer Mah. Değirmen Cad. No:25/3, Merkezefendi, Denizli",
+    "phone": "+90 546 133 19 93",
+    "email": "info@emmakmakine.com",
+    "website": "https://www.emmakmakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emmakmakine.com/resimler/baslik/whatsapp-image-2023-06-08-at-16-27-22-1686233107.842531.jpeg"
+  },
+  {
+    "name": "Ateş Milling",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Horozluhan Mah. Güneykışla Sok. No:42, Selçuklu, Konya",
+    "phone": "+90 544 342 44 16",
+    "email": "info@atesmilling.com",
+    "website": "https://www.atesmilling.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atesmilling.com/assets/1.jpg"
+  },
+  {
+    "name": "Dermapak",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Gaziantep",
+    "location": "Aydınlar Mah. 03064 Nolu Cad. No:8/C, Şehitkamil, Gaziantep",
+    "phone": "+90 532 602 64 38",
+    "email": "info@dermapak.com.tr",
+    "website": "https://dermapak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dermapak.com.tr/storage/media/wp/1610541029.webp"
   }
 ]
