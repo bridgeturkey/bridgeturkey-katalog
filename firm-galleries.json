@@ -16651,5 +16651,67 @@
         "source": "https://aresmedikal.com/ithalatlarimiz/"
       }
     ]
+  },
+  "bozkurt mobilya|adiyamanmobilya.com": {
+    "kind": "project",
+    "source": "https://adiyamanmobilya.com/galeri",
+    "photos": [
+      {
+        "src": "https://adiyamanmobilya.com/assets/img/hakkimizda.webp",
+        "source": "https://adiyamanmobilya.com/"
+      },
+      {
+        "src": "https://adiyamanmobilya.com/uploads/galeri/20260923-85185c72-m.webp",
+        "source": "https://adiyamanmobilya.com/galeri"
+      },
+      {
+        "src": "https://adiyamanmobilya.com/uploads/galeri/20260923-77218bca-m.webp",
+        "source": "https://adiyamanmobilya.com/galeri"
+      },
+      {
+        "src": "https://adiyamanmobilya.com/uploads/galeri/20260923-a2b41b20-m.webp",
+        "source": "https://adiyamanmobilya.com/galeri"
+      }
+    ]
+  },
+  "luy mobilya|luy.com.tr": {
+    "kind": "project",
+    "source": "https://luy.com.tr/",
+    "photos": [
+      {
+        "src": "https://luy.com.tr/tema/genel/uploads/slider/b09e4d85-ee80-4ebe-91dc-c91b59e346ab.jpg",
+        "source": "https://luy.com.tr/"
+      },
+      {
+        "src": "https://luy.com.tr/tema/genel/uploads/slider/5.jpg",
+        "source": "https://luy.com.tr/"
+      },
+      {
+        "src": "https://luy.com.tr/tema/genel/uploads/slider/f51e638e-48b2-4dab-ad89-67208b517616.jpg",
+        "source": "https://luy.com.tr/"
+      }
+    ]
+  },
+  "bey · dockers mobilya|bey.com.tr": {
+    "kind": "product",
+    "source": "https://bey.com.tr/",
+    "photos": [
+      {
+        "src": "https://bey.com.tr/wp-content/uploads/2026/10/dockers-dining-1024x1024.jpg",
+        "source": "https://bey.com.tr/"
+      },
+      {
+        "src": "https://bey.com.tr/wp-content/uploads/2026/10/dockers-outdoor-1024x1024.jpg",
+        "source": "https://bey.com.tr/"
+      },
+      {
+        "src": "https://bey.com.tr/wp-content/uploads/2026/10/dockers-office-1024x1024.jpg",
+        "source": "https://bey.com.tr/"
+      },
+      {
+        "src": "https://bey.com.tr/wp-content/uploads/2026/10/dockers-sofa-1024x1024.jpg",
+        "source": "https://bey.com.tr/"
+      }
+    ]
   }
 }
