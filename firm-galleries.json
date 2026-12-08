@@ -15477,5 +15477,27 @@
         "source": "https://semmak.com.tr/galeri"
       }
     ]
+  },
+  "hpotech medikal|hpotech.com": {
+    "kind": "product",
+    "source": "https://www.hpotech.com/medical-hyperbaric-chambers/",
+    "photos": [
+      {
+        "src": "https://www.hpotech.com/wp-content/uploads/2026/06/Screenshot-2026-06-23-143711-scaled.png",
+        "source": "https://www.hpotech.com/dr-joseph-dituri-phd-training-and-certification-sessions-at-hpo-techs-factory-in-istanbul/"
+      },
+      {
+        "src": "https://www.hpotech.com/wp-content/uploads/2024/05/Trojan-Medical-Hyperbaric-Oxygen-Chamber-10.webp",
+        "source": "https://www.hpotech.com/medical-hyperbaric-chambers/"
+      },
+      {
+        "src": "https://www.hpotech.com/wp-content/uploads/2024/05/Multiplace-Medical-Hyperbaric-Oxygen-Chamber.webp",
+        "source": "https://www.hpotech.com/medical-hyperbaric-chambers/"
+      },
+      {
+        "src": "https://www.hpotech.com/wp-content/uploads/2024/05/Titan-Medical-Multiplace-Hyperbaric-Oxygen-Chamber-16.webp",
+        "source": "https://www.hpotech.com/medical-hyperbaric-chambers/"
+      }
+    ]
   }
 }
