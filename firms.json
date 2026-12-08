@@ -7760,5 +7760,45 @@
       "en": "Local and intercity household removals, lift-assisted moves, office moves and small household-item consignments.",
       "sr": "Lokalne i međugradske selidbe, prevoz liftom, selidbe kancelarija i prevoz pojedinačnih kućnih stvari."
     }
+  },
+  {
+    "name": "Gökmen Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Uşak",
+    "location": "Kemalöz Mahallesi, Mehmet Topaç Bulvarı, Metin Gökmen Apt. No:109/1, Merkez/Uşak",
+    "phone": "+90 276 216 17 90",
+    "email": "iletisim@gokmenmimarlik.com",
+    "website": "https://gokmenmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gokmenmimarlik.com/media/images/WEBP/projects/main/ZMY_1607-1.webp",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Erciyes Elektrikli Ev Aletleri · ALD",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi, 10. Cadde No:12, Melikgazi/Kayseri",
+    "phone": "+90 352 321 14 62",
+    "email": "ald@ald.com.tr",
+    "website": "https://ald.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ald.com.tr/wp-content/uploads/2026/06/a800-1-768x491.jpeg"
+  },
+  {
+    "name": "Engin Branda ve Tente Sistemleri",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Hatay",
+    "location": "Muradiye Mahallesi, Sanayi Sitesi, Sanayi Cad. No:47, İskenderun/Hatay",
+    "phone": "+90 532 322 86 34",
+    "email": "engin@enginbranda.com",
+    "website": "https://www.enginbranda.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.enginbranda.com.tr/images/edem-dondurma-k%c4%b1r%c4%b1khan-238.jpg?crc=74673931"
   }
 ]

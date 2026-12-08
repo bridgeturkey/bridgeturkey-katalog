@@ -13437,5 +13437,95 @@
         "source": "https://karamanyilmazlarnakliyat.com.tr/"
       }
     ]
+  },
+  "gokmen mimarlik|gokmenmimarlik.com": {
+    "kind": "project",
+    "source": "https://gokmenmimarlik.com/projeler/altinsar-tekstil/",
+    "photos": [
+      {
+        "src": "https://gokmenmimarlik.com/media/images/WEBP/projects/main/ZMY_1607-1.webp",
+        "source": "https://gokmenmimarlik.com/projeler/altinsar-tekstil/"
+      },
+      {
+        "src": "https://gokmenmimarlik.com/media/images/WEBP/projects/gallery/4_FUopNTL.webp",
+        "source": "https://gokmenmimarlik.com/projeler/altinsar-tekstil/"
+      },
+      {
+        "src": "https://gokmenmimarlik.com/media/images/WEBP/projects/gallery/7_K9MXMXp.webp",
+        "source": "https://gokmenmimarlik.com/projeler/altinsar-tekstil/"
+      },
+      {
+        "src": "https://gokmenmimarlik.com/media/images/WEBP/projects/gallery/8_387wPaw.webp",
+        "source": "https://gokmenmimarlik.com/projeler/altinsar-tekstil/"
+      },
+      {
+        "src": "https://gokmenmimarlik.com/media/images/WEBP/projects/gallery/10_Mh6JPVZ.webp",
+        "source": "https://gokmenmimarlik.com/projeler/altinsar-tekstil/"
+      },
+      {
+        "src": "https://gokmenmimarlik.com/media/images/WEBP/projects/main/GKM_EBEBEK_01.webp",
+        "source": "https://gokmenmimarlik.com/projeler/uosb-ebebek/"
+      }
+    ]
+  },
+  "erciyes elektrikli ev aletleri · ald|ald.com.tr": {
+    "kind": "product",
+    "source": "https://ald.com.tr/category/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://ald.com.tr/wp-content/uploads/2026/06/a800-1-768x491.jpeg",
+        "source": "https://ald.com.tr/category/urunlerimiz/isiticilar/"
+      },
+      {
+        "src": "https://ald.com.tr/wp-content/uploads/2026/06/WhatsApp-Image-2023-07-03-at-13.38.28-1024x792.jpeg",
+        "source": "https://ald.com.tr/category/urunlerimiz/yuvarlak-firinlar/"
+      },
+      {
+        "src": "https://ald.com.tr/wp-content/uploads/2026/06/A301-1024x609.png",
+        "source": "https://ald.com.tr/category/urunlerimiz/yuvarlak-firinlar/"
+      },
+      {
+        "src": "https://ald.com.tr/wp-content/uploads/2026/06/A401-ALATURKA-1024x761.png",
+        "source": "https://ald.com.tr/category/urunlerimiz/yuvarlak-firinlar/"
+      },
+      {
+        "src": "https://ald.com.tr/wp-content/uploads/2026/06/a-822-alaturka-isitici-5-1-scaled-1-1024x768.jpg",
+        "source": "https://ald.com.tr/category/urunlerimiz/isiticilar/"
+      },
+      {
+        "src": "https://ald.com.tr/wp-content/uploads/2026/06/A900-KATMER-SACI-scaled-1-1024x872.jpg",
+        "source": "https://ald.com.tr/category/urunlerimiz/katmer-saci/"
+      }
+    ]
+  },
+  "engin branda ve tente sistemleri|enginbranda.com.tr": {
+    "kind": "project",
+    "source": "https://www.enginbranda.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.enginbranda.com.tr/images/edem-dondurma-k%c4%b1r%c4%b1khan-238.jpg?crc=74673931",
+        "source": "https://www.enginbranda.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.enginbranda.com.tr/images/6fc84a991e3120601f4b4fc94a5d026b.jpg?crc=71455178",
+        "source": "https://www.enginbranda.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.enginbranda.com.tr/images/eng-(3).jpg?crc=391635832",
+        "source": "https://www.enginbranda.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.enginbranda.com.tr/images/kral-k%c3%bcnefe-29102.jpg?crc=177899076",
+        "source": "https://www.enginbranda.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.enginbranda.com.tr/images/14479383295313.jpg?crc=3988970095",
+        "source": "https://www.enginbranda.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.enginbranda.com.tr/images/masfall%c4%b1-tente-(9).jpg?crc=470971762",
+        "source": "https://www.enginbranda.com.tr/galeri.html"
+      }
+    ]
   }
 }
