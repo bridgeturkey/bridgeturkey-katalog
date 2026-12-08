@@ -12793,5 +12793,31 @@
         "source": "https://ovacikdogal.com/urun/nohut-1-kg"
       }
     ]
+  },
+  "arkoz agri cimento|arkoz.com.tr": {
+    "kind": "project",
+    "source": "https://www.arkoz.com.tr/misyon-ve-vizyon/",
+    "photos": [
+      {
+        "src": "https://www.arkoz.com.tr/wp-content/uploads/2019/10/ark_slid_a14.jpg",
+        "source": "https://www.arkoz.com.tr/misyon-ve-vizyon/"
+      },
+      {
+        "src": "https://www.arkoz.com.tr/wp-content/uploads/2019/10/ark_slid_16.jpg",
+        "source": "https://www.arkoz.com.tr/misyon-ve-vizyon/"
+      },
+      {
+        "src": "https://www.arkoz.com.tr/wp-content/uploads/2019/10/arkoz-sur-02.jpg",
+        "source": "https://www.arkoz.com.tr/portfolio/uretimde-teknoloji/"
+      },
+      {
+        "src": "https://www.arkoz.com.tr/wp-content/uploads/2019/10/ark_slid_17.jpg",
+        "source": "https://www.arkoz.com.tr/misyon-ve-vizyon/"
+      },
+      {
+        "src": "https://www.arkoz.com.tr/wp-content/uploads/2019/10/arkoz-mis-viz-03.jpg",
+        "source": "https://www.arkoz.com.tr/misyon-ve-vizyon/"
+      }
+    ]
   }
 }
