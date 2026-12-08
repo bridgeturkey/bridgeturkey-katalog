@@ -16629,5 +16629,27 @@
         "source": "https://www.baskingrup.com/hizmetlerimiz/sut-ve-sut-urunleri/"
       }
     ]
+  },
+  "ares tibbi urunler · capella|aresmedikal.com": {
+    "kind": "product",
+    "source": "https://aresmedikal.com/ithalatlarimiz/",
+    "photos": [
+      {
+        "src": "https://aresmedikal.com/wp-content/uploads/2024/08/2-YOLLU-FOLEY-KATETER-LATEKS-SILIKON-KAPLI-825x550.jpg",
+        "source": "https://aresmedikal.com/ithalatlarimiz/"
+      },
+      {
+        "src": "https://aresmedikal.com/wp-content/uploads/2024/08/ASPIRASYON-KATETERI-825x550.jpg",
+        "source": "https://aresmedikal.com/ithalatlarimiz/"
+      },
+      {
+        "src": "https://aresmedikal.com/wp-content/uploads/2024/08/ENDOTRAKEAL-TUP-BALONSUZ-urun-825x550.jpg",
+        "source": "https://aresmedikal.com/ithalatlarimiz/"
+      },
+      {
+        "src": "https://aresmedikal.com/wp-content/uploads/2024/08/TORAKS-KATETERI-URUN-825x550.jpg",
+        "source": "https://aresmedikal.com/ithalatlarimiz/"
+      }
+    ]
   }
 }
