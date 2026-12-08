@@ -14331,5 +14331,31 @@
         "source": "https://www.netotomotiv.com.tr/"
       }
     ]
+  },
+  "boss celik kapi|bosscelikkapi.com": {
+    "kind": "project",
+    "source": "https://www.bosscelikkapi.com/montajlarimiz/",
+    "photos": [
+      {
+        "src": "https://www.bosscelikkapi.com/wp-content/uploads/2026/11/beykoz-beyaz-ferforjeli-ozel-tasarim-villa-kapisi-boss-celik-kapi-1.webp",
+        "source": "https://www.bosscelikkapi.com/beykoz-ferforje-villa-kapisi-montaji/"
+      },
+      {
+        "src": "https://www.bosscelikkapi.com/wp-content/uploads/2026/11/marmaraereglisi-kompakt-ferforje-villa-kapisi-boss-celik-kapi-1.webp",
+        "source": "https://www.bosscelikkapi.com/montajlarimiz/"
+      },
+      {
+        "src": "https://www.bosscelikkapi.com/wp-content/uploads/2026/11/balikesir-ferforjeli-altin-islemeli-antrasit-kompakt-villa-kapisi-boss-celik-kapi-2.webp",
+        "source": "https://www.bosscelikkapi.com/balikesir-kompakt-villa-kapisi-montaji/"
+      },
+      {
+        "src": "https://www.bosscelikkapi.com/wp-content/uploads/2026/11/altunizade-ledli-celik-kapi-boss-02.webp",
+        "source": "https://www.bosscelikkapi.com/altunizade-ahsap-kaplama-ledli-celik-kapi-montaji/"
+      },
+      {
+        "src": "https://www.bosscelikkapi.com/wp-content/uploads/2026/11/cekmekoy-ferforje-detayli-beyaz-kompakt-villa-kapisi-boss-celik-kapi-7.webp",
+        "source": "https://www.bosscelikkapi.com/cekmekoy-elysium-park-evleri-kompakt-villa-kapisi-montaji/"
+      }
+    ]
   }
 }
