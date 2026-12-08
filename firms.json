@@ -8636,5 +8636,46 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sendetat.com/wp-content/uploads/2020/10/WhatsApp-Image-2021-03-24-at-13.26.49-e1616581997745.jpeg"
+  },
+  {
+    "name": "Çevik Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Kırklareli",
+    "location": "Karaca İbrahim Mah., Eski Sanayi Sitesi 2. Blok No:65B/32, Merkez, Kırklareli",
+    "phone": "+90 288 214 39 34",
+    "email": "info@ceviktente.com",
+    "website": "https://www.ceviktente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ceviktente.com/wp-content/uploads/2026/07/slide2-2.webp"
+  },
+  {
+    "name": "Akyol Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Kayseri",
+    "location": "Yeni Sanayi Şeker Kısmı, 6103 9. Sokak No:21, Kocasinan, Kayseri",
+    "phone": "+90 532 749 95 45",
+    "email": "info@akyolotomotiv.com",
+    "website": "https://www.akyolotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akyolotomotiv.com/uploads/sayfalar/large/akyol_otomotiv_kayseri.jpg",
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Giser Makina",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sakarya",
+    "location": "Cumhuriyet Mah., Eskişehir Yolu No:2, Arifiye, Sakarya",
+    "phone": "+90 264 229 51 65",
+    "email": "",
+    "website": "https://www.gisermakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gisermakina.com/files/1%20(18).jpg",
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]

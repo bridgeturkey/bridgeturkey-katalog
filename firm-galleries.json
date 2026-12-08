@@ -15027,5 +15027,67 @@
         "source": "https://www.sendetat.com/"
       }
     ]
+  },
+  "cevik tente|ceviktente.com": {
+    "kind": "project",
+    "source": "https://www.ceviktente.com/",
+    "photos": [
+      {
+        "src": "https://www.ceviktente.com/wp-content/uploads/2026/07/slide2-2.webp",
+        "source": "https://www.ceviktente.com/"
+      },
+      {
+        "src": "https://www.ceviktente.com/wp-content/uploads/2026/07/slide1-1.webp",
+        "source": "https://www.ceviktente.com/"
+      }
+    ]
+  },
+  "akyol otomotiv|akyolotomotiv.com": {
+    "kind": "project",
+    "source": "https://www.akyolotomotiv.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.akyolotomotiv.com/uploads/sayfalar/large/akyol_otomotiv_kayseri.jpg",
+        "source": "https://www.akyolotomotiv.com/"
+      },
+      {
+        "src": "https://www.akyolotomotiv.com/uploads/galeriler/large/Collage_Fotor1.jpg",
+        "source": "https://www.akyolotomotiv.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.akyolotomotiv.com/uploads/galeriler/large/Collage_Fotor4.jpg",
+        "source": "https://www.akyolotomotiv.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.akyolotomotiv.com/uploads/galeriler/large/Collage_Fotor3.jpg",
+        "source": "https://www.akyolotomotiv.com/foto-galeri.html"
+      }
+    ]
+  },
+  "giser makina|gisermakina.com": {
+    "kind": "product",
+    "source": "https://www.gisermakina.com/galeri,5.html",
+    "photos": [
+      {
+        "src": "https://www.gisermakina.com/files/1%20(18).jpg",
+        "source": "https://www.gisermakina.com/galeri,5.html"
+      },
+      {
+        "src": "https://www.gisermakina.com/files/1%20(21).jpg",
+        "source": "https://www.gisermakina.com/galeri,5.html"
+      },
+      {
+        "src": "https://www.gisermakina.com/files/1%20(10).jpg",
+        "source": "https://www.gisermakina.com/galeri,5.html"
+      },
+      {
+        "src": "https://www.gisermakina.com/files/1%20(3).jpg",
+        "source": "https://www.gisermakina.com/galeri,5.html"
+      },
+      {
+        "src": "https://www.gisermakina.com/files/1%20(2).jpg",
+        "source": "https://www.gisermakina.com/galeri,5.html"
+      }
+    ]
   }
 }
