@@ -16585,5 +16585,49 @@
         "source": "https://www.serhatsuturunleri.com/product-category/kasar/"
       }
     ]
+  },
+  "gever bostanici sut urunleri|bostanicisut.com.tr": {
+    "kind": "product",
+    "source": "https://bostanicisut.com.tr/",
+    "photos": [
+      {
+        "src": "https://bostanicisut.com.tr/wp-content/uploads/2021/11/IMG-6890-scaled.jpg",
+        "source": "https://bostanicisut.com.tr/"
+      },
+      {
+        "src": "https://bostanicisut.com.tr/wp-content/uploads/2021/11/yogurt_kaymakli_inek_camiz_sut_urunleri_hakkari_van_sirnak-1.png",
+        "source": "https://bostanicisut.com.tr/"
+      },
+      {
+        "src": "https://bostanicisut.com.tr/wp-content/uploads/2021/11/orgu_peyniri_van_kars_hakkari.png",
+        "source": "https://bostanicisut.com.tr/"
+      },
+      {
+        "src": "https://bostanicisut.com.tr/wp-content/uploads/2021/11/otlu_peynir_van_kars_hakkari_yuksekova.png",
+        "source": "https://bostanicisut.com.tr/"
+      }
+    ]
+  },
+  "baskin sut urunleri|baskinsut.com": {
+    "kind": "product",
+    "source": "https://www.baskingrup.com/hizmetlerimiz/sut-ve-sut-urunleri/",
+    "photos": [
+      {
+        "src": "https://www.baskinsut.com/resimb/baskin-yogurt_2.jpg",
+        "source": "https://www.baskinsut.com/"
+      },
+      {
+        "src": "https://www.baskinsut.com/resimk/dogalyogurt-10kg.jpg",
+        "source": "https://www.baskinsut.com/"
+      },
+      {
+        "src": "https://www.baskingrup.com/resimk/img-9246-1.jpg",
+        "source": "https://www.baskingrup.com/hizmetlerimiz/sut-ve-sut-urunleri/"
+      },
+      {
+        "src": "https://www.baskingrup.com/resimk/img-9250-1.jpg",
+        "source": "https://www.baskingrup.com/hizmetlerimiz/sut-ve-sut-urunleri/"
+      }
+    ]
   }
 }
