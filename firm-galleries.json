@@ -16435,5 +16435,45 @@
         "source": "https://www.donmaksan.com.tr/"
       }
     ]
+  },
+  "ajans inova|ajansinova.com.tr": {
+    "kind": "project",
+    "source": "https://ajansinova.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://ajansinova.com.tr/images/parion-1.jpg",
+        "source": "https://ajansinova.com.tr/galeri"
+      },
+      {
+        "src": "https://ajansinova.com.tr/images/clubhouse-1.jpg",
+        "source": "https://ajansinova.com.tr/galeri"
+      },
+      {
+        "src": "https://ajansinova.com.tr/images/imag1616-scaled.jpg",
+        "source": "https://ajansinova.com.tr/galeri"
+      },
+      {
+        "src": "https://ajansinova.com.tr/images/20200413-094520.jpg",
+        "source": "https://ajansinova.com.tr/galeri"
+      },
+      {
+        "src": "https://ajansinova.com.tr/images/20180806-170852.jpg",
+        "source": "https://ajansinova.com.tr/galeri"
+      }
+    ]
+  },
+  "kale reklam ajans|kalereklamajans.com": {
+    "kind": "project",
+    "source": "https://www.kalereklamajans.com/",
+    "photos": [
+      {
+        "src": "https://www.kalereklamajans.com/images/hero-luleburgaz-tabela-cephe-uygulamasi.webp",
+        "source": "https://www.kalereklamajans.com/"
+      },
+      {
+        "src": "https://www.kalereklamajans.com/images/trakya-moto-transfer-arac-giydirme-luleburgaz.webp",
+        "source": "https://www.kalereklamajans.com/"
+      }
+    ]
   }
 }
