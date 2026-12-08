@@ -14685,5 +14685,31 @@
         "source": "https://www.enelsis.com/aboutUs"
       }
     ]
+  },
+  "turev medikal|turevmedikal.com.tr": {
+    "kind": "project",
+    "source": "https://www.turevmedikal.com.tr/haberler/expomed-eurasia-2026.php",
+    "photos": [
+      {
+        "src": "https://www.turevmedikal.com.tr/assets/images/bg-image-fabrika.webp",
+        "source": "https://www.turevmedikal.com.tr/fabrikamiz.php"
+      },
+      {
+        "src": "https://www.turevmedikal.com.tr/assets/images/haberler/expomed-1.webp",
+        "source": "https://www.turevmedikal.com.tr/haberler/expomed-eurasia-2026.php"
+      },
+      {
+        "src": "https://www.turevmedikal.com.tr/assets/images/haberler/expomed-2.webp",
+        "source": "https://www.turevmedikal.com.tr/haberler/expomed-eurasia-2026.php"
+      },
+      {
+        "src": "https://www.turevmedikal.com.tr/assets/images/haberler/expomed-3.webp",
+        "source": "https://www.turevmedikal.com.tr/haberler/expomed-eurasia-2026.php"
+      },
+      {
+        "src": "https://www.turevmedikal.com.tr/assets/images/haberler/expomed-5.webp",
+        "source": "https://www.turevmedikal.com.tr/haberler/expomed-eurasia-2026.php"
+      }
+    ]
   }
 }
