@@ -16057,5 +16057,45 @@
         "source": "https://shop.sesanltd.com.tr/ortopedi-fizik-tedavi/hasta-tasima-lifti/prd-hasta-tasima-lifti-sesan-hl-004"
       }
     ]
+  },
+  "sahkal dorse ve romork|sahkalromork.com": {
+    "kind": "product",
+    "source": "https://sahkalromork.com/fotogaleri_tr.html",
+    "photos": [
+      {
+        "src": "https://sahkalromork.com/upload/foto-galeri-4415e.jpg",
+        "source": "https://sahkalromork.com/fotogaleri_tr.html"
+      },
+      {
+        "src": "https://sahkalromork.com/upload/foto-galeri-61a2f.jpg",
+        "source": "https://sahkalromork.com/fotogaleri_tr.html"
+      },
+      {
+        "src": "https://sahkalromork.com/upload/foto-galeri-65f4a.jpg",
+        "source": "https://sahkalromork.com/fotogaleri_tr.html"
+      },
+      {
+        "src": "https://sahkalromork.com/upload/foto-galeri-b3d95.jpg",
+        "source": "https://sahkalromork.com/fotogaleri_tr.html"
+      }
+    ]
+  },
+  "tas mimarlik muhendislik|tasmimarlikmuhendislik.com": {
+    "kind": "project",
+    "source": "https://tasmimarlikmuhendislik.com/projeler/villa-becen-tasarim-uygulama/",
+    "photos": [
+      {
+        "src": "https://tasmimarlikmuhendislik.com/wp-content/uploads/2021/10/396BFE95-46B2-4CE8-AB1F-31B0555EE9F4.jpeg",
+        "source": "https://tasmimarlikmuhendislik.com/projeler/villa-becen-tasarim-uygulama/"
+      },
+      {
+        "src": "https://tasmimarlikmuhendislik.com/wp-content/uploads/2021/10/IMG_7915-scaled.jpeg",
+        "source": "https://tasmimarlikmuhendislik.com/projeler/villa-becen-tasarim-uygulama/"
+      },
+      {
+        "src": "https://tasmimarlikmuhendislik.com/wp-content/uploads/2021/10/IMG_9151-scaled.jpeg",
+        "source": "https://tasmimarlikmuhendislik.com/projeler/villa-becen-tasarim-uygulama/"
+      }
+    ]
   }
 }
