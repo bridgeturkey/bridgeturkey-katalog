@@ -15429,5 +15429,53 @@
         "source": "https://medikaliste.com/pages/hakkimizda"
       }
     ]
+  },
+  "merzel elektronik|merzel-elektronik.com": {
+    "kind": "product",
+    "source": "https://www.merzel-elektronik.com/",
+    "photos": [
+      {
+        "src": "https://www.merzel-elektronik.com/Resimler/Slider/MerzelElektronik-2542018133634245.jpg",
+        "source": "https://www.merzel-elektronik.com/"
+      },
+      {
+        "src": "https://www.merzel-elektronik.com/Resimler/Slider/MerzelElektronik-2542018133557710.jpg",
+        "source": "https://www.merzel-elektronik.com/"
+      },
+      {
+        "src": "https://www.merzel-elektronik.com/Resimler/Slider/MerzelElektronik-189201713816166.jpg",
+        "source": "https://www.merzel-elektronik.com/"
+      },
+      {
+        "src": "https://www.merzel-elektronik.com/Resimler/Urunler/MerzelElektrik-11120179345409.jpg",
+        "source": "https://www.merzel-elektronik.com/"
+      },
+      {
+        "src": "https://www.merzel-elektronik.com/Resimler/Urunler/MerzelElektrik-111201793432343.jpg",
+        "source": "https://www.merzel-elektronik.com/"
+      }
+    ]
+  },
+  "sem-mak makina|semmak.com.tr": {
+    "kind": "project",
+    "source": "https://semmak.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://semmak.com.tr/assets/DSC00879.JPG",
+        "source": "https://semmak.com.tr/galeri"
+      },
+      {
+        "src": "https://semmak.com.tr/assets/pres.jpg",
+        "source": "https://semmak.com.tr/galeri"
+      },
+      {
+        "src": "https://semmak.com.tr/assets/pres-1.jpg",
+        "source": "https://semmak.com.tr/galeri"
+      },
+      {
+        "src": "https://semmak.com.tr/assets/pres-2.jpg",
+        "source": "https://semmak.com.tr/galeri"
+      }
+    ]
   }
 }

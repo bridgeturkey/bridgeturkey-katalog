@@ -8891,5 +8891,31 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cdn.myikas.com/images/theme-images/c18e6387-a3a8-4e42-a243-10f5debf9bbe/image_1080.webp",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Merzel Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Amasya",
+    "location": "Organize Sanayi Bölgesi, 4. Cadde No:10/1, 05300 Merzifon, Amasya",
+    "phone": "+90 358 514 50 66",
+    "email": "info@merzel-elektronik.com",
+    "website": "https://www.merzel-elektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.merzel-elektronik.com/Resimler/Slider/MerzelElektronik-2542018133634245.jpg"
+  },
+  {
+    "name": "Sem-Mak Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bolu",
+    "location": "Organize Sanayi Bölgesi No:102/1-8, Merkez, Bolu",
+    "phone": "+90 374 270 14 88",
+    "email": "info@semmak.com.tr",
+    "website": "https://semmak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://semmak.com.tr/assets/DSC00879.JPG"
   }
 ]
