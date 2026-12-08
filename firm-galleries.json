@@ -15813,5 +15813,63 @@
         "source": "https://drkpeyzaj.com/uygulama/camlica-villa-bahcesi-bitkisel-peyzaj-uygulamasi/"
       }
     ]
+  },
+  "arlog lojistik|arlog.com.tr": {
+    "kind": "project",
+    "source": "https://arlog.com.tr/",
+    "photos": [
+      {
+        "src": "https://arlog.com.tr/images/12.webp",
+        "source": "https://arlog.com.tr/"
+      },
+      {
+        "src": "https://arlog.com.tr/images/1.webp",
+        "source": "https://arlog.com.tr/"
+      },
+      {
+        "src": "https://arlog.com.tr/images/6.webp",
+        "source": "https://arlog.com.tr/"
+      }
+    ]
+  },
+  "modeks evden eve tasimacilik|modekstasimacilik.com.tr": {
+    "kind": "project",
+    "source": "https://modekstasimacilik.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://modekstasimacilik.com.tr/asansor_3.jpeg",
+        "source": "https://modekstasimacilik.com.tr/#galeri"
+      },
+      {
+        "src": "https://modekstasimacilik.com.tr/Paket_3.jpeg",
+        "source": "https://modekstasimacilik.com.tr/#galeri"
+      },
+      {
+        "src": "https://modekstasimacilik.com.tr/asansor_5.jpeg",
+        "source": "https://modekstasimacilik.com.tr/#galeri"
+      }
+    ]
+  },
+  "dogal masa deposu|dogalmasadeposu.com": {
+    "kind": "product",
+    "source": "https://www.dogalmasadeposu.com/",
+    "photos": [
+      {
+        "src": "https://www.dogalmasadeposu.com/media/341/pagebuilder/des1.png",
+        "source": "https://www.dogalmasadeposu.com/"
+      },
+      {
+        "src": "https://www.dogalmasadeposu.com/media/343/pagebuilder/des2.png",
+        "source": "https://www.dogalmasadeposu.com/"
+      },
+      {
+        "src": "https://www.dogalmasadeposu.com/media/345/pagebuilder/des3.png",
+        "source": "https://www.dogalmasadeposu.com/"
+      },
+      {
+        "src": "https://www.dogalmasadeposu.com/media/413/pagebuilder/web_stok.png",
+        "source": "https://www.dogalmasadeposu.com/"
+      }
+    ]
   }
 }

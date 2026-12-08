@@ -9133,5 +9133,54 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://drkpeyzaj.com/wp-content/uploads/2025/07/Bodrum-Villa-Bahcesi-Bitkisel-Peyzaj-Uygulamasi-5.png"
+  },
+  {
+    "name": "Arlog Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Balıkesir",
+    "location": "Doğruca Mah., Bandırma-Balıkesir Karayolu Cad. No:90, Bandırma, Balıkesir",
+    "phone": "+90 266 255 00 00",
+    "email": "",
+    "website": "https://arlog.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arlog.com.tr/images/12.webp",
+    "services": {
+      "tr": "Yurtiçi karayolu yük taşımacılığı, dağıtım ve depolama.",
+      "en": "Domestic road freight, distribution and warehousing.",
+      "sr": "Domaći drumski prevoz robe, distribucija i skladištenje."
+    }
+  },
+  {
+    "name": "Modeks Evden Eve Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Uşak",
+    "location": "Fevzi Çakmak Mah., Ufuk Sok. No:9/1, 64200 Merkez, Uşak",
+    "phone": "+90 533 812 09 97",
+    "email": "",
+    "website": "https://modekstasimacilik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://modekstasimacilik.com.tr/asansor_3.jpeg",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve nakliyat, asansörlü taşıma ve paketleme.",
+      "en": "Local and intercity household removals, lift-assisted moving and packing.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava, selidbe uz pomoć lifta i pakovanje."
+    }
+  },
+  {
+    "name": "Doğal Masa Deposu",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Ordu",
+    "location": "Ünye Organize Sanayi Bölgesi, Killik Mah., 103. Sok. No:22, Ünye, Ordu",
+    "phone": "+90 544 651 44 52",
+    "email": "info@dogalmasadeposu.com",
+    "website": "https://www.dogalmasadeposu.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dogalmasadeposu.com/media/341/pagebuilder/des1.png"
   }
 ]
