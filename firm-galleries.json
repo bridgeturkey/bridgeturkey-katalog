@@ -13225,5 +13225,35 @@
         "source": "https://www.aleamakina.com/galeri.html"
       }
     ]
+  },
+  "eretna tibbi cihazlar|eretna.eu": {
+    "kind": "project",
+    "source": "https://www.eretna.eu/2026/04/18/expomed_2026/",
+    "photos": [
+      {
+        "src": "https://www.eretna.eu/wp-content/uploads/2026/04/11-768x768.png",
+        "source": "https://www.eretna.eu/2026/04/18/expomed_2026/"
+      },
+      {
+        "src": "https://www.eretna.eu/wp-content/uploads/2026/04/14-768x768.png",
+        "source": "https://www.eretna.eu/2026/04/18/expomed_2026/"
+      },
+      {
+        "src": "https://www.eretna.eu/wp-content/uploads/2026/04/13-768x768.png",
+        "source": "https://www.eretna.eu/2026/04/18/expomed_2026/"
+      },
+      {
+        "src": "https://www.eretna.eu/wp-content/uploads/2026/04/16-768x768.png",
+        "source": "https://www.eretna.eu/2026/04/18/expomed_2026/"
+      },
+      {
+        "src": "https://www.eretna.eu/wp-content/uploads/2026/04/9-768x768.png",
+        "source": "https://www.eretna.eu/2026/04/18/expomed_2026/"
+      },
+      {
+        "src": "https://www.eretna.eu/wp-content/uploads/2026/04/17-768x768.png",
+        "source": "https://www.eretna.eu/2026/04/18/expomed_2026/"
+      }
+    ]
   }
 }
