@@ -14301,5 +14301,35 @@
         "source": "https://fidanli.com.tr/showroom"
       }
     ]
+  },
+  "net otomotiv|netotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://www.netotomotiv.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.netotomotiv.com.tr/images/uploads/gallery/hero_bina_yakin.webp",
+        "source": "https://www.netotomotiv.com.tr/"
+      },
+      {
+        "src": "https://www.netotomotiv.com.tr/images/uploads/gallery/hero_kabin_imalati.webp",
+        "source": "https://www.netotomotiv.com.tr/"
+      },
+      {
+        "src": "https://www.netotomotiv.com.tr/images/uploads/gallery/hero_servis_atolye.webp",
+        "source": "https://www.netotomotiv.com.tr/"
+      },
+      {
+        "src": "https://www.netotomotiv.com.tr/images/uploads/gallery/hero_bina_genel.webp",
+        "source": "https://www.netotomotiv.com.tr/"
+      },
+      {
+        "src": "https://www.netotomotiv.com.tr/images/uploads/real_photo/ISUZU_FOTO.png",
+        "source": "https://www.netotomotiv.com.tr/"
+      },
+      {
+        "src": "https://www.netotomotiv.com.tr/images/uploads/gallery/hero_tir_filosu.webp",
+        "source": "https://www.netotomotiv.com.tr/"
+      }
+    ]
   }
 }
