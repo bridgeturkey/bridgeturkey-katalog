@@ -12921,5 +12921,31 @@
         "source": "https://eocmimarlik.com/portfolio/cemilusta-meydan-trabzon/"
       }
     ]
+  },
+  "akersa degirmen makina|akersa.com": {
+    "kind": "product",
+    "source": "https://www.akersa.com/",
+    "photos": [
+      {
+        "src": "https://www.akersa.com/img/products/cop-sasoru.jpg",
+        "source": "https://www.akersa.com/"
+      },
+      {
+        "src": "https://www.akersa.com/img/products/vals.jpg",
+        "source": "https://www.akersa.com/"
+      },
+      {
+        "src": "https://www.akersa.com/img/products/karistirici.jpg",
+        "source": "https://www.akersa.com/"
+      },
+      {
+        "src": "https://www.akersa.com/img/products/kare-elek.jpg",
+        "source": "https://www.akersa.com/"
+      },
+      {
+        "src": "https://www.akersa.com/img/products/tas-ayirici.jpg",
+        "source": "https://www.akersa.com/"
+      }
+    ]
   }
 }
