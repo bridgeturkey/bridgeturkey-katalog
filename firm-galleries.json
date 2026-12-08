@@ -15089,5 +15089,49 @@
         "source": "https://www.gisermakina.com/galeri,5.html"
       }
     ]
+  },
+  "nevkepsan|nevkepsan.com": {
+    "kind": "project",
+    "source": "https://www.nevkepsan.com/",
+    "photos": [
+      {
+        "src": "https://www.nevkepsan.com/resim/icerik/otomatik-kepenk.jpg",
+        "source": "https://www.nevkepsan.com/"
+      },
+      {
+        "src": "https://www.nevkepsan.com/resim/icerik/endustriyel-kapi-(8).jpg",
+        "source": "https://www.nevkepsan.com/"
+      },
+      {
+        "src": "https://www.nevkepsan.com/resim/icerik/nevsehir-bahce-kapilari--(7).jpg",
+        "source": "https://www.nevkepsan.com/"
+      },
+      {
+        "src": "https://www.nevkepsan.com/resim/icerik/panjur.JPG",
+        "source": "https://www.nevkepsan.com/"
+      }
+    ]
+  },
+  "balikesir reklam|balikesirreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.balikesirreklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.balikesirreklam.com.tr/uploads/images/balikesir-reklam-cam-giydirme-25082026-1115.webp",
+        "source": "https://www.balikesirreklam.com.tr/"
+      },
+      {
+        "src": "https://www.balikesirreklam.com.tr/uploads/images/balikesir-reklam-arac-giydirme-15082026-2241.webp",
+        "source": "https://www.balikesirreklam.com.tr/"
+      },
+      {
+        "src": "https://www.balikesirreklam.com.tr/uploads/images/balikesir-reklam-cephe-giydirme-15082026-2230.webp",
+        "source": "https://www.balikesirreklam.com.tr/"
+      },
+      {
+        "src": "https://www.balikesirreklam.com.tr/uploads/images/balikesir-reklam-isikli-tabela-15082026-2214.webp",
+        "source": "https://www.balikesirreklam.com.tr/"
+      }
+    ]
   }
 }

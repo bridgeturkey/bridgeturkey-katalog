@@ -8677,5 +8677,31 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.gisermakina.com/files/1%20(18).jpg",
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Nevkepsan",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Nevşehir",
+    "location": "Yeni Sanayi Sitesi 11. Ek Blok, cami arkası, Merkez, Nevşehir",
+    "phone": "+90 384 212 39 22",
+    "email": "info@nevkepsan.com",
+    "website": "https://www.nevkepsan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nevkepsan.com/resim/icerik/otomatik-kepenk.jpg"
+  },
+  {
+    "name": "Balıkesir Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Balıkesir",
+    "location": "Eski Kuyumcular Mah., Abdulgafur Efendi Cad. No:10/A, 10010 Karesi, Balıkesir",
+    "phone": "+90 543 216 77 74",
+    "email": "bilgi@balikesirreklam.com.tr",
+    "website": "https://www.balikesirreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.balikesirreklam.com.tr/uploads/images/balikesir-reklam-cam-giydirme-25082026-1115.webp"
   }
 ]
