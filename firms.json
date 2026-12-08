@@ -9930,5 +9930,37 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.simgereklam.com/wp-content/uploads/2023/06/olcarkuyum1280x720.jpg",
     "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "İnan Fıstıkçılık",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Siirt",
+    "location": "Yeni Mah., Şeyh El Hazin Cad. No:23/A, 56100 Merkez, Siirt",
+    "phone": "+90 530 647 80 56",
+    "email": "inankuruyemis56@gmail.com",
+    "website": "https://inanfistikcilik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://inanfistikcilik.com.tr/uploads/1785161552021-1o1rpp6j8hj.webp"
+  },
+  {
+    "name": "Yüksekova Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Hakkâri",
+    "location": "Yüksekova, Hakkâri",
+    "phone": "+90 541 284 41 37",
+    "email": "info@yuksekovaevdeneve.com.tr",
+    "website": "https://yuksekovaevdeneve.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yuksekovaevdeneve.com.tr/uploads/yuksekova-evden-eve-nakliyat-3-1781295580604.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve, şehirlerarası, ofis ve parça eşya taşımacılığı.",
+      "en": "Household removals, intercity moves, office moves and small household-item transport.",
+      "sr": "Selidbe domaćinstava i kancelarija, međugradske selidbe i prevoz manjih količina kućnih stvari."
+    }
   }
 ]

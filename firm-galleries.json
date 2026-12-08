@@ -16943,5 +16943,37 @@
         "source": "https://www.simgereklam.com/"
       }
     ]
+  },
+  "inan fistikcilik|inanfistikcilik.com.tr": {
+    "kind": "product",
+    "source": "https://inanfistikcilik.com.tr/product/100-anacitlak-kavrulmus-siirt-fistigi-",
+    "photos": [
+      {
+        "src": "https://inanfistikcilik.com.tr/uploads/1785161552021-1o1rpp6j8hj.webp",
+        "source": "https://inanfistikcilik.com.tr/product/100-anacitlak-kavrulmus-siirt-fistigi-"
+      }
+    ]
+  },
+  "yuksekova nakliyat|yuksekovaevdeneve.com.tr": {
+    "kind": "project",
+    "source": "https://yuksekovaevdeneve.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://yuksekovaevdeneve.com.tr/uploads/yuksekova-evden-eve-nakliyat-3-1781295580604.webp",
+        "source": "https://yuksekovaevdeneve.com.tr/galeri"
+      },
+      {
+        "src": "https://yuksekovaevdeneve.com.tr/uploads/yuksekova-evden-eve-nakliyat-1-1781295579106.webp",
+        "source": "https://yuksekovaevdeneve.com.tr/galeri"
+      },
+      {
+        "src": "https://yuksekovaevdeneve.com.tr/uploads/yuksekova-nakliyat-ambalajlama-1-1781295582857.webp",
+        "source": "https://yuksekovaevdeneve.com.tr/galeri"
+      },
+      {
+        "src": "https://yuksekovaevdeneve.com.tr/uploads/yuksekova-nakliyat-ambalajlama-7-1781295586146.webp",
+        "source": "https://yuksekovaevdeneve.com.tr/galeri"
+      }
+    ]
   }
 }
