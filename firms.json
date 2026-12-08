@@ -7992,5 +7992,51 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.serefkoltuk.com.tr/img/product/s/Lagos-seref-concept-klasik-mobilya-classic-furniture.jpg"
+  },
+  {
+    "name": "Kasımoğlu Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mersin",
+    "location": "Mersin",
+    "phone": "+90 530 725 85 00",
+    "email": "",
+    "website": "https://www.mersinkasimoglunakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/7c45d5_04c5e447bd5243898b4babf9209f72b7~mv2.png/v1/fill/w_1200%2Ch_608%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/08.png",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve nakliyat, asansörlü taşıma ve parça eşya taşıma.",
+      "en": "Local and intercity household removals, lift-assisted moving and small household-item transport.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava, selidbe uz pomoć lifta i prevoz pojedinačnih predmeta iz domaćinstva."
+    }
+  },
+  {
+    "name": "Serkay Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "location": "Ayyıldız Sanayi Sitesi 1125/1 Sok. No:22, OSTİM, Ankara",
+    "phone": "+90 312 394 01 97",
+    "email": "info@serkaytente.com.tr",
+    "website": "https://serkaytente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://serkaytente.com.tr/wp-content/uploads/2024/06/serkay-banner-01.jpeg"
+  },
+  {
+    "name": "Yasin Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Denizli",
+    "location": "İlbadı Mah. İzmir Blv. No:203, Merkezefendi, Denizli",
+    "phone": "+90 258 371 31 41",
+    "email": "info@yasinreklam.com.tr",
+    "website": "https://yasinreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yasinreklam.com.tr/cdn/isikli-tabela-isiksiz-tabela_20261012_222230_0.webp",
+    "sector_sr": "Reklame i natpisi"
   }
 ]
