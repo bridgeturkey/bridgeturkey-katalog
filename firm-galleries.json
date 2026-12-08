@@ -16529,5 +16529,39 @@
         "source": "https://munzuret.com/foto-galeri"
       }
     ]
+  },
+  "artrotek tibbi malzeme · artroline|artrotek.com.tr": {
+    "kind": "project",
+    "source": "https://www.artrotek.com.tr/news",
+    "photos": [
+      {
+        "src": "https://www.artrotek.com.tr/uploads/imported/17085-Medicana-2025-banner.webp",
+        "source": "https://www.artrotek.com.tr/news/medica-germany-2025"
+      },
+      {
+        "src": "https://www.artrotek.com.tr/uploads/imported/17134-Medical-Fair-Thailand-2025-banner-.webp",
+        "source": "https://www.artrotek.com.tr/news/medical-fair-thailand-2025"
+      }
+    ]
+  },
+  "argent cerrahi aletler|argentcerrahialetler.com.tr": {
+    "kind": "product",
+    "source": "https://www.argentcerrahialetler.com.tr/sterilizasyon-konteynerler.html",
+    "photos": [
+      {
+        "src": "https://www.argentcerrahialetler.com.tr/pages/Sterilizationkonteyner.jpg?w=880&h=340",
+        "source": "https://www.argentcerrahialetler.com.tr/sterilizasyon-konteynerler.html"
+      }
+    ]
+  },
+  "fersis gida · sprey zeytinyagi|spreyzeytinyagi.com": {
+    "kind": "product",
+    "source": "https://www.spreyzeytinyagi.com/",
+    "photos": [
+      {
+        "src": "https://www.spreyzeytinyagi.com/wp-content/uploads/2025/04/WhatsApp-Gorsel-2025-06-25-saat-14.06.11_5f4ca3c3-3.jpg",
+        "source": "https://www.spreyzeytinyagi.com/"
+      }
+    ]
   }
 }
