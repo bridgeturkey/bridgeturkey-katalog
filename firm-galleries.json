@@ -12675,5 +12675,23 @@
         "source": "https://www.fistalora.com.tr/"
       }
     ]
+  },
+  "aksa yapi malzemeleri|aksayapimalzemeleri.com": {
+    "kind": "project",
+    "source": "https://www.aksayapimalzemeleri.com/",
+    "photos": [
+      {
+        "src": "https://www.aksayapimalzemeleri.com/projects/sirnak-hastane-1.jpg",
+        "source": "https://www.aksayapimalzemeleri.com/"
+      },
+      {
+        "src": "https://www.aksayapimalzemeleri.com/projects/izmir-444-konut-1.jpg",
+        "source": "https://www.aksayapimalzemeleri.com/"
+      },
+      {
+        "src": "https://www.aksayapimalzemeleri.com/projects/hatay-706-konut-1.jpg",
+        "source": "https://www.aksayapimalzemeleri.com/"
+      }
+    ]
   }
 }
