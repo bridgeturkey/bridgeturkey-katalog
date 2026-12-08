@@ -16169,5 +16169,109 @@
         "source": "https://cukurovagrup.com.tr/"
       }
     ]
+  },
+  "atce enerji|atceenerji.com": {
+    "kind": "project",
+    "source": "https://atceenerji.com/tr_tr/",
+    "photos": [
+      {
+        "src": "https://atceenerji.com/wp-content/uploads/2025/01/Image1.jpeg",
+        "source": "https://atceenerji.com/tr_tr/"
+      },
+      {
+        "src": "https://atceenerji.com/wp-content/uploads/2021/08/MAS01956-scaled.jpg",
+        "source": "https://atceenerji.com/tr_tr/"
+      }
+    ]
+  },
+  "rana avize|ranaavize.com": {
+    "kind": "product",
+    "source": "https://ranaavize.com/",
+    "photos": [
+      {
+        "src": "https://ranaavize.com/assets/images/index.webp",
+        "source": "https://ranaavize.com/"
+      }
+    ]
+  },
+  "mka hazir beton|mkahazirbeton.com": {
+    "kind": "project",
+    "source": "https://www.mkahazirbeton.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.mkahazirbeton.com/panel/uploads/20260507130622940-2ebfb7ba.jpeg",
+        "source": "https://www.mkahazirbeton.com/galeri"
+      },
+      {
+        "src": "https://www.mkahazirbeton.com/panel/uploads/20260507130622931-6ca1516f.jpeg",
+        "source": "https://www.mkahazirbeton.com/galeri"
+      },
+      {
+        "src": "https://www.mkahazirbeton.com/panel/uploads/20260507130622942-0a4cabec.jpeg",
+        "source": "https://www.mkahazirbeton.com/galeri"
+      },
+      {
+        "src": "https://www.mkahazirbeton.com/panel/uploads/20260507130622929-9f864a0f.jpeg",
+        "source": "https://www.mkahazirbeton.com/galeri"
+      },
+      {
+        "src": "https://www.mkahazirbeton.com/panel/uploads/20260507130622943-56dd13e6.jpeg",
+        "source": "https://www.mkahazirbeton.com/galeri"
+      }
+    ]
+  },
+  "likya tente|likyatente.com": {
+    "kind": "project",
+    "source": "https://www.likyatente.com/pergola-tente",
+    "photos": [
+      {
+        "src": "https://www.likyatente.com/assets/upload/fotograflar/whatsapp-image-2020-07-26-at-225444-2.jpeg",
+        "source": "https://www.likyatente.com/pergola-tente"
+      },
+      {
+        "src": "https://www.likyatente.com/assets/upload/fotograflar/whatsapp-image-2020-07-26-at-225447.jpeg",
+        "source": "https://www.likyatente.com/pergola-tente"
+      },
+      {
+        "src": "https://www.likyatente.com/assets/upload/fotograflar/img_20221110_154757.jpg",
+        "source": "https://www.likyatente.com/pergola-tente"
+      }
+    ]
+  },
+  "akasya seramik|akasyaseramik.com": {
+    "kind": "product",
+    "source": "https://www.akasyaseramik.com/medya/fotograflar",
+    "photos": [
+      {
+        "src": "https://www.akasyaseramik.com/img/content/7b8a97cc0e.jpeg?interlace=1&fit=crop&dpr=1&s=288cd1f3111d37d08847752455e9bb4b",
+        "source": "https://www.akasyaseramik.com/medya/fotograflar"
+      },
+      {
+        "src": "https://www.akasyaseramik.com/img/content/c223781651.jpg?interlace=1&fit=crop&dpr=1&s=31bf3173e591ad770e9e53c6e64d8355",
+        "source": "https://www.akasyaseramik.com/medya/fotograflar"
+      },
+      {
+        "src": "https://www.akasyaseramik.com/img/content/c582be5605.jpeg?interlace=1&fit=crop&dpr=1&s=e35ba3645f2b5a334736807dcad300b6",
+        "source": "https://www.akasyaseramik.com/medya/fotograflar"
+      },
+      {
+        "src": "https://www.akasyaseramik.com/img/content/082f8766b3.jpeg?interlace=1&fit=crop&dpr=1&s=9611fa6f74ccd72520ee4942a9310ebd",
+        "source": "https://www.akasyaseramik.com/medya/fotograflar"
+      }
+    ]
+  },
+  "baytat|bytat.com.tr": {
+    "kind": "product",
+    "source": "https://bytat.com.tr/urun-detay/geleneksel-bayburt-kavurma",
+    "photos": [
+      {
+        "src": "https://bytat.com.tr/storage/images/product/whatsapp-image-2026-08-17-at-113637jpegBQF.webp",
+        "source": "https://bytat.com.tr/urun-detay/bayburt-bali"
+      },
+      {
+        "src": "https://bytat.com.tr/storage//uploads/whatsapp-image-2026-08-17-at-113512-1jpeg-Y8EsW.webp",
+        "source": "https://bytat.com.tr/urun-detay/geleneksel-bayburt-kavurma"
+      }
+    ]
   }
 }
