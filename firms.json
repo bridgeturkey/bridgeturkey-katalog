@@ -8165,5 +8165,45 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://biosysmed.com/wp-content/uploads/biosys-optimized/395-5b3d4a7530c7cf39-1024.webp",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "SO Peyzaj Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Mahmutbey Mah. Taşocağı Yolu Cad. No:1, Polat Tower Sitesi İç Kapı No:25, Bağcılar, İstanbul",
+    "phone": "+90 212 302 40 90",
+    "email": "info@sopeyzajmimarlik.com",
+    "website": "https://www.sopeyzajmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sopeyzajmimarlik.com/projeler/yesilyakasu-2.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Sarımsakcı Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bolu",
+    "location": "Sümer Mah. Ahmet Baysal Blv. No:47, Merkez, Bolu",
+    "phone": "+90 532 476 05 03",
+    "email": "info@sarimsakci.com.tr",
+    "website": "https://www.sarimsakcimobilya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/6427fa_5513f92c33394682b1ff3677e23780b8~mv2.jpg/v1/fit/w_831%2Ch_831%2Cq_90%2Cenc_avif%2Cquality_auto/6427fa_5513f92c33394682b1ff3677e23780b8~mv2.jpg"
+  },
+  {
+    "name": "Fidanoğlu Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Sakarya",
+    "location": "Kozluk Mah. D-100 Yan Yol Cad. No:27–29, Serdivan, Sakarya",
+    "phone": "+90 264 353 44 22",
+    "email": "fidanli.mobilya@gmail.com",
+    "website": "https://fidanli.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fidanoglumobilya.eleganzaajans.com.tr/img/galeri/da3fa46b21da0e275e2c.jpg"
   }
 ]

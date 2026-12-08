@@ -14219,5 +14219,87 @@
         "source": "https://biosysmed.com/urunler/"
       }
     ]
+  },
+  "so peyzaj mimarlik|sopeyzajmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.sopeyzajmimarlik.com/tamamlanan-projeler.php",
+    "photos": [
+      {
+        "src": "https://www.sopeyzajmimarlik.com/projeler/yesilyakasu-2.jpg",
+        "source": "https://www.sopeyzajmimarlik.com/yesilyaka-su.php"
+      },
+      {
+        "src": "https://www.sopeyzajmimarlik.com/projeler/yesilyakasu-1.jpg",
+        "source": "https://www.sopeyzajmimarlik.com/yesilyaka-su.php"
+      },
+      {
+        "src": "https://www.sopeyzajmimarlik.com/projeler/yesilyakasu-3.jpg",
+        "source": "https://www.sopeyzajmimarlik.com/yesilyaka-su.php"
+      },
+      {
+        "src": "https://www.sopeyzajmimarlik.com/projeler/ersoy-center-1.jpg",
+        "source": "https://www.sopeyzajmimarlik.com/ersoy-center.php"
+      },
+      {
+        "src": "https://www.sopeyzajmimarlik.com/projeler/artas-demirkapi-parki-3.jpg",
+        "source": "https://www.sopeyzajmimarlik.com/artas-demirkapi-parki-projesi.php"
+      },
+      {
+        "src": "https://www.sopeyzajmimarlik.com/projeler/tema-world-eglence-parki-3.jpg",
+        "source": "https://www.sopeyzajmimarlik.com/tema-world-eglence-parki-projesi.php"
+      }
+    ]
+  },
+  "sarimsakci mobilya|sarimsakcimobilya.com.tr": {
+    "kind": "project",
+    "source": "https://www.sarimsakcimobilya.com.tr/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/6427fa_5513f92c33394682b1ff3677e23780b8~mv2.jpg/v1/fit/w_831%2Ch_831%2Cq_90%2Cenc_avif%2Cquality_auto/6427fa_5513f92c33394682b1ff3677e23780b8~mv2.jpg",
+        "source": "https://www.sarimsakcimobilya.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/6427fa_601c3450bd484312a1a4a35cb5e45ea7~mv2.jpg/v1/fit/w_830%2Ch_833%2Cq_90%2Cenc_avif%2Cquality_auto/6427fa_601c3450bd484312a1a4a35cb5e45ea7~mv2.jpg",
+        "source": "https://www.sarimsakcimobilya.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/6427fa_b9ba259b806a4dfd9762e0a0bf9ded1e~mv2.jpg/v1/fit/w_856%2Ch_859%2Cq_90%2Cenc_avif%2Cquality_auto/6427fa_b9ba259b806a4dfd9762e0a0bf9ded1e~mv2.jpg",
+        "source": "https://www.sarimsakcimobilya.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/6427fa_9f07c4418feb4f4dadc945b3921d02d4~mv2.jpg/v1/fit/w_831%2Ch_831%2Cq_90%2Cenc_avif%2Cquality_auto/6427fa_9f07c4418feb4f4dadc945b3921d02d4~mv2.jpg",
+        "source": "https://www.sarimsakcimobilya.com.tr/"
+      }
+    ]
+  },
+  "fidanoglu mobilya|fidanli.com.tr": {
+    "kind": "project",
+    "source": "https://fidanli.com.tr/showroom",
+    "photos": [
+      {
+        "src": "https://fidanoglumobilya.eleganzaajans.com.tr/img/galeri/da3fa46b21da0e275e2c.jpg",
+        "source": "https://fidanli.com.tr/showroom"
+      },
+      {
+        "src": "https://fidanoglumobilya.eleganzaajans.com.tr/img/galeri/f2e1a097056bc1c87dbd.jpg",
+        "source": "https://fidanli.com.tr/showroom"
+      },
+      {
+        "src": "https://fidanoglumobilya.eleganzaajans.com.tr/img/galeri/0f1b586f66777e1dcea2.jpg",
+        "source": "https://fidanli.com.tr/showroom"
+      },
+      {
+        "src": "https://fidanoglumobilya.eleganzaajans.com.tr/img/galeri/01df2f6f1796f0615cee.jpg",
+        "source": "https://fidanli.com.tr/showroom"
+      },
+      {
+        "src": "https://fidanoglumobilya.eleganzaajans.com.tr/img/galeri/45077a0b9a9fa4fefa34.jpg",
+        "source": "https://fidanli.com.tr/showroom"
+      },
+      {
+        "src": "https://fidanoglumobilya.eleganzaajans.com.tr/img/galeri/8d949a16af3cd6d037f1.jpg",
+        "source": "https://fidanli.com.tr/showroom"
+      }
+    ]
   }
 }
