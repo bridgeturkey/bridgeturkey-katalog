@@ -7910,5 +7910,46 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.nigdeplastik.com/upload/167853654319578351.png",
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Adisel · Electrogas",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kayseri",
+    "location": "Mimarsinan Organize Sanayi Bölgesi, 25. Cadde No:33, Melikgazi/Kayseri",
+    "phone": "+90 352 322 21 88",
+    "email": "adisel@adisel.com.tr",
+    "website": "https://www.adisel.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adisel.com.tr/images/urun/e3601_x_1.png"
+  },
+  {
+    "name": "Proton Makina",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "İkitelli OSB, Tormak Sanayi Sitesi, M Blok No:31/2, Başakşehir/İstanbul",
+    "phone": "+90 212 485 22 72",
+    "email": "info@protonmakina.com.tr",
+    "website": "https://protonmakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://protonmakina.com.tr/wp-content/uploads/2022/05/makine3-2.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Porlanmaz Fırın Makineleri",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Konya",
+    "location": "Büyükkayacık Mahallesi, Güzelkonak Sokak No:13/1, Selçuklu/Konya",
+    "phone": "+90 332 503 05 05",
+    "email": "info@porlanmaz.com",
+    "website": "https://www.porlanmaz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.porlanmaz.com/upload/stone-based-multi-deck-oven-price-sale-cyclothermic-oven-turkey-manufacturer-supplier-porlanmaz_b414.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

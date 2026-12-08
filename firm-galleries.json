@@ -13735,5 +13735,83 @@
         "source": "https://www.nigdeplastik.com/tr/galeri"
       }
     ]
+  },
+  "adisel · electrogas|adisel.com.tr": {
+    "kind": "product",
+    "source": "https://www.adisel.com.tr/icerikler/elektrikli-midi-firin",
+    "photos": [
+      {
+        "src": "https://www.adisel.com.tr/images/urun/e3601_x_1.png",
+        "source": "https://www.adisel.com.tr/icerikler/elektrikli-midi-firin"
+      },
+      {
+        "src": "https://www.adisel.com.tr/images/urun/e3601_r_1.png",
+        "source": "https://www.adisel.com.tr/icerikler/elektrikli-midi-firin"
+      },
+      {
+        "src": "https://www.adisel.com.tr/images/urun/e4701_x_1.png",
+        "source": "https://www.adisel.com.tr/icerikler/elektrikli-midi-firin"
+      },
+      {
+        "src": "https://www.adisel.com.tr/images/urun/e4401a_siyah_1.jpg",
+        "source": "https://www.adisel.com.tr/icerikler/ankastre-ocak"
+      },
+      {
+        "src": "https://www.adisel.com.tr/images/urun/e3401a_siyah_1.jpg",
+        "source": "https://www.adisel.com.tr/icerikler/ankastre-ocak"
+      },
+      {
+        "src": "https://www.adisel.com.tr/images/urun/elc444_xt_1.png",
+        "source": "https://www.adisel.com.tr/icerikler/elektrikli-isiticilar"
+      }
+    ]
+  },
+  "proton makina|protonmakina.com.tr": {
+    "kind": "product",
+    "source": "https://protonmakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://protonmakina.com.tr/wp-content/uploads/2022/05/makine3-2.jpg",
+        "source": "https://protonmakina.com.tr/"
+      },
+      {
+        "src": "https://protonmakina.com.tr/wp-content/uploads/2022/04/m1-1.jpg",
+        "source": "https://protonmakina.com.tr/"
+      },
+      {
+        "src": "https://protonmakina.com.tr/wp-content/uploads/2021/08/dkp2.png",
+        "source": "https://protonmakina.com.tr/"
+      }
+    ]
+  },
+  "porlanmaz firin makineleri|porlanmaz.com": {
+    "kind": "product",
+    "source": "https://www.porlanmaz.com/u_tas-tabanli-katli-firin-tas-tabanli-katli-ekmek-firinlari-tas-tabanli-katli-firin-fiyatlari_12_tr.html",
+    "photos": [
+      {
+        "src": "https://www.porlanmaz.com/upload/stone-based-multi-deck-oven-price-sale-cyclothermic-oven-turkey-manufacturer-supplier-porlanmaz_b414.jpg",
+        "source": "https://www.porlanmaz.com/u_tas-tabanli-katli-firin-tas-tabanli-katli-ekmek-firinlari-tas-tabanli-katli-firin-fiyatlari_12_tr.html"
+      },
+      {
+        "src": "https://www.porlanmaz.com/upload/rotary-rack-oven-price-sale-baking-oven-bread-oven-turkey-manufacturer-supplier-porlanmaz_b384.jpg",
+        "source": "https://www.porlanmaz.com/u_doner-arabali-firin-doner-firin-doner-firin-fiyatlari-doner-arabali-ekmek-firini_9_tr.html"
+      },
+      {
+        "src": "https://www.porlanmaz.com/upload/stone-based-multi-deck-oven-price-sale-cyclothermic-oven-turkey-manufacturer-supplier-porlanmaz_b409.jpg",
+        "source": "https://www.porlanmaz.com/u_tas-tabanli-katli-firin-tas-tabanli-katli-ekmek-firinlari-tas-tabanli-katli-firin-fiyatlari_12_tr.html"
+      },
+      {
+        "src": "https://www.porlanmaz.com/upload/elektrikli-katli-firin-i-2.jpg",
+        "source": "https://www.porlanmaz.com/u_elektrikli-katli-firin-elektrikli-katli-firin-fiyatlari_13_tr.html"
+      },
+      {
+        "src": "https://www.porlanmaz.com/upload/sabit-kazanli-spiral-mikser-i-2.jpg",
+        "source": "https://www.porlanmaz.com/u_spiral-mikser-sabiy-kazanli-spiral-mikserler_25_tr.html"
+      },
+      {
+        "src": "https://www.porlanmaz.com/upload/spiral-mixer-mobile-bowl-price-sale-manufacturer-supplier-turkey-porlanmaz_b472.jpg",
+        "source": "https://www.porlanmaz.com/u_spiral-mikser-mobil-kazanli-spiral-mikserler_37_tr.html"
+      }
+    ]
   }
 }
