@@ -13145,5 +13145,45 @@
         "source": "https://dooratur.com/"
       }
     ]
+  },
+  "furax mobilya|furax.com.tr": {
+    "kind": "product",
+    "source": "https://furax.com.tr/",
+    "photos": [
+      {
+        "src": "https://furax.com.tr/wp-content/uploads/2025/05/pena-ceviz-ceviz-scaled.png",
+        "source": "https://furax.com.tr/"
+      },
+      {
+        "src": "https://furax.com.tr/wp-content/uploads/2025/05/alora-yuvarlak-ceviz-ceviz2-1-scaled.png",
+        "source": "https://furax.com.tr/"
+      },
+      {
+        "src": "https://furax.com.tr/wp-content/uploads/2025/05/uskup-mese-mese-scaled.png",
+        "source": "https://furax.com.tr/"
+      },
+      {
+        "src": "https://furax.com.tr/wp-content/uploads/2025/05/napoli-ceviz-ceviz.png",
+        "source": "https://furax.com.tr/"
+      },
+      {
+        "src": "https://furax.com.tr/wp-content/uploads/2025/05/pesaro-traverten-ceviz-scaled.png",
+        "source": "https://furax.com.tr/"
+      },
+      {
+        "src": "https://furax.com.tr/wp-content/uploads/2025/05/otantik-orta-ceviz-ceviz.png",
+        "source": "https://furax.com.tr/"
+      }
+    ]
+  },
+  "rvk mobilya dekorasyon|rvkmobilya.com": {
+    "kind": "project",
+    "source": "https://rvkmobilya.com/blogs/haberler/wooden-doors-hospitals-schools-public-buildings",
+    "photos": [
+      {
+        "src": "https://rvkmobilya.com/cdn/shop/files/RVK_Hospital_Doors_3.jpg",
+        "source": "https://rvkmobilya.com/blogs/haberler/wooden-doors-hospitals-schools-public-buildings"
+      }
+    ]
   }
 }
