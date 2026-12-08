@@ -7827,5 +7827,47 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://artepeyzaj.com/upload/sayfa/sayfa_806586c31b5395fdea13daebcd33b60f.jpg",
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "CTT Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Erzincan",
+    "location": "Organize Sanayi Bölgesi, 16. Cad. No:4, Aydoğdu Köyü, Merkez/Erzincan",
+    "phone": "+90 446 251 13 31",
+    "email": "info@ctttekstil.com.tr",
+    "website": "https://ctttekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ctttekstil.com.tr/jawhaphy/2022/03/DSC_4604.jpg",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Barsan Ambalaj · Bipoşet",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastics & Household Goods",
+    "province": "Malatya",
+    "location": "1. Organize Sanayi Bölgesi, 8. Cadde No:33, Yeşilyurt/Malatya",
+    "phone": "+90 422 238 52 72",
+    "email": "info@barsanambalaj.com.tr",
+    "website": "https://www.barsanambalaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.barsanambalaj.com.tr/assets/img/market-poseti-800.webp",
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Anı Plast Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastics & Household Goods",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi, 5. Cadde No:26, Merkez/Karaman",
+    "phone": "+90 338 224 13 77",
+    "email": "bilgi@aniplastik.com.tr",
+    "website": "https://aniplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aniplastik.com.tr/assets/img/urun/pet-1001.webp",
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]

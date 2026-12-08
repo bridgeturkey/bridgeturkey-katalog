@@ -13587,5 +13587,95 @@
         "source": "https://artepeyzaj.com/sayfa/11/projelerimiz.html"
       }
     ]
+  },
+  "ctt tekstil|ctttekstil.com.tr": {
+    "kind": "product",
+    "source": "https://ctttekstil.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://ctttekstil.com.tr/jawhaphy/2022/03/DSC_4604.jpg",
+        "source": "https://ctttekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://ctttekstil.com.tr/jawhaphy/2022/03/DSC_4625.jpg",
+        "source": "https://ctttekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://ctttekstil.com.tr/jawhaphy/2022/03/DSC_4647.jpg",
+        "source": "https://ctttekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://ctttekstil.com.tr/jawhaphy/2022/03/DSC_4632.jpg",
+        "source": "https://ctttekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://ctttekstil.com.tr/jawhaphy/2022/03/DSC_4598.jpg",
+        "source": "https://ctttekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://ctttekstil.com.tr/jawhaphy/2022/03/DSC_4639.jpg",
+        "source": "https://ctttekstil.com.tr/uretim/"
+      }
+    ]
+  },
+  "barsan ambalaj · biposet|barsanambalaj.com.tr": {
+    "kind": "product",
+    "source": "https://www.barsanambalaj.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.barsanambalaj.com.tr/assets/img/market-poseti-800.webp",
+        "source": "https://www.barsanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.barsanambalaj.com.tr/assets/img/bakkaliye-torbasi-2-800.webp",
+        "source": "https://www.barsanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.barsanambalaj.com.tr/assets/img/sisirme-balon-1600.webp",
+        "source": "https://www.barsanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.barsanambalaj.com.tr/assets/img/bobin-sarim-1600.webp",
+        "source": "https://www.barsanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.barsanambalaj.com.tr/assets/img/kesim-hatti-1600.webp",
+        "source": "https://www.barsanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.barsanambalaj.com.tr/assets/img/tesis-havadan-1600.webp",
+        "source": "https://www.barsanambalaj.com.tr/"
+      }
+    ]
+  },
+  "ani plast ambalaj|aniplastik.com.tr": {
+    "kind": "product",
+    "source": "https://aniplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://aniplastik.com.tr/assets/img/urun/pet-1001.webp",
+        "source": "https://aniplastik.com.tr/"
+      },
+      {
+        "src": "https://aniplastik.com.tr/assets/img/urun/pet-4000.webp",
+        "source": "https://aniplastik.com.tr/"
+      },
+      {
+        "src": "https://aniplastik.com.tr/assets/img/urun/k/pet-folyo.webp",
+        "source": "https://aniplastik.com.tr/"
+      },
+      {
+        "src": "https://aniplastik.com.tr/assets/img/sayfa/fabrika.webp",
+        "source": "https://aniplastik.com.tr/"
+      },
+      {
+        "src": "https://aniplastik.com.tr/assets/img/sayfa/havadan.webp",
+        "source": "https://aniplastik.com.tr/"
+      },
+      {
+        "src": "https://aniplastik.com.tr/assets/img/urun/k/ani-16a.webp",
+        "source": "https://aniplastik.com.tr/"
+      }
+    ]
   }
 }
