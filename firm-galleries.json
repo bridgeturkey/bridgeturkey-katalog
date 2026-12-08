@@ -15871,5 +15871,31 @@
         "source": "https://www.dogalmasadeposu.com/"
       }
     ]
+  },
+  "gurel tekstil|gureltekstil.com": {
+    "kind": "project",
+    "source": "https://www.gureltekstil.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.gureltekstil.com/wp-content/uploads/2024/02/6.06.png",
+        "source": "https://www.gureltekstil.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.gureltekstil.com/wp-content/uploads/2024/02/0.21-1-2048x1152.png",
+        "source": "https://www.gureltekstil.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.gureltekstil.com/wp-content/uploads/2022/08/7.26-890x664.png",
+        "source": "https://www.gureltekstil.com/"
+      },
+      {
+        "src": "https://www.gureltekstil.com/wp-content/uploads/2024/02/3.05-890x664.png",
+        "source": "https://www.gureltekstil.com/"
+      },
+      {
+        "src": "https://www.gureltekstil.com/wp-content/uploads/2024/02/3.31-890x664.png",
+        "source": "https://www.gureltekstil.com/"
+      }
+    ]
   }
 }
