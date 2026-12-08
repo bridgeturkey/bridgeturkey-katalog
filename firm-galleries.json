@@ -13977,5 +13977,35 @@
         "source": "https://yasinreklam.com.tr/"
       }
     ]
+  },
+  "variteks ortopedi|variteks.com": {
+    "kind": "project",
+    "source": "https://www.variteks.com/",
+    "photos": [
+      {
+        "src": "https://www.variteks.com/Content/upload/etkinlik/web-Kapak-G%C3%96rsel.jpg",
+        "source": "https://www.variteks.com/duyuru/variteks-2025-arab-health-fuari-nda"
+      },
+      {
+        "src": "https://variteks.com/Content/upload/urunler/websitesi.jpg",
+        "source": "https://variteks.com/urun/ref-325-5-go-on-orme-kol-askisi"
+      },
+      {
+        "src": "https://www.variteks.com/Content/upload/urunler/476-1.jpg",
+        "source": "https://www.variteks.com/"
+      },
+      {
+        "src": "https://www.variteks.com/Content/upload/urunler/330.jpg",
+        "source": "https://www.variteks.com/"
+      },
+      {
+        "src": "https://www.variteks.com/Content/upload/urunler/180_SGP6892.jpg",
+        "source": "https://www.variteks.com/"
+      },
+      {
+        "src": "https://www.variteks.com/Content/upload/urunler/Nitgo_Yeni_Urunler/465_2.jpg",
+        "source": "https://www.variteks.com/"
+      }
+    ]
   }
 }
