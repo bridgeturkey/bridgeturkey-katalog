@@ -13311,5 +13311,35 @@
         "source": "https://www.ermoda.com.tr/"
       }
     ]
+  },
+  "cysa plastik|cysaplast.com": {
+    "kind": "product",
+    "source": "https://cysaplast.com/",
+    "photos": [
+      {
+        "src": "https://cysaplast.com/assets/images/about/about-2.jpg",
+        "source": "https://cysaplast.com/"
+      },
+      {
+        "src": "https://cysaplast.com/img/urunler/1771478218.png",
+        "source": "https://cysaplast.com/kategori/panel-cit-aksesuarlari"
+      },
+      {
+        "src": "https://cysaplast.com/img/urunler/1771477581.png",
+        "source": "https://cysaplast.com/kategori/panel-cit-aksesuarlari"
+      },
+      {
+        "src": "https://cysaplast.com/img/urunler/1771414787.png",
+        "source": "https://cysaplast.com/kategori/panel-cit-aksesuarlari"
+      },
+      {
+        "src": "https://cysaplast.com/img/urunler/1771503293.png",
+        "source": "https://cysaplast.com/kategori/kaynak-teli-makaralari"
+      },
+      {
+        "src": "https://cysaplast.com/img/urunler/1771479030.png",
+        "source": "https://cysaplast.com/kategori/kaynak-teli-makaralari"
+      }
+    ]
   }
 }
