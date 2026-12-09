@@ -19989,5 +19989,99 @@
         "source": "https://www.duymargida.com.tr/tesisimiz.html"
       }
     ]
+  },
+  "lavin denim tekstil|lavindenimtekstil.com": {
+    "kind": "product",
+    "source": "https://www.lavindenimtekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.lavindenimtekstil.com/wp-content/uploads/2020/03/123020412_3731711480195785_3919203108766077622_n1.jpg",
+        "source": "https://www.lavindenimtekstil.com/"
+      }
+    ]
+  },
+  "ordesa tekstil|ordesa.com.tr": {
+    "kind": "product",
+    "source": "https://ordesa.com.tr/",
+    "photos": [
+      {
+        "src": "https://ordesa.com.tr/genis-uretim.jpg",
+        "source": "https://ordesa.com.tr/"
+      },
+      {
+        "src": "https://ordesa.com.tr/uretim-bandi.jpg",
+        "source": "https://ordesa.com.tr/"
+      },
+      {
+        "src": "https://ordesa.com.tr/kalite-kontrol.jpg",
+        "source": "https://ordesa.com.tr/"
+      },
+      {
+        "src": "https://ordesa.com.tr/fabrika-dis.jpg",
+        "source": "https://ordesa.com.tr/"
+      }
+    ]
+  },
+  "ustun avize|ustunavize.com": {
+    "kind": "project",
+    "source": "https://www.ustunavize.com/",
+    "photos": [
+      {
+        "src": "https://www.ustunavize.com/resimler/banne/1.jpg",
+        "source": "https://www.ustunavize.com/"
+      },
+      {
+        "src": "https://www.ustunavize.com/resimler/banne/3.jpg",
+        "source": "https://www.ustunavize.com/"
+      },
+      {
+        "src": "https://www.ustunavize.com/resimler/banne/7.jpg",
+        "source": "https://www.ustunavize.com/"
+      },
+      {
+        "src": "https://www.ustunavize.com/resimler/banne/2.jpg",
+        "source": "https://www.ustunavize.com/"
+      },
+      {
+        "src": "https://www.ustunavize.com/resimler/banne/4.jpg",
+        "source": "https://www.ustunavize.com/"
+      },
+      {
+        "src": "https://www.ustunavize.com/resimler/banne/5.jpg",
+        "source": "https://www.ustunavize.com/"
+      }
+    ]
+  },
+  "aykul nakliyat|aykulnakliyat.net": {
+    "kind": "project",
+    "source": "https://www.aykulnakliyat.net/",
+    "photos": [
+      {
+        "src": "https://www.aykulnakliyat.net/img/aykul-nakliyat-kamyonet-600.webp",
+        "source": "https://www.aykulnakliyat.net/"
+      },
+      {
+        "src": "https://www.aykulnakliyat.net/img/aykul-nakliyat-arac-filosu-1200.webp",
+        "source": "https://www.aykulnakliyat.net/"
+      },
+      {
+        "src": "https://www.aykulnakliyat.net/img/paletli-yuk-yukleme-640.webp",
+        "source": "https://www.aykulnakliyat.net/"
+      }
+    ]
+  },
+  "mersan mutfak|mersanmutfak.com": {
+    "kind": "project",
+    "source": "https://www.mersanmutfak.com/sayfa/yapilan-projeler",
+    "photos": [
+      {
+        "src": "https://www.mersanmutfak.com/class/INNOVAEditor/assets/IMG_8501.png",
+        "source": "https://www.mersanmutfak.com/sayfa/yapilan-projeler"
+      },
+      {
+        "src": "https://www.mersanmutfak.com/class/INNOVAEditor/assets/IMG_8500.png",
+        "source": "https://www.mersanmutfak.com/sayfa/yapilan-projeler"
+      }
+    ]
   }
 }

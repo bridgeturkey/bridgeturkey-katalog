@@ -11976,5 +11976,75 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.duymargida.com.tr/assets/images/about/about-style3-image.png"
+  },
+  {
+    "name": "Lavin Denim Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Batman",
+    "location": "Siirt Yolu 5. km, Çırçır Fabrikası No:90/1, Kösetarla Köyü, Batman",
+    "phone": "+90 488 214 00 48",
+    "email": "",
+    "website": "https://www.lavindenimtekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lavindenimtekstil.com/wp-content/uploads/2020/03/123020412_3731711480195785_3919203108766077622_n1.jpg"
+  },
+  {
+    "name": "Ordesa Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Ordu",
+    "location": "Karapınar Mah. 1193. Sok. No:1, Altınordu, Ordu",
+    "phone": "+90 452 233 22 45",
+    "email": "muhasebe@ordesa.com.tr",
+    "website": "https://ordesa.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ordesa.com.tr/genis-uretim.jpg"
+  },
+  {
+    "name": "Üstün Avize",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Samsun",
+    "location": "Toybelen, Anadolu Blv., Ankara Karayolu 12. km No:550, İlkadım, Samsun",
+    "phone": "+90 362 465 53 50",
+    "email": "ustun@ustunavize.com",
+    "website": "https://www.ustunavize.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ustunavize.com/resimler/banne/1.jpg"
+  },
+  {
+    "name": "Aykul Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İstanbul",
+    "location": "Parseller Mah. Karadeniz Cad. Subay Sok. No:6, Ümraniye, İstanbul",
+    "phone": "+90 539 543 55 60",
+    "email": "info@aykulnakliyat.net",
+    "website": "https://www.aykulnakliyat.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aykulnakliyat.net/img/aykul-nakliyat-kamyonet-600.webp",
+    "services": {
+      "tr": "İstanbul çıkışlı şehirler arası nakliye, ticari parsiyel yük ve paletli taşıma.",
+      "en": "Intercity freight from Istanbul, commercial part-load and pallet transport.",
+      "sr": "Međugradski prevoz iz Istanbula, zbirni komercijalni i paletni teret."
+    }
+  },
+  {
+    "name": "Mersan Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Fazılpaşa Cad., Fazılpaşa Sanayi Sitesi No:12/1, Zeytinburnu, İstanbul",
+    "phone": "+90 212 649 33 36",
+    "email": "info@mersanmutfak.com",
+    "website": "https://www.mersanmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mersanmutfak.com/class/INNOVAEditor/assets/IMG_8501.png"
   }
 ]
