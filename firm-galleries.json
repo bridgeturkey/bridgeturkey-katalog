@@ -18097,5 +18097,49 @@
         "source": "https://hasteknik.com.tr/"
       }
     ]
+  },
+  "birmaksan bms transport|bmstrans.com": {
+    "kind": "project",
+    "source": "https://www.bmstrans.com/filomuz/",
+    "photos": [
+      {
+        "src": "https://www.bmstrans.com/wp-content/uploads/2022/08/bms2.jpg",
+        "source": "https://www.bmstrans.com/filomuz/"
+      },
+      {
+        "src": "https://www.bmstrans.com/wp-content/uploads/2022/08/bms5.jpg",
+        "source": "https://www.bmstrans.com/filomuz/"
+      },
+      {
+        "src": "https://www.bmstrans.com/wp-content/uploads/2022/08/bms4.jpg",
+        "source": "https://www.bmstrans.com/filomuz/"
+      },
+      {
+        "src": "https://www.bmstrans.com/wp-content/uploads/2022/08/bms8.jpg",
+        "source": "https://www.bmstrans.com/filomuz/"
+      }
+    ]
+  },
+  "nedirlioglu tasimacilik|nedirlioglutasimacilik.com": {
+    "kind": "project",
+    "source": "https://nedirlioglutasimacilik.com/galeri.php",
+    "photos": [
+      {
+        "src": "https://nedirlioglutasimacilik.com/assets/images/galeri/8.jpg",
+        "source": "https://nedirlioglutasimacilik.com/galeri.php"
+      },
+      {
+        "src": "https://nedirlioglutasimacilik.com/assets/images/galeri/1.jpg",
+        "source": "https://nedirlioglutasimacilik.com/galeri.php"
+      },
+      {
+        "src": "https://nedirlioglutasimacilik.com/assets/images/galeri/4.jpg",
+        "source": "https://nedirlioglutasimacilik.com/galeri.php"
+      },
+      {
+        "src": "https://nedirlioglutasimacilik.com/assets/images/galeri/7.jpg",
+        "source": "https://nedirlioglutasimacilik.com/galeri.php"
+      }
+    ]
   }
 }

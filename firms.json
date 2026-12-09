@@ -10753,5 +10753,43 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://hasteknik.com.tr/wp-content/uploads/2021/01/sldiern.jpg"
+  },
+  {
+    "name": "Birmaksan Bms Transport",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kayseri",
+    "location": "Anbar Mah., 2972. Cad. No:20, Melikgazi, Kayseri",
+    "phone": "+90 352 333 41 48",
+    "email": "info@bmstrans.com",
+    "website": "https://www.bmstrans.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bmstrans.com/wp-content/uploads/2022/08/bms2.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Avrupa ve Asya’ya karayoluyla komple ve parsiyel ticari yük taşımacılığı.",
+      "en": "Full truckload and part load commercial road freight to Europe and Asia.",
+      "sr": "Drumski prevoz komercijalne robe u Evropu i Aziju, puni i delimični tereti."
+    }
+  },
+  {
+    "name": "Nedirlioğlu Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kahramanmaraş",
+    "location": "Yeni Sanayi Sitesi, Bakırcılar Cad., Blok 29 Çarşı No:14, Merkez, Kahramanmaraş",
+    "phone": "+90 344 236 42 13",
+    "email": "info@nedirlioglutasimacilik.com",
+    "website": "https://nedirlioglutasimacilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nedirlioglutasimacilik.com/assets/images/galeri/8.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi parsiyel ve komple yük taşımacılığı; ambar taşımacılığı.",
+      "en": "Domestic part load and full truckload freight; freight consolidation.",
+      "sr": "Domaći prevoz delimičnih i punih tereta; zbirni transport robe."
+    }
   }
 ]
