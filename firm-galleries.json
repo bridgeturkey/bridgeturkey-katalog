@@ -18297,5 +18297,41 @@
         "source": "https://greenroompeyzaj.com/"
       }
     ]
+  },
+  "ar-teks tekstil|ar-teks.com": {
+    "kind": "product",
+    "source": "https://ar-teks.com/kategori-uk1111",
+    "photos": [
+      {
+        "src": "https://ar-teks.com/gorseller/medikal-lastik/CGL11-260-mini.jpg",
+        "source": "https://ar-teks.com/kategori-uk1111"
+      },
+      {
+        "src": "https://ar-teks.com/gorseller/medikal-lastik/CGL11-135-mini.jpg",
+        "source": "https://ar-teks.com/kategori-uk1111"
+      },
+      {
+        "src": "https://ar-teks.com/gorseller/medikal-lastik/CGL11-160-mini.jpg",
+        "source": "https://ar-teks.com/kategori-uk1111"
+      },
+      {
+        "src": "https://ar-teks.com/gorseller/medikal-lastik/MED1-260-mini.jpg",
+        "source": "https://ar-teks.com/kategori-uk1111"
+      }
+    ]
+  },
+  "firat incuvez mimarlik|firatincuvez.com": {
+    "kind": "project",
+    "source": "https://www.firatincuvez.com/Projelerimiz",
+    "photos": [
+      {
+        "src": "https://www.firatincuvez.com/images/Proje/20022017121858-cafe-amp-bistro-tasarimi--shishapresso-lounge-cafe99.jpg",
+        "source": "https://www.firatincuvez.com/Projelerimiz/55-cafe--bistro-tasarimi--shishapresso-lounge-cafe.html"
+      },
+      {
+        "src": "https://www.firatincuvez.com/images/Proje/12072017140904-serenti-otelcilik24.JPG",
+        "source": "https://www.firatincuvez.com/Projelerimiz"
+      }
+    ]
   }
 }
