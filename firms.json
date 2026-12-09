@@ -11090,5 +11090,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://demirkayaotomat.com.tr/images/1.jpg"
+  },
+  {
+    "name": "Asid Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Burdur",
+    "location": "Sanayi Mah. 2459. Sok. No:30/A, Bucak, Burdur",
+    "phone": "+90 532 062 24 46",
+    "email": "info@asid.com.tr",
+    "website": "https://www.asid.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.asid.com.tr/media/posters/poster-tanitim.jpg"
+  },
+  {
+    "name": "Dar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kahramanmaraş",
+    "location": "Erkenez Mah. Ramazan Yıldırım Cad. No:40/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 251 35 25",
+    "email": "info@dartekstil.com.tr",
+    "website": "https://www.dartekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dartekstil.com.tr/img/pages/uretim/1.jpeg"
+  },
+  {
+    "name": "Albosa Masterbatch",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Akçaburgaz Mah. 3093. Sok. No:3/1, Esenyurt, İstanbul",
+    "phone": "+90 212 886 27 04",
+    "email": "albosa@albosa.com.tr",
+    "website": "https://albosa.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://albosa.com.tr/wp-content/uploads/2023/05/Untitled-design-3.png"
   }
 ]

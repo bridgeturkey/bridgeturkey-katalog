@@ -18607,5 +18607,79 @@
         "source": "https://demirkayaotomat.com.tr/"
       }
     ]
+  },
+  "asid makina|asid.com.tr": {
+    "kind": "product",
+    "source": "https://www.asid.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.asid.com.tr/media/posters/poster-tanitim.jpg",
+        "source": "https://www.asid.com.tr/"
+      },
+      {
+        "src": "https://www.asid.com.tr/img/products/asid-makina-cift-milli-coklu-dilimleme-revizyon-yenileme-0.jpg",
+        "source": "https://www.asid.com.tr/"
+      },
+      {
+        "src": "https://www.asid.com.tr/img/products/asid-makina-sennebogen--tomruk-atasmani.jpg",
+        "source": "https://www.asid.com.tr/"
+      },
+      {
+        "src": "https://www.asid.com.tr/img/products/sterlit-bileme.jpg",
+        "source": "https://www.asid.com.tr/"
+      },
+      {
+        "src": "https://www.asid.com.tr/img/products/Kizak-Sistemi-Linear-Bilyali-Boylama-0.jpg",
+        "source": "https://www.asid.com.tr/"
+      },
+      {
+        "src": "https://www.asid.com.tr/img/products/asid-tomruk-Kabugu-soyma-makinasi-sistemi.jpg",
+        "source": "https://www.asid.com.tr/"
+      }
+    ]
+  },
+  "dar tekstil|dartekstil.com.tr": {
+    "kind": "project",
+    "source": "https://www.dartekstil.com.tr/uretim.html",
+    "photos": [
+      {
+        "src": "https://www.dartekstil.com.tr/img/pages/uretim/1.jpeg",
+        "source": "https://www.dartekstil.com.tr/uretim.html"
+      },
+      {
+        "src": "https://www.dartekstil.com.tr/img/pages/uretim/2.jpeg",
+        "source": "https://www.dartekstil.com.tr/uretim.html"
+      },
+      {
+        "src": "https://www.dartekstil.com.tr/img/pages/uretim/3.jpeg",
+        "source": "https://www.dartekstil.com.tr/uretim.html"
+      }
+    ]
+  },
+  "albosa masterbatch|albosa.com.tr": {
+    "kind": "product",
+    "source": "https://albosa.com.tr/",
+    "photos": [
+      {
+        "src": "https://albosa.com.tr/wp-content/uploads/2023/05/Untitled-design-3.png",
+        "source": "https://albosa.com.tr/"
+      },
+      {
+        "src": "https://albosa.com.tr/wp-content/uploads/2023/05/albosa-renkli-match-mor-1024x683.webp",
+        "source": "https://albosa.com.tr/"
+      },
+      {
+        "src": "https://albosa.com.tr/wp-content/uploads/2023/05/0001_albosa-siyah-masterbatch-02-1024x683.webp",
+        "source": "https://albosa.com.tr/"
+      },
+      {
+        "src": "https://albosa.com.tr/wp-content/uploads/2023/05/albosa-renkli-match_0002_albosa-beyazmasterbacth_04-1024x683.webp",
+        "source": "https://albosa.com.tr/"
+      },
+      {
+        "src": "https://albosa.com.tr/wp-content/uploads/2023/05/albosa-renkli-match_0000_albosa-beyazmasterbacth_06-1024x683.webp",
+        "source": "https://albosa.com.tr/"
+      }
+    ]
   }
 }
