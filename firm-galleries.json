@@ -20705,5 +20705,83 @@
         "source": "https://proje99mimarlik.com.tr/"
       }
     ]
+  },
+  "bilgin tente|edirnedetenteci.com.tr": {
+    "kind": "project",
+    "source": "https://edirnedetenteci.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://edirnedetenteci.com.tr/wp-content/uploads/2022/12/6.jpg",
+        "source": "https://edirnedetenteci.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://edirnedetenteci.com.tr/wp-content/uploads/2022/12/10.jpg",
+        "source": "https://edirnedetenteci.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://edirnedetenteci.com.tr/wp-content/uploads/2022/12/8.jpg",
+        "source": "https://edirnedetenteci.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://edirnedetenteci.com.tr/wp-content/uploads/2022/12/1-.jpg",
+        "source": "https://edirnedetenteci.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "okida elektronik|okida.com": {
+    "kind": "product",
+    "source": "https://www.okida.com/en/technologies",
+    "photos": [
+      {
+        "src": "https://www.okida.com/sites/default/files/inline-images/OKIDA_Chisiamo_800x450px_0.png",
+        "source": "https://www.okida.com/en/about-us"
+      },
+      {
+        "src": "https://www.okida.com/sites/default/files/inline-images/Tecnologia_7_800x450.png",
+        "source": "https://www.okida.com/en/technologies"
+      },
+      {
+        "src": "https://www.okida.com/sites/default/files/inline-images/Tecnologia_1_800x450.png",
+        "source": "https://www.okida.com/en/technologies"
+      },
+      {
+        "src": "https://www.okida.com/sites/default/files/inline-images/Tecnologia_4_800x450_1.png",
+        "source": "https://www.okida.com/en/technologies"
+      },
+      {
+        "src": "https://www.okida.com/sites/default/files/prodotti/immagini_anteprima/OC-100-T_RO_white_760px.jpg",
+        "source": "https://www.okida.com/tr/uygulamalar/firin"
+      },
+      {
+        "src": "https://www.okida.com/sites/default/files/prodotti/immagini_anteprima/OC-3100_series_02_760px.png",
+        "source": "https://www.okida.com/tr/uygulamalar/firin"
+      }
+    ]
+  },
+  "plato elyaf tekstil|platoelyaf.com": {
+    "kind": "product",
+    "source": "https://www.platoelyaf.com/galeri/uretim/",
+    "photos": [
+      {
+        "src": "https://www.platoelyaf.com/assets/photo/elm_resimleri/6fb6a6c56813f17.jpg",
+        "source": "https://www.platoelyaf.com/galeri/fabrika/"
+      },
+      {
+        "src": "https://www.platoelyaf.com/assets/photo/elm_resimleri/4ab24258068c949.jpg",
+        "source": "https://www.platoelyaf.com/galeri/uretim/"
+      },
+      {
+        "src": "https://www.platoelyaf.com/assets/photo/elm_resimleri/afb7f70a20c6a63.jpg",
+        "source": "https://www.platoelyaf.com/galeri/uretim/"
+      },
+      {
+        "src": "https://www.platoelyaf.com/assets/photo/elm_resimleri/88cbf76f77c72ef.jpg",
+        "source": "https://www.platoelyaf.com/galeri/uretim/"
+      },
+      {
+        "src": "https://www.platoelyaf.com/assets/photo/elm_resimleri/985753621fe9b71.jpg",
+        "source": "https://www.platoelyaf.com/galeri/uretim/"
+      }
+    ]
   }
 }
