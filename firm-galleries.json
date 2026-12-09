@@ -19901,5 +19901,93 @@
         "source": "https://www.exportall.com.tr/hizmetlerimiz/tabela-uygulama-hizmetleri/"
       }
     ]
+  },
+  "brs bruno|brsbruno.com": {
+    "kind": "project",
+    "source": "https://www.brsbruno.com/referanslar/",
+    "photos": [
+      {
+        "src": "https://www.brsbruno.com/wp-content/gallery/mersin-pastane-teshir-dolaplari/1-1.jpg",
+        "source": "https://www.brsbruno.com/mersin-pastane-teshir-dolaplari/"
+      },
+      {
+        "src": "https://www.brsbruno.com/wp-content/gallery/mersin-pastane-teshir-dolaplari/4-1.jpg",
+        "source": "https://www.brsbruno.com/mersin-pastane-teshir-dolaplari/"
+      },
+      {
+        "src": "https://www.brsbruno.com/wp-content/gallery/fikret-balik/Fikret-Balik-8.jpg",
+        "source": "https://www.brsbruno.com/fikret-balik/"
+      },
+      {
+        "src": "https://www.brsbruno.com/wp-content/gallery/marinam-balik/Marinam-Bal%C4%B1k-9.jpg",
+        "source": "https://www.brsbruno.com/marinam-balik/"
+      }
+    ]
+  },
+  "koray sogutma|koraysogutma.com": {
+    "kind": "project",
+    "source": "https://koraysogutma.com/referanslar.asp",
+    "photos": [
+      {
+        "src": "https://koraysogutma.com/assets/images/cankallar4-960x720.jpg",
+        "source": "https://koraysogutma.com/referanslar.asp"
+      },
+      {
+        "src": "https://koraysogutma.com/assets/images/cankallar2-960x720.jpg",
+        "source": "https://koraysogutma.com/referanslar.asp"
+      },
+      {
+        "src": "https://koraysogutma.com/assets/images/cankallar3-960x720.jpg",
+        "source": "https://koraysogutma.com/referanslar.asp"
+      },
+      {
+        "src": "https://koraysogutma.com/assets/images/cankallar6-960x720.jpg",
+        "source": "https://koraysogutma.com/referanslar.asp"
+      },
+      {
+        "src": "https://koraysogutma.com/assets/images/denizli-kervan-720x540.jpg",
+        "source": "https://koraysogutma.com/referanslar.asp"
+      },
+      {
+        "src": "https://koraysogutma.com/assets/images/eskisehir-twentysix261-720x540.jpg",
+        "source": "https://koraysogutma.com/referanslar.asp"
+      }
+    ]
+  },
+  "seckin ambalaj|seckinambalaj.com": {
+    "kind": "product",
+    "source": "https://www.seckinambalaj.com/",
+    "photos": [
+      {
+        "src": "https://www.seckinambalaj.com/images/ustmenu/10.webp",
+        "source": "https://www.seckinambalaj.com/"
+      },
+      {
+        "src": "https://www.seckinambalaj.com/images/ustmenu/492a4652-f309-4ae5-bcf5-508fe33719ff.webp",
+        "source": "https://www.seckinambalaj.com/"
+      },
+      {
+        "src": "https://www.seckinambalaj.com/images/haberler/901b74ae-6e0c-4a63-b3bb-2c021bf66ed1.webp",
+        "source": "https://www.seckinambalaj.com/"
+      }
+    ]
+  },
+  "duymar gida|duymargida.com.tr": {
+    "kind": "product",
+    "source": "https://www.duymargida.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.duymargida.com.tr/assets/images/about/about-style3-image.png",
+        "source": "https://www.duymargida.com.tr/"
+      },
+      {
+        "src": "https://www.duymargida.com.tr/assets/images/urunler/duymar-un.jpg",
+        "source": "https://www.duymargida.com.tr/"
+      },
+      {
+        "src": "https://www.duymargida.com.tr/assets/images/tesisimiz/duymar-un-fabrikasi.jpg",
+        "source": "https://www.duymargida.com.tr/tesisimiz.html"
+      }
+    ]
   }
 }
