@@ -21289,5 +21289,109 @@
         "source": "https://www.tytprefabrik.com.tr/projeler/"
       }
     ]
+  },
+  "cys mak|cysmak.com": {
+    "kind": "product",
+    "source": "https://www.cysmak.com/",
+    "photos": [
+      {
+        "src": "https://www.cysmak.com/uploads/resim/large/MTY2MTA1YWU2MzEzMzU.jpg",
+        "source": "https://www.cysmak.com/"
+      },
+      {
+        "src": "https://www.cysmak.com/uploads/resim/large/MTYxYzQzMGI1MjgxZjU.jpg",
+        "source": "https://www.cysmak.com/"
+      },
+      {
+        "src": "https://www.cysmak.com/uploads/resim/large/MTY2MTA1YjJiNjU3MzQ.jpg",
+        "source": "https://www.cysmak.com/"
+      },
+      {
+        "src": "https://www.cysmak.com/uploads/resim/large/MTY2MTA1YWQzNDkxMTM.jpg",
+        "source": "https://www.cysmak.com/"
+      },
+      {
+        "src": "https://www.cysmak.com/uploads/resim/large/MTYxYzQzMDZiNDNkMjU.jpg",
+        "source": "https://www.cysmak.com/"
+      },
+      {
+        "src": "https://www.cysmak.com/uploads/resim/large/MTYxYzQzMDMyMzE5NjM.jpg",
+        "source": "https://www.cysmak.com/"
+      }
+    ]
+  },
+  "gonen pano|gonenpano.com": {
+    "kind": "product",
+    "source": "https://gonenpano.com/public/elektrik-panosu",
+    "photos": [
+      {
+        "src": "https://gonenpano.com/public/assets/img/yeniresim12.jpg",
+        "source": "https://gonenpano.com/public/elektrik-panosu"
+      },
+      {
+        "src": "https://gonenpano.com/public/assets/img/yeniresim10.jpg",
+        "source": "https://gonenpano.com/public/elektrik-panosu"
+      },
+      {
+        "src": "https://gonenpano.com/public/assets/img/yeniresim11.jpg",
+        "source": "https://gonenpano.com/public/elektrik-panosu"
+      },
+      {
+        "src": "https://gonenpano.com/public/assets/img/yeniresim13.jpg",
+        "source": "https://gonenpano.com/public/elektrik-panosu"
+      },
+      {
+        "src": "https://gonenpano.com/public/assets/img/yeniresim14.jpg",
+        "source": "https://gonenpano.com/public/elektrik-panosu"
+      },
+      {
+        "src": "https://gonenpano.com/public/assets/img/yeniresim3.jpg",
+        "source": "https://gonenpano.com/public/elektrik-panosu"
+      }
+    ]
+  },
+  "bozoq teknoloji|bozoq.com.tr": {
+    "kind": "project",
+    "source": "https://www.bozoq.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bozoq.com.tr/assets/img/blog/2024_america.jpg",
+        "source": "https://www.bozoq.com.tr/"
+      },
+      {
+        "src": "https://www.bozoq.com.tr/assets/img/blog/AAOS-2022-Chicago_2-600x800.webp",
+        "source": "https://www.bozoq.com.tr/"
+      },
+      {
+        "src": "https://www.bozoq.com.tr/assets/img/blog/AAOS-2022-Chicago-600x800.webp",
+        "source": "https://www.bozoq.com.tr/"
+      },
+      {
+        "src": "https://www.bozoq.com.tr/assets/img/blog/AAOS-2023-LAS-VEGASNEVADA-600x800.webp",
+        "source": "https://www.bozoq.com.tr/"
+      }
+    ]
+  },
+  "yukselogullari sut urunleri|yukselogullari.com": {
+    "kind": "product",
+    "source": "https://yukselogullari.com/",
+    "photos": [
+      {
+        "src": "https://cdn.myikas.com/images/472b48a8-cf51-4583-922c-264aec9611ae/c57b22f5-fb92-465e-a411-716d7151a792/3840/ezine-peyniri-1-kg.webp",
+        "source": "https://yukselogullari.com/pages/iletisim"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/472b48a8-cf51-4583-922c-264aec9611ae/0d80f713-cf43-4353-a263-66fcd06ad2fd/3840/ezine-peyniri-premium-1-kg.webp",
+        "source": "https://yukselogullari.com/pages/iletisim"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/472b48a8-cf51-4583-922c-264aec9611ae/1427bc3d-136f-41fe-b8e7-c2e7a2c0d99d/3840/tam-yagli-klasik-inek-peyniri-1-kg.webp",
+        "source": "https://yukselogullari.com/pages/iletisim"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/472b48a8-cf51-4583-922c-264aec9611ae/643de33e-61f0-48fa-9147-2b29a5dc44ec/image_3840.webp",
+        "source": "https://yukselogullari.com/pages/iletisim"
+      }
+    ]
   }
 }
