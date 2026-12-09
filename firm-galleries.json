@@ -20955,5 +20955,49 @@
         "source": "https://www.elvinkaucuk.com/fotograflar.html"
       }
     ]
+  },
+  "boyacioglu kapi ve kapak · boykap|boykap.com.tr": {
+    "kind": "product",
+    "source": "https://www.boykap.com.tr/fabrikamiz",
+    "photos": [
+      {
+        "src": "https://www.boykap.com.tr/site/sized/91212/2018/08/4efcff21629bd84a96ecde2fd72a9c81-800x9000.jpg",
+        "source": "https://www.boykap.com.tr/fabrikamiz"
+      },
+      {
+        "src": "https://www.boykap.com.tr/site/sized/91212/2018/08/d98f17654f7b81ba4ea5b0109acdd854-800x9000.jpg",
+        "source": "https://www.boykap.com.tr/fabrikamiz"
+      },
+      {
+        "src": "https://www.boykap.com.tr/site/sized/91212/2018/08/12921096715e5c58b59cdff5ff3e8da7-800x9000.jpg",
+        "source": "https://www.boykap.com.tr/fabrikamiz"
+      },
+      {
+        "src": "https://www.boykap.com.tr/site/sized/91212/2018/08/baf611fd6eb61eb7089beeb4d9daf889-800x9000.jpg",
+        "source": "https://www.boykap.com.tr/fabrikamiz"
+      }
+    ]
+  },
+  "esalba metal · tragen|tragen.com.tr": {
+    "kind": "product",
+    "source": "https://tragen.com.tr/collection",
+    "photos": [
+      {
+        "src": "https://tragen.com.tr/images/slides/s3.jpg",
+        "source": "https://tragen.com.tr/"
+      },
+      {
+        "src": "https://tragen.com.tr/upload/urunler/7-tft-16c7.jpg",
+        "source": "https://tragen.com.tr/collection/7-tft-54"
+      },
+      {
+        "src": "https://tragen.com.tr/upload/urunler/h9512p21is-f504.jpg",
+        "source": "https://tragen.com.tr/collection/h9512p21is-254"
+      },
+      {
+        "src": "https://tragen.com.tr/upload/urunler/ebo-16f7.jpg",
+        "source": "https://tragen.com.tr/collection/ebo-174"
+      }
+    ]
   }
 }
