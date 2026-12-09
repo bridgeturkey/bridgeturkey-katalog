@@ -11433,7 +11433,7 @@
     "province": "Erzincan",
     "location": "Demirkent, Mehmet Akif Ersoy Cad. No:30C D:2, Merkez, Erzincan",
     "phone": "+90 531 376 60 47",
-    "email": "",
+    "email": "info@ngmimarlikinsaat.com",
     "website": "https://ngmimarlikinsaat.com/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -11789,5 +11789,36 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.doganates.com/media/posts/1200x1200/uretim-tesisimizden-fotograflar-869986695.jpg"
+  },
+  {
+    "name": "Mai Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Rize",
+    "location": "Eskipazar Mah. Gümüşkent Konakları No:16/B, Çayeli, Rize",
+    "phone": "+90 533 195 97 53",
+    "email": "info@maipeyzaj.com",
+    "website": "https://maipeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://maipeyzaj.com/mai/projects/p5.jpg?v=8"
+  },
+  {
+    "name": "Arsin Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mardin",
+    "location": "Sanayi Mah. 705. Sok. Biriz Yapı 1 İş Merkezi No:2/4, Kızıltepe, Mardin",
+    "phone": "+90 545 362 37 98",
+    "email": "",
+    "website": "https://arsinnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arsinnakliyat.com.tr/images/5.jpg",
+    "services": {
+      "tr": "Şehirlerarası ve uluslararası parsiyel, komple ve ağır yük taşımacılığı.",
+      "en": "Domestic intercity and international partial, full and heavy freight transport.",
+      "sr": "Međugradski i međunarodni prevoz delimičnih, punih i teških tereta."
+    }
   }
 ]

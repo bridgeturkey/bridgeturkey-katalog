@@ -19685,5 +19685,45 @@
         "source": "https://www.doganates.com/uretim-tesisimizden-fotograflar"
       }
     ]
+  },
+  "mai peyzaj|maipeyzaj.com": {
+    "kind": "project",
+    "source": "https://maipeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://maipeyzaj.com/mai/projects/p5.jpg?v=8",
+        "source": "https://maipeyzaj.com/"
+      },
+      {
+        "src": "https://maipeyzaj.com/mai/projects/p1.jpg?v=8",
+        "source": "https://maipeyzaj.com/"
+      },
+      {
+        "src": "https://maipeyzaj.com/mai/projects/p3.jpg?v=8",
+        "source": "https://maipeyzaj.com/"
+      },
+      {
+        "src": "https://maipeyzaj.com/mai/gallery/g3.jpg?v=8",
+        "source": "https://maipeyzaj.com/"
+      },
+      {
+        "src": "https://maipeyzaj.com/mai/gallery/g1.jpg?v=8",
+        "source": "https://maipeyzaj.com/"
+      }
+    ]
+  },
+  "arsin nakliyat|arsinnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://arsinnakliyat.com.tr/",
+    "photos": [
+      {
+        "src": "https://arsinnakliyat.com.tr/images/5.jpg",
+        "source": "https://arsinnakliyat.com.tr/"
+      },
+      {
+        "src": "https://arsinnakliyat.com.tr/images/8.jpg",
+        "source": "https://arsinnakliyat.com.tr/"
+      }
+    ]
   }
 }
