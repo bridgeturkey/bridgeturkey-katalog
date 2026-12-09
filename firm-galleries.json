@@ -20427,5 +20427,45 @@
         "source": "https://iskenderunkutuharf.com/galeri-medya/"
       }
     ]
+  },
+  "ozsoylar sut urunleri|ozsoylarsut.com": {
+    "kind": "product",
+    "source": "https://www.ozsoylarsut.com/",
+    "photos": [
+      {
+        "src": "https://static.ticimax.cloud/51160/uploads/sayfatasarim/sayfa1/ozsoylar-sut-ve-sut-urunleri-c958.jpg",
+        "source": "https://www.ozsoylarsut.com/"
+      },
+      {
+        "src": "https://static.ticimax.cloud/51160/uploads/urunresimleri/ezine-peyniri-tam-yagli-olgunlastirilm-2f8d-3.png",
+        "source": "https://www.ozsoylarsut.com/"
+      },
+      {
+        "src": "https://static.ticimax.cloud/51160/uploads/urunresimleri/tam-yagli-eski-kasar-peyniri-350-gr--ab86-.png",
+        "source": "https://www.ozsoylarsut.com/"
+      }
+    ]
+  },
+  "aydin cakir orman urunleri|aydincakir.com.tr": {
+    "kind": "product",
+    "source": "https://www.aydincakir.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.aydincakir.com.tr/uploads/fceda2e8957879024b67d16ada2bf9ee.jpg",
+        "source": "https://www.aydincakir.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.aydincakir.com.tr/uploads/176abff0d1adc27bab78bd47e700ea92.jpg",
+        "source": "https://www.aydincakir.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.aydincakir.com.tr/uploads/4a63d8ed8effa72adadddb8065408711.jpg",
+        "source": "https://www.aydincakir.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.aydincakir.com.tr/uploads/45e2fa202c42095c6800fd6bc94f25cf.jpg",
+        "source": "https://www.aydincakir.com.tr/foto-galeri"
+      }
+    ]
   }
 }
