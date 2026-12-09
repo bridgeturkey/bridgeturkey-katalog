@@ -12615,5 +12615,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.tigrispeyzaj.com/public/site/uploads/diyarbakir-peyzaj-712.jpg"
+  },
+  {
+    "name": "Novirya Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Mersin",
+    "location": "Çilek Mah. 63147 Sk. Megacenter B/2 Blok No:31, Akdeniz, Mersin",
+    "phone": "+90 324 503 91 08",
+    "email": "info@novirya.com",
+    "website": "https://novirya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://novirya.com/fotograflar/panel-60x60.jpg"
+  },
+  {
+    "name": "Van İmaj Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Van",
+    "location": "Şerefiye Mah. Ordu Cad. No:60, İpekyolu, Van",
+    "phone": "+90 541 565 41 65",
+    "email": "iletisim@vanimajreklam.com",
+    "website": "https://www.vanimajreklam.com/home",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vanimajreklam.com/themes/imajreklam/assets/img/portfolio-01.jpg"
+  },
+  {
+    "name": "Şinel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Antalya",
+    "location": "Esentepe Mah. Şehit Üsteğmen Gökan Korkut Cad. 4875. Sk. No:45/6, Kepez, Antalya",
+    "phone": "+90 242 332 67 65",
+    "email": "info@sinelmutfak.com.tr",
+    "website": "https://sinelmutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sinelmutfak.com.tr/wp-content/uploads/2022/03/pisirme-900.jpeg"
+  },
+  {
+    "name": "Pertek Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Tunceli",
+    "location": "Hozat Yolu, Çakırbahçe Köyü Yol Ayrımı, Pertek, Tunceli",
+    "phone": "+90 543 249 45 45",
+    "email": "info@perteksuturunleri.com",
+    "website": "https://perteksuturunleri.com/magaza/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://perteksuturunleri.com/wp-content/uploads/2022/04/pertek-sut-urunleri-7.jpg"
   }
 ]

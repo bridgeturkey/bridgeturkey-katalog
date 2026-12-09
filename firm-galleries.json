@@ -21025,5 +21025,113 @@
         "source": "https://www.tigrispeyzaj.com/sayfa/foto-galeri"
       }
     ]
+  },
+  "novirya aydinlatma|novirya.com": {
+    "kind": "product",
+    "source": "https://novirya.com/#urunler",
+    "photos": [
+      {
+        "src": "https://novirya.com/fotograflar/panel-60x60.jpg",
+        "source": "https://novirya.com/#urunler"
+      },
+      {
+        "src": "https://novirya.com/fotograflar/projektor.jpg",
+        "source": "https://novirya.com/#urunler"
+      },
+      {
+        "src": "https://novirya.com/fotograflar/slim-panel.jpg",
+        "source": "https://novirya.com/#urunler"
+      },
+      {
+        "src": "https://novirya.com/fotograflar/ayarlanabilir-panel.jpg",
+        "source": "https://novirya.com/#urunler"
+      },
+      {
+        "src": "https://novirya.com/fotograflar/kristal-bant.jpg",
+        "source": "https://novirya.com/#urunler"
+      },
+      {
+        "src": "https://novirya.com/fotograflar/solar-projektor.jpg",
+        "source": "https://novirya.com/#urunler"
+      }
+    ]
+  },
+  "van imaj reklam|vanimajreklam.com": {
+    "kind": "project",
+    "source": "https://www.vanimajreklam.com/home",
+    "photos": [
+      {
+        "src": "https://www.vanimajreklam.com/themes/imajreklam/assets/img/portfolio-01.jpg",
+        "source": "https://www.vanimajreklam.com/home"
+      },
+      {
+        "src": "https://www.vanimajreklam.com/themes/imajreklam/assets/img/portfolio-03.jpg",
+        "source": "https://www.vanimajreklam.com/home"
+      },
+      {
+        "src": "https://www.vanimajreklam.com/themes/imajreklam/assets/img/portfolio-05.jpg",
+        "source": "https://www.vanimajreklam.com/home"
+      },
+      {
+        "src": "https://www.vanimajreklam.com/themes/imajreklam/assets/img/portfolio-06.jpg",
+        "source": "https://www.vanimajreklam.com/home"
+      },
+      {
+        "src": "https://www.vanimajreklam.com/themes/imajreklam/assets/img/portfolio-02.jpg",
+        "source": "https://www.vanimajreklam.com/home"
+      }
+    ]
+  },
+  "sinel mutfak|sinelmutfak.com.tr": {
+    "kind": "product",
+    "source": "https://sinelmutfak.com.tr/",
+    "photos": [
+      {
+        "src": "https://sinelmutfak.com.tr/wp-content/uploads/2022/03/pisirme-900.jpeg",
+        "source": "https://sinelmutfak.com.tr/"
+      },
+      {
+        "src": "https://sinelmutfak.com.tr/wp-content/uploads/2022/03/pisirme-700.jpg",
+        "source": "https://sinelmutfak.com.tr/"
+      },
+      {
+        "src": "https://sinelmutfak.com.tr/wp-content/uploads/2022/03/pisirme-snack.jpeg",
+        "source": "https://sinelmutfak.com.tr/"
+      },
+      {
+        "src": "https://sinelmutfak.com.tr/wp-content/uploads/2023/02/SOGUTMA.gif",
+        "source": "https://sinelmutfak.com.tr/"
+      }
+    ]
+  },
+  "pertek sut urunleri|perteksuturunleri.com": {
+    "kind": "product",
+    "source": "https://perteksuturunleri.com/magaza/",
+    "photos": [
+      {
+        "src": "https://perteksuturunleri.com/wp-content/uploads/2022/04/pertek-sut-urunleri-7.jpg",
+        "source": "https://perteksuturunleri.com/magaza/"
+      },
+      {
+        "src": "https://perteksuturunleri.com/wp-content/uploads/2022/04/IMG_20210421_150826-e1651221542308-430x430.jpg",
+        "source": "https://perteksuturunleri.com/magaza/"
+      },
+      {
+        "src": "https://perteksuturunleri.com/wp-content/uploads/2022/04/Pertek-Salamura-Koy-Peyniri-2-kg-430x430.jpg",
+        "source": "https://perteksuturunleri.com/magaza/"
+      },
+      {
+        "src": "https://perteksuturunleri.com/wp-content/uploads/2022/04/Pertek-Tam-Yagli-Tulum-Peyniri-430x430.jpg",
+        "source": "https://perteksuturunleri.com/magaza/"
+      },
+      {
+        "src": "https://perteksuturunleri.com/wp-content/uploads/2022/04/Pertek-Kasar-Peyniri-430x430.jpg",
+        "source": "https://perteksuturunleri.com/magaza/"
+      },
+      {
+        "src": "https://perteksuturunleri.com/wp-content/uploads/2022/04/Pertek-Teneke-Peyniri-Tam-Yagli-5-kg-430x430.jpg",
+        "source": "https://perteksuturunleri.com/magaza/"
+      }
+    ]
   }
 }
