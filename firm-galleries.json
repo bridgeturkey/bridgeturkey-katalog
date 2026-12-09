@@ -17677,5 +17677,31 @@
         "source": "https://www.caglakplastik.com.tr/tr/anasayfa"
       }
     ]
+  },
+  "ulus cadir branda|uluscadir.com": {
+    "kind": "project",
+    "source": "https://www.uluscadir.com/uygulamalar/",
+    "photos": [
+      {
+        "src": "https://www.uluscadir.com/uygulamalar/depo/galeri/upload/dosya/20190617_6243.jpg",
+        "source": "https://www.uluscadir.com/uygulamalar/detay.asp?id=168"
+      },
+      {
+        "src": "https://www.uluscadir.com/uygulamalar/depo/galeri/upload/dosya/20190617_3727.jpg",
+        "source": "https://www.uluscadir.com/uygulamalar/detay.asp?id=168"
+      },
+      {
+        "src": "https://www.uluscadir.com/uygulamalar/depo/galeri/upload/dosya/20190617_6343.jpg",
+        "source": "https://www.uluscadir.com/uygulamalar/detay.asp?id=170"
+      },
+      {
+        "src": "https://www.uluscadir.com/uygulamalar/depo/galeri/upload/dosya/20190617_7201.jpg",
+        "source": "https://www.uluscadir.com/uygulamalar/detay.asp?id=170"
+      },
+      {
+        "src": "https://www.uluscadir.com/uygulamalar/depo/galeri/upload/dosya/20190617_653.jpg",
+        "source": "https://www.uluscadir.com/uygulamalar/detay.asp?id=169"
+      }
+    ]
   }
 }
