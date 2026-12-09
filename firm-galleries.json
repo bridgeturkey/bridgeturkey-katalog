@@ -20317,5 +20317,67 @@
         "source": "https://www.nansanplastik.com/fotogaleri_tr.html"
       }
     ]
+  },
+  "kayzer celik kapi|kayzercelikkapi.com": {
+    "kind": "product",
+    "source": "https://www.kayzercelikkapi.com/",
+    "photos": [
+      {
+        "src": "https://images.kentmedia.com.tr/uploads/big/8b406c4ac1faaaa8cd5125a6fb0f57a4.jpeg",
+        "source": "https://www.kayzercelikkapi.com/"
+      },
+      {
+        "src": "https://images.kentmedia.com.tr/uploads/big/0a5c7c7693b582583c3be416de2742a2.jpg",
+        "source": "https://www.kayzercelikkapi.com/"
+      },
+      {
+        "src": "https://www.kayzercelikkapi.com/productcategory/image/3592/kayzer-celik-kapi-elit-kabartma-pvc-4059-jpg?optimize=True",
+        "source": "https://www.kayzercelikkapi.com/"
+      },
+      {
+        "src": "https://www.kayzercelikkapi.com/productcategory/image/3597/kayzer-celik-kapi-elit-rustik-4601-jpg?optimize=True",
+        "source": "https://www.kayzercelikkapi.com/"
+      }
+    ]
+  },
+  "kars igdir nakliyat ambari|karsigdirambari.com": {
+    "kind": "project",
+    "source": "https://karsigdirambari.com/bizden-kareler-galeri/",
+    "photos": [
+      {
+        "src": "https://karsigdirambari.com/wp-content/uploads/2022/08/kars-igdir-nakliyat-ambari-galeri-6.jpg",
+        "source": "https://karsigdirambari.com/bizden-kareler-galeri/"
+      },
+      {
+        "src": "https://karsigdirambari.com/wp-content/uploads/2022/08/kars-igdir-nakliyat-ambari-galeri-3.jpg",
+        "source": "https://karsigdirambari.com/bizden-kareler-galeri/"
+      },
+      {
+        "src": "https://karsigdirambari.com/wp-content/uploads/2022/08/kars-igdir-nakliyat-ambari-galeri-7.jpg",
+        "source": "https://karsigdirambari.com/bizden-kareler-galeri/"
+      }
+    ]
+  },
+  "sayginlar tarim makinalari|sayginlarmakina.com": {
+    "kind": "product",
+    "source": "https://sayginlarmakina.com/tr/",
+    "photos": [
+      {
+        "src": "https://sayginlarmakina.com/media/306?w=960",
+        "source": "https://sayginlarmakina.com/tr/"
+      },
+      {
+        "src": "https://sayginlarmakina.com/media/308?w=960",
+        "source": "https://sayginlarmakina.com/tr/"
+      },
+      {
+        "src": "https://sayginlarmakina.com/media/310?w=960",
+        "source": "https://sayginlarmakina.com/tr/"
+      },
+      {
+        "src": "https://sayginlarmakina.com/media/319?w=960",
+        "source": "https://sayginlarmakina.com/tr/"
+      }
+    ]
   }
 }

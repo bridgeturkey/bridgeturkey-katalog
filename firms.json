@@ -12189,5 +12189,49 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.nansanplastik.com/upload/foto-galeri-d9e42.jpg"
+  },
+  {
+    "name": "Kayzer Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kayseri",
+    "location": "OSB 16. Cad. No:53, Melikgazi, Kayseri",
+    "phone": "+90 352 321 19 20",
+    "email": "kayzercelikkapi38@gmail.com",
+    "website": "https://www.kayzercelikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://images.kentmedia.com.tr/uploads/big/8b406c4ac1faaaa8cd5125a6fb0f57a4.jpeg"
+  },
+  {
+    "name": "Kars Iğdır Nakliyat Ambarı",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kars",
+    "location": "İstasyon Mah. Çiçek Sk. No:38, Merkez, Kars",
+    "phone": "+90 474 223 12 52",
+    "email": "info@karsigdirambari.com",
+    "website": "https://karsigdirambari.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karsigdirambari.com/wp-content/uploads/2022/08/kars-igdir-nakliyat-ambari-galeri-6.jpg",
+    "services": {
+      "tr": "Kars acentesi: yurt içi parsiyel ticari yük taşımacılığı ve ambar hizmeti.",
+      "en": "Kars agency: domestic part-load freight and freight terminal services.",
+      "sr": "Poslovnica Kars: domaći zbirni prevoz tereta i usluge teretnog terminala."
+    }
+  },
+  {
+    "name": "Saygınlar Tarım Makinaları",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Afyonkarahisar",
+    "location": "Battalgazi Mah. 3403 Sk. No:4, ANS Yolu, OSB 2. giriş mevkii, Merkez, Afyonkarahisar",
+    "phone": "+90 272 229 37 23",
+    "email": "info@sayginlarmakina.com",
+    "website": "https://sayginlarmakina.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sayginlarmakina.com/media/306?w=960"
   }
 ]
