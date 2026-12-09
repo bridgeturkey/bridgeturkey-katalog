@@ -20845,5 +20845,49 @@
         "source": "https://www.arsimedmedikal.com/icerik/10521/fabrikamizdan"
       }
     ]
+  },
+  "mades|mades.com.tr": {
+    "kind": "project",
+    "source": "https://www.mades.com.tr/tr/kurumsal/uretim",
+    "photos": [
+      {
+        "src": "https://www.mades.com.tr/images/buyuk/QWg1KbUbsFZdudIXKk2aRukho1kLdBeh9s4aDN4N.jpg",
+        "source": "https://www.mades.com.tr/tr/kurumsal/uretim"
+      },
+      {
+        "src": "https://www.mades.com.tr/images/buyuk/Otft27EilXYXNthAqsEuroIW611MbUi24h25T7hN.jpg",
+        "source": "https://www.mades.com.tr/tr/kurumsal/uretim"
+      },
+      {
+        "src": "https://www.mades.com.tr/images/buyuk/ML2Ofm92KRu16Nr3blhWX7teDbaY4XPzzatTNYTO.png",
+        "source": "https://www.mades.com.tr/tr/kurumsal/uretim"
+      },
+      {
+        "src": "https://www.mades.com.tr/images/buyuk/V4mIDswYPMgrRjoBVZecKxzHFFW6kFnqRflw0OaG.jpg",
+        "source": "https://www.mades.com.tr/tr/kurumsal/uretim"
+      },
+      {
+        "src": "https://www.mades.com.tr/images/buyuk/1NXYgCfqdprbdttV81Bu68iWjwrQ9IXTT9yq829o.jpg",
+        "source": "https://www.mades.com.tr/tr/kurumsal/uretim"
+      }
+    ]
+  },
+  "basoglu su urunleri|basoglusuurunleri.com.tr": {
+    "kind": "project",
+    "source": "https://www.basoglusuurunleri.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.basoglusuurunleri.com.tr/uploads/slider/slider-20b5OLiS-1.png",
+        "source": "https://www.basoglusuurunleri.com.tr/"
+      },
+      {
+        "src": "https://www.basoglusuurunleri.com.tr/uploads/slider/slider-21Chsn8j-1.png",
+        "source": "https://www.basoglusuurunleri.com.tr/"
+      },
+      {
+        "src": "https://www.basoglusuurunleri.com.tr/uploads/slider/slider-19MIBjMP-1.png",
+        "source": "https://www.basoglusuurunleri.com.tr/"
+      }
+    ]
   }
 }
