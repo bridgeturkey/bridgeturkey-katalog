@@ -12898,5 +12898,70 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://atollyhouse.com/wp-content/uploads/2026/10/factory-optimized.webp"
+  },
+  {
+    "name": "Zeki Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Afyonkarahisar",
+    "location": "Hattat Karahisar Mah. Atatürk Cad. No:141/A, Merkez, Afyonkarahisar",
+    "phone": "+90 272 212 23 88",
+    "email": "info@zekicelikkapi.com",
+    "website": "https://www.zekicelikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zekicelikkapi.com/wp-content/uploads/2026/01/afyon-zeki-celik-kapi-3.jpg"
+  },
+  {
+    "name": "Cerkar Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kırıkkale",
+    "location": "Organize Sanayi Bölgesi, 4. Sok. No:59, İç Kapı No:1, Keskin, Kırıkkale",
+    "phone": "+90 506 022 55 10",
+    "email": "info@cerkar.com.tr",
+    "website": "https://cerkar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cerkar.com.tr/assets/img/hero-yatay-poster.webp?v=20261020"
+  },
+  {
+    "name": "Ay Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Manisa",
+    "location": "Muradiye Mah. 10. Sok. No:29/2A, Yunusemre, Manisa",
+    "phone": "+90 236 503 00 77",
+    "email": "info@aypano.com.tr",
+    "website": "https://aypano.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aypano.com.tr/uploads/products/6716271620333.jpg"
+  },
+  {
+    "name": "Hazar Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Rize",
+    "location": "Müftü Mah. Atatürk Cad. No:542/B, Merkez, Rize",
+    "phone": "+90 464 213 07 06",
+    "email": "iletisim@hazaraydinlatma.com",
+    "website": "https://hazaraydinlatma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hazaraydinlatma.com/upload/urun/Avize-3.jpg"
+  },
+  {
+    "name": "Lena Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Isparta",
+    "location": "Çünür Mah. 102. Cad. No:185, İç Kapı No:2, Merkez, Isparta",
+    "phone": "+90 246 232 35 32",
+    "email": "info@lenamarble.com",
+    "website": "https://lenamarble.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lenamarble.com/wp-content/uploads/2023/07/DJI_0038-1.jpeg"
   }
 ]

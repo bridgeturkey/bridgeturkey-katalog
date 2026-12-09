@@ -21531,5 +21531,123 @@
         "source": "https://atollyhouse.com/"
       }
     ]
+  },
+  "zeki celik kapi|zekicelikkapi.com": {
+    "kind": "product",
+    "source": "https://www.zekicelikkapi.com/",
+    "photos": [
+      {
+        "src": "https://www.zekicelikkapi.com/wp-content/uploads/2026/01/afyon-zeki-celik-kapi-3.jpg",
+        "source": "https://www.zekicelikkapi.com/"
+      },
+      {
+        "src": "https://www.zekicelikkapi.com/wp-content/uploads/2026/01/afyon-zeki-celik-kapi-10.jpg",
+        "source": "https://www.zekicelikkapi.com/"
+      },
+      {
+        "src": "https://www.zekicelikkapi.com/wp-content/uploads/2026/01/afyon-zeki-celik-kapi-7.jpg",
+        "source": "https://www.zekicelikkapi.com/"
+      }
+    ]
+  },
+  "cerkar makina|cerkar.com.tr": {
+    "kind": "product",
+    "source": "https://cerkar.com.tr/urunler",
+    "photos": [
+      {
+        "src": "https://cerkar.com.tr/assets/img/hero-yatay-poster.webp?v=20261020",
+        "source": "https://cerkar.com.tr/"
+      },
+      {
+        "src": "https://cerkar.com.tr/uploads/products/CER0018.jpg",
+        "source": "https://cerkar.com.tr/urunler"
+      },
+      {
+        "src": "https://cerkar.com.tr/uploads/products/CER0059.jpg",
+        "source": "https://cerkar.com.tr/urunler"
+      },
+      {
+        "src": "https://cerkar.com.tr/uploads/products/CER0087.jpg",
+        "source": "https://cerkar.com.tr/urunler"
+      },
+      {
+        "src": "https://cerkar.com.tr/uploads/products/CER0050.jpg",
+        "source": "https://cerkar.com.tr/urunler"
+      }
+    ]
+  },
+  "ay pano|aypano.com.tr": {
+    "kind": "product",
+    "source": "https://aypano.com.tr/",
+    "photos": [
+      {
+        "src": "https://aypano.com.tr/uploads/products/6716271620333.jpg",
+        "source": "https://aypano.com.tr/"
+      },
+      {
+        "src": "https://aypano.com.tr/uploads/products/671a0ca42f95e.jpg",
+        "source": "https://aypano.com.tr/"
+      },
+      {
+        "src": "https://aypano.com.tr/uploads/products/67176b1ea93c3.jpg",
+        "source": "https://aypano.com.tr/"
+      },
+      {
+        "src": "https://aypano.com.tr/uploads/products/671639243ca3a.jpg",
+        "source": "https://aypano.com.tr/"
+      },
+      {
+        "src": "https://aypano.com.tr/uploads/products/67163ba8db3a9.jpg",
+        "source": "https://aypano.com.tr/"
+      },
+      {
+        "src": "https://aypano.com.tr/uploads/products/67163e07d4b8b.jpg",
+        "source": "https://aypano.com.tr/"
+      }
+    ]
+  },
+  "hazar aydinlatma|hazaraydinlatma.com": {
+    "kind": "product",
+    "source": "https://hazaraydinlatma.com/",
+    "photos": [
+      {
+        "src": "https://hazaraydinlatma.com/upload/urun/Avize-3.jpg",
+        "source": "https://hazaraydinlatma.com/"
+      },
+      {
+        "src": "https://hazaraydinlatma.com/upload/urun/Avize-2.jpg",
+        "source": "https://hazaraydinlatma.com/"
+      },
+      {
+        "src": "https://hazaraydinlatma.com/upload/urun/Anahtar.jpg",
+        "source": "https://hazaraydinlatma.com/"
+      },
+      {
+        "src": "https://hazaraydinlatma.com/upload/urun/isik.jpg",
+        "source": "https://hazaraydinlatma.com/"
+      }
+    ]
+  },
+  "lena mermer|lenamarble.com": {
+    "kind": "product",
+    "source": "https://lenamarble.com/",
+    "photos": [
+      {
+        "src": "https://lenamarble.com/wp-content/uploads/2023/07/DJI_0038-1.jpeg",
+        "source": "https://lenamarble.com/"
+      },
+      {
+        "src": "https://lenamarble.com/wp-content/uploads/2023/08/DSCF7355-Large-1.jpeg",
+        "source": "https://lenamarble.com/"
+      },
+      {
+        "src": "https://lenamarble.com/wp-content/uploads/2023/07/Volakas-2-1536x864.jpeg",
+        "source": "https://lenamarble.com/"
+      },
+      {
+        "src": "https://lenamarble.com/wp-content/uploads/2023/07/Oya-beige-1536x864.jpeg",
+        "source": "https://lenamarble.com/"
+      }
+    ]
   }
 }
