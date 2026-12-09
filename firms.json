@@ -12667,5 +12667,54 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://perteksuturunleri.com/wp-content/uploads/2022/04/pertek-sut-urunleri-7.jpg"
+  },
+  {
+    "name": "Filo Uluslararası Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Şırnak",
+    "location": "Dicle Mah. Hastahane Cad. No:6, Silopi, Şırnak",
+    "phone": "+90 486 518 50 73",
+    "email": "info@filotasimacilik.com",
+    "website": "https://filotasimacilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://filotasimacilik.com/wp-content/uploads/2021/06/683x487.jpg",
+    "services": {
+      "tr": "Uluslararası karayolu taşımacılığı; kuru yük, sıvı yük ve frigorifik taşımacılık.",
+      "en": "International road freight, dry and liquid cargo, and refrigerated transport.",
+      "sr": "Međunarodni drumski prevoz, suvi i tečni tereti i rashladni transport."
+    }
+  },
+  {
+    "name": "Silopi Star Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Şırnak",
+    "location": "Silopi, Şırnak",
+    "phone": "+90 541 401 78 38",
+    "email": "info@cizrestarnakliyat.com",
+    "website": "https://silopistarnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://silopistarnakliyat.com/fotolar/foto3.webp",
+    "services": {
+      "tr": "Evden eve ve ofis taşımacılığı, paketleme.",
+      "en": "Household and office moves, with packing services.",
+      "sr": "Selidbe domaćinstava i kancelarija, uz uslugu pakovanja."
+    }
+  },
+  {
+    "name": "Has Şemdinli Balı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Hakkâri",
+    "location": "Yeni Mah. Millî Egemenlik Cad. Eczaneler Sk. Evren İş Merkezi No:2, Yüksekova, Hakkâri",
+    "phone": "+90 507 759 87 17",
+    "email": "",
+    "website": "https://www.hassemdinlibal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hassemdinlibal.com/agimpoar/2023/01/Kasnakli-Cicek-Bali-scaled.jpg"
   }
 ]

@@ -21133,5 +21133,71 @@
         "source": "https://perteksuturunleri.com/magaza/"
       }
     ]
+  },
+  "filo uluslararasi tasimacilik|filotasimacilik.com": {
+    "kind": "project",
+    "source": "https://filotasimacilik.com/",
+    "photos": [
+      {
+        "src": "https://filotasimacilik.com/wp-content/uploads/2021/06/683x487.jpg",
+        "source": "https://filotasimacilik.com/"
+      }
+    ]
+  },
+  "silopi star nakliyat|silopistarnakliyat.com": {
+    "kind": "project",
+    "source": "https://silopistarnakliyat.com/galeri.php",
+    "photos": [
+      {
+        "src": "https://silopistarnakliyat.com/fotolar/foto3.webp",
+        "source": "https://silopistarnakliyat.com/galeri.php"
+      },
+      {
+        "src": "https://silopistarnakliyat.com/fotolar/foto2.webp",
+        "source": "https://silopistarnakliyat.com/galeri.php"
+      },
+      {
+        "src": "https://silopistarnakliyat.com/fotolar/foto.webp",
+        "source": "https://silopistarnakliyat.com/galeri.php"
+      },
+      {
+        "src": "https://silopistarnakliyat.com/fotolar/foto4.webp",
+        "source": "https://silopistarnakliyat.com/galeri.php"
+      },
+      {
+        "src": "https://silopistarnakliyat.com/fotolar/foto6.webp",
+        "source": "https://silopistarnakliyat.com/galeri.php"
+      },
+      {
+        "src": "https://silopistarnakliyat.com/fotolar/foto8.webp",
+        "source": "https://silopistarnakliyat.com/galeri.php"
+      }
+    ]
+  },
+  "has semdinli bali|hassemdinlibal.com": {
+    "kind": "product",
+    "source": "https://www.hassemdinlibal.com/",
+    "photos": [
+      {
+        "src": "https://www.hassemdinlibal.com/agimpoar/2023/01/Kasnakli-Cicek-Bali-scaled.jpg",
+        "source": "https://www.hassemdinlibal.com/urun/karakovan-kasnak-bal/"
+      },
+      {
+        "src": "https://www.hassemdinlibal.com/agimpoar/2023/01/Petek-Cicek-Bal-scaled.jpg",
+        "source": "https://www.hassemdinlibal.com/urun/petek-cicek-bali/"
+      },
+      {
+        "src": "https://www.hassemdinlibal.com/agimpoar/2023/01/1-Kg-Suzme-Cicek-bali-1067x800.jpg",
+        "source": "https://www.hassemdinlibal.com/urun/suzme-cicek-bali-1-kg/"
+      },
+      {
+        "src": "https://www.hassemdinlibal.com/agimpoar/2023/01/Karakovan-suzmesi-1-kg-scaled.jpg",
+        "source": "https://www.hassemdinlibal.com/urun/karakovan-suzme-1-kg-kavanoz/"
+      },
+      {
+        "src": "https://www.hassemdinlibal.com/agimpoar/2023/01/Semdinli-Kabuklu-Ceviz-scaled.jpg",
+        "source": "https://www.hassemdinlibal.com/urun/semdinli-kabuklu-ceviz/"
+      }
+    ]
   }
 }
