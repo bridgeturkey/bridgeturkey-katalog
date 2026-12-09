@@ -17485,5 +17485,41 @@
         "source": "https://www.hasgranul.com/"
       }
     ]
+  },
+  "atik otomotiv|atikotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://atikotomotiv.com.tr/",
+    "photos": [
+      {
+        "src": "https://atikotomotiv.com.tr/wp-content/uploads/2026/07/02-1024x682.jpeg",
+        "source": "https://atikotomotiv.com.tr/"
+      },
+      {
+        "src": "https://atikotomotiv.com.tr/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-09-at-11.07.30-1024x683.jpeg",
+        "source": "https://atikotomotiv.com.tr/"
+      },
+      {
+        "src": "https://atikotomotiv.com.tr/wp-content/uploads/2026/07/740de0f4-1586-4ce0-a475-83a73c254587.jpg",
+        "source": "https://atikotomotiv.com.tr/"
+      }
+    ]
+  },
+  "hoparlor sanayii|hoparlorsanayi.com": {
+    "kind": "product",
+    "source": "https://www.hoparlorsanayi.com/amplifikatorler",
+    "photos": [
+      {
+        "src": "https://www.hoparlorsanayi.com/uploads/mcs4k2200.jpg",
+        "source": "https://www.hoparlorsanayi.com/amplifikatorler"
+      },
+      {
+        "src": "https://www.hoparlorsanayi.com/uploads/mcs-20-3.jpg",
+        "source": "https://www.hoparlorsanayi.com/mcs-20-a"
+      },
+      {
+        "src": "https://www.hoparlorsanayi.com/uploads/mcs-8000on-6.jpg",
+        "source": "https://www.hoparlorsanayi.com/amplifikatorler"
+      }
+    ]
   }
 }
