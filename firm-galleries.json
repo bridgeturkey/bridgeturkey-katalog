@@ -19453,5 +19453,97 @@
         "source": "https://www.turkerendustriyelmutfak.com/urun3.php"
       }
     ]
+  },
+  "sanli cadir|sanliurfacadir.com": {
+    "kind": "project",
+    "source": "https://www.sanliurfacadir.com/",
+    "photos": [
+      {
+        "src": "https://www.sanliurfacadir.com/images/photos/big/MTYxZmE2MGM5MTk2NWE.jpg",
+        "source": "https://www.sanliurfacadir.com/"
+      },
+      {
+        "src": "https://www.sanliurfacadir.com/images/photos/big/MTYxZmE2MTNjYTFkN2E.jpg",
+        "source": "https://www.sanliurfacadir.com/"
+      },
+      {
+        "src": "https://www.sanliurfacadir.com/images/photos/big/MTYxZmE2MTU5NDZjYzI.jpg",
+        "source": "https://www.sanliurfacadir.com/"
+      },
+      {
+        "src": "https://www.sanliurfacadir.com/images/photos/big/MTYxZmE2MWEzMmU3MjI.jpg",
+        "source": "https://www.sanliurfacadir.com/"
+      },
+      {
+        "src": "https://www.sanliurfacadir.com/images/photos/big/MTYxZmE2MWU3NGQ1NDM.jpg",
+        "source": "https://www.sanliurfacadir.com/"
+      },
+      {
+        "src": "https://www.sanliurfacadir.com/images/photos/big/MTYxZmE2MGYyYWZiNzM.jpg",
+        "source": "https://www.sanliurfacadir.com/"
+      }
+    ]
+  },
+  "efamed ortopedi · orlex|orlex.com.tr": {
+    "kind": "product",
+    "source": "https://orlex.com.tr/",
+    "photos": [
+      {
+        "src": "https://orlex.com.tr/wp-content/uploads/2020/03/hakkimizda.jpg",
+        "source": "https://orlex.com.tr/"
+      },
+      {
+        "src": "https://orlex.com.tr/wp-content/uploads/2020/02/orlex-kalca-breysi.png",
+        "source": "https://orlex.com.tr/"
+      },
+      {
+        "src": "https://orlex.com.tr/wp-content/uploads/2020/03/orlex-e73-el-bilek-ateli-300x300.jpg",
+        "source": "https://orlex.com.tr/urunler/"
+      }
+    ]
+  },
+  "diva ahsap|divaahsap.com": {
+    "kind": "product",
+    "source": "https://www.divaahsap.com/",
+    "photos": [
+      {
+        "src": "https://www.divaahsap.com/image/cache/catalog/fabrika/d7-800x600h.jpg",
+        "source": "https://www.divaahsap.com/"
+      },
+      {
+        "src": "https://www.divaahsap.com/image/cache/catalog/fabrika/d1-800x600h.jpg",
+        "source": "https://www.divaahsap.com/"
+      },
+      {
+        "src": "https://www.divaahsap.com/image/cache/catalog/fabrika/d3-800x600h.jpg",
+        "source": "https://www.divaahsap.com/"
+      },
+      {
+        "src": "https://www.divaahsap.com/image/cache/catalog/fabrika/d5-800x600h.jpg",
+        "source": "https://www.divaahsap.com/"
+      },
+      {
+        "src": "https://www.divaahsap.com/image/cache/catalog/fabrika/d8-800x600h.jpg",
+        "source": "https://www.divaahsap.com/"
+      },
+      {
+        "src": "https://www.divaahsap.com/image/cache/catalog/fabrika/d10-800x600h.jpg",
+        "source": "https://www.divaahsap.com/"
+      }
+    ]
+  },
+  "akca kapi|akcakapi.com.tr": {
+    "kind": "product",
+    "source": "https://akcakapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://akcakapi.com.tr/wp-content/uploads/2022/05/fabrika_resmi.jpeg",
+        "source": "https://akcakapi.com.tr/"
+      },
+      {
+        "src": "https://akcakapi.com.tr/wp-content/uploads/2022/05/magaza_resmi.jpeg",
+        "source": "https://akcakapi.com.tr/"
+      }
+    ]
   }
 }
