@@ -18141,5 +18141,45 @@
         "source": "https://nedirlioglutasimacilik.com/galeri.php"
       }
     ]
+  },
+  "edsa tekstil|edsa.com.tr": {
+    "kind": "project",
+    "source": "https://edsa.com.tr/",
+    "photos": [
+      {
+        "src": "https://edsa.com.tr/wp-content/uploads/2023/10/EDSA-KIRKLARELI-FABRIKA-DISTAN-GORUNUS-1.jpg",
+        "source": "https://edsa.com.tr/"
+      },
+      {
+        "src": "https://edsa.com.tr/wp-content/uploads/2023/10/production-galeri.jpg",
+        "source": "https://edsa.com.tr/"
+      },
+      {
+        "src": "https://edsa.com.tr/wp-content/uploads/2023/10/icresim-digitaly2.jpg",
+        "source": "https://edsa.com.tr/"
+      },
+      {
+        "src": "https://edsa.com.tr/wp-content/uploads/2023/10/TEFO0202.jpg",
+        "source": "https://edsa.com.tr/"
+      }
+    ]
+  },
+  "temtas tekstil|temtas.com.tr": {
+    "kind": "project",
+    "source": "https://www.temtas.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://ffbt2hghjevjsp2j.public.blob.vercel-storage.com/gallery/genel/1776681726683-68p84f.JPG",
+        "source": "https://www.temtas.com.tr/galeri"
+      },
+      {
+        "src": "https://ffbt2hghjevjsp2j.public.blob.vercel-storage.com/gallery/genel/1776681726684-sxed45.JPG",
+        "source": "https://www.temtas.com.tr/galeri"
+      },
+      {
+        "src": "https://www.temtas.com.tr/media/drone/drone-22.jpg",
+        "source": "https://www.temtas.com.tr/galeri"
+      }
+    ]
   }
 }

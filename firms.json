@@ -10791,5 +10791,31 @@
       "en": "Domestic part load and full truckload freight; freight consolidation.",
       "sr": "Domaći prevoz delimičnih i punih tereta; zbirni transport robe."
     }
+  },
+  {
+    "name": "Edsa Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kırklareli",
+    "location": "Kızılcıkdere mevkii, Kırklareli OSB, 5. Cad. No:13, Merkez, Kırklareli",
+    "phone": "+90 212 447 11 41",
+    "email": "info@edsa.com.tr",
+    "website": "https://edsa.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://edsa.com.tr/wp-content/uploads/2023/10/EDSA-KIRKLARELI-FABRIKA-DISTAN-GORUNUS-1.jpg"
+  },
+  {
+    "name": "Temtaş Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tekirdağ",
+    "location": "İsmet Paşa Mah., Organize Sanayi Bölgesi, 6. Sok. No:2, Kapaklı, Tekirdağ",
+    "phone": "+90 282 758 14 60",
+    "email": "temtas@temtas.com.tr",
+    "website": "https://www.temtas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ffbt2hghjevjsp2j.public.blob.vercel-storage.com/gallery/genel/1776681726683-68p84f.JPG"
   }
 ]
