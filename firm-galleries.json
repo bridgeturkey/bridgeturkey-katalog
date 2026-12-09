@@ -20819,5 +20819,31 @@
         "source": "https://tahsincadirci.com/"
       }
     ]
+  },
+  "arsimed medikal|arsimedmedikal.com": {
+    "kind": "product",
+    "source": "https://www.arsimedmedikal.com/icerik/10521/fabrikamizdan",
+    "photos": [
+      {
+        "src": "https://images.kentmedia.com.tr/uploads/big/9da34d191b666e4f0c7b0fdd48cf4f11.jpeg",
+        "source": "https://www.arsimedmedikal.com/icerik/10521/fabrikamizdan"
+      },
+      {
+        "src": "https://images.kentmedia.com.tr/uploads/big/b02d60a57a41b933f194505a6973b7f5.jpeg",
+        "source": "https://www.arsimedmedikal.com/icerik/10521/fabrikamizdan"
+      },
+      {
+        "src": "https://images.kentmedia.com.tr/uploads/big/b9361737ae637bf014f3ce75fa0e8b0a.jpeg",
+        "source": "https://www.arsimedmedikal.com/icerik/10521/fabrikamizdan"
+      },
+      {
+        "src": "https://images.kentmedia.com.tr/uploads/big/f8961d79b54d17b37e2f72c25c6ceb17.jpeg",
+        "source": "https://www.arsimedmedikal.com/icerik/10521/fabrikamizdan"
+      },
+      {
+        "src": "https://images.kentmedia.com.tr/uploads/big/532a32495829f9ab756673413adfd75f.jpeg",
+        "source": "https://www.arsimedmedikal.com/icerik/10521/fabrikamizdan"
+      }
+    ]
   }
 }
