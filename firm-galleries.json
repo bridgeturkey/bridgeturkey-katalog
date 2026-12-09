@@ -19345,5 +19345,51 @@
         "source": "https://www.iltermakina.com.tr/foto-galeri"
       }
     ]
+  },
+  "basaran tabela|basarantabela.com": {
+    "kind": "project",
+    "source": "https://www.basarantabela.com/cephe-giydirmeler/",
+    "photos": [
+      {
+        "src": "https://www.basarantabela.com/media/posts/500x500/amor-giyim-cephe-giydirme-935370873.jpg",
+        "source": "https://www.basarantabela.com/cephe-giydirmeler/"
+      },
+      {
+        "src": "https://www.basarantabela.com/media/posts/1200x1200/mcn-giyim-isikli-tabela-ve-cephe-kaplama-2031823027.jpg",
+        "source": "https://www.basarantabela.com/mcn-giyim-isikli-tabela-ve-cephe-kaplama"
+      },
+      {
+        "src": "https://www.basarantabela.com/media/posts/500x500/bingol-ozel-bilim-teknik-koleji-cephe-kolon-giydirme-411803975.jpg",
+        "source": "https://www.basarantabela.com/cephe-giydirmeler/"
+      },
+      {
+        "src": "https://www.basarantabela.com/media/posts/1200x1200/turuncu-sarj-totem-tabela-193565414.jpg",
+        "source": "https://www.basarantabela.com/turuncu-sarj-totem-tabela"
+      }
+    ]
+  },
+  "fmr teknoloji|fmrteknoloji.com": {
+    "kind": "product",
+    "source": "https://www.fmrteknoloji.com/redline-mrt-65-led-bar-takimi",
+    "photos": [
+      {
+        "src": "https://www.fmrteknoloji.com/image/cache/catalog/led/REDLINE/MS-L4478/IMG_20261127_090742_1024x768-1000x1000.jpg",
+        "source": "https://www.fmrteknoloji.com/redline-mrt-65-led-bar-takimi"
+      },
+      {
+        "src": "https://www.fmrteknoloji.com/image/cache/catalog/led/REDLINE/MS-L4478/redline-mrt-65-led-bar-takimi-1000x1000.jpg",
+        "source": "https://www.fmrteknoloji.com/redline-mrt-65-led-bar-takimi"
+      }
+    ]
+  },
+  "bodessa kapi|bodessakapi.com": {
+    "kind": "product",
+    "source": "https://www.bodessakapi.com/index.php",
+    "photos": [
+      {
+        "src": "https://www.bodessakapi.com/images/about-img.png",
+        "source": "https://www.bodessakapi.com/index.php"
+      }
+    ]
   }
 }
