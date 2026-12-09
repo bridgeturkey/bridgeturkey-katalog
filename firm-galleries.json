@@ -20783,5 +20783,41 @@
         "source": "https://www.platoelyaf.com/galeri/uretim/"
       }
     ]
+  },
+  "sevenler otomotiv|sevenleroto.com.tr": {
+    "kind": "project",
+    "source": "https://www.sevenleroto.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.sevenleroto.com.tr/img/images/proje/IMG_2041.jpg",
+        "source": "https://www.sevenleroto.com.tr/"
+      },
+      {
+        "src": "https://www.sevenleroto.com.tr/img/images/proje/IMG_2031.jpg",
+        "source": "https://www.sevenleroto.com.tr/"
+      }
+    ]
+  },
+  "tahsin cadirci tente ve branda|tahsincadirci.com": {
+    "kind": "project",
+    "source": "https://tahsincadirci.com/",
+    "photos": [
+      {
+        "src": "https://tahsincadirci.com/wp-content/uploads/2017/01/pergole-3.jpg",
+        "source": "https://tahsincadirci.com/"
+      },
+      {
+        "src": "https://tahsincadirci.com/wp-content/uploads/2016/05/IMG_9498.jpg",
+        "source": "https://tahsincadirci.com/"
+      },
+      {
+        "src": "https://tahsincadirci.com/wp-content/uploads/2017/04/p70-31p8os1wxgxmogafa4o93e.jpg",
+        "source": "https://tahsincadirci.com/"
+      },
+      {
+        "src": "https://tahsincadirci.com/wp-content/uploads/2017/04/iftar-cadiri-2016-.jpg",
+        "source": "https://tahsincadirci.com/"
+      }
+    ]
   }
 }
