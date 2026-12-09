@@ -18763,5 +18763,99 @@
         "source": "https://www.burpol.com/"
       }
     ]
+  },
+  "turkhan tekstil|turkhantekstil.com": {
+    "kind": "project",
+    "source": "https://www.turkhantekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.turkhantekstil.com/assets/images/19-2000x1333-800x533.jpg",
+        "source": "https://www.turkhantekstil.com/"
+      },
+      {
+        "src": "https://www.turkhantekstil.com/assets/images/25-2000x1333-800x533.jpg",
+        "source": "https://www.turkhantekstil.com/"
+      },
+      {
+        "src": "https://www.turkhantekstil.com/assets/images/12-2000x1333-800x533.jpg",
+        "source": "https://www.turkhantekstil.com/"
+      },
+      {
+        "src": "https://www.turkhantekstil.com/assets/images/23-2000x1333-800x533.jpg",
+        "source": "https://www.turkhantekstil.com/"
+      },
+      {
+        "src": "https://www.turkhantekstil.com/assets/images/4-1642x1095-800x533.jpg",
+        "source": "https://www.turkhantekstil.com/"
+      }
+    ]
+  },
+  "sahinturk iplik|sahinturktekstil.com": {
+    "kind": "project",
+    "source": "https://www.sahinturktekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.sahinturktekstil.com/endustriyel-iklimlendirme-ve-stabil-uretim-alani.webp",
+        "source": "https://www.sahinturktekstil.com/"
+      }
+    ]
+  },
+  "blue tente|bluebranda.com": {
+    "kind": "project",
+    "source": "https://bluebranda.com/",
+    "photos": [
+      {
+        "src": "https://bluebranda.com/images/products/onur-et-mafsalli-tente.png",
+        "source": "https://bluebranda.com/"
+      },
+      {
+        "src": "https://bluebranda.com/images/products/kirmizi-beyaz-cizgili-mafsalli-gece.png",
+        "source": "https://bluebranda.com/"
+      },
+      {
+        "src": "https://bluebranda.com/images/products/kirmizi-yelken-asma-germe-teras.png",
+        "source": "https://bluebranda.com/"
+      },
+      {
+        "src": "https://bluebranda.com/images/products/sari-beyaz-dondurma-standi-sabit-tente.png",
+        "source": "https://bluebranda.com/"
+      }
+    ]
+  },
+  "han celik kapi|corumhancelikkapi.com": {
+    "kind": "product",
+    "source": "https://corumhancelikkapi.com/urunler/",
+    "photos": [
+      {
+        "src": "https://corumhancelikkapi.com/wp-content/uploads/coklu-urun-removebg-preview.png",
+        "source": "https://corumhancelikkapi.com/"
+      },
+      {
+        "src": "https://corumhancelikkapi.com/wp-content/uploads/Han-Ck-1-152x300.png",
+        "source": "https://corumhancelikkapi.com/urunler/"
+      },
+      {
+        "src": "https://corumhancelikkapi.com/wp-content/uploads/Han-Ck-4-152x300.png",
+        "source": "https://corumhancelikkapi.com/urunler/"
+      },
+      {
+        "src": "https://corumhancelikkapi.com/wp-content/uploads/Han-Ck-6-158x300.png",
+        "source": "https://corumhancelikkapi.com/urunler/"
+      }
+    ]
+  },
+  "cagdas tabela|cagdastabela.com.tr": {
+    "kind": "project",
+    "source": "https://cagdastabela.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://cagdastabela.com.tr/wp-content/uploads/2026/02/doygun-oto-galeri-nigde-1170x660.jpg",
+        "source": "https://cagdastabela.com.tr/projeler/"
+      },
+      {
+        "src": "https://cagdastabela.com.tr/wp-content/uploads/2026/02/kendirli-beton-totem-tabela-nigde.jpg",
+        "source": "https://cagdastabela.com.tr/"
+      }
+    ]
   }
 }
