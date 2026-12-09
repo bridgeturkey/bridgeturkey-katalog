@@ -21393,5 +21393,85 @@
         "source": "https://yukselogullari.com/pages/iletisim"
       }
     ]
+  },
+  "yusra mobilya|yusramobilya.com": {
+    "kind": "project",
+    "source": "https://www.yusramobilya.com/referans-galeri/mutfak-dolabi",
+    "photos": [
+      {
+        "src": "https://www.yusramobilya.com/site/sized/111563/2025/11/2ef3e59f-281e-4eb8-8093-f820307f27a7-1440x9000.webp",
+        "source": "https://www.yusramobilya.com/referans-galeri/mutfak-dolabi"
+      },
+      {
+        "src": "https://www.yusramobilya.com/site/sized/111563/2025/11/b4d11136-04dc-4971-87fe-9447773f53c4-1440x9000.webp",
+        "source": "https://www.yusramobilya.com/referans-galeri/mutfak-dolabi"
+      },
+      {
+        "src": "https://www.yusramobilya.com/site/sized/111563/2025/11/af100046-2f37-4b09-840a-a10c2c568710-1440x9000.webp",
+        "source": "https://www.yusramobilya.com/referans-galeri/mutfak-dolabi"
+      },
+      {
+        "src": "https://www.yusramobilya.com/site/o/111563/2025/11/463362570-540325002061711-5172771519356269626-n-1.webp",
+        "source": "https://www.yusramobilya.com/referans-galeri/mutfak-dolabi"
+      },
+      {
+        "src": "https://www.yusramobilya.com/site/o/111563/2025/11/456364158-2512247108981536-1720051333760746929-n-1.webp",
+        "source": "https://www.yusramobilya.com/referans-galeri/mutfak-dolabi"
+      },
+      {
+        "src": "https://www.yusramobilya.com/site/o/111563/2025/11/293567211-1007193333327681-619297084165314468-n.webp",
+        "source": "https://www.yusramobilya.com/referans-galeri/vestiyer"
+      }
+    ]
+  },
+  "murdum tekstil|mymurdum.com": {
+    "kind": "product",
+    "source": "https://www.mymurdum.com/collection-products",
+    "photos": [
+      {
+        "src": "https://www.mymurdum.com/resimler/kategori/11671186920.71828.jpg",
+        "source": "https://www.mymurdum.com/"
+      },
+      {
+        "src": "https://www.mymurdum.com/resimler/kategori/21671186924.25771.jpg",
+        "source": "https://www.mymurdum.com/"
+      },
+      {
+        "src": "https://www.mymurdum.com/resimler/kategori/31671186927.07302.jpg",
+        "source": "https://www.mymurdum.com/"
+      }
+    ]
+  },
+  "aks cizgi prefabrik|akscizgiprefabrik.com": {
+    "kind": "product",
+    "source": "https://www.akscizgiprefabrik.com/tr",
+    "photos": [
+      {
+        "src": "https://www.akscizgiprefabrik.com/assets/images/optimized/project-cards/06cf1ba4-4acb-487c-b23f-9c6bbe6d5183-card-v2-960.webp",
+        "source": "https://www.akscizgiprefabrik.com/tr"
+      }
+    ]
+  },
+  "kudret kahraman peynircilik|kudretkahramanpeynircilik.com": {
+    "kind": "product",
+    "source": "https://www.kudretkahramanpeynircilik.com/",
+    "photos": [
+      {
+        "src": "https://www.kudretkahramanpeynircilik.com/cdn/shop/files/ChatGPTImage31Agu202613_09_28.png?v=1788170976&width=3840",
+        "source": "https://www.kudretkahramanpeynircilik.com/"
+      },
+      {
+        "src": "https://www.kudretkahramanpeynircilik.com/cdn/shop/files/ChatGPTImage31Agu202613_32_01.png?v=1788172330&width=3840",
+        "source": "https://www.kudretkahramanpeynircilik.com/"
+      },
+      {
+        "src": "https://www.kudretkahramanpeynircilik.com/cdn/shop/files/ChatGPTImage31Agu202614_58_38.png?v=1788177536&width=3840",
+        "source": "https://www.kudretkahramanpeynircilik.com/"
+      },
+      {
+        "src": "https://www.kudretkahramanpeynircilik.com/cdn/shop/files/ChatGPTImage30Agu202614_57_22.png?v=1788091050&width=3840",
+        "source": "https://www.kudretkahramanpeynircilik.com/"
+      }
+    ]
   }
 }
