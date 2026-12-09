@@ -19831,5 +19831,75 @@
         "source": "https://www.emkoelektronik.com.tr/tr/haber-fuar/haberler/makina-hangar-fabrika-otomasyon-cozumleri"
       }
     ]
+  },
+  "gultas reklam|gultasreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.gultasreklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.gultasreklam.com.tr/storage/services/01KPSR2A346F45574HBMNV562H.jpeg",
+        "source": "https://www.gultasreklam.com.tr/"
+      },
+      {
+        "src": "https://www.gultasreklam.com.tr/storage/services/01KPSQTH06D31EXTEJFG7DYK25.jpeg",
+        "source": "https://www.gultasreklam.com.tr/"
+      }
+    ]
+  },
+  "reklampower|reklampower.com": {
+    "kind": "project",
+    "source": "https://www.reklampower.com/",
+    "photos": [
+      {
+        "src": "https://www.reklampower.com/wp-content/uploads/2025/10/IMG-20250201-WA0038-1024x576.jpg",
+        "source": "https://www.reklampower.com/"
+      },
+      {
+        "src": "https://www.reklampower.com/wp-content/uploads/2025/10/IMG-20240612-WA0016-1024x771.jpg",
+        "source": "https://www.reklampower.com/"
+      },
+      {
+        "src": "https://www.reklampower.com/wp-content/uploads/2025/10/IMG-20250201-WA0035-1024x576.jpg",
+        "source": "https://www.reklampower.com/"
+      },
+      {
+        "src": "https://www.reklampower.com/wp-content/uploads/2025/10/IMG-20250125-WA0001.jpg",
+        "source": "https://www.reklampower.com/"
+      },
+      {
+        "src": "https://www.reklampower.com/wp-content/uploads/2025/10/20250206_164756.jpg",
+        "source": "https://www.reklampower.com/"
+      },
+      {
+        "src": "https://www.reklampower.com/wp-content/uploads/2025/10/20250408_150416.jpg",
+        "source": "https://www.reklampower.com/"
+      }
+    ]
+  },
+  "exportall|exportall.com.tr": {
+    "kind": "project",
+    "source": "https://www.exportall.com.tr/hizmetlerimiz/tabela-uygulama-hizmetleri/",
+    "photos": [
+      {
+        "src": "https://www.exportall.com.tr/wp-content/uploads/2025/10/DSC07049-scaled.jpg",
+        "source": "https://www.exportall.com.tr/hizmetlerimiz/tabela-uygulama-hizmetleri/"
+      },
+      {
+        "src": "https://www.exportall.com.tr/wp-content/uploads/2025/10/zk.jpg",
+        "source": "https://www.exportall.com.tr/hizmetlerimiz/tabela-uygulama-hizmetleri/"
+      },
+      {
+        "src": "https://www.exportall.com.tr/wp-content/uploads/2025/10/hanci-motors.jpg",
+        "source": "https://www.exportall.com.tr/hizmetlerimiz/tabela-uygulama-hizmetleri/"
+      },
+      {
+        "src": "https://www.exportall.com.tr/wp-content/uploads/2025/10/new2.jpg",
+        "source": "https://www.exportall.com.tr/hizmetlerimiz/tabela-uygulama-hizmetleri/"
+      },
+      {
+        "src": "https://www.exportall.com.tr/wp-content/uploads/2025/10/grand-totem.jpg",
+        "source": "https://www.exportall.com.tr/hizmetlerimiz/tabela-uygulama-hizmetleri/"
+      }
+    ]
   }
 }
