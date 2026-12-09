@@ -20595,5 +20595,53 @@
         "source": "https://www.simsekplastik.com/Kurumsal.asp?Dil=TR&SiD=6"
       }
     ]
+  },
+  "darsateks tekstil|darsateks.com": {
+    "kind": "project",
+    "source": "https://darsateks.com/tr/production/",
+    "photos": [
+      {
+        "src": "https://darsateks.com/assets/img/real/floor-wide.webp",
+        "source": "https://darsateks.com/tr/"
+      },
+      {
+        "src": "https://darsateks.com/assets/img/real/aerial-two-factories.webp",
+        "source": "https://darsateks.com/tr/"
+      },
+      {
+        "src": "https://darsateks.com/assets/img/real/second-factory-front.webp",
+        "source": "https://darsateks.com/tr/contact/"
+      },
+      {
+        "src": "https://darsateks.com/assets/img/real/floor-fabric-inspection.webp",
+        "source": "https://darsateks.com/tr/production/"
+      },
+      {
+        "src": "https://darsateks.com/assets/img/real/sample-ruffle-maxi.webp",
+        "source": "https://darsateks.com/tr/"
+      }
+    ]
+  },
+  "intergaz endustriyel mutfak|intergaz.com.tr": {
+    "kind": "project",
+    "source": "https://intergaz.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://intergaz.com.tr/wp-content/uploads/2026/09/562-1024x755.jpg",
+        "source": "https://intergaz.com.tr/proje/migros-yemekhane-projesi/"
+      },
+      {
+        "src": "https://intergaz.com.tr/wp-content/uploads/2026/09/45-1024x799.jpg",
+        "source": "https://intergaz.com.tr/proje/migros-teshir-ve-servis-unitesi-projesi/"
+      },
+      {
+        "src": "https://intergaz.com.tr/wp-content/uploads/2026/09/32-1024x752.jpg",
+        "source": "https://intergaz.com.tr/proje/atasehir-balikcisi/"
+      },
+      {
+        "src": "https://intergaz.com.tr/wp-content/uploads/2026/09/554-1024x688.jpg",
+        "source": "https://intergaz.com.tr/proje/bim-depo-yemekhane-projesi/"
+      }
+    ]
   }
 }
