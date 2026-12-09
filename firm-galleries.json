@@ -19391,5 +19391,67 @@
         "source": "https://www.bodessakapi.com/index.php"
       }
     ]
+  },
+  "vatan plastik|vatanplastik.com": {
+    "kind": "product",
+    "source": "https://www.vatanplastik.com/",
+    "photos": [
+      {
+        "src": "https://www.vatanplastik.com/wp-content/uploads/2020/01/stretch-film-1.jpg",
+        "source": "https://www.vatanplastik.com/"
+      },
+      {
+        "src": "https://www.vatanplastik.com/wp-content/uploads/2020/01/shrink_film-orta-1.jpg",
+        "source": "https://www.vatanplastik.com/"
+      },
+      {
+        "src": "https://www.vatanplastik.com/wp-content/uploads/2020/01/stretch_hood_main-1.jpg",
+        "source": "https://www.vatanplastik.com/"
+      },
+      {
+        "src": "https://www.vatanplastik.com/wp-content/uploads/2020/02/stretch-film-mic.jpg",
+        "source": "https://www.vatanplastik.com/"
+      }
+    ]
+  },
+  "ozturk sut urunleri|ozturksut.com": {
+    "kind": "product",
+    "source": "https://www.ozturksut.com/gobek-kasari",
+    "photos": [
+      {
+        "src": "https://www.ozturksut.com/image/cache/catalog/Ads%C4%B1z%20tasar%C4%B1m%20%2829%29-400x400.jpg",
+        "source": "https://www.ozturksut.com/gobek-kasari"
+      }
+    ]
+  },
+  "turker endustriyel mutfak|turkerendustriyelmutfak.com": {
+    "kind": "product",
+    "source": "https://www.turkerendustriyelmutfak.com/urun1.php",
+    "photos": [
+      {
+        "src": "https://www.turkerendustriyelmutfak.com/panel/dataimages/page/206/gazli-set-ustu-ocak.jpg",
+        "source": "https://www.turkerendustriyelmutfak.com/urun1.php"
+      },
+      {
+        "src": "https://www.turkerendustriyelmutfak.com/panel/dataimages/page/106/gazlikuzine.jpg",
+        "source": "https://www.turkerendustriyelmutfak.com/urun1.php"
+      },
+      {
+        "src": "https://www.turkerendustriyelmutfak.com/panel/dataimages/page/112/kaynatma-tenceresi.jpg",
+        "source": "https://www.turkerendustriyelmutfak.com/urun1.php"
+      },
+      {
+        "src": "https://www.turkerendustriyelmutfak.com/panel/dataimages/page/116/yufka.jpg",
+        "source": "https://www.turkerendustriyelmutfak.com/urun1.php"
+      },
+      {
+        "src": "https://www.turkerendustriyelmutfak.com/panel/dataimages/page/128/mermerun.jpg",
+        "source": "https://www.turkerendustriyelmutfak.com/urun3.php"
+      },
+      {
+        "src": "https://www.turkerendustriyelmutfak.com/panel/dataimages/page/135/kazan-yikama-tezgahi-010616053918.jpg",
+        "source": "https://www.turkerendustriyelmutfak.com/urun3.php"
+      }
+    ]
   }
 }

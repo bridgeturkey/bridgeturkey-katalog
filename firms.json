@@ -11620,5 +11620,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.bodessakapi.com/images/about-img.png"
+  },
+  {
+    "name": "Vatan Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Bilecik",
+    "location": "Osmaneli OSB, Selimiye Köyü, 101 Ada 7 Parsel No:14, Osmaneli, Bilecik",
+    "phone": "+90 228 469 20 12",
+    "email": "vatan5@vatanplastik.com",
+    "website": "https://www.vatanplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vatanplastik.com/wp-content/uploads/2020/01/stretch-film-1.jpg"
+  },
+  {
+    "name": "Öztürk Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kars",
+    "location": "İnönü Mah. Bedir Karabıyık Cad. No:56, Sarıkamış, Kars",
+    "phone": "+90 532 174 37 84",
+    "email": "bilgi@ozturksut.com",
+    "website": "https://www.ozturksut.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozturksut.com/image/cache/catalog/Ads%C4%B1z%20tasar%C4%B1m%20%2829%29-400x400.jpg"
+  },
+  {
+    "name": "Türker Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Denizli",
+    "location": "Adnan Menderes Bulv. No:5, Gümüşler, Merkezefendi, Denizli",
+    "phone": "+90 258 371 02 50",
+    "email": "info@turkerendustriyelmutfak.com",
+    "website": "https://www.turkerendustriyelmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.turkerendustriyelmutfak.com/panel/dataimages/page/206/gazli-set-ustu-ocak.jpg"
   }
 ]
