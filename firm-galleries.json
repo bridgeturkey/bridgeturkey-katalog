@@ -18561,5 +18561,51 @@
         "source": "https://emergrupelektrik.com/Products.html"
       }
     ]
+  },
+  "balkan otomotiv|balkanotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://balkanotomotiv.com.tr/balkan-otomotiv",
+    "photos": [
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1920%2Cfit%3Dcrop/mv05WNZxK2hWjZZQ/f7be55a3-215c-4aa5-8ceb-b9ad2adb9245-dWxe3p2aVbubRjvY.jpg",
+        "source": "https://balkanotomotiv.com.tr/"
+      }
+    ]
+  },
+  "yetsan oto radyator|otoradyator.com": {
+    "kind": "product",
+    "source": "https://otoradyator.com/",
+    "photos": [
+      {
+        "src": "https://otoradyator.com/resim/4227hy/orta.jpg",
+        "source": "https://otoradyator.com/"
+      },
+      {
+        "src": "https://otoradyator.com/resim/2066mz/orta.jpg",
+        "source": "https://otoradyator.com/"
+      },
+      {
+        "src": "https://otoradyator.com/resim/6129vo/orta.jpg",
+        "source": "https://otoradyator.com/"
+      }
+    ]
+  },
+  "demirkaya otomat|demirkayaotomat.com.tr": {
+    "kind": "project",
+    "source": "https://demirkayaotomat.com.tr/",
+    "photos": [
+      {
+        "src": "https://demirkayaotomat.com.tr/images/1.jpg",
+        "source": "https://demirkayaotomat.com.tr/"
+      },
+      {
+        "src": "https://demirkayaotomat.com.tr/images/uretim.jpg",
+        "source": "https://demirkayaotomat.com.tr/"
+      },
+      {
+        "src": "https://demirkayaotomat.com.tr/images/urunler.jpg",
+        "source": "https://demirkayaotomat.com.tr/"
+      }
+    ]
   }
 }

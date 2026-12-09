@@ -11051,5 +11051,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://emergrupelektrik.com/images/img1.png"
+  },
+  {
+    "name": "Balkan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sakarya",
+    "location": "Modern Sanayi Sitesi, Atatürk Bulvarı No:83, Erenler, Sakarya",
+    "phone": "+90 264 276 12 47",
+    "email": "iletisim@balkanotomotiv.com.tr",
+    "website": "https://balkanotomotiv.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1920%2Cfit%3Dcrop/mv05WNZxK2hWjZZQ/f7be55a3-215c-4aa5-8ceb-b9ad2adb9245-dWxe3p2aVbubRjvY.jpg"
+  },
+  {
+    "name": "Yetsan Oto Radyatör",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Çorum",
+    "location": "Akkent Mah. Ankara Yolu Bulvarı No:66, Merkez, Çorum",
+    "phone": "+90 364 235 04 13",
+    "email": "info@otoradyator.com",
+    "website": "https://otoradyator.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://otoradyator.com/resim/4227hy/orta.jpg"
+  },
+  {
+    "name": "Demirkaya Otomat",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Çalı Mah. 28. Sok. No:3, Nilüfer, Bursa",
+    "phone": "+90 224 243 68 38",
+    "email": "info@demirkayaotomat.com.tr",
+    "website": "https://demirkayaotomat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demirkayaotomat.com.tr/images/1.jpg"
   }
 ]
