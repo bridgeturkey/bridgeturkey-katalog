@@ -20131,5 +20131,99 @@
         "source": "https://hasimoglutarmak.com/tasima-gurubu/"
       }
     ]
+  },
+  "sahinler fidancilik ve peyzaj|sahinlerfidancilik.com": {
+    "kind": "project",
+    "source": "https://sahinlerfidancilik.com/galeri/peyzaj/galeri/",
+    "photos": [
+      {
+        "src": "https://sahinlerfidancilik.com/upload/galeri/89/8353960S.jpg",
+        "source": "https://sahinlerfidancilik.com/galeri/peyzaj/galeri/"
+      },
+      {
+        "src": "https://sahinlerfidancilik.com/upload/galeri/89/8P33F5KH.jpg",
+        "source": "https://sahinlerfidancilik.com/galeri/peyzaj/galeri/"
+      },
+      {
+        "src": "https://sahinlerfidancilik.com/upload/galeri/89/90XA223Q.jpg",
+        "source": "https://sahinlerfidancilik.com/galeri/peyzaj/galeri/"
+      },
+      {
+        "src": "https://sahinlerfidancilik.com/upload/galeri/68/SE2010BU.jpg",
+        "source": "https://sahinlerfidancilik.com/galeri/peyzaj/dekoratif-uygulamalar/"
+      }
+    ]
+  },
+  "balamir peyzaj|balamirpeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.balamirpeyzaj.com/projeler/bakome",
+    "photos": [
+      {
+        "src": "https://www.balamirpeyzaj.com/assets/seo-webp/yesil-alan-ve-bitkisel-doku-70a53be969.webp",
+        "source": "https://www.balamirpeyzaj.com/projeler/bakome"
+      },
+      {
+        "src": "https://www.balamirpeyzaj.com/assets/seo-webp/bakome-giris-cevresi-ve-agacli-cim-alani-sonrasi-agaclar-ve-cim-a-1249d41073.webp",
+        "source": "https://www.balamirpeyzaj.com/projeler/bakome"
+      },
+      {
+        "src": "https://www.balamirpeyzaj.com/assets/seo-webp/bakome-lavantali-yuruyus-yolu-sonrasi-lavanta-ve-yuruyus-yolu-523fead4c7.webp",
+        "source": "https://www.balamirpeyzaj.com/projeler/bakome"
+      }
+    ]
+  },
+  "guney gida|guneygidatic.com": {
+    "kind": "product",
+    "source": "https://guneygidatic.com/",
+    "photos": [
+      {
+        "src": "https://guneygidatic.com/wp-content/uploads/2024/08/WhatsApp-Image-2022-08-20-at-12.22.16-1024x576-1.jpeg",
+        "source": "https://guneygidatic.com/"
+      },
+      {
+        "src": "https://guneygidatic.com/wp-content/uploads/2024/08/WhatsApp-Image-2022-08-20-at-10.14.58-1024x768-1.jpeg",
+        "source": "https://guneygidatic.com/"
+      }
+    ]
+  },
+  "akaju mobilya|akaju.com.tr": {
+    "kind": "product",
+    "source": "https://akaju.com.tr/",
+    "photos": [
+      {
+        "src": "https://akaju.com.tr/upload/urunler/buyuk/15932779612008048464.jpg",
+        "source": "https://akaju.com.tr/"
+      },
+      {
+        "src": "https://akaju.com.tr/upload/urunler/buyuk/1593277907167713798.jpg",
+        "source": "https://akaju.com.tr/"
+      },
+      {
+        "src": "https://akaju.com.tr/upload/urunler/buyuk/16594264083961075.jpeg",
+        "source": "https://akaju.com.tr/"
+      }
+    ]
+  },
+  "aet electronics|aetelectronics.com": {
+    "kind": "product",
+    "source": "https://www.aetelectronics.com/",
+    "photos": [
+      {
+        "src": "https://www.aetelectronics.com/assets/facility-building.jpg",
+        "source": "https://www.aetelectronics.com/"
+      },
+      {
+        "src": "https://www.aetelectronics.com/assets/smd-closeup.jpg",
+        "source": "https://www.aetelectronics.com/"
+      },
+      {
+        "src": "https://www.aetelectronics.com/assets/wiring-harness.jpg",
+        "source": "https://www.aetelectronics.com/"
+      },
+      {
+        "src": "https://www.aetelectronics.com/assets/lab.jpg",
+        "source": "https://www.aetelectronics.com/"
+      }
+    ]
   }
 }
