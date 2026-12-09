@@ -19257,5 +19257,93 @@
         "source": "https://dentraahsap.com/"
       }
     ]
+  },
+  "kts medikal|ktsmedikal.com.tr": {
+    "kind": "product",
+    "source": "https://www.ktsmedikal.com.tr/cihazlarimiz/fizyoterapi-cihazlari/",
+    "photos": [
+      {
+        "src": "https://www.ktsmedikal.com.tr/wp-content/uploads/2025/01/Sari-Yesil-Beyaz-Naturel-Dogal-Fitoterapi-Instagram-Gonderisi-55.avif",
+        "source": "https://www.ktsmedikal.com.tr/cihazlarimiz/fizyoterapi-cihazlari/"
+      },
+      {
+        "src": "https://www.ktsmedikal.com.tr/wp-content/uploads/2025/01/725f63_7e0ff5f9d13b431da8630ee60a18b047.avif",
+        "source": "https://www.ktsmedikal.com.tr/cihazlarimiz/cilt-cihazlarimiz/cilt-analiz-cihazlari/"
+      },
+      {
+        "src": "https://www.ktsmedikal.com.tr/wp-content/uploads/2025/01/Resim3_edited.avif",
+        "source": "https://www.ktsmedikal.com.tr/cihazlarimiz/cilt-cihazlarimiz/cilt-analiz-cihazlari/"
+      }
+    ]
+  },
+  "vize mobilya|vizemobilya.com.tr": {
+    "kind": "project",
+    "source": "https://vizemobilya.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://vizemobilya.com.tr/Uploads/f58b7c53-7cba-4c8d-b713-8ee6dfbe5f9b.jpg",
+        "source": "https://vizemobilya.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://vizemobilya.com.tr/Uploads/10ee0ef6-507f-4f6b-a485-e510193402b7.jpg",
+        "source": "https://vizemobilya.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://vizemobilya.com.tr/Uploads/6e986bb9-8638-4179-b95e-318e3a883663.jpg",
+        "source": "https://vizemobilya.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://vizemobilya.com.tr/Uploads/d7a2dfdd-f3a3-40e4-b015-5c2fd17b674d.jpg",
+        "source": "https://vizemobilya.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://vizemobilya.com.tr/Uploads/b7411445-7351-4a95-9a1f-e5f5cbc07db5.jpg",
+        "source": "https://vizemobilya.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "gunacti mobilya|gunactimobilya.com": {
+    "kind": "project",
+    "source": "https://www.gunactimobilya.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/e3fa43_d823e65180ab42dfa064498e5a8cc002~mv2_d_3264_2448_s_4_2.jpg",
+        "source": "https://www.gunactimobilya.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/e3fa43_474762c8b730440d9e7095db9d92b5cc~mv2_d_3264_2448_s_4_2.jpg",
+        "source": "https://www.gunactimobilya.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/e3fa43_3ea43b6ac8ed42d4aff3602286790c65~mv2_d_2688_1520_s_2.jpg",
+        "source": "https://www.gunactimobilya.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/e3fa43_60de82dbecc4436f8dd7b08569509adf~mv2_d_2688_1520_s_2.jpg",
+        "source": "https://www.gunactimobilya.com/"
+      }
+    ]
+  },
+  "ilter makina|iltermakina.com.tr": {
+    "kind": "project",
+    "source": "https://www.iltermakina.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.iltermakina.com.tr/uploads/80ef1401954d0053519c0cba6836e874.jpg",
+        "source": "https://www.iltermakina.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.iltermakina.com.tr/uploads/3f28e92994a77865bda57192dc76a1dc.jpg",
+        "source": "https://www.iltermakina.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.iltermakina.com.tr/uploads/2bba2cf9a4cba423ecbbe267477cba6a.jpg",
+        "source": "https://www.iltermakina.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.iltermakina.com.tr/uploads/228b0251bb1a673aa8bfca681399fe74.jpg",
+        "source": "https://www.iltermakina.com.tr/foto-galeri"
+      }
+    ]
   }
 }

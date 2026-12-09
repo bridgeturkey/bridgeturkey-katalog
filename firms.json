@@ -11529,5 +11529,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://dentraahsap.com/wp-content/uploads/2016/10/s1.jpg"
+  },
+  {
+    "name": "KTS Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Ostim Mah. 1180. Cad. No:49, Ostim OSB, Yenimahalle, Ankara",
+    "phone": "+90 532 313 49 34",
+    "email": "info@ktsmedical.com.tr",
+    "website": "https://www.ktsmedikal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ktsmedikal.com.tr/wp-content/uploads/2025/01/Sari-Yesil-Beyaz-Naturel-Dogal-Fitoterapi-Instagram-Gonderisi-55.avif"
+  },
+  {
+    "name": "Vize Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kırklareli",
+    "location": "Küçük Kaynarca Mevkii, Okçular Köyü, Vize, Kırklareli",
+    "phone": "+90 288 398 53 03",
+    "email": "info@vizemobilya.com.tr",
+    "website": "https://vizemobilya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vizemobilya.com.tr/Uploads/f58b7c53-7cba-4c8d-b713-8ee6dfbe5f9b.jpg"
+  },
+  {
+    "name": "Günaçtı Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Düzce",
+    "location": "Hamidiye Mah. Kemal Kuyumcu Sok. No:26/A, Merkez, Düzce",
+    "phone": "+90 380 523 10 27",
+    "email": "info@gunactimobilya.com",
+    "website": "https://www.gunactimobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/e3fa43_d823e65180ab42dfa064498e5a8cc002~mv2_d_3264_2448_s_4_2.jpg"
+  },
+  {
+    "name": "İlter Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bilecik",
+    "location": "Sanayi Sitesi Seymen Sok. No:8/A, Bozüyük, Bilecik",
+    "phone": "+90 228 315 80 08",
+    "email": "bilgi@iltermakina.com.tr",
+    "website": "https://www.iltermakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.iltermakina.com.tr/uploads/80ef1401954d0053519c0cba6836e874.jpg"
   }
 ]
