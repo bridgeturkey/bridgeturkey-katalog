@@ -10921,5 +10921,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.firatincuvez.com/images/Proje/20022017121858-cafe-amp-bistro-tasarimi--shishapresso-lounge-cafe99.jpg"
+  },
+  {
+    "name": "Halit Metal",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Kütahya",
+    "location": "1. Organize Sanayi Bölgesi, 5. Cad. No:5, Merkez, Kütahya",
+    "phone": "+90 274 266 26 12",
+    "email": "halitmetal@halitmetal.com",
+    "website": "https://halitmetal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://halitmetal.com/wp-content/uploads/2022/01/halit-metal-fabrika-galeri-001.jpg"
+  },
+  {
+    "name": "Bgs Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Kırklareli",
+    "location": "Güneş Mah. Fındık Sok. No:5/1, Lüleburgaz, Kırklareli",
+    "phone": "+90 288 413 27 29",
+    "email": "bilgi@bgsbranda.com.tr",
+    "website": "https://bgsbranda.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bgsbranda.com.tr/wp-content/uploads/2023/05/2-7-375x275.jpg"
+  },
+  {
+    "name": "Aktaş Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Düzce",
+    "location": "Şerefiye Mah. Necatibey Sok. No:7, Merkez, Düzce",
+    "phone": "+90 507 460 90 84",
+    "email": "aktasofsetduzce@hotmail.com",
+    "website": "https://duzcetabela.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://duzcetabela.com/img/gallery/2.jpg"
+  },
+  {
+    "name": "Alibey Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Ardahan",
+    "location": "Kars Cad. No:31, Göle, Ardahan",
+    "phone": "+90 478 411 23 96",
+    "email": "info@alibey.com.tr",
+    "website": "https://www.alibey.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alibey.com.tr/images/galeri/foto1.jpg"
   }
 ]

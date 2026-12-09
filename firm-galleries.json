@@ -18333,5 +18333,113 @@
         "source": "https://www.firatincuvez.com/Projelerimiz"
       }
     ]
+  },
+  "halit metal|halitmetal.com": {
+    "kind": "project",
+    "source": "https://halitmetal.com/galeri",
+    "photos": [
+      {
+        "src": "https://halitmetal.com/wp-content/uploads/2022/01/halit-metal-fabrika-galeri-001.jpg",
+        "source": "https://halitmetal.com/galeri"
+      },
+      {
+        "src": "https://halitmetal.com/wp-content/uploads/2022/01/Halit-Metal-7-1.jpg",
+        "source": "https://halitmetal.com/galeri"
+      },
+      {
+        "src": "https://halitmetal.com/wp-content/uploads/2022/01/halit-metal-fabrika-galeri-04.jpg",
+        "source": "https://halitmetal.com/galeri"
+      },
+      {
+        "src": "https://halitmetal.com/wp-content/uploads/2022/01/halit-metal-fabrika-galeri-07.jpg",
+        "source": "https://halitmetal.com/galeri"
+      }
+    ]
+  },
+  "bgs branda|bgsbranda.com.tr": {
+    "kind": "project",
+    "source": "https://bgsbranda.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://bgsbranda.com.tr/wp-content/uploads/2023/05/2-7-375x275.jpg",
+        "source": "https://bgsbranda.com.tr/galeri/"
+      },
+      {
+        "src": "https://bgsbranda.com.tr/wp-content/uploads/2023/05/6-6-375x275.jpg",
+        "source": "https://bgsbranda.com.tr/galeri/"
+      },
+      {
+        "src": "https://bgsbranda.com.tr/wp-content/uploads/2023/05/7-5-375x275.jpg",
+        "source": "https://bgsbranda.com.tr/galeri/"
+      },
+      {
+        "src": "https://bgsbranda.com.tr/wp-content/uploads/2023/05/25-1-375x275.jpg",
+        "source": "https://bgsbranda.com.tr/galeri/"
+      },
+      {
+        "src": "https://bgsbranda.com.tr/wp-content/uploads/2023/05/4-5-375x275.jpg",
+        "source": "https://bgsbranda.com.tr/galeri/"
+      }
+    ]
+  },
+  "aktas reklam|duzcetabela.com": {
+    "kind": "project",
+    "source": "https://duzcetabela.com/",
+    "photos": [
+      {
+        "src": "https://duzcetabela.com/img/gallery/2.jpg",
+        "source": "https://duzcetabela.com/"
+      },
+      {
+        "src": "https://duzcetabela.com/img/gallery/1.jpg",
+        "source": "https://duzcetabela.com/"
+      },
+      {
+        "src": "https://duzcetabela.com/img/gallery/3.jpg",
+        "source": "https://duzcetabela.com/"
+      },
+      {
+        "src": "https://duzcetabela.com/img/gallery/4.jpg",
+        "source": "https://duzcetabela.com/"
+      },
+      {
+        "src": "https://duzcetabela.com/img/gallery/5.jpg",
+        "source": "https://duzcetabela.com/"
+      },
+      {
+        "src": "https://duzcetabela.com/img/gallery/6.jpg",
+        "source": "https://duzcetabela.com/"
+      }
+    ]
+  },
+  "alibey sut urunleri|alibey.com.tr": {
+    "kind": "product",
+    "source": "https://www.alibey.com.tr/medya-galeri.php",
+    "photos": [
+      {
+        "src": "https://www.alibey.com.tr/images/galeri/foto1.jpg",
+        "source": "https://www.alibey.com.tr/medya-galeri.php"
+      },
+      {
+        "src": "https://www.alibey.com.tr/images/galeri/foto5.jpg",
+        "source": "https://www.alibey.com.tr/medya-galeri.php"
+      },
+      {
+        "src": "https://www.alibey.com.tr/images/galeri/foto3.jpg",
+        "source": "https://www.alibey.com.tr/medya-galeri.php"
+      },
+      {
+        "src": "https://www.alibey.com.tr/images/galeri/foto4.jpg",
+        "source": "https://www.alibey.com.tr/medya-galeri.php"
+      },
+      {
+        "src": "https://www.alibey.com.tr/images/galeri/foto6.jpg",
+        "source": "https://www.alibey.com.tr/medya-galeri.php"
+      },
+      {
+        "src": "https://www.alibey.com.tr/images/galeri/foto2.jpg",
+        "source": "https://www.alibey.com.tr/medya-galeri.php"
+      }
+    ]
   }
 }
