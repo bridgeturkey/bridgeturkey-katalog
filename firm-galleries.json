@@ -19563,5 +19563,83 @@
         "source": "https://akroplastik.com.tr/"
       }
     ]
+  },
+  "hidir branda|hidirbranda.com": {
+    "kind": "project",
+    "source": "https://hidirbranda.com/galeri/",
+    "photos": [
+      {
+        "src": "https://hidirbranda.com/static/img/hizmetlerimiz/tente-sistemleri-1600w.2128afde68a6.webp",
+        "source": "https://hidirbranda.com/"
+      },
+      {
+        "src": "https://hidirbranda.com/media/paylasimlar/ca392d71-a04b-4ce1-9cb6-0dd0c32d9a92-223e0894c6.webp",
+        "source": "https://hidirbranda.com/galeri/"
+      },
+      {
+        "src": "https://hidirbranda.com/media/paylasimlar/d731509f-960d-4998-b080-ab5b9edbab72-2935abef31.webp",
+        "source": "https://hidirbranda.com/galeri/"
+      },
+      {
+        "src": "https://hidirbranda.com/media/paylasimlar/ff7bc799-d4e0-45dc-abc5-9fa89bce0737-0dd6b9527d.webp",
+        "source": "https://hidirbranda.com/galeri/"
+      },
+      {
+        "src": "https://hidirbranda.com/media/paylasimlar/b7961e8b-a7af-41e6-8372-49e9f343492a-dd31b3c1e2.webp",
+        "source": "https://hidirbranda.com/galeri/"
+      },
+      {
+        "src": "https://hidirbranda.com/static/img/tente2-1600w.7839089267c7.webp",
+        "source": "https://hidirbranda.com/"
+      }
+    ]
+  },
+  "sirius elektronik|siriuselektronik.com.tr": {
+    "kind": "product",
+    "source": "https://www.siriuselektronik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.siriuselektronik.com.tr/wp-content/uploads/2024/07/4-1024x683.jpg",
+        "source": "https://www.siriuselektronik.com.tr/"
+      },
+      {
+        "src": "https://www.siriuselektronik.com.tr/wp-content/uploads/2024/07/32-1024x913.jpg",
+        "source": "https://www.siriuselektronik.com.tr/"
+      },
+      {
+        "src": "https://www.siriuselektronik.com.tr/wp-content/uploads/2024/07/29-1-scaled.jpg",
+        "source": "https://www.siriuselektronik.com.tr/"
+      }
+    ]
+  },
+  "polat iplik tekstil|tr.polatcorporation.com": {
+    "kind": "product",
+    "source": "https://tr.polatcorporation.com/fotograflar/",
+    "photos": [
+      {
+        "src": "https://i0.wp.com/www.polatcorporation.com/wp-content/uploads/2024/05/iplik_0002_3-1-768x480.jpg?ssl=1",
+        "source": "https://tr.polatcorporation.com/fotograflar/"
+      },
+      {
+        "src": "https://i0.wp.com/www.polatcorporation.com/wp-content/uploads/2024/05/iplik_0000_1-1-768x480.jpg?ssl=1",
+        "source": "https://tr.polatcorporation.com/fotograflar/"
+      },
+      {
+        "src": "https://i0.wp.com/www.polatcorporation.com/wp-content/uploads/2024/05/iplik_0003_4-1-768x480.jpg?ssl=1",
+        "source": "https://tr.polatcorporation.com/fotograflar/"
+      },
+      {
+        "src": "https://i0.wp.com/www.polatcorporation.com/wp-content/uploads/2024/05/dokuma_002-768x480.jpg?ssl=1",
+        "source": "https://tr.polatcorporation.com/fotograflar/"
+      },
+      {
+        "src": "https://i0.wp.com/tr.polatcorporation.com/wp-content/uploads/2024/05/battaniye_0000_01.jpg?fit=800%2C500&ssl=1",
+        "source": "https://tr.polatcorporation.com/fotograflar/"
+      },
+      {
+        "src": "https://i0.wp.com/tr.polatcorporation.com/wp-content/uploads/2024/05/battaniye_0001_02-1.jpg?fit=800%2C500&ssl=1",
+        "source": "https://tr.polatcorporation.com/fotograflar/"
+      }
+    ]
   }
 }
