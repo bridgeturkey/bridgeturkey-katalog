@@ -19545,5 +19545,23 @@
         "source": "https://akcakapi.com.tr/"
       }
     ]
+  },
+  "akro plastik|akroplastik.com.tr": {
+    "kind": "product",
+    "source": "https://akroplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://akroplastik.com.tr/wp-content/uploads/2024/09/hakkimizda-resim1.webp",
+        "source": "https://akroplastik.com.tr/"
+      },
+      {
+        "src": "https://akroplastik.com.tr/wp-content/uploads/2024/10/yatay-depolar-1.webp",
+        "source": "https://akroplastik.com.tr/"
+      },
+      {
+        "src": "https://akroplastik.com.tr/wp-content/uploads/2024/10/dikey-depolar-2.webp",
+        "source": "https://akroplastik.com.tr/"
+      }
+    ]
   }
 }
