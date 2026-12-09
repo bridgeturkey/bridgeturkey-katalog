@@ -10675,5 +10675,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.benimguzelevim.com.tr/assets/images/office.jpg"
+  },
+  {
+    "name": "Erdoğan Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Giresun",
+    "location": "İhsaniye Mah., Şube Sok. No:11/A, Bulancak, Giresun",
+    "phone": "+90 454 314 50 95",
+    "email": "erdoganreklamcilik@hotmail.com",
+    "website": "https://www.erdoganreklamcilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erdoganreklamcilik.com/Upload/Slider/pizzarella-str_44.jpg"
+  },
+  {
+    "name": "Gökay Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Edirne",
+    "location": "Sarıcapaşa Mah., Sarıcapaşa Cad. No:27, Merkez, Edirne",
+    "phone": "+90 284 213 34 22",
+    "email": "satis@gokaymutfak.com",
+    "website": "https://gokaymutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gokaymutfak.com/Dosyalar/Instagram/2_16473.png"
+  },
+  {
+    "name": "Ecoradco Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Manisa",
+    "location": "Muradiye Mah., Muradiye Orta Ölçekli Sanayi Sitesi, 24. Sok. No:21, Yunusemre, Manisa",
+    "phone": "+90 537 923 25 64",
+    "email": "info@ecoradco.com",
+    "website": "https://elektronik.ecoradco.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elektronik.ecoradco.com/images/fabrika-banner.jpg"
   }
 ]

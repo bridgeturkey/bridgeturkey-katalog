@@ -17981,5 +17981,67 @@
         "source": "https://www.benimguzelevim.com.tr/"
       }
     ]
+  },
+  "erdogan reklam|erdoganreklamcilik.com": {
+    "kind": "project",
+    "source": "https://www.erdoganreklamcilik.com/",
+    "photos": [
+      {
+        "src": "https://www.erdoganreklamcilik.com/Upload/Slider/pizzarella-str_44.jpg",
+        "source": "https://www.erdoganreklamcilik.com/"
+      },
+      {
+        "src": "https://www.erdoganreklamcilik.com/Upload/Slider/basoglu-bulancak-str_58.jpg",
+        "source": "https://www.erdoganreklamcilik.com/"
+      },
+      {
+        "src": "https://www.erdoganreklamcilik.com/Upload/Slider/vira-balik-str_5.jpg",
+        "source": "https://www.erdoganreklamcilik.com/"
+      },
+      {
+        "src": "https://www.erdoganreklamcilik.com/Upload/Slider/slider2-str_28.jpeg",
+        "source": "https://www.erdoganreklamcilik.com/"
+      },
+      {
+        "src": "https://www.erdoganreklamcilik.com/upload/hizmet/ozturk-findik-324201844429_29.jpg",
+        "source": "https://www.erdoganreklamcilik.com/"
+      }
+    ]
+  },
+  "gokay endustriyel mutfak|gokaymutfak.com": {
+    "kind": "project",
+    "source": "https://gokaymutfak.com/",
+    "photos": [
+      {
+        "src": "https://gokaymutfak.com/Dosyalar/Instagram/2_16473.png",
+        "source": "https://gokaymutfak.com/"
+      },
+      {
+        "src": "https://gokaymutfak.com/Dosyalar/Instagram/1_16468.png",
+        "source": "https://gokaymutfak.com/"
+      },
+      {
+        "src": "https://gokaymutfak.com/Dosyalar/Instagram/3_16472.png",
+        "source": "https://gokaymutfak.com/"
+      },
+      {
+        "src": "https://gokaymutfak.com/Dosyalar/Instagram/5_16470.png",
+        "source": "https://gokaymutfak.com/"
+      },
+      {
+        "src": "https://gokaymutfak.com/Dosyalar/Instagram/6_16469.png",
+        "source": "https://gokaymutfak.com/"
+      }
+    ]
+  },
+  "ecoradco elektronik|elektronik.ecoradco.com": {
+    "kind": "project",
+    "source": "https://elektronik.ecoradco.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://elektronik.ecoradco.com/images/fabrika-banner.jpg",
+        "source": "https://elektronik.ecoradco.com/hakkimizda"
+      }
+    ]
   }
 }
