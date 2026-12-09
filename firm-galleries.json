@@ -17339,5 +17339,45 @@
         "source": "https://www.ayyildiztost.com/"
       }
     ]
+  },
+  "sc reklam|screklam.com.tr": {
+    "kind": "project",
+    "source": "https://screklam.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://screklam.com.tr/wp-content/uploads/2026/05/beylerbeyi-giris-foto-1400x710px.jpg",
+        "source": "https://screklam.com.tr/projeler/"
+      },
+      {
+        "src": "https://screklam.com.tr/wp-content/uploads/2026/05/the-norm-giris-foto-1400x710px.jpg",
+        "source": "https://screklam.com.tr/projeler/"
+      },
+      {
+        "src": "https://screklam.com.tr/wp-content/uploads/2026/05/hanimeli-giris-foto-1400x710px.jpg",
+        "source": "https://screklam.com.tr/projeler/"
+      },
+      {
+        "src": "https://screklam.com.tr/wp-content/uploads/2026/05/the-bedri-usta-giris-foto-1400x710px.jpg",
+        "source": "https://screklam.com.tr/projeler/"
+      }
+    ]
+  },
+  "agri kurumsal evden eve nakliyat|agrievdeneve.com": {
+    "kind": "project",
+    "source": "https://www.agrievdeneve.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.agrievdeneve.com/upload/resimler/whatsapp_image_2024-12-05_at_19-41-22_1.jpg",
+        "source": "https://www.agrievdeneve.com/galeri"
+      },
+      {
+        "src": "https://www.agrievdeneve.com/upload/resimler/whatsapp_image_2024-12-21_at_21-48-56_1.jpg",
+        "source": "https://www.agrievdeneve.com/galeri"
+      },
+      {
+        "src": "https://www.agrievdeneve.com/upload/resimler/whatsapp_image_2024-12-21_at_21-48-56_5.jpg",
+        "source": "https://www.agrievdeneve.com/galeri"
+      }
+    ]
   }
 }

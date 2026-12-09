@@ -10258,5 +10258,38 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ayyildiztost.com/wp-content/uploads/2026/04/ayyildiz110.jpeg"
+  },
+  {
+    "name": "SC Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Muğla",
+    "location": "Müskebi Mah., Cumhuriyet Cad. No:67/B, Bodrum, Muğla",
+    "phone": "+90 533 690 48 66",
+    "email": "info@screklam.com.tr",
+    "website": "https://screklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://screklam.com.tr/wp-content/uploads/2026/05/beylerbeyi-giris-foto-1400x710px.jpg",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Ağrı Kurumsal Evden Eve Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ağrı",
+    "location": "Fırat Mah., 1015. Sok. No:4, Merkez, Ağrı",
+    "phone": "+90 544 411 06 04",
+    "email": "",
+    "website": "https://www.agrievdeneve.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.agrievdeneve.com/upload/resimler/whatsapp_image_2024-12-05_at_19-41-22_1.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası evden eve nakliyat; ofis taşıma.",
+      "en": "Local and intercity household moving; office relocation.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava; selidbe kancelarija."
+    }
   }
 ]
