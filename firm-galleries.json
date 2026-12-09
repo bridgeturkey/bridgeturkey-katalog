@@ -17295,5 +17295,49 @@
         "source": "https://www.beyteks.com/fotograflar.php"
       }
     ]
+  },
+  "im hopa lojistik|imhopalojistik.com": {
+    "kind": "project",
+    "source": "https://imhopalojistik.com/anasayfa/kurumsal/galeri/",
+    "photos": [
+      {
+        "src": "https://imhopalojistik.com/wp-content/uploads/2023/04/ImhopaGaleri22.jpg",
+        "source": "https://imhopalojistik.com/anasayfa/kurumsal/galeri/"
+      },
+      {
+        "src": "https://imhopalojistik.com/wp-content/uploads/2023/04/ImhopaGaleri6.jpg",
+        "source": "https://imhopalojistik.com/anasayfa/kurumsal/galeri/"
+      },
+      {
+        "src": "https://imhopalojistik.com/wp-content/uploads/2023/04/ImhopaGaleri12.jpg",
+        "source": "https://imhopalojistik.com/anasayfa/kurumsal/galeri/"
+      },
+      {
+        "src": "https://imhopalojistik.com/wp-content/uploads/2023/04/ImhopaGaleri14.jpg",
+        "source": "https://imhopalojistik.com/anasayfa/kurumsal/galeri/"
+      }
+    ]
+  },
+  "ay yildiz tost|ayyildiztost.com": {
+    "kind": "project",
+    "source": "https://www.ayyildiztost.com/",
+    "photos": [
+      {
+        "src": "https://www.ayyildiztost.com/wp-content/uploads/2026/04/ayyildiz110.jpeg",
+        "source": "https://www.ayyildiztost.com/"
+      },
+      {
+        "src": "https://www.ayyildiztost.com/wp-content/uploads/2026/10/ay-izmir-kumru-88.jpg",
+        "source": "https://www.ayyildiztost.com/"
+      },
+      {
+        "src": "https://www.ayyildiztost.com/wp-content/uploads/2026/10/ay-ayvalik-tostu-03.jpg",
+        "source": "https://www.ayyildiztost.com/"
+      },
+      {
+        "src": "https://www.ayyildiztost.com/wp-content/uploads/2026/10/ay-bazlama-tost-07.jpg",
+        "source": "https://www.ayyildiztost.com/"
+      }
+    ]
   }
 }

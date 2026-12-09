@@ -10226,5 +10226,37 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.beyteks.com/beyteks/ambar/koca_fotogal_189dd86d60a150e9530a706bee249c07.jpg"
+  },
+  {
+    "name": "İm Hopa Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Artvin",
+    "location": "Merkez Kuledibi Mah., 130. Sok., Güven Plaza No:3, Kat:5/20, Hopa, Artvin",
+    "phone": "",
+    "email": "info@imhopalojistik.com",
+    "website": "https://imhopalojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://imhopalojistik.com/wp-content/uploads/2023/04/ImhopaGaleri22.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Uluslararası karayolu ve konteyner taşımacılığı; ağır ve proje yükü taşımacılığı.",
+      "en": "International road and container freight; heavy and project cargo transport.",
+      "sr": "Međunarodni drumski i kontejnerski transport; prevoz teškog i projektnog tereta."
+    }
+  },
+  {
+    "name": "Ay Yıldız Tost",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Iğdır",
+    "location": "Çalpala OSB, 8. Sok. No:2, Çalpala, Merkez, Iğdır",
+    "phone": "+90 476 279 58 58",
+    "email": "info@ayyildiztost.com",
+    "website": "https://www.ayyildiztost.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ayyildiztost.com/wp-content/uploads/2026/04/ayyildiz110.jpeg"
   }
 ]
