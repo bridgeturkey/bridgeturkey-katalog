@@ -17579,5 +17579,63 @@
         "source": "https://skupit.com.tr/uretim-merkezi"
       }
     ]
+  },
+  "aycan otomotiv teknolojileri|aycanotomotiv.com.tr": {
+    "kind": "product",
+    "source": "https://www.aycanotomotiv.com.tr/tr/urunlerimiz",
+    "photos": [
+      {
+        "src": "https://www.aycanotomotiv.com.tr/resimler/etMu4GuaS6n8K-dcwuGP.jpg",
+        "source": "https://www.aycanotomotiv.com.tr/tr/"
+      },
+      {
+        "src": "https://www.aycanotomotiv.com.tr/resimler/TStm73lRbVkjDNAYwsau.jpg",
+        "source": "https://www.aycanotomotiv.com.tr/tr/"
+      },
+      {
+        "src": "https://www.aycanotomotiv.com.tr/resimler/GwEl-tD6dN4nw56lF7s5.jpg",
+        "source": "https://www.aycanotomotiv.com.tr/tr/"
+      }
+    ]
+  },
+  "raz plastik|razplastik.com": {
+    "kind": "project",
+    "source": "https://razplastik.com/",
+    "photos": [
+      {
+        "src": "https://razplastik.com/assets/images/makine-yatay.webp",
+        "source": "https://razplastik.com/"
+      },
+      {
+        "src": "https://razplastik.com/assets/images/depo-yatay.webp",
+        "source": "https://razplastik.com/"
+      },
+      {
+        "src": "https://razplastik.com/assets/images/p1.webp",
+        "source": "https://razplastik.com/"
+      },
+      {
+        "src": "https://razplastik.com/assets/images/p3.webp",
+        "source": "https://razplastik.com/"
+      }
+    ]
+  },
+  "akse endustriyel|akseendustriyel.com": {
+    "kind": "product",
+    "source": "https://www.akseendustriyel.com/marka/makpack",
+    "photos": [
+      {
+        "src": "https://www.akseendustriyel.com/idea/sq/41/myassets/products/145/makpack-manuel-tabak-kapatma-makinesi_min.jpg?revision=1788372472",
+        "source": "https://www.akseendustriyel.com/marka/makpack"
+      },
+      {
+        "src": "https://www.akseendustriyel.com/idea/sq/41/myassets/products/112/makpack-x-vakum-makinesi-510xl-t2a_min.jpg?revision=1796635502",
+        "source": "https://www.akseendustriyel.com/marka/makpack"
+      },
+      {
+        "src": "https://www.akseendustriyel.com/idea/sq/41/myassets/products/152/tabak-kapatma-makinesi-kalibi_min.jpg?revision=1788373147",
+        "source": "https://www.akseendustriyel.com/marka/makpack"
+      }
+    ]
   }
 }

@@ -10425,5 +10425,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://skupit.com.tr/uploads/2023/02/led-aydinlatma-fabrika-6.webp"
+  },
+  {
+    "name": "Aycan Otomotiv Teknolojileri",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Balıkesir",
+    "location": "Zeytinli Mah., 611/3. Sok. No:2/F, Edremit, Balıkesir",
+    "phone": "+90 266 502 48 02",
+    "email": "info@aycanotomotiv.com.tr",
+    "website": "https://www.aycanotomotiv.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aycanotomotiv.com.tr/resimler/etMu4GuaS6n8K-dcwuGP.jpg"
+  },
+  {
+    "name": "Raz Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İzmir",
+    "location": "Pancar, 6909/1 Sok. No:8/A, Torbalı, İzmir",
+    "phone": "+90 232 864 17 17",
+    "email": "info@razplastik.com",
+    "website": "https://razplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://razplastik.com/assets/images/makine-yatay.webp"
+  },
+  {
+    "name": "Akse Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "İkitelli OSB, Tümsan 1. Kısım, 5. Blok Sok. No:2/2, Başakşehir, İstanbul",
+    "phone": "+90 212 674 82 02",
+    "email": "info@akseendustriyel.com",
+    "website": "https://www.akseendustriyel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akseendustriyel.com/idea/sq/41/myassets/products/145/makpack-manuel-tabak-kapatma-makinesi_min.jpg?revision=1788372472",
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
