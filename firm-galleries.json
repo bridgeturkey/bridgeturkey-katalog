@@ -18441,5 +18441,63 @@
         "source": "https://www.alibey.com.tr/medya-galeri.php"
       }
     ]
+  },
+  "tentora pergola|tentora.com.tr": {
+    "kind": "project",
+    "source": "https://www.tentora.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.tentora.com.tr/upload/tentoraslider03.jpg",
+        "source": "https://www.tentora.com.tr/"
+      },
+      {
+        "src": "https://www.tentora.com.tr/upload/resimler/tentoraproje6.jpg",
+        "source": "https://www.tentora.com.tr/"
+      },
+      {
+        "src": "https://www.tentora.com.tr/upload/resimler/tentoraslider05.jpg",
+        "source": "https://www.tentora.com.tr/"
+      },
+      {
+        "src": "https://www.tentora.com.tr/upload/tentoraslider01.jpg",
+        "source": "https://www.tentora.com.tr/"
+      }
+    ]
+  },
+  "ceylan tibbi aletler|ceylantibbi.com.tr": {
+    "kind": "product",
+    "source": "https://ceylantibbi.com.tr/",
+    "photos": [
+      {
+        "src": "https://ceylantibbi.com.tr/wp-content/uploads/2026/07/03-konteyner.jpg",
+        "source": "https://ceylantibbi.com.tr/"
+      },
+      {
+        "src": "https://ceylantibbi.com.tr/wp-content/uploads/2026/05/01-cerrahi-aletler2-1.jpg",
+        "source": "https://ceylantibbi.com.tr/"
+      }
+    ]
+  },
+  "yazici dogan grup|yazicidogangrup.com.tr": {
+    "kind": "product",
+    "source": "https://yazicidogangrup.com.tr/about-us/",
+    "photos": [
+      {
+        "src": "https://yazicidogangrup.com.tr/wp-content/uploads/2022/09/ydg.jpg",
+        "source": "https://yazicidogangrup.com.tr/about-us/"
+      },
+      {
+        "src": "https://yazicidogangrup.com.tr/wp-content/uploads/2022/08/IMG-20220118-WA0029-261x196.jpg",
+        "source": "https://yazicidogangrup.com.tr/product-category/calisma-tezgahlari/"
+      },
+      {
+        "src": "https://yazicidogangrup.com.tr/wp-content/uploads/2022/08/IMG-20220118-WA0035-261x348.jpg",
+        "source": "https://yazicidogangrup.com.tr/product-category/calisma-tezgahlari/"
+      },
+      {
+        "src": "https://yazicidogangrup.com.tr/wp-content/uploads/2022/08/2c87b07b-4e2f-4ff5-9bff-9d0fde0830b9-261x196.jpg",
+        "source": "https://yazicidogangrup.com.tr/product-category/calisma-tezgahlari/"
+      }
+    ]
   }
 }
