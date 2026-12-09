@@ -21649,5 +21649,197 @@
         "source": "https://lenamarble.com/"
       }
     ]
+  },
+  "balaban mobilya|balabanmobilya.com": {
+    "kind": "project",
+    "source": "https://www.balabanmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.balabanmobilya.com/images/catalog/catalog-06-ozel-banko.jpg",
+        "source": "https://www.balabanmobilya.com/"
+      },
+      {
+        "src": "https://www.balabanmobilya.com/images/catalog/catalog-07-raf-sistemi.jpg",
+        "source": "https://www.balabanmobilya.com/"
+      },
+      {
+        "src": "https://www.balabanmobilya.com/images/catalog/catalog-09-tv-unitesi.jpg",
+        "source": "https://www.balabanmobilya.com/"
+      },
+      {
+        "src": "https://www.balabanmobilya.com/images/catalog/catalog-12-beyaz-mutfak.jpg",
+        "source": "https://www.balabanmobilya.com/"
+      },
+      {
+        "src": "https://www.balabanmobilya.com/images/catalog/catalog-14-modern-mutfak.jpg",
+        "source": "https://www.balabanmobilya.com/"
+      },
+      {
+        "src": "https://www.balabanmobilya.com/images/catalog/catalog-16-bej-mutfak-dolabi.jpg",
+        "source": "https://www.balabanmobilya.com/"
+      }
+    ]
+  },
+  "yuksel mobilya|yukselmobilya.com": {
+    "kind": "project",
+    "source": "https://www.yukselmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.yukselmobilya.com/images/mutfak-ada-ahsap.jpg",
+        "source": "https://www.yukselmobilya.com/"
+      },
+      {
+        "src": "https://www.yukselmobilya.com/images/mutfak-beyaz-pencere.jpg",
+        "source": "https://www.yukselmobilya.com/"
+      },
+      {
+        "src": "https://www.yukselmobilya.com/images/kapi-beyaz-camli.jpg",
+        "source": "https://www.yukselmobilya.com/"
+      },
+      {
+        "src": "https://www.yukselmobilya.com/images/merdiven-genis.jpg",
+        "source": "https://www.yukselmobilya.com/"
+      }
+    ]
+  },
+  "gunes teknik otomat|gunesteknikotomat.com": {
+    "kind": "product",
+    "source": "https://gunesteknikotomat.com/",
+    "photos": [
+      {
+        "src": "https://gunesteknikotomat.com/images/gunes-teknik-otomat-tesis-kapali.jpg",
+        "source": "https://gunesteknikotomat.com/"
+      },
+      {
+        "src": "https://gunesteknikotomat.com/images/_DSC9121-1-min.jpg",
+        "source": "https://gunesteknikotomat.com/"
+      },
+      {
+        "src": "https://gunesteknikotomat.com/images/_DSC9126-1-min.jpg",
+        "source": "https://gunesteknikotomat.com/"
+      },
+      {
+        "src": "https://gunesteknikotomat.com/images/_DSC9141-1-min.jpg",
+        "source": "https://gunesteknikotomat.com/"
+      },
+      {
+        "src": "https://gunesteknikotomat.com/images/_DSC9142-1-min.jpg",
+        "source": "https://gunesteknikotomat.com/"
+      },
+      {
+        "src": "https://gunesteknikotomat.com/images/_DSC9158-1-min.jpg",
+        "source": "https://gunesteknikotomat.com/"
+      }
+    ]
+  },
+  "emay tente|emaytente.com": {
+    "kind": "project",
+    "source": "https://emaytente.com/referanslar",
+    "photos": [
+      {
+        "src": "https://emaytente.com/_next/image?url=%2Fprojeler%2Falmanya-frankfurt-dekoratif-tente.webp&w=1920&q=75",
+        "source": "https://emaytente.com/referanslar"
+      },
+      {
+        "src": "https://emaytente.com/_next/image?url=%2Fprojeler%2Fankara-eymir-pergola-tente.webp&w=1920&q=75",
+        "source": "https://emaytente.com/referanslar"
+      },
+      {
+        "src": "https://emaytente.com/_next/image?url=%2Fprojeler%2Fankara-incek-bioklimatik-tente.webp&w=1920&q=75",
+        "source": "https://emaytente.com/referanslar"
+      },
+      {
+        "src": "https://emaytente.com/_next/image?url=%2Fprojeler%2Fankara-oran-kasetli-tente.webp&w=1920&q=75",
+        "source": "https://emaytente.com/referanslar"
+      },
+      {
+        "src": "https://emaytente.com/_next/image?url=%2Fprojeler%2Fankara-golbasi-giyotin-cam.webp&w=1920&q=75",
+        "source": "https://emaytente.com/referanslar"
+      },
+      {
+        "src": "https://emaytente.com/_next/image?url=%2Fprojeler%2Falmanya-dietzenbach-cam-tavan.webp&w=1920&q=75",
+        "source": "https://emaytente.com/referanslar"
+      }
+    ]
+  },
+  "uzman reklam|samsuntabela.tr": {
+    "kind": "project",
+    "source": "https://samsuntabela.tr/referanslar.html",
+    "photos": [
+      {
+        "src": "https://samsuntabela.tr/galeri/k/liv-hospital-paslanmaz-kutu-harf.webp",
+        "source": "https://samsuntabela.tr/referanslar.html"
+      },
+      {
+        "src": "https://samsuntabela.tr/galeri/k/gerze-devlet-hastanesi-giris-takisi.webp",
+        "source": "https://samsuntabela.tr/referanslar.html"
+      },
+      {
+        "src": "https://samsuntabela.tr/galeri/k/medibafra-hastanesi-resepsiyon-yonlendirme.webp",
+        "source": "https://samsuntabela.tr/referanslar.html"
+      },
+      {
+        "src": "https://samsuntabela.tr/galeri/k/medical-park-ordu-billboard-montaj.webp",
+        "source": "https://samsuntabela.tr/referanslar.html"
+      },
+      {
+        "src": "https://samsuntabela.tr/galeri/k/medibafra-isikli-totem-tabela.webp",
+        "source": "https://samsuntabela.tr/referanslar.html"
+      },
+      {
+        "src": "https://samsuntabela.tr/galeri/k/hissedilebilir-zemin-hastane-danisma.webp",
+        "source": "https://samsuntabela.tr/referanslar.html"
+      }
+    ]
+  },
+  "tabela burada|tabelaburada.com": {
+    "kind": "project",
+    "source": "https://tabelaburada.com/referanslar",
+    "photos": [
+      {
+        "src": "https://tabelaburada.com/assets/img/og/izmir-krom-kutu-harf.jpg",
+        "source": "https://tabelaburada.com/referanslar"
+      }
+    ]
+  },
+  "brando ambalaj|brandoambalaj.com": {
+    "kind": "product",
+    "source": "https://www.brandoambalaj.com/",
+    "photos": [
+      {
+        "src": "https://www.brandoambalaj.com/resimler/20190712153908.jpg",
+        "source": "https://www.brandoambalaj.com/"
+      },
+      {
+        "src": "https://www.brandoambalaj.com/resimler/20190712155722.jpg",
+        "source": "https://www.brandoambalaj.com/"
+      },
+      {
+        "src": "https://www.brandoambalaj.com/resimler/20190712153639.jpg",
+        "source": "https://www.brandoambalaj.com/"
+      },
+      {
+        "src": "https://www.brandoambalaj.com/resimler/20190712153655.jpg",
+        "source": "https://www.brandoambalaj.com/"
+      },
+      {
+        "src": "https://www.brandoambalaj.com/resimler/20190712153710.jpg",
+        "source": "https://www.brandoambalaj.com/"
+      }
+    ]
+  },
+  "plastsan ambalaj|plastsan.com": {
+    "kind": "product",
+    "source": "https://plastsan.com/",
+    "photos": [
+      {
+        "src": "https://plastsan.com/wp-content/uploads/2024/07/Slider4-6.jpg.webp",
+        "source": "https://plastsan.com/"
+      },
+      {
+        "src": "https://plastsan.com/wp-content/uploads/2024/07/film_hatti2-2.jpg.webp",
+        "source": "https://plastsan.com/"
+      }
+    ]
   }
 }
