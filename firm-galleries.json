@@ -17945,5 +17945,41 @@
         "source": "https://www.uluselektronik.com/about-us.php"
       }
     ]
+  },
+  "panopa elektromekanik|panopa.com.tr": {
+    "kind": "product",
+    "source": "https://www.panopa.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.panopa.com.tr/images/slider-1.jpg",
+        "source": "https://www.panopa.com.tr/"
+      },
+      {
+        "src": "https://www.panopa.com.tr/images/uretim/tfp/pano-4b.jpg",
+        "source": "https://www.panopa.com.tr/uretim"
+      },
+      {
+        "src": "https://www.panopa.com.tr/images/uretim/fb/pano-1b.jpg",
+        "source": "https://www.panopa.com.tr/uretim"
+      },
+      {
+        "src": "https://www.panopa.com.tr/images/uretim/dg/pano-1b.jpg",
+        "source": "https://www.panopa.com.tr/uretim"
+      },
+      {
+        "src": "https://www.panopa.com.tr/images/uretim/dg/pano-2b.jpg",
+        "source": "https://www.panopa.com.tr/uretim"
+      }
+    ]
+  },
+  "benim guzel evim|benimguzelevim.com.tr": {
+    "kind": "project",
+    "source": "https://www.benimguzelevim.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.benimguzelevim.com.tr/assets/images/office.jpg",
+        "source": "https://www.benimguzelevim.com.tr/"
+      }
+    ]
   }
 }
