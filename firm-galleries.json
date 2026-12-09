@@ -19081,5 +19081,97 @@
         "source": "https://www.kofogluotomotivbcs.com/"
       }
     ]
+  },
+  "ng mimarlik|ngmimarlikinsaat.com": {
+    "kind": "project",
+    "source": "https://ngmimarlikinsaat.com/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://ngmimarlikinsaat.com/img/tamamlanan/erzincan-tek-katli-konut-aksam.jpg",
+        "source": "https://ngmimarlikinsaat.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://ngmimarlikinsaat.com/img/tamamlanan/erzincan-verandali-tek-katli-konut.jpg",
+        "source": "https://ngmimarlikinsaat.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://ngmimarlikinsaat.com/img/tamamlanan/erzincan-bordo-cepheli-tek-katli-konut.jpg",
+        "source": "https://ngmimarlikinsaat.com/tamamlanan-projeler"
+      }
+    ]
+  },
+  "hosoglu makina|hosoglumakina.com": {
+    "kind": "project",
+    "source": "https://hosoglumakina.com/",
+    "photos": [
+      {
+        "src": "https://hosoglumakina.com/yonetim/resimler/fotogaleri/96202121163.jpg",
+        "source": "https://hosoglumakina.com/"
+      },
+      {
+        "src": "https://hosoglumakina.com/yonetim/resimler/fotogaleri/96202121242.jpg",
+        "source": "https://hosoglumakina.com/"
+      },
+      {
+        "src": "https://hosoglumakina.com/yonetim/resimler/fotogaleri/1062021162638.jpg",
+        "source": "https://hosoglumakina.com/"
+      },
+      {
+        "src": "https://hosoglumakina.com/yonetim/resimler/fotogaleri/1062021163211.jpg",
+        "source": "https://hosoglumakina.com/"
+      },
+      {
+        "src": "https://hosoglumakina.com/yonetim/resimler/fotogaleri/1062021163510.jpg",
+        "source": "https://hosoglumakina.com/"
+      }
+    ]
+  },
+  "udm makina|udmmakina.com.tr": {
+    "kind": "product",
+    "source": "https://www.udmmakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.udmmakina.com.tr/tema/kurumsal/uploads/slider/DesiMakinasi.jpg",
+        "source": "https://www.udmmakina.com.tr/"
+      },
+      {
+        "src": "https://www.udmmakina.com.tr/tema/kurumsal/uploads/hizmetler/makina-uretimi.jpg",
+        "source": "https://www.udmmakina.com.tr/"
+      },
+      {
+        "src": "https://www.udmmakina.com.tr/tema/kurumsal/uploads/urunler/kucuk/IMG_0188.jpg",
+        "source": "https://www.udmmakina.com.tr/"
+      },
+      {
+        "src": "https://www.udmmakina.com.tr/tema/kurumsal/uploads/urunler/kucuk/IMG_0181.jpg",
+        "source": "https://www.udmmakina.com.tr/"
+      }
+    ]
+  },
+  "can mekatronik|canmekatronik.com.tr": {
+    "kind": "product",
+    "source": "https://www.canmekatronik.com.tr/smd-tht-dizgi",
+    "photos": [
+      {
+        "src": "https://www.canmekatronik.com.tr/templates/yootheme/cache/smdtht-00-28c88b77.jpeg",
+        "source": "https://www.canmekatronik.com.tr/smd-tht-dizgi"
+      },
+      {
+        "src": "https://www.canmekatronik.com.tr/templates/yootheme/cache/01-2374fbc5.jpeg",
+        "source": "https://www.canmekatronik.com.tr/smd-tht-dizgi"
+      },
+      {
+        "src": "https://www.canmekatronik.com.tr/templates/yootheme/cache/02-1b4f70b6.jpeg",
+        "source": "https://www.canmekatronik.com.tr/smd-tht-dizgi"
+      },
+      {
+        "src": "https://www.canmekatronik.com.tr/templates/yootheme/cache/00-01-2cc4fdb8.jpeg",
+        "source": "https://www.canmekatronik.com.tr/smd-tht-dizgi"
+      },
+      {
+        "src": "https://www.canmekatronik.com.tr/templates/yootheme/cache/00-05-c5b1e4c3.jpeg",
+        "source": "https://www.canmekatronik.com.tr/smd-tht-dizgi"
+      }
+    ]
   }
 }

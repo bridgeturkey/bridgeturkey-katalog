@@ -11425,5 +11425,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.kofogluotomotivbcs.com/Uploads/GenelResim/b_trabzon-oto-servisi-16350.jpg"
+  },
+  {
+    "name": "NG Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Erzincan",
+    "location": "Demirkent, Mehmet Akif Ersoy Cad. No:30C D:2, Merkez, Erzincan",
+    "phone": "+90 531 376 60 47",
+    "email": "",
+    "website": "https://ngmimarlikinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ngmimarlikinsaat.com/img/tamamlanan/erzincan-tek-katli-konut-aksam.jpg"
+  },
+  {
+    "name": "Hoşoğlu Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bilecik",
+    "location": "4 Eylül Mah. Yeşilkent Yolu No:7, Bozüyük, Bilecik",
+    "phone": "+90 228 314 35 75",
+    "email": "info@hosoglumakina.com",
+    "website": "https://hosoglumakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hosoglumakina.com/yonetim/resimler/fotogaleri/96202121163.jpg"
+  },
+  {
+    "name": "UDM Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Uşak",
+    "location": "Karma Organize Sanayi Bölgesi, 1. Cad. No:25, Merkez, Uşak",
+    "phone": "+90 276 234 02 28",
+    "email": "bilgi@udmmakina.com.tr",
+    "website": "https://www.udmmakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.udmmakina.com.tr/tema/kurumsal/uploads/slider/DesiMakinasi.jpg"
+  },
+  {
+    "name": "Can Mekatronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Manisa",
+    "location": "Muradiye Mah. 24. Sok. No:6, Yunusemre, Manisa",
+    "phone": "+90 236 214 03 73",
+    "email": "bilgi@canmekatronik.com.tr",
+    "website": "https://www.canmekatronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.canmekatronik.com.tr/templates/yootheme/cache/smdtht-00-28c88b77.jpeg"
   }
 ]
