@@ -10571,5 +10571,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ucreis.com.tr/images/pn-01.jpg"
+  },
+  {
+    "name": "Toprakçılar Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi, 13. Sok. No:3, Merkez, Karaman",
+    "phone": "+90 338 224 12 63",
+    "email": "info@toprakcilarmakina.com",
+    "website": "https://www.toprakcilarmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.toprakcilarmakina.com/admin/resimler/projeler/9259-bulgur-uretim-tesisi.webp"
+  },
+  {
+    "name": "Mfg Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Burdur",
+    "location": "Aydınlıkevler Mah., Küçük Sanayi Sitesi, 2. Sok. No:66, Merkez, Burdur",
+    "phone": "+90 530 912 82 84",
+    "email": "bienartahsap@gmail.com",
+    "website": "https://www.mfgahsap.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mfgahsap.com/wp-content/uploads/2025/02/1_org_zoom-6.jpg"
+  },
+  {
+    "name": "Gümüşkale Pestil ve Köme",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Bayburt",
+    "location": "Tuzcuzade Mah., Vali Nihat Üçyıldız Cad. No:50/A, Merkez, Bayburt",
+    "phone": "+90 456 606 06 29",
+    "email": "info@gumuskalepestil.com",
+    "website": "https://gumuskalepestil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.myikas.com/images/62f9ad0e-fc77-44e5-903c-a7120be8264e/f9d0f41e-ff68-4c3f-a007-60ad51aef4e7/3840/sade-dut-pestil-gumuskale.webp"
   }
 ]
