@@ -17521,5 +17521,23 @@
         "source": "https://www.hoparlorsanayi.com/amplifikatorler"
       }
     ]
+  },
+  "entek led armatur|entekled.com.tr": {
+    "kind": "project",
+    "source": "https://www.entekled.com.tr/haberler",
+    "photos": [
+      {
+        "src": "https://entekled.com.tr/Uploads/Icerik_Kapak/led-expo-benelux-hollanda-fuarindayiza1a1faf8-f3aa-43b2-815c-fbdd2397e6e7.jpg",
+        "source": "https://www.entekled.com.tr/haberler"
+      },
+      {
+        "src": "https://entekled.com.tr/Uploads/Icerik_Kapak/istanbullight-2017eea0d596-d8f4-4695-b6a4-ef5bc77c71e9.jpg",
+        "source": "https://www.entekled.com.tr/haberler"
+      },
+      {
+        "src": "https://entekled.com.tr/Uploads/Icerik_Kapak/middle-east-electricity-fuari-20181dfe28e0-9af6-4907-9087-cd5eb2913d93.jpg",
+        "source": "https://www.entekled.com.tr/haberler"
+      }
+    ]
   }
 }
