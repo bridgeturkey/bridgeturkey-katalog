@@ -21473,5 +21473,63 @@
         "source": "https://www.kudretkahramanpeynircilik.com/"
       }
     ]
+  },
+  "orc plastik ambalaj|orcplastik.com": {
+    "kind": "product",
+    "source": "https://orcplastik.com/koseli-urunler/",
+    "photos": [
+      {
+        "src": "https://orcplastik.com/wp-content/uploads/2026/02/ORC-1014E-1.webp",
+        "source": "https://orcplastik.com/koseli-urunler/"
+      },
+      {
+        "src": "https://orcplastik.com/wp-content/uploads/2026/02/ORC-1017E.webp",
+        "source": "https://orcplastik.com/koseli-urunler/"
+      },
+      {
+        "src": "https://orcplastik.com/wp-content/uploads/2026/02/ORC-202H.webp",
+        "source": "https://orcplastik.com/koseli-urunler/"
+      },
+      {
+        "src": "https://orcplastik.com/wp-content/uploads/2026/02/ORC-95-350H.webp",
+        "source": "https://orcplastik.com/yuvarlak-urunler/"
+      },
+      {
+        "src": "https://orcplastik.com/wp-content/uploads/2026/01/12.png",
+        "source": "https://orcplastik.com/yuvarlak-urunler/"
+      },
+      {
+        "src": "https://orcplastik.com/wp-content/uploads/2026/02/ORC-215H.webp",
+        "source": "https://orcplastik.com/koseli-urunler/"
+      }
+    ]
+  },
+  "alyildiz plastik ve ambalaj|alyildiz.com.tr": {
+    "kind": "product",
+    "source": "https://alyildiz.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://alyildiz.com.tr/wp-content/uploads/2024/06/ebat2-241201810143333-DSC_3694.png",
+        "source": "https://alyildiz.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://alyildiz.com.tr/wp-content/uploads/2024/06/ebat2-2412018101843271-DSC_3676-750x650.png",
+        "source": "https://alyildiz.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "atolly house|atollyhouse.com": {
+    "kind": "product",
+    "source": "https://atollyhouse.com/",
+    "photos": [
+      {
+        "src": "https://atollyhouse.com/wp-content/uploads/2026/10/factory-optimized.webp",
+        "source": "https://atollyhouse.com/"
+      },
+      {
+        "src": "https://atollyhouse.com/wp-content/uploads/2026/10/showroom-optimized.webp",
+        "source": "https://atollyhouse.com/"
+      }
+    ]
   }
 }
