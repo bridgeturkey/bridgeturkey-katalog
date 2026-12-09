@@ -21259,5 +21259,35 @@
         "source": "https://www.burtekmutfak.com/projeler/hasret-pastanesi"
       }
     ]
+  },
+  "tyt prefabrik|tytprefabrik.com.tr": {
+    "kind": "project",
+    "source": "https://www.tytprefabrik.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://www.tytprefabrik.com.tr/wp-content/uploads/2026/10/uzay_insaat_murat_kilicoglu-12.jpg",
+        "source": "https://www.tytprefabrik.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tytprefabrik.com.tr/wp-content/uploads/2026/10/topuzlar_tekstil_tugrul_topuz-6.jpg",
+        "source": "https://www.tytprefabrik.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tytprefabrik.com.tr/wp-content/uploads/2026/10/konuk_bakliyat_zehra_konuk-3.jpg",
+        "source": "https://www.tytprefabrik.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tytprefabrik.com.tr/wp-content/uploads/2026/10/bsd_insaat_lcw-13.jpg",
+        "source": "https://www.tytprefabrik.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tytprefabrik.com.tr/wp-content/uploads/2026/10/yetsan_radyator_eyup_yetik-4.jpg",
+        "source": "https://www.tytprefabrik.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tytprefabrik.com.tr/wp-content/uploads/2026/10/ilyas_karagoz-13.jpeg",
+        "source": "https://www.tytprefabrik.com.tr/projeler/"
+      }
+    ]
   }
 }
