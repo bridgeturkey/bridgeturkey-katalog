@@ -20379,5 +20379,53 @@
         "source": "https://sayginlarmakina.com/tr/"
       }
     ]
+  },
+  "yigitsan tarim makinalari|yigitsantarim.com": {
+    "kind": "project",
+    "source": "https://yigitsantarim.com/galeri",
+    "photos": [
+      {
+        "src": "https://yigitsantarim.com/uploads/galleries_v/images/resim-galerisi/yigitsan-1_CaQvlVM.webp",
+        "source": "https://yigitsantarim.com/galeri"
+      },
+      {
+        "src": "https://yigitsantarim.com/uploads/galleries_v/images/resim-galerisi/yigitsan-3_Ybqe47Z.webp",
+        "source": "https://yigitsantarim.com/galeri"
+      },
+      {
+        "src": "https://yigitsantarim.com/uploads/galleries_v/images/resim-galerisi/yigitsan-2_aFUwjDL.webp",
+        "source": "https://yigitsantarim.com/galeri"
+      },
+      {
+        "src": "https://yigitsantarim.com/uploads/galleries_v/images/resim-galerisi/yigitsan-1_ZJ31WRp.jpg",
+        "source": "https://yigitsantarim.com/galeri"
+      },
+      {
+        "src": "https://yigitsantarim.com/uploads/galleries_v/images/resim-galerisi/yigitsan-2_XUayfRo.jpg",
+        "source": "https://yigitsantarim.com/galeri"
+      }
+    ]
+  },
+  "iskenderun kutu harf · bulent reklam|iskenderunkutuharf.com": {
+    "kind": "project",
+    "source": "https://iskenderunkutuharf.com/galeri-medya/",
+    "photos": [
+      {
+        "src": "https://iskenderunkutuharf.com/wp-content/uploads/2024/09/donmez-taksi-2tabela.webp",
+        "source": "https://iskenderunkutuharf.com/galeri-medya/"
+      },
+      {
+        "src": "https://iskenderunkutuharf.com/wp-content/uploads/2024/09/IMG-20250429-WA0062.webp",
+        "source": "https://iskenderunkutuharf.com/galeri-medya/"
+      },
+      {
+        "src": "https://iskenderunkutuharf.com/wp-content/uploads/2024/09/IMG-20250429-WA0056.webp",
+        "source": "https://iskenderunkutuharf.com/galeri-medya/"
+      },
+      {
+        "src": "https://iskenderunkutuharf.com/wp-content/uploads/2025/06/115806693_1369494433242046_7655363364310447852_n.webp",
+        "source": "https://iskenderunkutuharf.com/galeri-medya/"
+      }
+    ]
   }
 }
