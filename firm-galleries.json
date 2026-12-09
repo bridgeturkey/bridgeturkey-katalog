@@ -19641,5 +19641,49 @@
         "source": "https://tr.polatcorporation.com/fotograflar/"
       }
     ]
+  },
+  "altinisik gida|altinisikgida.com.tr": {
+    "kind": "product",
+    "source": "https://www.altinisikgida.com.tr/tr/urunlerimiz/taze-kasar-peynir",
+    "photos": [
+      {
+        "src": "https://www.altinisikgida.com.tr/assets/images/gallery/product/taze-kasar-peynir_1.jpg",
+        "source": "https://www.altinisikgida.com.tr/tr/urunlerimiz/taze-kasar-peynir"
+      },
+      {
+        "src": "https://www.altinisikgida.com.tr/assets/images/product/product/tam-yagli-beyaz-peynir_1.jpg",
+        "source": "https://www.altinisikgida.com.tr/tr/beyaz-peynir"
+      },
+      {
+        "src": "https://www.altinisikgida.com.tr/assets/images/product/product/tam-yagli-klasik-peynir_2.jpg",
+        "source": "https://www.altinisikgida.com.tr/tr/beyaz-peynir"
+      },
+      {
+        "src": "https://www.altinisikgida.com.tr/assets/images/product/product/yarim-yagli-beyaz-peynir-1kg_1.jpg",
+        "source": "https://www.altinisikgida.com.tr/tr/beyaz-peynir"
+      }
+    ]
+  },
+  "doganates elektrik|doganates.com": {
+    "kind": "product",
+    "source": "https://www.doganates.com/uretim-tesisimizden-fotograflar",
+    "photos": [
+      {
+        "src": "https://www.doganates.com/media/posts/1200x1200/uretim-tesisimizden-fotograflar-869986695.jpg",
+        "source": "https://www.doganates.com/uretim-tesisimizden-fotograflar"
+      },
+      {
+        "src": "https://www.doganates.com/media/posts/1200x1200/uretim-tesisimizden-fotograflar-643949770.png",
+        "source": "https://www.doganates.com/uretim-tesisimizden-fotograflar"
+      },
+      {
+        "src": "https://www.doganates.com/media/posts/1200x1200/uretim-tesisimizden-fotograflar-1529020465.jpg",
+        "source": "https://www.doganates.com/uretim-tesisimizden-fotograflar"
+      },
+      {
+        "src": "https://www.doganates.com/media/posts/1200x1200/uretim-tesisimizden-fotograflar-1663219881.jpeg",
+        "source": "https://www.doganates.com/uretim-tesisimizden-fotograflar"
+      }
+    ]
   }
 }
