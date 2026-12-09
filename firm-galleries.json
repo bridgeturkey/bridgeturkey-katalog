@@ -17557,5 +17557,27 @@
         "source": "https://www.madirli.com.tr/tr/fuarlar"
       }
     ]
+  },
+  "skupit led aydinlatma|skupit.com.tr": {
+    "kind": "project",
+    "source": "https://skupit.com.tr/uretim-merkezi",
+    "photos": [
+      {
+        "src": "https://skupit.com.tr/uploads/2023/02/led-aydinlatma-fabrika-6.webp",
+        "source": "https://skupit.com.tr/uretim-merkezi"
+      },
+      {
+        "src": "https://skupit.com.tr/uploads/2023/02/led-armatur-uretim-merkezi.webp",
+        "source": "https://skupit.com.tr/uretim-merkezi"
+      },
+      {
+        "src": "https://skupit.com.tr/uploads/2023/02/led-aydinlatma-firmalari.webp",
+        "source": "https://skupit.com.tr/uretim-merkezi"
+      },
+      {
+        "src": "https://skupit.com.tr/uploads/2023/02/led-firmalari-1.webp",
+        "source": "https://skupit.com.tr/uretim-merkezi"
+      }
+    ]
   }
 }
