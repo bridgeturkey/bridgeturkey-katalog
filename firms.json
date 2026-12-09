@@ -10465,5 +10465,32 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.akseendustriyel.com/idea/sq/41/myassets/products/145/makpack-manuel-tabak-kapatma-makinesi_min.jpg?revision=1788372472",
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Kardağ",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Samsun",
+    "location": "Sanayi Mah., Hacı Hasan Taş Sok. No:1, Tekkeköy, Samsun",
+    "phone": "+90 850 318 23 55",
+    "email": "info@kardag.com",
+    "website": "https://www.kardag.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kardag.com/images/catalog/covers/kardag-expomed-fuari.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Çağlak Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah., 10758. Sok. No:16/E, Karatay, Konya",
+    "phone": "+90 332 349 42 49",
+    "email": "info@caglakplastik.com.tr",
+    "website": "https://www.caglakplastik.com.tr/tr/anasayfa",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.caglakplastik.com.tr/uploads/page/image/content_galeri_2101071144235ff6f417443ba_b_all.jpg"
   }
 ]

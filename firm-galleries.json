@@ -17637,5 +17637,45 @@
         "source": "https://www.akseendustriyel.com/marka/makpack"
       }
     ]
+  },
+  "kardag|kardag.com": {
+    "kind": "project",
+    "source": "https://www.kardag.com/markalar/lorina",
+    "photos": [
+      {
+        "src": "https://www.kardag.com/images/catalog/covers/kardag-expomed-fuari.webp",
+        "source": "https://www.kardag.com/"
+      },
+      {
+        "src": "https://www.kardag.com/uploads/1790663573048-719798421.png",
+        "source": "https://www.kardag.com/markalar/lorina"
+      },
+      {
+        "src": "https://www.kardag.com/uploads/1790663969235-769562317.png",
+        "source": "https://www.kardag.com/markalar/lorina"
+      },
+      {
+        "src": "https://www.kardag.com/images/catalog/products/lorina-ultra-mesane-pedi-30.webp",
+        "source": "https://www.kardag.com/"
+      }
+    ]
+  },
+  "caglak plastik ambalaj|caglakplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.caglakplastik.com.tr/tr/anasayfa",
+    "photos": [
+      {
+        "src": "https://www.caglakplastik.com.tr/uploads/page/image/content_galeri_2101071144235ff6f417443ba_b_all.jpg",
+        "source": "https://www.caglakplastik.com.tr/tr/anasayfa"
+      },
+      {
+        "src": "https://www.caglakplastik.com.tr/uploads/page/image/content_galeri_2101071144235ff6f41719ec9_b_all.jpg",
+        "source": "https://www.caglakplastik.com.tr/tr/anasayfa"
+      },
+      {
+        "src": "https://www.caglakplastik.com.tr/uploads/page/image/content_galeri_2101071144235ff6f4174adad_b_all.jpg",
+        "source": "https://www.caglakplastik.com.tr/tr/anasayfa"
+      }
+    ]
   }
 }
