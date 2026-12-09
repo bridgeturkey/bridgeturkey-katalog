@@ -18947,5 +18947,119 @@
         "source": "https://www.kirsehirguvennakliyat.com/"
       }
     ]
+  },
+  "lider group insaat|lidergroupinsaat.com": {
+    "kind": "project",
+    "source": "https://www.lidergroupinsaat.com/projects-2/",
+    "photos": [
+      {
+        "src": "https://www.lidergroupinsaat.com/wp-content/uploads/2024/11/TASKINKORUMA.jpg",
+        "source": "https://www.lidergroupinsaat.com/projects-2/"
+      },
+      {
+        "src": "https://www.lidergroupinsaat.com/wp-content/uploads/2024/11/KARSHAFRIYAT.jpg",
+        "source": "https://www.lidergroupinsaat.com/projects-2/"
+      },
+      {
+        "src": "https://www.lidergroupinsaat.com/wp-content/uploads/2024/11/KARSOKUL1.jpg",
+        "source": "https://www.lidergroupinsaat.com/projects-2/"
+      },
+      {
+        "src": "https://www.lidergroupinsaat.com/wp-content/uploads/2024/11/KARSOKUL4.jpg",
+        "source": "https://www.lidergroupinsaat.com/projects-2/"
+      }
+    ]
+  },
+  "yarimada bims|yarimadabims.com.tr": {
+    "kind": "project",
+    "source": "https://yarimadabims.com.tr/",
+    "photos": [
+      {
+        "src": "https://yarimadabims.com.tr/Upload/Sayfa/1._fabrika_5404a15a-8725-4e70-ae93-2c09903afa22.jpeg",
+        "source": "https://yarimadabims.com.tr/"
+      },
+      {
+        "src": "https://yarimadabims.com.tr/Upload/Sayfa/2._fabrika_c90d37e2-566e-47d8-b5b2-83fbcdab406b.jpeg",
+        "source": "https://yarimadabims.com.tr/"
+      },
+      {
+        "src": "https://yarimadabims.com.tr/Upload/Sayfa/pomza_ocagi_2b2c9f15-0e54-4736-a8a8-4c232522967a.jpeg",
+        "source": "https://yarimadabims.com.tr/"
+      },
+      {
+        "src": "https://yarimadabims.com.tr/Upload/Sayfa/yedinci_sanliurfa_insaat_fuari_836c6bfe-365e-467d-abf9-31f19b4a5d19.jpeg",
+        "source": "https://yarimadabims.com.tr/"
+      }
+    ]
+  },
+  "cevik muhendislik ve metal|cevikmuhendislik.com.tr": {
+    "kind": "project",
+    "source": "https://cevikmuhendislik.com.tr/",
+    "photos": [
+      {
+        "src": "https://cevikmuhendislik.com.tr/wp-content/uploads/2021/11/cevik_muhendislik_demir_imalati_adiyaman_enerji_insaat_cevik_metal_demir_direk_imalati-360x280.jpg",
+        "source": "https://cevikmuhendislik.com.tr/"
+      },
+      {
+        "src": "https://cevikmuhendislik.com.tr/wp-content/uploads/2021/11/cevik_muhendislik_demir_imalati_adiyaman_enerji_insaat_cevik_metal-360x280.jpg",
+        "source": "https://cevikmuhendislik.com.tr/"
+      },
+      {
+        "src": "https://cevikmuhendislik.com.tr/wp-content/uploads/2021/01/cevik_muhendislik_aydinlatma_direkleri_cift_direk.jpg",
+        "source": "https://cevikmuhendislik.com.tr/urun/aydinlatma-direkleri-dekoratif-aydinlatma-direkleri/"
+      },
+      {
+        "src": "https://cevikmuhendislik.com.tr/wp-content/uploads/2020/07/05b5f9c3-063e-40c9-8a24-0c5a0b2e9619-360x280.jpg",
+        "source": "https://cevikmuhendislik.com.tr/"
+      }
+    ]
+  },
+  "artvinli makine|artvinlimakine.com": {
+    "kind": "product",
+    "source": "https://artvinlimakine.com/",
+    "photos": [
+      {
+        "src": "https://artvinlimakine.com/assets/img/f/fabrika-kiyma-1600.webp?v=b99d41a6",
+        "source": "https://artvinlimakine.com/"
+      },
+      {
+        "src": "https://artvinlimakine.com/assets/img/f/fabrika-bant-1600.webp?v=bafc20f8",
+        "source": "https://artvinlimakine.com/"
+      },
+      {
+        "src": "https://artvinlimakine.com/assets/img/f/fabrika-cnc-1600.webp?v=95f4308a",
+        "source": "https://artvinlimakine.com/"
+      },
+      {
+        "src": "https://artvinlimakine.com/assets/img/f/fabrika-torna-1600.webp?v=1401e4ab",
+        "source": "https://artvinlimakine.com/"
+      },
+      {
+        "src": "https://artvinlimakine.com/assets/img/u/universal-11-2000.webp?v=b0df371f",
+        "source": "https://artvinlimakine.com/urun/universal-form-makinesi/"
+      },
+      {
+        "src": "https://artvinlimakine.com/assets/img/u/inegol-1-2000.webp?v=ef22bef2",
+        "source": "https://artvinlimakine.com/urun/artvinli-inegol-kofte-form-makinasi/"
+      }
+    ]
+  },
+  "modelland mobilya|modellandmobilya.com": {
+    "kind": "product",
+    "source": "https://www.modellandmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.modellandmobilya.com/images/alesta.jpg",
+        "source": "https://www.modellandmobilya.com/"
+      },
+      {
+        "src": "https://www.modellandmobilya.com/images/ikon.jpg",
+        "source": "https://www.modellandmobilya.com/"
+      },
+      {
+        "src": "https://www.modellandmobilya.com/images/tuana.jpg",
+        "source": "https://www.modellandmobilya.com/"
+      }
+    ]
   }
 }

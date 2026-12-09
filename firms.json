@@ -11334,5 +11334,70 @@
       "en": "Local and intercity home and office removals, including lift-assisted moving.",
       "sr": "Lokalne i međugradske selidbe stanova i kancelarija, uključujući spoljašnji lift."
     }
+  },
+  {
+    "name": "Lider Group İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kars",
+    "location": "Ortakapı Mah. Şehit Yusuf Bey Cad. No:25/3, Merkez, Kars",
+    "phone": "+90 474 213 60 85",
+    "email": "info@lidergroupinsaat.com",
+    "website": "https://www.lidergroupinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lidergroupinsaat.com/wp-content/uploads/2024/11/TASKINKORUMA.jpg"
+  },
+  {
+    "name": "Yarımada Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bitlis",
+    "location": "Ahlat–Tatvan Yolu 32. km, Adabağ Köyü Mevkii, Tatvan, Bitlis",
+    "phone": "+90 434 835 26 35",
+    "email": "info@yarimadabims.com.tr",
+    "website": "https://yarimadabims.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yarimadabims.com.tr/Upload/Sayfa/1._fabrika_5404a15a-8725-4e70-ae93-2c09903afa22.jpeg"
+  },
+  {
+    "name": "Çevik Mühendislik ve Metal",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Adıyaman",
+    "location": "Adıyaman OSB 16. Cad. No:1/1, Merkez, Adıyaman",
+    "phone": "+90 416 216 33 11",
+    "email": "info@cevikmuhendislik.com.tr",
+    "website": "https://cevikmuhendislik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cevikmuhendislik.com.tr/wp-content/uploads/2021/11/cevik_muhendislik_demir_imalati_adiyaman_enerji_insaat_cevik_metal_demir_direk_imalati-360x280.jpg"
+  },
+  {
+    "name": "Artvinli Makine",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Samanlı Mah. Sabırlı Sok. No:53/1–53/1A, Yıldırım, Bursa",
+    "phone": "+90 850 242 42 78",
+    "email": "info@artvinlimakine.com",
+    "website": "https://artvinlimakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://artvinlimakine.com/assets/img/f/fabrika-kiyma-1600.webp?v=b99d41a6"
+  },
+  {
+    "name": "Modelland Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kırşehir",
+    "location": "Burhan Ulutan Cad., Cacabey Camii Karşısı, Keskinler İş Merkezi, Merkez, Kırşehir",
+    "phone": "+90 386 213 22 75",
+    "email": "info@modellandmobilya.com",
+    "website": "https://www.modellandmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.modellandmobilya.com/images/alesta.jpg"
   }
 ]
