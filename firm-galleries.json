@@ -20559,5 +20559,41 @@
         "source": "https://www.yelkengida.com.tr/uretim"
       }
     ]
+  },
+  "novatech tibbi cihazlar · novacheck|novadiag.com": {
+    "kind": "project",
+    "source": "https://www.novadiag.com/photo/",
+    "photos": [
+      {
+        "src": "https://www.novadiag.com/wp-content/uploads/2022/10/novatech4.jpg",
+        "source": "https://www.novadiag.com/photo/"
+      },
+      {
+        "src": "https://www.novadiag.com/wp-content/uploads/2022/10/novtech1.jpg",
+        "source": "https://www.novadiag.com/photo/"
+      },
+      {
+        "src": "https://www.novadiag.com/wp-content/uploads/2022/10/novatech2.jpg",
+        "source": "https://www.novadiag.com/photo/"
+      }
+    ]
+  },
+  "simsek plastik|simsekplastik.com": {
+    "kind": "product",
+    "source": "https://www.simsekplastik.com/Kurumsal.asp?Dil=TR&SiD=6",
+    "photos": [
+      {
+        "src": "https://www.simsekplastik.com/yukleme/medya/img1012024043050_recTF.JPG",
+        "source": "https://www.simsekplastik.com/Kurumsal.asp?Dil=TR&SiD=6"
+      },
+      {
+        "src": "https://www.simsekplastik.com/yukleme/medya/img1012024043051_066FQ.JPG",
+        "source": "https://www.simsekplastik.com/Kurumsal.asp?Dil=TR&SiD=6"
+      },
+      {
+        "src": "https://www.simsekplastik.com/yukleme/medya/img1012024043053_9UTxu.JPG",
+        "source": "https://www.simsekplastik.com/Kurumsal.asp?Dil=TR&SiD=6"
+      }
+    ]
   }
 }
