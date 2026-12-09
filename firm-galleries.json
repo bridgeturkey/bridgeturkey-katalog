@@ -17445,5 +17445,45 @@
         "source": "https://msmekanikmuhendislik.com/projeler"
       }
     ]
+  },
+  "aydin tente sistemleri|aydintente.com.tr": {
+    "kind": "project",
+    "source": "https://aydintente.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://aydintente.com.tr/resimler/3952720-mado-pergole.webp",
+        "source": "https://aydintente.com.tr/mado-pergole"
+      },
+      {
+        "src": "https://aydintente.com.tr/resimler/4944246-cadde-hare-dugun-bahceleri-pergole.webp",
+        "source": "https://aydintente.com.tr/cadde-hare-dugun-bahceleri-pergole"
+      },
+      {
+        "src": "https://aydintente.com.tr/resimler/922-coffee-lab-zip-perde.webp",
+        "source": "https://aydintente.com.tr/coffee-lab-zip-perde"
+      },
+      {
+        "src": "https://aydintente.com.tr/resimler/9050533-hanimeli-restaurant-pergole.webp",
+        "source": "https://aydintente.com.tr/hanimeli-restaurant-pergole"
+      }
+    ]
+  },
+  "has plastik ve granul|hasgranul.com": {
+    "kind": "project",
+    "source": "https://www.hasgranul.com/",
+    "photos": [
+      {
+        "src": "https://www.hasgranul.com/files/posts/bizi-br-taniyin/img-9412-5.jpg",
+        "source": "https://www.hasgranul.com/"
+      },
+      {
+        "src": "https://www.hasgranul.com/files/posts/bizi-br-taniyin/img-5812-3.jpg",
+        "source": "https://www.hasgranul.com/"
+      },
+      {
+        "src": "https://www.hasgranul.com/files/posts/bizi-br-taniyin/img-4311.jpeg",
+        "source": "https://www.hasgranul.com/"
+      }
+    ]
   }
 }
