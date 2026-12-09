@@ -1,4 +1,4 @@
-const CACHE = 'rotafirma-catalog-v61';
+const CACHE = 'rotafirma-catalog-v62';
 const ASSETS = ['./', './index.html', './firms.json', './firm-galleries.json', './manifest.webmanifest', './manifest.webmanifest?v=rotafirma', './rota-full.webp', './bridgeturkey-rota-192.png', './bridgeturkey-rota-512.png', './bridgeturkey-rota-splash-tr-en.webp', './bridgeturkey-rota-splash-pc.webp'];
 
 self.addEventListener('install', event => {
