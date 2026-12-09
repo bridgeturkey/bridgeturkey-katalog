@@ -20643,5 +20643,67 @@
         "source": "https://intergaz.com.tr/proje/bim-depo-yemekhane-projesi/"
       }
     ]
+  },
+  "mtn otomotiv|mtnotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://mtnotomotiv.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://mtnotomotiv.com.tr/wp-content/uploads/2022/02/workplace-1280-1024x768.jpg",
+        "source": "https://mtnotomotiv.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://mtnotomotiv.com.tr/wp-content/uploads/2021/08/IMG_4672-1024.jpg",
+        "source": "https://mtnotomotiv.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://mtnotomotiv.com.tr/wp-content/uploads/2022/02/workplace-1280-2-1024x768.jpg",
+        "source": "https://mtnotomotiv.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "siirt tutku mobilya|siirtmobilya.com": {
+    "kind": "product",
+    "source": "https://www.siirtmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.siirtmobilya.com/assets/eleganz-gri-antrasit-01.webp",
+        "source": "https://www.siirtmobilya.com/"
+      },
+      {
+        "src": "https://www.siirtmobilya.com/assets/lacivert-koltuk-01.webp",
+        "source": "https://www.siirtmobilya.com/"
+      },
+      {
+        "src": "https://www.siirtmobilya.com/assets/eleganz-beyaz-gri-01.webp",
+        "source": "https://www.siirtmobilya.com/"
+      },
+      {
+        "src": "https://www.siirtmobilya.com/assets/eleganz-antrasit-gold-01.webp",
+        "source": "https://www.siirtmobilya.com/"
+      }
+    ]
+  },
+  "proje99 mimarlik|proje99mimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://proje99mimarlik.com.tr/",
+    "photos": [
+      {
+        "src": "https://proje99mimarlik.com.tr/wp-content/uploads/2024/05/YESIL-VADI-2.jpg",
+        "source": "https://proje99mimarlik.com.tr/gaziantep-yesilvadi-millet-bahcesi-projesi/"
+      },
+      {
+        "src": "https://proje99mimarlik.com.tr/wp-content/uploads/2024/05/EUAS-LOJMAN-4.jpeg",
+        "source": "https://proje99mimarlik.com.tr/ibb-euas-avcilar-lojman-ve-sosyal-tesis/"
+      },
+      {
+        "src": "https://proje99mimarlik.com.tr/wp-content/uploads/2024/05/CORUM-HITIT-4.jpg",
+        "source": "https://proje99mimarlik.com.tr/corum-alacahoyuk-hitit-baraji/"
+      },
+      {
+        "src": "https://proje99mimarlik.com.tr/wp-content/uploads/2024/05/sille-1.jpg",
+        "source": "https://proje99mimarlik.com.tr/"
+      }
+    ]
   }
 }
