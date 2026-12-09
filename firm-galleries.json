@@ -18857,5 +18857,95 @@
         "source": "https://cagdastabela.com.tr/"
       }
     ]
+  },
+  "tatvan bims|tatvanbims.com.tr": {
+    "kind": "project",
+    "source": "https://www.tatvanbims.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.tatvanbims.com.tr/Upload/Sayfa/fabrika_resimleri_fbc7f0a2-f09d-4651-83dd-e4e5f863a69b.jpg",
+        "source": "https://www.tatvanbims.com.tr/"
+      },
+      {
+        "src": "https://www.tatvanbims.com.tr/Upload/Sayfa/bims_uretimi_bfd1acac-0e7d-4eb8-9e21-1af5d34f09ee.jpg",
+        "source": "https://www.tatvanbims.com.tr/"
+      }
+    ]
+  },
+  "eksen beton parke|eksenbetonparke.com.tr": {
+    "kind": "project",
+    "source": "https://eksenbetonparke.com.tr/",
+    "photos": [
+      {
+        "src": "https://eksenbetonparke.com.tr/dosya/BE9-WhatsApp-Image-2025-04-08-at-10.53.57.jpeg",
+        "source": "https://eksenbetonparke.com.tr/"
+      },
+      {
+        "src": "https://eksenbetonparke.com.tr/dosya/E5D-WhatsApp-Image-2025-04-05-at-14.26.01-1.jpeg",
+        "source": "https://eksenbetonparke.com.tr/"
+      },
+      {
+        "src": "https://eksenbetonparke.com.tr/dosya/C9F-WhatsApp-Image-2025-04-05-at-14.27.47.jpeg",
+        "source": "https://eksenbetonparke.com.tr/"
+      },
+      {
+        "src": "https://eksenbetonparke.com.tr/dosya/7ZB-d031ff33-9f50-4d96-8f3d-31e163da0528.jpg",
+        "source": "https://eksenbetonparke.com.tr/"
+      }
+    ]
+  },
+  "byd enerji|byd-enerji.com.tr": {
+    "kind": "project",
+    "source": "https://www.byd-enerji.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.byd-enerji.com.tr/assets/optimized/fabrika-960.webp",
+        "source": "https://www.byd-enerji.com.tr/"
+      },
+      {
+        "src": "https://www.byd-enerji.com.tr/assets/photos/byd-enerji-delikli-kablo-tavasi-atolye-temiz-20261204.jpg",
+        "source": "https://www.byd-enerji.com.tr/"
+      },
+      {
+        "src": "https://www.byd-enerji.com.tr/assets/photos/mobil-ges-atolye-sm-temiz-20261204.jpg",
+        "source": "https://www.byd-enerji.com.tr/"
+      },
+      {
+        "src": "https://www.byd-enerji.com.tr/assets/optimized/byd-enerji-arazi-ges-celik-konstruksiyon-640.jpg",
+        "source": "https://www.byd-enerji.com.tr/"
+      },
+      {
+        "src": "https://www.byd-enerji.com.tr/assets/photos/pano-dagitim-sm.webp",
+        "source": "https://www.byd-enerji.com.tr/"
+      }
+    ]
+  },
+  "tantoglu lojistik|tantoglulojistik.com": {
+    "kind": "project",
+    "source": "https://www.tantoglulojistik.com/",
+    "photos": [
+      {
+        "src": "https://www.tantoglulojistik.com/site/sized/97661/2022/08/8e188dfb115354b953b2c0e2b6e96599-9000x9000.webp",
+        "source": "https://www.tantoglulojistik.com/"
+      }
+    ]
+  },
+  "kirsehir guven nakliyat|kirsehirguvennakliyat.com": {
+    "kind": "project",
+    "source": "https://www.kirsehirguvennakliyat.com/",
+    "photos": [
+      {
+        "src": "https://www.kirsehirguvennakliyat.com/upload/guven-nakliyat-kamyon.png",
+        "source": "https://www.kirsehirguvennakliyat.com/"
+      },
+      {
+        "src": "https://www.kirsehirguvennakliyat.com/upload/whatsapp_image_2026-02-15_at_17-14-55_1.jpg",
+        "source": "https://www.kirsehirguvennakliyat.com/"
+      },
+      {
+        "src": "https://www.kirsehirguvennakliyat.com/upload/whatsapp_image_2026-02-15_at_17-14-57.jpg",
+        "source": "https://www.kirsehirguvennakliyat.com/"
+      }
+    ]
   }
 }

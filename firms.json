@@ -11259,5 +11259,80 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cagdastabela.com.tr/wp-content/uploads/2026/02/doygun-oto-galeri-nigde-1170x660.jpg"
+  },
+  {
+    "name": "Tatvan Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bitlis",
+    "location": "Bitlis Yolu, Nato Cad. No:1, Tatvan, Bitlis",
+    "phone": "+90 533 256 56 38",
+    "email": "bimstatvan@gmail.com",
+    "website": "https://www.tatvanbims.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tatvanbims.com.tr/Upload/Sayfa/fabrika_resimleri_fbc7f0a2-f09d-4651-83dd-e4e5f863a69b.jpg"
+  },
+  {
+    "name": "Eksen Beton Parke",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Gümüşhane",
+    "location": "Karaca Mah. Hoca Ahmet Yesevi Cad. No:274/11, Şiran, Gümüşhane",
+    "phone": "+90 532 120 01 92",
+    "email": "info@eksenbetonparke.com.tr",
+    "website": "https://eksenbetonparke.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eksenbetonparke.com.tr/dosya/BE9-WhatsApp-Image-2025-04-08-at-10.53.57.jpeg"
+  },
+  {
+    "name": "BYD Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Adıyaman",
+    "location": "Petrol OSB Mah. 17. Cad. No:29/1, Merkez, Adıyaman",
+    "phone": "+90 416 223 23 43",
+    "email": "bydenerji@hotmail.com",
+    "website": "https://www.byd-enerji.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.byd-enerji.com.tr/assets/optimized/fabrika-960.webp"
+  },
+  {
+    "name": "Tantoğlu Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Artvin",
+    "location": "Ortahopa Mah. Sahil Cad., Terzioğlu İş Hanı No:156, Hopa, Artvin",
+    "phone": "+90 466 351 58 82",
+    "email": "info@tantoglulojistik.com",
+    "website": "https://www.tantoglulojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tantoglulojistik.com/site/sized/97661/2022/08/8e188dfb115354b953b2c0e2b6e96599-9000x9000.webp",
+    "services": {
+      "tr": "Yurt içi ve uluslararası kara yolu taşımacılığı.",
+      "en": "Domestic and international road transport.",
+      "sr": "Domaći i međunarodni drumski transport."
+    }
+  },
+  {
+    "name": "Kırşehir Güven Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kırşehir",
+    "location": "Yenice Mah. 221. Sok., Özdemir Apt. No:2, Merkez, Kırşehir",
+    "phone": "+90 537 579 48 07",
+    "email": "info@kirsehirguvennakliyat.com",
+    "website": "https://www.kirsehirguvennakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kirsehirguvennakliyat.com/upload/guven-nakliyat-kamyon.png",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve, ofis ve asansörlü taşımacılık.",
+      "en": "Local and intercity home and office removals, including lift-assisted moving.",
+      "sr": "Lokalne i međugradske selidbe stanova i kancelarija, uključujući spoljašnji lift."
+    }
   }
 ]
