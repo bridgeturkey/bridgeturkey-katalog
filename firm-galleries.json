@@ -19173,5 +19173,89 @@
         "source": "https://www.canmekatronik.com.tr/smd-tht-dizgi"
       }
     ]
+  },
+  "kuzey reklam · kzy|kzyreklam.com": {
+    "kind": "project",
+    "source": "https://www.kzyreklam.com/referanslar",
+    "photos": [
+      {
+        "src": "https://www.kzyreklam.com/assets/uploads/2026/09/references/16a95ff80fc7a937ddfc40804e21e212.jpg",
+        "source": "https://www.kzyreklam.com/referanslar"
+      },
+      {
+        "src": "https://www.kzyreklam.com/assets/uploads/2026/09/references/f5c52e37605eff809ec2f63989a43de6.jpg",
+        "source": "https://www.kzyreklam.com/referanslar"
+      },
+      {
+        "src": "https://www.kzyreklam.com/assets/uploads/2026/09/references/96d258b6d30d8803a320778532f58bff.jpg",
+        "source": "https://www.kzyreklam.com/referanslar"
+      },
+      {
+        "src": "https://www.kzyreklam.com/assets/uploads/2026/09/references/0f9cb45663c67ea75f280f6f35f95ba0.jpg",
+        "source": "https://www.kzyreklam.com/referanslar"
+      },
+      {
+        "src": "https://www.kzyreklam.com/assets/uploads/2026/09/references/050ddf9aea2ae3529f5a9e32d1579864.jpg",
+        "source": "https://www.kzyreklam.com/referanslar"
+      }
+    ]
+  },
+  "d muhendislik|dmuhendislik.com.tr": {
+    "kind": "project",
+    "source": "https://www.dmuhendislik.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://www.dmuhendislik.com.tr/yuklemeler/projeler/kelkit-itfaiye-yerleskesi-kapak.webp",
+        "source": "https://www.dmuhendislik.com.tr/projeler"
+      },
+      {
+        "src": "https://www.dmuhendislik.com.tr/yuklemeler/projeler/ciftlik-ilkokulu-kapak.webp",
+        "source": "https://www.dmuhendislik.com.tr/projeler"
+      },
+      {
+        "src": "https://www.dmuhendislik.com.tr/yuklemeler/projeler/kale-imam-hatip-ortaokulu-kapak.webp",
+        "source": "https://www.dmuhendislik.com.tr/projeler"
+      }
+    ]
+  },
+  "spm · specific patient mattresses|spm.com.tr": {
+    "kind": "project",
+    "source": "https://spm.com.tr/tr/about",
+    "photos": [
+      {
+        "src": "https://spm.com.tr/_astro/aerial-view-of-the-SPM-factory-facade.71Dzt1dz_Z8F2oe.webp",
+        "source": "https://spm.com.tr/tr/about"
+      },
+      {
+        "src": "https://spm.com.tr/_astro/aerial-view-of-the-SPM-factory-and-the-road.CSXGBeRw_2a2xM6.webp",
+        "source": "https://spm.com.tr/tr/about"
+      },
+      {
+        "src": "https://spm.com.tr/_astro/aerial-view-of-the-SPM-factory-from-the-street.C3m92kj0_Z1BsbAk.webp",
+        "source": "https://spm.com.tr/tr/about"
+      }
+    ]
+  },
+  "dentra ahsap|dentraahsap.com": {
+    "kind": "product",
+    "source": "https://dentraahsap.com/",
+    "photos": [
+      {
+        "src": "https://dentraahsap.com/wp-content/uploads/2016/10/s1.jpg",
+        "source": "https://dentraahsap.com/"
+      },
+      {
+        "src": "https://dentraahsap.com/wp-content/uploads/2016/10/IMG_20161013_232102-kk-2.jpg",
+        "source": "https://dentraahsap.com/"
+      },
+      {
+        "src": "https://dentraahsap.com/wp-content/uploads/2016/10/s3.jpg",
+        "source": "https://dentraahsap.com/"
+      },
+      {
+        "src": "https://dentraahsap.com/wp-content/uploads/2016/10/s6.jpg",
+        "source": "https://dentraahsap.com/"
+      }
+    ]
   }
 }
