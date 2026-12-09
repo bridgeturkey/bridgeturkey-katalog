@@ -10610,5 +10610,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cdn.myikas.com/images/62f9ad0e-fc77-44e5-903c-a7120be8264e/f9d0f41e-ff68-4c3f-a007-60ad51aef4e7/3840/sade-dut-pestil-gumuskale.webp"
+  },
+  {
+    "name": "Aytek Grup Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Manisa",
+    "location": "Muradiye Mah., 31 (OSB) Sok., B8 Blok No:2/8A, Yunusemre, Manisa",
+    "phone": "+90 533 357 34 29",
+    "email": "",
+    "website": "https://www.aytekgrupelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aytekgrupelektronik.com/wp-content/uploads/2026/05/DSCF7505.jpg"
+  },
+  {
+    "name": "Otosis Elektronik Otomasyon",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Bursa",
+    "location": "Alaaddinbey Mah., 635. Sok., Ayaz Plaza No:2/D, Nilüfer, Bursa",
+    "phone": "+90 224 271 82 85",
+    "email": "info@otosis.com",
+    "website": "https://otosis.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://otosis.com/api/media/file/pdf-kk29.jpg"
+  },
+  {
+    "name": "Ulus Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kocaeli",
+    "location": "Akse Mah., 560. Sok. No:15, Çayırova, Kocaeli",
+    "phone": "+90 262 658 15 93",
+    "email": "info@uluselektronik.com",
+    "website": "https://www.uluselektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uluselektronik.com/uf/about_us/timeline/26856313646832.jpg"
   }
 ]

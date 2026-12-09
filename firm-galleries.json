@@ -17895,5 +17895,55 @@
         "source": "https://gumuskalepestil.com/"
       }
     ]
+  },
+  "aytek grup elektronik|aytekgrupelektronik.com": {
+    "kind": "project",
+    "source": "https://www.aytekgrupelektronik.com/",
+    "photos": [
+      {
+        "src": "https://www.aytekgrupelektronik.com/wp-content/uploads/2026/05/DSCF7505.jpg",
+        "source": "https://www.aytekgrupelektronik.com/"
+      },
+      {
+        "src": "https://www.aytekgrupelektronik.com/wp-content/uploads/2026/05/DSCF7508.jpg",
+        "source": "https://www.aytekgrupelektronik.com/"
+      }
+    ]
+  },
+  "otosis elektronik otomasyon|otosis.com": {
+    "kind": "product",
+    "source": "https://otosis.com/urunler/",
+    "photos": [
+      {
+        "src": "https://otosis.com/api/media/file/pdf-kk29.jpg",
+        "source": "https://otosis.com/urunler/"
+      },
+      {
+        "src": "https://otosis.com/api/media/file/pdf-odp-832.jpg",
+        "source": "https://otosis.com/urunler/"
+      },
+      {
+        "src": "https://otosis.com/api/media/file/pdf-osio-r25-aydinlatma.jpg",
+        "source": "https://otosis.com/urunler/"
+      },
+      {
+        "src": "https://otosis.com/api/media/file/pdf-osd-100cb.png",
+        "source": "https://otosis.com/urunler/"
+      }
+    ]
+  },
+  "ulus elektronik|uluselektronik.com": {
+    "kind": "project",
+    "source": "https://www.uluselektronik.com/about-us.php",
+    "photos": [
+      {
+        "src": "https://www.uluselektronik.com/uf/about_us/timeline/26856313646832.jpg",
+        "source": "https://www.uluselektronik.com/about-us.php"
+      },
+      {
+        "src": "https://www.uluselektronik.com/uf/about_us/timeline/257792316950588.jpg",
+        "source": "https://www.uluselektronik.com/about-us.php"
+      }
+    ]
   }
 }
