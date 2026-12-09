@@ -12137,5 +12137,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.aetelectronics.com/assets/facility-building.jpg"
+  },
+  {
+    "name": "Divo Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Sakarya",
+    "location": "Bahçelievler Mah. Muhsin Yazıcıoğlu Bulv. No:36, Serdivan, Sakarya",
+    "phone": "+90 542 233 66 29",
+    "email": "",
+    "website": "https://divoaydinlatma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://divoaydinlatma.com/projeler/lokum-burger/02.webp"
+  },
+  {
+    "name": "Depe Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "İMÇ 1. Blok No:1519, Unkapanı, Fatih, İstanbul",
+    "phone": "+90 212 527 48 55",
+    "email": "depetente@depetente.com.tr",
+    "website": "https://www.depetente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.depetente.com.tr/wp-content/uploads/2020/03/DEPE-TENTE-Pergola6-1024x768.jpg"
+  },
+  {
+    "name": "Geyik Grup Beton Parke",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kırıkkale",
+    "location": "Kırıkkale–Ankara Karayolu 5. km, OSB karşısı, Yahşihan, Kırıkkale",
+    "phone": "+90 318 321 32 11",
+    "email": "info@gyp.com.tr",
+    "website": "https://www.geyikgrup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.geyikgrup.com/upload/resimler/cfcf7f7b69.JPG"
+  },
+  {
+    "name": "Nansan Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Şanlıurfa",
+    "location": "OSB Akçataş Mah. M. Diken Cad. No:17/Z1, Viranşehir, Şanlıurfa",
+    "phone": "+90 533 438 63 46",
+    "email": "info@nansanplastik.com",
+    "website": "https://www.nansanplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nansanplastik.com/upload/foto-galeri-d9e42.jpg"
   }
 ]

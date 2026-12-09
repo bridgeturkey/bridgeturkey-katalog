@@ -20225,5 +20225,97 @@
         "source": "https://www.aetelectronics.com/"
       }
     ]
+  },
+  "divo aydinlatma|divoaydinlatma.com": {
+    "kind": "project",
+    "source": "https://divoaydinlatma.com/projeler/lokum-burger",
+    "photos": [
+      {
+        "src": "https://divoaydinlatma.com/projeler/lokum-burger/02.webp",
+        "source": "https://divoaydinlatma.com/projeler/lokum-burger"
+      },
+      {
+        "src": "https://divoaydinlatma.com/projeler/lokum-burger/03.webp",
+        "source": "https://divoaydinlatma.com/projeler/lokum-burger"
+      },
+      {
+        "src": "https://divoaydinlatma.com/projeler/lokum-burger/04.webp",
+        "source": "https://divoaydinlatma.com/projeler/lokum-burger"
+      },
+      {
+        "src": "https://divoaydinlatma.com/projeler/lokum-burger/05.webp",
+        "source": "https://divoaydinlatma.com/projeler/lokum-burger"
+      }
+    ]
+  },
+  "depe tente|depetente.com.tr": {
+    "kind": "project",
+    "source": "https://www.depetente.com.tr/motorlu-pergola-sistemleri/",
+    "photos": [
+      {
+        "src": "https://www.depetente.com.tr/wp-content/uploads/2020/03/DEPE-TENTE-Pergola6-1024x768.jpg",
+        "source": "https://www.depetente.com.tr/motorlu-pergola-sistemleri/"
+      },
+      {
+        "src": "https://www.depetente.com.tr/wp-content/uploads/2020/03/DEPE-TENTE-Pergola5-1024x768.jpg",
+        "source": "https://www.depetente.com.tr/motorlu-pergola-sistemleri/"
+      },
+      {
+        "src": "https://www.depetente.com.tr/wp-content/uploads/2020/03/DEPE-TENTE-Pergola3-1024x768.jpg",
+        "source": "https://www.depetente.com.tr/motorlu-pergola-sistemleri/"
+      },
+      {
+        "src": "https://www.depetente.com.tr/wp-content/uploads/2020/03/DEPE-TENTE-Pergola-1024x768.jpg",
+        "source": "https://www.depetente.com.tr/motorlu-pergola-sistemleri/"
+      }
+    ]
+  },
+  "geyik grup beton parke|geyikgrup.com": {
+    "kind": "product",
+    "source": "https://www.geyikgrup.com/",
+    "photos": [
+      {
+        "src": "https://www.geyikgrup.com/upload/resimler/cfcf7f7b69.JPG",
+        "source": "https://www.geyikgrup.com/"
+      },
+      {
+        "src": "https://geyikgrup.com/upload/resimler/322f662362.JPG",
+        "source": "https://www.geyikgrup.com/"
+      },
+      {
+        "src": "https://geyikgrup.com/upload/resimler/de2e167ae6.JPG",
+        "source": "https://www.geyikgrup.com/"
+      },
+      {
+        "src": "https://www.geyikgrup.com/upload/resimler/accb9c7c4e.JPG",
+        "source": "https://www.geyikgrup.com/"
+      }
+    ]
+  },
+  "nansan plastik|nansanplastik.com": {
+    "kind": "product",
+    "source": "https://www.nansanplastik.com/fotogaleri_tr.html",
+    "photos": [
+      {
+        "src": "https://www.nansanplastik.com/upload/foto-galeri-d9e42.jpg",
+        "source": "https://www.nansanplastik.com/fotogaleri_tr.html"
+      },
+      {
+        "src": "https://www.nansanplastik.com/upload/foto-galeri-d30ac.jpg",
+        "source": "https://www.nansanplastik.com/fotogaleri_tr.html"
+      },
+      {
+        "src": "https://www.nansanplastik.com/upload/foto-galeri-d840d.jpg",
+        "source": "https://www.nansanplastik.com/fotogaleri_tr.html"
+      },
+      {
+        "src": "https://www.nansanplastik.com/upload/foto-galeri-539f2.jpg",
+        "source": "https://www.nansanplastik.com/fotogaleri_tr.html"
+      },
+      {
+        "src": "https://www.nansanplastik.com/upload/foto-galeri-7ae68.jpg",
+        "source": "https://www.nansanplastik.com/fotogaleri_tr.html"
+      }
+    ]
   }
 }
