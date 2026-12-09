@@ -20999,5 +20999,31 @@
         "source": "https://tragen.com.tr/collection/ebo-174"
       }
     ]
+  },
+  "tigris peyzaj|tigrispeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.tigrispeyzaj.com/sayfa/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.tigrispeyzaj.com/public/site/uploads/diyarbakir-peyzaj-712.jpg",
+        "source": "https://www.tigrispeyzaj.com/sayfa/foto-galeri"
+      },
+      {
+        "src": "https://www.tigrispeyzaj.com/public/site/uploads/diyarbakir-peyzaj-9828.jpg",
+        "source": "https://www.tigrispeyzaj.com/sayfa/foto-galeri"
+      },
+      {
+        "src": "https://www.tigrispeyzaj.com/public/site/uploads/diyarbakir-peyzaj-7626.jpg",
+        "source": "https://www.tigrispeyzaj.com/sayfa/foto-galeri"
+      },
+      {
+        "src": "https://www.tigrispeyzaj.com/public/site/uploads/diyarbakir-peyzaj-537.jpg",
+        "source": "https://www.tigrispeyzaj.com/sayfa/foto-galeri"
+      },
+      {
+        "src": "https://www.tigrispeyzaj.com/public/site/uploads/diyarbakir-peyzaj-9845.jpg",
+        "source": "https://www.tigrispeyzaj.com/sayfa/foto-galeri"
+      }
+    ]
   }
 }
