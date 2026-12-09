@@ -18043,5 +18043,59 @@
         "source": "https://elektronik.ecoradco.com/hakkimizda"
       }
     ]
+  },
+  "akay tente|sanliurfacadir.com.tr": {
+    "kind": "project",
+    "source": "https://sanliurfatente.com.tr/montajlarimiz/",
+    "photos": [
+      {
+        "src": "https://sanliurfatente.com.tr/wp-content/uploads/2023/06/pergola-tente-1024x768.jpg",
+        "source": "https://sanliurfatente.com.tr/montajlarimiz/"
+      },
+      {
+        "src": "https://sanliurfatente.com.tr/wp-content/uploads/2023/06/dekoratif-tente.jpg",
+        "source": "https://sanliurfatente.com.tr/montajlarimiz/"
+      }
+    ]
+  },
+  "baspinar fistikcilik|baspinarfistik.com.tr": {
+    "kind": "product",
+    "source": "https://www.baspinarfistik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.baspinarfistik.com.tr/resim/reklam/Kabuklu-Cig-Yer-Fistigi-(1).jpg",
+        "source": "https://www.baspinarfistik.com.tr/"
+      },
+      {
+        "src": "https://www.baspinarfistik.com.tr/resim/reklam/Yer-Fistigi-(2).jpg",
+        "source": "https://www.baspinarfistik.com.tr/"
+      },
+      {
+        "src": "https://www.baspinarfistik.com.tr/resim/reklam/Tuzlu-Amigo-Yer-Fistigi-(1).jpg",
+        "source": "https://www.baspinarfistik.com.tr/"
+      },
+      {
+        "src": "https://www.baspinarfistik.com.tr/resim/reklam/Soslu-Yer-Fistigi-(1).jpg",
+        "source": "https://www.baspinarfistik.com.tr/"
+      }
+    ]
+  },
+  "has teknik oto yedek parca|hasteknik.com.tr": {
+    "kind": "project",
+    "source": "https://hasteknik.com.tr/",
+    "photos": [
+      {
+        "src": "https://hasteknik.com.tr/wp-content/uploads/2021/01/sldiern.jpg",
+        "source": "https://hasteknik.com.tr/"
+      },
+      {
+        "src": "https://hasteknik.com.tr/wp-content/uploads/2021/01/slider2.jpg",
+        "source": "https://hasteknik.com.tr/"
+      },
+      {
+        "src": "https://hasteknik.com.tr/wp-content/uploads/2021/01/slider3.jpg",
+        "source": "https://hasteknik.com.tr/"
+      }
+    ]
   }
 }
