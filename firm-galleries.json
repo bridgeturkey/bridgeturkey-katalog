@@ -17703,5 +17703,79 @@
         "source": "https://www.uluscadir.com/uygulamalar/detay.asp?id=169"
       }
     ]
+  },
+  "kavak tekstil|kavakteks.com": {
+    "kind": "project",
+    "source": "https://kavakteks.com/2026/uretim-tesisleri.html",
+    "photos": [
+      {
+        "src": "https://kavakteks.com/2026/images/kavak/tesisler/tesis-02.webp",
+        "source": "https://kavakteks.com/2026/uretim-tesisleri.html"
+      },
+      {
+        "src": "https://kavakteks.com/2026/images/kavak/tesisler/tesis-05.webp",
+        "source": "https://kavakteks.com/2026/uretim-tesisleri.html"
+      },
+      {
+        "src": "https://kavakteks.com/2026/images/kavak/tesisler/tesis-15.webp",
+        "source": "https://kavakteks.com/2026/uretim-tesisleri.html"
+      },
+      {
+        "src": "https://kavakteks.com/2026/images/kavak/tesisler/tesis-14.webp",
+        "source": "https://kavakteks.com/2026/uretim-tesisleri.html"
+      },
+      {
+        "src": "https://kavakteks.com/2026/images/kavak/tesisler/tesis-04.webp",
+        "source": "https://kavakteks.com/2026/uretim-tesisleri.html"
+      }
+    ]
+  },
+  "yigit reklam|yigitreklam.com": {
+    "kind": "project",
+    "source": "https://www.yigitreklam.com/tabela",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/abde2a_25b1802c903845388d41386825d0d285~mv2.jpg",
+        "source": "https://www.yigitreklam.com/tabela"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/abde2a_2669b035a76d427799a046dfd7afc985~mv2.jpg",
+        "source": "https://www.yigitreklam.com/tabela"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/abde2a_5ac5a008d77743edb082e57463fe4fe6~mv2.jpg",
+        "source": "https://www.yigitreklam.com/tabela"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/abde2a_85ec67ca10f241588fc7c3c0537aed12~mv2.jpg",
+        "source": "https://www.yigitreklam.com/tabela"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/abde2a_6af68c665827479db2ffefc9a6161611~mv2.jpeg",
+        "source": "https://www.yigitreklam.com/tabela"
+      }
+    ]
+  },
+  "som ambalaj|somambalaj.com": {
+    "kind": "product",
+    "source": "https://somambalaj.com/",
+    "photos": [
+      {
+        "src": "https://somambalaj.com/images/sliderler/main-slider-2.jpg",
+        "source": "https://somambalaj.com/"
+      },
+      {
+        "src": "https://somambalaj.com/images/sliderler/slider_4.jpg",
+        "source": "https://somambalaj.com/"
+      },
+      {
+        "src": "https://somambalaj.com/images/urunler/makarna-1.jpg",
+        "source": "https://somambalaj.com/"
+      },
+      {
+        "src": "https://somambalaj.com/images/urunler/kuruyemis-1.jpg",
+        "source": "https://somambalaj.com/"
+      }
+    ]
   }
 }

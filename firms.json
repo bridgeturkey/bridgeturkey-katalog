@@ -10505,5 +10505,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.uluscadir.com/uygulamalar/depo/galeri/upload/dosya/20190617_6243.jpg"
+  },
+  {
+    "name": "Kavak Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi, 104. Cad. No:221, Merkez, Uşak",
+    "phone": "+90 276 266 74 40",
+    "email": "info@kavakteks.com",
+    "website": "https://kavakteks.com/2026/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kavakteks.com/2026/images/kavak/tesisler/tesis-02.webp"
+  },
+  {
+    "name": "Yiğit Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kastamonu",
+    "location": "Candaroğulları Mah., Şehit Nurettin Seki Sok. No:1/A, Merkez, Kastamonu",
+    "phone": "+90 544 350 68 36",
+    "email": "yigitreklam37@gmail.com",
+    "website": "https://www.yigitreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/abde2a_25b1802c903845388d41386825d0d285~mv2.jpg"
+  },
+  {
+    "name": "Som Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi, 10. Cad. No:3, Merkez, Karaman",
+    "phone": "+90 338 224 15 90",
+    "email": "som@somambalaj.com",
+    "website": "https://somambalaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://somambalaj.com/images/sliderler/main-slider-2.jpg"
   }
 ]
