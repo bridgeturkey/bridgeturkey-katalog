@@ -17539,5 +17539,23 @@
         "source": "https://www.entekled.com.tr/haberler"
       }
     ]
+  },
+  "madirli endustriyel mutfak|madirli.com.tr": {
+    "kind": "project",
+    "source": "https://www.madirli.com.tr/tr/fuarlar",
+    "photos": [
+      {
+        "src": "https://lgyhjqlbplflnxiblwju.supabase.co/storage/v1/object/public/media/5d3a3ee3-4cf3-42b8-81d6-924d2341bc3f/1280.webp",
+        "source": "https://www.madirli.com.tr/tr/fuarlar"
+      },
+      {
+        "src": "https://lgyhjqlbplflnxiblwju.supabase.co/storage/v1/object/public/media/4eb17254-6b8e-42e4-bae2-f741bb44eb12/640.webp",
+        "source": "https://www.madirli.com.tr/tr/fuarlar"
+      },
+      {
+        "src": "https://lgyhjqlbplflnxiblwju.supabase.co/storage/v1/object/public/media/75a40e95-84db-445c-88e4-68dfe8a1d405/640.webp",
+        "source": "https://www.madirli.com.tr/tr/fuarlar"
+      }
+    ]
   }
 }
