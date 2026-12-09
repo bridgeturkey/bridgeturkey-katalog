@@ -11129,5 +11129,70 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://albosa.com.tr/wp-content/uploads/2023/05/Untitled-design-3.png"
+  },
+  {
+    "name": "Samet Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Elazığ",
+    "location": "Elazığ OSB, 46. Yol No:14, Yazıkonak, Merkez, Elazığ",
+    "phone": "+90 546 726 38 24",
+    "email": "bilgi@sametmobilya.com.tr",
+    "website": "https://sametmobilya.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sametmobilya.com.tr/assets/fair-intermob-2026-stand-2.jpg"
+  },
+  {
+    "name": "Asi Künefe",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "İstanbul",
+    "location": "Kocatepe Mah. Gümrük İskelesi Cad., Mega Center A Blok No:1642–1643, Bayrampaşa, İstanbul",
+    "phone": "+90 212 640 36 00",
+    "email": "siparis@asikunefe.com",
+    "website": "https://asikunefe.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asikunefe.com/wp-content/uploads/2020/11/Gul-Kurusu-Kunefe-1.jpg"
+  },
+  {
+    "name": "Adalılar Kuruyemiş · Tanem",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Sakarya",
+    "location": "Kozluk Mah. Ada Sanayi Cad. No:4, Erenler, Sakarya",
+    "phone": "+90 264 353 54 87",
+    "email": "info@adalilar.com",
+    "website": "https://www.adalilar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adalilar.com/wp-content/uploads/2026/08/DJI_0300-montaj-scaled.jpg"
+  },
+  {
+    "name": "Dilmer Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Burdur",
+    "location": "Çamlıca OSB Mah. 1772. Sok. No:1, Bucak, Burdur",
+    "phone": "+90 248 325 89 45",
+    "email": "info@dilmermakina.com.tr",
+    "website": "https://dilmermakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dilmermakina.com.tr/tema/genel/uploads/sayfalar/dilmer.jpg"
+  },
+  {
+    "name": "Burpol Polimer",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Bursa",
+    "location": "Kayapa Mah. Kayapa Sanayi Blv. No:43/1, Nilüfer, Bursa",
+    "phone": "+90 224 250 54 54",
+    "email": "info@burpol.com",
+    "website": "https://www.burpol.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.burpol.com/upload/banner/3a6wtm98fegwkocgg8.jpg"
   }
 ]

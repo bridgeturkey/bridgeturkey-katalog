@@ -18681,5 +18681,87 @@
         "source": "https://albosa.com.tr/"
       }
     ]
+  },
+  "samet kapi|sametmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://sametmobilya.com.tr/tr/fairs/",
+    "photos": [
+      {
+        "src": "https://sametmobilya.com.tr/assets/fair-intermob-2026-stand-2.jpg",
+        "source": "https://sametmobilya.com.tr/tr/fairs/"
+      },
+      {
+        "src": "https://sametmobilya.com.tr/assets/fair-intermob-2026-stand-3.jpg",
+        "source": "https://sametmobilya.com.tr/tr/fairs/"
+      }
+    ]
+  },
+  "asi kunefe|asikunefe.com": {
+    "kind": "product",
+    "source": "https://asikunefe.com/urunler/",
+    "photos": [
+      {
+        "src": "https://asikunefe.com/wp-content/uploads/2020/11/Gul-Kurusu-Kunefe-1.jpg",
+        "source": "https://asikunefe.com/urunler/"
+      },
+      {
+        "src": "https://asikunefe.com/wp-content/uploads/2021/02/FISTIKLI-PEYNIRLI-KUNEFE.jpg",
+        "source": "https://asikunefe.com/urunler/"
+      },
+      {
+        "src": "https://asikunefe.com/wp-content/uploads/2020/12/Cig-Donuk-Katmer.jpg",
+        "source": "https://asikunefe.com/urunler/"
+      }
+    ]
+  },
+  "adalilar kuruyemis · tanem|adalilar.com": {
+    "kind": "product",
+    "source": "https://www.adalilar.com/",
+    "photos": [
+      {
+        "src": "https://www.adalilar.com/wp-content/uploads/2026/08/DJI_0300-montaj-scaled.jpg",
+        "source": "https://www.adalilar.com/"
+      },
+      {
+        "src": "https://www.adalilar.com/wp-content/uploads/2024/08/DSC01010-Copy.jpg",
+        "source": "https://www.adalilar.com/"
+      },
+      {
+        "src": "https://www.adalilar.com/wp-content/uploads/2024/08/Tanem-Kuru-Meyve-01.png",
+        "source": "https://www.adalilar.com/"
+      },
+      {
+        "src": "https://www.adalilar.com/wp-content/uploads/2024/08/Tanem-Kuru-Meyve-06.png",
+        "source": "https://www.adalilar.com/"
+      },
+      {
+        "src": "https://www.adalilar.com/wp-content/uploads/2024/08/Tanem-Kuru-Meyve-07.png",
+        "source": "https://www.adalilar.com/"
+      },
+      {
+        "src": "https://www.adalilar.com/wp-content/uploads/2024/08/Tanem-Soslular-02.png",
+        "source": "https://www.adalilar.com/"
+      }
+    ]
+  },
+  "dilmer makina|dilmermakina.com.tr": {
+    "kind": "project",
+    "source": "https://dilmermakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://dilmermakina.com.tr/tema/genel/uploads/sayfalar/dilmer.jpg",
+        "source": "https://dilmermakina.com.tr/"
+      }
+    ]
+  },
+  "burpol polimer|burpol.com": {
+    "kind": "project",
+    "source": "https://www.burpol.com/",
+    "photos": [
+      {
+        "src": "https://www.burpol.com/upload/banner/3a6wtm98fegwkocgg8.jpg",
+        "source": "https://www.burpol.com/"
+      }
+    ]
   }
 }
