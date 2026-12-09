@@ -18213,5 +18213,31 @@
         "source": "https://www.filizcelikkapi.com.tr/urundetay-41-flz_550.html"
       }
     ]
+  },
+  "akyol makina|akyolmakina.com.tr": {
+    "kind": "product",
+    "source": "https://akyolmakina.com.tr/urunlerimiz/seramik-makinalari/",
+    "photos": [
+      {
+        "src": "https://akyolmakina.com.tr/wp-content/uploads/2024/12/qq2.jpg",
+        "source": "https://akyolmakina.com.tr/urunlerimiz/seramik-makinalari/"
+      },
+      {
+        "src": "https://akyolmakina.com.tr/wp-content/uploads/2024/12/qq1.jpg",
+        "source": "https://akyolmakina.com.tr/urunlerimiz/seramik-makinalari/"
+      },
+      {
+        "src": "https://akyolmakina.com.tr/wp-content/uploads/2024/12/qq3.jpg",
+        "source": "https://akyolmakina.com.tr/urunlerimiz/seramik-makinalari/"
+      },
+      {
+        "src": "https://akyolmakina.com.tr/wp-content/uploads/2023/05/Silo-2.jpg",
+        "source": "https://akyolmakina.com.tr/urunlerimiz/silo-ve-bunker-imalati/"
+      },
+      {
+        "src": "https://akyolmakina.com.tr/wp-content/uploads/2022/12/Konveyor-Bant.jpg",
+        "source": "https://akyolmakina.com.tr/urunlerimiz/bant-konveyor/"
+      }
+    ]
   }
 }
