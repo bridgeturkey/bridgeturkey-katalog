@@ -20889,5 +20889,71 @@
         "source": "https://www.basoglusuurunleri.com.tr/"
       }
     ]
+  },
+  "europlast granul|europlastgranul.com.tr": {
+    "kind": "product",
+    "source": "https://europlastgranul.com.tr/",
+    "photos": [
+      {
+        "src": "https://europlastgranul.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-28-at-12.10.02-3.jpeg",
+        "source": "https://europlastgranul.com.tr/"
+      },
+      {
+        "src": "https://europlastgranul.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-28-at-12.10.03.jpeg",
+        "source": "https://europlastgranul.com.tr/"
+      },
+      {
+        "src": "https://europlastgranul.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-28-at-12.10.02-1.jpeg",
+        "source": "https://europlastgranul.com.tr/"
+      }
+    ]
+  },
+  "hassel endustri urunleri|hassel.com.tr": {
+    "kind": "product",
+    "source": "https://hassel.com.tr/#urunlerimiz",
+    "photos": [
+      {
+        "src": "https://hassel.com.tr/assets/images/hassel/urunler/1.jpg",
+        "source": "https://hassel.com.tr/#urunlerimiz"
+      },
+      {
+        "src": "https://hassel.com.tr/assets/images/hassel/hakkimizda/hakkimizda.jpg",
+        "source": "https://hassel.com.tr/#hakkimizda"
+      },
+      {
+        "src": "https://hassel.com.tr/assets/images/hassel/urunler/9.jpg",
+        "source": "https://hassel.com.tr/#urunlerimiz"
+      },
+      {
+        "src": "https://hassel.com.tr/assets/images/hassel/urunler/10.jpg",
+        "source": "https://hassel.com.tr/#urunlerimiz"
+      }
+    ]
+  },
+  "elvin kaucuk|elvinkaucuk.com": {
+    "kind": "product",
+    "source": "https://www.elvinkaucuk.com/fotograflar.html",
+    "photos": [
+      {
+        "src": "https://www.elvinkaucuk.com/images/galeri/9.jpeg",
+        "source": "https://www.elvinkaucuk.com/fotograflar.html"
+      },
+      {
+        "src": "https://www.elvinkaucuk.com/images/galeri/3.jpeg",
+        "source": "https://www.elvinkaucuk.com/fotograflar.html"
+      },
+      {
+        "src": "https://www.elvinkaucuk.com/images/galeri/11.jpeg",
+        "source": "https://www.elvinkaucuk.com/fotograflar.html"
+      },
+      {
+        "src": "https://www.elvinkaucuk.com/images/galeri/14.jpeg",
+        "source": "https://www.elvinkaucuk.com/fotograflar.html"
+      },
+      {
+        "src": "https://www.elvinkaucuk.com/images/galeri/15.jpeg",
+        "source": "https://www.elvinkaucuk.com/fotograflar.html"
+      }
+    ]
   }
 }
