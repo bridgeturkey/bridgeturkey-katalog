@@ -10291,5 +10291,47 @@
       "en": "Local and intercity household moving; office relocation.",
       "sr": "Lokalne i međugradske selidbe domaćinstava; selidbe kancelarija."
     }
+  },
+  {
+    "name": "Garnet Yapı İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Siirt",
+    "location": "Kooperatif Mah., 1754. Sok. No:19/A, Merkez, Siirt",
+    "phone": "+90 484 223 21 03",
+    "email": "bilgi@xn--garnetyap-3pb.com",
+    "website": "https://xn--garnetyap-3pb.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://xn--garnetyap-3pb.com/wp-content/uploads/2019/03/WhatsApp-Image-2025-05-16-at-14.15.48-1-1200x600.jpeg",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Halk Hijyenik",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Adana",
+    "location": "Acıdere Organize Sanayi Bölgesi, OSB Baklalı Cad. No:19, Sarıçam, Adana",
+    "phone": "+90 322 394 49 80",
+    "email": "info@halkhijyenik.com.tr",
+    "website": "https://halkhijyenik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://halkhijyenik.com/wp-content/uploads/2023/12/1.png",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "MS Mekanik Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Adıyaman",
+    "location": "Yeni Mah., Abdul Musa Cad. No:93/1, Merkez, Adıyaman",
+    "phone": "+90 554 164 56 72",
+    "email": "info@msmuhendislik.com",
+    "website": "https://msmekanikmuhendislik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://msmekanikmuhendislik.com/assets/img/tk-1.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]
