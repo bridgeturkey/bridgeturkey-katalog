@@ -11820,5 +11820,57 @@
       "en": "Domestic intercity and international partial, full and heavy freight transport.",
       "sr": "Međugradski i međunarodni prevoz delimičnih, punih i teških tereta."
     }
+  },
+  {
+    "name": "Çelikten Oto",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Afyonkarahisar",
+    "location": "Veysel Karani Mah. Küçük Sanayi Sitesi, 1139. Sok. No:9A/2, Merkez, Afyonkarahisar",
+    "phone": "+90 546 786 50 97",
+    "email": "",
+    "website": "https://celiktenauto.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://celiktenauto.com.tr/25ea61fa-8c13-4374-8b5a-a9daf951f899.jpg"
+  },
+  {
+    "name": "Atılım Ford Özel Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sakarya",
+    "location": "Yeşiltepe Mah. Modern Sanayi Sitesi, 8024. Sok. No:22, Sakarya",
+    "phone": "+90 536 687 30 94",
+    "email": "",
+    "website": "https://sakaryafordservisi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sakaryafordservisi.com/assets/img/gallery/3.png"
+  },
+  {
+    "name": "Hayat Auto",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Adana",
+    "location": "Fevzipaşa Mah. 48045. Sok. No:14/A, Seyhan, Adana",
+    "phone": "+90 322 429 14 22",
+    "email": "info@autohayat.com",
+    "website": "https://www.autohayat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.autohayat.com/bg-6.png"
+  },
+  {
+    "name": "Bayraktar Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Hürriyet Blv. No:135 Daire:1, Beylikdüzü, İstanbul",
+    "phone": "+90 212 428 89 95",
+    "email": "bilgi@bayraktartente.com",
+    "website": "https://bayraktartente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bayraktartente.com/resimler/bayraktar/proje-008.webp"
   }
 ]

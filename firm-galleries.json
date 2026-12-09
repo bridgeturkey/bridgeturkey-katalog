@@ -19725,5 +19725,89 @@
         "source": "https://arsinnakliyat.com.tr/"
       }
     ]
+  },
+  "celikten oto|celiktenauto.com.tr": {
+    "kind": "project",
+    "source": "https://celiktenauto.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://celiktenauto.com.tr/25ea61fa-8c13-4374-8b5a-a9daf951f899.jpg",
+        "source": "https://celiktenauto.com.tr/galeri.html"
+      },
+      {
+        "src": "https://celiktenauto.com.tr/1d30c3fc-3667-4bda-948a-77f0237ebb31.jpg",
+        "source": "https://celiktenauto.com.tr/galeri.html"
+      },
+      {
+        "src": "https://celiktenauto.com.tr/5deba5d4-ee37-409d-8377-62b26af00bd1.jpg",
+        "source": "https://celiktenauto.com.tr/galeri.html"
+      }
+    ]
+  },
+  "atilim ford ozel servis|sakaryafordservisi.com": {
+    "kind": "project",
+    "source": "https://sakaryafordservisi.com/galeri/",
+    "photos": [
+      {
+        "src": "https://sakaryafordservisi.com/assets/img/gallery/3.png",
+        "source": "https://sakaryafordservisi.com/galeri/"
+      },
+      {
+        "src": "https://sakaryafordservisi.com/assets/img/gallery/1.png",
+        "source": "https://sakaryafordservisi.com/galeri/"
+      },
+      {
+        "src": "https://sakaryafordservisi.com/assets/img/gallery/2.png",
+        "source": "https://sakaryafordservisi.com/galeri/"
+      },
+      {
+        "src": "https://sakaryafordservisi.com/assets/img/gallery/4.jpeg",
+        "source": "https://sakaryafordservisi.com/galeri/"
+      },
+      {
+        "src": "https://sakaryafordservisi.com/assets/img/gallery/6.jpeg",
+        "source": "https://sakaryafordservisi.com/galeri/"
+      }
+    ]
+  },
+  "hayat auto|autohayat.com": {
+    "kind": "project",
+    "source": "https://www.autohayat.com/gallery",
+    "photos": [
+      {
+        "src": "https://www.autohayat.com/bg-6.png",
+        "source": "https://www.autohayat.com/gallery"
+      },
+      {
+        "src": "https://www.autohayat.com/gallery/image-3.jpeg",
+        "source": "https://www.autohayat.com/gallery"
+      }
+    ]
+  },
+  "bayraktar tente|bayraktartente.com": {
+    "kind": "project",
+    "source": "https://bayraktartente.com/galeri",
+    "photos": [
+      {
+        "src": "https://bayraktartente.com/resimler/bayraktar/proje-008.webp",
+        "source": "https://bayraktartente.com/galeri"
+      },
+      {
+        "src": "https://bayraktartente.com/resimler/bayraktar/proje-006.webp",
+        "source": "https://bayraktartente.com/galeri"
+      },
+      {
+        "src": "https://bayraktartente.com/resimler/bayraktar/proje-007.webp",
+        "source": "https://bayraktartente.com/galeri"
+      },
+      {
+        "src": "https://bayraktartente.com/resimler/bayraktar/proje-009.webp",
+        "source": "https://bayraktartente.com/galeri"
+      },
+      {
+        "src": "https://bayraktartente.com/resimler/bayraktar/proje-010.webp",
+        "source": "https://bayraktartente.com/galeri"
+      }
+    ]
   }
 }
