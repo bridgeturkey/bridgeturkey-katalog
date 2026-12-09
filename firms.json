@@ -11012,5 +11012,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://yazicidogangrup.com.tr/wp-content/uploads/2022/09/ydg.jpg"
+  },
+  {
+    "name": "Asso Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kocaeli",
+    "location": "Sanayi Mah. Sarı Limon Sok. No:11/6, İzmit, Kocaeli",
+    "phone": "+90 262 335 42 20",
+    "email": "info@assolighting.com",
+    "website": "https://assolighting.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.assolighting.com/api/media/file/photo-7.webp"
+  },
+  {
+    "name": "Motifsa Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Aksaray",
+    "location": "Aksaray OSB, Recep Tayyip Erdoğan Bulvarı, 2. Cad. No:26, Merkez, Aksaray",
+    "phone": "+90 382 266 22 66",
+    "email": "info@motifsa.com.tr",
+    "website": "https://motifsa.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://motifsa.com.tr/uploads/urunler/large/Motifsa_Koltuk_30x42_compressed_5_kopya.jpg"
+  },
+  {
+    "name": "Emer Grup Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Balıkesir",
+    "location": "Yeni Sanayi Sitesi, 27. Sok. No:14, 3. Kapı Girişi, Karesi, Balıkesir",
+    "phone": "+90 266 246 21 80",
+    "email": "grup@emergrupelektrik.com",
+    "website": "https://emergrupelektrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emergrupelektrik.com/images/img1.png"
   }
 ]

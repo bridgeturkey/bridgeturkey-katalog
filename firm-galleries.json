@@ -18499,5 +18499,67 @@
         "source": "https://yazicidogangrup.com.tr/product-category/calisma-tezgahlari/"
       }
     ]
+  },
+  "asso aydinlatma|assolighting.com": {
+    "kind": "product",
+    "source": "https://assolighting.com/",
+    "photos": [
+      {
+        "src": "https://www.assolighting.com/api/media/file/photo-7.webp",
+        "source": "https://assolighting.com/"
+      },
+      {
+        "src": "https://www.assolighting.com/api/media/file/photo-2.webp",
+        "source": "https://assolighting.com/"
+      },
+      {
+        "src": "https://www.assolighting.com/api/media/file/photo-12.webp",
+        "source": "https://assolighting.com/"
+      }
+    ]
+  },
+  "motifsa mobilya|motifsa.com.tr": {
+    "kind": "product",
+    "source": "https://motifsa.com.tr/kategori-detay-Koltuk-Takimlari",
+    "photos": [
+      {
+        "src": "https://motifsa.com.tr/uploads/urunler/large/Motifsa_Koltuk_30x42_compressed_5_kopya.jpg",
+        "source": "https://motifsa.com.tr/kategori-detay-Koltuk-Takimlari"
+      },
+      {
+        "src": "https://motifsa.com.tr/uploads/urunler/large/Motifsa_Koltuk_30x42_compressed_2.jpg",
+        "source": "https://motifsa.com.tr/kategori-detay-Koltuk-Takimlari"
+      },
+      {
+        "src": "https://motifsa.com.tr/uploads/urunler/large/Motifsa_Koltuk_30x42_compressed_9_kopya.jpg",
+        "source": "https://motifsa.com.tr/kategori-detay-Koltuk-Takimlari"
+      },
+      {
+        "src": "https://motifsa.com.tr/uploads/urunler/large/Motifsa_Koltuk_30x42_compressed_13_kopya.jpg",
+        "source": "https://motifsa.com.tr/kategori-detay-Koltuk-Takimlari"
+      },
+      {
+        "src": "https://motifsa.com.tr/uploads/urunler/large/Motifsa_Koltuk_30x42_compressed_14_kopya.jpg",
+        "source": "https://motifsa.com.tr/kategori-detay-Koltuk-Takimlari"
+      }
+    ]
+  },
+  "emer grup elektrik|emergrupelektrik.com": {
+    "kind": "product",
+    "source": "https://emergrupelektrik.com/",
+    "photos": [
+      {
+        "src": "https://emergrupelektrik.com/images/img1.png",
+        "source": "https://emergrupelektrik.com/"
+      },
+      {
+        "src": "https://emergrupelektrik.com/images/page4_img2.jpg",
+        "source": "https://emergrupelektrik.com/Products.html"
+      },
+      {
+        "src": "https://emergrupelektrik.com/images/page4_img1.jpg",
+        "source": "https://emergrupelektrik.com/Products.html"
+      }
+    ]
   }
 }
