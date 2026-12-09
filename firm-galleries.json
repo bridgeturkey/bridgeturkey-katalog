@@ -20467,5 +20467,27 @@
         "source": "https://www.aydincakir.com.tr/foto-galeri"
       }
     ]
+  },
+  "akin elektrik · ae pano|aepano.com": {
+    "kind": "product",
+    "source": "https://aepano.com/",
+    "photos": [
+      {
+        "src": "https://www.akinelektrik.com/uploads/images/58e7578b3638ce0d72bcd53c8c2b815647ad8fbb.jpg",
+        "source": "https://aepano.com/"
+      },
+      {
+        "src": "https://www.akinelektrik.com/uploads/images/b98227d28c40f852e0c8af81efc9cf44cac28038.jpg",
+        "source": "https://aepano.com/"
+      },
+      {
+        "src": "https://www.akinelektrik.com/uploads/images/5576d503b0d58bbf97076f331ec08e70acce0c22.jpg",
+        "source": "https://aepano.com/"
+      },
+      {
+        "src": "https://www.akinelektrik.com/uploads/images/a7a8d2d549d08363917f2b9c1eb5a352614a0d4c.jpg",
+        "source": "https://aepano.com/"
+      }
+    ]
   }
 }
