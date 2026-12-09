@@ -18239,5 +18239,63 @@
         "source": "https://akyolmakina.com.tr/urunlerimiz/bant-konveyor/"
       }
     ]
+  },
+  "kardoor|kardoor.com.tr": {
+    "kind": "project",
+    "source": "https://kardoor.com.tr/",
+    "photos": [
+      {
+        "src": "https://kardoor.com.tr/wp-content/uploads/2023/06/hk-5.jpg",
+        "source": "https://kardoor.com.tr/"
+      }
+    ]
+  },
+  "ada vista peyzaj|adavistapeyzaj.com": {
+    "kind": "project",
+    "source": "https://adavistapeyzaj.com/galeri/",
+    "photos": [
+      {
+        "src": "https://adavistapeyzaj.com/wp-content/uploads/2024/12/1-1-1024x768.jpg",
+        "source": "https://adavistapeyzaj.com/galeri/"
+      },
+      {
+        "src": "https://adavistapeyzaj.com/wp-content/uploads/2024/12/VIVEN-ALACATI-1-1024x785.jpg",
+        "source": "https://adavistapeyzaj.com/galeri/"
+      },
+      {
+        "src": "https://adavistapeyzaj.com/wp-content/uploads/2024/12/1-2-1024x768.jpg",
+        "source": "https://adavistapeyzaj.com/galeri/"
+      },
+      {
+        "src": "https://adavistapeyzaj.com/wp-content/uploads/2023/09/163ec925-d9f8-4579-9f72-295e812823e3-768x1024.jpg",
+        "source": "https://adavistapeyzaj.com/galeri/"
+      }
+    ]
+  },
+  "green room peyzaj mimarlik|greenroompeyzaj.com": {
+    "kind": "project",
+    "source": "https://greenroompeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://greenroompeyzaj.com/assets/palmiye-yolu-teslim-960-DbYjpenO.webp",
+        "source": "https://greenroompeyzaj.com/"
+      },
+      {
+        "src": "https://greenroompeyzaj.com/assets/zeytin-bahce-960-Sfk4Xi3U.webp",
+        "source": "https://greenroompeyzaj.com/"
+      },
+      {
+        "src": "https://greenroompeyzaj.com/assets/ortanca-dikimi-960-B2eE2Ci6.webp",
+        "source": "https://greenroompeyzaj.com/"
+      },
+      {
+        "src": "https://greenroompeyzaj.com/assets/cim-serme-960-BLpkxDTB.webp",
+        "source": "https://greenroompeyzaj.com/"
+      },
+      {
+        "src": "https://greenroompeyzaj.com/assets/travertenyol-uygulama-960-0aAzMuku.webp",
+        "source": "https://greenroompeyzaj.com/"
+      }
+    ]
   }
 }

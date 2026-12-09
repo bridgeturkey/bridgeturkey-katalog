@@ -10856,5 +10856,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://akyolmakina.com.tr/wp-content/uploads/2024/12/qq2.jpg"
+  },
+  {
+    "name": "Kardoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Adana",
+    "location": "Güzelevler Mah. Kanarya Cad. No:9, Yüreğir, Adana",
+    "phone": "+90 322 346 66 41",
+    "email": "info@kardoor.com.tr",
+    "website": "https://kardoor.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kardoor.com.tr/wp-content/uploads/2023/06/hk-5.jpg"
+  },
+  {
+    "name": "Ada Vista Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Aydın",
+    "location": "Karaova Mah. Süleyman Demirel Bul. No:201, Kuşadası, Aydın",
+    "phone": "+90 256 622 25 22",
+    "email": "",
+    "website": "https://adavistapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adavistapeyzaj.com/wp-content/uploads/2024/12/1-1-1024x768.jpg"
+  },
+  {
+    "name": "Green Room Peyzaj Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İzmir",
+    "location": "Yenice Mah. 2209. Sok. No:63, Urla, İzmir",
+    "phone": "+90 532 447 79 48",
+    "email": "greenroompeyzaj@gmail.com",
+    "website": "https://greenroompeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://greenroompeyzaj.com/assets/palmiye-yolu-teslim-960-DbYjpenO.webp"
   }
 ]
