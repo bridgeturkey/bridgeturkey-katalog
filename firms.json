@@ -10544,5 +10544,32 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://somambalaj.com/images/sliderler/main-slider-2.jpg"
+  },
+  {
+    "name": "Hanedan Sağlık ve Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "location": "Körkün Mah., Koray Aydın Cad. No:29, Oğuzeli, Gaziantep",
+    "phone": "",
+    "email": "info@hanedanmedical.com.tr",
+    "website": "https://hanedanmedical.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hanedanmedical.com.tr/wp-content/uploads/2024/09/Ste-Rulo-01-1024x1024.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Üç Reis Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Bursa",
+    "location": "Bağlarbaşı Mah., 1. Balaban Sok. No:19, Osmangazi, Bursa",
+    "phone": "+90 224 247 33 78",
+    "email": "info@ucreis.com",
+    "website": "https://www.ucreis.com.tr/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ucreis.com.tr/images/pn-01.jpg"
   }
 ]

@@ -17777,5 +17777,53 @@
         "source": "https://somambalaj.com/"
       }
     ]
+  },
+  "hanedan saglik ve medikal|hanedanmedical.com.tr": {
+    "kind": "product",
+    "source": "https://hanedanmedical.com.tr/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://hanedanmedical.com.tr/wp-content/uploads/2024/09/Ste-Rulo-01-1024x1024.webp",
+        "source": "https://hanedanmedical.com.tr/urunlerimiz/sterilizasyon-rulolari-ve-paketleri/"
+      },
+      {
+        "src": "https://hanedanmedical.com.tr/wp-content/uploads/2024/09/Ste-Rulo-05-1024x1024.webp",
+        "source": "https://hanedanmedical.com.tr/urunlerimiz/sterilizasyon-rulolari-ve-paketleri/"
+      },
+      {
+        "src": "https://hanedanmedical.com.tr/wp-content/uploads/2024/09/Ste-Rulo-10-1024x1024.webp",
+        "source": "https://hanedanmedical.com.tr/urunlerimiz/sterilizasyon-rulolari-ve-paketleri/"
+      },
+      {
+        "src": "https://hanedanmedical.com.tr/wp-content/uploads/2024/09/HGOIOIO-4-1024x1024.webp",
+        "source": "https://hanedanmedical.com.tr/urunlerimiz/cerrahi-onlukler/"
+      }
+    ]
+  },
+  "uc reis celik kapi|ucreis.com.tr": {
+    "kind": "product",
+    "source": "https://www.ucreis.com.tr/urun/ayarli-kasa/high-gloss.html",
+    "photos": [
+      {
+        "src": "https://www.ucreis.com.tr/images/pn-01.jpg",
+        "source": "https://www.ucreis.com.tr/index.html"
+      },
+      {
+        "src": "https://www.ucreis.com.tr/urun/ayarli-kasa/img/high-gloss-img/01.jpg",
+        "source": "https://www.ucreis.com.tr/urun/ayarli-kasa/high-gloss.html"
+      },
+      {
+        "src": "https://www.ucreis.com.tr/urun/ayarli-kasa/img/high-gloss-img/02.jpg",
+        "source": "https://www.ucreis.com.tr/urun/ayarli-kasa/high-gloss.html"
+      },
+      {
+        "src": "https://www.ucreis.com.tr/urun/ayarli-kasa/img/high-gloss-img/04.jpg",
+        "source": "https://www.ucreis.com.tr/urun/ayarli-kasa/high-gloss.html"
+      },
+      {
+        "src": "https://www.ucreis.com.tr/urun/ic-oda-kapilari/img/membran-kapilar-img/18.jpg",
+        "source": "https://www.ucreis.com.tr/urun/ic-oda-kapilari/membran-kapilar.html"
+      }
+    ]
   }
 }
