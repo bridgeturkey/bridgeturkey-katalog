@@ -12298,5 +12298,49 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.akinelektrik.com/uploads/images/58e7578b3638ce0d72bcd53c8c2b815647ad8fbb.jpg"
+  },
+  {
+    "name": "SM Prekast",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bitlis",
+    "location": "Kırklar Mah. Ovakışla Cad. No:224, Ahlat, Bitlis",
+    "phone": "+90 538 064 12 14",
+    "email": "smprekast@gmail.com",
+    "website": "https://www.smprekast.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.smprekast.com.tr/Upload/Sayfa/projelerimiz_c348c6c3-1d28-43a0-b7fe-daa31bfee02d.jpg"
+  },
+  {
+    "name": "Aktur Kargo Dağıtım",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bursa",
+    "location": "İzmir Yolu, Atilla Tatveren Cad. No:13/1, Nilüfer, Bursa",
+    "phone": "+90 224 272 36 16",
+    "email": "info@akturkargo.com",
+    "website": "https://akturkargo.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akturkargo.com/assets/img/foto/hakkimizda-1.jpg",
+    "services": {
+      "tr": "Yurt içi parsiyel yük, komple araç taşımacılığı, hızlı dağıtım ve depolama.",
+      "en": "Domestic part-load and full-truckload transport, express distribution and warehousing.",
+      "sr": "Domaći zbirni prevoz i prevoz punim kamionom, ekspresna distribucija i skladištenje."
+    }
+  },
+  {
+    "name": "Yelken Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çanakkale",
+    "location": "Çınarköy Mevkii, Ezine Gıda İhtisas OSB, 7. Cad. No:7, Ezine, Çanakkale",
+    "phone": "+90 212 437 32 50",
+    "email": "info@yelkengida.com.tr",
+    "website": "https://www.yelkengida.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yelkengida.com.tr/images/hero-poster.webp?v=drone"
   }
 ]

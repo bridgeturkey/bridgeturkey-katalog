@@ -20489,5 +20489,75 @@
         "source": "https://aepano.com/"
       }
     ]
+  },
+  "sm prekast|smprekast.com.tr": {
+    "kind": "project",
+    "source": "https://www.smprekast.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.smprekast.com.tr/Upload/Sayfa/projelerimiz_c348c6c3-1d28-43a0-b7fe-daa31bfee02d.jpg",
+        "source": "https://www.smprekast.com.tr/"
+      },
+      {
+        "src": "https://www.smprekast.com.tr/Upload/Sayfa/prekast_beton_paneller_3c6a674c-4eae-4183-a8f1-d44f9ffed713.jpg",
+        "source": "https://www.smprekast.com.tr/"
+      },
+      {
+        "src": "https://www.smprekast.com.tr/Upload/Sayfa/yapisal_prekastlar_8e44dafc-dfb9-46dd-b662-b960881febb1.jpg",
+        "source": "https://www.smprekast.com.tr/"
+      },
+      {
+        "src": "https://www.smprekast.com.tr/Upload/Sayfa/altyapi_prekastlari_766b26f2-87b0-40cd-ac75-af9a425f5719.jpg",
+        "source": "https://www.smprekast.com.tr/"
+      }
+    ]
+  },
+  "aktur kargo dagitim|akturkargo.com": {
+    "kind": "project",
+    "source": "https://akturkargo.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://akturkargo.com/assets/img/foto/hakkimizda-1.jpg",
+        "source": "https://akturkargo.com/"
+      },
+      {
+        "src": "https://akturkargo.com/assets/img/foto/hakkimizda-2.jpg",
+        "source": "https://akturkargo.com/"
+      },
+      {
+        "src": "https://akturkargo.com/assets/img/galeri/thumb-g-04.jpg",
+        "source": "https://akturkargo.com/galeri.html"
+      },
+      {
+        "src": "https://akturkargo.com/assets/img/galeri/thumb-g-07.jpg",
+        "source": "https://akturkargo.com/galeri.html"
+      }
+    ]
+  },
+  "yelken gida|yelkengida.com.tr": {
+    "kind": "project",
+    "source": "https://www.yelkengida.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.yelkengida.com.tr/images/hero-poster.webp?v=drone",
+        "source": "https://www.yelkengida.com.tr/"
+      },
+      {
+        "src": "https://www.yelkengida.com.tr/images/uretim/pastorizasyon.webp?v=2026c",
+        "source": "https://www.yelkengida.com.tr/uretim"
+      },
+      {
+        "src": "https://www.yelkengida.com.tr/images/uretim/mayalama.webp?v=2026c",
+        "source": "https://www.yelkengida.com.tr/uretim"
+      },
+      {
+        "src": "https://www.yelkengida.com.tr/images/uretim/tenekeleme.webp?v=2026c",
+        "source": "https://www.yelkengida.com.tr/uretim"
+      },
+      {
+        "src": "https://www.yelkengida.com.tr/images/uretim/paketleme.webp?v=2026c",
+        "source": "https://www.yelkengida.com.tr/uretim"
+      }
+    ]
   }
 }
