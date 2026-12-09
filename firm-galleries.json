@@ -19061,5 +19061,25 @@
         "source": "https://www.modellandmobilya.com/"
       }
     ]
+  },
+  "calbaylar mobilya|calbaylar.com": {
+    "kind": "project",
+    "source": "https://www.calbaylar.com/Referans/Index",
+    "photos": [
+      {
+        "src": "https://www.calbaylar.com/img/Referans/6458b67f-7e0e-44c1-b993-fed6b35db699.jpeg",
+        "source": "https://www.calbaylar.com/Referans/Index"
+      }
+    ]
+  },
+  "kofoglu otomotiv|kofogluotomotivbcs.com": {
+    "kind": "project",
+    "source": "https://www.kofogluotomotivbcs.com/",
+    "photos": [
+      {
+        "src": "https://www.kofogluotomotivbcs.com/Uploads/GenelResim/b_trabzon-oto-servisi-16350.jpg",
+        "source": "https://www.kofogluotomotivbcs.com/"
+      }
+    ]
   }
 }
