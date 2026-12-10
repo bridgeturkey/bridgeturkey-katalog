@@ -14376,5 +14376,42 @@
       "en": "Landscape design, garden installation, automated irrigation and maintenance.",
       "sr": "Projektovanje i uređenje pejzaža i vrtova, automatsko navodnjavanje i održavanje."
     }
+  },
+  {
+    "name": "Efem Tente ve Çadır",
+    "province": "Gaziantep",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "location": "Sanayi Mah. 60090 No’lu Cad. No:29, Şehitkamil, Gaziantep",
+    "phone": "+90 342 238 31 04",
+    "email": "info@efemtente.com",
+    "website": "https://efemcadir.com.tr/",
+    "services": {
+      "tr": "Pergola, tente, şantiye ve otopark çadırı üretimi ve kurulumu.",
+      "en": "Manufacture and installation of pergolas, awnings, and site and parking shelters.",
+      "sr": "Proizvodnja i montaža pergola, tendi i nadstrešnica za gradilišta i parking."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://efemcadir.com.tr/assets/images/slider/style1/slider-2.jpg"
+  },
+  {
+    "name": "Arven Aydınlatma",
+    "province": "Nevşehir",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika",
+    "location": "Organize Sanayi Bölgesi 1. Cad. No:17, Acıgöl, Nevşehir",
+    "phone": "+90 850 305 34 50",
+    "email": "info@arvenaydinlatma.com.tr",
+    "website": "https://arvenaydinlatma.com.tr/",
+    "services": {
+      "tr": "Gölgelendirme sistemleri için LED aydınlatma, elektronik ve aksesuar imalatı.",
+      "en": "Manufacturing LED lighting, electronics and accessories for shading systems.",
+      "sr": "Proizvodnja LED rasvete, elektronike i dodatne opreme za sisteme zasenčenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arvenaydinlatma.com.tr/assets/images/hero/arven-hero-poster.webp"
   }
 ]

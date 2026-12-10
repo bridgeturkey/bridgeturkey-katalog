@@ -23421,5 +23421,45 @@
         "source": "https://www.lilyum-peyzaj.com/galeri"
       }
     ]
+  },
+  "efem tente ve cadir|efemcadir.com.tr": {
+    "kind": "project",
+    "source": "https://efemcadir.com.tr/",
+    "photos": [
+      {
+        "src": "https://efemcadir.com.tr/assets/images/slider/style1/slider-2.jpg",
+        "source": "https://efemcadir.com.tr/"
+      },
+      {
+        "src": "https://efemcadir.com.tr/assets/images/slider/style1/slider-4.jpg",
+        "source": "https://efemcadir.com.tr/"
+      },
+      {
+        "src": "https://efemcadir.com.tr/assets/images/slider/style1/slider-6.jpg",
+        "source": "https://efemcadir.com.tr/"
+      },
+      {
+        "src": "https://efemcadir.com.tr/assets/images/services/main-home/main-img/pergolalar.jpg",
+        "source": "https://efemcadir.com.tr/"
+      },
+      {
+        "src": "https://efemcadir.com.tr/assets/images/services/main-home/main-img/santiyeler.jpg",
+        "source": "https://efemcadir.com.tr/"
+      },
+      {
+        "src": "https://efemcadir.com.tr/assets/images/services/main-home/main-img/otoparklar.jpg",
+        "source": "https://efemcadir.com.tr/"
+      }
+    ]
+  },
+  "arven aydinlatma|arvenaydinlatma.com.tr": {
+    "kind": "product",
+    "source": "https://arvenaydinlatma.com.tr/",
+    "photos": [
+      {
+        "src": "https://arvenaydinlatma.com.tr/assets/images/hero/arven-hero-poster.webp",
+        "source": "https://arvenaydinlatma.com.tr/"
+      }
+    ]
   }
 }
