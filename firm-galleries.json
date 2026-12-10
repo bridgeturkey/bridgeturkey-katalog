@@ -23377,5 +23377,49 @@
         "source": "https://www.ideapeyzaj.com/neler-yaptik.html"
       }
     ]
+  },
+  "sarigol konveyor sistemleri|sarigolkonveyor.com": {
+    "kind": "project",
+    "source": "https://sarigolkonveyor.com/tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://sarigolkonveyor.com/wp/wp-content/uploads/2025/03/dis-5-750x525.jpg",
+        "source": "https://sarigolkonveyor.com/tr/foto-galeri/fabrikamiz/"
+      },
+      {
+        "src": "https://sarigolkonveyor.com/wp/wp-content/uploads/2025/12/urun-ve-projelerimiz-v2-15-750x525.jpeg",
+        "source": "https://sarigolkonveyor.com/tr/foto-galeri/"
+      },
+      {
+        "src": "https://sarigolkonveyor.com/wp/wp-content/uploads/2025/03/ur-1-1-750x525.jpg",
+        "source": "https://sarigolkonveyor.com/tr/foto-galeri/fabrikamiz/"
+      }
+    ]
+  },
+  "lilyum peyzaj|lilyum-peyzaj.com": {
+    "kind": "project",
+    "source": "https://www.lilyum-peyzaj.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.lilyum-peyzaj.com/assets/uploads/gallery-20260524162328591-de89b540.webp",
+        "source": "https://www.lilyum-peyzaj.com/galeri"
+      },
+      {
+        "src": "https://www.lilyum-peyzaj.com/assets/uploads/gallery-20260524162258863-9333f46e.webp",
+        "source": "https://www.lilyum-peyzaj.com/galeri"
+      },
+      {
+        "src": "https://www.lilyum-peyzaj.com/assets/uploads/gallery-20260524163016562-e2f2d905.webp",
+        "source": "https://www.lilyum-peyzaj.com/galeri"
+      },
+      {
+        "src": "https://www.lilyum-peyzaj.com/assets/uploads/gallery_20260428140725796_7ee69603.webp",
+        "source": "https://www.lilyum-peyzaj.com/galeri"
+      },
+      {
+        "src": "https://www.lilyum-peyzaj.com/assets/uploads/gallery-20260524162352911-3b5c3e24.webp",
+        "source": "https://www.lilyum-peyzaj.com/galeri"
+      }
+    ]
   }
 }

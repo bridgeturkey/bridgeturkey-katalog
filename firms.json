@@ -14339,5 +14339,42 @@
       "en": "Landscape design and installation, automated irrigation and garden maintenance.",
       "sr": "Projektovanje i uređenje pejzaža, automatsko navodnjavanje i održavanje vrtova."
     }
+  },
+  {
+    "name": "Sarıgöl Konveyör Sistemleri",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Giresun",
+    "location": "Pazarsuyu Köyü, 2. OSB 5. Cad. No:11, Bulancak, Giresun",
+    "phone": "+90 454 355 55 55",
+    "email": "info@sarigolkonveyor.com",
+    "website": "https://sarigolkonveyor.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sarigolkonveyor.com/wp/wp-content/uploads/2025/03/dis-5-750x525.jpg",
+    "services": {
+      "tr": "Talaş tahliye, filtreleme ve talaş geri dönüşüm sistemleri üretimi.",
+      "en": "Manufacturing chip removal, filtration and chip recycling systems.",
+      "sr": "Proizvodnja sistema za uklanjanje strugotine, filtraciju i reciklažu strugotine."
+    }
+  },
+  {
+    "name": "Lilyum Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Antalya",
+    "location": "Duacı Mah. 9127. Sok. No:1, Kepez, Antalya",
+    "phone": "+90 507 127 12 84",
+    "email": "info@lilyum-peyzaj.com",
+    "website": "https://www.lilyum-peyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lilyum-peyzaj.com/assets/uploads/gallery-20260524162328591-de89b540.webp",
+    "services": {
+      "tr": "Peyzaj tasarımı, bahçe uygulaması, otomatik sulama ve bakım.",
+      "en": "Landscape design, garden installation, automated irrigation and maintenance.",
+      "sr": "Projektovanje i uređenje pejzaža i vrtova, automatsko navodnjavanje i održavanje."
+    }
   }
 ]
