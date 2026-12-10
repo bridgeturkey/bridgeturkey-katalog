@@ -22721,5 +22721,23 @@
         "source": "https://www.2melektronik.com.tr/"
       }
     ]
+  },
+  "el-kom elektronik|el-kom.com.tr": {
+    "kind": "product",
+    "source": "https://www.el-kom.com.tr/Photos.html",
+    "photos": [
+      {
+        "src": "https://www.el-kom.com.tr/images_Elkom/Foto_Galeri/_11_SMPS_Coils_Manufakturer.jpg",
+        "source": "https://www.el-kom.com.tr/Photos.html"
+      },
+      {
+        "src": "https://www.el-kom.com.tr/images_Elkom/Foto_Galeri/_1_Production_of_Transformers.jpg",
+        "source": "https://www.el-kom.com.tr/Photos.html"
+      },
+      {
+        "src": "https://www.el-kom.com.tr/images_Elkom/Foto_Galeri/_2_Encapsulated_Transformers.jpg",
+        "source": "https://www.el-kom.com.tr/Photos.html"
+      }
+    ]
   }
 }
