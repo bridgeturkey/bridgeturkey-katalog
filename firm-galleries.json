@@ -22739,5 +22739,129 @@
         "source": "https://www.el-kom.com.tr/Photos.html"
       }
     ]
+  },
+  "alternet yazilim|alternet.com.tr": {
+    "kind": "project",
+    "source": "https://alternet.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://alternet.com.tr/images/office/ofis-720.webp",
+        "source": "https://alternet.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "biggen yazilim|biggen.com.tr": {
+    "kind": "project",
+    "source": "https://biggen.com.tr/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://biggen.com.tr/wp-content/uploads/2026/08/Ekran-Resmi-2026-08-12-16.17.47.webp",
+        "source": "https://biggen.com.tr/projelerimiz/"
+      }
+    ]
+  },
+  "pill digital|pill.com.tr": {
+    "kind": "product",
+    "source": "https://www.pill.com.tr/proje/appq",
+    "photos": [
+      {
+        "src": "https://www.pill.com.tr/uploads/projects/appq-kapak-large.webp",
+        "source": "https://www.pill.com.tr/proje/appq"
+      },
+      {
+        "src": "https://www.pill.com.tr/uploads/projects/appq-dukkan-paneli-large.webp",
+        "source": "https://www.pill.com.tr/proje/appq"
+      }
+    ]
+  },
+  "kodrika yazilim|kodrika.com.tr": {
+    "kind": "project",
+    "source": "https://kodrika.com.tr/",
+    "photos": [
+      {
+        "src": "https://kodrika.com.tr/assets/img/projects/oznarinler-insaat.webp",
+        "source": "https://kodrika.com.tr/"
+      },
+      {
+        "src": "https://kodrika.com.tr/assets/img/projects/elektrikci-lazim-ekran.webp",
+        "source": "https://kodrika.com.tr/"
+      },
+      {
+        "src": "https://kodrika.com.tr/assets/img/projects/pdr-bilim-okulu.webp",
+        "source": "https://kodrika.com.tr/"
+      }
+    ]
+  },
+  "talya bilisim · elektraweb|elektraweb.com": {
+    "kind": "project",
+    "source": "https://elektraweb.com/haberler/",
+    "photos": [
+      {
+        "src": "https://elektraweb.com/elektraweb/haberler/h099.webp",
+        "source": "https://elektraweb.com/haberler/"
+      }
+    ]
+  },
+  "dia yazilim|dia.com.tr": {
+    "kind": "project",
+    "source": "https://www.dia.com.tr/iletisim/",
+    "photos": [
+      {
+        "src": "https://www.dia.com.tr/wp-content/uploads/2023/11/ar-ge-1.jpg",
+        "source": "https://www.dia.com.tr/iletisim/"
+      },
+      {
+        "src": "https://www.dia.com.tr/wp-content/uploads/2023/11/arge-toplanti-10.jpg",
+        "source": "https://www.dia.com.tr/iletisim/"
+      },
+      {
+        "src": "https://www.dia.com.tr/wp-content/uploads/2023/11/arge-web-5.jpg",
+        "source": "https://www.dia.com.tr/iletisim/"
+      },
+      {
+        "src": "https://www.dia.com.tr/wp-content/uploads/2023/11/arge-core-2.jpg",
+        "source": "https://www.dia.com.tr/iletisim/"
+      },
+      {
+        "src": "https://www.dia.com.tr/wp-content/uploads/2023/11/arge-mobil-3.jpg",
+        "source": "https://www.dia.com.tr/iletisim/"
+      }
+    ]
+  },
+  "codcs|codcs.com": {
+    "kind": "project",
+    "source": "https://codcs.com/",
+    "photos": [
+      {
+        "src": "https://codcs.com/Upload/Hizmet/foleya_hotel_-_web_sitesi.jpg",
+        "source": "https://codcs.com/"
+      },
+      {
+        "src": "https://codcs.com/Upload/Hizmet/atilim_yapi_-_web_sitesi.jpg",
+        "source": "https://codcs.com/"
+      },
+      {
+        "src": "https://codcs.com/Upload/Hizmet/full_tek_pano_-_web_sitesi.jpg",
+        "source": "https://codcs.com/"
+      }
+    ]
+  },
+  "keydata bilgi islem|keydata.com.tr": {
+    "kind": "project",
+    "source": "https://keydata.com.tr/keydata-sosyal-etkinlikler/",
+    "photos": [
+      {
+        "src": "https://keydata.com.tr/wp-content/uploads/2020/11/Keydata_Galeri_Kizilcahamam_Etkinlik2.jpg",
+        "source": "https://keydata.com.tr/keydata-sosyal-etkinlikler/"
+      },
+      {
+        "src": "https://keydata.com.tr/wp-content/uploads/2020/11/Keydata_Galeri_Kizilcahamam_Etkinlik.jpg",
+        "source": "https://keydata.com.tr/keydata-sosyal-etkinlikler/"
+      },
+      {
+        "src": "https://keydata.com.tr/wp-content/uploads/2020/11/Keydata_Galeri_Kizilcahamam_Etkinlik1.jpg",
+        "source": "https://keydata.com.tr/keydata-sosyal-etkinlikler/"
+      }
+    ]
   }
 }

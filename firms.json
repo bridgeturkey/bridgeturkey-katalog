@@ -2752,7 +2752,8 @@
     "website": "https://www.kalesitech.com/",
     "profile": "",
     "note": "Elektronik üretim ve PCB dizgi hizmetleri.",
-    "image": "https://www.kalesitech.com/_next/image?url=%2Fimages%2Fg02-dizgi.webp&w=3840&q=60"
+    "image": "https://www.kalesitech.com/_next/image?url=%2Fimages%2Fg02-dizgi.webp&w=3840&q=60",
+    "secondarySector": "informationTechnology"
   },
   {
     "name": "Bayka Door",
@@ -3861,7 +3862,8 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ddaajans.com/public/img/referanslar/lee-wrangler-soke-tabela.jpg",
-    "sector_sr": "Reklame i natpisi"
+    "sector_sr": "Reklame i natpisi",
+    "secondarySector": "informationTechnology"
   },
   {
     "name": "Ditaş",
@@ -13717,5 +13719,157 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.el-kom.com.tr/images_Elkom/Foto_Galeri/_11_SMPS_Coils_Manufakturer.jpg"
+  },
+  {
+    "name": "Alternet Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Denizli",
+    "location": "Çamlaraltı Mah. Hüseyin Yılmaz Cad. Pamukkale Teknokent D Blok Z-01, Pamukkale, Denizli",
+    "phone": "+90 850 885 07 97",
+    "email": "info@alternet.com.tr",
+    "website": "https://alternet.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alternet.com.tr/images/office/ofis-720.webp",
+    "services": {
+      "tr": "ERP, bayi sipariş portalları ve işletmelere özel yazılım.",
+      "en": "ERP, dealer order portals and custom business software.",
+      "sr": "ERP, portali za porudžbine distributera i poslovni softver po meri."
+    }
+  },
+  {
+    "name": "Biggen Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Gaziantep",
+    "location": "Pancarlı Mah. 58112. Sok. No:2 İç Kapı No:1, Şehitkamil, Gaziantep",
+    "phone": "+90 535 275 70 51",
+    "email": "info@biggen.com.tr",
+    "website": "https://biggen.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://biggen.com.tr/wp-content/uploads/2026/08/Ekran-Resmi-2026-08-12-16.17.47.webp",
+    "services": {
+      "tr": "İşletmelere özel yazılım, web sitesi ve e-ticaret geliştirme.",
+      "en": "Custom software, websites and e-commerce development for businesses.",
+      "sr": "Razvoj softvera po meri, veb-sajtova i e-trgovine za preduzeća."
+    }
+  },
+  {
+    "name": "Pill Digital",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Eskişehir",
+    "location": "Kırmızıtoprak Mah. Porsuk Blv. Nilay Sok. No:10/4 B, Odunpazarı, Eskişehir",
+    "phone": "+90 531 841 90 52",
+    "email": "",
+    "website": "https://www.pill.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pill.com.tr/uploads/projects/appq-kapak-large.webp",
+    "services": {
+      "tr": "Kurumsal web ve mobil uygulamalar; AppQ işletme platformu.",
+      "en": "Corporate websites and mobile apps; the AppQ business platform.",
+      "sr": "Poslovni veb-sajtovi i mobilne aplikacije; poslovna platforma AppQ."
+    }
+  },
+  {
+    "name": "Kodrika Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Eskişehir",
+    "location": "ESOGÜ Meşelik Kampüsü Teknopark Eski Bina No:102, Odunpazarı, Eskişehir",
+    "phone": "+90 544 597 23 60",
+    "email": "info@kodrika.com.tr",
+    "website": "https://kodrika.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kodrika.com.tr/assets/img/projects/oznarinler-insaat.webp",
+    "services": {
+      "tr": "Web ve mobil uygulama geliştirme, kurumsal yazılım.",
+      "en": "Web and mobile app development, business software.",
+      "sr": "Razvoj veb i mobilnih aplikacija i poslovnog softvera."
+    }
+  },
+  {
+    "name": "Talya Bilişim · Elektraweb",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Antalya",
+    "location": "Akdeniz Üniversitesi Antalya Teknokenti Ar-Ge 3 Binası, Dumlupınar Blv. No:758/3, Antalya",
+    "phone": "+90 242 227 91 00",
+    "email": "info@elektraweb.com",
+    "website": "https://elektraweb.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elektraweb.com/elektraweb/haberler/h099.webp",
+    "services": {
+      "tr": "Bulut tabanlı otel yönetimi, restoran POS ve işletme yazılımları.",
+      "en": "Cloud-based hotel management, restaurant POS and business software.",
+      "sr": "Upravljanje hotelima u oblaku, restoranski POS i poslovni softver."
+    }
+  },
+  {
+    "name": "DİA Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "location": "ODTÜ Teknokent Silikon Blok No:17/1–B17, Çankaya, Ankara",
+    "phone": "+90 850 455 30 30",
+    "email": "",
+    "website": "https://www.dia.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dia.com.tr/wp-content/uploads/2023/11/ar-ge-1.jpg",
+    "services": {
+      "tr": "Bulut ERP, stok ve depo yönetimi, CRM ve e-fatura yazılımları.",
+      "en": "Cloud ERP, stock and warehouse management, CRM and e-invoicing software.",
+      "sr": "ERP u oblaku, upravljanje zalihama i skladištem, CRM i softver za e-fakture."
+    }
+  },
+  {
+    "name": "Codcs",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Trabzon",
+    "location": "Kalkınma Mah. Mini Sok., Ortahisar, Trabzon",
+    "phone": "+90 534 322 42 30",
+    "email": "info@codcs.com",
+    "website": "https://codcs.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://codcs.com/Upload/Hizmet/foleya_hotel_-_web_sitesi.jpg",
+    "services": {
+      "tr": "Özel web yazılımı, e-ticaret ve mobil uygulama geliştirme.",
+      "en": "Custom web software, e-commerce and mobile app development.",
+      "sr": "Razvoj veb softvera po meri, e-trgovine i mobilnih aplikacija."
+    }
+  },
+  {
+    "name": "Keydata Bilgi İşlem",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "location": "Kızılırmak Mah. Dumlupınar Blv. No:9A-883, YDA Center Kat:30, Çankaya, Ankara",
+    "phone": "+90 312 219 06 21",
+    "email": "info@keydata.com.tr",
+    "website": "https://keydata.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://keydata.com.tr/wp-content/uploads/2020/11/Keydata_Galeri_Kizilcahamam_Etkinlik2.jpg",
+    "services": {
+      "tr": "Kurumsal bilişim danışmanlığı, bulut hizmetleri ve sistem entegrasyonu.",
+      "en": "Business IT consulting, cloud services and systems integration.",
+      "sr": "Poslovno IT savetovanje, usluge u oblaku i integracija sistema."
+    }
   }
 ]

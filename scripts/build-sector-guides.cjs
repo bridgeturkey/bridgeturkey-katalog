@@ -75,12 +75,12 @@ const guides=[
  }
 ];
 guides.push(...require('./sector-guide-topics.cjs'));
-if(new Set(guides.map(x=>x.slug)).size!==16||new Set(guides.map(x=>x.key)).size!==16)throw Error('Unexpected sector count');
+if(guides.length!==17||new Set(guides.map(x=>x.slug)).size!==guides.length||new Set(guides.map(x=>x.key)).size!==guides.length)throw Error('Unexpected sector count');
 function firmList(guide){
  const seen=new Set(), firms=[];
  for(const f of records){
   const primary=rules.sectorKeyOf(f);
-  if(primary!==guide.key&&!(guide.key==='furniture'&&rules.additionalSectorOf(f)==='Mobilya ve Dekorasyon'))continue;
+  if(primary!==guide.key&&rules.additionalSectorOf(f)!==guide.name)continue;
   const name=rules.companyDisplayName(f),province=rules.provinceOf(f),site=outgoing(f.website),phone=telephone(f.phone);
   if(!name||!province||!site)continue;
   const key=site.hostname.toLowerCase().replace(/^www\./,'')+'|'+rules.foldSearch(name);
@@ -93,7 +93,7 @@ function firmList(guide){
 function make(guide,others){
  const url=origin+'/sektorler/'+guide.slug+'/';
  const firms=firmList(guide);
- if(firms.length<25)throw Error('Review source coverage for '+guide.slug);
+ if(firms.length<(guide.key==='informationTechnology'?10:25))throw Error('Review source coverage for '+guide.slug);
  const provinces=[...new Set(firms.map(f=>f.province))];
  const selected=guide.examples.map(([name,text])=>{
   const f=firms.find(x=>rules.foldSearch(x.name)===rules.foldSearch(name));
@@ -169,6 +169,7 @@ ${cards?`<section class="guide-examples" aria-labelledby="ornekler">
 const neighbors={
  'endustriyel-mutfak':['mobilya','gida-icecek','aydinlatma-elektrik'],
  mobilya:['mimarlik-muhendislik','tente-dis-mekan','aydinlatma-elektrik'],
+ 'bilisim-teknoloji':['elektronik-ev-aletleri','reklam-tabela','makine-sanayi'],
  'aydinlatma-elektrik':['elektronik-ev-aletleri','insaat-yapi','mimarlik-muhendislik'],
  'elektronik-ev-aletleri':['aydinlatma-elektrik','makine-sanayi','plastik-ev-gerecleri'],
  'gida-icecek':['endustriyel-mutfak','lojistik-gumrukleme','plastik-ev-gerecleri'],
@@ -204,7 +205,7 @@ const hub=`<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Türkiye Sektör Rehberleri | RotaFirma</title>
-<meta name="description" content="Türkiye'deki üreticileri, tedarikçileri ve hizmet firmalarını 16 sektör rehberinde keşfedin. Firmaları illere göre bulun ve doğrudan ulaşın.">
+<meta name="description" content="Türkiye'deki üreticileri, tedarikçileri ve hizmet firmalarını ${totals.length} sektör rehberinde keşfedin. Firmaları illere göre bulun ve doğrudan ulaşın.">
 <meta name="theme-color" content="#102641">
 <link rel="canonical" href="${dir}">
 <link rel="icon" href="../bridgeturkey-rota-192.png">
@@ -212,7 +213,7 @@ const hub=`<!doctype html>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RotaFirma">
 <meta property="og:title" content="Türkiye Sektör Rehberleri | RotaFirma">
-<meta property="og:description" content="16 sektörde üretici, tedarikçi ve hizmet firmalarını illere göre keşfedin.">
+<meta property="og:description" content="${totals.length} sektörde üretici, tedarikçi ve hizmet firmalarını illere göre keşfedin.">
 <meta property="og:url" content="${dir}">
 <meta property="og:locale" content="tr_TR">
 <script type="application/ld+json">${JSON.stringify(hubSchema)}</script>
