@@ -23167,5 +23167,35 @@
         "source": "https://ktcyapi.com/projeler/seker-fen-lisesi"
       }
     ]
+  },
+  "vega yapisal urunleri|vegayapisal.com.tr": {
+    "kind": "project",
+    "source": "https://www.vegayapisal.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.vegayapisal.com.tr/gallery/galeri-02.webp",
+        "source": "https://www.vegayapisal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.vegayapisal.com.tr/gallery/galeri-17.webp",
+        "source": "https://www.vegayapisal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.vegayapisal.com.tr/gallery/galeri-04.webp",
+        "source": "https://www.vegayapisal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.vegayapisal.com.tr/gallery/galeri-07.webp",
+        "source": "https://www.vegayapisal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.vegayapisal.com.tr/gallery/galeri-01.webp",
+        "source": "https://www.vegayapisal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.vegayapisal.com.tr/gallery/galeri-06.webp",
+        "source": "https://www.vegayapisal.com.tr/galeri"
+      }
+    ]
   }
 }

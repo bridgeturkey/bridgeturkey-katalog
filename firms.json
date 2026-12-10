@@ -14134,5 +14134,24 @@
       "en": "Project management, site supervision, steel structures and turnkey construction for housing and public buildings.",
       "sr": "Upravljanje projektima, rukovođenje gradilištem, čelične konstrukcije i gradnja po sistemu ključ u ruke za stambene i javne objekte."
     }
+  },
+  {
+    "name": "Vega Yapısal Ürünleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "İstanbul",
+    "location": "Selimpaşa Mah. 6093. Cad. No:10, 750 Ada 1 Parsel, Silivri, İstanbul",
+    "phone": "+90 212 289 00 11",
+    "email": "info@vegayapisal.com.tr",
+    "website": "https://www.vegayapisal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vegayapisal.com.tr/gallery/galeri-02.webp",
+    "services": {
+      "tr": "Kompakt laminat paneller, ıslak hacim kabinleri ve dış mekân yapı sistemleri üretimi.",
+      "en": "Manufacturing compact laminate panels, sanitary cubicles and outdoor structural systems.",
+      "sr": "Proizvodnja kompaktnih laminatnih panela, sanitarnih kabina i konstrukcionih sistema za eksterijer."
+    }
   }
 ]
