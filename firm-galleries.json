@@ -22467,5 +22467,33 @@
         "source": "https://www.tmsmakina.com.tr/galeri/"
       }
     ]
+  },
+  "viseur ai|viseur.ai": {
+    "kind": "product",
+    "source": "https://www.viseur.ai/tr/",
+    "photos": [
+      {
+        "src": "https://www.viseur.ai/images/hero-home-image.png",
+        "source": "https://www.viseur.ai/tr/"
+      }
+    ]
+  },
+  "egelog lojistik|egeloglojistik.com": {
+    "kind": "project",
+    "source": "https://www.egeloglojistik.com/tr/page/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.egeloglojistik.com/icerikResimler/35_42d43935b90e0829cabe88090a6f3f4220241223153425.jpg",
+        "source": "https://www.egeloglojistik.com/tr/page/foto-galeri.html"
+      },
+      {
+        "src": "https://www.egeloglojistik.com/icerikResimler/35_e422eb8d2cca08a3d4f645d88b2feb1e20241223153426.jpg",
+        "source": "https://www.egeloglojistik.com/tr/page/foto-galeri.html"
+      },
+      {
+        "src": "https://www.egeloglojistik.com/icerikResimler/35_36e69dd734069626589574d7b42da38720241223153426.jpg",
+        "source": "https://www.egeloglojistik.com/tr/page/foto-galeri.html"
+      }
+    ]
   }
 }

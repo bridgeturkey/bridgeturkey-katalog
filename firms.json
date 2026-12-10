@@ -13505,5 +13505,38 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.tmsmakina.com.tr/wp-content/uploads/2024/09/438165876_978752974251078_2814786783867574105_n.jpg"
+  },
+  {
+    "name": "Viseur AI",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Mustafa Kemal Mah. ODTÜ Teknokent Bilişim İnovasyon Merkezi No:280, D:G, Çankaya, Ankara",
+    "phone": "",
+    "email": "info@viseur.ai",
+    "website": "https://www.viseur.ai/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.viseur.ai/images/hero-home-image.png",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Egelog Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Denizli",
+    "location": "Hacıeyüplü Mah. 7503. Sok. No:13, Nakliyeciler Sitesi Dk:46, Merkezefendi, Denizli",
+    "phone": "+90 258 268 33 23",
+    "email": "info@egeloglojistik.com",
+    "website": "https://www.egeloglojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.egeloglojistik.com/icerikResimler/35_42d43935b90e0829cabe88090a6f3f4220241223153425.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Yurt içi komple ve parsiyel yük taşımacılığı ile ambar hizmeti.",
+      "en": "Domestic full and partial truckload freight and depot services.",
+      "sr": "Domaći puni i zbirni drumski prevoz tereta i usluge skladišta."
+    }
   }
 ]
