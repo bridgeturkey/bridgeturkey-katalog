@@ -14691,5 +14691,59 @@
       "sr": "Snabdevanje rasvetom, kablovima i elektroinstalacionim materijalom."
     },
     "image": "https://www.beselk.com/media/gallery/BES-Ayd%C4%B1nlatma-01.png"
+  },
+  {
+    "name": "Dökteam Döküm",
+    "website": "https://dokteamdokum.com/",
+    "phone": "+90 541 840 40 95",
+    "email": "info@dokteamdokum.com",
+    "location": "Güldiken OSB Mah. OSB Aşıkpaşa Cad. No:30, Merkez, Kırşehir",
+    "province": "Kırşehir",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "services": {
+      "tr": "Makine, tarım ve inşaat için pik ve sfero döküm parçalar.",
+      "en": "Grey and ductile iron castings for machinery, agriculture and construction.",
+      "sr": "Delovi od sivog i nodularnog liva za mašine, poljoprivredu i građevinarstvo."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dokteamdokum.com/img/tesisimiz/dokteam-tesisimiz-2.jpg"
+  },
+  {
+    "name": "Ritim Technologies",
+    "website": "https://www.ritimtechnologies.com/",
+    "phone": "+90 540 007 48 46",
+    "email": "info@ritimtechnologies.com",
+    "location": "İvedik OSB 1450. Sok. No:67, Yenimahalle, Ankara",
+    "province": "Ankara",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "services": {
+      "tr": "Elektronik kart montajı ve seri üretim hizmetleri.",
+      "en": "Electronic circuit board assembly and series production.",
+      "sr": "Montaža elektronskih štampanih ploča i serijska proizvodnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ritimtechnologies.com/storage/media/cekim/ritim-fabrika-bina.webp"
+  },
+  {
+    "name": "Adda Home Mobilya",
+    "website": "https://www.addahome.com.tr/",
+    "phone": "+90 228 202 11 76",
+    "email": "bozuyuk@addahome.com.tr",
+    "location": "İsmet İnönü Cad. No:85, Bozüyük, Bilecik",
+    "province": "Bilecik",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "services": {
+      "tr": "Oturma, yatak ve yemek odası mobilyaları.",
+      "en": "Living room, bedroom and dining furniture.",
+      "sr": "Nameštaj za dnevne, spavaće i trpezarijske prostorije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.addahome.com.tr/bozuyuk.png"
   }
 ]

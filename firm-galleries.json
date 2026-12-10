@@ -23755,5 +23755,59 @@
         "source": "https://www.beselk.com/galeri.html"
       }
     ]
+  },
+  "dokteam dokum|dokteamdokum.com": {
+    "kind": "product",
+    "source": "https://dokteamdokum.com/medya",
+    "photos": [
+      {
+        "src": "https://dokteamdokum.com/img/tesisimiz/dokteam-tesisimiz-2.jpg",
+        "source": "https://dokteamdokum.com/medya"
+      },
+      {
+        "src": "https://dokteamdokum.com/img/tesisimiz/dokteam-tesisimiz-3.jpg",
+        "source": "https://dokteamdokum.com/medya"
+      },
+      {
+        "src": "https://dokteamdokum.com/img/tesisimiz/dokteam-tesisimiz-4.jpg",
+        "source": "https://dokteamdokum.com/medya"
+      },
+      {
+        "src": "https://dokteamdokum.com/img/tesisimiz/dokteam-tesisimiz-6.jpg",
+        "source": "https://dokteamdokum.com/medya"
+      }
+    ]
+  },
+  "ritim technologies|ritimtechnologies.com": {
+    "kind": "product",
+    "source": "https://www.ritimtechnologies.com/",
+    "photos": [
+      {
+        "src": "https://www.ritimtechnologies.com/storage/media/cekim/ritim-fabrika-bina.webp",
+        "source": "https://www.ritimtechnologies.com/"
+      },
+      {
+        "src": "https://www.ritimtechnologies.com/storage/media/cekim/ritim-smt-lehim-mikroskop.jpg",
+        "source": "https://www.ritimtechnologies.com/"
+      },
+      {
+        "src": "https://www.ritimtechnologies.com/storage/media/wp/2026/05/01-2.webp",
+        "source": "https://www.ritimtechnologies.com/"
+      },
+      {
+        "src": "https://www.ritimtechnologies.com/storage/media/wp/2026/05/02-2-nf.webp",
+        "source": "https://www.ritimtechnologies.com/"
+      }
+    ]
+  },
+  "adda home mobilya|addahome.com.tr": {
+    "kind": "product",
+    "source": "https://www.addahome.com.tr/ic/iletisim",
+    "photos": [
+      {
+        "src": "https://www.addahome.com.tr/bozuyuk.png",
+        "source": "https://www.addahome.com.tr/ic/iletisim"
+      }
+    ]
   }
 }
