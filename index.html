@@ -645,12 +645,6 @@ const BT_SERVICE_PHOTOS={
     "#e8d9c1",
     "50% 44%"
   ],
-  "iyzico": [
-    "./kurumsal-gorseller/iyzico-link.webp",
-    "cover",
-    "#e8e1d7",
-    "44% 50%"
-  ],
   "Logo İşbaşı": [
     "./kurumsal-gorseller/logo-isbasi.webp",
     "contain",
@@ -715,7 +709,7 @@ const BT_SERVICE_PHOTOS={
 const BT_SERVICE_LIST=[
  ["ENUYGUN Kurumsal","https://www.enuygun.com/kurumsal/",["İş Seyahati","Şirketler için uçuş, otel ve seyahat yönetimi."],["Business travel","Flights, hotels and business travel management."],["Poslovna putovanja","Letovi, hoteli i upravljanje poslovnim putovanjima."]],
  ["DHL Express","https://www.dhl.com/tr-tr/home/isletmeler-icin-dhl.html",["Uluslararası Kargo","İşletmeler için uluslararası gönderi seçenekleri."],["International shipping","International shipping options for businesses."],["Međunarodne pošiljke","Opcije međunarodne dostave za firme."]],
- ["iyzico","https://www.iyzico.com/isim-icin/link-ile-odeme-al",["Dijital Tahsilat","Ödeme bağlantısı oluşturma ve paylaşma."],["Digital payments","Create and share payment links."],["Digitalna naplata","Kreirajte i delite linkove za plaćanje."]],
+ null, // This service slot is available for advertising.
  ["Logo İşbaşı","https://www.logo.com.tr/urun/logo-isbasi",["İşletme Yazılımı","E-fatura ve bulut tabanlı ön muhasebe."],["Business software","E-invoicing and cloud accounting tools."],["Poslovni softver","E-fakture i alati za računovodstvo u oblaku."]],
  ["Tüyap Fuarcılık","https://tuyap.com.tr/fuar-takvimi",["Fuar ve Etkinlikler","Sektörünüze uygun fuarları takvimden inceleyin."],["Trade fairs and events","Explore the calendar for fairs in your industry."],["Sajmovi i događaji","Pogledajte kalendar sajmova za svoju delatnost."]],
  ["Euroway Lojistik","https://eurowaylojistik.com/",["Karayolu Taşımacılığı","Türkiye ile Avrupa arasında uluslararası lojistik."],["Road freight","International logistics between Türkiye and Europe."],["Drumski transport","Međunarodna logistika između Turske i Evrope."]],
@@ -753,11 +747,12 @@ function renderAds(){
  $('wtb-rotator').setAttribute('aria-label',c.region);
  dots.setAttribute('aria-label',c.dots);
  const invite=()=>campaignCard(c,{kind:"invite",eyebrow:c.invite,title:c.inviteName,desc:c.inviteDesc,cta:c.inviteCta,href:BT_AD_CONTACT,media:'<span class="bt-campaign__frame">+</span>'});
+ const serviceSlot=row=>row?serviceCampaign(row):invite();
  const cards=[
   campaignCard(c,{kind:"brand",eyebrow:c.brand,title:c.name,desc:c.desc,cta:c.cta,href:"https://wa.me/381665882730?text="+encodeURIComponent(c.joinMessage),media:'<img src="./rota-full.webp" alt="" decoding="async" fetchpriority="high">'}),
-  ...BT_SERVICE_LIST.slice(0,6).map(serviceCampaign),
+  ...BT_SERVICE_LIST.slice(0,6).map(serviceSlot),
   invite(),
-  ...BT_SERVICE_LIST.slice(6).map(serviceCampaign),
+  ...BT_SERVICE_LIST.slice(6).map(serviceSlot),
   invite()
  ];
  slides.innerHTML=cards.map((m,i)=>`<div class="wtb-slide${i===0?' active':''}" data-wtb-ad="${i}" aria-hidden="${i!==0}"${i!==0?' inert':''}>${m}</div>`).join('');
