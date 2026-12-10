@@ -23557,5 +23557,53 @@
         "source": "https://tamsaelektronik.com/hizmetlerimiz/"
       }
     ]
+  },
+  "ovec reklam|ovecreklam.com": {
+    "kind": "project",
+    "source": "https://ovecreklam.com/",
+    "photos": [
+      {
+        "src": "https://ovecreklam.com/images/ovec-projects/p083-sari-motors.webp",
+        "source": "https://ovecreklam.com/"
+      },
+      {
+        "src": "https://ovecreklam.com/images/ovec-projects/p092-moritech-fuar-standi.webp",
+        "source": "https://ovecreklam.com/"
+      },
+      {
+        "src": "https://ovecreklam.com/images/ovec-projects/p030-ares-store.webp",
+        "source": "https://ovecreklam.com/"
+      },
+      {
+        "src": "https://ovecreklam.com/images/ovec-projects/p020-derler.webp",
+        "source": "https://ovecreklam.com/"
+      },
+      {
+        "src": "https://ovecreklam.com/images/ovec-projects/p048-dgc-elektronik.webp",
+        "source": "https://ovecreklam.com/"
+      },
+      {
+        "src": "https://ovecreklam.com/images/ovec-projects/p070-grand-dukkan.webp",
+        "source": "https://ovecreklam.com/"
+      }
+    ]
+  },
+  "sentez reklam · tabela.net|tabela.net": {
+    "kind": "project",
+    "source": "https://tabela.net/",
+    "photos": [
+      {
+        "src": "https://tabela.net/wp-content/uploads/2026/08/istanbul-tabela-imalat-fabrikasi-sentez-reklam-tabela-net.avif",
+        "source": "https://tabela.net/"
+      },
+      {
+        "src": "https://tabela.net/wp-content/uploads/2026/08/kutu-harf-tabela-imalati-pleksi-krom-tabela-net.avif",
+        "source": "https://tabela.net/"
+      },
+      {
+        "src": "https://tabela.net/wp-content/uploads/2026/08/kutu-harf-tabela-montaji-tabelaci-istanbul-tabela-net.avif",
+        "source": "https://tabela.net/"
+      }
+    ]
   }
 }

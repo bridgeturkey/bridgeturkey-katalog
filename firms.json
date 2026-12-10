@@ -14522,5 +14522,43 @@
     "profile": "",
     "image": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-8.jpg",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır."
+  },
+  {
+    "name": "Ovec Reklam",
+    "website": "https://ovecreklam.com/",
+    "phone": "+90 554 113 05 92",
+    "email": "ovecreklam@gmail.com",
+    "location": "Karlıbayır Mah. Zara Sk. No:9 D:A, Arnavutköy, İstanbul",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "İstanbul",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Işıklı tabela, mağaza cephesi, menü panosu ve fuar standı uygulamaları.",
+      "en": "Illuminated signage, storefront signs, menu boards and exhibition stands.",
+      "sr": "Svetleće reklame, natpisi za izloge, meniji i sajamski štandovi."
+    },
+    "image": "https://ovecreklam.com/images/ovec-projects/p083-sari-motors.webp"
+  },
+  {
+    "name": "Sentez Reklam · Tabela.net",
+    "website": "https://tabela.net/",
+    "phone": "+90 216 661 70 70",
+    "email": "satis@tabela.net",
+    "location": "Ferhatpaşa Mah. Mareşal Fevzi Çakmak Cad. No:98, Ataşehir, İstanbul",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "İstanbul",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Kutu harf, ışıklı tabela, totem ve kurumsal cephe üretimi.",
+      "en": "Channel letters, illuminated signs, pylons and branded façades.",
+      "sr": "Izrada reljefnih slova, svetlećih natpisa, totema i poslovnih fasada."
+    },
+    "image": "https://tabela.net/wp-content/uploads/2026/08/istanbul-tabela-imalat-fabrikasi-sentez-reklam-tabela-net.avif"
   }
 ]
