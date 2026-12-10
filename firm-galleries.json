@@ -22373,5 +22373,99 @@
         "source": "https://www.yavuzlardirek.com.tr/"
       }
     ]
+  },
+  "avizella aydinlatma|avizella.com.tr": {
+    "kind": "project",
+    "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri",
+    "photos": [
+      {
+        "src": "https://avizella.com.tr//Resim/Dosyalar/fab2.jpeg",
+        "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri"
+      },
+      {
+        "src": "https://avizella.com.tr//Resim/Dosyalar/fab1.jpeg",
+        "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri"
+      },
+      {
+        "src": "https://avizella.com.tr//Resim/Dosyalar/fab%20bakan1.jpeg",
+        "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri"
+      }
+    ]
+  },
+  "bartin mobilya servisi|bartinmobilyaservisi.com": {
+    "kind": "project",
+    "source": "https://www.bartinmobilyaservisi.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.bartinmobilyaservisi.com/uploads/WhatsApp%20Image%202022-08-04%20at%2019.06.17%20(1).jpeg",
+        "source": "https://www.bartinmobilyaservisi.com/galeri.html"
+      },
+      {
+        "src": "https://www.bartinmobilyaservisi.com/uploads/WhatsApp%20Image%202022-08-04%20at%2019.06.16%20(1).jpeg",
+        "source": "https://www.bartinmobilyaservisi.com/galeri.html"
+      },
+      {
+        "src": "https://www.bartinmobilyaservisi.com/uploads/WhatsApp%20Image%202022-08-04%20at%2019.06.17%20(2).jpeg",
+        "source": "https://www.bartinmobilyaservisi.com/galeri.html"
+      }
+    ]
+  },
+  "nasyonel endustriyel mutfak|nasyonelmutfak.com.tr": {
+    "kind": "project",
+    "source": "https://www.nasyonelmutfak.com.tr/referanslar/",
+    "photos": [
+      {
+        "src": "https://www.nasyonelmutfak.com.tr/wp-content/uploads/2024/04/ozcanlar-kofte-tekirdag6.jpg",
+        "source": "https://www.nasyonelmutfak.com.tr/referanslar/"
+      }
+    ]
+  },
+  "metu makina|metumakina.com": {
+    "kind": "product",
+    "source": "https://metumakina.com/",
+    "photos": [
+      {
+        "src": "https://metumakina.com/wp-content/uploads/2024/05/cnc-kalite-kontrol-02.jpg?id=548",
+        "source": "https://metumakina.com/"
+      },
+      {
+        "src": "https://metumakina.com/wp-content/uploads/2026/07/pump-metu-009.png",
+        "source": "https://metumakina.com/"
+      },
+      {
+        "src": "https://metumakina.com/wp-content/uploads/2026/07/pump-metu-007.png",
+        "source": "https://metumakina.com/"
+      },
+      {
+        "src": "https://metumakina.com/wp-content/uploads/2026/07/pump-metu-004.png",
+        "source": "https://metumakina.com/"
+      },
+      {
+        "src": "https://metumakina.com/wp-content/uploads/2026/07/pump-metu-003.png",
+        "source": "https://metumakina.com/"
+      },
+      {
+        "src": "https://metumakina.com/wp-content/uploads/2026/07/pump-metu-001.png",
+        "source": "https://metumakina.com/"
+      }
+    ]
+  },
+  "tms makina|tmsmakina.com.tr": {
+    "kind": "product",
+    "source": "https://www.tmsmakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.tmsmakina.com.tr/wp-content/uploads/2024/09/438165876_978752974251078_2814786783867574105_n.jpg",
+        "source": "https://www.tmsmakina.com.tr/"
+      },
+      {
+        "src": "https://www.tmsmakina.com.tr/wp-content/uploads/2022/05/WhatsApp-Image-2022-05-07-at-14.28.14.jpeg",
+        "source": "https://www.tmsmakina.com.tr/"
+      },
+      {
+        "src": "https://www.tmsmakina.com.tr/wp-content/uploads/2024/09/GYOTIN-1.png",
+        "source": "https://www.tmsmakina.com.tr/galeri/"
+      }
+    ]
   }
 }

@@ -13438,5 +13438,72 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.yavuzlardirek.com.tr/wp-content/uploads/2020/03/s1.jpg",
     "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Avizella Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Amasya",
+    "location": "Kümbethatun Mah. Küçük Sanayi Sitesi 8. Blok No:306, Merzifon, Amasya",
+    "phone": "+90 358 505 00 98",
+    "email": "bilgi@avizella.com",
+    "website": "https://avizella.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avizella.com.tr//Resim/Dosyalar/fab2.jpeg",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Bartın Mobilya Servisi",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bartın",
+    "location": "Kemerköprü Mah. Salamoğlu Sok. No:6, Merkez, Bartın",
+    "phone": "+90 534 543 05 96",
+    "email": "",
+    "website": "https://www.bartinmobilyaservisi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bartinmobilyaservisi.com/uploads/WhatsApp%20Image%202022-08-04%20at%2019.06.17%20(1).jpeg"
+  },
+  {
+    "name": "Nasyonel Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Tekirdağ",
+    "location": "Hatip Mah. Ali Osman Çelebi Blv. Nasyonel Plaza No:8/1A, Çorlu, Tekirdağ",
+    "phone": "+90 282 654 72 72",
+    "email": "info@nasyonelmutfak.com.tr",
+    "website": "https://www.nasyonelmutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nasyonelmutfak.com.tr/wp-content/uploads/2024/04/ozcanlar-kofte-tekirdag6.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Metu Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Tokat",
+    "location": "Güneş Mah. Gaziosmanpaşa Cad. No:193, Turhal, Tokat",
+    "phone": "",
+    "email": "info@metumakina.com",
+    "website": "https://metumakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://metumakina.com/wp-content/uploads/2024/05/cnc-kalite-kontrol-02.jpg?id=548"
+  },
+  {
+    "name": "TMS Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kütahya",
+    "location": "Çukurköy Sanayi Sitesi 1. Cad. No:2/4, Tavşanlı, Kütahya",
+    "phone": "+90 274 616 00 66",
+    "email": "info@tmsmakina.com.tr",
+    "website": "https://www.tmsmakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tmsmakina.com.tr/wp-content/uploads/2024/09/438165876_978752974251078_2814786783867574105_n.jpg"
   }
 ]
