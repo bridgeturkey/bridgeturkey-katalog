@@ -13350,7 +13350,7 @@
     "province": "Sivas",
     "location": "Sivas",
     "phone": "+90 346 225 00 00",
-    "email": "",
+    "email": "info@4bgrup.com",
     "website": "https://4bgrup.com/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -14190,6 +14190,44 @@
       "tr": "Otel, restoran ve kafeler için endüstriyel mutfak, kahve ve bar ekipmanları tedariki.",
       "en": "Commercial kitchen, coffee and bar equipment for hotels, restaurants and cafés.",
       "sr": "Nabavka profesionalne kuhinjske i barske opreme i aparata za kafu za hotele, restorane i kafiće."
+    }
+  },
+  {
+    "name": "Erginoks Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Adana",
+    "location": "Söğütlü Mah. Turhan Cemal Beriker Blv. No:666/A, Seyhan, Adana",
+    "phone": "+90 322 441 01 02",
+    "email": "info@erginoks.com",
+    "website": "https://www.erginoks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erginoks.com/wp-content/uploads/2020/05/WhatsApp-Image-2020-05-21-at-12.32.20.jpeg",
+    "services": {
+      "tr": "Profesyonel mutfak projelendirme, paslanmaz ekipman imalatı ve mutfak kurulumu.",
+      "en": "Commercial kitchen planning, stainless steel equipment manufacturing and kitchen installation.",
+      "sr": "Projektovanje profesionalnih kuhinja, proizvodnja opreme od nerđajućeg čelika i montaža kuhinja."
+    }
+  },
+  {
+    "name": "Kulaç Plastik · Klassy",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "province": "İstanbul",
+    "location": "İkitelli OSB Mah. Pik Dökümcüler B1 Blok No:3, Başakşehir, İstanbul",
+    "phone": "+90 212 659 48 85",
+    "email": "info@kulacplastic.com",
+    "website": "https://klassy.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://klassy.com.tr/wp-content/uploads/2026/02/IMG_0188-scaled.jpeg",
+    "services": {
+      "tr": "Plastik saklama kapları, mutfak gereçleri, sepet ve ev düzenleme ürünleri imalatı.",
+      "en": "Manufacturing plastic storage containers, kitchenware, baskets and home organization products.",
+      "sr": "Proizvodnja plastičnih posuda za odlaganje, kuhinjskog pribora, korpi i proizvoda za organizaciju doma."
     }
   }
 ]

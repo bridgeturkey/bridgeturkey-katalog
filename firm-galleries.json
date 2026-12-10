@@ -23233,5 +23233,45 @@
         "source": "https://www.mutfak10.com/"
       }
     ]
+  },
+  "erginoks endustriyel mutfak|erginoks.com": {
+    "kind": "project",
+    "source": "https://www.erginoks.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.erginoks.com/wp-content/uploads/2020/05/WhatsApp-Image-2020-05-21-at-12.32.20.jpeg",
+        "source": "https://www.erginoks.com/projects/tayseb-toros-tarim-yumurtalik-serbest-bolge/"
+      },
+      {
+        "src": "https://www.erginoks.com/wp-content/uploads/2020/05/WhatsApp-Image-2020-05-21-at-12.31.22-2.jpeg",
+        "source": "https://www.erginoks.com/projects/tayseb-toros-tarim-yumurtalik-serbest-bolge/"
+      },
+      {
+        "src": "https://www.erginoks.com/wp-content/uploads/2020/05/WhatsApp-Image-2020-05-18-at-12.26.24-2.jpeg",
+        "source": "https://www.erginoks.com/projects/baba-kebap/"
+      },
+      {
+        "src": "https://www.erginoks.com/wp-content/uploads/2018/06/KONTEYNER-MUTFAK-540x440.jpg",
+        "source": "https://www.erginoks.com/projects/konteyner-mutfak/"
+      },
+      {
+        "src": "https://www.erginoks.com/wp-content/uploads/2018/06/ADANA-%C5%9EEH%C4%B0R-HASTANES%C4%B01-580x440.jpg",
+        "source": "https://www.erginoks.com/projects/adana-sehir-hastanesi1/"
+      }
+    ]
+  },
+  "kulac plastik · klassy|klassy.com.tr": {
+    "kind": "product",
+    "source": "https://klassy.com.tr/",
+    "photos": [
+      {
+        "src": "https://klassy.com.tr/wp-content/uploads/2026/02/IMG_0188-scaled.jpeg",
+        "source": "https://klassy.com.tr/"
+      },
+      {
+        "src": "https://klassy.com.tr/wp-content/uploads/2025/07/eg_dss_06_k131-mor.webp",
+        "source": "https://klassy.com.tr/"
+      }
+    ]
   }
 }
