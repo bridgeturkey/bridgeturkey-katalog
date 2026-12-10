@@ -23105,5 +23105,67 @@
         "source": "https://www.sepasplastik.com.tr/uretim"
       }
     ]
+  },
+  "altun mimarlik|altunarch.com": {
+    "kind": "project",
+    "source": "https://www.altunarch.com/project/ng-farina-ocakbasi",
+    "photos": [
+      {
+        "src": "https://altunarch.com/uploads/gallery/gallery174-09012026-1047.jpeg",
+        "source": "https://www.altunarch.com/project/ng-farina-ocakbasi"
+      },
+      {
+        "src": "https://altunarch.com/uploads/gallery/gallery82-09012026-0811.jpeg",
+        "source": "https://www.altunarch.com/project/ng-farina-ocakbasi"
+      },
+      {
+        "src": "https://altunarch.com/uploads/gallery/gallery100-29032025-18:37.jpeg",
+        "source": "https://www.altunarch.com/project/ng-farina-ocakbasi"
+      },
+      {
+        "src": "https://altunarch.com/uploads/gallery/gallery175-09012026-1048.jpeg",
+        "source": "https://www.altunarch.com/project/ng-farina-ocakbasi"
+      },
+      {
+        "src": "https://altunarch.com/uploads/gallery/gallery176-09012026-1049.jpeg",
+        "source": "https://www.altunarch.com/project/ng-farina-ocakbasi"
+      }
+    ]
+  },
+  "aytas celik kapi|aytascelikkapi.com": {
+    "kind": "project",
+    "source": "https://aytascelikkapi.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://aytascelikkapi.com/wp-content/uploads/2026/10/aytascelikkapi2-2048x1152-1.jpg",
+        "source": "https://aytascelikkapi.com/hakkimizda/"
+      }
+    ]
+  },
+  "ktc yapi insaat|ktcyapi.com": {
+    "kind": "project",
+    "source": "https://ktcyapi.com/projeler",
+    "photos": [
+      {
+        "src": "https://ktcyapi.com/_astro/seker-fen-lisesi-1.BXObGM7S_Ks3V8.jpg",
+        "source": "https://ktcyapi.com/projeler/seker-fen-lisesi"
+      },
+      {
+        "src": "https://ktcyapi.com/_astro/turhal-toki-1.DB1YHc1v_xEmdY.jpg",
+        "source": "https://ktcyapi.com/projeler/turhal-toki"
+      },
+      {
+        "src": "https://ktcyapi.com/_astro/togu-garaj-1.Cli2Yh4W_Z1pGmIW.jpg",
+        "source": "https://ktcyapi.com/projeler/togu-garaj"
+      },
+      {
+        "src": "https://ktcyapi.com/_astro/erbaa-konut-1.C9OKnJtj_Z20S1rN.jpg",
+        "source": "https://ktcyapi.com/projeler/erbaa-konut"
+      },
+      {
+        "src": "https://ktcyapi.com/_astro/seker-fen-lisesi-2.Bh1MOQxr_5VpKE.jpg",
+        "source": "https://ktcyapi.com/projeler/seker-fen-lisesi"
+      }
+    ]
   }
 }

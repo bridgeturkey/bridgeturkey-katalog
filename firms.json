@@ -13462,7 +13462,7 @@
     "province": "Bartın",
     "location": "Kemerköprü Mah. Salamoğlu Sok. No:6, Merkez, Bartın",
     "phone": "+90 534 543 05 96",
-    "email": "",
+    "email": "ersin7444@gmail.com",
     "website": "https://www.bartinmobilyaservisi.com/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -14076,6 +14076,63 @@
       "tr": "Polietilen tarım ve sanayi filmleri, baskılı ambalaj filmleri ve torba üretimi.",
       "en": "Polyethylene agricultural and industrial films, printed packaging films and bag manufacturing.",
       "sr": "Proizvodnja polietilenskih folija za poljoprivredu i industriju, štampanih folija za ambalažu i kesa."
+    }
+  },
+  {
+    "name": "Altun Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kütahya",
+    "location": "Alipaşa Mah. Uygun Sok. No:1/1, B Blok D:10, VİP Kütahya, Merkez, Kütahya",
+    "phone": "+90 274 502 74 44",
+    "email": "info@altunmimarlik.com.tr",
+    "website": "https://www.altunarch.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://altunarch.com/uploads/gallery/gallery174-09012026-1047.jpeg",
+    "services": {
+      "tr": "Konut ve ticari mekânlar için mimari tasarım, iç mimarlık ve uygulama.",
+      "en": "Architecture, interior design and implementation for homes and commercial spaces.",
+      "sr": "Arhitektonsko projektovanje, dizajn enterijera i izvođenje za stambene i poslovne prostore."
+    }
+  },
+  {
+    "name": "Aytaş Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Osmaniye",
+    "location": "Çardak Köyü, D400 Karayolu Kenarı, Mezarlık Altı, Merkez, Osmaniye",
+    "phone": "+90 541 643 60 91",
+    "email": "info@aytascelikkapi.com",
+    "website": "https://aytascelikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aytascelikkapi.com/wp-content/uploads/2026/10/aytascelikkapi2-2048x1152-1.jpg",
+    "services": {
+      "tr": "Çelik kapı, bina giriş kapısı ve ölçüye özel kapı üretimi.",
+      "en": "Manufacturing steel doors, building entrance doors and custom-sized doors.",
+      "sr": "Proizvodnja čeličnih, ulaznih vrata za zgrade i vrata po meri."
+    }
+  },
+  {
+    "name": "KTC Yapı İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "Tokat",
+    "location": "Yeşilırmak Mah. Çeçenistan 1. Sok. No:16/A, Merkez, Tokat",
+    "phone": "+90 542 783 92 77",
+    "email": "",
+    "website": "https://ktcyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ktcyapi.com/_astro/seker-fen-lisesi-1.BXObGM7S_Ks3V8.jpg",
+    "services": {
+      "tr": "Konut ve kamu yapılarında proje yönetimi, şantiye şefliği, çelik yapı ve anahtar teslim yapım.",
+      "en": "Project management, site supervision, steel structures and turnkey construction for housing and public buildings.",
+      "sr": "Upravljanje projektima, rukovođenje gradilištem, čelične konstrukcije i gradnja po sistemu ključ u ruke za stambene i javne objekte."
     }
   }
 ]
