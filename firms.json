@@ -14302,5 +14302,42 @@
       "en": "Installation of automatic pergolas, awnings and tarpaulin systems.",
       "sr": "Montaža automatskih pergola, tendi i sistema sa ceradom."
     }
+  },
+  {
+    "name": "Milenyum Conveyor",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Giresun",
+    "location": "Pazarsuyu Köyü, 2. OSB Mevkii, 5. Cad. No:23, Bulancak, Giresun",
+    "phone": "+90 539 507 38 28",
+    "email": "info@milenyumconveyor.com",
+    "website": "https://milenyumconveyor.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://milenyumconveyor.com/images/fabrika/dis-cephe-v2.webp",
+    "services": {
+      "tr": "Talaş konveyörleri, endüstriyel taşıma ve filtrasyon sistemleri imalatı.",
+      "en": "Manufacturing chip conveyors and industrial conveying and filtration systems.",
+      "sr": "Proizvodnja transportera za strugotinu i industrijskih transportnih i filtracionih sistema."
+    }
+  },
+  {
+    "name": "İdea Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Düzce",
+    "location": "Şehit Murat Demir Mah., Düzce Cad. No:13, Merkez, Düzce",
+    "phone": "+90 543 440 98 04",
+    "email": "info@ideapeyzaj.com",
+    "website": "https://www.ideapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ideapeyzaj.com/assets/images/zer20life206-2030x1523.jpg",
+    "services": {
+      "tr": "Peyzaj tasarımı, saha uygulaması, otomatik sulama ve bahçe bakımı.",
+      "en": "Landscape design and installation, automated irrigation and garden maintenance.",
+      "sr": "Projektovanje i uređenje pejzaža, automatsko navodnjavanje i održavanje vrtova."
+    }
   }
 ]

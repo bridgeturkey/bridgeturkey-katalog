@@ -23337,5 +23337,45 @@
         "source": "https://karadeniztente.com/otomatik-pergola-sistemi/"
       }
     ]
+  },
+  "milenyum conveyor|milenyumconveyor.com": {
+    "kind": "product",
+    "source": "https://milenyumconveyor.com/hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://milenyumconveyor.com/images/fabrika/dis-cephe-v2.webp",
+        "source": "https://milenyumconveyor.com/hakkimizda.html"
+      },
+      {
+        "src": "https://milenyumconveyor.com/images/fabrika/uretim-holu-1.webp",
+        "source": "https://milenyumconveyor.com/hakkimizda.html"
+      }
+    ]
+  },
+  "idea peyzaj|ideapeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.ideapeyzaj.com/neler-yaptik.html",
+    "photos": [
+      {
+        "src": "https://www.ideapeyzaj.com/assets/images/zer20life206-2030x1523.jpg",
+        "source": "https://www.ideapeyzaj.com/neler-yaptik.html"
+      },
+      {
+        "src": "https://www.ideapeyzaj.com/assets/images/zer20life208-2030x1523.jpeg",
+        "source": "https://www.ideapeyzaj.com/neler-yaptik.html"
+      },
+      {
+        "src": "https://www.ideapeyzaj.com/assets/images/fethiye20ahama20living20otel204-1188x1584.jpg",
+        "source": "https://www.ideapeyzaj.com/neler-yaptik.html"
+      },
+      {
+        "src": "https://www.ideapeyzaj.com/assets/images/fethiye20ahama20living20otel2015-574x673.jpg",
+        "source": "https://www.ideapeyzaj.com/neler-yaptik.html"
+      },
+      {
+        "src": "https://www.ideapeyzaj.com/assets/images/olivier205-574x765.jpg",
+        "source": "https://www.ideapeyzaj.com/neler-yaptik.html"
+      }
+    ]
   }
 }
