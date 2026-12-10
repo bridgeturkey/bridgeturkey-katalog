@@ -14284,5 +14284,23 @@
       "en": "Electronic board design, embedded software and prototype development.",
       "sr": "Dizajn elektronskih ploča, ugrađeni softver i razvoj prototipa."
     }
+  },
+  {
+    "name": "Karadeniz Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Bursa",
+    "location": "Yunuseli Mah. Kamelya Cad. No:4A, Osmangazi, Bursa",
+    "phone": "+90 224 453 00 53",
+    "email": "info@karadeniztente.com",
+    "website": "https://karadeniztente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karadeniztente.com/wp-content/uploads/2024/01/otomatik_pergola_sistemleri-14.jpeg",
+    "services": {
+      "tr": "Otomatik pergola, tente ve branda uygulamaları.",
+      "en": "Installation of automatic pergolas, awnings and tarpaulin systems.",
+      "sr": "Montaža automatskih pergola, tendi i sistema sa ceradom."
+    }
   }
 ]
