@@ -1,5 +1,5 @@
 /* Run from the repository: node scripts/build-sector-guides.cjs
- * Reads live catalogue data and regenerates both crawlable HTML guides.
+ * Regenerates crawlable HTML sector guides and the sector hub from catalogue data.
  * Does not change the catalogue, sitemap or search settings.
  */
 'use strict';
@@ -159,7 +159,7 @@ ${cards?`<section class="guide-examples" aria-labelledby="ornekler">
  <ol>${checklist}</ol>
 </section>
 </main>
-<footer><div class="wrap footer-inner"><p>RotaFirma, Türkiye’deki firmaları alıcılarla buluşturan bir firma rehberidir. Satış ya da teklif koşullarını doğrudan ilgili firmayla görüşün.</p><nav aria-label="Diğer bağlantılar"><a href="../../">Tüm firma kataloğu</a><a href="../">16 sektörün tamamı</a>${others.map(g=>`<a href="../${e(g.slug)}/">${e(g.name)} rehberi</a>`).join('')}</nav></div></footer>
+<footer><div class="wrap footer-inner"><p>RotaFirma, Türkiye’deki firmaları alıcılarla buluşturan bir firma rehberidir. Satış ya da teklif koşullarını doğrudan ilgili firmayla görüşün.</p><nav aria-label="Diğer bağlantılar"><a href="../../">Tüm firma kataloğu</a><a href="../">Tüm sektör rehberleri</a>${others.map(g=>`<a href="../${e(g.slug)}/">${e(g.name)} rehberi</a>`).join('')}</nav></div></footer>
 <script defer src="../rehber.js"></script>
 </body>
 </html>
