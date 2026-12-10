@@ -22959,5 +22959,107 @@
         "source": "https://shop.palamidas.com/"
       }
     ]
+  },
+  "erdem soft tekstil|erdemsofttextile.com": {
+    "kind": "product",
+    "source": "https://www.erdemsofttextile.com/",
+    "photos": [
+      {
+        "src": "https://www.erdemsofttextile.com/images/main-slider/09.jpg",
+        "source": "https://www.erdemsofttextile.com/"
+      },
+      {
+        "src": "https://www.erdemsofttextile.com/images/hakkimizda/hakkimizda.jpg",
+        "source": "https://www.erdemsofttextile.com/hakkimizda"
+      },
+      {
+        "src": "https://www.erdemsofttextile.com/images/main-slider/02.jpg",
+        "source": "https://www.erdemsofttextile.com/"
+      },
+      {
+        "src": "https://www.erdemsofttextile.com/images/main-slider/08.jpg",
+        "source": "https://www.erdemsofttextile.com/"
+      }
+    ]
+  },
+  "ozgun grup dokuma ve boya evi|ozgungrup.com": {
+    "kind": "project",
+    "source": "https://www.ozgungrup.com/",
+    "photos": [
+      {
+        "src": "https://www.ozgungrup.com/wp-content/uploads/2022/01/ozgun-grup-dokuma.jpg",
+        "source": "https://www.ozgungrup.com/"
+      },
+      {
+        "src": "https://www.ozgungrup.com/wp-content/uploads/2022/01/ozgun-grup-orme-boyahane.jpg",
+        "source": "https://www.ozgungrup.com/"
+      },
+      {
+        "src": "https://www.ozgungrup.com/wp-content/uploads/2022/01/ozgungrup-kumas-kalite-kontrol.jpg",
+        "source": "https://www.ozgungrup.com/"
+      },
+      {
+        "src": "https://www.ozgungrup.com/wp-content/uploads/2022/02/uretim-hizmetlerimiz-ozgun-grup.jpg",
+        "source": "https://www.ozgungrup.com/"
+      }
+    ]
+  },
+  "denizli home textile|tr.denizlihometex.com": {
+    "kind": "product",
+    "source": "https://tr.denizlihometex.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/7b3e98_e6b5ba69ea314d2bbe0c491c9d6f2010~mv2.jpg",
+        "source": "https://tr.denizlihometex.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/7b3e98_10ccd6e1d67f4034ae1e3853156bff66~mv2.jpg",
+        "source": "https://tr.denizlihometex.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/7b3e98_6e8c80ff31d443a292b9109c347e7bba~mv2.jpg",
+        "source": "https://tr.denizlihometex.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/7b3e98_7c316603477f4459ba1c29431f8463bd~mv2.jpg",
+        "source": "https://tr.denizlihometex.com/"
+      }
+    ]
+  },
+  "modew membran ve yapi kimyasallari|modew.com.tr": {
+    "kind": "product",
+    "source": "https://modew.com.tr/tr/kurumsal",
+    "photos": [
+      {
+        "src": "https://modew.com.tr/uploads/app/photos/webp/breadcrumb/kurumsal-breadcrumb.webp",
+        "source": "https://modew.com.tr/tr/kurumsal"
+      },
+      {
+        "src": "https://modew.com.tr/uploads/app/photos/webp/membran/Par4000k/par4000k-2.webp",
+        "source": "https://modew.com.tr/"
+      }
+    ]
+  },
+  "basbug oto yedek parca|basbug.com.tr": {
+    "kind": "project",
+    "source": "https://basbug.com.tr/tr/haber/automechanika-istanbul-2026ya-katildik",
+    "photos": [
+      {
+        "src": "https://basbug.com.tr/uploads/post_images/2026/07/1782889609_6a44bc893622f.jpg",
+        "source": "https://basbug.com.tr/tr/haber/automechanika-istanbul-2026ya-katildik"
+      },
+      {
+        "src": "https://basbug.com.tr/uploads/2026/07/1782889598_6a44bc7e04b10.jpeg",
+        "source": "https://basbug.com.tr/tr/haber/automechanika-istanbul-2026ya-katildik"
+      },
+      {
+        "src": "https://basbug.com.tr/uploads/post_images/2026/07/1782889609_6a44bc8985456.jpg",
+        "source": "https://basbug.com.tr/tr/haber/automechanika-istanbul-2026ya-katildik"
+      },
+      {
+        "src": "https://basbug.com.tr/uploads/post_images/2026/07/1782889609_6a44bc892464f.jpg",
+        "source": "https://basbug.com.tr/tr/haber/automechanika-istanbul-2026ya-katildik"
+      }
+    ]
   }
 }

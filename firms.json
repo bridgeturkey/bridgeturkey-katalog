@@ -13548,7 +13548,7 @@
     "province": "Kocaeli",
     "location": "Ovacık Mah. Limonlu Sok. No:1, Başiskele, Kocaeli",
     "phone": "+90 533 030 44 33",
-    "email": "",
+    "email": "aselpeyzajproje@gmail.com",
     "website": "https://www.aselpeyzaj.com/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -13944,6 +13944,101 @@
       "tr": "Soğuk sıkım zeytinyağı, sofralık zeytin ve fason dolum.",
       "en": "Cold-pressed olive oil, table olives and contract bottling.",
       "sr": "Hladno ceđeno maslinovo ulje, stone masline i uslužno flaširanje."
+    }
+  },
+  {
+    "name": "Erdem Soft Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Gaziantep",
+    "location": "Başpınar 4. Organize Sanayi Bölgesi, M. Lütfullah Bilgin Blv. No:13, Gaziantep",
+    "phone": "+90 342 337 91 42",
+    "email": "info@erdemsofttextile.com",
+    "website": "https://www.erdemsofttextile.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erdemsofttextile.com/images/main-slider/09.jpg",
+    "services": {
+      "tr": "Şönil, fantezi ve tekstüre iplik üretimi.",
+      "en": "Manufacturing chenille, fancy and textured yarns.",
+      "sr": "Proizvodnja šenil, dekorativnog i teksturiranog prediva."
+    }
+  },
+  {
+    "name": "Özgün Grup Dokuma ve Boya Evi",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Bursa",
+    "location": "İnegöl OSB 2. Cad. No:26, İnegöl, Bursa",
+    "phone": "+90 224 714 94 81",
+    "email": "info@ozgungrup.com",
+    "website": "https://www.ozgungrup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozgungrup.com/wp-content/uploads/2022/01/ozgun-grup-dokuma.jpg",
+    "services": {
+      "tr": "Kumaş dokuma, boyama, terbiye ve baskı.",
+      "en": "Fabric weaving, dyeing, finishing and printing.",
+      "sr": "Tkanje, bojenje, dorada i štampa tkanina."
+    }
+  },
+  {
+    "name": "Denizli Home Textile",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Denizli",
+    "location": "Organize Sanayi Bölgesi 2. Bölge No:2, Denizli",
+    "phone": "+90 258 269 16 23",
+    "email": "info@denizlihometex.com",
+    "website": "https://tr.denizlihometex.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/7b3e98_e6b5ba69ea314d2bbe0c491c9d6f2010~mv2.jpg",
+    "services": {
+      "tr": "Havlu, bornoz ve ev tekstili üretimi.",
+      "en": "Towel, bathrobe and home textile manufacturing.",
+      "sr": "Proizvodnja peškira, bademantila i kućnog tekstila."
+    }
+  },
+  {
+    "name": "Modew Membran ve Yapı Kimyasalları",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "Batman",
+    "location": "Siirt Yolu üzeri 12. km, Batman",
+    "phone": "+90 850 888 24 44",
+    "email": "info@modew.com.tr",
+    "website": "https://modew.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://modew.com.tr/uploads/app/photos/webp/breadcrumb/kurumsal-breadcrumb.webp",
+    "services": {
+      "tr": "Su yalıtım membranları ve yapı kimyasalları üretimi.",
+      "en": "Manufacturing waterproofing membranes and construction chemicals.",
+      "sr": "Proizvodnja hidroizolacionih membrana i građevinske hemije."
+    }
+  },
+  {
+    "name": "Başbuğ Oto Yedek Parça",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport",
+    "province": "Kayseri",
+    "location": "Mimarsinan OSB 18. Cad. No:9, Melikgazi, Kayseri",
+    "phone": "+90 212 886 90 60",
+    "email": "info@basbug.com.tr",
+    "website": "https://www.basbug.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://basbug.com.tr/uploads/post_images/2026/07/1782889609_6a44bc893622f.jpg",
+    "services": {
+      "tr": "Otomotiv yedek parça tedariki ve Kayseri lojistik merkezi.",
+      "en": "Automotive spare parts supply and Kayseri distribution centre.",
+      "sr": "Snabdevanje auto-delovima i distributivni centar u Kajseriju."
     }
   }
 ]
