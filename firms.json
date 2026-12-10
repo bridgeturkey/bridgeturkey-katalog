@@ -14745,5 +14745,24 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.addahome.com.tr/bozuyuk.png"
+  },
+  {
+    "name": "Nisan Medikal",
+    "website": "https://www.nisanmedikal.com.tr/tr",
+    "phone": "+90 312 988 09 88",
+    "email": "bilgi@nisanmedikal.com",
+    "location": "Ostim Serhat Mah. 1125/2 Sok. No:3, Yenimahalle, Ankara",
+    "province": "Ankara",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Paslanmaz hastane ekipmanları, medikal taşıma arabaları ve hastane donatımı.",
+      "en": "Stainless hospital fixtures, medical trolleys and hospital fit-outs.",
+      "sr": "Bolnička oprema od nerđajućeg čelika, medicinska kolica i opremanje bolnica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nisanmedikal.com.tr/_thumbs/ups/images/slider/orta-slider-01-celal-bayar-26.f624.jpg"
   }
 ]

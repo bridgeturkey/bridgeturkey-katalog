@@ -23809,5 +23809,19 @@
         "source": "https://www.addahome.com.tr/ic/iletisim"
       }
     ]
+  },
+  "nisan medikal|nisanmedikal.com.tr": {
+    "kind": "project",
+    "source": "https://www.nisanmedikal.com.tr/tr",
+    "photos": [
+      {
+        "src": "https://nisanmedikal.com.tr/_thumbs/ups/images/slider/orta-slider-01-celal-bayar-26.f624.jpg",
+        "source": "https://www.nisanmedikal.com.tr/tr"
+      },
+      {
+        "src": "https://nisanmedikal.com.tr/_thumbs/ups/images/slider/slide1_(1).jpg",
+        "source": "https://www.nisanmedikal.com.tr/tr"
+      }
+    ]
   }
 }
