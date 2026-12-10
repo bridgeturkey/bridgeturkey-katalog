@@ -22669,5 +22669,57 @@
         "source": "https://www.dolphineldiven.com/dolphin-lateks-pudrasiz-muayene-eldiveni-l"
       }
     ]
+  },
+  "ascel grup|ascelgrup.com": {
+    "kind": "product",
+    "source": "https://www.ascelgrup.com/",
+    "photos": [
+      {
+        "src": "https://www.ascelgrup.com/ascel/slide/slide.jpg",
+        "source": "https://www.ascelgrup.com/"
+      },
+      {
+        "src": "https://www.ascelgrup.com/ascel/slide/slide1.jpg",
+        "source": "https://www.ascelgrup.com/"
+      },
+      {
+        "src": "https://www.ascelgrup.com/ascel/slide/slide2.jpg",
+        "source": "https://www.ascelgrup.com/"
+      },
+      {
+        "src": "https://www.ascelgrup.com/ascel/slide/slide3.jpg",
+        "source": "https://www.ascelgrup.com/"
+      }
+    ]
+  },
+  "2m elektronik|2melektronik.com.tr": {
+    "kind": "product",
+    "source": "https://www.2melektronik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.2melektronik.com.tr/yukle/urunler/large/n_2.jpg",
+        "source": "https://www.2melektronik.com.tr/"
+      },
+      {
+        "src": "https://www.2melektronik.com.tr/yukle/urunler/large/on.jpg",
+        "source": "https://www.2melektronik.com.tr/"
+      },
+      {
+        "src": "https://www.2melektronik.com.tr/yukle/urunler/large/n1.jpg",
+        "source": "https://www.2melektronik.com.tr/"
+      },
+      {
+        "src": "https://www.2melektronik.com.tr/yukle/urunler/large/n_kopya.jpg",
+        "source": "https://www.2melektronik.com.tr/"
+      },
+      {
+        "src": "https://www.2melektronik.com.tr/yukle/urunler/large/n111.jpg",
+        "source": "https://www.2melektronik.com.tr/"
+      },
+      {
+        "src": "https://www.2melektronik.com.tr/yukle/urunler/large/n1_4.jpg",
+        "source": "https://www.2melektronik.com.tr/"
+      }
+    ]
   }
 }

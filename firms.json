@@ -13677,5 +13677,32 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://dolphineldiven.tsoftstatic.com/dolphin-lateks-pudrasiz-muayene-eldiveni-l-lateks-pudrasiz-eldiven-dolphin-5996-60-O.webp",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Asçel Grup",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Hatay",
+    "location": "Maraşboğazı Mah. Merkez Sok. No:113, Antakya, Hatay",
+    "phone": "+90 326 451 20 55",
+    "email": "info@ascelgrup.com",
+    "website": "https://www.ascelgrup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ascelgrup.com/ascel/slide/slide.jpg",
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "2M Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. 10765. Sok. No:1/A, Karatay, Konya",
+    "phone": "+90 507 407 50 08",
+    "email": "info@2melektronik.com",
+    "website": "https://www.2melektronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.2melektronik.com.tr/yukle/urunler/large/n_2.jpg"
   }
 ]
