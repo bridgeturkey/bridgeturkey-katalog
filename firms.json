@@ -14153,5 +14153,43 @@
       "en": "Manufacturing compact laminate panels, sanitary cubicles and outdoor structural systems.",
       "sr": "Proizvodnja kompaktnih laminatnih panela, sanitarnih kabina i konstrukcionih sistema za eksterijer."
     }
+  },
+  {
+    "name": "Ümay Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport",
+    "province": "Bursa",
+    "location": "BOSAB, Vatan Cad. No:6/1, Kestel, Bursa",
+    "phone": "+90 224 371 39 65",
+    "email": "info@umayotomotiv.com",
+    "website": "https://umayotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://umayotomotiv.com/storageumy/2026/08/slider-umay.jpg",
+    "services": {
+      "tr": "Hafif ticari araç ve otomobiller için metal kaporta ve yedek parça üretimi.",
+      "en": "Manufacturing metal body panels and spare parts for vans and passenger vehicles.",
+      "sr": "Proizvodnja metalnih delova karoserije i rezervnih delova za laka komercijalna i putnička vozila."
+    }
+  },
+  {
+    "name": "Mutfak10",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "location": "Zafer Mah. Adile Naşit Blv., Aris Grand Tower No:30–32 K, Esenyurt, İstanbul",
+    "phone": "+90 533 036 18 82",
+    "email": "info@mutfak10.com",
+    "website": "https://www.mutfak10.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mutfak10.com/wp-content/uploads/2026/11/hostech-02.webp",
+    "services": {
+      "tr": "Otel, restoran ve kafeler için endüstriyel mutfak, kahve ve bar ekipmanları tedariki.",
+      "en": "Commercial kitchen, coffee and bar equipment for hotels, restaurants and cafés.",
+      "sr": "Nabavka profesionalne kuhinjske i barske opreme i aparata za kafu za hotele, restorane i kafiće."
+    }
   }
 ]

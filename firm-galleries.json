@@ -23197,5 +23197,41 @@
         "source": "https://www.vegayapisal.com.tr/galeri"
       }
     ]
+  },
+  "umay otomotiv|umayotomotiv.com": {
+    "kind": "product",
+    "source": "https://umayotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://umayotomotiv.com/storageumy/2026/08/slider-umay.jpg",
+        "source": "https://umayotomotiv.com/"
+      },
+      {
+        "src": "https://umayotomotiv.com/storageumy/2026/12/AO-102.png",
+        "source": "https://umayotomotiv.com/"
+      }
+    ]
+  },
+  "mutfak10|mutfak10.com": {
+    "kind": "project",
+    "source": "https://www.mutfak10.com/",
+    "photos": [
+      {
+        "src": "https://www.mutfak10.com/wp-content/uploads/2026/11/hostech-02.webp",
+        "source": "https://www.mutfak10.com/"
+      },
+      {
+        "src": "https://www.mutfak10.com/wp-content/uploads/2026/11/hostech2026-1.webp",
+        "source": "https://www.mutfak10.com/"
+      },
+      {
+        "src": "https://www.mutfak10.com/wp-content/uploads/2026/11/hostech-06.webp",
+        "source": "https://www.mutfak10.com/"
+      },
+      {
+        "src": "https://www.mutfak10.com/wp-content/uploads/2026/11/hostech-04.webp",
+        "source": "https://www.mutfak10.com/"
+      }
+    ]
   }
 }
