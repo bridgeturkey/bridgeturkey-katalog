@@ -13538,5 +13538,130 @@
       "en": "Domestic full and partial truckload freight and depot services.",
       "sr": "Domaći puni i zbirni drumski prevoz tereta i usluge skladišta."
     }
+  },
+  {
+    "name": "Asel Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Kocaeli",
+    "location": "Ovacık Mah. Limonlu Sok. No:1, Başiskele, Kocaeli",
+    "phone": "+90 533 030 44 33",
+    "email": "",
+    "website": "https://www.aselpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aselpeyzaj.com/wp-content/uploads/2025/01/asel-peyzaj-elite-premium-2-gorsel-dis.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Ata Tabela Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Trabzon",
+    "location": "Ortahisar, Trabzon",
+    "phone": "+90 555 012 76 61",
+    "email": "atatabelareklam@gmail.com",
+    "website": "https://atatabelareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atatabelareklam.com/wp-content/uploads/2022/11/limonparkresidence-01.jpg",
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Estelik Evden Eve Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Erzincan",
+    "location": "Erzincan",
+    "phone": "+90 546 907 37 17",
+    "email": "info@erzincannakliyeciler.com.tr",
+    "website": "https://www.erzincannakliyeciler.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erzincannakliyeciler.com.tr/upload/galeri_20260427_163120_0862f3501d698fb329ad.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası evden eve, asansörlü taşıma.",
+      "en": "Local and intercity household moves with exterior lift service.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava uz spoljni lift."
+    }
+  },
+  {
+    "name": "Çetiner Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Niğde",
+    "location": "Şahinali Mah. Faik Şahenk Blv. No:10/A, Merkez, Niğde",
+    "phone": "+90 388 213 25 16",
+    "email": "info@cetinernakliyat.com.tr",
+    "website": "https://cetinernakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cetinernakliyat.com.tr/Content/Images/Default/Big/4-e1898d94-7f14-4009-a5e6-ca471bc9e2f5.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve, asansörlü ve şehirlerarası taşımacılık.",
+      "en": "Household moves, lift-assisted moving and intercity transport.",
+      "sr": "Selidbe domaćinstava, usluge lifta i međugradski prevoz."
+    }
+  },
+  {
+    "name": "Kırşehir Aybar Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kırşehir",
+    "location": "Ahi Evran Mah., Merkez, Kırşehir",
+    "phone": "+90 537 312 34 47",
+    "email": "info@kirsehiraybarnakliyat.com.tr",
+    "website": "https://www.kirsehiraybarnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kirsehiraybarnakliyat.com.tr/img/kirsehir-nakliyat-faaliyet-4.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası evden eve taşımacılık ve paketleme.",
+      "en": "Local and intercity household moving and packing.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava i pakovanje."
+    }
+  },
+  {
+    "name": "Sertur Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Manisa",
+    "location": "Muradiye Organize Sanayi Bölgesi 9. OSB Sok. No:12, Yunusemre, Manisa",
+    "phone": "+90 236 214 04 46",
+    "email": "info@serturplastik.com",
+    "website": "https://serturplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://serturplastik.com/anasayfa/kalite-6_728x529_crop_thumb.jpeg%3b",
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Anı Makarna",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi 20. Cd. No:19, Merkez, Karaman",
+    "phone": "+90 338 224 12 30",
+    "email": "bilgi@animakarna.com.tr",
+    "website": "https://www.animakarna.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.animakarna.com.tr/banneryeniani/10.png"
+  },
+  {
+    "name": "ATZ Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Mersin",
+    "location": "Hal Mah. 163. Cd. No:3/A, Akdeniz, Mersin",
+    "phone": "+90 539 461 51 47",
+    "email": "info@atzbranda.com",
+    "website": "https://www.atzbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atzbranda.com/img/projeler/tente/makasl%C4%B1-tente-1.jpg"
   }
 ]
