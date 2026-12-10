@@ -23865,5 +23865,23 @@
         "source": "https://ozyurtwool.com/galeriresimleri?album=10"
       }
     ]
+  },
+  "mertler makine|mertlermakine.com": {
+    "kind": "product",
+    "source": "https://mertlermakine.com/",
+    "photos": [
+      {
+        "src": "https://mertlermakine.com/assets/img/slider/slide-1.jpg?v=20260816ms1",
+        "source": "https://mertlermakine.com/"
+      },
+      {
+        "src": "https://mertlermakine.com/assets/img/slider/slide-2.jpg?v=20260816ms1",
+        "source": "https://mertlermakine.com/"
+      },
+      {
+        "src": "https://mertlermakine.com/assets/img/slider/slide-motorlu-silindir.jpg?v=20260816ms1",
+        "source": "https://mertlermakine.com/"
+      }
+    ]
   }
 }

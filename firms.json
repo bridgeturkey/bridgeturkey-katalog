@@ -14818,5 +14818,23 @@
       "en": "Wool washing, combed wool and wool top production.",
       "sr": "Pranje vune i proizvodnja češljane vune i vunenih traka."
     }
+  },
+  {
+    "name": "Mertler Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Amasya",
+    "location": "Sanayi Mah. Özdemirler Cad. No:2, Taşova, Amasya",
+    "phone": "+90 542 251 85 67",
+    "email": "bilgi@mertlermakine.com",
+    "website": "https://mertlermakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mertlermakine.com/assets/img/slider/slide-1.jpg?v=20260816ms1",
+    "services": {
+      "tr": "Sac şekillendirme için kordon ve silindir makineleri imalatı.",
+      "en": "Manufactures bead rollers and rolling machines for sheet metal forming.",
+      "sr": "Proizvodnja mašina za profilisanje i valjanje lima."
+    }
   }
 ]
