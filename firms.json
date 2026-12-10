@@ -14654,5 +14654,42 @@
       "sr": "Bioklimatske pergole, zglobne tende i pokretni krovovi."
     },
     "image": "https://www.ferragruptente.com/images/hizmetler/Pergola/five.jpg"
+  },
+  {
+    "name": "Rİ-KAM Otomotiv",
+    "website": "https://ri-kamotomotiv.com/",
+    "phone": "+90 332 237 66 16",
+    "email": "info@ri-kamotomotiv.com",
+    "location": "Horozluhan OSB, Yenidirgi Sok. No:14–16, Selçuklu, Konya",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport",
+    "province": "Konya",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Otomotiv için karter tapası ve talaşlı imalat yedek parçaları.",
+      "en": "Sump plugs and machined spare parts for automotive applications.",
+      "sr": "Čepovi kartera i mašinski obrađeni rezervni delovi za vozila."
+    },
+    "image": "https://ri-kamotomotiv.com/assets/workshop-high-res/IMG_0686-2048x1365.jpg"
+  },
+  {
+    "name": "Bes Elektrik",
+    "website": "https://www.beselk.com/",
+    "phone": "444 75 12",
+    "email": "beselk@beselk.com",
+    "location": "Paşaalanı Mah. 380. Sok. No:74/76, Karesi, Balıkesir",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Balıkesir",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Aydınlatma, kablo ve elektrik tesisat malzemeleri tedariki.",
+      "en": "Supply of lighting, cables and electrical installation products.",
+      "sr": "Snabdevanje rasvetom, kablovima i elektroinstalacionim materijalom."
+    },
+    "image": "https://www.beselk.com/media/gallery/BES-Ayd%C4%B1nlatma-01.png"
   }
 ]

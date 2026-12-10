@@ -23723,5 +23723,37 @@
         "source": "https://www.ferragruptente.com/referanslarimiz"
       }
     ]
+  },
+  "ri-kam otomotiv|ri-kamotomotiv.com": {
+    "kind": "product",
+    "source": "https://ri-kamotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://ri-kamotomotiv.com/assets/workshop-high-res/IMG_0686-2048x1365.jpg",
+        "source": "https://ri-kamotomotiv.com/"
+      },
+      {
+        "src": "https://ri-kamotomotiv.com/assets/new-source/IMG_0682-1024x683.jpg",
+        "source": "https://ri-kamotomotiv.com/"
+      }
+    ]
+  },
+  "bes elektrik|beselk.com": {
+    "kind": "product",
+    "source": "https://www.beselk.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.beselk.com/media/gallery/BES-Ayd%C4%B1nlatma-01.png",
+        "source": "https://www.beselk.com/galeri.html"
+      },
+      {
+        "src": "https://www.beselk.com/media/gallery/Depo-01.png",
+        "source": "https://www.beselk.com/galeri.html"
+      },
+      {
+        "src": "https://www.beselk.com/media/gallery/Sanayi-Depo-01.png",
+        "source": "https://www.beselk.com/galeri.html"
+      }
+    ]
   }
 }
