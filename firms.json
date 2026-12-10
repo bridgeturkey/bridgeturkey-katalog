@@ -14560,5 +14560,43 @@
       "sr": "Izrada reljefnih slova, svetlećih natpisa, totema i poslovnih fasada."
     },
     "image": "https://tabela.net/wp-content/uploads/2026/08/istanbul-tabela-imalat-fabrikasi-sentez-reklam-tabela-net.avif"
+  },
+  {
+    "name": "Emek Çelik Kapı",
+    "website": "https://www.emekcelikkapi.com/",
+    "phone": "+90 352 322 03 49",
+    "email": "bilgi@emekcelikkapi.com",
+    "location": "Karpuzsekisi Mah. Organize Sanayi Bölgesi 43. Cad. No:15, Kayseri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Konut ve villa için çelik kapı üretimi.",
+      "en": "Steel door manufacturing for homes and villas.",
+      "sr": "Proizvodnja čeličnih vrata za stambene objekte i vile."
+    },
+    "image": "https://emekcelikkapi.com/uploads/1803/Uretim/g1_43acc5f7-f5f8-4f8f-bbe8-78cd888bf455.jpg"
+  },
+  {
+    "name": "Safir Otomotiv",
+    "website": "https://www.safirotomotiv.com/",
+    "phone": "+90 212 671 37 14",
+    "email": "",
+    "location": "İOSB Esenler Sanayi Sitesi 1. Blok No:3, Başakşehir, İstanbul",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport",
+    "province": "İstanbul",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Otobüs ve ağır vasıta için bakım, onarım ve yedek parça.",
+      "en": "Maintenance, repairs and spare parts for buses and heavy vehicles.",
+      "sr": "Održavanje, popravke i rezervni delovi za autobuse i teška vozila."
+    },
+    "image": "https://www.safirotomotiv.com/assets/images/img_1688_1024x683.jpg"
   }
 ]

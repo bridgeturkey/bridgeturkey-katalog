@@ -23605,5 +23605,41 @@
         "source": "https://tabela.net/"
       }
     ]
+  },
+  "emek celik kapi|emekcelikkapi.com": {
+    "kind": "product",
+    "source": "https://www.emekcelikkapi.com/uretim",
+    "photos": [
+      {
+        "src": "https://emekcelikkapi.com/uploads/1803/Uretim/g1_43acc5f7-f5f8-4f8f-bbe8-78cd888bf455.jpg",
+        "source": "https://www.emekcelikkapi.com/uretim"
+      },
+      {
+        "src": "https://emekcelikkapi.com/uploads/1803/Uretim/g3_4866455b-0176-4a0c-93ca-6483aa7ebf4d.jpg",
+        "source": "https://www.emekcelikkapi.com/uretim"
+      },
+      {
+        "src": "https://emekcelikkapi.com/uploads/1803/Uretim/g4_7c0d74d8-bf81-44e9-8d89-4c5cbb2d2f38.jpg",
+        "source": "https://www.emekcelikkapi.com/uretim"
+      },
+      {
+        "src": "https://emekcelikkapi.com/uploads/1803/Uretim/g5_cb8054f9-342d-4b90-8804-1cad7fc473a5.jpg",
+        "source": "https://www.emekcelikkapi.com/uretim"
+      },
+      {
+        "src": "https://emekcelikkapi.com/uploads/1803/Uretim/g6_100858bd-c599-4444-b27d-a471b887fbed.jpg",
+        "source": "https://www.emekcelikkapi.com/uretim"
+      }
+    ]
+  },
+  "safir otomotiv|safirotomotiv.com": {
+    "kind": "product",
+    "source": "https://www.safirotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://www.safirotomotiv.com/assets/images/img_1688_1024x683.jpg",
+        "source": "https://www.safirotomotiv.com/"
+      }
+    ]
   }
 }
