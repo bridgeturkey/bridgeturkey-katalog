@@ -13340,5 +13340,36 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.adim.com.tr/upload/stylesBlock/IMG_75472.jpg"
+  },
+  {
+    "name": "4B Grup Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Sivas",
+    "location": "Sivas",
+    "phone": "+90 346 225 00 00",
+    "email": "",
+    "website": "https://4bgrup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://4bgrup.com/images/production/card2-manufacturing.jpg"
+  },
+  {
+    "name": "Üçoklar Uluslararası Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Iğdır",
+    "location": "Cumhuriyet Mah. 530. Sok. No:2/4, Merkez, Iğdır",
+    "phone": "+90 476 502 00 66",
+    "email": "info@ucoklarnakliyat.com.tr",
+    "website": "https://ucoklarnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ucoklarnakliyat.com.tr/wp-content/uploads/2021/03/RESIM-66.jpeg",
+    "services": {
+      "tr": "Uluslararası karayolu yük taşımacılığı ve dağıtım.",
+      "en": "International road freight transport and distribution.",
+      "sr": "Međunarodni drumski prevoz tereta i distribucija."
+    }
   }
 ]

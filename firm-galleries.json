@@ -22231,5 +22231,45 @@
         "source": "https://www.adim.com.tr/"
       }
     ]
+  },
+  "4b grup endustriyel mutfak|4bgrup.com": {
+    "kind": "product",
+    "source": "https://4bgrup.com/uretim",
+    "photos": [
+      {
+        "src": "https://4bgrup.com/images/production/card2-manufacturing.jpg",
+        "source": "https://4bgrup.com/uretim"
+      },
+      {
+        "src": "https://4bgrup.com/images/production/card3-final.jpg",
+        "source": "https://4bgrup.com/uretim"
+      },
+      {
+        "src": "https://4bgrup.com/images/production/gallery-1.jpg",
+        "source": "https://4bgrup.com/uretim"
+      },
+      {
+        "src": "https://4bgrup.com/images/production/gallery-3.jpg",
+        "source": "https://4bgrup.com/uretim"
+      }
+    ]
+  },
+  "ucoklar uluslararasi nakliyat|ucoklarnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://ucoklarnakliyat.com.tr/",
+    "photos": [
+      {
+        "src": "https://ucoklarnakliyat.com.tr/wp-content/uploads/2021/03/RESIM-66.jpeg",
+        "source": "https://ucoklarnakliyat.com.tr/"
+      },
+      {
+        "src": "https://ucoklarnakliyat.com.tr/wp-content/uploads/2021/03/RESIM-6.jpeg",
+        "source": "https://ucoklarnakliyat.com.tr/"
+      },
+      {
+        "src": "https://ucoklarnakliyat.com.tr/wp-content/uploads/2021/03/RESIM-40.jpeg",
+        "source": "https://ucoklarnakliyat.com.tr/"
+      }
+    ]
   }
 }
