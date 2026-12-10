@@ -310,6 +310,12 @@ body.rf-package-open>.rf-catalog-only{display:none!important}
  .rf-pak-art img{height:min(65%,114px);right:2px}
 }
 </style>
+<style>
+#rf-sector-guides{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:7px 16px;width:min(100% - 28px,1100px);margin:0 auto 12px;padding:12px 4px 3px;color:#425b74;font-size:.84rem;text-align:center}
+#rf-sector-guides a{display:inline-flex;align-items:center;min-height:36px;font-weight:735;color:#164d79;text-underline-offset:3px}
+#rf-sector-guides a:focus-visible{outline:2px solid #946003;outline-offset:3px}
+@media(max-width:550px){#rf-sector-guides{margin-bottom:54px}}
+</style>
 </head><body>
 <noscript><style>#bt-splash{display:none!important}</style></noscript>
 <div id="bt-splash" role="status" aria-label="RotaFirma. Türk Firmalarını Keşfet. Discover Turkish Companies.">
@@ -447,7 +453,7 @@ body.rf-package-open>.rf-catalog-only{display:none!important}
  <a class="cg-source" id="cg-source" target="_blank" rel="noopener noreferrer">Fotoğraf kaynağı</a>
  <a class="cg-profile" id="cg-profile" target="_blank" rel="noopener noreferrer" hidden></a>
 </dialog>
-<footer class="rf-catalog-only"><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p></footer>
+<footer class="rf-catalog-only"><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p><nav id="rf-sector-guides" aria-label="Sektör rehberleri"><strong id="rf-sector-guides-label">Sektör Rehberleri</strong><a id="rf-guide-kitchen" href="./sektorler/endustriyel-mutfak/" hreflang="tr">Endüstriyel Mutfak</a><a id="rf-guide-furniture" href="./sektorler/mobilya/" hreflang="tr">Mobilya ve Dekorasyon</a></nav></footer>
 <button class="back-to-filters rf-catalog-only" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden inert><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
 <script>
 const LANGS={
@@ -1281,9 +1287,27 @@ function rfPackageInit(){
   rfPackageView();
 }
 
-function applyLanguage(){const t=tx();rfPackageLanguage();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;qBox.placeholder=t.search;qBox.setAttribute('aria-label',SUGGEST_COPY[lang].search);hideSuggestions();$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
+const RF_GUIDE_LABELS={
+ tr:['Sektör Rehberleri','Endüstriyel Mutfak','Mobilya ve Dekorasyon'],
+ en:['Industry Guides','Industrial Kitchen (TR)','Furniture & Decoration (TR)'],
+ sr:['Vodiči po delatnostima','Industrijske kuhinje (TR)','Nameštaj i dekoracija (TR)']
+};
+function rfGuideLinksLanguage(){
+ const c=RF_GUIDE_LABELS[lang]||RF_GUIDE_LABELS.tr;
+ $('rf-sector-guides').setAttribute('aria-label',c[0]);
+ $('rf-sector-guides-label').textContent=c[0];
+ $('rf-guide-kitchen').textContent=c[1];
+ $('rf-guide-furniture').textContent=c[2];
+}
+function applyLanguage(){const t=tx();rfPackageLanguage();rfGuideLinksLanguage();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;qBox.placeholder=t.search;qBox.setAttribute('aria-label',SUGGEST_COPY[lang].search);hideSuggestions();$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
 fetch('./firm-galleries.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&typeof d==='object'&&!Array.isArray(d)){firmGalleries=d}}).catch(()=>{});
-fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];applyLanguage();drawSuggestions()}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
+fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];
+ const guide=new URLSearchParams(location.search).get('sektor');
+ if(guide==='mobilya'||guide==='endustriyel-mutfak')selectedSector=SECTOR_LABELS[lang][guide==='mobilya'?'furniture':'industrialKitchen'];
+ applyLanguage();drawSuggestions();
+ if(selectedSector&&location.hash==='#firms-section'&&(guide==='mobilya'||guide==='endustriyel-mutfak')){
+  requestAnimationFrame(()=>$('firms-section').scrollIntoView({block:'start',behavior:'instant'}));
+ }}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
 $('q').addEventListener('input',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards();drawSuggestions()});$('sector').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
 rfPackageInit();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
