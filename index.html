@@ -453,7 +453,7 @@ body.rf-package-open>.rf-catalog-only{display:none!important}
  <a class="cg-source" id="cg-source" target="_blank" rel="noopener noreferrer">Fotoğraf kaynağı</a>
  <a class="cg-profile" id="cg-profile" target="_blank" rel="noopener noreferrer" hidden></a>
 </dialog>
-<footer class="rf-catalog-only"><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p><nav id="rf-sector-guides" aria-label="Sektör rehberleri"><strong id="rf-sector-guides-label">Sektör Rehberleri</strong><a id="rf-guide-kitchen" href="./sektorler/endustriyel-mutfak/" hreflang="tr">Endüstriyel Mutfak</a><a id="rf-guide-furniture" href="./sektorler/mobilya/" hreflang="tr">Mobilya ve Dekorasyon</a></nav></footer>
+<footer class="rf-catalog-only"><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p><nav id="rf-sector-guides" aria-label="Sektör rehberleri"><a id="rf-sector-guides-label" href="./sektorler/" hreflang="tr">Tüm Sektör Rehberleri</a><a id="rf-guide-kitchen" href="./sektorler/endustriyel-mutfak/" hreflang="tr">Endüstriyel Mutfak</a><a id="rf-guide-furniture" href="./sektorler/mobilya/" hreflang="tr">Mobilya ve Dekorasyon</a></nav></footer>
 <button class="back-to-filters rf-catalog-only" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden inert><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
 <script>
 const LANGS={
@@ -1287,10 +1287,11 @@ function rfPackageInit(){
   rfPackageView();
 }
 
+const RF_GUIDE_SECTORS={"endustriyel-mutfak":"industrialKitchen","mobilya":"furniture","aydinlatma-elektrik":"lighting","elektronik-ev-aletleri":"electronics","gida-icecek":"food","insaat-yapi":"construction","kapi":"doors","lojistik-gumrukleme":"logistics","makine-sanayi":"machinery","mimarlik-muhendislik":"architectureEngineering","otomotiv-ulasim":"automotive","plastik-ev-gerecleri":"plastic","reklam-tabela":"advertising","saglik-medikal":"healthMedical","tekstil-giyim":"textile","tente-dis-mekan":"outdoor"};
 const RF_GUIDE_LABELS={
- tr:['Sektör Rehberleri','Endüstriyel Mutfak','Mobilya ve Dekorasyon'],
- en:['Industry Guides','Industrial Kitchen (TR)','Furniture & Decoration (TR)'],
- sr:['Vodiči po delatnostima','Industrijske kuhinje (TR)','Nameštaj i dekoracija (TR)']
+ tr:['Tüm Sektör Rehberleri','Endüstriyel Mutfak','Mobilya ve Dekorasyon'],
+ en:['All Industry Guides (TR)','Industrial Kitchen (TR)','Furniture & Decoration (TR)'],
+ sr:['Svi vodiči po delatnostima (TR)','Industrijske kuhinje (TR)','Nameštaj i dekoracija (TR)']
 };
 function rfGuideLinksLanguage(){
  const c=RF_GUIDE_LABELS[lang]||RF_GUIDE_LABELS.tr;
@@ -1303,9 +1304,10 @@ function applyLanguage(){const t=tx();rfPackageLanguage();rfGuideLinksLanguage()
 fetch('./firm-galleries.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&typeof d==='object'&&!Array.isArray(d)){firmGalleries=d}}).catch(()=>{});
 fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];
  const guide=new URLSearchParams(location.search).get('sektor');
- if(guide==='mobilya'||guide==='endustriyel-mutfak')selectedSector=SECTOR_LABELS[lang][guide==='mobilya'?'furniture':'industrialKitchen'];
+ const guideSector=Object.prototype.hasOwnProperty.call(RF_GUIDE_SECTORS,guide)?RF_GUIDE_SECTORS[guide]:null;
+ if(guideSector)selectedSector=SECTOR_LABELS[lang][guideSector];
  applyLanguage();drawSuggestions();
- if(selectedSector&&location.hash==='#firms-section'&&(guide==='mobilya'||guide==='endustriyel-mutfak')){
+ if(selectedSector&&guideSector&&location.hash==='#firms-section'){
   requestAnimationFrame(()=>$('firms-section').scrollIntoView({block:'start',behavior:'instant'}));
  }}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
 $('q').addEventListener('input',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards();drawSuggestions()});$('sector').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});

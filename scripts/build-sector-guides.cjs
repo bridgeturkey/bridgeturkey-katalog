@@ -42,8 +42,8 @@ const guides=[
  {
   slug:'endustriyel-mutfak',key:'industrialKitchen',name:'Endüstriyel Mutfak',
   title:'Endüstriyel Mutfak Ekipmanları Tedarikçileri',
-  description:'Türkiye’deki endüstriyel mutfak firmalarını ile göre bulun. Pişirme, soğutma, paslanmaz ekipman ve mutfak projeleri için firmalara doğrudan ulaşın.',
-  intro:'Otel, restoran, kafe ve toplu yemek mutfağı için ekipman firmalarını inceleyin. Üreticileri, ekipman tedarikçilerini ve proje firmalarını ile göre filtreleyip doğrudan görüşün.',
+  description:'Türkiye’deki endüstriyel mutfak firmalarını illere göre bulun. Pişirme, soğutma, paslanmaz ekipman ve mutfak projeleri için firmalara doğrudan ulaşın.',
+  intro:'Otel, restoran, kafe ve toplu yemek mutfağı için ekipman firmalarını inceleyin. Üreticileri, ekipman tedarikçilerini ve proje firmalarını illere göre filtreleyip doğrudan görüşün.',
   examples:[
    ['Öztiryakiler','Pişirme, soğutma ve paslanmaz ekipman'],
    ['Termokrom','Paslanmaz imalat, mutfak projelendirme ve soğutma'],
@@ -60,7 +60,7 @@ const guides=[
   slug:'mobilya',key:'furniture',name:'Mobilya ve Dekorasyon',
   title:'Mobilya Üreticileri ve Tedarikçileri',
   description:'Türkiye’deki mobilya üreticilerini, tedarikçilerini ve atölyeleri illere göre inceleyin. Otel, restoran, ofis ve özel ölçü mobilya için doğrudan iletişim kurun.',
-  intro:'Otel ve restoran mobilyasından ofis, ev ve özel ölçü işlerine kadar katalogdaki üreticileri, atölyeleri ve tedarikçileri bulun. Firmaları ile göre karşılaştırıp doğrudan iletişime geçin.',
+  intro:'Otel ve restoran mobilyasından ofis, ev ve özel ölçü işlerine kadar katalogdaki üreticileri, atölyeleri ve tedarikçileri bulun. Firmaları illere göre karşılaştırıp doğrudan iletişime geçin.',
   examples:[
    ['Caris Design','Otel, restoran ve kafe için sandalye, masa ve sedir'],
    ['Alite Koltuk','Koltuk ve oturma grupları'],
@@ -74,6 +74,8 @@ const guides=[
   ]
  }
 ];
+guides.push(...require('./sector-guide-topics.cjs'));
+if(new Set(guides.map(x=>x.slug)).size!==16||new Set(guides.map(x=>x.key)).size!==16)throw Error('Unexpected sector count');
 function firmList(guide){
  const seen=new Set(), firms=[];
  for(const f of records){
@@ -97,11 +99,12 @@ function make(guide,others){
   const f=firms.find(x=>rules.foldSearch(x.name)===rules.foldSearch(name));
   return f&&{...f,text};
  }).filter(Boolean);
- if(selected.length<3)throw Error('Review the featured examples for '+guide.slug);
+ if(guide.examples.length&&selected.length<3)throw Error('Review the featured examples for '+guide.slug);
  const breadcrumbs={
   '@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
    {'@type':'ListItem',position:1,name:'RotaFirma Kataloğu',item:origin+'/'},
-   {'@type':'ListItem',position:2,name:guide.name,item:url}
+   {'@type':'ListItem',position:2,name:'Sektör Rehberleri',item:origin+'/sektorler/'},
+   {'@type':'ListItem',position:3,name:guide.name,item:url}
   ]
  };
  const cards=selected.map(f=>`<article><p class="province">${e(f.province)}</p><h3><a href="${e(f.site.href)}" rel="noopener noreferrer">${e(f.name)}</a></h3><p>${e(f.text)}</p></article>`).join('\n');
@@ -132,17 +135,17 @@ function make(guide,others){
 <a class="skip" href="#firmalar">Firma listesine geç</a>
 <header class="site-head"><div class="wrap head-inner"><a class="brand" href="../../"><img src="../../rota-full.webp" width="34" height="40" alt=""><strong>Rota<span>Firma</span></strong></a><a class="back" href="../../">Kataloğa dön</a></div></header>
 <main class="wrap">
-<nav class="crumb" aria-label="Sayfa konumu"><a href="../../">Katalog</a><span aria-hidden="true">/</span><span aria-current="page">${e(guide.name)}</span></nav>
+<nav class="crumb" aria-label="Sayfa konumu"><a href="../../">Katalog</a><span aria-hidden="true">/</span><a href="../">Sektör Rehberleri</a><span aria-hidden="true">/</span><span aria-current="page">${e(guide.name)}</span></nav>
 <section class="hero" aria-labelledby="heading">
  <div><p class="eyebrow">Sektör Rehberi</p><h1 id="heading">${e(guide.title)}</h1><p class="intro">${e(guide.intro)}</p><div class="hero-actions"><a class="primary" href="#firmalar">Firmaları incele</a><a class="secondary" href="../../?sektor=${e(guide.slug)}#firms-section">Katalogda filtreli aç</a></div></div>
  <div class="coverage"><span><b>${firms.length}</b> firma</span><span><b>${provinces.length}</b> il</span><small>RotaFirma katalog kayıtları</small></div>
 </section>
-<section class="guide-examples" aria-labelledby="ornekler">
+${cards?`<section class="guide-examples" aria-labelledby="ornekler">
  <div class="section-head"><h2 id="ornekler">Katalogdan firma örnekleri</h2><p>Farklı ürün ve hizmetlere bakmak için başlangıç noktaları; sponsorlu sıralama değildir.</p></div>
  <div class="examples-grid">${cards}</div>
-</section>
+</section>`:''}
 <section id="firmalar" class="firm-section" aria-labelledby="firmalar-baslik">
- <div class="section-head"><h2 id="firmalar-baslik">Firmaları ile göre bulun</h2><p>Liste il ve firma adına göre alfabetik. Firmanın kendi sitesinden ürünleri ve iletişim bilgilerini doğrulayabilirsiniz.</p></div>
+ <div class="section-head"><h2 id="firmalar-baslik">Firmaları illere göre bulun</h2><p>Liste il ve firma adına göre alfabetik. Firmanın kendi sitesinden ürünleri ve iletişim bilgilerini doğrulayabilirsiniz.</p></div>
  <div id="guide-controls" class="guide-controls" hidden>
   <label>Firma veya il ara<input id="guide-search" type="search" placeholder="Firma adı ya da il…" autocomplete="off"></label>
   <label>İl<select id="guide-province"><option value="">Tüm iller</option>${provinces.map(p=>`<option>${e(p)}</option>`).join('')}</select></label>
@@ -156,17 +159,80 @@ function make(guide,others){
  <ol>${checklist}</ol>
 </section>
 </main>
-<footer><div class="wrap footer-inner"><p>RotaFirma, Türkiye’deki firmaları alıcılarla buluşturan bir firma rehberidir. Satış ya da teklif koşullarını doğrudan ilgili firmayla görüşün.</p><nav aria-label="Diğer bağlantılar"><a href="../../">Tüm firma kataloğu</a>${others.map(g=>`<a href="../${e(g.slug)}/">${e(g.name)} rehberi</a>`).join('')}</nav></div></footer>
+<footer><div class="wrap footer-inner"><p>RotaFirma, Türkiye’deki firmaları alıcılarla buluşturan bir firma rehberidir. Satış ya da teklif koşullarını doğrudan ilgili firmayla görüşün.</p><nav aria-label="Diğer bağlantılar"><a href="../../">Tüm firma kataloğu</a><a href="../">16 sektörün tamamı</a>${others.map(g=>`<a href="../${e(g.slug)}/">${e(g.name)} rehberi</a>`).join('')}</nav></div></footer>
 <script defer src="../rehber.js"></script>
 </body>
 </html>
 `
  };
 }
+const neighbors={
+ 'endustriyel-mutfak':['mobilya','gida-icecek','aydinlatma-elektrik'],
+ mobilya:['mimarlik-muhendislik','tente-dis-mekan','aydinlatma-elektrik'],
+ 'aydinlatma-elektrik':['elektronik-ev-aletleri','insaat-yapi','mimarlik-muhendislik'],
+ 'elektronik-ev-aletleri':['aydinlatma-elektrik','makine-sanayi','plastik-ev-gerecleri'],
+ 'gida-icecek':['endustriyel-mutfak','lojistik-gumrukleme','plastik-ev-gerecleri'],
+ 'insaat-yapi':['kapi','mimarlik-muhendislik','aydinlatma-elektrik'],
+ kapi:['insaat-yapi','mobilya','mimarlik-muhendislik'],
+ 'lojistik-gumrukleme':['otomotiv-ulasim','makine-sanayi','gida-icecek'],
+ 'makine-sanayi':['aydinlatma-elektrik','plastik-ev-gerecleri','lojistik-gumrukleme'],
+ 'mimarlik-muhendislik':['insaat-yapi','mobilya','tente-dis-mekan'],
+ 'otomotiv-ulasim':['lojistik-gumrukleme','makine-sanayi','elektronik-ev-aletleri'],
+ 'plastik-ev-gerecleri':['makine-sanayi','gida-icecek','lojistik-gumrukleme'],
+ 'reklam-tabela':['aydinlatma-elektrik','mimarlik-muhendislik','tekstil-giyim'],
+ 'saglik-medikal':['lojistik-gumrukleme','elektronik-ev-aletleri','tekstil-giyim'],
+ 'tekstil-giyim':['makine-sanayi','reklam-tabela','mobilya'],
+ 'tente-dis-mekan':['mimarlik-muhendislik','insaat-yapi','mobilya']
+};
+const totals=[];
 for(const guide of guides){
- const result=make(guide,guides.filter(g=>g!==guide));
+ const related=neighbors[guide.slug].map(slug=>guides.find(g=>g.slug===slug));
+ const result=make(guide,related);
  const dest=path.join(root,'sektorler',guide.slug,'index.html');
  fs.mkdirSync(path.dirname(dest),{recursive:true});
  fs.writeFileSync(dest,result.html);
- console.log(JSON.stringify({url:result.url,firms:result.n,provinces:result.provinces}));
+ const entry={slug:guide.slug,key:guide.key,name:guide.name,desc:guide.short||guide.description,url:result.url,firms:result.n,provinces:result.provinces};
+ totals.push(entry);
+ console.log(JSON.stringify(entry));
 }
+totals.sort((a,b)=>collator.compare(a.name,b.name));
+const dir=origin+'/sektorler/';
+const hubSchema={'@context':'https://schema.org','@type':'CollectionPage',name:'Türkiye Sektör Rehberleri',url:dir,inLanguage:'tr'};
+const hub=`<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türkiye Sektör Rehberleri | RotaFirma</title>
+<meta name="description" content="Türkiye'deki üreticileri, tedarikçileri ve hizmet firmalarını 16 sektör rehberinde keşfedin. Firmaları illere göre bulun ve doğrudan ulaşın.">
+<meta name="theme-color" content="#102641">
+<link rel="canonical" href="${dir}">
+<link rel="icon" href="../bridgeturkey-rota-192.png">
+<link rel="stylesheet" href="./rehber.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RotaFirma">
+<meta property="og:title" content="Türkiye Sektör Rehberleri | RotaFirma">
+<meta property="og:description" content="16 sektörde üretici, tedarikçi ve hizmet firmalarını illere göre keşfedin.">
+<meta property="og:url" content="${dir}">
+<meta property="og:locale" content="tr_TR">
+<script type="application/ld+json">${JSON.stringify(hubSchema)}</script>
+</head>
+<body>
+<a class="skip" href="#sektorler">Sektör listesine geç</a>
+<header class="site-head"><div class="wrap head-inner"><a class="brand" href="../"><img src="../rota-full.webp" width="34" height="40" alt=""><strong>Rota<span>Firma</span></strong></a><a class="back" href="../">Kataloğa dön</a></div></header>
+<main class="wrap">
+<nav class="crumb" aria-label="Sayfa konumu"><a href="../">Katalog</a><span aria-hidden="true">/</span><span aria-current="page">Sektör Rehberleri</span></nav>
+<section class="hero" aria-labelledby="heading">
+ <div><p class="eyebrow">RotaFirma Kataloğu</p><h1 id="heading">Türkiye Sektör Rehberleri</h1><p class="intro">Bir sektör seçin; üreticileri, tedarikçileri ve hizmet firmalarını illere göre inceleyin. Her rehberde firmaların bağlantıları ve teklif almadan önce sorabileceğiniz sektöre özel sorular var.</p><div class="hero-actions"><a class="primary" href="#sektorler">Sektörleri incele</a><a class="secondary" href="../">Tüm firma kataloğu</a></div></div>
+ <div class="coverage"><span><b>${totals.length}</b> sektör</span><small>RotaFirma katalog kayıtları</small></div>
+</section>
+<section id="sektorler" class="firm-section" aria-labelledby="sektor-baslik">
+ <div class="section-head"><h2 id="sektor-baslik">Tüm sektörler</h2><p>Rehberler alfabetik sıralıdır. Firma ve il sayısı rehberde yer alan kayıtları gösterir.</p></div>
+ <ul class="sector-index">${totals.map(g=>`<li><a href="./${e(g.slug)}/"><h3>${e(g.name)} <span aria-hidden="true">›</span></h3><p>${e(g.desc)}</p><small>${g.firms} firma · ${g.provinces} il</small></a></li>`).join('\n')}</ul>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><p>RotaFirma, Türkiye’deki firmaları alıcılarla buluşturan bir firma rehberidir. Firma ve ürün bilgilerini ilgili işletmeden doğrulayın.</p><nav aria-label="Diğer bağlantılar"><a href="../">Tüm firma kataloğu</a></nav></div></footer>
+</body>
+</html>
+`;
+fs.writeFileSync(path.join(root,'sektorler','index.html'),hub);
