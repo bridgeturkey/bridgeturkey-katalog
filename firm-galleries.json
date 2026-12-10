@@ -22297,5 +22297,33 @@
         "source": "https://www.bolukuzey.com/mepak-makina/"
       }
     ]
+  },
+  "konfort · confort|confortostomi.com": {
+    "kind": "product",
+    "source": "https://www.confortostomi.com/kurumsal/uretim",
+    "photos": [
+      {
+        "src": "https://www.confortostomi.com/assets/images/sayfa/uretim.jpg",
+        "source": "https://www.confortostomi.com/kurumsal/uretim"
+      }
+    ]
+  },
+  "bem medikal|bemmedical.com.tr": {
+    "kind": "product",
+    "source": "https://bemmedical.com.tr/",
+    "photos": [
+      {
+        "src": "https://bemmedical.com.tr/dosyalar/UrunResim/cloud-clean-bariyer-kremli-perina-mendili_43.webp",
+        "source": "https://bemmedical.com.tr/"
+      },
+      {
+        "src": "https://bemmedical.com.tr/dosyalar/Animasyon/bem-medical_3.webp",
+        "source": "https://bemmedical.com.tr/"
+      },
+      {
+        "src": "https://bemmedical.com.tr/dosyalar/UrunResim/cloud-clean-antibakteriyel-perine-mendili_35.webp",
+        "source": "https://bemmedical.com.tr/"
+      }
+    ]
   }
 }
