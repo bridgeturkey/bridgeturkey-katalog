@@ -238,12 +238,10 @@ body.firm-gallery-open{overflow:hidden}
 </style>
 <style>
 /* RotaFirma package view; the catalogue remains a separate, unchanged view. */
-#rf-pak-link,#rf-catalog-link,#rf-pak-contact{display:inline-flex;align-items:center;justify-content:center;min-height:42px;border-radius:10px;padding:8px 13px;font-size:.9rem;font-weight:800;text-decoration:none;white-space:nowrap}
-#rf-pak-link{background:#fff8e7;color:#102641}
-#rf-pak-link[aria-current="page"]{background:#f0bf59;color:#102641}
-#rf-site-header #join[hidden],#rf-catalog-link[hidden],#rf-pak-contact[hidden],#rf-pak-view[hidden]{display:none!important}
-#rf-catalog-link,#rf-pak-contact{color:#fff}
-#rf-pak-link:focus-visible,#rf-catalog-link:focus-visible,#rf-pak-contact:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#rf-site-header .top-actions > :is(#rf-pak-link,#rf-catalog-link,#rf-pak-contact,#join,#lang){display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;padding:0 12px;border:1px solid transparent;border-radius:10px;background:#e8f0f7;color:#102641;font-size:.88rem;font-weight:800;line-height:1.15;text-align:center;text-decoration:none;white-space:nowrap}
+#rf-site-header .top-actions > :is(#join,#rf-pak-link[aria-current="page"]){background:#f0bf59;color:#102641}
+#rf-site-header .top-actions > :is(#rf-pak-link,#rf-catalog-link,#rf-pak-contact,#join,#lang):focus-visible{outline:2px solid #fff;outline-offset:3px}
+#rf-site-header :is(#join,#rf-catalog-link,#rf-pak-contact)[hidden],#rf-pak-view[hidden]{display:none!important}
 body.rf-package-open{background:#eef4f9}
 body.rf-package-open>#rf-site-header{background:#102641}
 body.rf-package-open>.rf-catalog-only{display:none!important}
@@ -259,9 +257,7 @@ body.rf-package-open>.rf-catalog-only{display:none!important}
 .rf-pak-art img{position:absolute;bottom:9px;right:clamp(20px,5vw,78px);height:calc(100% - 20px);width:auto;max-width:70%;object-fit:contain}
 .rf-pak-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px}
 .rf-pak-card{position:relative;display:flex;flex-direction:column;min-width:0;min-height:344px;padding:21px 23px 19px;background:#fff;border:1px solid var(--rf-border);border-radius:18px;box-shadow:0 3px 0 #e0eaf2}
-.rf-pak-card--featured{border-color:#b8790d;box-shadow:inset 0 0 0 1px #b8790d,0 3px 0 #e0eaf2}
 .rf-pak-badges{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:5px;margin-bottom:17px}
-.rf-pak-card--paid .rf-pak-badge{background:#fff0cd;color:#684300}
 .rf-pak-sponsored{color:#425975}
 .rf-pak-card h2{margin:0 0 3px;font-size:clamp(1.35rem,2.25vw,1.7rem);line-height:1.12;letter-spacing:-.025em}
 .rf-pak-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:0;padding-bottom:17px;border-bottom:1px solid var(--rf-border)}
@@ -271,7 +267,6 @@ body.rf-package-open>.rf-catalog-only{display:none!important}
 .rf-pak-features li{display:grid;grid-template-columns:15px minmax(0,1fr);align-items:start;gap:8px}
 .rf-pak-features li+li{margin-top:9px}
 .rf-pak-features li:before{content:'';width:15px;height:15px;display:block;margin-top:2px;border-radius:50%;background:#e7f0f8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4.5 8 2.2 2.3 4.8-5' fill='none' stroke='%23102641' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.4'/%3E%3C/svg%3E") center/14px no-repeat}
-.rf-pak-card--paid .rf-pak-features li:before{background-color:#fff0cd}
 .rf-pak-apply{display:grid;grid-template-columns:15px 1fr 15px;align-items:center;min-height:45px;gap:6px;margin-top:auto;padding:9px 12px;border-radius:10px;background:var(--rf-navy);color:#fff;text-decoration:none;text-align:center;font-size:.88rem;font-weight:780}
 .rf-pak-apply span:first-child{grid-column:2}
 .rf-pak-card--featured .rf-pak-apply{background:var(--rf-gold);color:var(--rf-navy)}
@@ -299,16 +294,17 @@ body.rf-package-open>.rf-catalog-only{display:none!important}
 @media(max-width:600px){
  #rf-site-header .top{flex-wrap:wrap;gap:6px 8px}
  #rf-site-header .top .brand{font-size:1.18rem}
- #rf-site-header .top-actions{justify-content:flex-end;flex-wrap:wrap;gap:4px}
- #rf-site-header :is(.join,.lang),#rf-pak-link,#rf-catalog-link{min-height:42px;padding:7px 8px;font-size:.76rem}
- #rf-pak-contact{display:none}
+ #rf-site-header .top-actions{justify-content:flex-end;flex-wrap:wrap;gap:4px;margin-inline-start:auto}
+ #rf-site-header .top-actions > :is(#rf-pak-link,#rf-catalog-link,#rf-pak-contact,#join,#lang){padding-inline:8px;font-size:.76rem}
+ #rf-site-header .top-actions > #rf-pak-contact{display:none}
 }
 @media(max-width:360px){
  #rf-site-header .wrap{width:calc(100% - 20px)}
  #rf-site-header .top .brand{font-size:1.02rem}
  #rf-site-header .top .brand-rota{width:27px;height:31px}
+ #rf-site-header .top{column-gap:4px}
  #rf-site-header .top-actions{gap:3px}
- #rf-site-header :is(.join,.lang),#rf-pak-link,#rf-catalog-link{padding-inline:6px}
+ #rf-site-header .top-actions > :is(#rf-pak-link,#rf-catalog-link,#rf-pak-contact,#join,#lang){padding-inline:5px;font-size:.72rem}
  .rf-pak-hero-copy{max-width:78%}
  .rf-pak-art img{height:min(65%,114px);right:2px}
 }
