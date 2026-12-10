@@ -23061,5 +23061,49 @@
         "source": "https://basbug.com.tr/tr/haber/automechanika-istanbul-2026ya-katildik"
       }
     ]
+  },
+  "visor tente|visortente.com": {
+    "kind": "project",
+    "source": "https://visortente.com/galeri/",
+    "photos": [
+      {
+        "src": "https://visortente.com/wp-content/uploads/2023/08/34546778.jpeg",
+        "source": "https://visortente.com/galeri/"
+      },
+      {
+        "src": "https://visortente.com/wp-content/uploads/2023/09/3457567967954.jpg",
+        "source": "https://visortente.com/galeri/"
+      },
+      {
+        "src": "https://visortente.com/wp-content/uploads/2023/08/2-mafsalli-tente.jpg",
+        "source": "https://visortente.com/galeri/"
+      },
+      {
+        "src": "https://visortente.com/wp-content/uploads/2023/08/3-koruklu-tente.jpg",
+        "source": "https://visortente.com/galeri/"
+      },
+      {
+        "src": "https://visortente.com/wp-content/uploads/2023/08/4-karpuz-tente.jpg",
+        "source": "https://visortente.com/galeri/"
+      }
+    ]
+  },
+  "sepas plastik ambalaj|sepasplastik.com.tr": {
+    "kind": "project",
+    "source": "https://www.sepasplastik.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.sepasplastik.com.tr/cms-uploads/sepas-plastim-uretim-img-1.jpg",
+        "source": "https://www.sepasplastik.com.tr/uretim"
+      },
+      {
+        "src": "https://www.sepasplastik.com.tr/cms-uploads/sepas-plastim-uretim-img-2.jpg",
+        "source": "https://www.sepasplastik.com.tr/uretim"
+      },
+      {
+        "src": "https://www.sepasplastik.com.tr/cms-uploads/sepas-plastim-uretim-img-3.jpg",
+        "source": "https://www.sepasplastik.com.tr/uretim"
+      }
+    ]
   }
 }

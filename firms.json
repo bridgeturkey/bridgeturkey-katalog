@@ -14040,5 +14040,42 @@
       "en": "Automotive spare parts supply and Kayseri distribution centre.",
       "sr": "Snabdevanje auto-delovima i distributivni centar u Kajseriju."
     }
+  },
+  {
+    "name": "Visor Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Antalya",
+    "location": "Yenigöl Cad. Kanal Sok. No:103/7, Muratpaşa, Antalya",
+    "phone": "+90 531 030 89 44",
+    "email": "info@visortente.com",
+    "website": "https://visortente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://visortente.com/wp-content/uploads/2023/08/34546778.jpeg",
+    "services": {
+      "tr": "Tente, pergola ve kış bahçesi sistemlerinin üretimi ve montajı.",
+      "en": "Manufacturing and installation of awnings, pergolas and winter garden systems.",
+      "sr": "Izrada i montaža tendi, pergola i sistema za zimske bašte."
+    }
+  },
+  {
+    "name": "Sepaş Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "province": "Adana",
+    "location": "Hacı Sabancı Organize Sanayi Bölgesi, Sabancı Cad. No:5, Adana",
+    "phone": "+90 322 394 46 36",
+    "email": "info@sepasplastik.com.tr",
+    "website": "https://www.sepasplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sepasplastik.com.tr/cms-uploads/sepas-plastim-uretim-img-1.jpg",
+    "services": {
+      "tr": "Polietilen tarım ve sanayi filmleri, baskılı ambalaj filmleri ve torba üretimi.",
+      "en": "Polyethylene agricultural and industrial films, printed packaging films and bag manufacturing.",
+      "sr": "Proizvodnja polietilenskih folija za poljoprivredu i industriju, štampanih folija za ambalažu i kesa."
+    }
   }
 ]
