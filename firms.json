@@ -13275,5 +13275,70 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.arasimtekstil.com.tr/assets/img/concept/aski-rafi-800.webp"
+  },
+  {
+    "name": "Entpromed",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Adil Mah. Ekol Cad. Cesaret Sok. No:4A, Sultanbeyli, İstanbul",
+    "phone": "+90 216 592 30 10",
+    "email": "info@entpromed.com",
+    "website": "https://entpromed.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://entpromed.com/admin/uploads/med_cover_694bec465b9958.57169556.png"
+  },
+  {
+    "name": "Eventus Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Aydınlar Mah. Kazım Karabekir Cad. No:49–51/A, Çekmeköy, İstanbul",
+    "phone": "+90 216 641 00 30",
+    "email": "info@eventus-tr.com",
+    "website": "https://www.eventus-tr.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eventus-tr.com/uploads/cover_20260109101938_ad16f85dc32f.jpg"
+  },
+  {
+    "name": "İkram Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Çorum",
+    "location": "Mimarsinan Mah. Çorum Sanayi Sitesi 28. Sok. No:6/B, Merkez, Çorum",
+    "phone": "+90 545 573 85 15",
+    "email": "info@corummobilya.com",
+    "website": "https://corummobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://corummobilya.com/_next/image?url=%2Fkategori-mutfak-dolabi.webp&w=3840&q=75"
+  },
+  {
+    "name": "Nurteks İş Elbiseleri",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Gaziantep",
+    "location": "Mücahitler Mah. 52083. Sok. Yasem İş Merkezi No:42, Kat:9, Ofis:905, Şehitkamil, Gaziantep",
+    "phone": "+90 530 475 81 35",
+    "email": "info@nurteksiscielbiseleri.com",
+    "website": "https://nurteksiscielbiseleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nurteksiscielbiseleri.com/img/is-onlukleri/2.jpg"
+  },
+  {
+    "name": "Adım Plastik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "İstanbul",
+    "location": "Yamanevler Mah. Site Yolu Cad. Ak Sanayi Sitesi 2. Kısım A Blok No:158, Ümraniye, İstanbul",
+    "phone": "+90 216 634 36 38",
+    "email": "info@adim.com.tr",
+    "website": "https://www.adim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adim.com.tr/upload/stylesBlock/IMG_75472.jpg"
   }
 ]

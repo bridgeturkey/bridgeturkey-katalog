@@ -22157,5 +22157,79 @@
         "source": "https://www.arasimtekstil.com.tr/"
       }
     ]
+  },
+  "entpromed|entpromed.com": {
+    "kind": "product",
+    "source": "https://entpromed.com/product.php",
+    "photos": [
+      {
+        "src": "https://entpromed.com/admin/uploads/med_cover_694bec465b9958.57169556.png",
+        "source": "https://entpromed.com/"
+      },
+      {
+        "src": "https://entpromed.com/admin/uploads/med_cover_694bed0d99d110.82617958.jpg",
+        "source": "https://entpromed.com/product/nostril-retainers"
+      },
+      {
+        "src": "https://entpromed.com/admin/uploads/med_cover_694bea63e0f580.54714417.jpg",
+        "source": "https://entpromed.com/product/aluminum-pro-external-nasal-splint"
+      },
+      {
+        "src": "https://entpromed.com/admin/uploads/med_cover_694a9fe28b5409.55715541.jpeg",
+        "source": "https://entpromed.com/"
+      }
+    ]
+  },
+  "eventus medikal|eventus-tr.com": {
+    "kind": "project",
+    "source": "https://www.eventus-tr.com/",
+    "photos": [
+      {
+        "src": "https://www.eventus-tr.com/uploads/cover_20260109101938_ad16f85dc32f.jpg",
+        "source": "https://www.eventus-tr.com/"
+      }
+    ]
+  },
+  "ikram mobilya|corummobilya.com": {
+    "kind": "project",
+    "source": "https://corummobilya.com/",
+    "photos": [
+      {
+        "src": "https://corummobilya.com/_next/image?url=%2Fkategori-mutfak-dolabi.webp&w=3840&q=75",
+        "source": "https://corummobilya.com/"
+      }
+    ]
+  },
+  "nurteks is elbiseleri|nurteksiscielbiseleri.com": {
+    "kind": "product",
+    "source": "https://nurteksiscielbiseleri.com/galeri",
+    "photos": [
+      {
+        "src": "https://nurteksiscielbiseleri.com/img/is-onlukleri/2.jpg",
+        "source": "https://nurteksiscielbiseleri.com/galeri"
+      },
+      {
+        "src": "https://nurteksiscielbiseleri.com/img/on.jpg",
+        "source": "https://nurteksiscielbiseleri.com/galeri"
+      },
+      {
+        "src": "https://nurteksiscielbiseleri.com/img/is-onlukleri/5.jpg",
+        "source": "https://nurteksiscielbiseleri.com/"
+      },
+      {
+        "src": "https://nurteksiscielbiseleri.com/img/is-pantolonu/1.jpg",
+        "source": "https://nurteksiscielbiseleri.com/galeri"
+      }
+    ]
+  },
+  "adim plastik|adim.com.tr": {
+    "kind": "product",
+    "source": "https://www.adim.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.adim.com.tr/upload/stylesBlock/IMG_75472.jpg",
+        "source": "https://www.adim.com.tr/"
+      }
+    ]
   }
 }
