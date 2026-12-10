@@ -13488,7 +13488,7 @@
     "sector_en": "Machinery & Industry",
     "province": "Tokat",
     "location": "Güneş Mah. Gaziosmanpaşa Cad. No:193, Turhal, Tokat",
-    "phone": "",
+    "phone": "+90 532 336 26 44",
     "email": "info@metumakina.com",
     "website": "https://metumakina.com/",
     "profile": "",
@@ -13766,7 +13766,7 @@
     "province": "Eskişehir",
     "location": "Kırmızıtoprak Mah. Porsuk Blv. Nilay Sok. No:10/4 B, Odunpazarı, Eskişehir",
     "phone": "+90 531 841 90 52",
-    "email": "",
+    "email": "info@pill.com.tr",
     "website": "https://www.pill.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -13823,7 +13823,7 @@
     "province": "Ankara",
     "location": "ODTÜ Teknokent Silikon Blok No:17/1–B17, Çankaya, Ankara",
     "phone": "+90 850 455 30 30",
-    "email": "",
+    "email": "satis@dia.com.tr",
     "website": "https://www.dia.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -13870,6 +13870,80 @@
       "tr": "Kurumsal bilişim danışmanlığı, bulut hizmetleri ve sistem entegrasyonu.",
       "en": "Business IT consulting, cloud services and systems integration.",
       "sr": "Poslovno IT savetovanje, usluge u oblaku i integracija sistema."
+    }
+  },
+  {
+    "name": "Özmen Un",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Gaziantep",
+    "location": "Başpınar Mah. 83539 Cad. No:35, Şehitkamil, Gaziantep",
+    "phone": "+90 342 323 32 01",
+    "email": "info@ozmenun.com",
+    "website": "https://ozmenun.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozmenun.com/uploads/pagess/gallery/2021-08-14/0j1a6719a-fuy8n4.jpg",
+    "services": {
+      "tr": "Fırın, pastane ve gıda üreticileri için buğday unu ve irmik üretimi.",
+      "en": "Wheat flour and semolina production for bakeries, pastry shops and food manufacturers.",
+      "sr": "Proizvodnja pšeničnog brašna i griza za pekare, poslastičarnice i proizvođače hrane."
+    }
+  },
+  {
+    "name": "Ateş Neon",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "Yalova",
+    "location": "Fatih Mah. Mercan Sok. No:6, Tavşanlı, Altınova, Yalova",
+    "phone": "",
+    "email": "contact@atesneon.com",
+    "website": "https://atesneon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atesneon.com/media/fabrika/fabrikadis.png",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, cam neon ve kurumsal yönlendirme sistemleri üretimi.",
+      "en": "Manufacturing illuminated signs, channel letters, glass neon and corporate wayfinding systems.",
+      "sr": "Izrada svetlećih reklama, trodimenzionalnih slova, staklenog neona i poslovne signalizacije."
+    }
+  },
+  {
+    "name": "Toprak Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "Bursa",
+    "location": "Altınova Mah. 1. Sır Sok. No:8, Osmangazi, Bursa",
+    "phone": "+90 530 142 35 18",
+    "email": "",
+    "website": "https://topraktabela.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://topraktabela.com/uploads/bursa-islamoglu-firinlari-cephe-tabelasi.webp?v=1.2.0",
+    "services": {
+      "tr": "Işıklı kutu harf, cephe tabelası, araç giydirme ve montaj.",
+      "en": "Illuminated channel letters, facade signs, vehicle wraps and installation.",
+      "sr": "Svetleća slova, fasadne reklame, brendiranje vozila i montaža."
+    }
+  },
+  {
+    "name": "Palamidas Zeytinyağı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Manisa",
+    "location": "Mecidiye Mah. Atatürk Cad. No:150, Akhisar, Manisa",
+    "phone": "+90 236 606 06 61",
+    "email": "info@palamidas.com",
+    "website": "https://www.palamidas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://shop.palamidas.com/images/theme-images/1b6c1908-d294-4e30-a959-6771f8d758a4/image_1080.webp",
+    "services": {
+      "tr": "Soğuk sıkım zeytinyağı, sofralık zeytin ve fason dolum.",
+      "en": "Cold-pressed olive oil, table olives and contract bottling.",
+      "sr": "Hladno ceđeno maslinovo ulje, stone masline i uslužno flaširanje."
     }
   }
 ]

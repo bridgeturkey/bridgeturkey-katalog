@@ -22863,5 +22863,101 @@
         "source": "https://keydata.com.tr/keydata-sosyal-etkinlikler/"
       }
     ]
+  },
+  "ozmen un|ozmenun.com": {
+    "kind": "project",
+    "source": "https://ozmenun.com/galeri",
+    "photos": [
+      {
+        "src": "https://ozmenun.com/uploads/pagess/gallery/2021-08-14/0j1a6719a-fuy8n4.jpg",
+        "source": "https://ozmenun.com/galeri"
+      },
+      {
+        "src": "https://ozmenun.com/uploads/pagess/gallery/2021-08-05/2-ujyjzi.jpg",
+        "source": "https://ozmenun.com/galeri"
+      },
+      {
+        "src": "https://ozmenun.com/uploads/pagess/gallery/2021-08-14/_7r33737-ptzwzt.jpg",
+        "source": "https://ozmenun.com/galeri"
+      },
+      {
+        "src": "https://ozmenun.com/uploads/pagess/gallery/2021-08-14/_7r33745-ld398h.jpg",
+        "source": "https://ozmenun.com/galeri"
+      },
+      {
+        "src": "https://ozmenun.com/uploads/pagess/gallery/2021-08-14/_7r33747-rtdo3r.jpg",
+        "source": "https://ozmenun.com/galeri"
+      },
+      {
+        "src": "https://ozmenun.com/uploads/pagess/gallery/2021-08-14/0j1a6554-hdr-fiowqs.jpg",
+        "source": "https://ozmenun.com/galeri"
+      }
+    ]
+  },
+  "ates neon|atesneon.com": {
+    "kind": "project",
+    "source": "https://atesneon.com/fabrika.html",
+    "photos": [
+      {
+        "src": "https://atesneon.com/media/fabrika/fabrikadis.png",
+        "source": "https://atesneon.com/fabrika.html"
+      },
+      {
+        "src": "https://atesneon.com/media/fabrika/montaj.png",
+        "source": "https://atesneon.com/fabrika.html"
+      },
+      {
+        "src": "https://atesneon.com/media/fabrika/folyo-kesimi.png",
+        "source": "https://atesneon.com/fabrika.html"
+      }
+    ]
+  },
+  "toprak tabela|topraktabela.com": {
+    "kind": "project",
+    "source": "https://topraktabela.com/",
+    "photos": [
+      {
+        "src": "https://topraktabela.com/uploads/bursa-islamoglu-firinlari-cephe-tabelasi.webp?v=1.2.0",
+        "source": "https://topraktabela.com/"
+      },
+      {
+        "src": "https://topraktabela.com/uploads/bursa-medicabil-danisma-bankosu-kutu-harf.webp?v=1.2.0",
+        "source": "https://topraktabela.com/"
+      },
+      {
+        "src": "https://topraktabela.com/uploads/bursa-lugelato-ic-mekan-isikli-logo.webp?v=1.2.0",
+        "source": "https://topraktabela.com/"
+      },
+      {
+        "src": "https://topraktabela.com/uploads/bursa-kahve-dunyasi-yuruyen-merdiven-giydirme.webp?v=1.2.0",
+        "source": "https://topraktabela.com/"
+      }
+    ]
+  },
+  "palamidas zeytinyagi|palamidas.com": {
+    "kind": "product",
+    "source": "https://shop.palamidas.com/",
+    "photos": [
+      {
+        "src": "https://shop.palamidas.com/images/theme-images/1b6c1908-d294-4e30-a959-6771f8d758a4/image_1080.webp",
+        "source": "https://shop.palamidas.com/"
+      },
+      {
+        "src": "https://shop.palamidas.com/images/theme-images/94a19d78-713f-4506-b0dd-074cba5447e2/image_1080.webp",
+        "source": "https://shop.palamidas.com/"
+      },
+      {
+        "src": "https://shop.palamidas.com/images/84cd812e-9a76-49eb-a30e-5edb21325a63/49bce68f-a605-49b0-b420-ce4994c2eddf/image_1080.webp",
+        "source": "https://shop.palamidas.com/"
+      },
+      {
+        "src": "https://shop.palamidas.com/images/84cd812e-9a76-49eb-a30e-5edb21325a63/3ad4f355-cda6-4635-ba41-0aa5f006630e/image_1080.webp",
+        "source": "https://shop.palamidas.com/"
+      },
+      {
+        "src": "https://shop.palamidas.com/images/84cd812e-9a76-49eb-a30e-5edb21325a63/eb88ee59-63ad-4d29-8d84-fcd83767ab1b/image_1080.webp",
+        "source": "https://shop.palamidas.com/"
+      }
+    ]
   }
 }
