@@ -14229,5 +14229,60 @@
       "en": "Manufacturing plastic storage containers, kitchenware, baskets and home organization products.",
       "sr": "Proizvodnja plastičnih posuda za odlaganje, kuhinjskog pribora, korpi i proizvoda za organizaciju doma."
     }
+  },
+  {
+    "name": "İmaj Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Isparta",
+    "location": "Süleyman Demirel Organize Sanayi Bölgesi 112. Cad. No:12, Isparta",
+    "phone": "+90 850 259 32 00",
+    "email": "info@artimaj.com",
+    "website": "https://www.artimaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.artimaj.com/wp-content/uploads/imaj-isparta.jpg",
+    "services": {
+      "tr": "Koltuk, kanepe, köşe takımı ve yatak grubu üretimi.",
+      "en": "Manufacturing sofas, sectional seating and bedroom furniture.",
+      "sr": "Proizvodnja sofa, ugaonih garnitura i nameštaja za spavaće sobe."
+    }
+  },
+  {
+    "name": "Özerka Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi 43. Cad. No:3/A, Melikgazi, Kayseri",
+    "phone": "+90 352 322 05 45",
+    "email": "foreigntrade@ozerkadoor.com",
+    "website": "https://www.ozerkadoor.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozerkadoor.com/tema/img/genel/hakkimizda.jpg",
+    "services": {
+      "tr": "Çelik, pivot ve alüminyum giriş kapıları üretimi.",
+      "en": "Manufacturing steel, pivot and aluminium entrance doors.",
+      "sr": "Proizvodnja čeličnih, pivot i aluminijumskih ulaznih vrata."
+    }
+  },
+  {
+    "name": "EA Arge Mühendislik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Manisa",
+    "location": "Uncubozköy Mah., Meydan AVM Plaza, 5515. Sk. No:31 A4 Blok Kat:7 D:87, Yunusemre, Manisa",
+    "phone": "+90 533 268 27 18",
+    "email": "",
+    "website": "https://eaarge.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eaarge.com.tr/assets/img/v3/v3-hero-960.webp",
+    "services": {
+      "tr": "Elektronik kart tasarımı, gömülü yazılım ve prototip geliştirme.",
+      "en": "Electronic board design, embedded software and prototype development.",
+      "sr": "Dizajn elektronskih ploča, ugrađeni softver i razvoj prototipa."
+    }
   }
 ]

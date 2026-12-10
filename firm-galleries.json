@@ -23273,5 +23273,43 @@
         "source": "https://klassy.com.tr/"
       }
     ]
+  },
+  "imaj mobilya|artimaj.com": {
+    "kind": "product",
+    "source": "https://www.artimaj.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.artimaj.com/wp-content/uploads/imaj-isparta.jpg",
+        "source": "https://www.artimaj.com/hakkimizda/"
+      }
+    ]
+  },
+  "ozerka celik kapi|ozerkadoor.com": {
+    "kind": "product",
+    "source": "https://www.ozerkadoor.com/tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.ozerkadoor.com/tema/img/genel/hakkimizda.jpg",
+        "source": "https://www.ozerkadoor.com/tr/hakkimizda"
+      }
+    ]
+  },
+  "ea arge muhendislik|eaarge.com.tr": {
+    "kind": "project",
+    "source": "https://eaarge.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://eaarge.com.tr/assets/img/v3/v3-hero-960.webp",
+        "source": "https://eaarge.com.tr/"
+      },
+      {
+        "src": "https://eaarge.com.tr/assets/img/projects/ea-kontrol-karti-2026.jpg",
+        "source": "https://eaarge.com.tr/proje/ea-kontrol-karti"
+      },
+      {
+        "src": "https://eaarge.com.tr/assets/img/projects/paywash-qr-odeme-sistemi-2026.jpg",
+        "source": "https://eaarge.com.tr/proje/paywash-qr-odeme-sistemi"
+      }
+    ]
   }
 }
