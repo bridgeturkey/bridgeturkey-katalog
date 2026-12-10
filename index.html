@@ -236,6 +236,83 @@ body.firm-gallery-open{overflow:hidden}
 .card.search-picked-card{scroll-margin-top:18px}.card.search-picked-card:focus{outline:2px solid #b17917;outline-offset:3px}
 @media(max-width:560px){#search-filters #q{font-size:16px}}
 </style>
+<style>
+/* RotaFirma package view; the catalogue remains a separate, unchanged view. */
+#rf-pak-link,#rf-catalog-link,#rf-pak-contact{display:inline-flex;align-items:center;justify-content:center;min-height:42px;border-radius:10px;padding:8px 13px;font-size:.9rem;font-weight:800;text-decoration:none;white-space:nowrap}
+#rf-pak-link{background:#fff8e7;color:#102641}
+#rf-pak-link[aria-current="page"]{background:#f0bf59;color:#102641}
+#rf-site-header #join[hidden],#rf-catalog-link[hidden],#rf-pak-contact[hidden],#rf-pak-view[hidden]{display:none!important}
+#rf-catalog-link,#rf-pak-contact{color:#fff}
+#rf-pak-link:focus-visible,#rf-catalog-link:focus-visible,#rf-pak-contact:focus-visible{outline:2px solid #fff;outline-offset:3px}
+body.rf-package-open{background:#eef4f9}
+body.rf-package-open>#rf-site-header{background:#102641}
+body.rf-package-open>.rf-catalog-only{display:none!important}
+#rf-pak-view{--rf-navy:#102641;--rf-gold:#f0bf59;--rf-copy:#4c6077;--rf-border:#d8e4ef;width:min(100% - 32px,1150px);margin-inline:auto;padding:24px 0 32px;color:var(--rf-navy)}
+.rf-pak-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:219px;overflow:hidden;padding:29px 36px;background:var(--rf-navy);color:#fff;border-radius:22px}
+.rf-pak-hero-copy{position:relative;z-index:1;max-width:min(62%,530px)}
+.rf-pak-tag{display:inline-flex;max-width:100%;border-radius:999px;padding:5px 10px;background:#eaf1f7;color:var(--rf-navy);font-size:.68rem;font-weight:800;line-height:1.15}
+.rf-pak-hero .rf-pak-tag{background:#213d59;color:#f6d180;text-transform:uppercase;letter-spacing:.025em}
+.rf-pak-hero h1{margin:10px 0 12px;font-size:clamp(2rem,4.3vw,2.875rem);line-height:1.06;letter-spacing:-.032em}
+.rf-pak-hero p{margin:0;color:#c0d0e1;font-size:clamp(.92rem,1.9vw,1.125rem);line-height:1.4;text-wrap:pretty}
+.rf-pak-art{position:absolute;inset:10px 14px 0 auto;width:min(38%,395px);pointer-events:none}
+.rf-pak-art svg{position:absolute;inset:0;width:100%;height:88%;color:#3b5878}
+.rf-pak-art img{position:absolute;bottom:9px;right:clamp(20px,5vw,78px);height:calc(100% - 20px);width:auto;max-width:70%;object-fit:contain}
+.rf-pak-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px}
+.rf-pak-card{position:relative;display:flex;flex-direction:column;min-width:0;min-height:344px;padding:21px 23px 19px;background:#fff;border:1px solid var(--rf-border);border-radius:18px;box-shadow:0 3px 0 #e0eaf2}
+.rf-pak-card--featured{border-color:#b8790d;box-shadow:inset 0 0 0 1px #b8790d,0 3px 0 #e0eaf2}
+.rf-pak-badges{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:5px;margin-bottom:17px}
+.rf-pak-card--paid .rf-pak-badge{background:#fff0cd;color:#684300}
+.rf-pak-sponsored{color:#425975}
+.rf-pak-card h2{margin:0 0 3px;font-size:clamp(1.35rem,2.25vw,1.7rem);line-height:1.12;letter-spacing:-.025em}
+.rf-pak-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:0;padding-bottom:17px;border-bottom:1px solid var(--rf-border)}
+.rf-pak-price strong{font-size:clamp(1.9rem,3.35vw,2.45rem);line-height:1.13;letter-spacing:-.046em;white-space:nowrap}
+.rf-pak-price span{color:var(--rf-copy);font-size:.77rem;font-weight:760}
+.rf-pak-features{margin:15px 0 20px;padding:0;list-style:none;color:var(--rf-copy);font-size:.94rem;line-height:1.35}
+.rf-pak-features li{display:grid;grid-template-columns:15px minmax(0,1fr);align-items:start;gap:8px}
+.rf-pak-features li+li{margin-top:9px}
+.rf-pak-features li:before{content:'';width:15px;height:15px;display:block;margin-top:2px;border-radius:50%;background:#e7f0f8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4.5 8 2.2 2.3 4.8-5' fill='none' stroke='%23102641' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.4'/%3E%3C/svg%3E") center/14px no-repeat}
+.rf-pak-card--paid .rf-pak-features li:before{background-color:#fff0cd}
+.rf-pak-apply{display:grid;grid-template-columns:15px 1fr 15px;align-items:center;min-height:45px;gap:6px;margin-top:auto;padding:9px 12px;border-radius:10px;background:var(--rf-navy);color:#fff;text-decoration:none;text-align:center;font-size:.88rem;font-weight:780}
+.rf-pak-apply span:first-child{grid-column:2}
+.rf-pak-card--featured .rf-pak-apply{background:var(--rf-gold);color:var(--rf-navy)}
+.rf-pak-apply:hover{text-decoration:underline;text-underline-offset:3px}
+.rf-pak-apply:focus-visible,#rf-pak-heading:focus-visible{outline:2px solid #946003;outline-offset:3px}
+.rf-pak-note{margin-top:24px;border-radius:15px;padding:15px 17px 17px;background:#e3edf5;color:var(--rf-copy);font-size:.88rem;line-height:1.43}
+.rf-pak-note strong{display:block;color:var(--rf-navy);font-size:1rem;margin-bottom:3px}
+.rf-pak-note p{margin:0}
+.rf-pak-crumb{margin:20px 0 0;color:var(--rf-copy);font-size:.69rem;font-weight:760;letter-spacing:.05em;text-transform:uppercase}
+@media(max-width:790px){
+ #rf-pak-view{padding-top:15px}
+ .rf-pak-grid{grid-template-columns:1fr;gap:12px;margin-top:14px}
+ .rf-pak-card{min-height:240px;padding:13px 17px 12px}
+ .rf-pak-badges{margin-bottom:8px}
+ .rf-pak-price{padding-bottom:10px}
+ .rf-pak-features{margin:11px 0 17px;font-size:.86rem}
+ .rf-pak-features li+li{margin-top:5px}
+ .rf-pak-hero{min-height:181px;padding:19px 20px}
+ .rf-pak-hero-copy{max-width:72%}
+ .rf-pak-hero h1{margin:8px 0 9px;font-size:clamp(1.55rem,7.25vw,2.35rem)}
+ .rf-pak-art{width:42%;right:8px}
+ .rf-pak-art img{right:8px;bottom:7px;height:min(76%,137px);max-width:100%}
+ .rf-pak-note{margin-top:14px}
+}
+@media(max-width:600px){
+ #rf-site-header .top{flex-wrap:wrap;gap:6px 8px}
+ #rf-site-header .top .brand{font-size:1.18rem}
+ #rf-site-header .top-actions{justify-content:flex-end;flex-wrap:wrap;gap:4px}
+ #rf-site-header :is(.join,.lang),#rf-pak-link,#rf-catalog-link{min-height:42px;padding:7px 8px;font-size:.76rem}
+ #rf-pak-contact{display:none}
+}
+@media(max-width:360px){
+ #rf-site-header .wrap{width:calc(100% - 20px)}
+ #rf-site-header .top .brand{font-size:1.02rem}
+ #rf-site-header .top .brand-rota{width:27px;height:31px}
+ #rf-site-header .top-actions{gap:3px}
+ #rf-site-header :is(.join,.lang),#rf-pak-link,#rf-catalog-link{padding-inline:6px}
+ .rf-pak-hero-copy{max-width:78%}
+ .rf-pak-art img{height:min(65%,114px);right:2px}
+}
+</style>
 </head><body>
 <noscript><style>#bt-splash{display:none!important}</style></noscript>
 <div id="bt-splash" role="status" aria-label="RotaFirma. Türk Firmalarını Keşfet. Discover Turkish Companies.">
@@ -300,18 +377,59 @@ body.firm-gallery-open{overflow:hidden}
 </script>
 
 
-<header><div class="wrap"><div class="top"><a class="brand" href="./" aria-label="RotaFirma ana sayfa"><img class="brand-rota" src="./rota-full.webp" width="42" height="44" alt=""><strong class="brand-wordmark">Rota<span>Firma</span></strong></a><div class="top-actions"><a class="join" id="join" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalo%C4%9Fa%20firma%20%C3%BCyeli%C4%9Fi%20i%C3%A7in%20ba%C5%9Fvurmak%20istiyorum.%20%C3%9Cyelik%20%C5%9Fartlar%C4%B1%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">Üye Ol</a><button class="lang" id="lang">EN · SR</button></div></div><h1 id="headline">Türk Firmalarını Keşfet</h1><p id="subtitle">Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.</p></div></header>
-  <div class="filters wrap" id="search-filters" tabindex="-1"><div class="q-field"><input id="q" type="search" placeholder="Firma, ürün veya şehir ara…" aria-label="Firma, ürün veya şehir ara" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-options" autocomplete="off" enterkeyhint="search"><div id="q-panel" hidden><div id="q-summary" hidden></div><ul id="q-options" role="listbox" aria-label="Arama önerileri" hidden></ul></div></div><details id="catalog-rota"><summary><span class="rota-portrait" aria-hidden="true"><img src="./rota-full.webp" width="79" height="98" alt="" decoding="async"></span><span><strong class="rota-title" id="rota-title">Rota ile firma bul</strong><span class="rota-question" id="rota-question">Sektöre veya ile göre ara</span></span><svg class="rota-caret" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></summary><div class="rota-pickers"><div class="rota-sector-field"><label id="rota-sector-label" for="sector">Sektör</label><select id="sector" aria-label="Kategori"><option value="">Tüm sektörler</option></select><button id="rota-sector-trigger" type="button" aria-haspopup="dialog" aria-controls="rota-sector-dialog" aria-labelledby="rota-sector-label rota-sector-value" hidden><span id="rota-sector-value" class="rota-sector-choice no-emoji"><span class="rota-sector-emoji" aria-hidden="true"></span><span id="rota-sector-value-text">Tüm sektörler</span></span></button></div><label id="rota-province-slot"><span id="rota-province-label">İl</span><select id="province" aria-label="İl"><option value="">Tüm iller</option></select></label><button class="rota-results" id="rota-results" type="button" disabled>Sonuçları göster</button></div></details><div id="rota-active" aria-label="Seçili filtreler"></div></div>
-<div class="wrap wtb-ad-wrap" style="padding:16px 16px 0">
+<header id="rf-site-header"><div class="wrap"><div class="top"><a class="brand" href="./" aria-label="RotaFirma ana sayfa"><img class="brand-rota" src="./rota-full.webp" width="42" height="44" alt=""><strong class="brand-wordmark">Rota<span>Firma</span></strong></a><nav class="top-actions" aria-label="Ana menü"><a id="rf-catalog-link" href="./" hidden>Katalog</a><a id="rf-pak-link" href="#paketler">Paketler</a><a id="rf-pak-contact" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20paketler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" hidden>İletişim</a><a class="join" id="join" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalo%C4%9Fa%20firma%20%C3%BCyeli%C4%9Fi%20i%C3%A7in%20ba%C5%9Fvurmak%20istiyorum.%20%C3%9Cyelik%20%C5%9Fartlar%C4%B1%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener noreferrer">Üye Ol</a><button class="lang" id="lang">EN · SR</button></nav></div><h1 id="headline">Türk Firmalarını Keşfet</h1><p id="subtitle">Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.</p></div></header>
+  <div class="filters wrap rf-catalog-only" id="search-filters" tabindex="-1"><div class="q-field"><input id="q" type="search" placeholder="Firma, ürün veya şehir ara…" aria-label="Firma, ürün veya şehir ara" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-options" autocomplete="off" enterkeyhint="search"><div id="q-panel" hidden><div id="q-summary" hidden></div><ul id="q-options" role="listbox" aria-label="Arama önerileri" hidden></ul></div></div><details id="catalog-rota"><summary><span class="rota-portrait" aria-hidden="true"><img src="./rota-full.webp" width="79" height="98" alt="" decoding="async"></span><span><strong class="rota-title" id="rota-title">Rota ile firma bul</strong><span class="rota-question" id="rota-question">Sektöre veya ile göre ara</span></span><svg class="rota-caret" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></summary><div class="rota-pickers"><div class="rota-sector-field"><label id="rota-sector-label" for="sector">Sektör</label><select id="sector" aria-label="Kategori"><option value="">Tüm sektörler</option></select><button id="rota-sector-trigger" type="button" aria-haspopup="dialog" aria-controls="rota-sector-dialog" aria-labelledby="rota-sector-label rota-sector-value" hidden><span id="rota-sector-value" class="rota-sector-choice no-emoji"><span class="rota-sector-emoji" aria-hidden="true"></span><span id="rota-sector-value-text">Tüm sektörler</span></span></button></div><label id="rota-province-slot"><span id="rota-province-label">İl</span><select id="province" aria-label="İl"><option value="">Tüm iller</option></select></label><button class="rota-results" id="rota-results" type="button" disabled>Sonuçları göster</button></div></details><div id="rota-active" aria-label="Seçili filtreler"></div></div>
+<div class="wrap wtb-ad-wrap rf-catalog-only" style="padding:16px 16px 0">
   <section class="wtb-rotator" id="wtb-rotator" aria-label="Katalog reklam alanı">
     <div class="wtb-slides" id="wtb-slides"></div>
   </section>
   <div class="ad-dots wtb-dots" id="wtb-dots" aria-label="Reklam seçimi"></div>
 </div>
-<main class="wrap">
+<main class="wrap rf-catalog-only" id="rf-catalog-main">
   <section class="section" id="featured-section"><div class="section-head"><h2 id="featured-title">Öne Çıkan Firmalar</h2><button class="text-link" id="show-all">Tüm firmaları gör →</button></div><div id="featured" class="featured-grid"></div></section>
 
   <section class="section" id="promo-section"><div class="section-head"><h2 id="promo-title">RotaFirma ile İşinizi Büyütün</h2></div><div class="promo-stats" aria-label="RotaFirma katalog istatistikleri"><button type="button" class="promo-stat" id="stat-firms-open" aria-controls="firms-section" disabled><span class="promo-stat-icon" aria-hidden="true">🏢</span><span><strong id="stat-firms">—</strong><small id="stat-firms-label">Türk Firma</small></span></button><button type="button" class="promo-stat" id="stat-sectors-open" aria-haspopup="dialog" aria-controls="rota-sector-dialog" disabled><span class="promo-stat-icon" aria-hidden="true">▦</span><span><strong id="stat-sectors">—</strong><small id="stat-sectors-label">Sektör Kategorisi</small></span></button></div><div class="promo-grid"><a id="discover-link" href="#discover-dialog" aria-haspopup="dialog" aria-controls="discover-dialog"><span class="promo-icon">🌍</span><strong>RotaFirma’yı Keşfet</strong><small>Türk firmalarını Türkiye ve dünyadaki alıcılarla buluşturan platform</small></a><a href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20firmam%C4%B1%20katalo%C4%9Fa%20eklemek%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">🤝</span><strong>Firmanı Kataloğa Ekle</strong><small>Yeni müşterilere ve iş ortaklarına ulaş</small></a><a href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20reklam%20alanlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"><span class="promo-icon">📣</span><strong>Reklam Ver</strong><small>Markanı hedef kitlene tanıt</small></a></div></section><section class="section" id="firms-section" hidden><div class="section-head"><h2 id="firms-title" tabindex="-1">Tüm Firmalar</h2><span class="count" id="count"></span></div><div id="cards" class="cards"></div></section>
+</main>
+<main id="rf-pak-view" aria-labelledby="rf-pak-heading" hidden>
+  <section id="paketler" class="rf-pak-hero" aria-labelledby="rf-pak-heading">
+    <div class="rf-pak-hero-copy">
+      <span class="rf-pak-tag" data-pak-copy="pill">RotaFirma Üyelik</span>
+      <h1 id="rf-pak-heading" tabindex="-1" data-pak-copy="head">Firma Paketleri</h1>
+      <p data-pak-copy="intro">Firmanızı alıcılarla buluşturun. Daha fazla görünürlük için paketinizi seçin.</p>
+    </div>
+    <div class="rf-pak-art" aria-hidden="true">
+      <svg viewBox="0 0 384 188" preserveAspectRatio="xMidYMid meet" fill="none" stroke="currentColor" stroke-width="1"><path d="M19 116c93-154 303-128 347 0M30 120C114-7 307 5 366 126M43 120C131 18 307 30 366 133M58 117C142 47 307 50 365 141"/></svg>
+      <img src="./rota-full.webp" alt="" decoding="async">
+    </div>
+  </section>
+  <div class="rf-pak-grid">
+    <article class="rf-pak-card" data-plan="0" aria-labelledby="rf-pak-plan-0">
+      <div class="rf-pak-badges"><span class="rf-pak-tag rf-pak-badge">Yıllık üyelik</span></div>
+      <h2 id="rf-pak-plan-0">Üyelik</h2>
+      <p class="rf-pak-price"><strong>1.900 TL</strong><span>+ KDV / yıl</span></p>
+      <ul class="rf-pak-features"><li><span>Firma kartı ve iletişim bilgileri</span></li><li><span>Ürün ve referans galerisi</span></li><li><span>Profil güncelleme desteği</span></li></ul>
+      <a class="rf-pak-apply" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20%C3%9Cyelik%20paketine%20ba%C5%9Fvurmak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="Üyelik: WhatsApp’tan Başvur"><span>WhatsApp’tan Başvur</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M6 4h6v6"/></svg></a>
+    </article>
+    <article class="rf-pak-card rf-pak-card--paid rf-pak-card--featured" data-plan="1" aria-labelledby="rf-pak-plan-1">
+      <div class="rf-pak-badges"><span class="rf-pak-tag rf-pak-badge">Ana sayfa vitrini</span><span class="rf-pak-tag rf-pak-sponsored">Sponsorlu</span></div>
+      <h2 id="rf-pak-plan-1">Öne Çıkan</h2>
+      <p class="rf-pak-price"><strong>3.900 TL</strong><span>+ KDV / yıl</span></p>
+      <ul class="rf-pak-features"><li><span>Üyelik dahil</span></li><li><span>Ana sayfada 30 gün Öne Çıkanlar vitrininde dönüşümlü görünürlük</span></li></ul>
+      <a class="rf-pak-apply" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20%C3%96ne%20%C3%87%C4%B1kan%20paketine%20ba%C5%9Fvurmak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="Öne Çıkan: WhatsApp’tan Başvur"><span>WhatsApp’tan Başvur</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M6 4h6v6"/></svg></a>
+    </article>
+    <article class="rf-pak-card rf-pak-card--paid" data-plan="2" aria-labelledby="rf-pak-plan-2">
+      <div class="rf-pak-badges"><span class="rf-pak-tag rf-pak-badge">Kategori önceliği</span><span class="rf-pak-tag rf-pak-sponsored">Sponsorlu</span></div>
+      <h2 id="rf-pak-plan-2">Üst Sıra</h2>
+      <p class="rf-pak-price"><strong>6.900 TL</strong><span>+ KDV / yıl</span></p>
+      <ul class="rf-pak-features"><li><span>Üyelik dahil</span></li><li><span>Kategoride 30 gün öncelikli gösterim</span></li><li><span>Ana sayfada 30 gün dönüşümlü vitrin</span></li></ul>
+      <a class="rf-pak-apply" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20%C3%9Cst%20S%C4%B1ra%20paketine%20ba%C5%9Fvurmak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="Üst Sıra: WhatsApp’tan Başvur"><span>WhatsApp’tan Başvur</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M6 4h6v6"/></svg></a>
+    </article>
+  </div>
+  <div class="rf-pak-note">
+    <strong data-pak-copy="noteHead">Başvuru WhatsApp üzerinden alınır.</strong>
+    <p data-pak-copy="note">Sitede ödeme alınmaz. Sponsorlu gösterim yalnızca RotaFirma’da geçerlidir; Google sıralamasını etkilemez.</p>
+  </div>
+  <p class="rf-pak-crumb">RotaFirma / <span data-pak-copy="tab">Paketler</span></p>
 </main>
 <dialog id="rota-sector-dialog" aria-labelledby="rota-sector-dialog-title"><div class="rota-sector-dialog-head"><h2 id="rota-sector-dialog-title">Sektör</h2><button type="button" id="rota-sector-close" aria-label="Kapat">×</button></div><div id="rota-sector-options"></div></dialog>
 <dialog id="discover-dialog" aria-labelledby="discover-title" aria-describedby="discover-intro discover-detail">
@@ -332,8 +450,8 @@ body.firm-gallery-open{overflow:hidden}
  <a class="cg-source" id="cg-source" target="_blank" rel="noopener noreferrer">Fotoğraf kaynağı</a>
  <a class="cg-profile" id="cg-profile" target="_blank" rel="noopener noreferrer" hidden></a>
 </dialog>
-<footer><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p></footer>
-<button class="back-to-filters" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden inert><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
+<footer class="rf-catalog-only"><p id="footnote">Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.</p></footer>
+<button class="back-to-filters rf-catalog-only" id="back-to-filters" type="button" aria-controls="search-filters" aria-label="Arama ve filtrelere dön" hidden inert><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
 <script>
 const LANGS={
  tr:{join:"Üye Ol",headline:"Türk Firmalarını Keşfet",subtitle:"Türk üreticileri, tedarikçileri ve hizmet sağlayıcılarını keşfedin.",search:"Firma, ürün veya şehir ara…",all:"Tüm sektörler",count:n=>`${n} firma gösteriliyor`,call:"Ara",email:"E-posta",website:"Web sitesi",profile:"Firma profili",featured:"Öne Çıkan Firmalar",showAll:"Tüm firmaları gör →",ads:"Sponsorlu Reklamlar",adLabel:"İş ortaklarımız",categories:"Kategoriler",allCats:"Tüm kategoriler",firms:"Tüm Firmalar",empty:"Eşleşen firma bulunamadı.",footnote:"Firma bilgileri ilgili şirket kaynaklarından doğrulanmalıdır.",sponsorTitle:"Firmanız burada yer alsın",sponsorText:"Markanızı RotaFirma ziyaretçilerine tanıtın.",sponsorCta:"Reklam bilgisi al",categoryCount:n=>`${n} firma`,allResults:"Tüm firmalar"},
@@ -1098,13 +1216,82 @@ qBox.addEventListener('blur',e=>{
 });
 window.addEventListener('pagehide',hideSuggestions);
 
-function applyLanguage(){const t=tx();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;qBox.placeholder=t.search;qBox.setAttribute('aria-label',SUGGEST_COPY[lang].search);hideSuggestions();$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
+const RF_PACKAGE_COPY={"tr":{"tab":"Paketler","catalog":"Katalog","contact":"İletişim","menu":"Ana menü","contactMessage":"Merhaba RotaFirma, paketler hakkında bilgi almak istiyorum.","pill":"RotaFirma Üyelik","head":"Firma Paketleri","intro":"Firmanızı alıcılarla buluşturun. Daha fazla görünürlük için paketinizi seçin.","vat":"+ KDV / yıl","sponsored":"Sponsorlu","apply":"WhatsApp’tan Başvur","noteHead":"Başvuru WhatsApp üzerinden alınır.","note":"Sitede ödeme alınmaz. Sponsorlu gösterim yalnızca RotaFirma’da geçerlidir; Google sıralamasını etkilemez.","plans":[["Üyelik","Yıllık üyelik",["Firma kartı ve iletişim bilgileri","Ürün ve referans galerisi","Profil güncelleme desteği"]],["Öne Çıkan","Ana sayfa vitrini",["Üyelik dahil","Ana sayfada 30 gün Öne Çıkanlar vitrininde dönüşümlü görünürlük"]],["Üst Sıra","Kategori önceliği",["Üyelik dahil","Kategoride 30 gün öncelikli gösterim","Ana sayfada 30 gün dönüşümlü vitrin"]]],"messages":["Merhaba RotaFirma, Üyelik paketine başvurmak istiyorum.","Merhaba RotaFirma, Öne Çıkan paketine başvurmak istiyorum.","Merhaba RotaFirma, Üst Sıra paketine başvurmak istiyorum."]},"en":{"tab":"Plans","catalog":"Catalog","contact":"Contact","menu":"Main menu","contactMessage":"Hello RotaFirma, I’d like to learn about your plans.","pill":"RotaFirma Membership","head":"Company Plans","intro":"Connect your company with buyers. Choose the plan that gives you the visibility you need.","vat":"+ VAT / year","sponsored":"Sponsored","apply":"Apply via WhatsApp","noteHead":"Applications are handled on WhatsApp.","note":"No payments are taken on this site. Sponsored placements appear only on RotaFirma and do not affect Google rankings.","plans":[["Membership","Annual membership",["Company listing and contact details","Product and project gallery","Profile update support"]],["Featured","Homepage showcase",["Membership included","30 days of rotating visibility in the homepage Featured Companies section"]],["Priority","Category priority",["Membership included","30 days of priority placement in your category","30 days of rotating visibility on the homepage"]]],"messages":["Hello RotaFirma, I’d like to apply for the Membership plan.","Hello RotaFirma, I’d like to apply for the Featured plan.","Hello RotaFirma, I’d like to apply for the Priority plan."]},"sr":{"tab":"Paketi","catalog":"Katalog","contact":"Kontakt","menu":"Glavni meni","contactMessage":"Zdravo RotaFirma, želim više informacija o paketima.","pill":"RotaFirma članstvo","head":"Paketi za firme","intro":"Povežite svoju firmu sa kupcima. Izaberite paket za veću vidljivost.","vat":"+ PDV / godišnje","sponsored":"Sponzorisano","apply":"Prijava preko WhatsAppa","noteHead":"Prijave se primaju preko WhatsAppa.","note":"Plaćanje nije dostupno na sajtu. Sponzorisani prikaz važi samo na platformi RotaFirma i ne utiče na rangiranje na Google-u.","plans":[["Članstvo","Godišnje članstvo",["Profil firme i kontakt podaci","Galerija proizvoda i referenci","Podrška za ažuriranje profila"]],["Istaknuti","Na početnoj strani",["Članstvo je uključeno","30 dana rotirajućeg prikaza među istaknutim firmama na početnoj strani"]],["Prioritetni","Prioritet u kategoriji",["Članstvo je uključeno","30 dana prioritetnog prikaza u kategoriji","30 dana rotirajućeg prikaza na početnoj strani"]]],"messages":["Zdravo RotaFirma, želim da se prijavim za paket Članstvo.","Zdravo RotaFirma, želim da se prijavim za paket Istaknuti.","Zdravo RotaFirma, želim da se prijavim za paket Prioritetni."]}};
+const RF_PACKAGE_WA="https://wa.me/381665882730?text=";
+function rfPackageLanguage(){
+  const c=RF_PACKAGE_COPY[lang]||RF_PACKAGE_COPY.tr;
+  $('rf-pak-link').textContent=c.tab;
+  $('rf-catalog-link').textContent=c.catalog;
+  $('rf-pak-contact').textContent=c.contact;
+  $('rf-pak-contact').href=RF_PACKAGE_WA+encodeURIComponent(c.contactMessage);
+  $('rf-pak-link').closest('nav').setAttribute('aria-label',c.menu);
+  const view=$('rf-pak-view');
+  view.querySelectorAll('[data-pak-copy]').forEach(el=>el.textContent=c[el.dataset.pakCopy]);
+  view.querySelectorAll('[data-plan]').forEach((el,i)=>{
+    const [name,badge,features]=c.plans[i];
+    el.querySelector('h2').textContent=name;
+    el.querySelector('.rf-pak-badge').textContent=badge;
+    const sponsored=el.querySelector('.rf-pak-sponsored');
+    if(sponsored)sponsored.textContent=c.sponsored;
+    el.querySelector('.rf-pak-price span').textContent=c.vat;
+    el.querySelectorAll('.rf-pak-features li span').forEach((entry,j)=>entry.textContent=features[j]);
+    const link=el.querySelector('.rf-pak-apply');
+    link.href=RF_PACKAGE_WA+encodeURIComponent(c.messages[i]);
+    link.setAttribute('aria-label',name+': '+c.apply);
+    link.firstElementChild.textContent=c.apply;
+  });
+}
+function rfPackageView(moveFocus=false){
+  const open=location.hash==='#paketler';
+  const menu=$('rf-pak-link');
+  const wasOpen=document.body.classList.contains('rf-package-open');
+  document.body.classList.toggle('rf-package-open',open);
+  $('rf-pak-view').hidden=!open;
+  $('rf-catalog-link').hidden=!open;
+  $('rf-pak-contact').hidden=!open;
+  $('join').hidden=open;
+  if(open)menu.setAttribute('aria-current','page');
+  else menu.removeAttribute('aria-current');
+  if(open&&!wasOpen){
+    hideSuggestions();
+    if(moveFocus)$('rf-pak-heading').focus({preventScroll:true});
+    window.scrollTo({top:0,behavior:'instant'});
+  }else if(!open&&wasOpen&&moveFocus){
+    menu.focus({preventScroll:true});
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+}
+function rfPackageInit(){
+  const noModifier=e=>e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;
+  const menu=$('rf-pak-link');
+  menu.addEventListener('click',e=>{
+    if(!noModifier(e))return;
+    e.preventDefault();
+    if(location.hash!=='#paketler')history.pushState(null,'',location.pathname+location.search+'#paketler');
+    rfPackageView(true);
+  });
+  [$('rf-catalog-link'),document.querySelector('#rf-site-header .brand')].forEach(link=>{
+    link.addEventListener('click',e=>{
+      if(location.hash!=='#paketler'||!noModifier(e))return;
+      e.preventDefault();
+      history.pushState(null,'',location.pathname+location.search);
+      rfPackageView(true);
+    });
+  });
+  window.addEventListener('popstate',()=>rfPackageView());
+  window.addEventListener('hashchange',()=>rfPackageView());
+  rfPackageLanguage();
+  rfPackageView();
+}
+
+function applyLanguage(){const t=tx();rfPackageLanguage();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;qBox.placeholder=t.search;qBox.setAttribute('aria-label',SUGGEST_COPY[lang].search);hideSuggestions();$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
 fetch('./firm-galleries.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&typeof d==='object'&&!Array.isArray(d)){firmGalleries=d}}).catch(()=>{});
 fetch('./firms.json').then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(d=>{firms=Array.isArray(d)?d:[];applyLanguage();drawSuggestions()}).catch(()=>$('cards').innerHTML='<div class="empty">Firma listesi yüklenemedi. / Could not load company list.</div>');
 $('q').addEventListener('input',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards();drawSuggestions()});$('sector').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
+rfPackageInit();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
 </script>
-<a class="whatsapp-float" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalog%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden RotaFirma ile iletişime geç">
+<a class="whatsapp-float rf-catalog-only" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalog%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden RotaFirma ile iletişime geç">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.75 6.46L3 29l6.82-1.79a12.95 12.95 0 0 0 6.21 1.58h.01c7.13 0 12.94-5.79 12.94-12.91 0-3.46-1.35-6.71-3.8-9.16A12.86 12.86 0 0 0 16.04 3zm0 23.6h-.01a10.7 10.7 0 0 1-5.45-1.5l-.39-.23-4.05 1.06 1.08-3.95-.25-.41a10.7 10.7 0 0 1-1.64-5.67c0-5.9 4.81-10.7 10.72-10.7 2.86 0 5.55 1.12 7.57 3.14a10.63 10.63 0 0 1 3.14 7.57c0 5.9-4.81 10.69-10.72 10.69zm5.88-8.01c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.32c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.37z"/></svg>
 <span>İletişim</span>
 </a>
