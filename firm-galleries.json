@@ -23517,5 +23517,15 @@
         "source": "https://caglayanlarun.com/"
       }
     ]
+  },
+  "pamukcu tekstil|pamukcutekstil.com": {
+    "kind": "product",
+    "source": "https://www.pamukcutekstil.com/fabrika",
+    "photos": [
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/6273bc0fd608f57473c4eadf/5f1de781-d040-42f7-98a9-10f7109f4079/rieter+r923+open-end.jpg",
+        "source": "https://www.pamukcutekstil.com/fabrika"
+      }
+    ]
   }
 }
