@@ -23527,5 +23527,35 @@
         "source": "https://www.pamukcutekstil.com/fabrika"
       }
     ]
+  },
+  "tamsa elektronik|tamsaelektronik.com": {
+    "kind": "product",
+    "source": "https://tamsaelektronik.com/hizmetlerimiz/",
+    "photos": [
+      {
+        "src": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-8.jpg",
+        "source": "https://tamsaelektronik.com/hizmetlerimiz/"
+      },
+      {
+        "src": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-2.jpg",
+        "source": "https://tamsaelektronik.com/hizmetlerimiz/"
+      },
+      {
+        "src": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-6.jpg",
+        "source": "https://tamsaelektronik.com/hizmetlerimiz/"
+      },
+      {
+        "src": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-7.jpg",
+        "source": "https://tamsaelektronik.com/hizmetlerimiz/"
+      },
+      {
+        "src": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-13_.jpg",
+        "source": "https://tamsaelektronik.com/hizmetlerimiz/"
+      },
+      {
+        "src": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-15_.jpg",
+        "source": "https://tamsaelektronik.com/hizmetlerimiz/"
+      }
+    ]
   }
 }

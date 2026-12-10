@@ -14504,5 +14504,23 @@
     "profile": "",
     "image": "https://images.squarespace-cdn.com/content/v1/6273bc0fd608f57473c4eadf/5f1de781-d040-42f7-98a9-10f7109f4079/rieter+r923+open-end.jpg",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır."
+  },
+  {
+    "name": "Tamsa Elektronik",
+    "province": "İstanbul",
+    "location": "Gülsuyu Mah. Hasan Bey Cad. No:43, Maltepe, İstanbul",
+    "phone": "+90 534 557 66 46",
+    "email": "tamsa@tamsaelektronik.com",
+    "website": "https://tamsaelektronik.com/",
+    "services": {
+      "tr": "Transformatör, bobin, akım trafosu ve hat filtresi üretimi.",
+      "en": "Manufacture of transformers, coils, current transformers and line filters.",
+      "sr": "Proizvodnja transformatora, zavojnica, strujnih transformatora i mrežnih filtera."
+    },
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "profile": "",
+    "image": "https://tamsaelektronik.com/wp-content/uploads/2024/03/tamsaelektronik.com-foto-galeri-8.jpg",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır."
   }
 ]
