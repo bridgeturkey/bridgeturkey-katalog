@@ -23461,5 +23461,61 @@
         "source": "https://arvenaydinlatma.com.tr/"
       }
     ]
+  },
+  "snc plastik|sncplastik.com.tr": {
+    "kind": "product",
+    "source": "https://sncplastik.com.tr/tr/kurumsal/",
+    "photos": [
+      {
+        "src": "https://sncplastik.com.tr/wp-content/uploads/2024/06/snc-damacana-fabrika.jpg",
+        "source": "https://sncplastik.com.tr/tr/kurumsal/"
+      },
+      {
+        "src": "https://sncplastik.com.tr/wp-content/uploads/2024/06/snc-damacana-imalati-11.jpg",
+        "source": "https://sncplastik.com.tr/tr/kurumsal/"
+      },
+      {
+        "src": "https://sncplastik.com.tr/wp-content/uploads/2025/11/3.urunped-1.jpg",
+        "source": "https://sncplastik.com.tr/tr/"
+      },
+      {
+        "src": "https://sncplastik.com.tr/wp-content/uploads/2025/11/klasik2.urun_.jpg",
+        "source": "https://sncplastik.com.tr/tr/"
+      }
+    ]
+  },
+  "zell mobilya|zellmobilya.com": {
+    "kind": "product",
+    "source": "https://www.zellmobilya.com/haberler/zell-uluslararasi-istanbul-mobilya-fuarinda-zell-severleri-heyecanlandirdi-80",
+    "photos": [
+      {
+        "src": "https://www.zellmobilya.com/uploads/2db4a471d014b8779f1d61eddcb9cb64.jpeg",
+        "source": "https://www.zellmobilya.com/haberler/zell-uluslararasi-istanbul-mobilya-fuarinda-zell-severleri-heyecanlandirdi-80"
+      }
+    ]
+  },
+  "yurttaslar un|yurttaslarun.com": {
+    "kind": "product",
+    "source": "https://yurttaslarun.com/",
+    "photos": [
+      {
+        "src": "https://yurttaslarun.com/assets/images-B-HabbTg.jpg",
+        "source": "https://yurttaslarun.com/"
+      },
+      {
+        "src": "https://yurttaslarun.com/assets/37192335_2221304654550508_6076523686045679616_n-B5gdjOIn.jpg",
+        "source": "https://yurttaslarun.com/"
+      }
+    ]
+  },
+  "caglayanlar un|caglayanlarun.com": {
+    "kind": "product",
+    "source": "https://caglayanlarun.com/",
+    "photos": [
+      {
+        "src": "https://caglayanlarun.com/wp-content/uploads/2025/12/2.jpg",
+        "source": "https://caglayanlarun.com/"
+      }
+    ]
   }
 }

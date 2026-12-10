@@ -14413,5 +14413,78 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://arvenaydinlatma.com.tr/assets/images/hero/arven-hero-poster.webp"
+  },
+  {
+    "name": "SNC Plastik",
+    "province": "Sakarya",
+    "location": "Hanlıköy Mah. Dilber Sok. No:5, Arifiye, Sakarya",
+    "phone": "+90 264 582 21 12",
+    "email": "info@sncplastik.com.tr",
+    "website": "https://sncplastik.com.tr/tr/",
+    "services": {
+      "tr": "Plastik su damacanası üretimi.",
+      "en": "Manufacture of plastic water bottles and carboys.",
+      "sr": "Proizvodnja plastičnih boca i balona za vodu."
+    },
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "profile": "",
+    "image": "https://sncplastik.com.tr/wp-content/uploads/2024/06/snc-damacana-fabrika.jpg",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır."
+  },
+  {
+    "name": "Zell Mobilya",
+    "province": "Eskişehir",
+    "location": "75. Yıl OSB Mah. 2002. Cad. No:12, Odunpazarı, Eskişehir",
+    "phone": "+90 533 352 67 26",
+    "email": "pazarlama@zellmobilya.com",
+    "website": "https://www.zellmobilya.com/",
+    "services": {
+      "tr": "Koltuk, kanepe, berjer, baza ve yatak imalatı.",
+      "en": "Manufacture of sofas, armchairs, bed bases and mattresses.",
+      "sr": "Proizvodnja sofa, fotelja, podloga za krevete i dušeka."
+    },
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "profile": "",
+    "image": "https://www.zellmobilya.com/uploads/2db4a471d014b8779f1d61eddcb9cb64.jpeg",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır."
+  },
+  {
+    "name": "Yurttaşlar Un",
+    "province": "Kırşehir",
+    "location": "Kayseri Yolu 2. km, Mucur, Kırşehir",
+    "phone": "444 23 60",
+    "email": "info@yurttasgrup.com",
+    "website": "https://yurttaslarun.com/",
+    "services": {
+      "tr": "Un ve öğütme yan ürünleri üretimi.",
+      "en": "Manufacture of flour and milling by-products.",
+      "sr": "Proizvodnja brašna i sporednih proizvoda mlevenja."
+    },
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "profile": "",
+    "image": "https://yurttaslarun.com/assets/images-B-HabbTg.jpg",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır."
+  },
+  {
+    "name": "Çağlayanlar Un",
+    "province": "Kırşehir",
+    "location": "Yenice Mah. Ankara–Kayseri Asfaltı Cad. No:43, Mucur, Kırşehir",
+    "phone": "+90 386 823 71 50",
+    "email": "",
+    "website": "https://caglayanlarun.com/",
+    "services": {
+      "tr": "Buğday unu ve unlu gıda üretimi.",
+      "en": "Manufacture of wheat flour and flour-based foods.",
+      "sr": "Proizvodnja pšeničnog brašna i prehrambenih proizvoda od brašna."
+    },
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "profile": "",
+    "image": "https://caglayanlarun.com/wp-content/uploads/2025/12/2.jpg",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır."
   }
 ]
