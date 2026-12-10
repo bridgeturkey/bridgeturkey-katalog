@@ -14598,5 +14598,61 @@
       "sr": "Održavanje, popravke i rezervni delovi za autobuse i teška vozila."
     },
     "image": "https://www.safirotomotiv.com/assets/images/img_1688_1024x683.jpg"
+  },
+  {
+    "name": "Hulka Çelik Kapı",
+    "website": "https://hulkacompany.com/",
+    "phone": "444 5 611",
+    "email": "info@hulkacompany.com",
+    "location": "1. Organize Sanayi Bölgesi 30. Cad. No:15, Melikgazi, Kayseri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Konut ve villa için çelik kapı üretimi.",
+      "en": "Steel doors for homes and villas.",
+      "sr": "Proizvodnja čeličnih vrata za kuće i vile."
+    },
+    "image": "https://hulkacompany.com/admin/uploads/imagess/foto1.jpg"
+  },
+  {
+    "name": "Truva Endüstriyel Mutfak",
+    "website": "https://www.truvamutfak.com.tr/",
+    "phone": "+90 212 494 22 57",
+    "email": "info@truvamutfak.com.tr",
+    "location": "Gülbahar Mah. Harman Yolu Üst Sok. No:4, Kat:1, Meriç Plaza, Şişli, İstanbul",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Otel ve restoran mutfağı kurulumu, soğutma ve servis ekipmanları.",
+      "en": "Hotel and restaurant kitchens, refrigeration and serving equipment.",
+      "sr": "Opremanje hotelskih i restoranskih kuhinja, rashladna i servisna oprema."
+    },
+    "image": "https://www.truvamutfak.com.tr/truva/referans/grand-park-lara.webp"
+  },
+  {
+    "name": "Ferra Grup Tente",
+    "website": "https://www.ferragruptente.com/",
+    "phone": "+90 545 643 71 96",
+    "email": "info@ferragruptente.com",
+    "location": "Marmara Sanayi Sitesi, Başakşehir, İstanbul",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "services": {
+      "tr": "Biyoklimatik pergola, mafsallı tente ve açılır çatı sistemleri.",
+      "en": "Bioclimatic pergolas, retractable awnings and opening roofs.",
+      "sr": "Bioklimatske pergole, zglobne tende i pokretni krovovi."
+    },
+    "image": "https://www.ferragruptente.com/images/hizmetler/Pergola/five.jpg"
   }
 ]

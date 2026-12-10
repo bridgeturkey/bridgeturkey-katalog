@@ -23641,5 +23641,87 @@
         "source": "https://www.safirotomotiv.com/"
       }
     ]
+  },
+  "hulka celik kapi|hulkacompany.com": {
+    "kind": "product",
+    "source": "https://hulkacompany.com/fotogaleri",
+    "photos": [
+      {
+        "src": "https://hulkacompany.com/admin/uploads/imagess/foto1.jpg",
+        "source": "https://hulkacompany.com/fotogaleri"
+      },
+      {
+        "src": "https://hulkacompany.com/admin/uploads/imagess/foto2.jpg",
+        "source": "https://hulkacompany.com/fotogaleri"
+      },
+      {
+        "src": "https://hulkacompany.com/admin/uploads/imagess/f559c5d8-a52d-4e06-ad3d-3ef55353a58c.jpeg",
+        "source": "https://hulkacompany.com/fotogaleri"
+      },
+      {
+        "src": "https://hulkacompany.com/admin/uploads/imagess/3c2c7112-dba7-4555-a162-568ad8fd6989.jpeg",
+        "source": "https://hulkacompany.com/fotogaleri"
+      }
+    ]
+  },
+  "truva endustriyel mutfak|truvamutfak.com.tr": {
+    "kind": "project",
+    "source": "https://www.truvamutfak.com.tr/referanslar",
+    "photos": [
+      {
+        "src": "https://www.truvamutfak.com.tr/truva/referans/grand-park-lara.webp",
+        "source": "https://www.truvamutfak.com.tr/referanslar"
+      },
+      {
+        "src": "https://www.truvamutfak.com.tr/truva/referans/ayla-goztepe.webp",
+        "source": "https://www.truvamutfak.com.tr/referanslar"
+      },
+      {
+        "src": "https://www.truvamutfak.com.tr/truva/referans/tosya-kebap.webp",
+        "source": "https://www.truvamutfak.com.tr/referanslar"
+      },
+      {
+        "src": "https://www.truvamutfak.com.tr/truva/referans/fame-kemer.webp",
+        "source": "https://www.truvamutfak.com.tr/referanslar"
+      },
+      {
+        "src": "https://www.truvamutfak.com.tr/truva/referans/grand-ring.webp",
+        "source": "https://www.truvamutfak.com.tr/referanslar"
+      },
+      {
+        "src": "https://www.truvamutfak.com.tr/truva/referans/gonul-kahvesi.webp",
+        "source": "https://www.truvamutfak.com.tr/referanslar"
+      }
+    ]
+  },
+  "ferra grup tente|ferragruptente.com": {
+    "kind": "project",
+    "source": "https://www.ferragruptente.com/referanslarimiz",
+    "photos": [
+      {
+        "src": "https://www.ferragruptente.com/images/hizmetler/Pergola/five.jpg",
+        "source": "https://www.ferragruptente.com/referanslarimiz"
+      },
+      {
+        "src": "https://www.ferragruptente.com/images/hizmetler/Bioclimatic/two.jpg",
+        "source": "https://www.ferragruptente.com/referanslarimiz"
+      },
+      {
+        "src": "https://www.ferragruptente.com/images/hizmetler/Pergola/eight.jpg",
+        "source": "https://www.ferragruptente.com/referanslarimiz"
+      },
+      {
+        "src": "https://www.ferragruptente.com/images/hizmetler/Pergola/twelve.jpg",
+        "source": "https://www.ferragruptente.com/referanslarimiz"
+      },
+      {
+        "src": "https://www.ferragruptente.com/images/hizmetler/rolling_roof/nine.jpg",
+        "source": "https://www.ferragruptente.com/referanslarimiz"
+      },
+      {
+        "src": "https://www.ferragruptente.com/images/hizmetler/rolling_roof/five.jpg",
+        "source": "https://www.ferragruptente.com/referanslarimiz"
+      }
+    ]
   }
 }
