@@ -22325,5 +22325,53 @@
         "source": "https://bemmedical.com.tr/"
       }
     ]
+  },
+  "avolux|avolux.com": {
+    "kind": "project",
+    "source": "https://avolux.com/",
+    "photos": [
+      {
+        "src": "https://avolux.com/_next/image?url=%2Fmedia%2Fimages%2Fprojeler%2Fproject_6992dbabd3cf8.jpg&w=1920&q=72",
+        "source": "https://avolux.com/"
+      },
+      {
+        "src": "https://avolux.com/_next/image?url=%2Fmedia%2Fimages%2Fprojeler%2Fproject_6992d795d0af8.jpg&w=1920&q=72",
+        "source": "https://avolux.com/"
+      },
+      {
+        "src": "https://avolux.com/_next/image?url=%2Fimages%2Fprojeler%2FIMG_9119-1185x800.webp&w=1920&q=75",
+        "source": "https://avolux.com/"
+      },
+      {
+        "src": "https://avolux.com/_next/image?url=%2Fimages%2Fprojeler%2FIMG_1881-1-1199x800.webp&w=1920&q=75",
+        "source": "https://avolux.com/"
+      },
+      {
+        "src": "https://avolux.com/_next/image?url=%2Fimages%2Fprojeler%2FIMG_2649-1058x800.webp&w=1920&q=75",
+        "source": "https://avolux.com/"
+      }
+    ]
+  },
+  "yavuzlar direk|yavuzlardirek.com.tr": {
+    "kind": "project",
+    "source": "https://www.yavuzlardirek.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.yavuzlardirek.com.tr/wp-content/uploads/2020/03/s1.jpg",
+        "source": "https://www.yavuzlardirek.com.tr/"
+      },
+      {
+        "src": "https://www.yavuzlardirek.com.tr/wp-content/uploads/2020/03/yavuzlar-slider7.jpg",
+        "source": "https://www.yavuzlardirek.com.tr/"
+      },
+      {
+        "src": "https://www.yavuzlardirek.com.tr/wp-content/uploads/2020/03/kamera-direkleri.jpg",
+        "source": "https://www.yavuzlardirek.com.tr/"
+      },
+      {
+        "src": "https://www.yavuzlardirek.com.tr/wp-content/uploads/2020/03/yavuzlar-slider3.jpg",
+        "source": "https://www.yavuzlardirek.com.tr/"
+      }
+    ]
   }
 }

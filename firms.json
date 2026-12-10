@@ -13410,5 +13410,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://bemmedical.com.tr/dosyalar/UrunResim/cloud-clean-bariyer-kremli-perina-mendili_43.webp"
+  },
+  {
+    "name": "Avolux",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Ömerli Mah. Rengin Sok. No:13, Hadımköy, Arnavutköy, İstanbul",
+    "phone": "+90 212 855 40 60",
+    "email": "info@avolux.com",
+    "website": "https://avolux.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avolux.com/_next/image?url=%2Fmedia%2Fimages%2Fprojeler%2Fproject_6992dbabd3cf8.jpg&w=1920&q=72",
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Yavuzlar Direk",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kocaeli",
+    "location": "Şekerpınar Mah. Koyuncu Sok. No:1, Çayırova, Kocaeli",
+    "phone": "+90 262 658 21 70",
+    "email": "info@yavuzlardirek.com.tr",
+    "website": "https://www.yavuzlardirek.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yavuzlardirek.com.tr/wp-content/uploads/2020/03/s1.jpg",
+    "sector_sr": "Rasveta i elektrika"
   }
 ]
