@@ -23823,5 +23823,47 @@
         "source": "https://www.nisanmedikal.com.tr/tr"
       }
     ]
+  },
+  "ekinplas plastik|ekinplas.com": {
+    "kind": "project",
+    "source": "https://www.ekinplas.com/",
+    "photos": [
+      {
+        "src": "https://www.ekinplas.com/wp-content/uploads/2023/07/ekinplas_fabrika-1024x683.jpg",
+        "source": "https://www.ekinplas.com/"
+      }
+    ]
+  },
+  "tepsan plastik ambalaj|tepsan.com": {
+    "kind": "project",
+    "source": "https://tepsan.com/firma",
+    "photos": [
+      {
+        "src": "https://tepsan.com/upload/images/5d41677a9ba46.jpg",
+        "source": "https://tepsan.com/firma"
+      }
+    ]
+  },
+  "ozyurt yun iplik|ozyurtwool.com": {
+    "kind": "project",
+    "source": "https://ozyurtwool.com/galeriresimleri?album=10",
+    "photos": [
+      {
+        "src": "https://ozyurtwool.com/images/ozyurt/fotogaleri/diger/s14.jpg",
+        "source": "https://ozyurtwool.com/galeriresimleri?album=10"
+      },
+      {
+        "src": "https://ozyurtwool.com/images/ozyurt/fotogaleri/diger/s3.jpg",
+        "source": "https://ozyurtwool.com/galeriresimleri?album=10"
+      },
+      {
+        "src": "https://ozyurtwool.com/images/ozyurt/fotogaleri/diger/s11.jpg",
+        "source": "https://ozyurtwool.com/galeriresimleri?album=10"
+      },
+      {
+        "src": "https://ozyurtwool.com/images/ozyurt/fotogaleri/diger/s17.jpg",
+        "source": "https://ozyurtwool.com/galeriresimleri?album=10"
+      }
+    ]
   }
 }

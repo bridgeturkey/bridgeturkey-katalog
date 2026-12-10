@@ -14764,5 +14764,59 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://nisanmedikal.com.tr/_thumbs/ups/images/slider/orta-slider-01-celal-bayar-26.f624.jpg"
+  },
+  {
+    "name": "Ekinplas Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Tekirdağ",
+    "location": "Gaziosmanpaşa OSB Mah. 6. Cad. 22. Sok. No:7, Çerkezköy, Tekirdağ",
+    "phone": "+90 282 726 16 32",
+    "email": "info@ekinplas.com",
+    "website": "https://www.ekinplas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekinplas.com/wp-content/uploads/2023/07/ekinplas_fabrika-1024x683.jpg",
+    "services": {
+      "tr": "Gıda için plastik kap, kova ve ambalaj üretimi.",
+      "en": "Manufactures plastic food containers, pails and packaging.",
+      "sr": "Proizvodnja plastičnih posuda, kanti i ambalaže za hranu."
+    }
+  },
+  {
+    "name": "Tepsan Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Tekirdağ",
+    "location": "Vatan Mah. Eski Malkara Yolu No:5, Süleymanpaşa, Tekirdağ",
+    "phone": "+90 282 261 13 36",
+    "email": "info@tepsan.com",
+    "website": "https://tepsan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tepsan.com/upload/images/5d41677a9ba46.jpg",
+    "services": {
+      "tr": "Plastik ambalaj, sentetik çuval, poşet ve ambalaj ipi üretimi.",
+      "en": "Manufactures plastic packaging, woven sacks, bags and packaging twine.",
+      "sr": "Proizvodnja plastične ambalaže, tkanih džakova, kesa i kanapa za pakovanje."
+    }
+  },
+  {
+    "name": "Özyurt Yün İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kütahya",
+    "location": "Hacıahmetoğlu Mah. Hüsüm Küme Evler No:4, Simav, Kütahya",
+    "phone": "",
+    "email": "info@ozyurtwool.com",
+    "website": "https://ozyurtwool.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozyurtwool.com/images/ozyurt/fotogaleri/diger/s14.jpg",
+    "services": {
+      "tr": "Yün yıkama, taranmış yün ve yün tops üretimi.",
+      "en": "Wool washing, combed wool and wool top production.",
+      "sr": "Pranje vune i proizvodnja češljane vune i vunenih traka."
+    }
   }
 ]
