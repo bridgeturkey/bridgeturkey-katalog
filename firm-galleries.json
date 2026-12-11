@@ -24783,5 +24783,53 @@
         "source": "https://www.sevalmobilya.com/#galeri"
       }
     ]
+  },
+  "saheser home|saheserhome.com": {
+    "kind": "product",
+    "source": "https://www.saheserhome.com/",
+    "photos": [
+      {
+        "src": "https://www.saheserhome.com/resimler/slayt/bg-y11-jpg1640338114.17053.jpg",
+        "source": "https://www.saheserhome.com/"
+      },
+      {
+        "src": "https://www.saheserhome.com/resimler/slayt/bg-y2-jpg1640338068.94991.jpg",
+        "source": "https://www.saheserhome.com/"
+      },
+      {
+        "src": "https://www.saheserhome.com/resimler/slayt/bg-y3-jpg1640338058.34255.jpg",
+        "source": "https://www.saheserhome.com/"
+      },
+      {
+        "src": "https://www.saheserhome.com/resimler/slayt/bg-y4-jpg1640338067.26591.jpg",
+        "source": "https://www.saheserhome.com/"
+      },
+      {
+        "src": "https://www.saheserhome.com/resimler/slayt/bg-y9-jpg1640338095.73416.jpg",
+        "source": "https://www.saheserhome.com/"
+      },
+      {
+        "src": "https://www.saheserhome.com/resimler/slayt/bg-y10-jpg1640338103.56275.jpg",
+        "source": "https://www.saheserhome.com/"
+      }
+    ]
+  },
+  "mudurnu saray helvasi|mudurnuhelva.com": {
+    "kind": "product",
+    "source": "https://online.mudurnuhelva.com/",
+    "photos": [
+      {
+        "src": "https://online.mudurnuhelva.com/ajan360-content/uploads/2026/01/Saray-helvasi.jpg",
+        "source": "https://online.mudurnuhelva.com/"
+      },
+      {
+        "src": "https://online.mudurnuhelva.com/ajan360-content/uploads/2026/01/Tahin-helvasi.jpg",
+        "source": "https://online.mudurnuhelva.com/"
+      },
+      {
+        "src": "https://online.mudurnuhelva.com/ajan360-content/uploads/2026/01/Oteller-icin-kahvaltilik.jpg",
+        "source": "https://online.mudurnuhelva.com/"
+      }
+    ]
   }
 }
