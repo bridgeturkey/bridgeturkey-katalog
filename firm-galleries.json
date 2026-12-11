@@ -24273,5 +24273,27 @@
         "source": "https://www.berkimtentebranda.com/galeri"
       }
     ]
+  },
+  "mer elektrikli ev aletleri|merpadtm.com": {
+    "kind": "product",
+    "source": "https://www.merpadtm.com/",
+    "photos": [
+      {
+        "src": "https://www.merpadtm.com/medya/images/urunler/ruf-8-1_3A0M.jpg",
+        "source": "https://www.merpadtm.com/"
+      },
+      {
+        "src": "https://www.merpadtm.com/medya/images/urunler/ruf-7_0X7J.jpg",
+        "source": "https://www.merpadtm.com/"
+      },
+      {
+        "src": "https://www.merpadtm.com/medya/images/urunler/ruf-12_8S5D.jpg",
+        "source": "https://www.merpadtm.com/"
+      },
+      {
+        "src": "https://www.merpadtm.com/medya/images/urunler/ruf-1_3Z0K.jpg",
+        "source": "https://www.merpadtm.com/"
+      }
+    ]
   }
 }
