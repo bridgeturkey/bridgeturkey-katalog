@@ -23953,5 +23953,49 @@
         "source": "https://www.ikoor.com/"
       }
     ]
+  },
+  "kardesler otomatik kepenk|kardeslerotomatikkepenk.com": {
+    "kind": "project",
+    "source": "https://www.kardeslerotomatikkepenk.com/fotograf-galerisi",
+    "photos": [
+      {
+        "src": "https://www.kardeslerotomatikkepenk.com/storage/gallery/6484ebf8-7a63-4e75-86b2-95f613ed092a.jpg",
+        "source": "https://www.kardeslerotomatikkepenk.com/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.kardeslerotomatikkepenk.com/storage/gallery/b8d150dd-79c1-453a-ae9d-90aeb1d20cef.jpg",
+        "source": "https://www.kardeslerotomatikkepenk.com/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.kardeslerotomatikkepenk.com/storage/gallery/173b7b4e-d4fc-4cd4-9be1-9126f964dbf6.jpg",
+        "source": "https://www.kardeslerotomatikkepenk.com/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.kardeslerotomatikkepenk.com/storage/gallery/bb56786c-cda4-407f-b9a9-170a838a5e11.jpg",
+        "source": "https://www.kardeslerotomatikkepenk.com/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.kardeslerotomatikkepenk.com/storage/gallery/ea91d58a-642d-4663-acd3-9afd9a8dba15.jpg",
+        "source": "https://www.kardeslerotomatikkepenk.com/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.kardeslerotomatikkepenk.com/storage/gallery/1a9b8af2-09c6-4376-8d72-0c361bb05457.jpg",
+        "source": "https://www.kardeslerotomatikkepenk.com/fotograf-galerisi"
+      }
+    ]
+  },
+  "zirve reklam|zirvekurumsal.com.tr": {
+    "kind": "project",
+    "source": "https://zirvekurumsal.com.tr/tr/galeri",
+    "photos": [
+      {
+        "src": "https://zirvekurumsal.com.tr/uploads/album/large/MTY3YWEyMmYzNmUxNGE.jpg",
+        "source": "https://zirvekurumsal.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://zirvekurumsal.com.tr/uploads/resim/large/MTY3YWEyMzU3YTQ0ZDY.jpg",
+        "source": "https://zirvekurumsal.com.tr/tr/galeri/cephe-kaplama"
+      }
+    ]
   }
 }

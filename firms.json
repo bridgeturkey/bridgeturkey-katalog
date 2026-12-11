@@ -14584,7 +14584,7 @@
     "name": "Safir Otomotiv",
     "website": "https://www.safirotomotiv.com/",
     "phone": "+90 212 671 37 14",
-    "email": "",
+    "email": "info@safirotomotiv.com",
     "location": "İOSB Esenler Sanayi Sitesi 1. Blok No:3, Başakşehir, İstanbul",
     "sector": "Otomotiv ve Ulaşım",
     "sector_en": "Automotive & Transport",
@@ -14889,6 +14889,42 @@
       "tr": "Projeye özel mobilya imalatı ve iç mekân uygulamaları.",
       "en": "Manufactures bespoke furniture and delivers interior fit-outs.",
       "sr": "Izrada nameštaja po meri i izvođenje enterijerskih radova."
+    }
+  },
+  {
+    "name": "Kardeşler Otomatik Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Elazığ",
+    "location": "Karşıyaka Mah. 3001. Sok. No:50/D2, Merkez, Elazığ",
+    "phone": "+90 553 572 62 63",
+    "email": "info@kardeslerotomatikkepenk.com",
+    "website": "https://www.kardeslerotomatikkepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kardeslerotomatikkepenk.com/storage/gallery/6484ebf8-7a63-4e75-86b2-95f613ed092a.jpg",
+    "services": {
+      "tr": "Otomatik kepenk ve garaj kapısı üretimi ve montajı.",
+      "en": "Manufactures and installs automatic roller shutters and garage doors.",
+      "sr": "Proizvodnja i montaža automatskih roletni i garažnih vrata."
+    }
+  },
+  {
+    "name": "Zirve Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bolu",
+    "location": "Tepecik Mah. Cumhuriyet Cad. No:224, Merkez, Bolu",
+    "phone": "+90 374 222 12 34",
+    "email": "info@zirvekurumsal.com.tr",
+    "website": "https://zirvekurumsal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zirvekurumsal.com.tr/uploads/album/large/MTY3YWEyMmYzNmUxNGE.jpg",
+    "services": {
+      "tr": "Tabela, dijital baskı ve cephe kaplama uygulamaları.",
+      "en": "Signage, digital printing and façade cladding.",
+      "sr": "Izrada natpisa, digitalna štampa i oblaganje fasada."
     }
   }
 ]
