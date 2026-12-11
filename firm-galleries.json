@@ -27249,5 +27249,31 @@
         "source": "https://www.katsanas.com/en/expomed-2024-katsan-medical-devices-showcases-innovative-products/"
       }
     ]
+  },
+  "cansin saglik gerecleri|cansinbant.com.tr": {
+    "kind": "product",
+    "source": "https://www.cansinbant.com.tr/elastik-bandaj/",
+    "photos": [
+      {
+        "src": "https://www.cansinbant.com.tr/wp-content/uploads/2019/03/Elastik-Bandaj-1024x788.jpg",
+        "source": "https://www.cansinbant.com.tr/elastik-bandaj/"
+      },
+      {
+        "src": "https://www.cansinbant.com.tr/wp-content/uploads/2019/03/Su-Ge%C3%A7irmez-Yara-Band%C4%B1-1024x788.jpg",
+        "source": "https://www.cansinbant.com.tr/su-gecirmez-yara-bandi/"
+      },
+      {
+        "src": "https://www.cansinbant.com.tr/wp-content/uploads/2019/01/T%C4%B1bbi-%C5%9Eeffaf-Plaster-1-1024x788.jpg",
+        "source": "https://www.cansinbant.com.tr/tibbi-seffaf-plaster/"
+      },
+      {
+        "src": "https://www.cansinbant.com.tr/wp-content/uploads/2019/01/T%C4%B1bbi-%C4%B0pek-Plaster-1024x788.jpg",
+        "source": "https://www.cansinbant.com.tr/tibbi-ipek-plaster/"
+      },
+      {
+        "src": "https://www.cansinbant.com.tr/wp-content/uploads/2019/03/Kompres-Jel-1024x788.jpg",
+        "source": "https://www.cansinbant.com.tr/sicak-soguk-kompres-jel/"
+      }
+    ]
   }
 }
