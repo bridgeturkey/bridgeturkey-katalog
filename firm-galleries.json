@@ -24489,5 +24489,77 @@
         "source": "https://motaysan.com.tr/about"
       }
     ]
+  },
+  "gokturk branda ve tente|corlubranda.com": {
+    "kind": "project",
+    "source": "https://corlubranda.com/projeler",
+    "photos": [
+      {
+        "src": "https://corlubranda.com/assets/uploads/media-uploader/whatsapp-gorsel-2024-08-10-saat-021555-459ad7d31723246100.jpg",
+        "source": "https://corlubranda.com/projeler/kasetli-tente-imalat"
+      },
+      {
+        "src": "https://corlubranda.com/assets/uploads/media-uploader/whatsapp-gorsel-2024-08-10-saat-120528-b4865cd61723280892.jpg",
+        "source": "https://corlubranda.com/projeler/pergola-giyotin-cam-fotoselli-kap"
+      },
+      {
+        "src": "https://corlubranda.com/assets/uploads/media-uploader/whatsapp-gorsel-2024-08-10-saat-021555-cd55f0381723246101.jpg",
+        "source": "https://corlubranda.com/projeler/kasetli-tente-imalat"
+      },
+      {
+        "src": "https://corlubranda.com/assets/uploads/media-uploader/448119161-18048631174738059-8297790859857113743-n1723327435.jpg",
+        "source": "https://corlubranda.com/projeler/otomatik-zip-perde-montaj"
+      }
+    ]
+  },
+  "utku branda|utkubranda.com": {
+    "kind": "project",
+    "source": "https://www.utkubranda.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.utkubranda.com/uploads/gallery/enzH1/972020tRDlTm.jpg",
+        "source": "https://www.utkubranda.com/galeri"
+      },
+      {
+        "src": "https://www.utkubranda.com/uploads/gallery/enzH1/9720206uPZbR.jpg",
+        "source": "https://www.utkubranda.com/galeri"
+      },
+      {
+        "src": "https://www.utkubranda.com/uploads/gallery/enzH1/972020mNp0dr.jpg",
+        "source": "https://www.utkubranda.com/galeri"
+      },
+      {
+        "src": "https://www.utkubranda.com/uploads/gallery/enzH1/972020J_Hf-j.jpg",
+        "source": "https://www.utkubranda.com/galeri"
+      },
+      {
+        "src": "https://www.utkubranda.com/uploads/gallery/enzH1/972020GC8dNO.jpg",
+        "source": "https://www.utkubranda.com/galeri"
+      }
+    ]
+  },
+  "corum reklam|corumreklam.com": {
+    "kind": "project",
+    "source": "https://corumreklam.com/projeler/corum-reklam-cam-giydirme",
+    "photos": [
+      {
+        "src": "https://corumreklam.com/assets/projects/cam-giydirme-20261021/cam-vitrin-temiz-kapak-20261023.webp",
+        "source": "https://corumreklam.com/projeler/corum-reklam-cam-giydirme"
+      },
+      {
+        "src": "https://corumreklam.com/assets/projects/cam-giydirme-20261021/cam-olcu-v2.jpg",
+        "source": "https://corumreklam.com/projeler/corum-reklam-cam-giydirme"
+      }
+    ]
+  },
+  "custom reklam|customreklam.com": {
+    "kind": "project",
+    "source": "https://www.customreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.customreklam.com/img/tabela.jpg",
+        "source": "https://www.customreklam.com/"
+      }
+    ]
   }
 }
