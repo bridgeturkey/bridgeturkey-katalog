@@ -15185,5 +15185,31 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://firebasestorage.googleapis.com/v0/b/pihauss-com.firebasestorage.app/o/projeler%2F1790410385549-califronia.webp?alt=media&token=185b1ab5-ab99-4e6a-8681-cde58271016d",
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Yeni Yayla Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Iğdır",
+    "location": "Tuzluca Yolu 10. km, Merkez, Iğdır",
+    "phone": "+90 546 227 35 00",
+    "email": "",
+    "website": "https://www.yeniyayla.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yeniyayla.com.tr/trex/assets/img/urunler/2504429174.jpg"
+  },
+  {
+    "name": "Baran Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Balıkesir",
+    "location": "Balıkesir OSB 4. Yol No:3, Altıeylül, Balıkesir",
+    "phone": "+90 266 239 61 61",
+    "email": "siparis@baranplastik.com.tr",
+    "website": "https://www.baranplastik.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.baranplastik.tr/img/%C3%A7evre1.webp"
   }
 ]

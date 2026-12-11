@@ -24385,5 +24385,45 @@
         "source": "https://www.pihauss.com/"
       }
     ]
+  },
+  "yeni yayla sut urunleri|yeniyayla.com.tr": {
+    "kind": "product",
+    "source": "https://www.yeniyayla.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.yeniyayla.com.tr/trex/assets/img/urunler/2504429174.jpg",
+        "source": "https://www.yeniyayla.com.tr/"
+      },
+      {
+        "src": "https://www.yeniyayla.com.tr/trex/assets/img/urunler/3059520327.jpg",
+        "source": "https://www.yeniyayla.com.tr/"
+      },
+      {
+        "src": "https://www.yeniyayla.com.tr/trex/assets/img/urunler/2185628687.jpg",
+        "source": "https://www.yeniyayla.com.tr/"
+      },
+      {
+        "src": "https://www.yeniyayla.com.tr/trex/assets/img/urunler/2818027453.jpg",
+        "source": "https://www.yeniyayla.com.tr/"
+      },
+      {
+        "src": "https://www.yeniyayla.com.tr/trex/assets/img/urunler/2272225974.jpg",
+        "source": "https://www.yeniyayla.com.tr/"
+      },
+      {
+        "src": "https://www.yeniyayla.com.tr/trex/assets/img/urunler/2012030231.jpg",
+        "source": "https://www.yeniyayla.com.tr/"
+      }
+    ]
+  },
+  "baran plastik|baranplastik.tr": {
+    "kind": "product",
+    "source": "https://www.baranplastik.tr/",
+    "photos": [
+      {
+        "src": "https://www.baranplastik.tr/img/%C3%A7evre1.webp",
+        "source": "https://www.baranplastik.tr/"
+      }
+    ]
   }
 }
