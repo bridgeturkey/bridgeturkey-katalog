@@ -27171,5 +27171,25 @@
         "source": "https://nbbilisim.com/referanslar/"
       }
     ]
+  },
+  "barossi endustriyel mutfak|barossi.com.tr": {
+    "kind": "product",
+    "source": "https://barossi.com.tr/service/barossi-endustriyel-mutfak-tusic-2023-fuarina-ev-sahipligi-yapti/",
+    "photos": [
+      {
+        "src": "https://barossi.com.tr/wp-content/uploads/2025/02/fuar-1.jpg",
+        "source": "https://barossi.com.tr/service/barossi-endustriyel-mutfak-tusic-2023-fuarina-ev-sahipligi-yapti/"
+      }
+    ]
+  },
+  "biosan medikal|biosanmedical.com": {
+    "kind": "product",
+    "source": "https://biosanmedical.com/en/",
+    "photos": [
+      {
+        "src": "https://ik.imagekit.io/aeinsight/biosan/images/expomed.jpeg",
+        "source": "https://biosanmedical.com/en/"
+      }
+    ]
   }
 }
