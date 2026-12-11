@@ -16411,5 +16411,70 @@
       "en": "Domestic part-load transport and full truckload services.",
       "sr": "Domaći zbirni prevoz tereta i prevoz punim kamionom."
     }
+  },
+  {
+    "name": "Erçelik Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "location": "Çiğiltepe Mah. Ereğli Cad. No:96/C, Mamak, Ankara",
+    "phone": "+90 532 773 21 81",
+    "email": "info@ercelikmutfak.com",
+    "website": "https://www.ercelikmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ercelikmutfak.com/assets/icecek-dolabi-CtefCnqK.jpg"
+  },
+  {
+    "name": "Anadolu İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tekirdağ",
+    "location": "Veliköy OSB Mah. Osman Uzun Cad. No:59/A, Çerkezköy, Tekirdağ",
+    "phone": "+90 282 736 44 00",
+    "email": "info@anadoluiplik.com.tr",
+    "website": "https://anadoluiplik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://anadoluiplik.com.tr/storage/media/1046/conversions/and-iplik-6471-crop.jpg"
+  },
+  {
+    "name": "Ekizler Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Denizli",
+    "location": "Sümer Mah. 2482/2 Sok. No:4/1, Sky City İş Merkezi, Kat:9 No:90, Merkezefendi, Denizli",
+    "phone": "+90 534 769 50 00",
+    "email": "info@ekizlermimarlik.com",
+    "website": "https://www.ekizlermimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekizlermimarlik.com/images/projects/proje-04/09.webp"
+  },
+  {
+    "name": "CodeBros",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Sivas",
+    "location": "Mehmet Akif Ersoy Mah. Muhammed İkbal Cad. No:28, Merkez, Sivas",
+    "phone": "+90 541 257 09 58",
+    "email": "codebros.dev58@gmail.com",
+    "website": "https://codebrostech.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://codebrostech.com/_next/image?url=%2Fimages%2Fprojects%2Fascomtech.webp&w=1920&q=75"
+  },
+  {
+    "name": "BTtech Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Bursa",
+    "location": "Odunluk Mah. Liman Cad. Kızılay Plaza D:31, Nilüfer, Bursa",
+    "phone": "+90 224 334 16 21",
+    "email": "info@bttech.com.tr",
+    "website": "https://bttech.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bttech.com.tr/img/projeler/akarpinarsondaj.webp"
   }
 ]

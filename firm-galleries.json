@@ -26061,5 +26061,107 @@
         "source": "https://kayserilojistik.com/galeri/"
       }
     ]
+  },
+  "ercelik mutfak|ercelikmutfak.com": {
+    "kind": "project",
+    "source": "https://www.ercelikmutfak.com/",
+    "photos": [
+      {
+        "src": "https://www.ercelikmutfak.com/assets/icecek-dolabi-CtefCnqK.jpg",
+        "source": "https://www.ercelikmutfak.com/"
+      },
+      {
+        "src": "https://www.ercelikmutfak.com/assets/patiserrie-hk1hstly.jpeg",
+        "source": "https://www.ercelikmutfak.com/"
+      },
+      {
+        "src": "https://www.ercelikmutfak.com/assets/kule-madlen-BsZvo9qt.jpg",
+        "source": "https://www.ercelikmutfak.com/"
+      },
+      {
+        "src": "https://www.ercelikmutfak.com/assets/reyon-dolap-CeYAdj9S.jpg",
+        "source": "https://www.ercelikmutfak.com/"
+      },
+      {
+        "src": "https://www.ercelikmutfak.com/assets/endustriyel-mutfak-DIM96l4J.jpg",
+        "source": "https://www.ercelikmutfak.com/"
+      }
+    ]
+  },
+  "anadolu iplik|anadoluiplik.com.tr": {
+    "kind": "project",
+    "source": "https://anadoluiplik.com.tr/galeriler",
+    "photos": [
+      {
+        "src": "https://anadoluiplik.com.tr/storage/media/1046/conversions/and-iplik-6471-crop.jpg",
+        "source": "https://anadoluiplik.com.tr/galeriler"
+      },
+      {
+        "src": "https://anadoluiplik.com.tr/storage/media/1047/conversions/and-iplik-6474-crop.jpg",
+        "source": "https://anadoluiplik.com.tr/galeriler"
+      },
+      {
+        "src": "https://anadoluiplik.com.tr/storage/media/1043/conversions/and-iplik-6463-crop.jpg",
+        "source": "https://anadoluiplik.com.tr/galeriler"
+      },
+      {
+        "src": "https://anadoluiplik.com.tr/storage/media/1050/conversions/and-iplik-6480-crop.jpg",
+        "source": "https://anadoluiplik.com.tr/galeriler"
+      },
+      {
+        "src": "https://anadoluiplik.com.tr/storage/media/1044/conversions/and-iplik-6466-crop.jpg",
+        "source": "https://anadoluiplik.com.tr/galeriler"
+      }
+    ]
+  },
+  "ekizler mimarlik|ekizlermimarlik.com": {
+    "kind": "project",
+    "source": "https://www.ekizlermimarlik.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.ekizlermimarlik.com/images/projects/proje-04/09.webp",
+        "source": "https://www.ekizlermimarlik.com/projeler/"
+      },
+      {
+        "src": "https://www.ekizlermimarlik.com/images/projects/proje-04/03.webp",
+        "source": "https://www.ekizlermimarlik.com/projeler/"
+      },
+      {
+        "src": "https://www.ekizlermimarlik.com/images/projects/proje-04/05.webp",
+        "source": "https://www.ekizlermimarlik.com/projeler/"
+      }
+    ]
+  },
+  "codebros|codebrostech.com": {
+    "kind": "project",
+    "source": "https://codebrostech.com/projeler",
+    "photos": [
+      {
+        "src": "https://codebrostech.com/_next/image?url=%2Fimages%2Fprojects%2Fascomtech.webp&w=1920&q=75",
+        "source": "https://codebrostech.com/projeler"
+      },
+      {
+        "src": "https://codebrostech.com/_next/image?url=%2Fimages%2Fprojects%2Flussehome.webp&w=1920&q=75",
+        "source": "https://codebrostech.com/projeler"
+      },
+      {
+        "src": "https://codebrostech.com/_next/image?url=%2Fimages%2Fprojects%2Fatkahsap.webp&w=1920&q=75",
+        "source": "https://codebrostech.com/projeler"
+      }
+    ]
+  },
+  "bttech yazilim|bttech.com.tr": {
+    "kind": "project",
+    "source": "https://bttech.com.tr/",
+    "photos": [
+      {
+        "src": "https://bttech.com.tr/img/projeler/akarpinarsondaj.webp",
+        "source": "https://bttech.com.tr/"
+      },
+      {
+        "src": "https://bttech.com.tr/img/projeler/katec-cooling.webp",
+        "source": "https://bttech.com.tr/"
+      }
+    ]
   }
 }
