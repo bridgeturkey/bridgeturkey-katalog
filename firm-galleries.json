@@ -24465,5 +24465,29 @@
         "source": "https://zmscelik.com/projeler.php"
       }
     ]
+  },
+  "tac makina|tacmak.com": {
+    "kind": "product",
+    "source": "https://www.tacmak.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://www.tacmak.com/wp-content/uploads/2021/04/tacmak-hakkimizda-2021.jpg",
+        "source": "https://www.tacmak.com/kurumsal/"
+      },
+      {
+        "src": "https://www.tacmak.com/wp-content/uploads/2015/10/k%C4%B1r%C4%B1c%C4%B1-rotoru-2-1210x423.jpg",
+        "source": "https://www.tacmak.com/"
+      }
+    ]
+  },
+  "motaysan ayna|motaysan.com.tr": {
+    "kind": "product",
+    "source": "https://motaysan.com.tr/about",
+    "photos": [
+      {
+        "src": "https://motaysan.com.tr/images/img/about.png",
+        "source": "https://motaysan.com.tr/about"
+      }
+    ]
   }
 }
