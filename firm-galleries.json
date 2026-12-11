@@ -24247,5 +24247,31 @@
         "source": "https://www.toksanotomotiv.com/"
       }
     ]
+  },
+  "berkim tente|berkimtentebranda.com": {
+    "kind": "project",
+    "source": "https://www.berkimtentebranda.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.berkimtentebranda.com/media/berkim-1789028304568-82a728a0-065b-4abd-a748-203e5f92f8a6.jpeg",
+        "source": "https://www.berkimtentebranda.com/galeri"
+      },
+      {
+        "src": "https://www.berkimtentebranda.com/media/berkim-1789028120927-fccaf26b-c569-4b1f-9117-b3d015c4040a.jpg",
+        "source": "https://www.berkimtentebranda.com/galeri"
+      },
+      {
+        "src": "https://www.berkimtentebranda.com/media/berkim-1789028137178-74dc070c-721b-4104-881f-46f8b8fda42a.webp",
+        "source": "https://www.berkimtentebranda.com/galeri"
+      },
+      {
+        "src": "https://www.berkimtentebranda.com/media/berkim-1789028199038-8a65d5eb-7377-4dc2-9f75-8f69607d46b0.webp",
+        "source": "https://www.berkimtentebranda.com/galeri"
+      },
+      {
+        "src": "https://www.berkimtentebranda.com/media/berkim-1789028330034-ae0cc964-3ffd-4a76-9ffb-9fc58ceb5ba9.webp",
+        "source": "https://www.berkimtentebranda.com/galeri"
+      }
+    ]
   }
 }
