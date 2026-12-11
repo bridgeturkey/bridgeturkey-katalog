@@ -24295,5 +24295,29 @@
         "source": "https://www.merpadtm.com/"
       }
     ]
+  },
+  "vals elektronik|valselektronik.com.tr": {
+    "kind": "product",
+    "source": "https://www.valselektronik.com.tr/marka/vals",
+    "photos": [
+      {
+        "src": "https://www.valselektronik.com.tr/idea/or/55/myassets/products/030/2.png?revision=1796286022",
+        "source": "https://www.valselektronik.com.tr/urun/wh-15-q-vals-kuartz-isitici"
+      },
+      {
+        "src": "https://www.valselektronik.com.tr/idea/or/55/myassets/categories/24/CF%2042%20VLM.png?revision=1790840295",
+        "source": "https://www.valselektronik.com.tr/marka/vals"
+      }
+    ]
+  },
+  "baypro yazilim|baypro.com.tr": {
+    "kind": "project",
+    "source": "https://www.baypro.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://www.baypro.com.tr/storage/thumbs/800/587ccb46c369ddb7cc22.webp",
+        "source": "https://www.baypro.com.tr/projeler"
+      }
+    ]
   }
 }

@@ -15116,5 +15116,32 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.merpadtm.com/medya/images/urunler/ruf-8-1_3A0M.jpg"
+  },
+  {
+    "name": "Vals Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Manisa",
+    "location": "Manisa OSB, Atatürk Cad. No:5, Yunusemre, Manisa",
+    "phone": "+90 236 233 06 51",
+    "email": "info@valselektronik.com",
+    "website": "https://www.valselektronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.valselektronik.com.tr/idea/or/55/myassets/products/030/2.png?revision=1796286022"
+  },
+  {
+    "name": "BayPro Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Bursa",
+    "location": "Üçevler Mah. 1. Dumlupınar Cad., Künhan Plaza A/6, Nilüfer, Bursa",
+    "phone": "+90 224 334 18 04",
+    "email": "info@baypro.com.tr",
+    "website": "https://www.baypro.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.baypro.com.tr/storage/thumbs/800/587ccb46c369ddb7cc22.webp",
+    "sector_sr": "IT i tehnologija"
   }
 ]
