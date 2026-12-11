@@ -15780,5 +15780,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.kaysericelikkapi.net/wp-content/uploads/2023/10/jljk.jpg"
+  },
+  {
+    "name": "Arsbak Bakliyat",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Gaziantep",
+    "location": "Aydınlar Mah. 60. Cad. 56 No’lu Sok. No:22, Şehitkamil, Gaziantep",
+    "phone": "+90 342 241 41 51",
+    "email": "info@arsbak.com.tr",
+    "website": "https://www.arsbak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.arsbak.com.tr/upload/sayfa/temp/fabrikamiz-resim-332487_w900_h400.png"
+  },
+  {
+    "name": "Tunay Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Erzincan",
+    "location": "Organize Sanayi Bölgesi 1. Cad. No:12, Merkez, Erzincan",
+    "phone": "+90 446 251 10 40",
+    "email": "tunaygida@tunay.com.tr",
+    "website": "https://www.tunaygida.com/tr-TR/AnaSayfa/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tunaygida.com/Assets/Images/pure-hatti-panoramik-gorunusu.jpg"
+  },
+  {
+    "name": "Özka Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Konya",
+    "location": "Kargacı Mah. Ereğli OSB 1. Cad. No:21, Ereğli, Konya",
+    "phone": "+90 332 717 00 77",
+    "email": "info@ozkagida.com",
+    "website": "https://ozkagida.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozkagida.com/wp-content/uploads/2022/07/Ozka-Baklavalik-Yufka-1024x854.png"
   }
 ]

@@ -25211,5 +25211,75 @@
         "source": "https://www.kaysericelikkapi.net/"
       }
     ]
+  },
+  "arsbak bakliyat|arsbak.com.tr": {
+    "kind": "product",
+    "source": "https://www.arsbak.com.tr/kurumsal/fabrikamiz-3.html",
+    "photos": [
+      {
+        "src": "https://www.arsbak.com.tr/upload/sayfa/temp/fabrikamiz-resim-332487_w900_h400.png",
+        "source": "https://www.arsbak.com.tr/kurumsal/fabrikamiz-3.html"
+      },
+      {
+        "src": "https://www.arsbak.com.tr/upload/sayfa/temp/Art07559-1677_w900_h400.jpg",
+        "source": "https://www.arsbak.com.tr/kurumsal/fabrikamiz-3.html"
+      },
+      {
+        "src": "https://www.arsbak.com.tr/upload/sayfa/temp/Art07523-9347_w900_h400.jpg",
+        "source": "https://www.arsbak.com.tr/kurumsal/fabrikamiz-3.html"
+      },
+      {
+        "src": "https://www.arsbak.com.tr/upload/sayfa/temp/Art07571-8123_w900_h400.jpg",
+        "source": "https://www.arsbak.com.tr/kurumsal/fabrikamiz-3.html"
+      }
+    ]
+  },
+  "tunay gida|tunaygida.com": {
+    "kind": "product",
+    "source": "https://www.tunaygida.com/en-US/facility-images/376/401/0",
+    "photos": [
+      {
+        "src": "https://www.tunaygida.com/Assets/Images/pure-hatti-panoramik-gorunusu.jpg",
+        "source": "https://www.tunaygida.com/en-US/facility-images/376/401/0"
+      },
+      {
+        "src": "https://www.tunaygida.com/Assets/Images/berrak-hat-panoramik-gorunusu.jpg",
+        "source": "https://www.tunaygida.com/en-US/facility-images/376/401/0"
+      },
+      {
+        "src": "https://www.tunaygida.com/Assets/Images/aseptik-tesis.jpg",
+        "source": "https://www.tunaygida.com/en-US/facility-images/376/401/0"
+      },
+      {
+        "src": "https://www.tunaygida.com/Assets/Images/nfc-ve-konsantre-hatti-meyve-on-isleme-uniteleri.jpg",
+        "source": "https://www.tunaygida.com/en-US/facility-images/376/401/0"
+      },
+      {
+        "src": "https://www.tunaygida.com/Assets/Images/pure-hatti-secme-bandi.jpg",
+        "source": "https://www.tunaygida.com/en-US/facility-images/376/401/0"
+      },
+      {
+        "src": "https://www.tunaygida.com/Assets/Images/dolum-hatlari-sterilizasyon-uniteleri.jpg",
+        "source": "https://www.tunaygida.com/en-US/facility-images/376/401/0"
+      }
+    ]
+  },
+  "ozka gida|ozkagida.com": {
+    "kind": "product",
+    "source": "https://ozkagida.com/",
+    "photos": [
+      {
+        "src": "https://ozkagida.com/wp-content/uploads/2022/07/Ozka-Baklavalik-Yufka-1024x854.png",
+        "source": "https://ozkagida.com/"
+      },
+      {
+        "src": "https://ozkagida.com/wp-content/uploads/2022/07/Sekerpare-Dokme-2048x1707-1-1024x854.jpg",
+        "source": "https://ozkagida.com/"
+      },
+      {
+        "src": "https://ozkagida.com/wp-content/uploads/2022/07/Peynir-Tatlisi-Dokme-2048x1707-1-1024x854.jpg",
+        "source": "https://ozkagida.com/"
+      }
+    ]
   }
 }
