@@ -25945,5 +25945,23 @@
         "source": "https://www.bozkurttarim.com.tr/"
       }
     ]
+  },
+  "ybs digi|ybsdigi.com": {
+    "kind": "project",
+    "source": "https://ybsdigi.com/",
+    "photos": [
+      {
+        "src": "https://ybsdigi.com/assets/images/referanslar/roselinestudio/roselinestudio-com-tr-web-sitesi-referans-kart-800x600.webp",
+        "source": "https://ybsdigi.com/"
+      },
+      {
+        "src": "https://ybsdigi.com/assets/images/referanslar/edabaysal/edabaysal-av-tr-web-sitesi-referans-kart-800x600.webp",
+        "source": "https://ybsdigi.com/"
+      },
+      {
+        "src": "https://ybsdigi.com/assets/images/referanslar/haberatlasi/haberatlasi-com-web-sitesi-referans-kart-800x600.webp",
+        "source": "https://ybsdigi.com/"
+      }
+    ]
   }
 }
