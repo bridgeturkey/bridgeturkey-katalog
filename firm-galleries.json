@@ -25493,5 +25493,63 @@
         "source": "https://www.guneymutfak.com/"
       }
     ]
+  },
+  "seval cakir aydin|sevalcakiraydin.com": {
+    "kind": "product",
+    "source": "https://sevalcakiraydin.com/hakkimizda-seval-cakir-aydin/",
+    "photos": [
+      {
+        "src": "https://sevalcakiraydin.com/wp-content/uploads/2021/05/uretim_hatti_2-min.jpg",
+        "source": "https://sevalcakiraydin.com/hakkimizda-seval-cakir-aydin/"
+      },
+      {
+        "src": "https://sevalcakiraydin.com/wp-content/uploads/2021/05/uretim_hatti_1-min.jpg",
+        "source": "https://sevalcakiraydin.com/hakkimizda-seval-cakir-aydin/"
+      },
+      {
+        "src": "https://sevalcakiraydin.com/wp-content/uploads/2021/05/uretim_hatti_3-min.jpg",
+        "source": "https://sevalcakiraydin.com/hakkimizda-seval-cakir-aydin/"
+      },
+      {
+        "src": "https://sevalcakiraydin.com/wp-content/uploads/2021/05/uretim_hatti_4-min.jpg",
+        "source": "https://sevalcakiraydin.com/hakkimizda-seval-cakir-aydin/"
+      },
+      {
+        "src": "https://sevalcakiraydin.com/wp-content/uploads/2021/05/uretim_hatti_5-min.jpg",
+        "source": "https://sevalcakiraydin.com/hakkimizda-seval-cakir-aydin/"
+      },
+      {
+        "src": "https://sevalcakiraydin.com/wp-content/uploads/2021/05/uretim_hatti-min.jpg",
+        "source": "https://sevalcakiraydin.com/hakkimizda-seval-cakir-aydin/"
+      }
+    ]
+  },
+  "mhk medikal tekstil|mhkmedikal.com.tr": {
+    "kind": "product",
+    "source": "https://www.mhknonwovens.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.mhknonwovens.com.tr/uploads/capabilities/capability-2.webp",
+        "source": "https://www.mhknonwovens.com.tr/"
+      },
+      {
+        "src": "https://www.mhknonwovens.com.tr/uploads/capabilities/capability-1.webp",
+        "source": "https://www.mhknonwovens.com.tr/"
+      },
+      {
+        "src": "https://www.mhknonwovens.com.tr/uploads/about/factory.webp",
+        "source": "https://www.mhknonwovens.com.tr/"
+      }
+    ]
+  },
+  "yds zeren · yakindogu otomotiv|ydszeren.com": {
+    "kind": "product",
+    "source": "https://ydszeren.com/tr/",
+    "photos": [
+      {
+        "src": "https://ydszeren.com/dosyalar/Animasyon/yds-zeren_1537.webp",
+        "source": "https://ydszeren.com/tr/"
+      }
+    ]
   }
 }
