@@ -25281,5 +25281,37 @@
         "source": "https://ozkagida.com/"
       }
     ]
+  },
+  "emci aydinlatma|emci.com.tr": {
+    "kind": "product",
+    "source": "https://www.emci.com.tr/uretimden-kareler/",
+    "photos": [
+      {
+        "src": "https://www.emci.com.tr/media/image/galeri/uretimden-kareler-223710920-b.jpg",
+        "source": "https://www.emci.com.tr/uretimden-kareler/"
+      },
+      {
+        "src": "https://www.emci.com.tr/media/image/galeri/uretimden-kareler-276040113-b.jpg",
+        "source": "https://www.emci.com.tr/uretimden-kareler/"
+      }
+    ]
+  },
+  "tgk lojistik|tgklojistik.com": {
+    "kind": "project",
+    "source": "https://tgklojistik.com/#galeri",
+    "photos": [
+      {
+        "src": "https://tgklojistik.com/assets/img/gallery-3.jpg",
+        "source": "https://tgklojistik.com/"
+      },
+      {
+        "src": "https://tgklojistik.com/assets/img/gallery-2.jpg",
+        "source": "https://tgklojistik.com/"
+      },
+      {
+        "src": "https://tgklojistik.com/assets/img/gallery-4.jpg",
+        "source": "https://tgklojistik.com/"
+      }
+    ]
   }
 }

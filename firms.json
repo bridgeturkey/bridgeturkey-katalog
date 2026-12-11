@@ -15819,5 +15819,36 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ozkagida.com/wp-content/uploads/2022/07/Ozka-Baklavalik-Yufka-1024x854.png"
+  },
+  {
+    "name": "Emci Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Susuz Mah. Dempa Sanayi Sitesi, 3792. Cad. No:17–19, Yenimahalle, Ankara",
+    "phone": "+90 312 815 13 33",
+    "email": "info@emci.com.tr",
+    "website": "https://www.emci.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emci.com.tr/media/image/galeri/uretimden-kareler-223710920-b.jpg"
+  },
+  {
+    "name": "TGK Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Gaziantep",
+    "location": "Sanayi Mah. Erdoğan Ergönül Cad. Nakliyatçılar Sitesi No:173/12-1, Şehitkamil, Gaziantep",
+    "phone": "+90 342 238 00 81",
+    "email": "info@tgklojistik.com",
+    "website": "https://tgklojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tgklojistik.com/assets/img/gallery-3.jpg",
+    "services": {
+      "tr": "Yurt içi parsiyel ve komple yük taşımacılığı.",
+      "en": "Domestic partial and full truckload transport.",
+      "sr": "Domaći zbirni i kompletni drumski prevoz tereta."
+    }
   }
 ]
