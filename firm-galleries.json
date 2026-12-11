@@ -24159,5 +24159,53 @@
         "source": "https://eruslusaglik.com.tr/uretim/"
       }
     ]
+  },
+  "bozbaylar helva tahin|bozbaylarhelvatahin.com": {
+    "kind": "product",
+    "source": "https://www.bozbaylarhelvatahin.com/index.php",
+    "photos": [
+      {
+        "src": "https://www.bozbaylarhelvatahin.com/upload/arkaplan/tahin-tahini-sesame-paste.jpg",
+        "source": "https://www.bozbaylarhelvatahin.com/index.php"
+      },
+      {
+        "src": "https://www.bozbaylarhelvatahin.com/upload/denizli-tahin-sesame-paste-tahini.jpg",
+        "source": "https://www.bozbaylarhelvatahin.com/index.php"
+      },
+      {
+        "src": "https://www.bozbaylarhelvatahin.com/upload/galeri-icin-resimler/tahin-helvasi/bozbaylar-tahin-helvasi-denizli-10.jpg",
+        "source": "https://www.bozbaylarhelvatahin.com/index.php"
+      },
+      {
+        "src": "https://www.bozbaylarhelvatahin.com/upload/galeri-icin-resimler/tahin-helvasi/bozbaylar-tahin-helvasi-denizli-12.jpg",
+        "source": "https://www.bozbaylarhelvatahin.com/index.php"
+      },
+      {
+        "src": "https://www.bozbaylarhelvatahin.com/upload/galeri-icin-resimler/tahin-helvasi/bozbaylar-tahin-helvasi-denizli-2.jpg",
+        "source": "https://www.bozbaylarhelvatahin.com/index.php"
+      },
+      {
+        "src": "https://www.bozbaylarhelvatahin.com/upload/galeri-icin-resimler/tahin-helvasi/bozbaylar-tahin-helvasi-denizli-4.jpg",
+        "source": "https://www.bozbaylarhelvatahin.com/index.php"
+      }
+    ]
+  },
+  "empinox endustriyel mutfak|empinox.com": {
+    "kind": "project",
+    "source": "https://empinox.com/referanslar/",
+    "photos": [
+      {
+        "src": "https://empinox.com/wp-content/uploads/2024/05/evet-burgerr.png",
+        "source": "https://empinox.com/referanslar/"
+      },
+      {
+        "src": "https://empinox.com/wp-content/uploads/2024/04/Medet-Kasap-Dolabi-768x505.png",
+        "source": "https://empinox.com/referanslar/"
+      },
+      {
+        "src": "https://empinox.com/wp-content/uploads/2024/05/evet-burger.png",
+        "source": "https://empinox.com/referanslar/"
+      }
+    ]
   }
 }

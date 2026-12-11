@@ -15037,5 +15037,31 @@
       "en": "Manufacturer of adult care products and protective bed underpads.",
       "sr": "Proizvodnja proizvoda za negu odraslih i zaštitnih podloga za krevete."
     }
+  },
+  {
+    "name": "Bozbaylar Helva Tahin",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Denizli",
+    "location": "Bozburun Mah. 7159. Sok., Ahmet Nazif Zorlu Sanayi Sitesi No:5, Merkezefendi, Denizli",
+    "phone": "+90 258 371 13 36",
+    "email": "info@bozbaylarhelvatahin.com",
+    "website": "https://www.bozbaylarhelvatahin.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bozbaylarhelvatahin.com/upload/arkaplan/tahin-tahini-sesame-paste.jpg"
+  },
+  {
+    "name": "Empinox Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Merkez Mah. Ali Galip Bey Cad. No:15/59, Gaziosmanpaşa, İstanbul",
+    "phone": "+90 532 293 63 14",
+    "email": "bilgi@empinox.com",
+    "website": "https://empinox.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://empinox.com/wp-content/uploads/2024/05/evet-burgerr.png"
   }
 ]
