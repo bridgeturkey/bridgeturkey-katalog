@@ -26773,5 +26773,23 @@
         "source": "https://www.erzurum25evdenevenakliyat.com/galeri.html"
       }
     ]
+  },
+  "star iplik|stariplik.com": {
+    "kind": "product",
+    "source": "https://stariplik.com/fotogaleri",
+    "photos": [
+      {
+        "src": "https://stariplik.com/img/makine6.jpg",
+        "source": "https://stariplik.com/fotogaleri"
+      },
+      {
+        "src": "https://stariplik.com/img/makine3.jpg",
+        "source": "https://stariplik.com/fotogaleri"
+      },
+      {
+        "src": "https://stariplik.com/img/makine2.jpg",
+        "source": "https://stariplik.com/fotogaleri"
+      }
+    ]
   }
 }
