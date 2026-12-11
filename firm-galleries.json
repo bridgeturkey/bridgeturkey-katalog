@@ -26985,5 +26985,41 @@
         "source": "https://www.lisasofa.com.tr/galeri/"
       }
     ]
+  },
+  "simaytek elektronik|simaytek.com": {
+    "kind": "product",
+    "source": "https://www.simaytek.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.simaytek.com/wp-content/uploads/2023/05/cpukart_540x360.jpg",
+        "source": "https://www.simaytek.com/galeri/"
+      },
+      {
+        "src": "https://www.simaytek.com/wp-content/uploads/2023/05/motor_surucu_tamiri_ve_servisi1_540x360.jpg",
+        "source": "https://www.simaytek.com/galeri/"
+      }
+    ]
+  },
+  "atalay yazilim|atalay.tech": {
+    "kind": "project",
+    "source": "https://atalay.tech/projeler/feel-live",
+    "photos": [
+      {
+        "src": "https://cdn.atalay.tech/landing/projects/feel-live/01-home.webp",
+        "source": "https://atalay.tech/projeler/feel-live"
+      },
+      {
+        "src": "https://cdn.atalay.tech/landing/projects/seda-turizm/01-home.webp",
+        "source": "https://atalay.tech/projeler/seda-turizm"
+      },
+      {
+        "src": "https://cdn.atalay.tech/landing/projects/feel-live/02-odalar.webp",
+        "source": "https://atalay.tech/projeler/feel-live"
+      },
+      {
+        "src": "https://cdn.atalay.tech/landing/projects/seda-turizm/02-vize.webp",
+        "source": "https://atalay.tech/projeler/seda-turizm"
+      }
+    ]
   }
 }

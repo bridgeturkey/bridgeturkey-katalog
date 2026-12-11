@@ -16967,5 +16967,31 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.lisasofa.com.tr/assets/img/genel/lisa-sofa-showroom-564a19-2400.webp"
+  },
+  {
+    "name": "Simaytek Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "İvedikköy Mah. 1492. Cad. No:17 B İç Kapı No:29, Yenimahalle, Ankara",
+    "phone": "+90 505 626 06 00",
+    "email": "simaytekteknoloji@gmail.com",
+    "website": "https://www.simaytek.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.simaytek.com/wp-content/uploads/2023/05/cpukart_540x360.jpg"
+  },
+  {
+    "name": "Atalay Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "location": "Fulya Mah. Yeşilçimen Sok. Polat Tower Residence No:12 İç Kapı No:430, Şişli, İstanbul",
+    "phone": "+90 850 302 34 11",
+    "email": "info@atalay.tech",
+    "website": "https://atalay.tech/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.atalay.tech/landing/projects/feel-live/01-home.webp"
   }
 ]
