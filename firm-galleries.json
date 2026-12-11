@@ -26433,5 +26433,83 @@
         "source": "https://hicretkuruyemis.com.tr/galeri"
       }
     ]
+  },
+  "gul reklam amasya|gulreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.gulreklam.com.tr/portfolio/",
+    "photos": [
+      {
+        "src": "https://www.gulreklam.com.tr/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-14-at-12.02.33-7.jpeg",
+        "source": "https://www.gulreklam.com.tr/portfolio/"
+      },
+      {
+        "src": "https://www.gulreklam.com.tr/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-14-at-12.02.33-5.jpeg",
+        "source": "https://www.gulreklam.com.tr/portfolio/"
+      },
+      {
+        "src": "https://www.gulreklam.com.tr/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-14-at-12.02.33-6.jpeg",
+        "source": "https://www.gulreklam.com.tr/portfolio/"
+      },
+      {
+        "src": "https://www.gulreklam.com.tr/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-14-at-12.02.33-11.jpeg",
+        "source": "https://www.gulreklam.com.tr/portfolio/"
+      },
+      {
+        "src": "https://www.gulreklam.com.tr/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-14-at-12.02.33-13.jpeg",
+        "source": "https://www.gulreklam.com.tr/portfolio/"
+      },
+      {
+        "src": "https://www.gulreklam.com.tr/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-14-at-12.02.33-3.jpeg",
+        "source": "https://www.gulreklam.com.tr/portfolio/"
+      }
+    ]
+  },
+  "adapazari reklam|adapazarireklam.com.tr": {
+    "kind": "project",
+    "source": "https://adapazarireklam.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://adapazarireklam.com.tr/uploads/galeri/is-12.webp",
+        "source": "https://adapazarireklam.com.tr/galeri"
+      },
+      {
+        "src": "https://adapazarireklam.com.tr/uploads/galeri/is-02.webp",
+        "source": "https://adapazarireklam.com.tr/galeri"
+      },
+      {
+        "src": "https://adapazarireklam.com.tr/uploads/galeri/is-06.webp",
+        "source": "https://adapazarireklam.com.tr/galeri"
+      },
+      {
+        "src": "https://adapazarireklam.com.tr/uploads/galeri/is-08.webp",
+        "source": "https://adapazarireklam.com.tr/galeri"
+      }
+    ]
+  },
+  "smdtamir elektronik kart onarim merkezi|smdtamir.com": {
+    "kind": "project",
+    "source": "https://smdtamir.com/fotograf-galerisi/",
+    "photos": [
+      {
+        "src": "https://i0.wp.com/smdtamir.com/wp-content/uploads/2022/10/photo_5980901561120963200_y.jpg?ssl=1",
+        "source": "https://smdtamir.com/fotograf-galerisi/"
+      },
+      {
+        "src": "https://i0.wp.com/smdtamir.com/wp-content/uploads/2022/10/photo_5980901561120963196_y.jpg?ssl=1",
+        "source": "https://smdtamir.com/fotograf-galerisi/"
+      },
+      {
+        "src": "https://i0.wp.com/smdtamir.com/wp-content/uploads/2022/10/photo_5980901561120963197_y.jpg?ssl=1",
+        "source": "https://smdtamir.com/fotograf-galerisi/"
+      },
+      {
+        "src": "https://i0.wp.com/smdtamir.com/wp-content/uploads/2022/10/photo_5980901561120963199_y.jpg?ssl=1",
+        "source": "https://smdtamir.com/fotograf-galerisi/"
+      },
+      {
+        "src": "https://i0.wp.com/smdtamir.com/wp-content/uploads/2022/10/photo_5980901561120963201_y.jpg?ssl=1",
+        "source": "https://smdtamir.com/fotograf-galerisi/"
+      }
+    ]
   }
 }
