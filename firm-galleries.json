@@ -27231,5 +27231,23 @@
         "source": "https://www.disagrup.com.tr/urunlerimiz/paketleme-urunleri/"
       }
     ]
+  },
+  "katsan tibbi cihazlar|katsanas.com": {
+    "kind": "project",
+    "source": "https://www.katsanas.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.katsanas.com/wp-content/uploads/2023/09/tete.jpg",
+        "source": "https://www.katsanas.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.katsanas.com/wp-content/uploads/2025/06/EXPOMED-2025-1-1536x1152.webp",
+        "source": "https://www.katsanas.com/expomed-2025-2/"
+      },
+      {
+        "src": "https://www.katsanas.com/wp-content/uploads/2024/07/expomed-gorsel-1.jpg",
+        "source": "https://www.katsanas.com/en/expomed-2024-katsan-medical-devices-showcases-innovative-products/"
+      }
+    ]
   }
 }
