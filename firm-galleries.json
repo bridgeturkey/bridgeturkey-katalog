@@ -25313,5 +25313,63 @@
         "source": "https://tgklojistik.com/"
       }
     ]
+  },
+  "peytas sut urunleri|peytas.com": {
+    "kind": "product",
+    "source": "https://peytas.com/galeri/1/uretim-tesisimiz",
+    "photos": [
+      {
+        "src": "https://peytas.com/images/gallery/04411491923965DJI_0006.JPG",
+        "source": "https://peytas.com/galeri/1/uretim-tesisimiz"
+      }
+    ]
+  },
+  "demo ahsap|demoahsap.com.tr": {
+    "kind": "project",
+    "source": "https://demoahsap.com.tr/",
+    "photos": [
+      {
+        "src": "https://demoahsap.com.tr/assets/new/002-1600.webp",
+        "source": "https://demoahsap.com.tr/"
+      },
+      {
+        "src": "https://demoahsap.com.tr/assets/new/047-1600.webp",
+        "source": "https://demoahsap.com.tr/"
+      },
+      {
+        "src": "https://demoahsap.com.tr/assets/new/040-1600.webp",
+        "source": "https://demoahsap.com.tr/"
+      },
+      {
+        "src": "https://demoahsap.com.tr/assets/panel-kesim.webp",
+        "source": "https://demoahsap.com.tr/"
+      },
+      {
+        "src": "https://demoahsap.com.tr/assets/fabrika-dis-cephe.webp",
+        "source": "https://demoahsap.com.tr/"
+      }
+    ]
+  },
+  "ay tente|aytente.com": {
+    "kind": "project",
+    "source": "https://www.aytente.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.aytente.com/resimler/ayte/urun/pergola-tente-05.webp",
+        "source": "https://www.aytente.com/galeri"
+      },
+      {
+        "src": "https://www.aytente.com/resimler/ayte/urun/koruklu-tente-03.webp",
+        "source": "https://www.aytente.com/galeri"
+      },
+      {
+        "src": "https://www.aytente.com/resimler/ayte/urun/koruklu-tente-04.webp",
+        "source": "https://www.aytente.com/galeri"
+      },
+      {
+        "src": "https://www.aytente.com/resimler/ayte/urun/koruklu-tente-05.webp",
+        "source": "https://www.aytente.com/galeri"
+      }
+    ]
   }
 }

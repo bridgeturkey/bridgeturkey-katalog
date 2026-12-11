@@ -15850,5 +15850,44 @@
       "en": "Domestic partial and full truckload transport.",
       "sr": "Domaći zbirni i kompletni drumski prevoz tereta."
     }
+  },
+  {
+    "name": "Peytaş Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Aydın",
+    "location": "Organize Sanayi Bölgesi 2. Cad. No:47, Çine, Aydın",
+    "phone": "+90 532 231 95 80",
+    "email": "info@peytas.com",
+    "website": "https://peytas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://peytas.com/images/gallery/04411491923965DJI_0006.JPG"
+  },
+  {
+    "name": "Demo Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Samsun",
+    "location": "Toybelen, Keresteciler Sanayi Sitesi No:13, İlkadım, Samsun",
+    "phone": "+90 549 541 55 61",
+    "email": "info@demoahsap.com.tr",
+    "website": "https://demoahsap.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demoahsap.com.tr/assets/new/002-1600.webp"
+  },
+  {
+    "name": "Ay Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Mustafa Kemalpaşa Mah. Yıldırım Beyazıt Cad. Kayabaşı Sok. No:13/A, Avcılar, İstanbul",
+    "phone": "+90 212 428 89 95",
+    "email": "aytente@gmail.com",
+    "website": "https://www.aytente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aytente.com/resimler/ayte/urun/pergola-tente-05.webp"
   }
 ]
