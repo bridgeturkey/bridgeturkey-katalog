@@ -24879,5 +24879,45 @@
         "source": "https://www.jokeryazilim.com.tr/"
       }
     ]
+  },
+  "dilamed tibbi urunler|dilamedtibbi.com": {
+    "kind": "product",
+    "source": "https://dilamedtibbi.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://dilamedtibbi.com/alan/fabrika-temiz.jpg",
+        "source": "https://dilamedtibbi.com/kurumsal/"
+      }
+    ]
+  },
+  "morsa cyberg ortopedi|morsa.com.tr": {
+    "kind": "product",
+    "source": "https://www.morsa.com.tr/biz-kimiz",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/34578d_8e6627a7922945e6b9fff3fb2b12b96d~mv2.jpg/v1/fit/w_902,h_600,q_90,enc_avif,quality_auto/34578d_8e6627a7922945e6b9fff3fb2b12b96d~mv2.jpg",
+        "source": "https://www.morsa.com.tr/biz-kimiz"
+      }
+    ]
+  },
+  "abc tip saglik|abcteks.com": {
+    "kind": "product",
+    "source": "https://abcteks.com/tr/",
+    "photos": [
+      {
+        "src": "https://abcteks.com/storage/871/conversions/01KYZCD4NBZWY5TN0EHPQGK2CN-kart.webp",
+        "source": "https://abcteks.com/tr/"
+      }
+    ]
+  },
+  "saracoglu endustriyel mutfak|saracoglumutfak.com": {
+    "kind": "product",
+    "source": "https://www.saracoglumutfak.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/0f5a53_b56ffedfe2a14bf991cd33cf697f67e3~mv2.jpg",
+        "source": "https://www.saracoglumutfak.com/"
+      }
+    ]
   }
 }
