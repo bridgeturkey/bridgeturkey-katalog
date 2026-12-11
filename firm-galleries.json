@@ -26211,5 +26211,75 @@
         "source": "https://www.atkahsapsivas.com/"
       }
     ]
+  },
+  "ntg plastik|ntgplastik.com": {
+    "kind": "project",
+    "source": "https://www.ntgplastik.com/fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://www.ntgplastik.com/wp-content/uploads/2025/09/Fabrika3-e1767599355715.jpg",
+        "source": "https://www.ntgplastik.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.ntgplastik.com/wp-content/uploads/2026/02/NTG2_2.jpg",
+        "source": "https://www.ntgplastik.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.ntgplastik.com/wp-content/uploads/2026/01/NTG-DEPO-scaled.jpg",
+        "source": "https://www.ntgplastik.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.ntgplastik.com/wp-content/uploads/2025/10/AR-GE-Merkezi1-e1767601713283.jpg",
+        "source": "https://www.ntgplastik.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.ntgplastik.com/wp-content/uploads/2025/10/NTG_Fabrika_1.jpg",
+        "source": "https://www.ntgplastik.com/fabrikamiz/"
+      }
+    ]
+  },
+  "uvk kalip ve plastik|uvk.com.tr": {
+    "kind": "project",
+    "source": "https://uvk.com.tr/uretim-galerisi/",
+    "photos": [
+      {
+        "src": "https://uvk.com.tr/wp-content/uploads/2026/09/termoform-uretim-hatti-video-kapak.jpg",
+        "source": "https://uvk.com.tr/uretim-galerisi/"
+      },
+      {
+        "src": "https://uvk.com.tr/wp-content/uploads/2026/09/plastik-enjeksiyon-uretim-dongusu-video-kapak.jpg",
+        "source": "https://uvk.com.tr/uretim-galerisi/"
+      },
+      {
+        "src": "https://uvk.com.tr/wp-content/uploads/2026/09/rs1000-robotlu-besleme-video-kapak.jpg",
+        "source": "https://uvk.com.tr/uretim-galerisi/"
+      },
+      {
+        "src": "https://uvk.com.tr/wp-content/uploads/2026/09/aq3000-termoform-makinesi-calisirken-video-kapak.jpg",
+        "source": "https://uvk.com.tr/uretim-galerisi/"
+      }
+    ]
+  },
+  "adana premium garage|adanapremiumgarage.com": {
+    "kind": "project",
+    "source": "https://adanapremiumgarage.com/galeri",
+    "photos": [
+      {
+        "src": "https://adanapremiumgarage.com/public/uploads/media/2026/09/02-dis-cephe-tabela-20260901-130057-68c6e702e004.webp",
+        "source": "https://adanapremiumgarage.com/galeri"
+      },
+      {
+        "src": "https://adanapremiumgarage.com/public/uploads/media/2026/09/04-atolye-genel-20260901-130058-5071ac04ed0a.webp",
+        "source": "https://adanapremiumgarage.com/galeri"
+      },
+      {
+        "src": "https://adanapremiumgarage.com/public/uploads/media/2026/09/05-kaporta-boya-alani-20260901-130058-f215042a0b35.webp",
+        "source": "https://adanapremiumgarage.com/galeri"
+      },
+      {
+        "src": "https://adanapremiumgarage.com/public/uploads/media/2026/09/07-liftler-ve-araclar-20260901-130059-3bd862915626.webp",
+        "source": "https://adanapremiumgarage.com/galeri"
+      }
+    ]
   }
 }
