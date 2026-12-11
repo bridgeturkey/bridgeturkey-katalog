@@ -25647,5 +25647,63 @@
         "source": "https://sarimehmetmimarlik.com/"
       }
     ]
+  },
+  "umut dogu yapi|umutdogu.com.tr": {
+    "kind": "project",
+    "source": "https://umutdogu.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://umutdogu.com.tr/images/hafifcelik115m2.jpeg",
+        "source": "https://umutdogu.com.tr/galeri.html"
+      },
+      {
+        "src": "https://umutdogu.com.tr/images/20130607_113117.jpeg",
+        "source": "https://umutdogu.com.tr/galeri.html"
+      },
+      {
+        "src": "https://umutdogu.com.tr/images/20150318_153948.jpeg",
+        "source": "https://umutdogu.com.tr/galeri.html"
+      },
+      {
+        "src": "https://umutdogu.com.tr/images/hafifcelik4kat.jpeg",
+        "source": "https://umutdogu.com.tr/galeri.html"
+      }
+    ]
+  },
+  "polat pano|polatpano.com.tr": {
+    "kind": "product",
+    "source": "https://www.polatpano.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.polatpano.com.tr/wp-content/themes/polat-pano/images/polat/h4.png",
+        "source": "https://www.polatpano.com.tr/"
+      },
+      {
+        "src": "https://www.polatpano.com.tr/wp-content/uploads/2025/01/op1.png",
+        "source": "https://www.polatpano.com.tr/"
+      },
+      {
+        "src": "https://www.polatpano.com.tr/wp-content/themes/polat-pano/images/polat/h1.png",
+        "source": "https://www.polatpano.com.tr/"
+      },
+      {
+        "src": "https://www.polatpano.com.tr/wp-content/uploads/2025/01/op2.png",
+        "source": "https://www.polatpano.com.tr/"
+      },
+      {
+        "src": "https://www.polatpano.com.tr/wp-content/uploads/2025/01/op3.png",
+        "source": "https://www.polatpano.com.tr/"
+      }
+    ]
+  },
+  "pretas|pretas.com.tr": {
+    "kind": "project",
+    "source": "https://pretas.com.tr/",
+    "photos": [
+      {
+        "src": "https://pretas.com.tr/assets/img/site/resim4.jpg",
+        "source": "https://pretas.com.tr/"
+      }
+    ]
   }
 }

@@ -16102,5 +16102,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://sarimehmetmimarlik.com/_vinext/image?url=%2Fprojects%2Fsamsun-after.webp&w=640&q=75"
+  },
+  {
+    "name": "Umut Doğu Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Çanakkale",
+    "location": "Bursa Yolu 6. km, Organize Sanayi Sitesi 3. Cad. No:14, Merkez, Çanakkale",
+    "phone": "+90 286 212 87 29",
+    "email": "info@umutdogu.com.tr",
+    "website": "https://umutdogu.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://umutdogu.com.tr/images/hafifcelik115m2.jpeg"
+  },
+  {
+    "name": "Polat Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "İvedik OSB Mah. 1448. Cad. No:25, Yenimahalle, Ankara",
+    "phone": "+90 312 395 30 32",
+    "email": "info@polatpano.com.tr",
+    "website": "https://www.polatpano.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.polatpano.com.tr/wp-content/themes/polat-pano/images/polat/h4.png"
+  },
+  {
+    "name": "Pretaş",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Ankara",
+    "location": "Mebusevleri Mah. Turgut Reis Cad. No:6/7, Çankaya, Ankara",
+    "phone": "+90 312 222 28 20",
+    "email": "info@pretas.com.tr",
+    "website": "https://pretas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pretas.com.tr/assets/img/site/resim4.jpg"
   }
 ]
