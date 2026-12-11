@@ -25405,5 +25405,61 @@
         "source": "https://www.imctente.com.tr/"
       }
     ]
+  },
+  "derman plastik|dermanplastik.com": {
+    "kind": "product",
+    "source": "https://dermanplastik.com/galeri",
+    "photos": [
+      {
+        "src": "https://dermanplastik.com/images/derman-plastik-x-5.jpg",
+        "source": "https://dermanplastik.com/galeri"
+      },
+      {
+        "src": "https://dermanplastik.com/images/derman-plastik-x-6.jpg",
+        "source": "https://dermanplastik.com/galeri"
+      },
+      {
+        "src": "https://dermanplastik.com/images/derman-plastik-x-1.jpg",
+        "source": "https://dermanplastik.com/galeri"
+      },
+      {
+        "src": "https://dermanplastik.com/images/derman-plastik-x-3.jpg",
+        "source": "https://dermanplastik.com/galeri"
+      },
+      {
+        "src": "https://dermanplastik.com/images/derman-plastik-x-4.jpg",
+        "source": "https://dermanplastik.com/galeri"
+      },
+      {
+        "src": "https://dermanplastik.com/images/derman-plastik-x-9.jpg",
+        "source": "https://dermanplastik.com/galeri"
+      }
+    ]
+  },
+  "acro tk|acrotk.com.tr": {
+    "kind": "product",
+    "source": "https://acrotk.com.tr/enjeksiyon/",
+    "photos": [
+      {
+        "src": "https://www.acrotk.com.tr/wp-content/uploads/2026/09/enjeksiyon-1-1.jpg",
+        "source": "https://acrotk.com.tr/enjeksiyon/"
+      },
+      {
+        "src": "https://www.acrotk.com.tr/wp-content/uploads/2026/09/enjeksiyon-3.jpg",
+        "source": "https://acrotk.com.tr/enjeksiyon/"
+      },
+      {
+        "src": "https://www.acrotk.com.tr/wp-content/uploads/2026/09/enjeksiyon-4.jpg",
+        "source": "https://acrotk.com.tr/enjeksiyon/"
+      },
+      {
+        "src": "https://www.acrotk.com.tr/wp-content/uploads/2026/09/enjeksiyon-5.jpg",
+        "source": "https://acrotk.com.tr/enjeksiyon/"
+      },
+      {
+        "src": "https://www.acrotk.com.tr/wp-content/uploads/2026/09/enjeksiyon-6.jpg",
+        "source": "https://acrotk.com.tr/enjeksiyon/"
+      }
+    ]
   }
 }
