@@ -27307,5 +27307,37 @@
         "source": "https://www.desamed.com.tr/urun/desamed-cocuk-maske-3-katli-meltblown-filtreli-50-adet-uts-kayitli"
       }
     ]
+  },
+  "beebird technology|beebird.io": {
+    "kind": "product",
+    "source": "https://beebird.io/en/pages/about-us",
+    "photos": [
+      {
+        "src": "https://beebird.io/cdn/shop/files/beebird-tmb-2284-b.jpg?v=1794013125",
+        "source": "https://beebird.io/products/beebird-accurect-tmb-2284-b-tansiyon-aleti"
+      },
+      {
+        "src": "https://beebird.io/cdn/shop/t/42/assets/news-expomed26.webp?v=8855450669475461851796921886",
+        "source": "https://beebird.io/en/pages/about-us"
+      }
+    ]
+  },
+  "sabanci medikal|sabancimedikal.com.tr": {
+    "kind": "project",
+    "source": "https://www.sabancimedikal.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.sabancimedikal.com.tr/images/product/20250509175519_095617.jpg",
+        "source": "https://www.sabancimedikal.com.tr/"
+      },
+      {
+        "src": "https://www.sabancimedikal.com.tr/images/product/20250509175520_9a389c.jpg",
+        "source": "https://www.sabancimedikal.com.tr/"
+      },
+      {
+        "src": "https://www.sabancimedikal.com.tr/images/product/20250509163025_1b8949.webp",
+        "source": "https://www.sabancimedikal.com.tr/detay/urunler/serum-seti"
+      }
+    ]
   }
 }
