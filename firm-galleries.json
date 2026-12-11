@@ -25551,5 +25551,47 @@
         "source": "https://ydszeren.com/tr/"
       }
     ]
+  },
+  "ds plastik|dsplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.dsplastik.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.dsplastik.com.tr/assets/images/gallery/fabrika-2.webp?v=3",
+        "source": "https://www.dsplastik.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.dsplastik.com.tr/assets/images/gallery/fabrika-3.webp?v=3",
+        "source": "https://www.dsplastik.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.dsplastik.com.tr/assets/images/gallery/fabrika-7.webp?v=3",
+        "source": "https://www.dsplastik.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "mayday bilisim|maydaybilisim.com": {
+    "kind": "product",
+    "source": "https://www.maydaybilisim.com/tr",
+    "photos": [
+      {
+        "src": "https://www.maydaybilisim.com/uploads/imag/2026/10/set-restoran-4-7h9mf9qx65.jpg",
+        "source": "https://www.maydaybilisim.com/tr"
+      },
+      {
+        "src": "https://www.maydaybilisim.com/uploads/imag/2026/10/mayday-pos-cover-hucxth0zo0.jpg",
+        "source": "https://www.maydaybilisim.com/tr"
+      }
+    ]
+  },
+  "lesaam elektrik otomasyon|lesaam.com.tr": {
+    "kind": "project",
+    "source": "https://www.lesaam.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.lesaam.com.tr/assets/projects/syezen-panolar.webp",
+        "source": "https://www.lesaam.com.tr/galeri.html"
+      }
+    ]
   }
 }
