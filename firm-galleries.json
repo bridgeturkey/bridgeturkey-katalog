@@ -26881,5 +26881,35 @@
         "source": "https://arybeton.com/galeri"
       }
     ]
+  },
+  "dees otomatik kapi|deesdoor.com": {
+    "kind": "project",
+    "source": "https://deesdoor.com/galeri",
+    "photos": [
+      {
+        "src": "https://deesdoor.com/uploads/gallery/2026/06/dees-ig-01-7d868e.webp",
+        "source": "https://deesdoor.com/galeri"
+      },
+      {
+        "src": "https://deesdoor.com/uploads/gallery/2026/06/dees-ig-12-e616a0.webp",
+        "source": "https://deesdoor.com/galeri"
+      },
+      {
+        "src": "https://deesdoor.com/uploads/gallery/2026/06/dees-ig-17-d73fc2.webp",
+        "source": "https://deesdoor.com/galeri"
+      },
+      {
+        "src": "https://deesdoor.com/uploads/gallery/2026/06/dees-ig-22-6acf52.webp",
+        "source": "https://deesdoor.com/galeri"
+      },
+      {
+        "src": "https://deesdoor.com/uploads/gallery/2026/06/dees-ig-26-5ff57f.webp",
+        "source": "https://deesdoor.com/galeri"
+      },
+      {
+        "src": "https://deesdoor.com/uploads/gallery/2026/06/dees-ig-29-beeaa7.webp",
+        "source": "https://deesdoor.com/galeri"
+      }
+    ]
   }
 }
