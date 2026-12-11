@@ -27469,5 +27469,19 @@
         "source": "https://www.renkaluminyum.com/"
       }
     ]
+  },
+  "hisiroglu kuruyemis|hisiroglu.com.tr": {
+    "kind": "product",
+    "source": "https://hisiroglu.com.tr/",
+    "photos": [
+      {
+        "src": "https://hisiroglu.com.tr/wp-content/uploads/2021/12/1442842753.jpg",
+        "source": "https://hisiroglu.com.tr/"
+      },
+      {
+        "src": "https://hisiroglu.com.tr/wp-content/uploads/2021/12/1442843153.jpg",
+        "source": "https://hisiroglu.com.tr/"
+      }
+    ]
   }
 }

@@ -17370,5 +17370,23 @@
       "en": "Pergolas, retractable awnings and outdoor glazing systems.",
       "sr": "Pergole, sklopive tende i sistemi spoljnog zastakljivanja."
     }
+  },
+  {
+    "name": "Hışıroğlu Kuruyemiş",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çorum",
+    "location": "Çevre Yolu Bulvarı No:3, Merkez, Çorum",
+    "phone": "+90 364 226 38 37",
+    "email": "info@hisiroglu.com.tr",
+    "website": "https://hisiroglu.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hisiroglu.com.tr/wp-content/uploads/2021/12/1442842753.jpg",
+    "services": {
+      "tr": "Çorum leblebisi üretimi ve kuruyemiş, draje ve lokum satışı.",
+      "en": "Produces Çorum roasted chickpeas and sells nuts, dragees and Turkish delight.",
+      "sr": "Proizvodnja pečenih leblebija iz Čoruma i prodaja orašastih plodova, dražeja i ratluka."
+    }
   }
 ]
