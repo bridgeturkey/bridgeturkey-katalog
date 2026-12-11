@@ -26307,5 +26307,131 @@
         "source": "https://otodoktor.com/galeri/"
       }
     ]
+  },
+  "vitrin tente|vitrintente.com.tr": {
+    "kind": "project",
+    "source": "https://www.vitrintente.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.vitrintente.com.tr/wp-content/uploads/2026/01/2.webp",
+        "source": "https://www.vitrintente.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.vitrintente.com.tr/wp-content/uploads/2026/01/1.webp",
+        "source": "https://www.vitrintente.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.vitrintente.com.tr/wp-content/uploads/2025/03/3.jpg",
+        "source": "https://www.vitrintente.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.vitrintente.com.tr/wp-content/uploads/2025/03/4.jpg",
+        "source": "https://www.vitrintente.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.vitrintente.com.tr/wp-content/uploads/2025/03/5.jpg",
+        "source": "https://www.vitrintente.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.vitrintente.com.tr/wp-content/uploads/2025/03/17.jpg",
+        "source": "https://www.vitrintente.com.tr/galeri/"
+      }
+    ]
+  },
+  "cavusoglu tente|cavusoglutente.com": {
+    "kind": "project",
+    "source": "https://www.cavusoglutente.com/calismalarimiz/",
+    "photos": [
+      {
+        "src": "https://www.cavusoglutente.com/wp-content/uploads/2021/05/IMG-20210503-WA0041.jpg",
+        "source": "https://www.cavusoglutente.com/calismalarimiz/"
+      },
+      {
+        "src": "https://www.cavusoglutente.com/wp-content/uploads/2021/05/akilli-cati-1.jpg",
+        "source": "https://www.cavusoglutente.com/calismalarimiz/"
+      },
+      {
+        "src": "https://www.cavusoglutente.com/wp-content/uploads/2021/05/giyotincam-1.jpg",
+        "source": "https://www.cavusoglutente.com/calismalarimiz/"
+      },
+      {
+        "src": "https://www.cavusoglutente.com/wp-content/uploads/2021/05/IMG-20210503-WA0042.jpg",
+        "source": "https://www.cavusoglutente.com/calismalarimiz/"
+      },
+      {
+        "src": "https://www.cavusoglutente.com/wp-content/uploads/2021/05/IMG-20210503-WA0045.jpg",
+        "source": "https://www.cavusoglutente.com/calismalarimiz/"
+      },
+      {
+        "src": "https://www.cavusoglutente.com/wp-content/uploads/2021/05/IMG-20210503-WA0048.jpg",
+        "source": "https://www.cavusoglutente.com/calismalarimiz/"
+      }
+    ]
+  },
+  "yildiz branda ve tente|yildizbranda.com": {
+    "kind": "project",
+    "source": "https://www.yildizbranda.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.yildizbranda.com/upload/galeri/img-20240829-wa0094.jpg",
+        "source": "https://www.yildizbranda.com/galeri"
+      },
+      {
+        "src": "https://www.yildizbranda.com/upload/yeni_resimler/tenteci-konya-tente06_1.jpg",
+        "source": "https://www.yildizbranda.com/galeri"
+      },
+      {
+        "src": "https://www.yildizbranda.com/upload/yeni_resimler/kislik-kapatma-seffaf-cadir09.jpg",
+        "source": "https://www.yildizbranda.com/galeri"
+      },
+      {
+        "src": "https://www.yildizbranda.com/upload/galeri/img-20240829-wa0092.jpg",
+        "source": "https://www.yildizbranda.com/galeri"
+      },
+      {
+        "src": "https://www.yildizbranda.com/upload/galeri/img-20240829-wa0090.jpg",
+        "source": "https://www.yildizbranda.com/galeri"
+      },
+      {
+        "src": "https://www.yildizbranda.com/upload/galeri/img-20240829-wa0089.jpg",
+        "source": "https://www.yildizbranda.com/galeri"
+      }
+    ]
+  },
+  "adana reklamcisi|adanareklamcisi.com.tr": {
+    "kind": "project",
+    "source": "https://adanareklamcisi.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://adanareklamcisi.com.tr/assets/uploads/galeri/20260922_111658_e57da9b4.jpg",
+        "source": "https://adanareklamcisi.com.tr/galeri/"
+      },
+      {
+        "src": "https://adanareklamcisi.com.tr/assets/uploads/galeri/20260922_111659_9e4abd84.jpg",
+        "source": "https://adanareklamcisi.com.tr/galeri/"
+      },
+      {
+        "src": "https://adanareklamcisi.com.tr/assets/uploads/galeri/20260922_111659_d3f5ce61.jpg",
+        "source": "https://adanareklamcisi.com.tr/galeri/"
+      },
+      {
+        "src": "https://adanareklamcisi.com.tr/assets/uploads/galeri/20260922_111659_d8122f6f.jpg",
+        "source": "https://adanareklamcisi.com.tr/galeri/"
+      },
+      {
+        "src": "https://adanareklamcisi.com.tr/assets/uploads/galeri/20260922_111700_fc548803.jpg",
+        "source": "https://adanareklamcisi.com.tr/galeri/"
+      }
+    ]
+  },
+  "hicret kuruyemis|hicretkuruyemis.com.tr": {
+    "kind": "project",
+    "source": "https://hicretkuruyemis.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://hicretkuruyemis.com.tr/media/fabrika-640x640.jpg",
+        "source": "https://hicretkuruyemis.com.tr/galeri"
+      }
+    ]
   }
 }
