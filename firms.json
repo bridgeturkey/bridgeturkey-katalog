@@ -14926,5 +14926,23 @@
       "en": "Signage, digital printing and façade cladding.",
       "sr": "Izrada natpisa, digitalna štampa i oblaganje fasada."
     }
+  },
+  {
+    "name": "Meşe Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Aksaray",
+    "location": "E-90 Karayolu, Bölge Trafik Müdürlüğü Yanı, Topakkaya, Merkez, Aksaray",
+    "phone": "+90 382 229 65 01",
+    "email": "info@mesepeyzaj.com",
+    "website": "https://mesepeyzaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mesepeyzaj.com.tr/wp-content/uploads/2024/07/IMG_4571-scaled.jpg",
+    "services": {
+      "tr": "Peyzaj tasarımı, bitkisel ve yapısal uygulama, sulama ve yeşil alan bakımı.",
+      "en": "Landscape design, hard and soft landscaping, irrigation and grounds maintenance.",
+      "sr": "Pejzažno projektovanje, uređenje zelenih površina, navodnjavanje i održavanje."
+    }
   }
 ]

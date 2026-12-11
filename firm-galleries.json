@@ -23997,5 +23997,35 @@
         "source": "https://zirvekurumsal.com.tr/tr/galeri/cephe-kaplama"
       }
     ]
+  },
+  "mese peyzaj|mesepeyzaj.com.tr": {
+    "kind": "project",
+    "source": "https://mesepeyzaj.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://mesepeyzaj.com.tr/wp-content/uploads/2024/07/IMG_4571-scaled.jpg",
+        "source": "https://mesepeyzaj.com.tr/galeri/"
+      },
+      {
+        "src": "https://mesepeyzaj.com.tr/wp-content/uploads/2024/07/Goruntu011.jpg",
+        "source": "https://mesepeyzaj.com.tr/galeri/"
+      },
+      {
+        "src": "https://mesepeyzaj.com.tr/wp-content/uploads/2024/07/IMG_7906-scaled.jpg",
+        "source": "https://mesepeyzaj.com.tr/galeri/"
+      },
+      {
+        "src": "https://mesepeyzaj.com.tr/wp-content/uploads/2024/07/IMG_3469-scaled.jpg",
+        "source": "https://mesepeyzaj.com.tr/galeri/"
+      },
+      {
+        "src": "https://mesepeyzaj.com.tr/wp-content/uploads/2024/07/IMG_7865-1-scaled-e1721225806134-kopya-1.png",
+        "source": "https://mesepeyzaj.com.tr/galeri/"
+      },
+      {
+        "src": "https://mesepeyzaj.com.tr/wp-content/uploads/2024/07/IMG_9871-scaled.jpg",
+        "source": "https://mesepeyzaj.com.tr/galeri/"
+      }
+    ]
   }
 }
