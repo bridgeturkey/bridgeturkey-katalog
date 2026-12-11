@@ -25705,5 +25705,43 @@
         "source": "https://pretas.com.tr/"
       }
     ]
+  },
+  "desan mobilya atolyesi|desanart.com": {
+    "kind": "project",
+    "source": "https://desanart.com/",
+    "photos": [
+      {
+        "src": "https://desanart.com/assets/images/atolye-uretim/atolye-genis.jpg",
+        "source": "https://desanart.com/"
+      }
+    ]
+  },
+  "yasin gurbuz reklam|yasingurbuz.com": {
+    "kind": "project",
+    "source": "https://www.yasingurbuz.com/Referans/cagri-mobilya-tabela-tasarim41.html",
+    "photos": [
+      {
+        "src": "https://www.yasingurbuz.com/tema/yasingurbuz/uploads/referanslar/cagri_mobilya_tabela.jpg",
+        "source": "https://www.yasingurbuz.com/Referans/cagri-mobilya-tabela-tasarim41.html"
+      }
+    ]
+  },
+  "ardic design & fabrication|ardicdf.com.tr": {
+    "kind": "project",
+    "source": "https://www.ardicdf.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ardicdf.com.tr/_next/image?url=%2Fprojects%2Fportfolio%2Fcommercial-brand-installations%2Fmolds-composite-production-10.jpeg&w=3840&q=75",
+        "source": "https://www.ardicdf.com.tr/"
+      },
+      {
+        "src": "https://www.ardicdf.com.tr/_next/image?url=%2Fworks%2Fmodular-artificial-rock-concert-environment%2Fconcert-rock-environment-hero.jpeg&w=3840&q=75",
+        "source": "https://www.ardicdf.com.tr/"
+      },
+      {
+        "src": "https://www.ardicdf.com.tr/_next/image?url=%2Fprojects%2Fportfolio%2Fcnc-manufacturing-processes%2Fcnc-manufacturing-processes-04.jpeg&w=3840&q=75",
+        "source": "https://www.ardicdf.com.tr/"
+      }
+    ]
   }
 }

@@ -16141,5 +16141,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://pretas.com.tr/assets/img/site/resim4.jpg"
+  },
+  {
+    "name": "Desan Mobilya Atölyesi",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Atatürk Mah. Namık Kemal Cad. No:2, Ataşehir, İstanbul",
+    "phone": "+90 537 302 95 37",
+    "email": "info@desanart.com",
+    "website": "https://desanart.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://desanart.com/assets/images/atolye-uretim/atolye-genis.jpg"
+  },
+  {
+    "name": "Yasin Gürbüz Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Nevşehir",
+    "location": "Nevşehir",
+    "phone": "+90 544 404 81 50",
+    "email": "info@yasingurbuz.com",
+    "website": "https://www.yasingurbuz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yasingurbuz.com/tema/yasingurbuz/uploads/referanslar/cagri_mobilya_tabela.jpg"
+  },
+  {
+    "name": "Ardıç Design & Fabrication",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Ferhatpaşa Mah. Karadeniz Cad. No:131, Ataşehir, İstanbul",
+    "phone": "+90 543 626 89 69",
+    "email": "info@ardicdf.com",
+    "website": "https://www.ardicdf.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ardicdf.com.tr/_next/image?url=%2Fprojects%2Fportfolio%2Fcommercial-brand-installations%2Fmolds-composite-production-10.jpeg&w=3840&q=75"
   }
 ]
