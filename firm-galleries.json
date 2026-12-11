@@ -27087,5 +27087,33 @@
         "source": "https://bettonprefabrik.com/projeler"
       }
     ]
+  },
+  "ayc ic mimarlik|aycicmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.aycicmimarlik.com/mobilya-atolyemiz/",
+    "photos": [
+      {
+        "src": "https://www.aycicmimarlik.com/wp-content/uploads/2025/04/Antalya-AYC-Moliya-Atolyesi.jpg",
+        "source": "https://www.aycicmimarlik.com/mobilya-atolyemiz/"
+      }
+    ]
+  },
+  "elit elektronik tamir hastanesi|elektroniktamirhastanesi.com": {
+    "kind": "project",
+    "source": "https://www.elektroniktamirhastanesi.com/",
+    "photos": [
+      {
+        "src": "https://www.elektroniktamirhastanesi.com/images/kecioren-tv-tamiri-elit-elektronik.webp",
+        "source": "https://www.elektroniktamirhastanesi.com/"
+      },
+      {
+        "src": "https://www.elektroniktamirhastanesi.com/images/referans/kecioren-tv-tamiri-elit-elektronik-ekran-tamiri.webp",
+        "source": "https://www.elektroniktamirhastanesi.com/referanslar"
+      },
+      {
+        "src": "https://www.elektroniktamirhastanesi.com/images/referans/kecioren-tv-tamiri-elit-elektronik-panel-ledbar-tamir.webp",
+        "source": "https://www.elektroniktamirhastanesi.com/referanslar"
+      }
+    ]
   }
 }

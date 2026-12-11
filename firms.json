@@ -17032,5 +17032,31 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://bettonprefabrik.com/gorseller/gida-islahiye-tasiyici-sistem.jpg"
+  },
+  {
+    "name": "AYC İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Antalya",
+    "location": "Siteler Mah. 1336. Sok. Yeşilyurt Çarşı No:5LO, Konyaaltı, Antalya",
+    "phone": "+90 534 267 88 18",
+    "email": "info@aycicmimarlik.com",
+    "website": "https://www.aycicmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aycicmimarlik.com/wp-content/uploads/2025/04/Antalya-AYC-Moliya-Atolyesi.jpg"
+  },
+  {
+    "name": "Elit Elektronik Tamir Hastanesi",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "Pınarbaşı Mah. Kızlarpınarı Cad. No:199/A, Keçiören, Ankara",
+    "phone": "+90 536 671 64 11",
+    "email": "servis@elektroniktamirhastanesi.com",
+    "website": "https://www.elektroniktamirhastanesi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elektroniktamirhastanesi.com/images/kecioren-tv-tamiri-elit-elektronik.webp"
   }
 ]
