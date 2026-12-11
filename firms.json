@@ -16723,5 +16723,49 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.soyartyapipeyzaj.com.tr/wp-content/uploads/2024/05/b7113b80-c4c2-4b32-a565-75f8e1935ed8-768x576.jpg"
+  },
+  {
+    "name": "Türkay Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İstanbul",
+    "location": "İçmeler Mah. Çağdaş Sok. No:1, Vema Rezidans C Blok Kat:5 D:134, Tuzla, İstanbul",
+    "phone": "+90 216 441 81 91",
+    "email": "info@turkayotomatikkapi.com",
+    "website": "https://turkayotomatikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://turkayotomatikkapi.com/assets/img/urun/fotoselli-cam-kapilar/fotoselli-cam-kapi-04-62.jpg"
+  },
+  {
+    "name": "Çalış Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Düzce",
+    "location": "Merkez Mah. Menderes Cad. Ahmet Kulaber No:1A, Gümüşova, Düzce",
+    "phone": "+90 533 325 48 71",
+    "email": "info@calislojistik.com",
+    "website": "https://www.calislojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.calislojistik.com/wp-content/uploads/2025/09/galeri-img-5.jpg",
+    "services": {
+      "tr": "Yurtiçi karayolu taşımacılığı, ticari parsiyel ve komple yük taşıma, depolama.",
+      "en": "Domestic road freight, partial and full truckload transport, and warehousing.",
+      "sr": "Domaći drumski prevoz, zbirni i puni kamionski utovar i skladištenje."
+    }
+  },
+  {
+    "name": "Ak Nişasta",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kırklareli",
+    "location": "Gündoğu Mah. Evrensekiz Cad. No:17, Evrensekiz, Lüleburgaz, Kırklareli",
+    "phone": "+90 288 443 98 46",
+    "email": "info@aknisasta.com.tr",
+    "website": "https://www.aknisasta.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://panel.aknisasta.com.tr/wp-content/uploads/2025/11/7212142ca05a4e9437e01897146d184e4b7cc298.jpg"
   }
 ]
