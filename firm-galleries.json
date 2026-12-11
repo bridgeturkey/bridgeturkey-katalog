@@ -25769,5 +25769,75 @@
         "source": "https://altayoto.com/kurumsal-foto-galeri.aspx"
       }
     ]
+  },
+  "goksu kapi · goxu|goxu.com.tr": {
+    "kind": "project",
+    "source": "https://goxu.com.tr/fotogaleri.html",
+    "photos": [
+      {
+        "src": "https://goxu.com.tr/files/galeri/A94BErBBSwnjwELYXm7j.webp",
+        "source": "https://goxu.com.tr/"
+      },
+      {
+        "src": "https://goxu.com.tr/files/galeri/T8XmZB4NHvDCYmuW194N.webp",
+        "source": "https://goxu.com.tr/"
+      },
+      {
+        "src": "https://goxu.com.tr/files/galeri/1ubSQ78c8v88Zk5eaguX.webp",
+        "source": "https://goxu.com.tr/"
+      },
+      {
+        "src": "https://goxu.com.tr/files/galeri/TsnjK7DZ0s2ab2k9EeK3.webp",
+        "source": "https://goxu.com.tr/"
+      }
+    ]
+  },
+  "yildiz birlik makina|yildizbirlik.com.tr": {
+    "kind": "project",
+    "source": "https://www.yildizbirlik.com.tr/makina/",
+    "photos": [
+      {
+        "src": "https://www.yildizbirlik.com.tr/assets/img/as-1600.webp",
+        "source": "https://www.yildizbirlik.com.tr/makina/"
+      },
+      {
+        "src": "https://www.yildizbirlik.com.tr/assets/img/c02-1600.webp",
+        "source": "https://www.yildizbirlik.com.tr/makina/"
+      },
+      {
+        "src": "https://www.yildizbirlik.com.tr/assets/img/hyundai-wia-xm2600st-1-1600.webp",
+        "source": "https://www.yildizbirlik.com.tr/makina/"
+      },
+      {
+        "src": "https://www.yildizbirlik.com.tr/assets/img/topper-ts-85-1600.webp",
+        "source": "https://www.yildizbirlik.com.tr/makina/"
+      },
+      {
+        "src": "https://www.yildizbirlik.com.tr/assets/img/retosan-1600.webp",
+        "source": "https://www.yildizbirlik.com.tr/makina/"
+      }
+    ]
+  },
+  "elfa endustriyel mutfak|elfamutfak.com": {
+    "kind": "project",
+    "source": "https://www.elfamutfak.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.elfamutfak.com/tema/kurumsal/uploads/fotogaleri/diger/16903306_1069007683203757_7430908844893020457_o.jpg",
+        "source": "https://www.elfamutfak.com/"
+      },
+      {
+        "src": "https://www.elfamutfak.com/tema/kurumsal/uploads/fotogaleri/diger/13724858_891640864273774_219882072446567864_o.jpg",
+        "source": "https://www.elfamutfak.com/"
+      },
+      {
+        "src": "https://www.elfamutfak.com/tema/kurumsal/uploads/fotogaleri/diger/28337841_1411943452243510_8413252797823231078_o.jpg",
+        "source": "https://www.elfamutfak.com/"
+      },
+      {
+        "src": "https://www.elfamutfak.com/tema/kurumsal/uploads/fotogaleri/diger/13691122_891640820940445_7199999522200164233_o.jpg",
+        "source": "https://www.elfamutfak.com/"
+      }
+    ]
   }
 }
