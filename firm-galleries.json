@@ -25871,5 +25871,79 @@
         "source": "https://www.herz.com.tr/galeri/8/herz-elektronik-izmir-cankaya-ve-gida-carsisi-sube-gorselleri"
       }
     ]
+  },
+  "wellplast ambalaj|wellplast.com.tr": {
+    "kind": "project",
+    "source": "https://wellplast.com.tr/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://wellplast.com.tr/tema/genel/uploads/fotogaleri/galeri1.jpg",
+        "source": "https://wellplast.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://wellplast.com.tr/tema/genel/uploads/fotogaleri/urun-gorselleri.jpg",
+        "source": "https://wellplast.com.tr/foto-galeri.html"
+      }
+    ]
+  },
+  "komsilaj makine|komsilajmakine.com": {
+    "kind": "product",
+    "source": "https://www.komsilajmakine.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.komsilajmakine.com/tema/genel/uploads/fotogaleri/WhatsApp-Image-2025-08-11-at-20.44.36.jpeg",
+        "source": "https://www.komsilajmakine.com/foto-galeri"
+      },
+      {
+        "src": "https://www.komsilajmakine.com/tema/genel/uploads/fotogaleri/KomsilaG3.png",
+        "source": "https://www.komsilajmakine.com/foto-galeri"
+      }
+    ]
+  },
+  "tente eva|tenteeva.com": {
+    "kind": "project",
+    "source": "https://tenteeva.com/",
+    "photos": [
+      {
+        "src": "https://tenteeva.com/wp-content/uploads/2024/06/WhatsApp-Image-2024-06-10-at-22.54.52-edited.jpeg",
+        "source": "https://tenteeva.com/"
+      },
+      {
+        "src": "https://tenteeva.com/wp-content/uploads/2024/06/WhatsApp-Image-2024-06-10-at-22.55.12-edited.jpeg",
+        "source": "https://tenteeva.com/"
+      },
+      {
+        "src": "https://tenteeva.com/wp-content/uploads/2024/06/2023-02-16.jpg",
+        "source": "https://tenteeva.com/"
+      }
+    ]
+  },
+  "kokluce makina|koklucemakina.com": {
+    "kind": "project",
+    "source": "https://www.koklucemakina.com/",
+    "photos": [
+      {
+        "src": "https://www.koklucemakina.com/wp-content/uploads/2020/09/IMG_4835-e1614055395259.jpg",
+        "source": "https://www.koklucemakina.com/"
+      },
+      {
+        "src": "https://www.koklucemakina.com/wp-content/uploads/2020/10/20201001_114132-scaled.jpg",
+        "source": "https://www.koklucemakina.com/"
+      },
+      {
+        "src": "https://www.koklucemakina.com/wp-content/uploads/2020/09/KATAFOREZ-TESIS-scaled.jpg",
+        "source": "https://www.koklucemakina.com/"
+      }
+    ]
+  },
+  "bozkurt tarim makinalari|bozkurttarim.com.tr": {
+    "kind": "product",
+    "source": "https://www.bozkurttarim.com.tr/fotogaleri.php",
+    "photos": [
+      {
+        "src": "https://www.bozkurttarim.com.tr/assets/images/galeri/galeri_1781772354_812.jpg",
+        "source": "https://www.bozkurttarim.com.tr/"
+      }
+    ]
   }
 }
