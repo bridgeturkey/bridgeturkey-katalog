@@ -26163,5 +26163,53 @@
         "source": "https://bttech.com.tr/"
       }
     ]
+  },
+  "kayso sogutma|kayserisogutma.com.tr": {
+    "kind": "project",
+    "source": "https://www.kayserisogutma.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kayserisogutma.com.tr/Webkontrol/SliderYonetimi/GaleriResim/BuyukResim/20250705-084918_slider_s1_1920x960_YgkVh3RJ.jpg",
+        "source": "https://www.kayserisogutma.com.tr/"
+      },
+      {
+        "src": "https://www.kayserisogutma.com.tr/Webkontrol/UrunYonetimi/GaleriResim/BuyukResim/coffee_urunler_g317_800x800_O6lHA3S8.jpg",
+        "source": "https://www.kayserisogutma.com.tr/"
+      },
+      {
+        "src": "https://www.kayserisogutma.com.tr/Webkontrol/UrunYonetimi/GaleriResim/BuyukResim/teshir_urunler_g327_800x800_98DHBLWV.jpg",
+        "source": "https://www.kayserisogutma.com.tr/"
+      },
+      {
+        "src": "https://www.kayserisogutma.com.tr/Webkontrol/SliderYonetimi/GaleriResim/BuyukResim/20250705-084859_slider_s1_1920x960_uPrPw7O4.jpg",
+        "source": "https://www.kayserisogutma.com.tr/"
+      },
+      {
+        "src": "https://www.kayserisogutma.com.tr/Webkontrol/UrunYonetimi/GaleriResim/BuyukResim/sarkuteri_urunler_g316_800x800_GawqBRc5.jpg",
+        "source": "https://www.kayserisogutma.com.tr/"
+      }
+    ]
+  },
+  "atk ahsap|atkahsapsivas.com": {
+    "kind": "project",
+    "source": "https://www.atkahsapsivas.com/",
+    "photos": [
+      {
+        "src": "https://www.atkahsapsivas.com/_next/image?url=%2Fimages%2Fbungalov%2Fahsap-bungalov-modern-camli-luks-01.jpg&w=3840&q=65",
+        "source": "https://www.atkahsapsivas.com/"
+      },
+      {
+        "src": "https://www.atkahsapsivas.com/_next/image?url=%2Fimages%2Fvilla%2Fahsap-iki-katli-villa-sivas-03.jpg&w=3840&q=65",
+        "source": "https://www.atkahsapsivas.com/"
+      },
+      {
+        "src": "https://www.atkahsapsivas.com/_next/image?url=%2Fimages%2Fkamelya%2Fahsap-kamelya-yesil-singil-ozel-01.jpg&w=3840&q=65",
+        "source": "https://www.atkahsapsivas.com/"
+      },
+      {
+        "src": "https://www.atkahsapsivas.com/_next/image?url=%2Fimages%2Fkamelya%2Fahsap-kamelya-ozel-14-30-11.jpg&w=3840&q=65",
+        "source": "https://www.atkahsapsivas.com/"
+      }
+    ]
   }
 }
