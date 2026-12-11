@@ -15611,5 +15611,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.bvsplastik.com.tr/wp-content/uploads/2023/10/bvs-fabrika.png"
+  },
+  {
+    "name": "Bayburt Tekinler Hazır Beton",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bayburt",
+    "location": "Şeyh Hayran Mah. Eski Hastane Cad. No:13, Merkez, Bayburt",
+    "phone": "+90 458 211 34 61",
+    "email": "info@bayburttekinlerbeton.com",
+    "website": "https://bayburttekinlerbeton.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bayburttekinlerbeton.com/wp-content/uploads/2025/11/Tekinler1.jpg"
+  },
+  {
+    "name": "Bora Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Sakarya",
+    "location": "Arabacıalanı Mah. Faruk Benli Sok. No:3, Serdivan, Sakarya",
+    "phone": "+90 264 282 38 35",
+    "email": "bilgi@borareklam.com.tr",
+    "website": "https://www.borareklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.borareklam.com.tr/rsmlr/galerithumb/resim900.jpg"
+  },
+  {
+    "name": "Koç Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Sakarya",
+    "location": "Osman Yılmaz Cad. No:146, Hendek, Sakarya",
+    "phone": "+90 264 606 06 81",
+    "email": "reklam@kocreklam.com.tr",
+    "website": "https://www.kocreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kocreklam.com.tr/wp-content/uploads/2026/02/pleksi-kutu-harf-tabela-sakarya-hendek2.jpeg"
   }
 ]

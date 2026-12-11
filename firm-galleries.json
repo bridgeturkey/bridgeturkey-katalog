@@ -25005,5 +25005,63 @@
         "source": "https://www.bvsplastik.com.tr/tr/"
       }
     ]
+  },
+  "bayburt tekinler hazir beton|bayburttekinlerbeton.com": {
+    "kind": "product",
+    "source": "https://bayburttekinlerbeton.com/",
+    "photos": [
+      {
+        "src": "https://bayburttekinlerbeton.com/wp-content/uploads/2025/11/Tekinler1.jpg",
+        "source": "https://bayburttekinlerbeton.com/"
+      }
+    ]
+  },
+  "bora reklam|borareklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.borareklam.com.tr/tr/galeri/tabela-uygulamalarimiz",
+    "photos": [
+      {
+        "src": "https://www.borareklam.com.tr/rsmlr/galerithumb/resim900.jpg",
+        "source": "https://www.borareklam.com.tr/tr/galeri/tabela-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.borareklam.com.tr/rsmlr/galerithumb/resim897.jpg",
+        "source": "https://www.borareklam.com.tr/tr/galeri/tabela-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.borareklam.com.tr/rsmlr/galerithumb/resim896.jpg",
+        "source": "https://www.borareklam.com.tr/tr/galeri/tabela-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.borareklam.com.tr/rsmlr/galerithumb/resim894.jpg",
+        "source": "https://www.borareklam.com.tr/tr/galeri/tabela-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.borareklam.com.tr/rsmlr/galerithumb/resim892.jpg",
+        "source": "https://www.borareklam.com.tr/tr/galeri/tabela-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.borareklam.com.tr/rsmlr/galerithumb/resim891.jpg",
+        "source": "https://www.borareklam.com.tr/tr/galeri/tabela-uygulamalarimiz"
+      }
+    ]
+  },
+  "koc reklam|kocreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.kocreklam.com.tr/tabela-reklam-uygulamalari/",
+    "photos": [
+      {
+        "src": "https://www.kocreklam.com.tr/wp-content/uploads/2026/02/pleksi-kutu-harf-tabela-sakarya-hendek2.jpeg",
+        "source": "https://www.kocreklam.com.tr/tabela-reklam-uygulamalari/"
+      },
+      {
+        "src": "https://www.kocreklam.com.tr/wp-content/uploads/2026/02/File-orme-Krom-Kutu-Harf-Tabela-Uygulamasi-sakarya-3.jpeg",
+        "source": "https://www.kocreklam.com.tr/tabela-reklam-uygulamalari/"
+      },
+      {
+        "src": "https://www.kocreklam.com.tr/wp-content/uploads/2026/02/File-orme-Krom-Kutu-Harf-Tabela-Uygulamasi-sakarya-2.jpeg",
+        "source": "https://www.kocreklam.com.tr/tabela-reklam-uygulamalari/"
+      }
+    ]
   }
 }
