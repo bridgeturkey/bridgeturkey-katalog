@@ -25839,5 +25839,37 @@
         "source": "https://www.elfamutfak.com/"
       }
     ]
+  },
+  "mdm makina · hiprun|mdmmakina.com": {
+    "kind": "project",
+    "source": "https://www.mdmmakina.com/uber-uns",
+    "photos": [
+      {
+        "src": "https://mdmmakina.com/upload/3/hiprun-giris.jpg",
+        "source": "https://www.mdmmakina.com/uber-uns"
+      },
+      {
+        "src": "https://mdmmakina.com/upload/3/dsc-1053.jpg",
+        "source": "https://www.mdmmakina.com/uber-uns"
+      }
+    ]
+  },
+  "herz elektronik|herz.com.tr": {
+    "kind": "project",
+    "source": "https://www.herz.com.tr/galeri/8/herz-elektronik-izmir-cankaya-ve-gida-carsisi-sube-gorselleri",
+    "photos": [
+      {
+        "src": "https://www.herz.com.tr/images/gallery/17849293303070Herz-Elektronik-G%C4%B1da-%C5%9Eube-1.jpg",
+        "source": "https://www.herz.com.tr/galeri/8/herz-elektronik-izmir-cankaya-ve-gida-carsisi-sube-gorselleri"
+      },
+      {
+        "src": "https://www.herz.com.tr/images/gallery/28648533031172Herz-Elektronik-G%C4%B1da-%C5%9Eube-2.jpg",
+        "source": "https://www.herz.com.tr/galeri/8/herz-elektronik-izmir-cankaya-ve-gida-carsisi-sube-gorselleri"
+      },
+      {
+        "src": "https://www.herz.com.tr/images/gallery/44990993577358Herz-Elektronik-G%C4%B1da-%C5%9Eube-4.jpg",
+        "source": "https://www.herz.com.tr/galeri/8/herz-elektronik-izmir-cankaya-ve-gida-carsisi-sube-gorselleri"
+      }
+    ]
   }
 }
