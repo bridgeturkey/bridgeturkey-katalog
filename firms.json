@@ -15001,5 +15001,41 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.renled.com/wp-content/uploads/2026/08/Karapinar_Millet_Kafe-1-copy-600x800.webp"
+  },
+  {
+    "name": "Günaydın Group Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İzmir",
+    "location": "Egemenlik Mah. Aydınlar Cad. No:5, Işıkkent, Bornova, İzmir",
+    "phone": "+90 232 436 44 11",
+    "email": "info@gunaydingroup.com.tr",
+    "website": "https://www.gunaydingroup.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gunaydingroup.com.tr/images/galeri/galeri-08.jpg",
+    "services": {
+      "tr": "Yurt içi parsiyel yük taşımacılığı, aktarma ve dağıtım.",
+      "en": "Domestic less-than-truckload freight, cross-docking and distribution.",
+      "sr": "Domaći zbirni transport, pretovar i distribucija."
+    }
+  },
+  {
+    "name": "Eruslu Sağlık Ürünleri",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "location": "4. Organize Sanayi Bölgesi, 83424 No’lu Cad. No:3, Şehitkamil, Gaziantep",
+    "phone": "+90 342 357 02 00",
+    "email": "bilgi@eruslusaglik.com.tr",
+    "website": "https://eruslusaglik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eruslusaglik.com.tr/wp-content/uploads/2023/12/pro-02-1024x683.jpg",
+    "services": {
+      "tr": "Yetişkin bakım ürünleri ve koruyucu hasta örtüsü üretimi.",
+      "en": "Manufacturer of adult care products and protective bed underpads.",
+      "sr": "Proizvodnja proizvoda za negu odraslih i zaštitnih podloga za krevete."
+    }
   }
 ]

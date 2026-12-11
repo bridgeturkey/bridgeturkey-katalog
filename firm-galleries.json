@@ -24119,5 +24119,45 @@
         "source": "https://www.renled.com/projelerimiz/"
       }
     ]
+  },
+  "gunaydin group lojistik|gunaydingroup.com.tr": {
+    "kind": "project",
+    "source": "https://www.gunaydingroup.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.gunaydingroup.com.tr/images/galeri/galeri-08.jpg",
+        "source": "https://www.gunaydingroup.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.gunaydingroup.com.tr/images/galeri/galeri-06.jpg",
+        "source": "https://www.gunaydingroup.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.gunaydingroup.com.tr/images/galeri/galeri-05.jpg",
+        "source": "https://www.gunaydingroup.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.gunaydingroup.com.tr/images/galeri/galeri-07.jpg",
+        "source": "https://www.gunaydingroup.com.tr/galeri.html"
+      }
+    ]
+  },
+  "eruslu saglik urunleri|eruslusaglik.com.tr": {
+    "kind": "project",
+    "source": "https://eruslusaglik.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://eruslusaglik.com.tr/wp-content/uploads/2023/12/pro-02-1024x683.jpg",
+        "source": "https://eruslusaglik.com.tr/uretim/"
+      },
+      {
+        "src": "https://eruslusaglik.com.tr/wp-content/uploads/2023/12/02-pro-1024x683.jpg",
+        "source": "https://eruslusaglik.com.tr/uretim/"
+      },
+      {
+        "src": "https://eruslusaglik.com.tr/wp-content/uploads/2023/12/03-pro-1024x683.jpg",
+        "source": "https://eruslusaglik.com.tr/uretim/"
+      }
+    ]
   }
 }
