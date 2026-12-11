@@ -27191,5 +27191,23 @@
         "source": "https://biosanmedical.com/en/"
       }
     ]
+  },
+  "deva tibbi malzemeler|devatibbi.com": {
+    "kind": "project",
+    "source": "https://www.devatibbi.com/deva-showcases-advanced-orthopedic-solutions-at-expomed-eurasia-2025/",
+    "photos": [
+      {
+        "src": "https://devatibbi.com/wp-content/uploads/2025/07/DEVAEXPOMED1-scaled.jpeg",
+        "source": "https://www.devatibbi.com/deva-showcases-advanced-orthopedic-solutions-at-expomed-eurasia-2025/"
+      },
+      {
+        "src": "https://devatibbi.com/wp-content/uploads/2025/07/DEVAEXPOMED2.jpeg",
+        "source": "https://www.devatibbi.com/deva-showcases-advanced-orthopedic-solutions-at-expomed-eurasia-2025/"
+      },
+      {
+        "src": "https://devatibbi.com/wp-content/uploads/2025/07/DEVAEXPOMED3-scaled.jpeg",
+        "source": "https://www.devatibbi.com/deva-showcases-advanced-orthopedic-solutions-at-expomed-eurasia-2025/"
+      }
+    ]
   }
 }
