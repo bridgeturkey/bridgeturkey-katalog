@@ -16850,5 +16850,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://stariplik.com/img/makine6.jpg"
+  },
+  {
+    "name": "Aker Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "İkitelli OSB Mah. Pik Dökümcüler B5 Blok Sk. B5 Blok No:21 İç Kapı No:21, Başakşehir, İstanbul",
+    "phone": "+90 538 843 81 91",
+    "email": "info@akerpano.com",
+    "website": "https://www.akerpano.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://laudable-porpoise-740.convex.cloud/api/storage/cc36274f-13e3-4588-a828-7dbf0d8f10ca"
+  },
+  {
+    "name": "YSC Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Balıkesir",
+    "location": "Altınova Mah. 59. Sok. No:10, Ayvalık, Balıkesir",
+    "phone": "+90 544 824 21 10",
+    "email": "info@yscmimarlik.com",
+    "website": "https://yscmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yscmimarlik.com/assets/projects/proje-53-05.webp"
+  },
+  {
+    "name": "ARY Beton",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kahramanmaraş",
+    "location": "Avşar Mah. 35002 Sok. No:104/1, Onikişubat, Kahramanmaraş",
+    "phone": "+90 532 776 77 69",
+    "email": "info@arybeton.com",
+    "website": "https://arybeton.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arybeton.com/media/galeri/tesis/01.jpg"
   }
 ]

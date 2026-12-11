@@ -26791,5 +26791,95 @@
         "source": "https://stariplik.com/fotogaleri"
       }
     ]
+  },
+  "aker pano|akerpano.com": {
+    "kind": "product",
+    "source": "https://www.akerpano.com/galeri",
+    "photos": [
+      {
+        "src": "https://laudable-porpoise-740.convex.cloud/api/storage/cc36274f-13e3-4588-a828-7dbf0d8f10ca",
+        "source": "https://www.akerpano.com/galeri"
+      },
+      {
+        "src": "https://laudable-porpoise-740.convex.cloud/api/storage/8bf53dca-a163-437b-97b5-b2c2b7296484",
+        "source": "https://www.akerpano.com/galeri"
+      },
+      {
+        "src": "https://laudable-porpoise-740.convex.cloud/api/storage/ccabb288-99aa-4094-9935-f285c7211dea",
+        "source": "https://www.akerpano.com/galeri"
+      },
+      {
+        "src": "https://laudable-porpoise-740.convex.cloud/api/storage/765975d8-01b2-4e5e-968e-59d99681b42a",
+        "source": "https://www.akerpano.com/galeri"
+      },
+      {
+        "src": "https://laudable-porpoise-740.convex.cloud/api/storage/9a0b5eb8-b875-4270-8cbc-0c9e235fb70a",
+        "source": "https://www.akerpano.com/galeri"
+      },
+      {
+        "src": "https://laudable-porpoise-740.convex.cloud/api/storage/33f41881-810b-4579-a84b-9b797c46db1c",
+        "source": "https://www.akerpano.com/galeri"
+      }
+    ]
+  },
+  "ysc mimarlik|yscmimarlik.com": {
+    "kind": "project",
+    "source": "https://yscmimarlik.com/proje-yildiz-holding",
+    "photos": [
+      {
+        "src": "https://yscmimarlik.com/assets/projects/proje-53-05.webp",
+        "source": "https://yscmimarlik.com/proje-yildiz-holding"
+      },
+      {
+        "src": "https://yscmimarlik.com/assets/projects/proje-08-01.webp",
+        "source": "https://yscmimarlik.com/proje-istanbul-finans-merkezi-k3-blok-ofis-projesi"
+      },
+      {
+        "src": "https://yscmimarlik.com/assets/projects/proje-53-01.webp",
+        "source": "https://yscmimarlik.com/proje-yildiz-holding"
+      },
+      {
+        "src": "https://yscmimarlik.com/assets/projects/proje-53-07.webp",
+        "source": "https://yscmimarlik.com/proje-yildiz-holding"
+      },
+      {
+        "src": "https://yscmimarlik.com/assets/projects/proje-53-09.webp",
+        "source": "https://yscmimarlik.com/proje-yildiz-holding"
+      },
+      {
+        "src": "https://yscmimarlik.com/assets/projects/proje-47-02.webp",
+        "source": "https://yscmimarlik.com/proje-samsung-electronics-turkiye"
+      }
+    ]
+  },
+  "ary beton|arybeton.com": {
+    "kind": "project",
+    "source": "https://arybeton.com/galeri",
+    "photos": [
+      {
+        "src": "https://arybeton.com/media/galeri/tesis/01.jpg",
+        "source": "https://arybeton.com/galeri"
+      },
+      {
+        "src": "https://arybeton.com/media/galeri/tesis/04.jpg",
+        "source": "https://arybeton.com/galeri"
+      },
+      {
+        "src": "https://arybeton.com/media/galeri/tesis/05.jpg",
+        "source": "https://arybeton.com/galeri"
+      },
+      {
+        "src": "https://arybeton.com/media/galeri/montaj/03.jpg",
+        "source": "https://arybeton.com/galeri"
+      },
+      {
+        "src": "https://arybeton.com/media/galeri/montaj/05.jpg",
+        "source": "https://arybeton.com/galeri"
+      },
+      {
+        "src": "https://arybeton.com/media/galeri/montaj/08.jpg",
+        "source": "https://arybeton.com/galeri"
+      }
+    ]
   }
 }
