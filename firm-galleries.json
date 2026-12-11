@@ -26911,5 +26911,45 @@
         "source": "https://deesdoor.com/galeri"
       }
     ]
+  },
+  "asa led aydinlatma|asaaydinlatma.com.tr": {
+    "kind": "product",
+    "source": "https://www.asaaydinlatma.com.tr/asa-hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.asaaydinlatma.com.tr/wp-content/uploads/2026/10/asa-asa-imalathane.webp",
+        "source": "https://www.asaaydinlatma.com.tr/asa-hakkimizda/"
+      }
+    ]
+  },
+  "desa mutfak ekipmanlari|desamutfak.net": {
+    "kind": "project",
+    "source": "https://www.desamutfak.net/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://endustriyelmutfakportali.com/uploads/galeri/03-kamu-kurum-mutfagi-imalati-kurulumu-desamutfak.jpg",
+        "source": "https://www.desamutfak.net/projelerimiz/"
+      },
+      {
+        "src": "https://endustriyelmutfakportali.com/uploads/galeri/01-yemek-fabrikasi-mutfak-imalati-kurulumu-desamutfak.jpg",
+        "source": "https://www.desamutfak.net/projelerimiz/"
+      },
+      {
+        "src": "https://endustriyelmutfakportali.com/uploads/galeri/02-endustriyel-mutfak-imalati-kurulumu-desamutfak.jpg",
+        "source": "https://www.desamutfak.net/projelerimiz/"
+      },
+      {
+        "src": "https://endustriyelmutfakportali.com/uploads/galeri/04-sanayi-tipi-mutfak-imalati-kurulumu-desamutfak.jpg",
+        "source": "https://www.desamutfak.net/projelerimiz/"
+      },
+      {
+        "src": "https://endustriyelmutfakportali.com/uploads/galeri/05-pastane-imalati-kurulumu-desamutfak.jpg",
+        "source": "https://www.desamutfak.net/projelerimiz/"
+      },
+      {
+        "src": "https://endustriyelmutfakportali.com/uploads/galeri/06-pasta-borek-imalathanesi-mutfak-kurulumu-desamutfak.jpg",
+        "source": "https://www.desamutfak.net/projelerimiz/"
+      }
+    ]
   }
 }
