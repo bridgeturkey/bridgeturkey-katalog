@@ -15367,5 +15367,80 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.medikal2000.com.tr/assets/img/hakkimizda/sevkiyat-poster.jpg"
+  },
+  {
+    "name": "Avağlar Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Manisa",
+    "location": "Barış Mah. 956. Sok. No:5 D:1, Salihli, Manisa",
+    "phone": "+90 532 139 35 01",
+    "email": "info@avaglarpeyzaj.com.tr",
+    "website": "https://avaglarpeyzaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avaglarpeyzaj.com.tr/uploads/gallery_banner_2972324096.jpg"
+  },
+  {
+    "name": "Kardelen Bambu Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Sivas",
+    "location": "4 Eylül Sanayi Sitesi 34/A Blok No:26, Merkez, Sivas",
+    "phone": "+90 532 691 67 58",
+    "email": "kardelenbambu@gmail.com",
+    "website": "https://kardelenbambumobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kardelenbambumobilya.com/uploads/b/resim-261105-43e2472fa9.webp"
+  },
+  {
+    "name": "Özdenbaşı Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ordu",
+    "location": "Dumlupınar Mah. Sahil Cad. No:490/B, Fatsa, Ordu",
+    "phone": "+90 452 423 34 71",
+    "email": "info@orduozdenbasinakliyat.com",
+    "website": "https://www.orduozdenbasinakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.orduozdenbasinakliyat.com/wp-content/gallery/galeri/3.jpg",
+    "services": {
+      "tr": "Evden eve asansörlü nakliye ve eşya paketleme.",
+      "en": "Household moves with exterior lifts and packing.",
+      "sr": "Selidbe domaćinstava sa spoljnim liftom i pakovanjem."
+    }
+  },
+  {
+    "name": "Ordu Evtaş Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ordu",
+    "location": "Şirinevler Mah. 721. Sok. No:27/A, Altınordu, Ordu",
+    "phone": "+90 452 765 52 52",
+    "email": "info@orduevtas.com",
+    "website": "https://www.orduevtas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.orduevtas.com/img/evtas/nakliyat/galeri/ordu-evden-eve-nakliyat-1.jpeg",
+    "services": {
+      "tr": "Evden eve nakliye, asansörlü taşıma ve eşya paketleme.",
+      "en": "Household moves, lift-assisted transport and packing.",
+      "sr": "Selidbe domaćinstava, prevoz uz pomoć lifta i pakovanje."
+    }
+  },
+  {
+    "name": "Sev-Al Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kars",
+    "location": "Cumhuriyet Mah. Turan Çelebi Cad. No:18/A, Merkez, Kars",
+    "phone": "",
+    "email": "",
+    "website": "https://www.sevalmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sevalmobilya.com/wp-content/uploads/2022/11/WhatsApp-Gorsel-2022-11-08-saat-d12.26.52-768x576.jpg"
   }
 ]
