@@ -25101,5 +25101,15 @@
         "source": "https://ozegetekstil.com/uretim-tesisleri"
       }
     ]
+  },
+  "sacli tekstil|sacli.com.tr": {
+    "kind": "product",
+    "source": "https://www.sacli.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.sacli.com.tr/images/yeni_slider.png",
+        "source": "https://www.sacli.com.tr/"
+      }
+    ]
   }
 }
