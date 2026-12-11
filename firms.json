@@ -15211,5 +15211,31 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.baranplastik.tr/img/%C3%A7evre1.webp"
+  },
+  {
+    "name": "Yıldız Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sinop",
+    "location": "Yalı Köyü, Lukoil yanı No:1/A, Merkez, Sinop",
+    "phone": "+90 368 281 87 57",
+    "email": "info@yildizprefabrik.com",
+    "website": "https://www.yildizprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yildizprefabrik.com/yildiz-prefabrik.jpg"
+  },
+  {
+    "name": "ZMS Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kocaeli",
+    "location": "Balçık Mah. 3278. Sok. No:14/1, Gebze, Kocaeli",
+    "phone": "+90 262 502 77 27",
+    "email": "info@zmscelik.com",
+    "website": "https://zmscelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zmscelik.com/assets/img/biten-projeler/dd5554b054c0911560.jpg"
   }
 ]

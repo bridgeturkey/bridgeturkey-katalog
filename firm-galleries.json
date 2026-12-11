@@ -24425,5 +24425,45 @@
         "source": "https://www.baranplastik.tr/"
       }
     ]
+  },
+  "yildiz prefabrik|yildizprefabrik.com": {
+    "kind": "project",
+    "source": "https://www.yildizprefabrik.com/",
+    "photos": [
+      {
+        "src": "https://www.yildizprefabrik.com/yildiz-prefabrik.jpg",
+        "source": "https://www.yildizprefabrik.com/"
+      }
+    ]
+  },
+  "zms celik|zmscelik.com": {
+    "kind": "project",
+    "source": "https://zmscelik.com/projeler.php",
+    "photos": [
+      {
+        "src": "https://zmscelik.com/assets/img/biten-projeler/dd5554b054c0911560.jpg",
+        "source": "https://zmscelik.com/projeler.php"
+      },
+      {
+        "src": "https://zmscelik.com/assets/img/biten-projeler/72605d26df8742ebbd.jpg",
+        "source": "https://zmscelik.com/projeler.php"
+      },
+      {
+        "src": "https://zmscelik.com/assets/img/biten-projeler/9c46d69abc682ace75.jpg",
+        "source": "https://zmscelik.com/projeler.php"
+      },
+      {
+        "src": "https://zmscelik.com/assets/img/biten-projeler/1fb9bd2558f5601f33.jpg",
+        "source": "https://zmscelik.com/projeler.php"
+      },
+      {
+        "src": "https://zmscelik.com/assets/img/biten-projeler/b4a28099e6b9e8a4db.jpg",
+        "source": "https://zmscelik.com/projeler.php"
+      },
+      {
+        "src": "https://zmscelik.com/assets/img/biten-projeler/1436f7efdd98d008d8.jpg",
+        "source": "https://zmscelik.com/projeler.php"
+      }
+    ]
   }
 }
