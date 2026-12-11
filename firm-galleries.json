@@ -27115,5 +27115,61 @@
         "source": "https://www.elektroniktamirhastanesi.com/referanslar"
       }
     ]
+  },
+  "karaotcu otomatik kapi|karaotcu.com": {
+    "kind": "project",
+    "source": "https://www.karaotcu.com/?sayfa=referans",
+    "photos": [
+      {
+        "src": "https://www.karaotcu.com/icerikresim/09112015_172019.jpg",
+        "source": "https://www.karaotcu.com/?sayfa=referans"
+      },
+      {
+        "src": "https://www.karaotcu.com/icerikresim/09112015_172303.jpg",
+        "source": "https://www.karaotcu.com/?sayfa=referans"
+      },
+      {
+        "src": "https://www.karaotcu.com/icerikresim/09112015_172103.jpg",
+        "source": "https://www.karaotcu.com/?sayfa=referans"
+      },
+      {
+        "src": "https://www.karaotcu.com/icerikresim/09112015_172037.jpg",
+        "source": "https://www.karaotcu.com/?sayfa=referans"
+      },
+      {
+        "src": "https://www.karaotcu.com/icerikresim/09112015_172328.jpg",
+        "source": "https://www.karaotcu.com/?sayfa=referans"
+      },
+      {
+        "src": "https://www.karaotcu.com/icerikresim/09112015_172613.jpg",
+        "source": "https://www.karaotcu.com/?sayfa=referans"
+      }
+    ]
+  },
+  "nb bilisim|nbbilisim.com": {
+    "kind": "project",
+    "source": "https://nbbilisim.com/referanslar/",
+    "photos": [
+      {
+        "src": "https://nbbilisim.com/wp-content/uploads/2026/09/portfoy-gezi-izmir-site.png",
+        "source": "https://nbbilisim.com/referanslar/"
+      },
+      {
+        "src": "https://nbbilisim.com/wp-content/uploads/2026/09/portfoy-tes-sizdirmazlik.png",
+        "source": "https://nbbilisim.com/referanslar/"
+      },
+      {
+        "src": "https://nbbilisim.com/wp-content/uploads/2026/09/portfoy-bursa-kaporta-boya.png",
+        "source": "https://nbbilisim.com/referanslar/"
+      },
+      {
+        "src": "https://nbbilisim.com/wp-content/uploads/2026/12/portfoy-dogalgazustam.webp",
+        "source": "https://nbbilisim.com/referanslar/"
+      },
+      {
+        "src": "https://nbbilisim.com/wp-content/uploads/2026/12/portfoy-kocaeli-kombi-soba-hastanesi.webp",
+        "source": "https://nbbilisim.com/referanslar/"
+      }
+    ]
   }
 }
