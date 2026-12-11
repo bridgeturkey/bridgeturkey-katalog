@@ -25593,5 +25593,19 @@
         "source": "https://www.lesaam.com.tr/galeri.html"
       }
     ]
+  },
+  "gunes door kapi sistemleri|gunesdoor.com.tr": {
+    "kind": "product",
+    "source": "https://www.gunesdoor.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.gunesdoor.com.tr/wp-content/uploads/2021/01/fc7748a7-f02b-4c2d-a838-89f5f3b3d66c.jpg",
+        "source": "https://www.gunesdoor.com.tr/"
+      },
+      {
+        "src": "https://www.gunesdoor.com.tr/wp-content/uploads/2021/01/WhatsApp-Image-2021-01-22-at-14.06.08.jpeg",
+        "source": "https://www.gunesdoor.com.tr/"
+      }
+    ]
   }
 }
