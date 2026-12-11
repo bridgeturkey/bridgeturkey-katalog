@@ -15572,5 +15572,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.yttotomotiv.com/pics/content/back_manuCases_2.jpg"
+  },
+  {
+    "name": "Kendal Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Selimpaşa OSB 5008. Sok. No:6, Silivri, İstanbul",
+    "phone": "+90 212 482 75 90",
+    "email": "info@kendalelektrik.com.tr",
+    "website": "https://www.kendalelektrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kendalelektrik.com/images/uretim/flamanli2.webp"
+  },
+  {
+    "name": "Akyıldız Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Genç Osman Mah. Çinçindere Cad. Akyıldız Sok. No:3, Güngören, İstanbul",
+    "phone": "+90 212 646 95 65",
+    "email": "info@akyildiztente.com.tr",
+    "website": "https://www.akyildiztente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akyildiztente.com.tr/%2Fimages%2Fprojeler%2Fpergola-sistem-avm-restoran.jpg"
+  },
+  {
+    "name": "BVS Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Mersin",
+    "location": "Serbest Bölge, Karaduvar Mah. 6. Sok., Mersin",
+    "phone": "+90 324 231 20 10",
+    "email": "info@bvsplastik.com.tr",
+    "website": "https://www.bvsplastik.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bvsplastik.com.tr/wp-content/uploads/2023/10/bvs-fabrika.png"
   }
 ]

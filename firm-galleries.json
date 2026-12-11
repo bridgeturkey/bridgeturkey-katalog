@@ -24959,5 +24959,51 @@
         "source": "https://www.yttotomotiv.com/uretim-kalite/uretim"
       }
     ]
+  },
+  "kendal elektrik|kendalelektrik.com": {
+    "kind": "product",
+    "source": "https://www.kendalelektrik.com/uretim/",
+    "photos": [
+      {
+        "src": "https://www.kendalelektrik.com/images/uretim/flamanli2.webp",
+        "source": "https://www.kendalelektrik.com/uretim/"
+      },
+      {
+        "src": "https://www.kendalelektrik.com/images/uretim/flamanli1.webp",
+        "source": "https://www.kendalelektrik.com/uretim/"
+      },
+      {
+        "src": "https://www.kendalelektrik.com/images/uretim/uretim-10.webp",
+        "source": "https://www.kendalelektrik.com/uretim/"
+      }
+    ]
+  },
+  "akyildiz tente|akyildiztente.com.tr": {
+    "kind": "project",
+    "source": "https://www.akyildiztente.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.akyildiztente.com.tr/%2Fimages%2Fprojeler%2Fpergola-sistem-avm-restoran.jpg",
+        "source": "https://www.akyildiztente.com.tr/"
+      },
+      {
+        "src": "https://www.akyildiztente.com.tr/%2Fimages%2Fprojeler%2Fvilla-havuz-kasetli.jpg",
+        "source": "https://www.akyildiztente.com.tr/"
+      },
+      {
+        "src": "https://www.akyildiztente.com.tr/%2Fimages%2Fprojeler%2Furun-mafsalli.jpg",
+        "source": "https://www.akyildiztente.com.tr/"
+      }
+    ]
+  },
+  "bvs plastik|bvsplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.bvsplastik.com.tr/tr/",
+    "photos": [
+      {
+        "src": "https://www.bvsplastik.com.tr/wp-content/uploads/2023/10/bvs-fabrika.png",
+        "source": "https://www.bvsplastik.com.tr/tr/"
+      }
+    ]
   }
 }
