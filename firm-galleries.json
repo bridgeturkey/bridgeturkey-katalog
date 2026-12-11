@@ -25461,5 +25461,37 @@
         "source": "https://acrotk.com.tr/enjeksiyon/"
       }
     ]
+  },
+  "bar elektronik|barelektronik.com": {
+    "kind": "product",
+    "source": "https://www.barelektronik.com/elektronikpcbdevre",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/8cfb5c_93718abf146f4ef39417aaab835f1586~mv2.jpg",
+        "source": "https://www.barelektronik.com/elektronikpcbdevre"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/8cfb5c_dc3dcdc5dc5845ecbc78cb476198e158~mv2.jpg",
+        "source": "https://www.barelektronik.com/elektronikpcbdevre"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/8cfb5c_0f03d3f40ad748a1bf17d940cee546d6~mv2.jpg",
+        "source": "https://www.barelektronik.com/elektronikpcbdevre"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/8cfb5c_a0a5c635ffde4c42ab13f3e727645027~mv2.jpg",
+        "source": "https://www.barelektronik.com/elektronikpcbdevre"
+      }
+    ]
+  },
+  "guney endustriyel mutfak|guneymutfak.com": {
+    "kind": "product",
+    "source": "https://www.guneymutfak.com/",
+    "photos": [
+      {
+        "src": "https://www.guneymutfak.com/assets/images/sliders/GuneySlider2.webp",
+        "source": "https://www.guneymutfak.com/"
+      }
+    ]
   }
 }
