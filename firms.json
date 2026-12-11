@@ -15650,5 +15650,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.kocreklam.com.tr/wp-content/uploads/2026/02/pleksi-kutu-harf-tabela-sakarya-hendek2.jpeg"
+  },
+  {
+    "name": "Karbir Gıda İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Gümüşhane",
+    "location": "Alemdar, Merkez, Gümüşhane",
+    "phone": "",
+    "email": "info@karbirgidainsaat.com",
+    "website": "https://www.karbirgidainsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karbirgidainsaat.com/wp-content/uploads/2021/02/WhatsApp-Image-2021-02-19-at-15.33.11.jpeg"
+  },
+  {
+    "name": "Yasse Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Uşak Tekstil OSB 102. Cad. No:125, Merkez, Uşak",
+    "phone": "+90 276 502 02 64",
+    "email": "info@yasse.com.tr",
+    "website": "https://yasse.com.tr/Default",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yasse.com.tr/Upload/Slider/prdct20230723133954.png"
+  },
+  {
+    "name": "Özege Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi 204. Cad. No:589/1, Merkez, Uşak",
+    "phone": "+90 276 266 81 44",
+    "email": "info@ozegetekstil.com",
+    "website": "https://ozegetekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozegetekstil.com/ykimg/page/ekran-resmi-2021-12-03-13-28-04.png"
   }
 ]

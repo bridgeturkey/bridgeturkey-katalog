@@ -25063,5 +25063,43 @@
         "source": "https://www.kocreklam.com.tr/tabela-reklam-uygulamalari/"
       }
     ]
+  },
+  "karbir gida insaat|karbirgidainsaat.com": {
+    "kind": "product",
+    "source": "https://www.karbirgidainsaat.com/faaliyet-alanlari/hazir-beton/",
+    "photos": [
+      {
+        "src": "https://www.karbirgidainsaat.com/wp-content/uploads/2021/02/WhatsApp-Image-2021-02-19-at-15.33.11.jpeg",
+        "source": "https://www.karbirgidainsaat.com/faaliyet-alanlari/hazir-beton/"
+      }
+    ]
+  },
+  "yasse tekstil|yasse.com.tr": {
+    "kind": "product",
+    "source": "https://yasse.com.tr/Default",
+    "photos": [
+      {
+        "src": "https://yasse.com.tr/Upload/Slider/prdct20230723133954.png",
+        "source": "https://yasse.com.tr/Default"
+      },
+      {
+        "src": "https://yasse.com.tr/Upload/Urunler/prdct20230723134115.png",
+        "source": "https://yasse.com.tr/Default"
+      },
+      {
+        "src": "https://yasse.com.tr/Upload/Urunler/prdct20230723134505.png",
+        "source": "https://yasse.com.tr/Default"
+      }
+    ]
+  },
+  "ozege tekstil|ozegetekstil.com": {
+    "kind": "product",
+    "source": "https://ozegetekstil.com/uretim-tesisleri",
+    "photos": [
+      {
+        "src": "https://ozegetekstil.com/ykimg/page/ekran-resmi-2021-12-03-13-28-04.png",
+        "source": "https://ozegetekstil.com/uretim-tesisleri"
+      }
+    ]
   }
 }
