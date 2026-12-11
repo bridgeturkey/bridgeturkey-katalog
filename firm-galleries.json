@@ -26511,5 +26511,49 @@
         "source": "https://smdtamir.com/fotograf-galerisi/"
       }
     ]
+  },
+  "brango celik kapi|brangosteeldoor.com": {
+    "kind": "project",
+    "source": "https://www.brangosteeldoor.com/brango-kurumsal",
+    "photos": [
+      {
+        "src": "https://www.brangosteeldoor.com/d/fg/teknolojik-uretim-sureclerimiz-sayesinde-verimli-kaliteli-ve-ekonomik-cozumler-sunuyoruz.JPG",
+        "source": "https://www.brangosteeldoor.com/brango-kurumsal"
+      },
+      {
+        "src": "https://www.brangosteeldoor.com/d/fg/teknolojik-uretim-sureclerimiz-sayesinde-verimli-kaliteli-ve-ekonomik-cozumler-sunuyoruz-3921834163.JPG",
+        "source": "https://www.brangosteeldoor.com/brango-kurumsal"
+      }
+    ]
+  },
+  "aslan elektronik|aslanelektronik.com": {
+    "kind": "project",
+    "source": "https://www.aslanelektronik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.aslanelektronik.com/wp-content/uploads/2025/11/fabrika_galeri_1.webp",
+        "source": "https://www.aslanelektronik.com/galeri/"
+      },
+      {
+        "src": "https://www.aslanelektronik.com/wp-content/uploads/2025/10/Uretim-Galeri-1.webp",
+        "source": "https://www.aslanelektronik.com/galeri/"
+      },
+      {
+        "src": "https://www.aslanelektronik.com/wp-content/uploads/2025/10/Uretim-Galeri-2-scaled.webp",
+        "source": "https://www.aslanelektronik.com/galeri/"
+      },
+      {
+        "src": "https://www.aslanelektronik.com/wp-content/uploads/2025/10/Uretim-Galeri-4.webp",
+        "source": "https://www.aslanelektronik.com/galeri/"
+      },
+      {
+        "src": "https://www.aslanelektronik.com/wp-content/uploads/2025/10/Uretim-Galeri-6-scaled.webp",
+        "source": "https://www.aslanelektronik.com/galeri/"
+      },
+      {
+        "src": "https://www.aslanelektronik.com/wp-content/uploads/2025/10/Uretim-Galeri-8.webp",
+        "source": "https://www.aslanelektronik.com/galeri/"
+      }
+    ]
   }
 }
