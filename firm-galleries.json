@@ -24919,5 +24919,45 @@
         "source": "https://www.saracoglumutfak.com/"
       }
     ]
+  },
+  "electrona elektronik|electrona.com.tr": {
+    "kind": "product",
+    "source": "https://electrona.com.tr/",
+    "photos": [
+      {
+        "src": "https://electrona.com.tr/images/production-hero.webp",
+        "source": "https://electrona.com.tr/"
+      }
+    ]
+  },
+  "ytt otomotiv|yttotomotiv.com": {
+    "kind": "product",
+    "source": "https://www.yttotomotiv.com/uretim-kalite/uretim",
+    "photos": [
+      {
+        "src": "https://www.yttotomotiv.com/pics/content/back_manuCases_2.jpg",
+        "source": "https://www.yttotomotiv.com/uretim-kalite/uretim"
+      },
+      {
+        "src": "https://www.yttotomotiv.com/pics/content/back_manuCases_1.jpg",
+        "source": "https://www.yttotomotiv.com/uretim-kalite/uretim"
+      },
+      {
+        "src": "https://www.yttotomotiv.com/pics/content/back_manuCases_3.jpg",
+        "source": "https://www.yttotomotiv.com/uretim-kalite/uretim"
+      },
+      {
+        "src": "https://www.yttotomotiv.com/pics/content/back_manuCases_4.jpg",
+        "source": "https://www.yttotomotiv.com/uretim-kalite/uretim"
+      },
+      {
+        "src": "https://www.yttotomotiv.com/pics/content/back_manuCases_5.jpg",
+        "source": "https://www.yttotomotiv.com/uretim-kalite/uretim"
+      },
+      {
+        "src": "https://www.yttotomotiv.com/pics/content/back_manuCases_8.jpg",
+        "source": "https://www.yttotomotiv.com/uretim-kalite/uretim"
+      }
+    ]
   }
 }

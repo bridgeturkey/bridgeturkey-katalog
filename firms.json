@@ -15546,5 +15546,31 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://static.wixstatic.com/media/0f5a53_b56ffedfe2a14bf991cd33cf697f67e3~mv2.jpg"
+  },
+  {
+    "name": "Electrona Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Tepeören OSB 4. Cad. No:31, Tuzla, İstanbul",
+    "phone": "",
+    "email": "info@electrona.com.tr",
+    "website": "https://electrona.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://electrona.com.tr/images/production-hero.webp"
+  },
+  {
+    "name": "YTT Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Hasanağa OSB Mah. HOSAB Sanayi Cad. No:36, Nilüfer, Bursa",
+    "phone": "+90 224 482 43 98",
+    "email": "info@yttotomotiv.com",
+    "website": "https://www.yttotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yttotomotiv.com/pics/content/back_manuCases_2.jpg"
   }
 ]
