@@ -16336,5 +16336,80 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ybsdigi.com/assets/images/referanslar/roselinestudio/roselinestudio-com-tr-web-sitesi-referans-kart-800x600.webp"
+  },
+  {
+    "name": "Durtaş Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Kale Mah. Demokrasi Cad. No:5, Pamukkale, Denizli",
+    "phone": "+90 258 267 22 28",
+    "email": "info@durtas.com.tr",
+    "website": "https://durtas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://durtas.com.tr/uploads/galeri/028.jpg"
+  },
+  {
+    "name": "Yangıncı Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Tekstil OSB Mah. 101. Cad. No:51, Merkez, Uşak",
+    "phone": "+90 276 266 74 07",
+    "email": "info@yangincitekstil.com",
+    "website": "https://www.yangincitekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yangincitekstil.com/wp-content/uploads/2024/02/yanginci-tekstil-tesisimizden-kareler2.jpg"
+  },
+  {
+    "name": "Plasti-med",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Deri OSB Mah. Yan Sanayi Cad. No:13, Tuzla, İstanbul",
+    "phone": "+90 216 591 04 91",
+    "email": "info@plasti-med.com.tr",
+    "website": "https://www.plasti-med.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.plasti-med.com/wp-content/themes/plastimed/assets/img/home/a2dfc32e.jpg"
+  },
+  {
+    "name": "Protrans",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ankara",
+    "location": "Bahçekapı Mah. 2452. Sok. No:4/A, Etimesgut, Ankara",
+    "phone": "+90 312 473 06 34",
+    "email": "info@protrans.com.tr",
+    "website": "https://www.protrans.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.protrans.com.tr/cms-uploads/protrans-ambalajalama-img-3.jpg",
+    "services": {
+      "tr": "Evden eve nakliyat, ofis taşıma ve eşya depolama.",
+      "en": "Household moving, office relocation and storage.",
+      "sr": "Selidbe domaćinstava i kancelarija, skladištenje stvari."
+    }
+  },
+  {
+    "name": "Kayseri Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kayseri",
+    "location": "Serçeönü Mah. Saray Cad. No:15/A, Kocasinan, Kayseri",
+    "phone": "+90 352 222 40 00",
+    "email": "info@kayserilojistik.com",
+    "website": "https://kayserilojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayserilojistik.com/wp-content/uploads/2021/11/39b4fd91-87e4-4b6b-8db7-009284b32331.jpg",
+    "services": {
+      "tr": "Yurt içi parsiyel yük taşımacılığı ve komple araç tedariği.",
+      "en": "Domestic part-load transport and full truckload services.",
+      "sr": "Domaći zbirni prevoz tereta i prevoz punim kamionom."
+    }
   }
 ]

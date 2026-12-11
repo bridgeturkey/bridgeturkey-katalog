@@ -25963,5 +25963,103 @@
         "source": "https://ybsdigi.com/"
       }
     ]
+  },
+  "durtas tekstil|durtas.com.tr": {
+    "kind": "project",
+    "source": "https://durtas.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://durtas.com.tr/uploads/galeri/028.jpg",
+        "source": "https://durtas.com.tr/galeri"
+      },
+      {
+        "src": "https://durtas.com.tr/uploads/galeri/071.jpg",
+        "source": "https://durtas.com.tr/galeri"
+      },
+      {
+        "src": "https://durtas.com.tr/uploads/galeri/056.jpg",
+        "source": "https://durtas.com.tr/galeri"
+      },
+      {
+        "src": "https://durtas.com.tr/uploads/galeri/026.jpg",
+        "source": "https://durtas.com.tr/galeri"
+      },
+      {
+        "src": "https://durtas.com.tr/uploads/galeri/051.jpg",
+        "source": "https://durtas.com.tr/galeri"
+      },
+      {
+        "src": "https://durtas.com.tr/uploads/galeri/040.jpg",
+        "source": "https://durtas.com.tr/galeri"
+      }
+    ]
+  },
+  "yanginci tekstil|yangincitekstil.com": {
+    "kind": "project",
+    "source": "https://www.yangincitekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.yangincitekstil.com/wp-content/uploads/2024/02/yanginci-tekstil-tesisimizden-kareler2.jpg",
+        "source": "https://www.yangincitekstil.com/"
+      },
+      {
+        "src": "https://www.yangincitekstil.com/wp-content/uploads/2024/03/yanginci-tekstil-tesisimizden-kareler0.jpg",
+        "source": "https://www.yangincitekstil.com/"
+      },
+      {
+        "src": "https://www.yangincitekstil.com/wp-content/uploads/2024/02/yanginci-tekstil-tesisimizden-kareler3.jpg",
+        "source": "https://www.yangincitekstil.com/"
+      },
+      {
+        "src": "https://www.yangincitekstil.com/wp-content/uploads/2024/02/yanginci-tekstil-tesisimizden-kareler4.jpg",
+        "source": "https://www.yangincitekstil.com/"
+      },
+      {
+        "src": "https://www.yangincitekstil.com/wp-content/uploads/2024/02/yanginci-tekstil-tesisimizden-kareler5.jpg",
+        "source": "https://www.yangincitekstil.com/"
+      }
+    ]
+  },
+  "plasti-med|plasti-med.com": {
+    "kind": "project",
+    "source": "https://www.plasti-med.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.plasti-med.com/wp-content/themes/plastimed/assets/img/home/a2dfc32e.jpg",
+        "source": "https://www.plasti-med.com/hakkimizda/"
+      }
+    ]
+  },
+  "protrans|protrans.com.tr": {
+    "kind": "project",
+    "source": "https://www.protrans.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.protrans.com.tr/cms-uploads/protrans-ambalajalama-img-3.jpg",
+        "source": "https://www.protrans.com.tr/galeri"
+      },
+      {
+        "src": "https://www.protrans.com.tr/cms-uploads/protrans-ambalajalama-img-2.jpg",
+        "source": "https://www.protrans.com.tr/galeri"
+      },
+      {
+        "src": "https://www.protrans.com.tr/cms-uploads/protrans-ambalajalama-img-1.jpg",
+        "source": "https://www.protrans.com.tr/galeri"
+      },
+      {
+        "src": "https://www.protrans.com.tr/cms-uploads/protrans-ambalajalama-img-7.jpg",
+        "source": "https://www.protrans.com.tr/galeri"
+      }
+    ]
+  },
+  "kayseri lojistik|kayserilojistik.com": {
+    "kind": "project",
+    "source": "https://kayserilojistik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://kayserilojistik.com/wp-content/uploads/2021/11/39b4fd91-87e4-4b6b-8db7-009284b32331.jpg",
+        "source": "https://kayserilojistik.com/galeri/"
+      }
+    ]
   }
 }
