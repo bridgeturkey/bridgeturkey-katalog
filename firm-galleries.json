@@ -27413,5 +27413,61 @@
         "source": "https://www.uraltelekom.com/tr/optomed-aurora/"
       }
     ]
+  },
+  "rotta mobilya|rottakoltuk.com.tr": {
+    "kind": "product",
+    "source": "https://rottakoltuk.com.tr/",
+    "photos": [
+      {
+        "src": "https://rottakoltuk.com.tr/wp-content/uploads/2026/10/rotta-hanedan-ana-gorsel.jpg",
+        "source": "https://rottakoltuk.com.tr/"
+      },
+      {
+        "src": "https://rottakoltuk.com.tr/wp-content/uploads/2026/10/rotta-montel-ana-gorsel.jpg",
+        "source": "https://rottakoltuk.com.tr/"
+      }
+    ]
+  },
+  "abir makine|abirmakine.com.tr": {
+    "kind": "product",
+    "source": "https://abirmakine.com.tr/tr/kumlama-kabini-48.html",
+    "photos": [
+      {
+        "src": "https://abirmakine.com.tr/assets/images/pages/Kumlama_Kabini.jpg",
+        "source": "https://abirmakine.com.tr/tr/kumlama-kabini-48.html"
+      },
+      {
+        "src": "https://abirmakine.com.tr/assets/images/pages/Sac_ve_Profil_kumlama_Makinesi.jpeg",
+        "source": "https://abirmakine.com.tr/tr/sac-ve-profil-kumlama-makinesi-55.html"
+      }
+    ]
+  },
+  "krc plastik ambalaj|krcambalaj.com": {
+    "kind": "project",
+    "source": "https://www.krcambalaj.com/",
+    "photos": [
+      {
+        "src": "https://www.krcambalaj.com/wp-content/uploads/2024/01/cropped-DSCF9508-scaled-2.jpg",
+        "source": "https://www.krcambalaj.com/"
+      },
+      {
+        "src": "https://www.krcambalaj.com/wp-content/uploads/2024/01/cropped-cropped-DSCF8162-scaled-1.jpg",
+        "source": "https://www.krcambalaj.com/"
+      }
+    ]
+  },
+  "renk aluminyum|renkaluminyum.com": {
+    "kind": "project",
+    "source": "https://www.renkaluminyum.com/",
+    "photos": [
+      {
+        "src": "https://www.renkaluminyum.com/wp-content/uploads/2025/07/winmax-makasli-tente-renk-aluminyum-beykoz-6.avif",
+        "source": "https://www.renkaluminyum.com/"
+      },
+      {
+        "src": "https://www.renkaluminyum.com/wp-content/uploads/2025/07/pistonlu-ruzgar-kirici-hilltown-istanbul-renk-aluminyum-scaled.avif",
+        "source": "https://www.renkaluminyum.com/"
+      }
+    ]
   }
 }

@@ -17297,5 +17297,78 @@
       "en": "Retinal image analysis software. The photo shows the compatible Optomed Aurora camera.",
       "sr": "Softver za analizu snimaka mrežnjače. Na fotografiji je kompatibilna kamera Optomed Aurora."
     }
+  },
+  {
+    "name": "Rotta Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "Hamzabey OSB 1. Cad. No:41, İnegöl, Bursa",
+    "phone": "+90 554 577 12 38",
+    "email": "rottakoltuk@hotmail.com",
+    "website": "https://rottakoltuk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rottakoltuk.com.tr/wp-content/uploads/2026/10/rotta-hanedan-ana-gorsel.jpg",
+    "services": {
+      "tr": "Koltuk takımları, yemek odası takımları ve tamamlayıcı mobilyalar.",
+      "en": "Sofa sets, dining room furniture and occasional furniture.",
+      "sr": "Garniture za sedenje, trpezarijski i dopunski nameštaj."
+    }
+  },
+  {
+    "name": "Abir Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Ankara",
+    "location": "Saray Mah. Modern Keresteciler Sanayi Sitesi 9. Sok. No:6, Kahramankazan, Ankara",
+    "phone": "+90 312 815 15 55",
+    "email": "info@abirmakine.com.tr",
+    "website": "https://abirmakine.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://abirmakine.com.tr/assets/images/pages/Kumlama_Kabini.jpg",
+    "services": {
+      "tr": "Kumlama kabinleri ile sac ve profil kumlama makineleri üretimi.",
+      "en": "Manufactures blasting cabinets and blasting machines for steel sheets and profiles.",
+      "sr": "Proizvodnja kabina i mašina za peskarenje limova i profila."
+    }
+  },
+  {
+    "name": "KRC Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Uşak",
+    "location": "Karma Organize Sanayi Bölgesi 15. Cad. No:4, Merkez, Uşak",
+    "phone": "+90 276 234 01 58",
+    "email": "info@krcambalaj.com",
+    "website": "https://www.krcambalaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.krcambalaj.com/wp-content/uploads/2024/01/cropped-DSCF9508-scaled-2.jpg",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "services": {
+      "tr": "Plastik ambalaj, çöp torbası, streç film ve balonlu naylon üretimi.",
+      "en": "Manufactures plastic packaging, refuse bags, stretch film and bubble wrap.",
+      "sr": "Proizvodnja plastične ambalaže, kesa za otpad, streč folije i folije sa mehurićima."
+    }
+  },
+  {
+    "name": "Renk Alüminyum",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Gençosman Mah. Orgeneral Eşref Bitlis Cad. No:37/B, Güngören, İstanbul",
+    "phone": "+90 212 563 21 32",
+    "email": "",
+    "website": "https://www.renkaluminyum.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.renkaluminyum.com/wp-content/uploads/2025/07/winmax-makasli-tente-renk-aluminyum-beykoz-6.avif",
+    "services": {
+      "tr": "Pergola, makaslı tente ve dış mekân cam sistemleri.",
+      "en": "Pergolas, retractable awnings and outdoor glazing systems.",
+      "sr": "Pergole, sklopive tende i sistemi spoljnog zastakljivanja."
+    }
   }
 ]
