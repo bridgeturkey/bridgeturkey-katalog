@@ -27339,5 +27339,33 @@
         "source": "https://www.sabancimedikal.com.tr/detay/urunler/serum-seti"
       }
     ]
+  },
+  "mikron medical|mikronmedical.com.tr": {
+    "kind": "project",
+    "source": "https://mikronmakina.com/",
+    "photos": [
+      {
+        "src": "https://mikronmakina.com/assets/img/mikron1.jpg",
+        "source": "https://mikronmakina.com/"
+      }
+    ]
+  },
+  "protoks medikal|protoks.com.tr": {
+    "kind": "product",
+    "source": "https://protoks.com.tr/urunler/",
+    "photos": [
+      {
+        "src": "https://protoks.com.tr/wp-content/uploads/2026/02/OH-70C-1.jpg",
+        "source": "https://protoks.com.tr/urunler/yuksek-akis-terapi-cihazi/"
+      },
+      {
+        "src": "https://protoks.com.tr/wp-content/uploads/2026/02/TIMPEL-EIT-ELEKTRIKSEL-EMPEDANS-TOMOGRAFI-ENLIGHT-2100-4.jpg",
+        "source": "https://protoks.com.tr/urunler/timpel-enlight-2100-elektriksel-empedans-tomografisi-eit-cihazi/"
+      },
+      {
+        "src": "https://protoks.com.tr/wp-content/uploads/2026/02/LGT-2201DVT-1.jpg",
+        "source": "https://protoks.com.tr/urunler/longest-lgt-2201dvt-antiemboli-aralikli-dvt-pnomatik-kompresyon-ipc-cihazi/"
+      }
+    ]
   }
 }
