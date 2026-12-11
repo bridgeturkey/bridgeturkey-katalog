@@ -17278,5 +17278,24 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.maskmedikal.com.tr/img/content/59b2f09a2bc486296736.png?s=fbaa89b7911ddfe108fd24b8ff0cbbf0",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "EyeCheckup · Ural Telekom",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Antalya",
+    "location": "Pınarbaşı Mah. Hürriyet Cad., Akdeniz Üniversitesi Teknokent Ar-Ge 2 Uluğbey No:3A/Z14, Konyaaltı, Antalya",
+    "phone": "+90 535 766 63 83",
+    "email": "info@eye-checkup.com",
+    "website": "https://www.eye-checkup.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uraltelekom.com/wp-content/uploads/2024/01/optomedaurora.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Retina görüntüsü analiz yazılımı. Fotoğrafta yazılımla uyumlu Optomed Aurora kamerası.",
+      "en": "Retinal image analysis software. The photo shows the compatible Optomed Aurora camera.",
+      "sr": "Softver za analizu snimaka mrežnjače. Na fotografiji je kompatibilna kamera Optomed Aurora."
+    }
   }
 ]

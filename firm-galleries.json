@@ -27403,5 +27403,15 @@
         "source": "https://www.maskmedikal.com.tr/urun-grubu/famp-p-myairvo-3"
       }
     ]
+  },
+  "eyecheckup · ural telekom|eye-checkup.com": {
+    "kind": "product",
+    "source": "https://www.uraltelekom.com/tr/optomed-aurora/",
+    "photos": [
+      {
+        "src": "https://www.uraltelekom.com/wp-content/uploads/2024/01/optomedaurora.jpg",
+        "source": "https://www.uraltelekom.com/tr/optomed-aurora/"
+      }
+    ]
   }
 }
