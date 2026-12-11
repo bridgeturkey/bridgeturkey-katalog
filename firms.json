@@ -15063,5 +15063,32 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://empinox.com/wp-content/uploads/2024/05/evet-burgerr.png"
+  },
+  {
+    "name": "Erkay Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Sakarya",
+    "location": "Sakarya Üniversitesi Teknokent Yerleşkesi A Blok No:118, Serdivan, Sakarya",
+    "phone": "+90 264 290 60 70",
+    "email": "info@erkayteknoloji.com",
+    "website": "https://erkayteknoloji.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erkayteknoloji.com/wp-content/uploads/2026/04/erkay_teknoloji1.jpg",
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Toksan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Taşpınar Mah. TEKNOSAB 23. Cad. No:6, Karacabey, Bursa",
+    "phone": "+90 224 411 19 50",
+    "email": "toksan@toksanotomotiv.com",
+    "website": "https://www.toksanotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.toksanotomotiv.com/images/urunler/sase/5.jpg"
   }
 ]

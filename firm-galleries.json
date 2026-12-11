@@ -24207,5 +24207,45 @@
         "source": "https://empinox.com/referanslar/"
       }
     ]
+  },
+  "erkay teknoloji|erkayteknoloji.com": {
+    "kind": "project",
+    "source": "https://erkayteknoloji.com/iletisim/",
+    "photos": [
+      {
+        "src": "https://erkayteknoloji.com/wp-content/uploads/2026/04/erkay_teknoloji1.jpg",
+        "source": "https://erkayteknoloji.com/iletisim/"
+      },
+      {
+        "src": "https://erkayteknoloji.com/wp-content/uploads/2026/04/teknokent1.jpg",
+        "source": "https://erkayteknoloji.com/iletisim/"
+      }
+    ]
+  },
+  "toksan otomotiv|toksanotomotiv.com": {
+    "kind": "product",
+    "source": "https://www.toksanotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://www.toksanotomotiv.com/images/urunler/sase/5.jpg",
+        "source": "https://www.toksanotomotiv.com/"
+      },
+      {
+        "src": "https://www.toksanotomotiv.com/images/urunler/kaporta/2.jpg",
+        "source": "https://www.toksanotomotiv.com/"
+      },
+      {
+        "src": "https://www.toksanotomotiv.com/images/urunler/mekanizma/1.jpg",
+        "source": "https://www.toksanotomotiv.com/"
+      },
+      {
+        "src": "https://www.toksanotomotiv.com/images/banner-3.jpg",
+        "source": "https://www.toksanotomotiv.com/"
+      },
+      {
+        "src": "https://www.toksanotomotiv.com/images/banner-2.jpg",
+        "source": "https://www.toksanotomotiv.com/"
+      }
+    ]
   }
 }
