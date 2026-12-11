@@ -25743,5 +25743,31 @@
         "source": "https://www.ardicdf.com.tr/"
       }
     ]
+  },
+  "altay otomotiv|altayoto.com": {
+    "kind": "project",
+    "source": "https://altayoto.com/kurumsal-foto-galeri.aspx",
+    "photos": [
+      {
+        "src": "https://altayoto.com/images/fotogaleri/foto1_3bd6e.jpg",
+        "source": "https://altayoto.com/kurumsal-foto-galeri.aspx"
+      },
+      {
+        "src": "https://altayoto.com/images/fotogaleri/bina_arka_logolu2__34a52.jpg",
+        "source": "https://altayoto.com/kurumsal-foto-galeri.aspx"
+      },
+      {
+        "src": "https://altayoto.com/images/fotogaleri/_adc1919_8d40d.jpg",
+        "source": "https://altayoto.com/kurumsal-foto-galeri.aspx"
+      },
+      {
+        "src": "https://altayoto.com/images/fotogaleri/_adc1925_4eb1e.jpg",
+        "source": "https://altayoto.com/kurumsal-foto-galeri.aspx"
+      },
+      {
+        "src": "https://altayoto.com/images/fotogaleri/foto_2_572d9.jpg",
+        "source": "https://altayoto.com/kurumsal-foto-galeri.aspx"
+      }
+    ]
   }
 }
