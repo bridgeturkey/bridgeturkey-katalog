@@ -27275,5 +27275,37 @@
         "source": "https://www.cansinbant.com.tr/sicak-soguk-kompres-jel/"
       }
     ]
+  },
+  "beybi medikal eldiven|beybi.com.tr": {
+    "kind": "product",
+    "source": "https://kurumsal.beybi.com.tr/urunler/medikal-urunler/medikal-eldivenler",
+    "photos": [
+      {
+        "src": "https://beybi.com.tr/uploads/images/429304521bbc3869554d5f37a8244797.jpg",
+        "source": "https://beybi.com.tr/"
+      },
+      {
+        "src": "https://kurumsal.beybi.com.tr/uploads/images/ef0d98904ec3df251fa8b23f98917098.png",
+        "source": "https://kurumsal.beybi.com.tr/urunler/medikal-urunler/medikal-eldivenler"
+      },
+      {
+        "src": "https://kurumsal.beybi.com.tr/uploads/images/0cfa5a199f00bf25692d1cb548728bc3.png",
+        "source": "https://kurumsal.beybi.com.tr/urunler/medikal-urunler/medikal-eldivenler"
+      }
+    ]
+  },
+  "desamed medikal sistemleri|desamed.com.tr": {
+    "kind": "product",
+    "source": "https://www.desamed.com.tr/kategori/desamed-maske",
+    "photos": [
+      {
+        "src": "https://www.desamed.com.tr/idea/bu/75/myassets/products/039/desamed-maske-meltblown-3katli-beyaz.jpg?revision=1789997098",
+        "source": "https://www.desamed.com.tr/urun/desamed-maske-3-katli-meltblown-filtreli"
+      },
+      {
+        "src": "https://www.desamed.com.tr/idea/bu/75/myassets/products/053/desamed-maske-meltblown-cocuk-beyaz.jpg?revision=1789997249",
+        "source": "https://www.desamed.com.tr/urun/desamed-cocuk-maske-3-katli-meltblown-filtreli-50-adet-uts-kayitli"
+      }
+    ]
   }
 }
