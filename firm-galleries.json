@@ -24319,5 +24319,71 @@
         "source": "https://www.baypro.com.tr/projeler"
       }
     ]
+  },
+  "akkumas tekstil|akkumas.com.tr": {
+    "kind": "product",
+    "source": "https://www.akkumas.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.akkumas.com.tr/uploads/showcase/uretim-tesisimiz_1741060151_e29ad8d39b14bb61275b.webp",
+        "source": "https://www.akkumas.com.tr/"
+      },
+      {
+        "src": "https://www.akkumas.com.tr/uploads/showcase/dunya-standartlarinda-entegre-tesis_1741209348_33c98e86c6d78e5bb3c8.webp",
+        "source": "https://www.akkumas.com.tr/"
+      },
+      {
+        "src": "https://www.akkumas.com.tr/uploads/showcase/uretim-kapasitemiz_1740516904_9daea1770954ba1f54ee.webp",
+        "source": "https://www.akkumas.com.tr/"
+      }
+    ]
+  },
+  "gastrotech|gastrotech.com.tr": {
+    "kind": "project",
+    "source": "https://gastrotech.com.tr/referanslar/",
+    "photos": [
+      {
+        "src": "https://gastrotech.com.tr/_next/image/?url=%2Fprojects%2FIMG_6055.jpg&w=1200&q=75",
+        "source": "https://gastrotech.com.tr/referanslar/"
+      },
+      {
+        "src": "https://gastrotech.com.tr/_next/image/?url=%2Fprojects%2FIMG_8427.jpg&w=1200&q=75",
+        "source": "https://gastrotech.com.tr/referanslar/"
+      },
+      {
+        "src": "https://gastrotech.com.tr/_next/image/?url=%2Fprojects%2FIMG_8421.jpg&w=1200&q=75",
+        "source": "https://gastrotech.com.tr/referanslar/"
+      },
+      {
+        "src": "https://gastrotech.com.tr/_next/image/?url=%2Fprojects%2FIMG_6015.jpg&w=1200&q=75",
+        "source": "https://gastrotech.com.tr/referanslar/"
+      }
+    ]
+  },
+  "pihauss|pihauss.com": {
+    "kind": "project",
+    "source": "https://www.pihauss.com/#projeler",
+    "photos": [
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/pihauss-com.firebasestorage.app/o/projeler%2F1790410385549-califronia.webp?alt=media&token=185b1ab5-ab99-4e6a-8681-cde58271016d",
+        "source": "https://www.pihauss.com/#projeler"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/pihauss-com.firebasestorage.app/o/projeler%2F1790408224676-fair-otel.webp?alt=media&token=9ec7eac5-f45c-48c9-934e-385b7e7f3b42",
+        "source": "https://www.pihauss.com/#projeler"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/pihauss-com.firebasestorage.app/o/projeler%2F1790407063106-heaven-inn.webp?alt=media&token=a710a019-356f-4fab-83e9-0d344cda74d7",
+        "source": "https://www.pihauss.com/#projeler"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/pihauss-com.firebasestorage.app/o/projeler%2F1790407360978-meshk-otel.webp?alt=media&token=0ac757ff-956e-4233-a7dc-c3dc9d44f0d3",
+        "source": "https://www.pihauss.com/#projeler"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/pihauss-com.firebasestorage.app/o/site%2F1790511133007-pihauss-production-line.webp?alt=media&token=774601ff-39d3-45ee-acfc-78031c9a866d",
+        "source": "https://www.pihauss.com/"
+      }
+    ]
   }
 }

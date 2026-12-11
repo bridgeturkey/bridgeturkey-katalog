@@ -15143,5 +15143,47 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.baypro.com.tr/storage/thumbs/800/587ccb46c369ddb7cc22.webp",
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Akkumaş Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Karma Organize Sanayi Bölgesi 7. Cad. No:19, Merkez, Uşak",
+    "phone": "+90 276 234 00 31",
+    "email": "info@akkumas.com.tr",
+    "website": "https://www.akkumas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akkumas.com.tr/uploads/showcase/uretim-tesisimiz_1741060151_e29ad8d39b14bb61275b.webp",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Gastrotech",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Küçük Piyale Mah. Toprak Tabya Sok., Gür Plaza No:4 İç Kapı No:6, Beyoğlu, İstanbul",
+    "phone": "+90 212 237 90 55",
+    "email": "info@gastrotech.com.tr",
+    "website": "https://gastrotech.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gastrotech.com.tr/_next/image/?url=%2Fprojects%2FIMG_6055.jpg&w=1200&q=75",
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Pihauss",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Afyonkarahisar",
+    "location": "Şuhut OSB, Şuhut, Afyonkarahisar",
+    "phone": "+90 212 670 06 06",
+    "email": "info@pihauss.com",
+    "website": "https://www.pihauss.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://firebasestorage.googleapis.com/v0/b/pihauss-com.firebasestorage.app/o/projeler%2F1790410385549-califronia.webp?alt=media&token=185b1ab5-ab99-4e6a-8681-cde58271016d",
+    "sector_sr": "Vrata"
   }
 ]
