@@ -23883,5 +23883,75 @@
         "source": "https://mertlermakine.com/"
       }
     ]
+  },
+  "ar-kar hazir beton|ar-kar.com.tr": {
+    "kind": "project",
+    "source": "https://ar-kar.com.tr/",
+    "photos": [
+      {
+        "src": "https://ar-kar.com.tr/uploads/slaytlar/cWtrgxcKKn37646zSpcP.webp",
+        "source": "https://ar-kar.com.tr/"
+      },
+      {
+        "src": "https://ar-kar.com.tr/uploads/slaytlar/qD100jrZ6qzhWiq1KxWL.webp",
+        "source": "https://ar-kar.com.tr/"
+      },
+      {
+        "src": "https://ar-kar.com.tr/uploads/slaytlar/hTI5cvWxUIytXHnsRSIN.webp",
+        "source": "https://ar-kar.com.tr/"
+      }
+    ]
+  },
+  "ilsan mobilya|ilsanmobilya.com": {
+    "kind": "project",
+    "source": "https://www.ilsanmobilya.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.ilsanmobilya.com/storage/galleries/6wGIweTLhSyr0CztgUGAwARPklWfOCV0GlM3GRkq.webp",
+        "source": "https://www.ilsanmobilya.com/tr/galeri"
+      },
+      {
+        "src": "https://www.ilsanmobilya.com/storage/galleries/HdwNsK0HnNqQHl0bImpFxAZryTWuMoJUQVP8Whpb.webp",
+        "source": "https://www.ilsanmobilya.com/tr/galeri"
+      },
+      {
+        "src": "https://www.ilsanmobilya.com/storage/galleries/TudxWfq4Y6duoMCSaGhOyXvyIbgVSmp0u1GQhlSf.jpg",
+        "source": "https://www.ilsanmobilya.com/tr/galeri"
+      },
+      {
+        "src": "https://www.ilsanmobilya.com/storage/galleries/H53GB2UTZRX8EfBWnAPG2dYWv5f6QX0Qz9V9cfX5.jpg",
+        "source": "https://www.ilsanmobilya.com/tr/galeri"
+      },
+      {
+        "src": "https://www.ilsanmobilya.com/storage/galleries/fKn27QqufhAc2ZVFT5gPfuJYH4ZvqpMV1BSgSFl0.jpg",
+        "source": "https://www.ilsanmobilya.com/tr/galeri"
+      }
+    ]
+  },
+  "ikoor mobilya|ikoor.com": {
+    "kind": "project",
+    "source": "https://www.ikoor.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/1fd03d_8ea3c83466cf46cc9bee32e67a376d3d~mv2.jpg",
+        "source": "https://www.ikoor.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/1fd03d_33c05c5c4e7b41cc9f8c0c03a2f227ad~mv2.jpg",
+        "source": "https://www.ikoor.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/1fd03d_ea0504d2d0644792ab3abada7319282a~mv2.jpg",
+        "source": "https://www.ikoor.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/1fd03d_3f570b7fbafa4f41b3bd73d0b8e0dec5~mv2.jpg",
+        "source": "https://www.ikoor.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/1fd03d_af56e6f2c4094f2f9aa23d9569b0cf73~mv2.jpg",
+        "source": "https://www.ikoor.com/"
+      }
+    ]
   }
 }

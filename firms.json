@@ -14836,5 +14836,59 @@
       "en": "Manufactures bead rollers and rolling machines for sheet metal forming.",
       "sr": "Proizvodnja mašina za profilisanje i valjanje lima."
     }
+  },
+  {
+    "name": "Ar-Kar Hazır Beton",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kırıkkale",
+    "location": "Alaattin Mah. Cumhuriyet Cad. No:6, Yahşihan, Kırıkkale",
+    "phone": "+90 532 326 18 92",
+    "email": "info@ar-kar.com.tr",
+    "website": "https://ar-kar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ar-kar.com.tr/uploads/slaytlar/cWtrgxcKKn37646zSpcP.webp",
+    "services": {
+      "tr": "Hazır beton ve agrega üretimi.",
+      "en": "Produces ready-mix concrete and aggregates.",
+      "sr": "Proizvodnja gotovog betona i agregata."
+    }
+  },
+  {
+    "name": "İlsan Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Ankara",
+    "location": "Balıkhisar Mah. Balıkhisar Köy İçi Küme Evler No:780, Akyurt, Ankara",
+    "phone": "+90 534 455 33 22",
+    "email": "info@ilsanmobilya.com",
+    "website": "https://www.ilsanmobilya.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ilsanmobilya.com/storage/galleries/6wGIweTLhSyr0CztgUGAwARPklWfOCV0GlM3GRkq.webp",
+    "services": {
+      "tr": "Özel ölçü mutfak, banyo ve iç mekân mobilyası imalatı.",
+      "en": "Makes custom kitchen, bathroom and other interior furniture.",
+      "sr": "Izrada kuhinjskog, kupatilskog i drugog nameštaja po meri."
+    }
+  },
+  {
+    "name": "Ikoor Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Ankara",
+    "location": "Güzelhisar Mah. 41. Sok. No:2, Akyurt, Ankara",
+    "phone": "+90 312 847 51 71",
+    "email": "ikoor@ikoor.com.tr",
+    "website": "https://www.ikoor.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/1fd03d_8ea3c83466cf46cc9bee32e67a376d3d~mv2.jpg",
+    "services": {
+      "tr": "Projeye özel mobilya imalatı ve iç mekân uygulamaları.",
+      "en": "Manufactures bespoke furniture and delivers interior fit-outs.",
+      "sr": "Izrada nameštaja po meri i izvođenje enterijerskih radova."
+    }
   }
 ]
