@@ -26555,5 +26555,75 @@
         "source": "https://www.aslanelektronik.com/galeri/"
       }
     ]
+  },
+  "luminary aydinlatma · antec enerji|luminary.com.tr": {
+    "kind": "project",
+    "source": "https://www.luminary.com.tr/uygulamalar/klemsan-izmir-fabrika-led-aydinlatma-7.html",
+    "photos": [
+      {
+        "src": "https://www.luminary.com.tr/uploads/uygulamalar/20190524-103603-e1569853467843.jpg",
+        "source": "https://www.luminary.com.tr/uygulamalar/klemsan-izmir-fabrika-led-aydinlatma-7.html"
+      },
+      {
+        "src": "https://www.luminary.com.tr/uploads/uygulamalar/20190524-103525-e1569853589999.jpg",
+        "source": "https://www.luminary.com.tr/uygulamalar/klemsan-izmir-fabrika-led-aydinlatma-7.html"
+      },
+      {
+        "src": "https://www.luminary.com.tr/uploads/uygulamalar/bosfor/bosfor-galeri-luminary-led-1.jpeg",
+        "source": "https://www.luminary.com.tr/uygulamalar/bosfor-sanat-galerisi-40.html"
+      },
+      {
+        "src": "https://www.luminary.com.tr/uploads/uygulamalar/bosfor/bosfor-galeri-luminary-led-4.jpeg",
+        "source": "https://www.luminary.com.tr/uygulamalar/bosfor-sanat-galerisi-40.html"
+      },
+      {
+        "src": "https://www.luminary.com.tr/uploads/uygulamalar/diger-uygulamalar/oto-galeri-led-aydinlatma-1.jpeg",
+        "source": "https://www.luminary.com.tr/uygulamalar/oto-galeri-led-aydinlatma-projesi-42.html"
+      },
+      {
+        "src": "https://www.luminary.com.tr/uploads/uygulamalar/diger-uygulamalar/oto-galeri-led-aydinlatma-4.jpeg",
+        "source": "https://www.luminary.com.tr/uygulamalar/oto-galeri-led-aydinlatma-projesi-42.html"
+      }
+    ]
+  },
+  "edo dondurma|edo.com.tr": {
+    "kind": "project",
+    "source": "https://www.edo.com.tr/uretim-tesisimiz/tesisten-gorseller",
+    "photos": [
+      {
+        "src": "https://www.edo.com.tr/files/2025/04/tesisten-gorseller-15.jpg",
+        "source": "https://www.edo.com.tr/uretim-tesisimiz/tesisten-gorseller"
+      },
+      {
+        "src": "https://www.edo.com.tr/files/2025/04/tesisten-gorseller-19.jpg",
+        "source": "https://www.edo.com.tr/uretim-tesisimiz/tesisten-gorseller"
+      },
+      {
+        "src": "https://www.edo.com.tr/files/2025/04/tesisten-gorseller-23.jpg",
+        "source": "https://www.edo.com.tr/uretim-tesisimiz/tesisten-gorseller"
+      }
+    ]
+  },
+  "soyart yapi ve peyzaj|soyartyapipeyzaj.com.tr": {
+    "kind": "project",
+    "source": "https://www.soyartyapipeyzaj.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.soyartyapipeyzaj.com.tr/wp-content/uploads/2024/05/b7113b80-c4c2-4b32-a565-75f8e1935ed8-768x576.jpg",
+        "source": "https://www.soyartyapipeyzaj.com.tr/"
+      },
+      {
+        "src": "https://www.soyartyapipeyzaj.com.tr/wp-content/uploads/2024/04/5a699cd5-3241-4211-bf64-d55186de9b76-768x576.jpg",
+        "source": "https://www.soyartyapipeyzaj.com.tr/"
+      },
+      {
+        "src": "https://www.soyartyapipeyzaj.com.tr/wp-content/uploads/2024/05/b9e11b3e-46ff-4108-829c-ac58a18406ce-1-768x576.jpg",
+        "source": "https://www.soyartyapipeyzaj.com.tr/"
+      },
+      {
+        "src": "https://www.soyartyapipeyzaj.com.tr/wp-content/uploads/2025/08/4-768x960.png",
+        "source": "https://www.soyartyapipeyzaj.com.tr/"
+      }
+    ]
   }
 }
