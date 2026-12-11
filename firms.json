@@ -16692,7 +16692,7 @@
     "province": "Tekirdağ",
     "location": "Veliköy Mah. Sanayi Blv. No:24C, Çerkezköy, Tekirdağ",
     "phone": "+90 282 747 72 29",
-    "email": "",
+    "email": "info@luminary.com.tr",
     "website": "https://www.luminary.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -16928,5 +16928,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://endustriyelmutfakportali.com/uploads/galeri/03-kamu-kurum-mutfagi-imalati-kurulumu-desamutfak.jpg"
+  },
+  {
+    "name": "Eryiğit Tıbbi Cihazlar",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "İvedik OSB Mah. 1462. Sok. No:3/3-4-5-6-7, Yenimahalle, Ankara",
+    "phone": "+90 312 395 57 95",
+    "email": "info@eryigit.com.tr",
+    "website": "https://www.eryigit.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eryigit.com.tr/wp-content/uploads/fabrika.jpg"
+  },
+  {
+    "name": "Medispo Medikal Teknik",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Demetevler Mah. 369. Cad. No:40/B, Yenimahalle, Ankara",
+    "phone": "+90 312 334 63 39",
+    "email": "bilgi@medispo.com.tr",
+    "website": "https://medispo.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medispo.com.tr/wp-content/uploads/2020/03/D.FUAR3_-scaled.jpg"
+  },
+  {
+    "name": "Lisa Sofa",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "Mahmudiye Mah. İbrahim Şenbel Sok. No:40/A, İnegöl, Bursa",
+    "phone": "+90 542 481 08 16",
+    "email": "",
+    "website": "https://www.lisasofa.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lisasofa.com.tr/assets/img/genel/lisa-sofa-showroom-564a19-2400.webp"
   }
 ]

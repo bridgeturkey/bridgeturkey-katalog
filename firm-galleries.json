@@ -26951,5 +26951,39 @@
         "source": "https://www.desamutfak.net/projelerimiz/"
       }
     ]
+  },
+  "eryigit tibbi cihazlar|eryigit.com.tr": {
+    "kind": "product",
+    "source": "https://www.eryigit.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.eryigit.com.tr/wp-content/uploads/fabrika.jpg",
+        "source": "https://www.eryigit.com.tr/"
+      }
+    ]
+  },
+  "medispo medikal teknik|medispo.com.tr": {
+    "kind": "product",
+    "source": "https://medispo.com.tr/en/we-attent-to-expomed-2019/",
+    "photos": [
+      {
+        "src": "https://medispo.com.tr/wp-content/uploads/2020/03/D.FUAR3_-scaled.jpg",
+        "source": "https://medispo.com.tr/en/we-attent-to-expomed-2019/"
+      },
+      {
+        "src": "https://medispo.com.tr/wp-content/uploads/2020/03/D.FUAR2_.jpg",
+        "source": "https://medispo.com.tr/en/we-attent-to-expomed-2019/"
+      }
+    ]
+  },
+  "lisa sofa|lisasofa.com.tr": {
+    "kind": "product",
+    "source": "https://www.lisasofa.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.lisasofa.com.tr/assets/img/genel/lisa-sofa-showroom-564a19-2400.webp",
+        "source": "https://www.lisasofa.com.tr/galeri/"
+      }
+    ]
   }
 }
