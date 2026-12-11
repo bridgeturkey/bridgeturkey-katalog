@@ -15702,5 +15702,31 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sacli.com.tr/images/yeni_slider.png"
+  },
+  {
+    "name": "Kerimoğlu Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "1. Organize Sanayi Bölgesi, Gümüşyüzük Sok. No:8, Selçuklu, Konya",
+    "phone": "+90 332 345 33 10",
+    "email": "bilgi@kerimoglu.com.tr",
+    "website": "https://kerimogluotomotiv.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kerimogluotomotiv.com/UserFiles/Products2/ProductPhotos/pre54yrm.jpg"
+  },
+  {
+    "name": "Den-Bil Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Denizli",
+    "location": "Topraklık Mah. Kayalık Cad. No:17 D:5 Kat:3, Pamukkale, Denizli",
+    "phone": "+90 258 264 55 05",
+    "email": "bilgi@denbil.com",
+    "website": "https://denbil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://denbil.com/urunler/perakende/hizli-kasa.jpg"
   }
 ]

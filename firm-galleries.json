@@ -25111,5 +25111,29 @@
         "source": "https://www.sacli.com.tr/"
       }
     ]
+  },
+  "kerimoglu otomotiv|kerimogluotomotiv.com": {
+    "kind": "product",
+    "source": "https://www.kerimogluotomotiv.com/tr/yetkinlikler/uretim-alani_2",
+    "photos": [
+      {
+        "src": "https://www.kerimogluotomotiv.com/UserFiles/Products2/ProductPhotos/pre54yrm.jpg",
+        "source": "https://www.kerimogluotomotiv.com/tr/yetkinlikler/uretim-alani_2"
+      },
+      {
+        "src": "https://www.kerimogluotomotiv.com/UserFiles/Products2/ProductPhotos/ku5wa1p2.jpg",
+        "source": "https://www.kerimogluotomotiv.com/tr/yetkinlikler/uretim-alani_2"
+      }
+    ]
+  },
+  "den-bil bilgisayar|denbil.com": {
+    "kind": "product",
+    "source": "https://denbil.com/",
+    "photos": [
+      {
+        "src": "https://denbil.com/urunler/perakende/hizli-kasa.jpg",
+        "source": "https://denbil.com/"
+      }
+    ]
   }
 }
