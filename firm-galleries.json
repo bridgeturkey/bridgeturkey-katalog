@@ -24831,5 +24831,53 @@
         "source": "https://online.mudurnuhelva.com/"
       }
     ]
+  },
+  "isodoor|isodoor.com.tr": {
+    "kind": "product",
+    "source": "https://isodoor.com.tr/",
+    "photos": [
+      {
+        "src": "https://cdn-bkpmf.nitrocdn.com/ELPYAgilGpDzsNbCZwyifqDARTQprAKR/assets/images/optimized/rev-54a7255/isodoor.com.tr/wp-content/uploads/End-kapi-yeni.png",
+        "source": "https://isodoor.com.tr/"
+      },
+      {
+        "src": "https://cdn-bkpmf.nitrocdn.com/ELPYAgilGpDzsNbCZwyifqDARTQprAKR/assets/images/optimized/rev-54a7255/isodoor.com.tr/wp-content/uploads/garaj-kapisi-yeni.png",
+        "source": "https://isodoor.com.tr/"
+      },
+      {
+        "src": "https://cdn-bkpmf.nitrocdn.com/ELPYAgilGpDzsNbCZwyifqDARTQprAKR/assets/images/optimized/rev-54a7255/isodoor.com.tr/wp-content/uploads/end-kapisi.png",
+        "source": "https://isodoor.com.tr/"
+      },
+      {
+        "src": "https://cdn-bkpmf.nitrocdn.com/ELPYAgilGpDzsNbCZwyifqDARTQprAKR/assets/images/optimized/rev-54a7255/isodoor.com.tr/wp-content/uploads/Fullvsion-kapi-yeni.png",
+        "source": "https://isodoor.com.tr/"
+      },
+      {
+        "src": "https://cdn-bkpmf.nitrocdn.com/ELPYAgilGpDzsNbCZwyifqDARTQprAKR/assets/images/optimized/rev-54a7255/isodoor.com.tr/wp-content/uploads/Aynali-kapi-yeni.png",
+        "source": "https://isodoor.com.tr/"
+      },
+      {
+        "src": "https://cdn-bkpmf.nitrocdn.com/ELPYAgilGpDzsNbCZwyifqDARTQprAKR/assets/images/optimized/rev-54a7255/isodoor.com.tr/wp-content/uploads/hizli-pvc-kapi.jpg",
+        "source": "https://isodoor.com.tr/"
+      }
+    ]
+  },
+  "joker yazilim|jokeryazilim.com.tr": {
+    "kind": "product",
+    "source": "https://www.jokeryazilim.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.jokeryazilim.com.tr/wp-content/uploads/2019/11/gerapos-adisyon-programi.jpg",
+        "source": "https://www.jokeryazilim.com.tr/"
+      },
+      {
+        "src": "https://www.jokeryazilim.com.tr/wp-content/uploads/2019/11/gerapos-adisyon-sistemleri2.png",
+        "source": "https://www.jokeryazilim.com.tr/"
+      },
+      {
+        "src": "https://www.jokeryazilim.com.tr/wp-content/uploads/2019/11/gerapos-barkod-sistemi.jpg",
+        "source": "https://www.jokeryazilim.com.tr/"
+      }
+    ]
   }
 }
