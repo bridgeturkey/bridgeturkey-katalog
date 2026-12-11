@@ -25171,5 +25171,45 @@
         "source": "https://yareninox.com/foto-galeri.php"
       }
     ]
+  },
+  "hangar group|hangargroup.com.tr": {
+    "kind": "project",
+    "source": "https://hangargroup.com.tr/peyzaj-calismalari/",
+    "photos": [
+      {
+        "src": "https://hangargroup.com.tr/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-28-at-21.17.01-5.jpeg",
+        "source": "https://hangargroup.com.tr/peyzaj-calismalari/"
+      },
+      {
+        "src": "https://hangargroup.com.tr/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-28-at-21.17.01-6.jpeg",
+        "source": "https://hangargroup.com.tr/peyzaj-calismalari/"
+      },
+      {
+        "src": "https://hangargroup.com.tr/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-28-at-21.15.05.jpeg",
+        "source": "https://hangargroup.com.tr/peyzaj-calismalari/"
+      },
+      {
+        "src": "https://hangargroup.com.tr/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-28-at-21.15.05-1.jpeg",
+        "source": "https://hangargroup.com.tr/peyzaj-calismalari/"
+      },
+      {
+        "src": "https://hangargroup.com.tr/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-28-at-21.17.01-3.jpeg",
+        "source": "https://hangargroup.com.tr/peyzaj-calismalari/"
+      },
+      {
+        "src": "https://hangargroup.com.tr/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-28-at-21.17.01.jpeg",
+        "source": "https://hangargroup.com.tr/peyzaj-calismalari/"
+      }
+    ]
+  },
+  "guleryuz celik kapi|kaysericelikkapi.com.tr": {
+    "kind": "product",
+    "source": "https://www.kaysericelikkapi.net/",
+    "photos": [
+      {
+        "src": "https://www.kaysericelikkapi.net/wp-content/uploads/2023/10/jljk.jpg",
+        "source": "https://www.kaysericelikkapi.net/"
+      }
+    ]
   }
 }
