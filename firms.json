@@ -16767,5 +16767,75 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://panel.aknisasta.com.tr/wp-content/uploads/2025/11/7212142ca05a4e9437e01897146d184e4b7cc298.jpg"
+  },
+  {
+    "name": "Özde Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Sivas",
+    "location": "Organize Sanayi Bölgesi 9. Cad. No:1, Merkez, Sivas",
+    "phone": "+90 346 218 12 87",
+    "email": "ozde@ozdemobilya.com",
+    "website": "https://ozdemobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozdemobilya.com/wp-content/uploads/2020/09/slider-fabrika-1.jpg"
+  },
+  {
+    "name": "Atlas Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Düzce",
+    "location": "Aziziye Mah. Şehit Ramazan Gel Cad. No:46A, Merkez, Düzce",
+    "phone": "+90 533 938 97 81",
+    "email": "duzceatlasmobilya@gmail.com",
+    "website": "https://www.duzceatlasmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/0683eb_5417bfc858ea4723868559aeb55c5109~mv2.jpeg"
+  },
+  {
+    "name": "Aysam Ortopedi",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Samsun",
+    "location": "Doğankaya Mah. Organize Sanayi Bölgesi 1. Cad. No:51 İç Kapı No:1, Bafra, Samsun",
+    "phone": "+90 362 435 37 72",
+    "email": "satis@aysam.com.tr",
+    "website": "https://www.aysam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aysam.com.tr/aysam/Bafra-OSB-02-Aysam-Ortopedi-1.webp"
+  },
+  {
+    "name": "Zimed Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "location": "Aydınlar Mah. 03070 Cad. No:4, Şehitkamil, Gaziantep",
+    "phone": "+90 342 238 43 44",
+    "email": "info@zimed.com.tr",
+    "website": "https://www.zimed.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zimed.com.tr/admin/uploads/file/zimed-medical-company-location.jpg"
+  },
+  {
+    "name": "Erzurum25 Evden Eve Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Erzurum",
+    "location": "Şükrüpaşa Mah. Çaykur Cad. (Selami Altınok Cad.) Öznasip Evleri F Blok, Yakutiye, Erzurum",
+    "phone": "+90 553 049 17 81",
+    "email": "info@erzurum25evdenevenakliyat.com",
+    "website": "https://www.erzurum25evdenevenakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erzurum25evdenevenakliyat.com/img/erzurum25-evden-eve-nakliyat-ekibi.jpg",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve, asansörlü taşıma ve paketleme.",
+      "en": "Local and intercity household moving, moving lifts and packing.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava, selidbe liftom i pakovanje."
+    }
   }
 ]

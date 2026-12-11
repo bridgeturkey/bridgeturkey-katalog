@@ -26683,5 +26683,95 @@
         "source": "https://www.aknisasta.com.tr/hakkimizda"
       }
     ]
+  },
+  "ozde mobilya|ozdemobilya.com": {
+    "kind": "project",
+    "source": "https://ozdemobilya.com/fabrika/",
+    "photos": [
+      {
+        "src": "https://ozdemobilya.com/wp-content/uploads/2020/09/slider-fabrika-1.jpg",
+        "source": "https://ozdemobilya.com/fabrika/"
+      }
+    ]
+  },
+  "atlas mobilya|duzceatlasmobilya.com": {
+    "kind": "product",
+    "source": "https://www.duzceatlasmobilya.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/0683eb_5417bfc858ea4723868559aeb55c5109~mv2.jpeg",
+        "source": "https://www.duzceatlasmobilya.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/0683eb_6f338b02fdd74f83923a1ff3536716d4~mv2.jpg",
+        "source": "https://www.duzceatlasmobilya.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/0683eb_4a39c8c0570b4c4ab68dae50b6242883~mv2.jpeg",
+        "source": "https://www.duzceatlasmobilya.com/"
+      }
+    ]
+  },
+  "aysam ortopedi|aysam.com.tr": {
+    "kind": "product",
+    "source": "https://www.aysam.com.tr/resim-galerisi/",
+    "photos": [
+      {
+        "src": "https://www.aysam.com.tr/aysam/Bafra-OSB-02-Aysam-Ortopedi-1.webp",
+        "source": "https://www.aysam.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.aysam.com.tr/aysam/Bafra-OSB-04-Aysam-Ortopedi-1.webp",
+        "source": "https://www.aysam.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.aysam.com.tr/aysam/Bafra-OSB-05-Aysam-Ortopedi-1.webp",
+        "source": "https://www.aysam.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.aysam.com.tr/aysam/Resim-Galeri-Aysam-32-scaled.webp",
+        "source": "https://www.aysam.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.aysam.com.tr/aysam/Resim-Galeri-Aysam-35-scaled.webp",
+        "source": "https://www.aysam.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.aysam.com.tr/aysam/Resim-Galeri-Aysam-36-scaled.webp",
+        "source": "https://www.aysam.com.tr/resim-galerisi/"
+      }
+    ]
+  },
+  "zimed medikal|zimed.com.tr": {
+    "kind": "product",
+    "source": "https://www.zimed.com.tr/resources.php?lc=en",
+    "photos": [
+      {
+        "src": "https://www.zimed.com.tr/admin/uploads/file/zimed-medical-company-location.jpg",
+        "source": "https://www.zimed.com.tr/resources.php?lc=en"
+      }
+    ]
+  },
+  "erzurum25 evden eve nakliyat|erzurum25evdenevenakliyat.com": {
+    "kind": "project",
+    "source": "https://www.erzurum25evdenevenakliyat.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.erzurum25evdenevenakliyat.com/img/erzurum25-evden-eve-nakliyat-ekibi.jpg",
+        "source": "https://www.erzurum25evdenevenakliyat.com/galeri.html"
+      },
+      {
+        "src": "https://www.erzurum25evdenevenakliyat.com/img/erzurum25-asansorlu-nakliyat-kamyonu.jpg",
+        "source": "https://www.erzurum25evdenevenakliyat.com/galeri.html"
+      },
+      {
+        "src": "https://www.erzurum25evdenevenakliyat.com/img/erzurum25-esya-ambalajlama-1.jpg",
+        "source": "https://www.erzurum25evdenevenakliyat.com/galeri.html"
+      },
+      {
+        "src": "https://www.erzurum25evdenevenakliyat.com/img/erzurum25-esya-ambalajlama-2.jpg",
+        "source": "https://www.erzurum25evdenevenakliyat.com/galeri.html"
+      }
+    ]
   }
 }
