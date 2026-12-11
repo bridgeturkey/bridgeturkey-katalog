@@ -26281,5 +26281,31 @@
         "source": "https://adanapremiumgarage.com/galeri"
       }
     ]
+  },
+  "otodoktor|otodoktor.com": {
+    "kind": "project",
+    "source": "https://otodoktor.com/galeri/",
+    "photos": [
+      {
+        "src": "https://otodoktor.com/dacegug/2025/08/Kaporta-Onarimi-Otodoktor-2.jpg",
+        "source": "https://otodoktor.com/galeri/"
+      },
+      {
+        "src": "https://otodoktor.com/dacegug/2025/08/Kaporta-Onarimi-Otodoktor.jpg",
+        "source": "https://otodoktor.com/galeri/"
+      },
+      {
+        "src": "https://otodoktor.com/dacegug/2025/08/Otodoktor-Atolyee-2.jpg",
+        "source": "https://otodoktor.com/galeri/"
+      },
+      {
+        "src": "https://otodoktor.com/dacegug/2025/08/Balata-Degisim.jpg",
+        "source": "https://otodoktor.com/galeri/"
+      },
+      {
+        "src": "https://otodoktor.com/dacegug/2025/08/Mekanik-Onarim-2.jpg",
+        "source": "https://otodoktor.com/galeri/"
+      }
+    ]
   }
 }
