@@ -25135,5 +25135,41 @@
         "source": "https://denbil.com/"
       }
     ]
+  },
+  "reya elektronik|reyaelektronik.com": {
+    "kind": "product",
+    "source": "https://reyaelektronik.com/tr/uretim-tesisi",
+    "photos": [
+      {
+        "src": "https://reyaelektronik.com/images/sayfalar/buyuk_resim/162e829e34fbb2_thump.jpg",
+        "source": "https://reyaelektronik.com/tr/uretim-tesisi"
+      },
+      {
+        "src": "https://reyaelektronik.com/images/sayfalar/buyuk_resim/162e82a194427b_thump.jpg",
+        "source": "https://reyaelektronik.com/tr/uretim-tesisi"
+      },
+      {
+        "src": "https://reyaelektronik.com/images/sayfalar/buyuk_resim/162e82a321ab44_thump.jpg",
+        "source": "https://reyaelektronik.com/tr/uretim-tesisi"
+      }
+    ]
+  },
+  "yaren inox|yareninox.com": {
+    "kind": "project",
+    "source": "https://yareninox.com/foto-galeri.php",
+    "photos": [
+      {
+        "src": "https://yareninox.com/uploads/gallery/be25b24a7dfa64482000ec77c40a4e47.jpg",
+        "source": "https://yareninox.com/foto-galeri.php"
+      },
+      {
+        "src": "https://yareninox.com/uploads/gallery/fd13c93aee9c47b0987f00d323924f41.jpg",
+        "source": "https://yareninox.com/foto-galeri.php"
+      },
+      {
+        "src": "https://yareninox.com/uploads/gallery/bf8a80d824c9070c35ed236d5b74ddbb.jpg",
+        "source": "https://yareninox.com/foto-galeri.php"
+      }
+    ]
   }
 }

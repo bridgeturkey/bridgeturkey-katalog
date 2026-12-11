@@ -15728,5 +15728,31 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://denbil.com/urunler/perakende/hizli-kasa.jpg"
+  },
+  {
+    "name": "Reya Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Antalya",
+    "location": "Baraj Mah. Kırçiçeği Cad. B1-B2 Blok Sitesi, Aksoy Plaza No:38F, Kepez, Antalya",
+    "phone": "+90 507 240 73 92",
+    "email": "info@reyaelektronik.com",
+    "website": "https://reyaelektronik.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://reyaelektronik.com/images/sayfalar/buyuk_resim/162e829e34fbb2_thump.jpg"
+  },
+  {
+    "name": "Yaren İnox",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "location": "İvedik Organize Sanayi Bölgesi, 1475. Cad. No:21, Yenimahalle, Ankara",
+    "phone": "+90 312 395 18 96",
+    "email": "info@yareninox.com",
+    "website": "https://yareninox.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yareninox.com/uploads/gallery/be25b24a7dfa64482000ec77c40a4e47.jpg"
   }
 ]
