@@ -14944,5 +14944,62 @@
       "en": "Landscape design, hard and soft landscaping, irrigation and grounds maintenance.",
       "sr": "Pejzažno projektovanje, uređenje zelenih površina, navodnjavanje i održavanje."
     }
+  },
+  {
+    "name": "Modüled Elektronik · Akaysis",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "İvedik OSB, 1354. Cad. 1360. Sok. No:16, Yenimahalle, Ankara",
+    "phone": "+90 312 394 34 62",
+    "email": "bilgi@moduled.com.tr",
+    "website": "https://gunesenerjiliaydinlatma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gunesenerjiliaydinlatma.com.tr/img/proje/cankiri-yaprakli-belediyesi-gunes-enerjili-yol-aydinlatma-projemiz.webp"
+  },
+  {
+    "name": "Kaltech Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Konya",
+    "phone": "+90 332 225 41 10",
+    "email": "info@kaltechaydinlatma.com.tr",
+    "website": "https://kaltechaydinlatma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaltechaydinlatma.com.tr/wp-content/uploads/2026/10/MEGA7-1024x1024.jpg"
+  },
+  {
+    "name": "Birlik Grup Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Tekirdağ",
+    "location": "Kazımiye Mah. Dumlupınar Cad., Kılıçoğlu Danış Towers B Blok Kat:5 No:35, Çorlu, Tekirdağ",
+    "phone": "+90 282 673 45 70",
+    "email": "info@birlikgrup.tr",
+    "website": "https://www.birlikgrup.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.birlikgrup.tr/front/gorsel/genel/anasayfa/arac-1.jpg",
+    "services": {
+      "tr": "Karayoluyla agrega ve asfalt taşımacılığı, uluslararası yük taşımacılığı.",
+      "en": "Road transport for aggregates and asphalt, and international freight.",
+      "sr": "Drumski prevoz agregata i asfalta, kao i međunarodni prevoz tereta."
+    }
+  },
+  {
+    "name": "Renled Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. Ayyıldız Cad. No:48E, Kobisan 2 San. Sit., Karatay, Konya",
+    "phone": "+90 332 342 76 76",
+    "email": "info@renled.com",
+    "website": "https://www.renled.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.renled.com/wp-content/uploads/2026/08/Karapinar_Millet_Kafe-1-copy-600x800.webp"
   }
 ]

@@ -24027,5 +24027,97 @@
         "source": "https://mesepeyzaj.com.tr/galeri/"
       }
     ]
+  },
+  "moduled elektronik · akaysis|gunesenerjiliaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://gunesenerjiliaydinlatma.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://gunesenerjiliaydinlatma.com.tr/img/proje/cankiri-yaprakli-belediyesi-gunes-enerjili-yol-aydinlatma-projemiz.webp",
+        "source": "https://gunesenerjiliaydinlatma.com.tr/projeler/"
+      },
+      {
+        "src": "https://gunesenerjiliaydinlatma.com.tr/img/proje/4974.webp",
+        "source": "https://gunesenerjiliaydinlatma.com.tr/projeler/"
+      },
+      {
+        "src": "https://gunesenerjiliaydinlatma.com.tr/img/proje/ankara-solar-aydinlatma-uygulamamiz.webp",
+        "source": "https://gunesenerjiliaydinlatma.com.tr/projeler/"
+      },
+      {
+        "src": "https://gunesenerjiliaydinlatma.com.tr/img/proje/tarihi-ulucanlar-ceza-evi-gunes-enerjili-aydinlatma-uygulamamiz.webp",
+        "source": "https://gunesenerjiliaydinlatma.com.tr/projeler/"
+      },
+      {
+        "src": "https://gunesenerjiliaydinlatma.com.tr/img/tesis/tesis-09.webp",
+        "source": "https://gunesenerjiliaydinlatma.com.tr/projeler/"
+      },
+      {
+        "src": "https://gunesenerjiliaydinlatma.com.tr/img/tesis/tesis-12.webp",
+        "source": "https://gunesenerjiliaydinlatma.com.tr/projeler/"
+      }
+    ]
+  },
+  "kaltech aydinlatma|kaltechaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://kaltechaydinlatma.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://kaltechaydinlatma.com.tr/wp-content/uploads/2026/10/MEGA7-1024x1024.jpg",
+        "source": "https://kaltechaydinlatma.com.tr/projeler/"
+      },
+      {
+        "src": "https://kaltechaydinlatma.com.tr/wp-content/uploads/2026/10/07_Kirmizi_Linear_Cati_Detayi-1.jpg",
+        "source": "https://kaltechaydinlatma.com.tr/projeler/"
+      }
+    ]
+  },
+  "birlik grup lojistik|birlikgrup.tr": {
+    "kind": "project",
+    "source": "https://www.birlikgrup.tr/arac-filomuz/",
+    "photos": [
+      {
+        "src": "https://www.birlikgrup.tr/front/gorsel/genel/anasayfa/arac-1.jpg",
+        "source": "https://www.birlikgrup.tr/arac-filomuz/"
+      },
+      {
+        "src": "https://www.birlikgrup.tr/front/gorsel/genel/anasayfa/arac-5.jpg",
+        "source": "https://www.birlikgrup.tr/arac-filomuz/"
+      },
+      {
+        "src": "https://www.birlikgrup.tr/front/gorsel/genel/anasayfa/arac-2.jpg",
+        "source": "https://www.birlikgrup.tr/arac-filomuz/"
+      },
+      {
+        "src": "https://www.birlikgrup.tr/front/gorsel/genel/anasayfa/arac-6.jpg",
+        "source": "https://www.birlikgrup.tr/arac-filomuz/"
+      },
+      {
+        "src": "https://www.birlikgrup.tr/front/gorsel/genel/anasayfa/arac-7.jpg",
+        "source": "https://www.birlikgrup.tr/arac-filomuz/"
+      },
+      {
+        "src": "https://www.birlikgrup.tr/front/gorsel/genel/anasayfa/arac-3.jpg",
+        "source": "https://www.birlikgrup.tr/arac-filomuz/"
+      }
+    ]
+  },
+  "renled aydinlatma|renled.com": {
+    "kind": "project",
+    "source": "https://www.renled.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.renled.com/wp-content/uploads/2026/08/Karapinar_Millet_Kafe-1-copy-600x800.webp",
+        "source": "https://www.renled.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.renled.com/wp-content/uploads/2026/08/Karapinar_Millet_Kafe-2-copy.webp",
+        "source": "https://www.renled.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.renled.com/wp-content/uploads/2026/08/Karapinar_Millet_Kafe-3-copy.webp",
+        "source": "https://www.renled.com/projelerimiz/"
+      }
+    ]
   }
 }
