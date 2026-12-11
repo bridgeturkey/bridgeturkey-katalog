@@ -16993,5 +16993,44 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cdn.atalay.tech/landing/projects/feel-live/01-home.webp"
+  },
+  {
+    "name": "Toyosan Alternatif Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Çorum",
+    "location": "Mimar Sinan Mah. Ankara Yolu 5. Cad. No:58, Merkez, Çorum",
+    "phone": "+90 364 224 78 95",
+    "email": "info@toyosan.com.tr",
+    "website": "https://toyosan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://toyosan.com.tr/images/GaleriDosyalari/123_10_1722021144109_73_B.jpg"
+  },
+  {
+    "name": "Altunay Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. Büsan 4 Özel Organize Sanayi Bölgesi 10665 Sok. No:29, Karatay, Konya",
+    "phone": "+90 332 233 03 33",
+    "email": "info@altunayotomotiv.com",
+    "website": "https://altunayotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://altunayotomotiv.com/uploads/2025/08/06/GRI0149.jpg"
+  },
+  {
+    "name": "Betton Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Şanlıurfa",
+    "location": "Kocaali Mah. Hacı Sadettin Bilgin Sok. No:14, Birecik, Şanlıurfa",
+    "phone": "+90 533 574 66 74",
+    "email": "teklif@bettonprefabrik.com",
+    "website": "https://bettonprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bettonprefabrik.com/gorseller/gida-islahiye-tasiyici-sistem.jpg"
   }
 ]

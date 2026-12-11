@@ -27021,5 +27021,71 @@
         "source": "https://atalay.tech/projeler/seda-turizm"
       }
     ]
+  },
+  "toyosan alternatif otomotiv|toyosan.com.tr": {
+    "kind": "project",
+    "source": "https://toyosan.com.tr/Galeri.aspx",
+    "photos": [
+      {
+        "src": "https://toyosan.com.tr/images/GaleriDosyalari/123_10_1722021144109_73_B.jpg",
+        "source": "https://toyosan.com.tr/Galeri.aspx"
+      },
+      {
+        "src": "https://toyosan.com.tr/images/GaleriDosyalari/123_3_1722021144107_73_B.jpg",
+        "source": "https://toyosan.com.tr/Galeri.aspx"
+      },
+      {
+        "src": "https://toyosan.com.tr/images/GaleriDosyalari/123_4_1722021144108_73_B.jpg",
+        "source": "https://toyosan.com.tr/Galeri.aspx"
+      },
+      {
+        "src": "https://toyosan.com.tr/images/GaleriDosyalari/123_2_1722021144107_73_B.jpg",
+        "source": "https://toyosan.com.tr/Galeri.aspx"
+      },
+      {
+        "src": "https://toyosan.com.tr/images/GaleriDosyalari/123_1_1722021144106_73_B.jpg",
+        "source": "https://toyosan.com.tr/Galeri.aspx"
+      }
+    ]
+  },
+  "altunay otomotiv|altunayotomotiv.com": {
+    "kind": "product",
+    "source": "https://altunayotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://altunayotomotiv.com/uploads/2025/08/06/GRI0149.jpg",
+        "source": "https://altunayotomotiv.com/"
+      },
+      {
+        "src": "https://altunayotomotiv.com/uploads/2025/07/31/GRI0015.jpg",
+        "source": "https://altunayotomotiv.com/"
+      },
+      {
+        "src": "https://altunayotomotiv.com/uploads/2025/07/31/GRI0017.jpg",
+        "source": "https://altunayotomotiv.com/"
+      },
+      {
+        "src": "https://altunayotomotiv.com/uploads/2025/07/31/GRI0025.jpg",
+        "source": "https://altunayotomotiv.com/"
+      },
+      {
+        "src": "https://altunayotomotiv.com/uploads/2025/07/31/GRI0039.jpg",
+        "source": "https://altunayotomotiv.com/"
+      }
+    ]
+  },
+  "betton prefabrik|bettonprefabrik.com": {
+    "kind": "project",
+    "source": "https://bettonprefabrik.com/projeler",
+    "photos": [
+      {
+        "src": "https://bettonprefabrik.com/gorseller/gida-islahiye-tasiyici-sistem.jpg",
+        "source": "https://bettonprefabrik.com/projeler"
+      },
+      {
+        "src": "https://bettonprefabrik.com/video/proje-alis.jpg",
+        "source": "https://bettonprefabrik.com/projeler"
+      }
+    ]
   }
 }
