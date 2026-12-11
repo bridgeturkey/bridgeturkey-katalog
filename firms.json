@@ -17250,5 +17250,33 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://protoks.com.tr/wp-content/uploads/2026/02/OH-70C-1.jpg",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Burset Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Bursa",
+    "location": "Ovaakça, İstanbul Cad. No:641, Osmangazi, Bursa",
+    "phone": "+90 224 220 50 30",
+    "email": "info@burset.com.tr",
+    "website": "https://www.bursetmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/57e3fb_a4fba164fde7428c8121de1c491a1e53~mv2.jpg/v1/fill/w_792,h_528,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/GRAV%C4%B0TY.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Mask Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Eskişehir",
+    "location": "Hacıalibey Mah. Sakarya 1. Cad. No:70/B, Tepebaşı, Eskişehir",
+    "phone": "+90 222 233 66 30",
+    "email": "info@maskmedikal.com.tr",
+    "website": "https://www.maskmedikal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.maskmedikal.com.tr/img/content/59b2f09a2bc486296736.png?s=fbaa89b7911ddfe108fd24b8ff0cbbf0",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

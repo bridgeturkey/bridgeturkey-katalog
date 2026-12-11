@@ -27367,5 +27367,41 @@
         "source": "https://protoks.com.tr/urunler/longest-lgt-2201dvt-antiemboli-aralikli-dvt-pnomatik-kompresyon-ipc-cihazi/"
       }
     ]
+  },
+  "burset medikal|bursetmedikal.com": {
+    "kind": "product",
+    "source": "https://www.bursetmedikal.com/enteral-beslenme",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/57e3fb_a4fba164fde7428c8121de1c491a1e53~mv2.jpg/v1/fill/w_792,h_528,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/GRAV%C4%B0TY.jpg",
+        "source": "https://www.bursetmedikal.com/gravity-enteral-beslenme-seti"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/57e3fb_aa36e20c555e435fa71a2564f72ee417~mv2.png",
+        "source": "https://www.bursetmedikal.com/enteral-beslenme-seti"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/57e3fb_281f479551944a799a80f51e775d6d61~mv2.png",
+        "source": "https://www.bursetmedikal.com/enteral-beslenme-pompasi"
+      }
+    ]
+  },
+  "mask medikal|maskmedikal.com.tr": {
+    "kind": "product",
+    "source": "https://www.maskmedikal.com.tr/urun-kategorileri/myairvo-terapi-sistemi-evde-nazal-yueksek-akis-terapi",
+    "photos": [
+      {
+        "src": "https://www.maskmedikal.com.tr/img/content/59b2f09a2bc486296736.png?s=fbaa89b7911ddfe108fd24b8ff0cbbf0",
+        "source": "https://www.maskmedikal.com.tr/urun-grubu/famp-p-myairvo-3"
+      },
+      {
+        "src": "https://www.maskmedikal.com.tr/img/content/093359bf7fc01373f5ff.jpg?s=6801b4c04ed6444e2a5b0327e3b8a4b5",
+        "source": "https://www.maskmedikal.com.tr/urun-grubu/famp-p-myairvo-2"
+      },
+      {
+        "src": "https://www.maskmedikal.com.tr/img/content/e234b42c7645bac5d3d8.png?s=e73bf30aaab9d31ba70065bd71e298af",
+        "source": "https://www.maskmedikal.com.tr/urun-grubu/famp-p-myairvo-3"
+      }
+    ]
   }
 }
