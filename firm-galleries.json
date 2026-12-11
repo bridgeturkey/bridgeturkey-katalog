@@ -24561,5 +24561,101 @@
         "source": "https://www.customreklam.com/"
       }
     ]
+  },
+  "simsek tarim makinalari|simsekmakina.com": {
+    "kind": "product",
+    "source": "https://simsekmakina.com/uretim-tesisi",
+    "photos": [
+      {
+        "src": "https://simsekmakina.com/uploads/galleries_v/images/resim-galerisi/simsek-14_iC47GuF.jpg",
+        "source": "https://simsekmakina.com/uretim-tesisi"
+      },
+      {
+        "src": "https://simsekmakina.com/uploads/galleries_v/images/resim-galerisi/haber-1_oMsbKlO.jpeg",
+        "source": "https://simsekmakina.com/uretim-tesisi"
+      },
+      {
+        "src": "https://simsekmakina.com/uploads/galleries_v/images/resim-galerisi/simsek-16_zCdbQ0H.jpg",
+        "source": "https://simsekmakina.com/uretim-tesisi"
+      },
+      {
+        "src": "https://simsekmakina.com/uploads/galleries_v/images/resim-galerisi/simsek-13_yRw8eSn.jpg",
+        "source": "https://simsekmakina.com/uretim-tesisi"
+      },
+      {
+        "src": "https://simsekmakina.com/uploads/galleries_v/images/resim-galerisi/simsek-9_ON0RpVA.jpg",
+        "source": "https://simsekmakina.com/uretim-tesisi"
+      },
+      {
+        "src": "https://simsekmakina.com/uploads/galleries_v/images/resim-galerisi/simsek-7_UZ24Nh5.jpg",
+        "source": "https://simsekmakina.com/uretim-tesisi"
+      }
+    ]
+  },
+  "nigkrom|nigkrom.com.tr": {
+    "kind": "product",
+    "source": "https://www.nigkrom.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/ifsistem/images/7373-97ff1cb0f1ccdd3c53121c9b918a346f.jpg",
+        "source": "https://www.nigkrom.com.tr/galeri"
+      },
+      {
+        "src": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/ifsistem/images/7359-12a0faa880c24ca1f6229f2f6db47bda.jpg",
+        "source": "https://www.nigkrom.com.tr/galeri"
+      },
+      {
+        "src": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/ifsistem/images/7355-6ab1c0cd6be4e4b97668fa41f01c614c.jpg",
+        "source": "https://www.nigkrom.com.tr/galeri"
+      },
+      {
+        "src": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/ifsistem/images/7365-380e1cc263a63660850770d34b810e0a.jpg",
+        "source": "https://www.nigkrom.com.tr/galeri"
+      }
+    ]
+  },
+  "drm mimarlik|icmimarkonya.com.tr": {
+    "kind": "project",
+    "source": "https://icmimarkonya.com.tr/projeler/mepsan-dis-mekan/",
+    "photos": [
+      {
+        "src": "https://icmimarkonya.com.tr/images/projeler/mepsan-dis-mekan/02.jpg",
+        "source": "https://icmimarkonya.com.tr/projeler/mepsan-dis-mekan/"
+      },
+      {
+        "src": "https://icmimarkonya.com.tr/images/projeler/mepsan-dis-mekan/01.jpg",
+        "source": "https://icmimarkonya.com.tr/projeler/mepsan-dis-mekan/"
+      },
+      {
+        "src": "https://icmimarkonya.com.tr/images/projeler/mepsan-dis-mekan/03.jpg",
+        "source": "https://icmimarkonya.com.tr/projeler/mepsan-dis-mekan/"
+      }
+    ]
+  },
+  "medikal 2000|medikal2000.com.tr": {
+    "kind": "product",
+    "source": "https://www.medikal2000.com.tr/video-galeri",
+    "photos": [
+      {
+        "src": "https://www.medikal2000.com.tr/assets/img/hakkimizda/sevkiyat-poster.jpg",
+        "source": "https://www.medikal2000.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://www.medikal2000.com.tr/uploads/video_galeri/qRY6kr4v9iA.jpg",
+        "source": "https://www.medikal2000.com.tr/video-galeri"
+      },
+      {
+        "src": "https://www.medikal2000.com.tr/uploads/video_galeri/c_GXo4kpQzI.jpg",
+        "source": "https://www.medikal2000.com.tr/video-galeri"
+      },
+      {
+        "src": "https://www.medikal2000.com.tr/uploads/video_galeri/tGqz-VYOxUE.jpg",
+        "source": "https://www.medikal2000.com.tr/video-galeri"
+      },
+      {
+        "src": "https://www.medikal2000.com.tr/uploads/video_galeri/_Xy6jK08hTc.jpg",
+        "source": "https://www.medikal2000.com.tr/video-galeri"
+      }
+    ]
   }
 }

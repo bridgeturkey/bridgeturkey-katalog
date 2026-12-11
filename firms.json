@@ -15315,5 +15315,57 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.customreklam.com/img/tabela.jpg"
+  },
+  {
+    "name": "Şimşek Tarım Makinaları",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Nevşehir",
+    "location": "Organize Sanayi Bölgesi 6. Sok. No:7/9, Merkez, Nevşehir",
+    "phone": "+90 384 212 31 01",
+    "email": "info@simsekmakina.com",
+    "website": "https://simsekmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://simsekmakina.com/uploads/galleries_v/images/resim-galerisi/simsek-14_iC47GuF.jpg"
+  },
+  {
+    "name": "NiğKrom",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Niğde",
+    "location": "Nar Mah. Ata Sanayi Sitesi, Ziyaret Sok. No:108, Merkez, Niğde",
+    "phone": "+90 388 233 68 33",
+    "email": "info@nigkrom.com.tr",
+    "website": "https://www.nigkrom.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/ifsistem/images/7373-97ff1cb0f1ccdd3c53121c9b918a346f.jpg"
+  },
+  {
+    "name": "DRM Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Konya",
+    "location": "Araplar Mah. Beyman Sultan Sok. No:1/A, Karatay, Konya",
+    "phone": "+90 551 684 21 24",
+    "email": "info@drmmimarlik.com",
+    "website": "https://icmimarkonya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://icmimarkonya.com.tr/images/projeler/mepsan-dis-mekan/02.jpg"
+  },
+  {
+    "name": "Medikal 2000",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Konya",
+    "location": "B. Kayacık OSB Mah. T. Ziyaeddin Akbulut Cad. Fabrika Üretim Apt. No:19/A1, Selçuklu, Konya",
+    "phone": "+90 332 239 10 80",
+    "email": "bilgi@medikal2000.com.tr",
+    "website": "https://www.medikal2000.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.medikal2000.com.tr/assets/img/hakkimizda/sevkiyat-poster.jpg"
   }
 ]
