@@ -25607,5 +25607,45 @@
         "source": "https://www.gunesdoor.com.tr/"
       }
     ]
+  },
+  "erez mobilya|erezmobilya.com": {
+    "kind": "project",
+    "source": "https://erezmobilya.com/",
+    "photos": [
+      {
+        "src": "https://erezmobilya.com/wp-content/uploads/2026/11/05_2019-10-20_IMG_2799_1_-900x675.jpg",
+        "source": "https://erezmobilya.com/"
+      },
+      {
+        "src": "https://erezmobilya.com/wp-content/uploads/2026/11/01_KAPAK_2019-10-20_IMG_1348_1_-1467x1100.jpg",
+        "source": "https://erezmobilya.com/"
+      },
+      {
+        "src": "https://erezmobilya.com/wp-content/uploads/2026/11/03_2020-12-21_IMG_7313-900x675.jpg",
+        "source": "https://erezmobilya.com/"
+      },
+      {
+        "src": "https://erezmobilya.com/wp-content/uploads/2026/11/03_2019-10-20_IMG_2456-900x675.jpg",
+        "source": "https://erezmobilya.com/"
+      }
+    ]
+  },
+  "sarimehmet mimarlik|sarimehmetmimarlik.com": {
+    "kind": "project",
+    "source": "https://sarimehmetmimarlik.com/",
+    "photos": [
+      {
+        "src": "https://sarimehmetmimarlik.com/_vinext/image?url=%2Fprojects%2Fsamsun-after.webp&w=640&q=75",
+        "source": "https://sarimehmetmimarlik.com/"
+      },
+      {
+        "src": "https://sarimehmetmimarlik.com/_vinext/image?url=%2Fprojects%2Fnemlioglu-after.webp&w=640&q=75",
+        "source": "https://sarimehmetmimarlik.com/"
+      },
+      {
+        "src": "https://sarimehmetmimarlik.com/_vinext/image?url=%2Fprojects%2Fmardin-after.webp&w=640&q=75",
+        "source": "https://sarimehmetmimarlik.com/"
+      }
+    ]
   }
 }
