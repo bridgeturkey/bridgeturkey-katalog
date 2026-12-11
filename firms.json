@@ -15889,5 +15889,49 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.aytente.com/resimler/ayte/urun/pergola-tente-05.webp"
+  },
+  {
+    "name": "Ünal Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kayseri",
+    "location": "Anbar Mah. 2966. Sok. No:13, Melikgazi, Kayseri",
+    "phone": "+90 352 697 42 22",
+    "email": "info@unallojistik.com.tr",
+    "website": "https://www.unallojistik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.unallojistik.com.tr/wp-content/uploads/2026/11/kayseri-lojistik-merkezi-unal-lojistik-binasi-ve-tir-filosu.webp",
+    "services": {
+      "tr": "Yurt içi dağıtım, Türkiye ve Avrupa’ya parsiyel ve komple karayolu taşımacılığı.",
+      "en": "Domestic distribution and partial and full truckload transport across Türkiye and into Europe.",
+      "sr": "Domaća distribucija i zbirni i kompletni drumski prevoz u Turskoj i prema Evropi."
+    }
+  },
+  {
+    "name": "Esen Interiors",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Hatay",
+    "location": "Karaağaç Şarkkonak Mah. Atatürk Cad. No:416/E, Arsuz, Hatay",
+    "phone": "+90 533 632 62 15",
+    "email": "eseninteriors@gmail.com",
+    "website": "https://eseninteriors.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eseninteriors.com/__l5e/assets-v1/e317fb2b-a8e0-40d2-8acd-10b82cb4baf7/real-tezgah-detay.jpeg"
+  },
+  {
+    "name": "İMC Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Mersin",
+    "location": "Yalınayak Mah. Turgut Özal Blv. No:62, Toroslar, Mersin",
+    "phone": "+90 532 595 54 02",
+    "email": "info@imctente.com.tr",
+    "website": "https://www.imctente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.imctente.com.tr/images/imc-ana-sayfa-4.jpeg"
   }
 ]

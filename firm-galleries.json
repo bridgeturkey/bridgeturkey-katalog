@@ -25371,5 +25371,39 @@
         "source": "https://www.aytente.com/galeri"
       }
     ]
+  },
+  "unal lojistik|unallojistik.com.tr": {
+    "kind": "project",
+    "source": "https://www.unallojistik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.unallojistik.com.tr/wp-content/uploads/2026/11/kayseri-lojistik-merkezi-unal-lojistik-binasi-ve-tir-filosu.webp",
+        "source": "https://www.unallojistik.com.tr/"
+      },
+      {
+        "src": "https://www.unallojistik.com.tr/wp-content/themes/unal-lojistik/assets/img/fleet-2-960.webp",
+        "source": "https://www.unallojistik.com.tr/"
+      }
+    ]
+  },
+  "esen interiors|eseninteriors.com": {
+    "kind": "project",
+    "source": "https://eseninteriors.com/",
+    "photos": [
+      {
+        "src": "https://eseninteriors.com/__l5e/assets-v1/e317fb2b-a8e0-40d2-8acd-10b82cb4baf7/real-tezgah-detay.jpeg",
+        "source": "https://eseninteriors.com/"
+      }
+    ]
+  },
+  "imc tente|imctente.com.tr": {
+    "kind": "project",
+    "source": "https://www.imctente.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.imctente.com.tr/images/imc-ana-sayfa-4.jpeg",
+        "source": "https://www.imctente.com.tr/"
+      }
+    ]
   }
 }
