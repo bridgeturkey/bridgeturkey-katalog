@@ -19560,5 +19560,81 @@
       "en": "Household, lift-assisted, office and small-load moves in Edirne.",
       "sr": "Selidbe domaćinstava i kancelarija, prevoz manjih pošiljki i selidbe uz spoljni lift u Edirneu."
     }
+  },
+  {
+    "name": "Avcı Karavan",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Afyonkarahisar",
+    "location": "Organize Sanayi Bölgesi 4. Cad. No:5/1, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 22 23",
+    "email": "destek@avcikaravan.com",
+    "website": "https://avcikaravan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avcikaravan.com/uploads/galeri/sabityatakh-cc15c7.jpg",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Çekme karavan üretimi.",
+      "en": "Manufacture of towable caravans.",
+      "sr": "Proizvodnja kamp prikolica."
+    }
+  },
+  {
+    "name": "Yuvalı Karoser",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Antalya",
+    "location": "Cihadiye Mah. Altınova Blv. No:12, Aksu, Antalya",
+    "phone": "+90 532 405 83 60",
+    "email": "",
+    "website": "https://www.yuvalikaroser.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yuvalikaroser.com/site-assets-v12/work-1.jpg",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Ticari araçlar için frigorifik, brandalı ve açık kasa imalatı.",
+      "en": "Manufacture of refrigerated, curtain-sided and open bodies for commercial vehicles.",
+      "sr": "Proizvodnja rashladnih, ceradnih i otvorenih nadogradnji za komercijalna vozila."
+    }
+  },
+  {
+    "name": "Taytur Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Şırnak",
+    "location": "Başverimli Beldesi Cumhuriyet Mah. İpekyolu Cad. Taytur Tır Parkı No:207, Silopi, Şırnak",
+    "phone": "+90 533 206 58 08",
+    "email": "",
+    "website": "https://www.tayturnakliyat.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tayturnakliyat.com.tr/img/gal/g1.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Uluslararası karayolu, denizyolu ve kuru yük taşımacılığı.",
+      "en": "International road, sea and dry cargo transport.",
+      "sr": "Međunarodni drumski i pomorski prevoz suve robe."
+    }
+  },
+  {
+    "name": "Isparta Mensucat",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Isparta",
+    "location": "İstanbul Yolu 8. km, Merkez, Isparta",
+    "phone": "+90 246 237 04 10",
+    "email": "fabrika@ispartamensucat.com.tr",
+    "website": "https://ispartamensucat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ispartamensucat.com.tr/wp-content/uploads/2015/08/boxes_06.jpg",
+    "sector_sr": "Tekstil i odeća",
+    "services": {
+      "tr": "İplik üretimi ve boyama, büküm, kumaş boya ve terbiye işlemleri.",
+      "en": "Yarn production, dyeing and twisting, plus fabric dyeing and finishing.",
+      "sr": "Proizvodnja, bojenje i upredanje prediva, kao i bojenje i dorada tkanina."
+    }
   }
 ]

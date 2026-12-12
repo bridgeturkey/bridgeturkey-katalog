@@ -30061,5 +30061,109 @@
         "source": "https://edirneevdenevetasima.com/galeri/"
       }
     ]
+  },
+  "avci karavan|avcikaravan.com": {
+    "kind": "product",
+    "source": "https://avcikaravan.com/galeri",
+    "photos": [
+      {
+        "src": "https://avcikaravan.com/uploads/galeri/sabityatakh-cc15c7.jpg",
+        "source": "https://avcikaravan.com/galeri"
+      },
+      {
+        "src": "https://avcikaravan.com/uploads/galeri/sabityatak2d-cec1b8.jpg",
+        "source": "https://avcikaravan.com/galeri"
+      },
+      {
+        "src": "https://avcikaravan.com/uploads/galeri/avci-karavan-tente-kamp-603ede.jpg",
+        "source": "https://avcikaravan.com/galeri"
+      },
+      {
+        "src": "https://avcikaravan.com/uploads/galeri/avci-karavan-dis-on-2-c42c4e.jpg",
+        "source": "https://avcikaravan.com/galeri"
+      },
+      {
+        "src": "https://avcikaravan.com/uploads/galeri/karavan-aksam-isik-23d3fc.jpg",
+        "source": "https://avcikaravan.com/galeri"
+      },
+      {
+        "src": "https://avcikaravan.com/uploads/galeri/karavan-kamp-alani-9bd6b6.jpg",
+        "source": "https://avcikaravan.com/galeri"
+      }
+    ]
+  },
+  "yuvali karoser|yuvalikaroser.com": {
+    "kind": "product",
+    "source": "https://www.yuvalikaroser.com/#galeri",
+    "photos": [
+      {
+        "src": "https://www.yuvalikaroser.com/site-assets-v12/work-1.jpg",
+        "source": "https://www.yuvalikaroser.com/#galeri"
+      },
+      {
+        "src": "https://www.yuvalikaroser.com/site-assets-v12/work-2.jpg",
+        "source": "https://www.yuvalikaroser.com/#galeri"
+      },
+      {
+        "src": "https://www.yuvalikaroser.com/site-assets-v12/work-3.jpg",
+        "source": "https://www.yuvalikaroser.com/#galeri"
+      },
+      {
+        "src": "https://www.yuvalikaroser.com/site-assets-v12/video-4.jpg",
+        "source": "https://www.yuvalikaroser.com/#galeri"
+      }
+    ]
+  },
+  "taytur nakliyat|tayturnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.tayturnakliyat.com.tr/tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.tayturnakliyat.com.tr/img/gal/g1.webp",
+        "source": "https://www.tayturnakliyat.com.tr/tr/galeri/"
+      },
+      {
+        "src": "https://www.tayturnakliyat.com.tr/img/gal/g3.webp",
+        "source": "https://www.tayturnakliyat.com.tr/tr/galeri/"
+      },
+      {
+        "src": "https://www.tayturnakliyat.com.tr/img/gal/g4.webp",
+        "source": "https://www.tayturnakliyat.com.tr/tr/galeri/"
+      },
+      {
+        "src": "https://www.tayturnakliyat.com.tr/img/gal/g5.webp",
+        "source": "https://www.tayturnakliyat.com.tr/tr/galeri/"
+      }
+    ]
+  },
+  "isparta mensucat|ispartamensucat.com.tr": {
+    "kind": "product",
+    "source": "https://ispartamensucat.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://ispartamensucat.com.tr/wp-content/uploads/2015/08/boxes_06.jpg",
+        "source": "https://ispartamensucat.com.tr/uretim/"
+      },
+      {
+        "src": "https://ispartamensucat.com.tr/wp-content/uploads/2015/08/boxes_10.jpg",
+        "source": "https://ispartamensucat.com.tr/uretim/"
+      },
+      {
+        "src": "https://ispartamensucat.com.tr/wp-content/uploads/2015/08/boxes_09.jpg",
+        "source": "https://ispartamensucat.com.tr/uretim/"
+      },
+      {
+        "src": "https://ispartamensucat.com.tr/wp-content/uploads/2015/08/boxes_08.jpg",
+        "source": "https://ispartamensucat.com.tr/uretim/"
+      },
+      {
+        "src": "https://ispartamensucat.com.tr/wp-content/uploads/2015/08/boxes_07-1024x683.jpg",
+        "source": "https://ispartamensucat.com.tr/uretim/"
+      },
+      {
+        "src": "https://ispartamensucat.com.tr/wp-content/uploads/2015/08/boxes_05.jpg",
+        "source": "https://ispartamensucat.com.tr/uretim/"
+      }
+    ]
   }
 }
