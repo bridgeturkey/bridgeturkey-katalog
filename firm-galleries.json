@@ -29877,5 +29877,119 @@
         "source": "https://www.zmtbranda.com/"
       }
     ]
+  },
+  "ekizler elektrik pano|ekizlerelektirik.com": {
+    "kind": "product",
+    "source": "https://www.ekizlerelektirik.com/Home/Index",
+    "photos": [
+      {
+        "src": "https://www.ekizlerelektirik.com/assets/images/slide03.jpg",
+        "source": "https://www.ekizlerelektirik.com/Home/Index"
+      },
+      {
+        "src": "https://www.ekizlerelektirik.com/assets/images/slide02.jpg",
+        "source": "https://www.ekizlerelektirik.com/Home/Index"
+      },
+      {
+        "src": "https://www.ekizlerelektirik.com/assets/images/anasayfaresimler/panodizayn.jpg",
+        "source": "https://www.ekizlerelektirik.com/Home/Index"
+      },
+      {
+        "src": "https://www.ekizlerelektirik.com/assets/images/anasayfaresimler/elektrikpanosu.jpg",
+        "source": "https://www.ekizlerelektirik.com/Home/Index"
+      },
+      {
+        "src": "https://www.ekizlerelektirik.com/assets/images/anasayfaresimler/kablotavasi.jpg",
+        "source": "https://www.ekizlerelektirik.com/Home/Index"
+      }
+    ]
+  },
+  "gastro mutfak|gastromutfak.com.tr": {
+    "kind": "project",
+    "source": "https://www.gastromutfak.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.gastromutfak.com.tr/images/home-slide/galeri_1063280.jpg",
+        "source": "https://www.gastromutfak.com.tr/"
+      },
+      {
+        "src": "https://www.gastromutfak.com.tr/images/home-slide/galeri_4850062.jpg",
+        "source": "https://www.gastromutfak.com.tr/"
+      },
+      {
+        "src": "https://www.gastromutfak.com.tr/images/referanslar/ref_51704.jpg",
+        "source": "https://www.gastromutfak.com.tr/referanslar"
+      },
+      {
+        "src": "https://www.gastromutfak.com.tr/images/referanslar/ref_19434.jpg",
+        "source": "https://www.gastromutfak.com.tr/referanslar"
+      }
+    ]
+  },
+  "dereli makina|derelimakina.com.tr": {
+    "kind": "product",
+    "source": "https://www.derelimakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.derelimakina.com.tr/dosya/95-DM-EL300.jpg",
+        "source": "https://www.derelimakina.com.tr/"
+      },
+      {
+        "src": "https://www.derelimakina.com.tr/dosya/59-DM-CKSET1.jpg",
+        "source": "https://www.derelimakina.com.tr/"
+      },
+      {
+        "src": "https://www.derelimakina.com.tr/dosya/E4-DM-BES.jpg",
+        "source": "https://www.derelimakina.com.tr/"
+      },
+      {
+        "src": "https://www.derelimakina.com.tr/dosya/44-k.jpg",
+        "source": "https://www.derelimakina.com.tr/"
+      },
+      {
+        "src": "https://www.derelimakina.com.tr/dosya/86-DM-600ZS.jpg",
+        "source": "https://www.derelimakina.com.tr/"
+      }
+    ]
+  },
+  "kursad vural mimarlik|kursadvuralmimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://www.kursadvuralmimarlik.com.tr/mersin-mimari-projeler-ve-referanslar/",
+    "photos": [
+      {
+        "src": "https://www.kursadvuralmimarlik.com.tr/wp-content/uploads/2026/07/0b9fd1d4-2106-4fce-89d7-bef9cc58222c_result.webp",
+        "source": "https://www.kursadvuralmimarlik.com.tr/mersin-mimari-projeler-ve-referanslar/"
+      },
+      {
+        "src": "https://www.kursadvuralmimarlik.com.tr/wp-content/uploads/2026/07/8a9fc491-8c5b-40a1-9412-39b1af7f1749_result.webp",
+        "source": "https://www.kursadvuralmimarlik.com.tr/mersin-mimari-projeler-ve-referanslar/"
+      },
+      {
+        "src": "https://www.kursadvuralmimarlik.com.tr/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-14-at-15.41.26_result.webp",
+        "source": "https://www.kursadvuralmimarlik.com.tr/mersin-mimari-projeler-ve-referanslar/"
+      },
+      {
+        "src": "https://www.kursadvuralmimarlik.com.tr/wp-content/uploads/2026/07/6cf4579c-8621-44e6-b36d-a77785436f8a_result-1-e1784829936286.webp",
+        "source": "https://www.kursadvuralmimarlik.com.tr/mersin-mimari-projeler-ve-referanslar/"
+      }
+    ]
+  },
+  "kayra elyaf|kayraelyaf.com": {
+    "kind": "product",
+    "source": "https://kayraelyaf.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://kayraelyaf.com/upload/galeri/temp/kayra-elyaf-309423_h1200.jpg",
+        "source": "https://kayraelyaf.com/foto-galeri.html"
+      },
+      {
+        "src": "https://kayraelyaf.com/upload/galeri/temp/kayra-elyaf-3F2A5724_h1200.jpg",
+        "source": "https://kayraelyaf.com/foto-galeri.html"
+      },
+      {
+        "src": "https://kayraelyaf.com/upload/galeri/temp/kayra-elyaf-3F2A5789_h1200.jpg",
+        "source": "https://kayraelyaf.com/foto-galeri.html"
+      }
+    ]
   }
 }

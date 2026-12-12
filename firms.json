@@ -19409,5 +19409,99 @@
       "en": "Manufacturing of storage and construction-site tents, industrial tarpaulins and awnings.",
       "sr": "Proizvodnja skladišnih i gradilišnih šatora, industrijskih cerada i tendi."
     }
+  },
+  {
+    "name": "Ekizler Elektrik Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Osmaniye",
+    "location": "Ahmet Yesevi Mah. Musa Şahin Blv. No:480, Merkez, Osmaniye",
+    "phone": "+90 536 969 39 58",
+    "email": "ekizlerpano@gmail.com",
+    "website": "https://www.ekizlerelektirik.com/Home/Index",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekizlerelektirik.com/assets/images/slide03.jpg",
+    "sector_sr": "Rasveta i elektrika",
+    "services": {
+      "tr": "Elektrik panosu ve kablo tavası imalatı.",
+      "en": "Manufacture of electrical panels and cable trays.",
+      "sr": "Proizvodnja električnih razvodnih ormara i kablovskih polica."
+    }
+  },
+  {
+    "name": "Gastro Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Muğla",
+    "location": "Konacık Mah. Atatürk Blv. Protek İş Merkezi No:173-2, Bodrum, Muğla",
+    "phone": "+90 252 319 07 14",
+    "email": "info@gastromutfak.com.tr",
+    "website": "https://www.gastromutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gastromutfak.com.tr/images/home-slide/galeri_1063280.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Endüstriyel mutfak projelendirme, imalat, montaj ve servis.",
+      "en": "Commercial kitchen planning, manufacturing, installation and servicing.",
+      "sr": "Projektovanje, proizvodnja, montaža i servis profesionalnih kuhinja."
+    }
+  },
+  {
+    "name": "Dereli Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Giresun",
+    "location": "Sanayi Mah. Yakup Zere Cad. 15. Blok No:5/5, Bulancak, Giresun",
+    "phone": "+90 531 608 37 34",
+    "email": "info@derelimakina.com.tr",
+    "website": "https://www.derelimakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.derelimakina.com.tr/dosya/95-DM-EL300.jpg",
+    "services": {
+      "tr": "Kuruyemiş kavurma ve işleme makineleri imalatı ve bakımı.",
+      "en": "Manufacture and maintenance of nut roasting and processing machinery.",
+      "sr": "Proizvodnja i održavanje mašina za pečenje i preradu orašastih plodova."
+    }
+  },
+  {
+    "name": "Kürşad Vural Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Mersin",
+    "location": "75. Yıl Mah. 40051 Sok. No:29/A, Mezitli, Mersin",
+    "phone": "+90 532 286 60 94",
+    "email": "info@kursadvuralmimarlik.com.tr",
+    "website": "https://www.kursadvuralmimarlik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kursadvuralmimarlik.com.tr/wp-content/uploads/2026/07/0b9fd1d4-2106-4fce-89d7-bef9cc58222c_result.webp",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Konut ve ticari mekânlar için mimari proje, iç mimarlık ve uygulama.",
+      "en": "Architectural design, interiors and fit-out for residential and commercial spaces.",
+      "sr": "Arhitektonsko projektovanje, enterijeri i izvođenje radova za stambene i poslovne prostore."
+    }
+  },
+  {
+    "name": "Kayra Elyaf",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kahramanmaraş",
+    "location": "Türkoğlu OSB Mah. 2. Cad. No:8/1, Türkoğlu, Kahramanmaraş",
+    "phone": "+90 344 224 16 16",
+    "email": "info@kayraelyaf.com",
+    "website": "https://kayraelyaf.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayraelyaf.com/upload/galeri/temp/kayra-elyaf-309423_h1200.jpg",
+    "sector_sr": "Tekstil i odeća",
+    "services": {
+      "tr": "Tekstil atıklarından geri dönüştürülmüş elyaf üretimi.",
+      "en": "Manufacturing recycled fibre from textile waste.",
+      "sr": "Proizvodnja recikliranih vlakana iz tekstilnog otpada."
+    }
   }
 ]
