@@ -29133,5 +29133,115 @@
         "source": "https://www.altinokcebranda.com/"
       }
     ]
+  },
+  "reis otomatik kapi|reiskapi.com.tr": {
+    "kind": "project",
+    "source": "https://reiskapi.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://reiskapi.com.tr/uploads/wp/2024/11/otomatik-celik-kepenk-sakarya.jpeg",
+        "source": "https://reiskapi.com.tr/galeri"
+      },
+      {
+        "src": "https://reiskapi.com.tr/uploads/wp/2024/11/otomatik-celik-kepenk-balcik.jpeg",
+        "source": "https://reiskapi.com.tr/galeri"
+      },
+      {
+        "src": "https://reiskapi.com.tr/uploads/wp/2024/11/otomatik-celik-kepenk-yalova.jpeg",
+        "source": "https://reiskapi.com.tr/galeri"
+      },
+      {
+        "src": "https://reiskapi.com.tr/uploads/wp/2024/11/otomatik-celik-kepenk-izmit.jpeg",
+        "source": "https://reiskapi.com.tr/galeri"
+      },
+      {
+        "src": "https://reiskapi.com.tr/uploads/wp/2024/11/otomatik-celik-kepenk-gebze.jpeg",
+        "source": "https://reiskapi.com.tr/galeri"
+      }
+    ]
+  },
+  "neoplast grup boru|neoplast.com.tr": {
+    "kind": "product",
+    "source": "https://neoplast.com.tr/",
+    "photos": [
+      {
+        "src": "https://neoplast.com.tr/wp-content/uploads/2024/01/Fabrikada-Buyuk-Boru-1800x900-1.webp",
+        "source": "https://neoplast.com.tr/"
+      },
+      {
+        "src": "https://neoplast.com.tr/wp-content/uploads/2024/01/PE1000-Boru-2.webp",
+        "source": "https://neoplast.com.tr/"
+      },
+      {
+        "src": "https://neoplast.com.tr/wp-content/uploads/2024/01/Arazide-buyuk-borular-1800x900-1.webp",
+        "source": "https://neoplast.com.tr/"
+      },
+      {
+        "src": "https://neoplast.com.tr/wp-content/uploads/2023/12/Neoplast-fabrika.webp",
+        "source": "https://neoplast.com.tr/"
+      },
+      {
+        "src": "https://neoplast.com.tr/wp-content/uploads/2024/01/kongodan-sabiha-gokcene-.webp",
+        "source": "https://neoplast.com.tr/"
+      }
+    ]
+  },
+  "atilim endustri|atilimendustri.com": {
+    "kind": "project",
+    "source": "https://atilimendustri.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://atilimendustri.com/wp-content/uploads/2026/11/hicri-ercili-bisulfat-paketleme-binasi-boyali-kolonlar-550x380.webp",
+        "source": "https://atilimendustri.com/projelerimiz/"
+      },
+      {
+        "src": "https://atilimendustri.com/wp-content/uploads/2026/10/banvit-konteyner-platform-tamamlandi-550x380.webp",
+        "source": "https://atilimendustri.com/projelerimiz/"
+      },
+      {
+        "src": "https://atilimendustri.com/wp-content/uploads/2026/04/IMG-20260219-WA0034.jpg_compressed-e1775118964864-1-1.webp",
+        "source": "https://atilimendustri.com/projelerimiz/"
+      },
+      {
+        "src": "https://atilimendustri.com/wp-content/uploads/2026/08/Bicakci-Mobilya-Giris-Kapi-5-e1774638229249.webp",
+        "source": "https://atilimendustri.com/portfolio-item/bicakci-mobilya-giris-kapi/"
+      },
+      {
+        "src": "https://atilimendustri.com/wp-content/uploads/2026/08/Bicakci-Mobilya-Giris-Kapi-2.webp",
+        "source": "https://atilimendustri.com/portfolio-item/bicakci-mobilya-giris-kapi/"
+      }
+    ]
+  },
+  "hur plastik|hurplastik.com": {
+    "kind": "project",
+    "source": "https://hurplastik.com/",
+    "photos": [
+      {
+        "src": "https://hurplastik.com/wp-content/uploads/2026/08/hurplastik-fabrika.webp",
+        "source": "https://hurplastik.com/"
+      }
+    ]
+  },
+  "gungor plastik boru|gungorboru.com.tr": {
+    "kind": "product",
+    "source": "https://gungorboru.com.tr/category/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://gungorboru.com.tr/wp-content/uploads/2019/09/pe100-sulama-borulari2.jpg",
+        "source": "https://gungorboru.com.tr/pe-100-kangal-borular/"
+      },
+      {
+        "src": "https://gungorboru.com.tr/wp-content/uploads/2019/09/pe32-sulama-borulari.jpg",
+        "source": "https://gungorboru.com.tr/pe-32-kangal-borular/"
+      },
+      {
+        "src": "https://gungorboru.com.tr/wp-content/uploads/2019/09/elektrik-tesisat-borulari.jpg",
+        "source": "https://gungorboru.com.tr/elektrik-tesisat-borulari/"
+      },
+      {
+        "src": "https://gungorboru.com.tr/wp-content/uploads/2019/09/topraksiz-tarim-borulari.jpg",
+        "source": "https://gungorboru.com.tr/topraksiz-tarim-sera-borulari/"
+      }
+    ]
   }
 }

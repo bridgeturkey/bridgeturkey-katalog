@@ -18820,5 +18820,96 @@
       "en": "Retractable awnings, pergolas, custom tents and vehicle covers.",
       "sr": "Klizne tende, pergole, šatori po meri i cerade za vozila."
     }
+  },
+  {
+    "name": "Reis Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Sakarya",
+    "location": "Adliye Mah. 1514. Sok. No:4, Arifiye, Sakarya",
+    "phone": "+90 264 892 00 54",
+    "email": "reis@reiskapi.com.tr",
+    "website": "https://reiskapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://reiskapi.com.tr/uploads/wp/2024/11/otomatik-celik-kepenk-sakarya.jpeg",
+    "services": {
+      "tr": "Otomatik kepenk, seksiyonel ve fotoselli kapı satışı, montajı ve servisi.",
+      "en": "Sales, installation and service for automatic shutters, sectional and sensor-operated doors.",
+      "sr": "Prodaja, montaža i servis automatskih roletni, segmentnih i senzorskih vrata."
+    }
+  },
+  {
+    "name": "Neoplast Grup Boru",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Kırşehir",
+    "location": "Kırşehir OSB, Ahi Evran Blv. No:19, Merkez, Kırşehir",
+    "phone": "+90 386 272 10 22",
+    "email": "info@neoplast.com.tr",
+    "website": "https://neoplast.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://neoplast.com.tr/wp-content/uploads/2024/01/Fabrikada-Buyuk-Boru-1800x900-1.webp",
+    "services": {
+      "tr": "HDPE koruge, PE100 ve CTP boru sistemleri üretimi.",
+      "en": "Manufacturing of corrugated HDPE, PE100 and GRP pipe systems.",
+      "sr": "Proizvodnja rebrastih HDPE, PE100 i GRP cevnih sistema."
+    }
+  },
+  {
+    "name": "Atılım Endüstri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Balıkesir",
+    "location": "Bandırma OSB, 20012. Cad. No:4/1, Gönen, Balıkesir",
+    "phone": "+90 266 713 00 22",
+    "email": "info@atilimendustri.com",
+    "website": "https://atilimendustri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atilimendustri.com/wp-content/uploads/2026/11/hicri-ercili-bisulfat-paketleme-binasi-boyali-kolonlar-550x380.webp",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Çelik fabrika ve depo yapıları, endüstriyel platform ve çelik konstrüksiyon imalatı ve montajı.",
+      "en": "Fabrication and installation of steel factory buildings, warehouses and industrial platforms.",
+      "sr": "Izrada i montaža čeličnih hala, skladišta i industrijskih platformi."
+    }
+  },
+  {
+    "name": "Hür Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Nevşehir",
+    "location": "50. Yıl Mah. Mustafa Kemal Atatürk Cad. No:44, Kalaba, Avanos, Nevşehir",
+    "phone": "+90 216 378 25 00",
+    "email": "hurplastik@hurplastik.com",
+    "website": "https://hurplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hurplastik.com/wp-content/uploads/2026/08/hurplastik-fabrika.webp",
+    "services": {
+      "tr": "Geri dönüştürülmüş PET kırığı ile HDPE ve PP granül üretimi.",
+      "en": "Manufacturing of recycled PET flakes and HDPE and PP granules.",
+      "sr": "Proizvodnja recikliranih PET pahuljica i HDPE i PP granulata."
+    }
+  },
+  {
+    "name": "Güngör Plastik Boru",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Burdur",
+    "location": "Bucak–Antalya Karayolu, Susuz Köyü Mevkii, Bucak, Burdur",
+    "phone": "+90 248 332 17 36",
+    "email": "info@gungorboru.com.tr",
+    "website": "https://gungorboru.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gungorboru.com.tr/wp-content/uploads/2019/09/pe100-sulama-borulari2.jpg",
+    "services": {
+      "tr": "Damlama ve yağmurlama sulama, PE kangal ve elektrik tesisat boruları üretimi.",
+      "en": "Manufacturing of drip and sprinkler irrigation pipes, coiled PE pipes and electrical conduits.",
+      "sr": "Proizvodnja cevi za kap po kap i rasprskivače, PE cevi u koturu i instalacionih cevi."
+    }
   }
 ]
