@@ -19263,5 +19263,96 @@
       "en": "Business websites and mobile apps, custom software and web analytics.",
       "sr": "Poslovni veb-sajtovi i mobilne aplikacije, softver po meri i veb analitika."
     }
+  },
+  {
+    "name": "Bellek Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Karabük",
+    "location": "Hürriyet Mah. Çağrı İş Merkezi A Blok, Merkez, Karabük",
+    "phone": "+90 370 412 49 92",
+    "email": "",
+    "website": "https://bellekkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bellekkapi.com/assets/images/10947464-1381656128813210-1501418015160541874-o-1460x1460.jpeg",
+    "services": {
+      "tr": "Çelik kapı satışı ve montajı, cam balkon ve doğrama uygulamaları.",
+      "en": "Steel door sales and installation, balcony glazing and joinery.",
+      "sr": "Prodaja i ugradnja čeličnih vrata, zastakljivanje balkona i stolarija."
+    }
+  },
+  {
+    "name": "Melit Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Cumhuriyet Mah. Sarmaşık Sok. No:11–13, Çekmeköy, İstanbul",
+    "phone": "+90 542 397 97 89",
+    "email": "info@melitmimarlik.com.tr",
+    "website": "https://melitmimarlik.com.tr/projeler/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://melitmimarlik.com.tr/wp-content/uploads/2024/03/AAWG3194-900x675.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Mağaza ve ofis iç mekân uygulamaları, tadilat ve şantiye koordinasyonu.",
+      "en": "Retail and office fit-outs, renovations and site coordination.",
+      "sr": "Uređenje prodajnih i kancelarijskih prostora, renoviranje i koordinacija gradilišta."
+    }
+  },
+  {
+    "name": "Elif Otomasyon Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Esenler, İstanbul",
+    "phone": "+90 212 671 10 30",
+    "email": "info@elifelektronik.com",
+    "website": "https://elifotomasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elifotomasyon.com/wp-content/uploads/2026/05/mikroanalog.png",
+    "services": {
+      "tr": "Regülatör kartları, akü şarj cihazları ve dijital ölçüm cihazları.",
+      "en": "Regulator boards, battery chargers and digital measuring instruments.",
+      "sr": "Regulatorske ploče, punjači akumulatora i digitalni merni uređaji."
+    }
+  },
+  {
+    "name": "Özgür Oto Döşeme Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ordu",
+    "location": "Ordu",
+    "phone": "+90 532 773 21 47",
+    "email": "",
+    "website": "https://www.ordubrandaimalati.com.tr/index.php",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ordubrandaimalati.com.tr/upload/galeri_20260326_104422_a39f19d2a4d7c111e0bb.webp",
+    "services": {
+      "tr": "Araç ve tır brandası, saha brandası ve şeffaf branda kapatma uygulamaları.",
+      "en": "Vehicle and truck covers, sports enclosure tarpaulins and clear enclosure installations.",
+      "sr": "Cerade za vozila i kamione, cerade za sportske terene i montaža providnih cerada."
+    }
+  },
+  {
+    "name": "Rainbow Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Cumhuriyet Mah. Atakent Cad. No:24, Üsküdar, İstanbul",
+    "phone": "+90 532 345 42 88",
+    "email": "info@rainbowtente.com",
+    "website": "https://www.rainbowtente.com/foto-galeri/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rainbowtente.com/wp-content/uploads/2020/05/otomatik-tente.jpg",
+    "services": {
+      "tr": "Mafsallı, kasetli ve otomatik tente ile kafe ve restoran gölgelendirme uygulamaları.",
+      "en": "Retractable, cassette and motorized awnings for cafés and restaurants.",
+      "sr": "Zglobne, kasetne i motorizovane tende za kafiće i restorane."
+    }
   }
 ]
