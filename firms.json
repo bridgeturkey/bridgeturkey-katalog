@@ -20542,5 +20542,60 @@
       "en": "Manufactures industrial refrigeration units and water chillers.",
       "sr": "Proizvodnja industrijskih rashladnih jedinica i čilera za vodu."
     }
+  },
+  {
+    "name": "Mach Tech",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kırıkkale",
+    "location": "Kırıkkale OSB 10. Sok. No:3, Yahşihan, Kırıkkale",
+    "phone": "+90 318 321 13 33",
+    "email": "info@mach-tech.com.tr",
+    "website": "https://www.mach-tech.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mach-tech.com.tr/storage/productions/June2022/PJsO6WqBuWlFr5vGGKSa.JPG",
+    "services": {
+      "tr": "Endüstriyel tesisler için metal ekipman imalatı, saha montajı ve mekanik işler.",
+      "en": "Metal equipment fabrication, on-site assembly and mechanical work for industrial plants.",
+      "sr": "Izrada metalne opreme, montaža i mašinski radovi za industrijska postrojenja."
+    }
+  },
+  {
+    "name": "Uzunyayla Tuğla",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bingöl",
+    "location": "Yenişehir Mah. Faik Eruğrul Cad. Uzunyayla Office No:16 Kat:4, Merkez, Bingöl",
+    "phone": "+90 426 214 04 12",
+    "email": "info@uzunyaylagroup.com",
+    "website": "https://uzunyaylatugla.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uzunyaylatugla.com/images/gallery/uzunyayla-tugla-ates-tugla-14.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Bingöl’de harman, blok, asmolen ve ateş tuğlası üretimi.",
+      "en": "Manufacturing of traditional clay bricks, hollow blocks, floor blocks and firebricks in Bingöl.",
+      "sr": "Proizvodnja tradicionalne glinene opeke, šupljih blokova, blokova za međuspratne konstrukcije i vatrostalne opeke u Bingölu."
+    }
+  },
+  {
+    "name": "Pervari Kooperatif Balı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Siirt",
+    "location": "Aydın Mah. Emniyet Cad. No:27/1, Pervari, Siirt",
+    "phone": "+90 552 866 06 56",
+    "email": "",
+    "website": "https://www.perkoopbal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.perkoopbal.com/image/cache/catalog/images/karkaovan2-1280x1066.jpeg",
+    "services": {
+      "tr": "Pervari’de arıcı kooperatifinden petek, karakovan ve süzme bal.",
+      "en": "Honeycomb, traditional log-hive honey and strained honey from a Pervari beekeeping cooperative.",
+      "sr": "Med u saću, med iz tradicionalnih košnica i ceđeni med iz pčelarske zadruge u Pervariju."
+    }
   }
 ]

@@ -31307,5 +31307,71 @@
         "source": "https://sogutmaunitesi.com/"
       }
     ]
+  },
+  "mach tech|mach-tech.com.tr": {
+    "kind": "project",
+    "source": "https://www.mach-tech.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://mach-tech.com.tr/storage/productions/June2022/PJsO6WqBuWlFr5vGGKSa.JPG",
+        "source": "https://www.mach-tech.com.tr/"
+      },
+      {
+        "src": "https://mach-tech.com.tr/storage/project-images/June2022/TLyD7qJYUzuDFRRFmwGj.JPG",
+        "source": "https://www.mach-tech.com.tr/galeri"
+      },
+      {
+        "src": "https://mach-tech.com.tr/storage/project-images/June2022/ZrrZhYTkYTA7zBdrANI3.JPG",
+        "source": "https://www.mach-tech.com.tr/galeri"
+      },
+      {
+        "src": "https://mach-tech.com.tr/storage/project-images/June2022/4N5uIW0NeMP6Vnf9xpDg.jpg",
+        "source": "https://www.mach-tech.com.tr/galeri"
+      }
+    ]
+  },
+  "uzunyayla tugla|uzunyaylatugla.com": {
+    "kind": "product",
+    "source": "https://uzunyaylatugla.com/galeri",
+    "photos": [
+      {
+        "src": "https://uzunyaylatugla.com/images/gallery/uzunyayla-tugla-ates-tugla-14.jpg",
+        "source": "https://uzunyaylatugla.com/galeri"
+      },
+      {
+        "src": "https://uzunyaylatugla.com/images/gallery/uzunyayla-tugla-uretim-gallery-hero.jpg",
+        "source": "https://uzunyaylatugla.com/galeri"
+      },
+      {
+        "src": "https://uzunyaylatugla.com/images/gallery/uzunyayla-tugla-ates-tugla-5.jpg",
+        "source": "https://uzunyaylatugla.com/galeri"
+      },
+      {
+        "src": "https://uzunyaylatugla.com/images/gallery/uzunyayla-tugla-ates-tugla-7.jpg",
+        "source": "https://uzunyaylatugla.com/galeri"
+      },
+      {
+        "src": "https://uzunyaylatugla.com/images/gallery/uzunyayla-tugla-ates-tugla-13.jpg",
+        "source": "https://uzunyaylatugla.com/galeri"
+      },
+      {
+        "src": "https://uzunyaylatugla.com/images/gallery/uzunyayla-tugla-harman-tugla-19.jpg",
+        "source": "https://uzunyaylatugla.com/galeri"
+      }
+    ]
+  },
+  "pervari kooperatif bali|perkoopbal.com": {
+    "kind": "product",
+    "source": "https://www.perkoopbal.com/galeri-listesi",
+    "photos": [
+      {
+        "src": "https://www.perkoopbal.com/image/cache/catalog/images/karkaovan2-1280x1066.jpeg",
+        "source": "https://www.perkoopbal.com/galeri-listesi"
+      },
+      {
+        "src": "https://www.perkoopbal.com/image/cache/catalog/images/karkaovan-850x712.jpeg",
+        "source": "https://www.perkoopbal.com/galeri-listesi"
+      }
+    ]
   }
 }
