@@ -27773,5 +27773,41 @@
         "source": "https://alimnakliyat.com.tr/"
       }
     ]
+  },
+  "truemed medikal|truemed.com.tr": {
+    "kind": "product",
+    "source": "https://www.truemed.com.tr/haberler/medikal-endustrinin-bulusma-noktasi-expomed-eurasia-2025-teyiz",
+    "photos": [
+      {
+        "src": "https://www.truemed.com.tr/uploads/sections/sec-20260913-151933-149e209a.webp",
+        "source": "https://www.truemed.com.tr/haberler/medikal-endustrinin-bulusma-noktasi-expomed-eurasia-2025-teyiz"
+      },
+      {
+        "src": "https://www.truemed.com.tr/uploads/sections/sec-20260913-151925-64a22f41.webp",
+        "source": "https://www.truemed.com.tr/haberler/medikal-endustrinin-bulusma-noktasi-expomed-eurasia-2025-teyiz"
+      },
+      {
+        "src": "https://www.truemed.com.tr/uploads/sections/sec-20260913-152000-8dc7bf78.webp",
+        "source": "https://www.truemed.com.tr/haberler/truemed-medikal-expomed-eurasia-2019-da"
+      }
+    ]
+  },
+  "endostall medikal|endostallmedikal.com": {
+    "kind": "product",
+    "source": "https://endostallmedikal.com/",
+    "photos": [
+      {
+        "src": "https://endostallmedikal.com/storage/urunKategori/cerrahi-aspiratorler.jpeg",
+        "source": "https://endostallmedikal.com/"
+      },
+      {
+        "src": "https://endostallmedikal.com/storage/urunKategori/jinekolojik-masalar.jpeg",
+        "source": "https://endostallmedikal.com/"
+      },
+      {
+        "src": "https://endostallmedikal.com/resimler/slider/c5709612973635.png",
+        "source": "https://endostallmedikal.com/"
+      }
+    ]
   }
 }

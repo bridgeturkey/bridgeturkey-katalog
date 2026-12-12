@@ -17692,5 +17692,43 @@
       "en": "Local and intercity household moving, furniture lifts and packing.",
       "sr": "Lokalne i međugradske selidbe domaćinstava, selidbe liftom i pakovanje."
     }
+  },
+  {
+    "name": "Truemed Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Şerifali Mah. Türker Cad. No:15, Ümraniye, İstanbul",
+    "phone": "+90 216 364 71 81",
+    "email": "info@truemed.com.tr",
+    "website": "https://www.truemed.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.truemed.com.tr/uploads/sections/sec-20260913-151933-149e209a.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Ortopedik travma implantlarının tasarımı ve üretimi.",
+      "en": "Design and manufacturing of orthopaedic trauma implants.",
+      "sr": "Projektovanje i proizvodnja ortopedskih implantata za traumatologiju."
+    }
+  },
+  {
+    "name": "Endostall Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Molla Gürani Mah. Turgut Özal Millet Cad., Karagül İş Merkezi No:84/2B18, Fatih, İstanbul",
+    "phone": "+90 212 588 13 57",
+    "email": "endostall@gmail.com",
+    "website": "https://endostallmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://endostallmedikal.com/storage/urunKategori/cerrahi-aspiratorler.jpeg",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "KBB muayene üniteleri, endoskopi sistemleri ve tıbbi donanım tedariki.",
+      "en": "Supply of ENT examination units, endoscopy systems and medical equipment.",
+      "sr": "Nabavka ORL jedinica za preglede, endoskopskih sistema i medicinske opreme."
+    }
   }
 ]
