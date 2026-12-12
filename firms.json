@@ -20099,5 +20099,96 @@
       "en": "Installation of pergolas, awnings and retractable outdoor systems.",
       "sr": "Ugradnja pergola, tendi i pokretnih sistema za eksterijer."
     }
+  },
+  {
+    "name": "İKA CNC Torna",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Aydın",
+    "location": "Ata Mah. Afrodisias Blv. No:24/B, Efeler, Aydın",
+    "phone": "+90 552 532 86 09",
+    "email": "info@ikacnctorna.com.tr",
+    "website": "https://ikacnctorna.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.ikacnctorna.com.tr/images/gallery/galeri4.webp",
+    "services": {
+      "tr": "CNC torna ve fason talaşlı imalat; tarım makinesi parçaları ve hidrolik piston üretimi.",
+      "en": "CNC turning and contract machining for agricultural machinery parts and hydraulic pistons.",
+      "sr": "CNC struganje i obrada delova za poljoprivredne mašine i hidraulične klipove."
+    }
+  },
+  {
+    "name": "Yurtsan Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bursa",
+    "location": "Çeltikçi Mah. Çeltikçi Sok. Marzim Sitesi Outlet No:225/0910, Kapı No:5, Orhangazi, Bursa",
+    "phone": "+90 224 586 00 41",
+    "email": "satis@yurtsanmakina.com",
+    "website": "https://yurtsanmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yurtsanmakina.com/wp-content/uploads/2023/10/21.jpg",
+    "services": {
+      "tr": "Fikstür, kalıp ve ölçüm aparatları tasarımı ve imalatı.",
+      "en": "Design and manufacture of fixtures, tooling and measuring jigs.",
+      "sr": "Projektovanje i proizvodnja steznih naprava, kalupa i mernih alata."
+    }
+  },
+  {
+    "name": "Rotamak Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Manisa",
+    "location": "Evrenos Mah. Evrenos Küme Evleri No:91, Yunusemre, Manisa",
+    "phone": "+90 236 233 11 20",
+    "email": "info@rotamakotomotiv.com",
+    "website": "https://rotamakotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rotamakotomotiv.com/img/cms/rotamak/yk-bina-havadan.webp",
+    "services": {
+      "tr": "Otomotiv yan sanayisi için kalıp, kalıp bileşenleri ve yedek parça imalatı.",
+      "en": "Tooling, mould components and spare parts for automotive suppliers.",
+      "sr": "Izrada kalupa, delova kalupa i rezervnih delova za automobilsku industriju."
+    }
+  },
+  {
+    "name": "Arma Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Şerifali Mah. Başer Sok. No:31–33, Ümraniye, İstanbul",
+    "phone": "+90 216 415 24 16",
+    "email": "arma@arma.com",
+    "website": "https://arma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.prod.website-files.com/6ab429d3e640de093d95eaf3/6abdd8646b7c6a38b787c0d5_arma-manufacturing-13.jpg",
+    "services": {
+      "tr": "Güç elektroniği için alüminyum soğutucu ve elektronik bileşen gövdesi üretimi.",
+      "en": "Aluminium heat sinks and enclosures for power-electronics components.",
+      "sr": "Proizvodnja aluminijumskih hladnjaka i kućišta za komponente energetske elektronike."
+    }
+  },
+  {
+    "name": "Ege Çelik Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Rami Yeni Mah. Havuz Başı Sok. No:1-1, Eyüpsultan, İstanbul",
+    "phone": "+90 212 254 92 41",
+    "email": "info@egemutfak.com.tr",
+    "website": "https://egemutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egemutfak.com.tr/images/hizmetler/d41d8cd98f00b204e9800998ecf8427eT.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Endüstriyel mutfak, paslanmaz servis tezgâhı ve teşhir ekipmanı imalatı ve kurulumu.",
+      "en": "Manufacture and installation of commercial kitchens, stainless service counters and display equipment.",
+      "sr": "Proizvodnja i montaža profesionalnih kuhinja, pultova od nerđajućeg čelika i izložbene opreme."
+    }
   }
 ]

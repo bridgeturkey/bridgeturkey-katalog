@@ -30759,5 +30759,139 @@
         "source": "https://www.secaoutdoor.com/projelerimiz/"
       }
     ]
+  },
+  "ika cnc torna|ikacnctorna.com.tr": {
+    "kind": "product",
+    "source": "https://ikacnctorna.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://cdn.ikacnctorna.com.tr/images/gallery/galeri4.webp",
+        "source": "https://ikacnctorna.com.tr/galeri"
+      },
+      {
+        "src": "https://cdn.ikacnctorna.com.tr/images/gallery/galeri9.webp",
+        "source": "https://ikacnctorna.com.tr/galeri"
+      },
+      {
+        "src": "https://cdn.ikacnctorna.com.tr/images/gallery/galeri6.webp",
+        "source": "https://ikacnctorna.com.tr/galeri"
+      },
+      {
+        "src": "https://cdn.ikacnctorna.com.tr/images/gallery/galeri5.webp",
+        "source": "https://ikacnctorna.com.tr/galeri"
+      },
+      {
+        "src": "https://cdn.ikacnctorna.com.tr/images/gallery/galeri1.webp",
+        "source": "https://ikacnctorna.com.tr/galeri"
+      }
+    ]
+  },
+  "yurtsan makina|yurtsanmakina.com": {
+    "kind": "product",
+    "source": "https://yurtsanmakina.com/imalat/",
+    "photos": [
+      {
+        "src": "https://yurtsanmakina.com/wp-content/uploads/2023/10/21.jpg",
+        "source": "https://yurtsanmakina.com/imalat/"
+      },
+      {
+        "src": "https://yurtsanmakina.com/wp-content/uploads/2023/10/15.jpg",
+        "source": "https://yurtsanmakina.com/imalat/"
+      },
+      {
+        "src": "https://yurtsanmakina.com/wp-content/uploads/2023/10/17.jpg",
+        "source": "https://yurtsanmakina.com/imalat/"
+      },
+      {
+        "src": "https://yurtsanmakina.com/wp-content/uploads/2023/10/20.jpg",
+        "source": "https://yurtsanmakina.com/imalat/"
+      },
+      {
+        "src": "https://yurtsanmakina.com/wp-content/uploads/2023/10/22.jpg",
+        "source": "https://yurtsanmakina.com/imalat/"
+      },
+      {
+        "src": "https://yurtsanmakina.com/wp-content/uploads/2023/10/19.jpg",
+        "source": "https://yurtsanmakina.com/imalat/"
+      }
+    ]
+  },
+  "rotamak otomotiv|rotamakotomotiv.com": {
+    "kind": "product",
+    "source": "https://rotamakotomotiv.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://rotamakotomotiv.com/img/cms/rotamak/yk-bina-havadan.webp",
+        "source": "https://rotamakotomotiv.com/tr/galeri"
+      },
+      {
+        "src": "https://rotamakotomotiv.com/img/cms/rotamak/jant-kalip-sari.webp",
+        "source": "https://rotamakotomotiv.com/tr/galeri"
+      },
+      {
+        "src": "https://rotamakotomotiv.com/img/cms/rotamak/mr-taikan.webp",
+        "source": "https://rotamakotomotiv.com/tr/galeri"
+      },
+      {
+        "src": "https://rotamakotomotiv.com/img/cms/rotamak/ucar-kam.webp",
+        "source": "https://rotamakotomotiv.com/tr/galeri"
+      },
+      {
+        "src": "https://rotamakotomotiv.com/img/cms/rotamak/yk-jant-kalip.webp",
+        "source": "https://rotamakotomotiv.com/tr/galeri"
+      },
+      {
+        "src": "https://rotamakotomotiv.com/img/cms/rotamak/aluminyum-parca.webp",
+        "source": "https://rotamakotomotiv.com/tr/galeri"
+      }
+    ]
+  },
+  "arma elektronik|arma.com": {
+    "kind": "product",
+    "source": "https://arma.com/uretim",
+    "photos": [
+      {
+        "src": "https://cdn.prod.website-files.com/6ab429d3e640de093d95eaf3/6abdd8646b7c6a38b787c0d5_arma-manufacturing-13.jpg",
+        "source": "https://arma.com/uretim"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/6ab429d3e640de093d95eaf3/6abdd8647a7b62866b03219a_arma-manufacturing-9.jpg",
+        "source": "https://arma.com/uretim"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/6ab429d3e640de093d95eaf3/6ab52329881d102c86b24e50_arma-uretim-hero.jpg",
+        "source": "https://arma.com/uretim"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/6ab429d3e640de093d95eaf3/6abdd8647a7b62866b032176_arma-manufacturing-8.jpg",
+        "source": "https://arma.com/uretim"
+      }
+    ]
+  },
+  "ege celik endustriyel mutfak|egemutfak.com.tr": {
+    "kind": "project",
+    "source": "https://egemutfak.com.tr/",
+    "photos": [
+      {
+        "src": "https://egemutfak.com.tr/images/hizmetler/d41d8cd98f00b204e9800998ecf8427eT.jpg",
+        "source": "https://egemutfak.com.tr/"
+      },
+      {
+        "src": "https://egemutfak.com.tr/images/hizmetler/d41d8cd98f00b204e9800998ecf8427e0.jpg",
+        "source": "https://egemutfak.com.tr/"
+      },
+      {
+        "src": "https://egemutfak.com.tr/images/hizmetler/d41d8cd98f00b204e9800998ecf8427e1.jpg",
+        "source": "https://egemutfak.com.tr/"
+      },
+      {
+        "src": "https://egemutfak.com.tr/images/hizmetler/d41d8cd98f00b204e9800998ecf8427ei.jpg",
+        "source": "https://egemutfak.com.tr/"
+      },
+      {
+        "src": "https://egemutfak.com.tr/images/hizmetler/d41d8cd98f00b204e9800998ecf8427er.jpg",
+        "source": "https://egemutfak.com.tr/"
+      }
+    ]
   }
 }
