@@ -17986,5 +17986,136 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://egefarma.tsoft.biz/Data/meta-uploads/vent.webp?v=1797002330",
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "NDO Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Diyarbakır",
+    "location": "Merkez, Diyarbakır",
+    "phone": "+90 537 676 95 46",
+    "email": "info@ndoarch.com",
+    "website": "https://ndoarch.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://media.ndoarch.com/projects/firin-ci-sur/gallery/firin-ci-sur-05-firin-ci-sur-8db84c57.webp",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Konut, restoran, butik otel ve ofisler için mimari ve iç mekân tasarımı.",
+      "en": "Architectural and interior design for homes, restaurants, boutique hotels and offices.",
+      "sr": "Arhitektura i dizajn enterijera za stanovanje, restorane, butik hotele i kancelarije."
+    }
+  },
+  {
+    "name": "Öz Sema Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kars",
+    "location": "Ortakapı Mah. Kazım Paşa Cad. No:21/F, Merkez, Kars",
+    "phone": "+90 474 214 13 60",
+    "email": "ozsemanakliyat@gmail.com",
+    "website": "https://ozsemanakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozsemanakliyat.com/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-09-at-15.28.29-3.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası evden eve taşımacılık ve paketleme.",
+      "en": "Local and intercity household moving and packing.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava i pakovanje."
+    }
+  },
+  {
+    "name": "Sönmezler Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ardahan",
+    "location": "Karagöl Mah. Gençlik Cad. No:51, Merkez, Ardahan",
+    "phone": "+90 531 815 70 29",
+    "email": "",
+    "website": "https://www.ardahansonmezlernakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ardahansonmezlernakliyat.com/assets/img/fotolar/nakliye6.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Asansörlü evden eve, ofis ve şehirlerarası eşya taşıma; araç kurtarma.",
+      "en": "Lift-assisted home moving, office and intercity removals, and vehicle recovery.",
+      "sr": "Selidbe domova uz pomoć lifta, selidbe kancelarija, međugradski prevoz stvari i pomoć na putu."
+    }
+  },
+  {
+    "name": "Yozgat Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Yozgat",
+    "location": "Merkez, Yozgat",
+    "phone": "+90 532 460 66 43",
+    "email": "bilgi@yozgatnakliyeci.com.tr",
+    "website": "https://yozgatnakliyeci.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yozgatnakliyeci.com.tr/trex/assets/img/galeri/2067921266.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası evden eve nakliyat, ofis taşıma ve parça eşya taşıma.",
+      "en": "Local and intercity household moving, office removals and small household loads.",
+      "sr": "Lokalne i međugradske selidbe, selidbe kancelarija i prevoz manjih količina kućnih stvari."
+    }
+  },
+  {
+    "name": "Dönsa Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Yozgat",
+    "location": "Saray Köyü, OSB Mevkii, 3. Cad. No:20, Yerköy, Yozgat",
+    "phone": "+90 354 558 10 11",
+    "email": "donsayozgat@vasi.com.tr",
+    "website": "https://www.vasi.com.tr/tr/sirketler/donsa-yozgat/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vasi.com.tr/wp-content/uploads/2021/02/fabrika-2.jpg",
+    "sector_sr": "Tekstil i odeća",
+    "services": {
+      "tr": "Yozgat üretim tesisinde günlük, moda ve spor çorapları üretimi.",
+      "en": "Casual, fashion and sports sock manufacturing at the Yozgat facility.",
+      "sr": "Proizvodnja čarapa za svakodnevnu upotrebu, modnih i sportskih čarapa u pogonu u Jozgatu."
+    }
+  },
+  {
+    "name": "Adesmer Gıda · Mehmet Tek Un",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Mardin",
+    "location": "Yukarı Azıklı OSB Mah. Ahmet Kayhan Cad. No:11, Kızıltepe, Mardin",
+    "phone": "+90 482 215 19 99",
+    "email": "info@adesmergida.com.tr",
+    "website": "https://www.adesmergida.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adesmergida.com.tr/wp-content/uploads/2021/10/slayt3-e1782390153858.jpg",
+    "services": {
+      "tr": "Ekmeklik, tandırlık, kepekli ve börek-pastalık un üretimi.",
+      "en": "Production of bread flour, tandoor bread flour, wholemeal flour and pastry flour.",
+      "sr": "Proizvodnja brašna za hleb, tandur hleb i peciva, kao i integralnog brašna."
+    }
+  },
+  {
+    "name": "Mes Bulgur",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Mardin",
+    "location": "Yukarı Azıklı OSB Mah. 1. Bulvar No:16, Kızıltepe, Mardin",
+    "phone": "+90 482 215 33 44",
+    "email": "mesbulgur@hotmail.com",
+    "website": "https://www.mesbulgur.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mesbulgur.com/uploads/slider/576A7026-kopya.jpg",
+    "services": {
+      "tr": "Köftelik, pilavlık ve iri bulgur çeşitleri üretimi.",
+      "en": "Production of fine, pilaf and coarse bulgur varieties.",
+      "sr": "Proizvodnja finog bulgura, bulgura za pilav i krupnog bulgura."
+    }
   }
 ]
