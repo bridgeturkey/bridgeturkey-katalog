@@ -18561,5 +18561,80 @@
       "en": "Adult incontinence products, underpads and medical consumables.",
       "sr": "Pelene za odrasle, zaštitne podloge za krevet i medicinski potrošni materijal."
     }
+  },
+  {
+    "name": "Sert Pen",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Artvin",
+    "location": "Seyitler Mah. Aydoğan Mevkii Sok. No:30/A, Merkez, Artvin",
+    "phone": "+90 533 030 03 43",
+    "email": "",
+    "website": "https://www.sertpen.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sertpen.com.tr/view/img/5e10a910adde0157815016096.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "PVC ve alüminyum doğrama, cam balkon ve cephe uygulamaları.",
+      "en": "PVC and aluminium joinery, balcony glazing and facade systems.",
+      "sr": "PVC i aluminijumska stolarija, zastakljivanje balkona i fasadni sistemi."
+    }
+  },
+  {
+    "name": "Balcı Harun Duran",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Gümüşhane",
+    "location": "Bahçelievler Mah. Bahçeli Sok. 17 Şubat No:7/B, Kelkit, Gümüşhane",
+    "phone": "+90 535 387 16 55",
+    "email": "info@balciharunduran.com",
+    "website": "https://www.balciharunduran.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.balciharunduran.com/cdn/shop/files/WhatsApp-Image-2026-01-17-at-19.49.12.jpg?v=1783694832&width=1100",
+    "services": {
+      "tr": "Kelkit’te petek balı, süzme bal ve arı ürünleri üretimi.",
+      "en": "Honeycomb, strained honey and bee products from Kelkit.",
+      "sr": "Proizvodnja meda u saću, ceđenog meda i pčelinjih proizvoda u Kelkit-u."
+    }
+  },
+  {
+    "name": "Internova Uluslararası Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Artvin",
+    "location": "Merkez Kuledibi Mah. Karadeniz Cad. Hopa Belediyesi İş Merkezi No:3/F, Hopa, Artvin",
+    "phone": "+90 533 295 59 08",
+    "email": "info@internovanakliyat.com",
+    "website": "https://www.internovanakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/A1azeXRBDLcbp6nb/adsa--z-tasara--m-4-Y5S8cPt5RziZjJOY.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Uluslararası karayolu, parsiyel ve frigorifik yük taşımacılığı.",
+      "en": "International road freight, groupage and refrigerated transport.",
+      "sr": "Međunarodni drumski prevoz, zbirni transport i prevoz robe u hladnjačama."
+    }
+  },
+  {
+    "name": "Kaplanlı Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Konya",
+    "location": "Ateşbaz Veli Mah. Müceddet Sok. No:14, Meram, Konya",
+    "phone": "+90 332 320 88 58",
+    "email": "info@kaplanli.com.tr",
+    "website": "https://www.kaplanli.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kaplanli.com.tr/images/about-image.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, çay kazanları ve pişirme ekipmanı üretimi.",
+      "en": "Manufacturing of commercial kitchen equipment, tea boilers and cooking equipment.",
+      "sr": "Proizvodnja opreme za profesionalne kuhinje, aparata za čaj i opreme za kuvanje."
+    }
   }
 ]

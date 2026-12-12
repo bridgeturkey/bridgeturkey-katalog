@@ -28829,5 +28829,89 @@
         "source": "https://atilimsaglik.net/product-category/inkontinans/puffix/"
       }
     ]
+  },
+  "sert pen|sertpen.com.tr": {
+    "kind": "project",
+    "source": "https://www.sertpen.com.tr/Galeri",
+    "photos": [
+      {
+        "src": "https://www.sertpen.com.tr/view/img/5e10a910adde0157815016096.jpg",
+        "source": "https://www.sertpen.com.tr/Galeri"
+      },
+      {
+        "src": "https://www.sertpen.com.tr/view/img/5e10a93f5ceee157815020792.jpg",
+        "source": "https://www.sertpen.com.tr/Galeri"
+      },
+      {
+        "src": "https://www.sertpen.com.tr/view/img/5e10a937d08b4157815019972.jpg",
+        "source": "https://www.sertpen.com.tr/Galeri"
+      },
+      {
+        "src": "https://www.sertpen.com.tr/view/img/5e10a9204a19a157815017671.jpg",
+        "source": "https://www.sertpen.com.tr/Galeri"
+      },
+      {
+        "src": "https://www.sertpen.com.tr/view/img/5e05c52a27046157743645868.jpg",
+        "source": "https://www.sertpen.com.tr/Galeri"
+      }
+    ]
+  },
+  "balci harun duran|balciharunduran.com": {
+    "kind": "product",
+    "source": "https://www.balciharunduran.com/",
+    "photos": [
+      {
+        "src": "https://www.balciharunduran.com/cdn/shop/files/WhatsApp-Image-2026-01-17-at-19.49.12.jpg?v=1783694832&width=1100",
+        "source": "https://www.balciharunduran.com/"
+      },
+      {
+        "src": "https://www.balciharunduran.com/cdn/shop/files/WhatsApp-Image-2026-01-17-at-20.38.40-2-1.jpg?v=1783694832&width=1100",
+        "source": "https://www.balciharunduran.com/"
+      },
+      {
+        "src": "https://www.balciharunduran.com/cdn/shop/files/WhatsApp-Image-2026-01-18-at-11.11.32.jpg?v=1783694835&width=1100",
+        "source": "https://www.balciharunduran.com/"
+      },
+      {
+        "src": "https://www.balciharunduran.com/cdn/shop/files/WhatsApp-Image-2026-01-17-at-21.34.43-1.jpg?v=1783694834&width=1100",
+        "source": "https://www.balciharunduran.com/"
+      }
+    ]
+  },
+  "internova uluslararasi nakliyat|internovanakliyat.com": {
+    "kind": "project",
+    "source": "https://www.internovanakliyat.com/",
+    "photos": [
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/A1azeXRBDLcbp6nb/adsa--z-tasara--m-4-Y5S8cPt5RziZjJOY.jpg",
+        "source": "https://www.internovanakliyat.com/"
+      }
+    ]
+  },
+  "kaplanli endustriyel mutfak|kaplanli.com.tr": {
+    "kind": "product",
+    "source": "https://www.kaplanli.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kaplanli.com.tr/images/about-image.jpg",
+        "source": "https://www.kaplanli.com.tr/"
+      },
+      {
+        "src": "https://www.kaplanli.com.tr/images/galeri1.jpg",
+        "source": "https://www.kaplanli.com.tr/"
+      },
+      {
+        "src": "https://www.kaplanli.com.tr/images/pro/10310.jpg",
+        "source": "https://www.kaplanli.com.tr/"
+      },
+      {
+        "src": "https://www.kaplanli.com.tr/images/pro/10370.jpg",
+        "source": "https://www.kaplanli.com.tr/"
+      },
+      {
+        "src": "https://www.kaplanli.com.tr/images/pro/10110.jpg",
+        "source": "https://www.kaplanli.com.tr/"
+      }
+    ]
   }
 }
