@@ -29811,5 +29811,71 @@
         "source": "https://www.rainbowtente.com/foto-galeri/"
       }
     ]
+  },
+  "prostand turkiye|prostand.tr": {
+    "kind": "project",
+    "source": "https://www.prostand.tr/",
+    "photos": [
+      {
+        "src": "https://www.prostand.tr/assets/img/portfolio/antalya/2026/slocat/slocat-cop31-antalya-fuar-standi-kose-gorunum.webp",
+        "source": "https://www.prostand.tr/"
+      },
+      {
+        "src": "https://www.prostand.tr/assets/img/portfolio/antalya/2024/made-in-germany-milli-katilim-growtech24.webp",
+        "source": "https://www.prostand.tr/"
+      },
+      {
+        "src": "https://www.prostand.tr/assets/img/portfolio/antalya/2026/ipam/ipam-cop31-antalya-fuar-standi-on-cephe.webp",
+        "source": "https://www.prostand.tr/"
+      },
+      {
+        "src": "https://www.prostand.tr/assets/img/portfolio/moskova/2026/aquaflame/firat/firat_moskova2026-2.webp",
+        "source": "https://www.prostand.tr/"
+      },
+      {
+        "src": "https://www.prostand.tr/assets/img/portfolio/istanbul/2026/foodist/foodist-istanbul.webp",
+        "source": "https://www.prostand.tr/"
+      }
+    ]
+  },
+  "tormed toraks medikal|tormed.com.tr": {
+    "kind": "product",
+    "source": "https://www.tormed.com.tr/sayfa/galeri",
+    "photos": [
+      {
+        "src": "https://www.tormed.com.tr/images/b/_b3bed.jpg",
+        "source": "https://www.tormed.com.tr/sayfa/galeri"
+      },
+      {
+        "src": "https://www.tormed.com.tr/images/b/_0b6c2.jpg",
+        "source": "https://www.tormed.com.tr/sayfa/galeri"
+      },
+      {
+        "src": "https://www.tormed.com.tr/images/b/_b3220.jpg",
+        "source": "https://www.tormed.com.tr/sayfa/galeri"
+      }
+    ]
+  },
+  "zmt branda|zmtbranda.com": {
+    "kind": "product",
+    "source": "https://www.zmtbranda.com/",
+    "photos": [
+      {
+        "src": "https://www.zmtbranda.com/wp-content/uploads/2025/05/depo-cadiri-1024x526.jpg",
+        "source": "https://www.zmtbranda.com/"
+      },
+      {
+        "src": "https://www.zmtbranda.com/wp-content/uploads/2023/06/depo-cadiri-1.jpg",
+        "source": "https://www.zmtbranda.com/"
+      },
+      {
+        "src": "https://www.zmtbranda.com/wp-content/uploads/2025/05/santiye-cadiri-768x1024.jpg",
+        "source": "https://www.zmtbranda.com/"
+      },
+      {
+        "src": "https://www.zmtbranda.com/wp-content/uploads/2025/05/hayvan-cadiri.jpg",
+        "source": "https://www.zmtbranda.com/"
+      }
+    ]
   }
 }

@@ -19354,5 +19354,60 @@
       "en": "Retractable, cassette and motorized awnings for cafés and restaurants.",
       "sr": "Zglobne, kasetne i motorizovane tende za kafiće i restorane."
     }
+  },
+  {
+    "name": "ProStand Türkiye",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Akçaburgaz Mah. 58. Sok. No:22, Esenyurt, İstanbul",
+    "phone": "+90 212 397 77 00",
+    "email": "proje@prostand.tr",
+    "website": "https://www.prostand.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.prostand.tr/assets/img/portfolio/antalya/2026/slocat/slocat-cop31-antalya-fuar-standi-kose-gorunum.webp",
+    "services": {
+      "tr": "Fuar standı tasarımı, imalatı ve kurulum hizmetleri.",
+      "en": "Exhibition stand design, manufacturing and installation.",
+      "sr": "Dizajn, izrada i montaža sajamskih štandova."
+    }
+  },
+  {
+    "name": "Tormed Toraks Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Kalabak Mah. 3021. Sok. No:13, Urla, İzmir",
+    "phone": "+90 538 674 91 86",
+    "email": "info@tormed.com.tr",
+    "website": "https://www.tormed.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tormed.com.tr/images/b/_b3bed.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Göğüs cerrahisi ve göğüs hastalıklarına yönelik medikal ürünlerin üretimi ve tedariki.",
+      "en": "Manufacturing and supply of medical products for thoracic surgery and chest medicine.",
+      "sr": "Proizvodnja i snabdevanje medicinskim proizvodima za torakalnu hirurgiju i plućnu medicinu."
+    }
+  },
+  {
+    "name": "ZMT Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Esenyurt, İstanbul",
+    "phone": "+90 539 636 85 56",
+    "email": "",
+    "website": "https://www.zmtbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zmtbranda.com/wp-content/uploads/2025/05/depo-cadiri-1024x526.jpg",
+    "services": {
+      "tr": "Depo ve şantiye çadırı, endüstriyel branda ve tente imalatı.",
+      "en": "Manufacturing of storage and construction-site tents, industrial tarpaulins and awnings.",
+      "sr": "Proizvodnja skladišnih i gradilišnih šatora, industrijskih cerada i tendi."
+    }
   }
 ]
