@@ -31147,5 +31147,75 @@
         "source": "https://www.isilaydinlatma.com/Projeler"
       }
     ]
+  },
+  "mixmedya|mixmedya.com": {
+    "kind": "project",
+    "source": "https://www.mixmedya.com/referanslar.php",
+    "photos": [
+      {
+        "src": "https://www.mixmedya.com/uploads/references/lap3_69fb1bd9bcfbd.png",
+        "source": "https://www.mixmedya.com/referanslar.php"
+      },
+      {
+        "src": "https://www.mixmedya.com/uploads/references/lap3_69fb1a34916c8.png",
+        "source": "https://www.mixmedya.com/referanslar.php"
+      },
+      {
+        "src": "https://www.mixmedya.com/uploads/references/lap3_69fb1c125d61b.png",
+        "source": "https://www.mixmedya.com/referanslar.php"
+      },
+      {
+        "src": "https://www.mixmedya.com/uploads/references/lap3_69fb1c5c84c35.png",
+        "source": "https://www.mixmedya.com/referanslar.php"
+      },
+      {
+        "src": "https://www.mixmedya.com/uploads/references/lap3_69fb21df33ef2.png",
+        "source": "https://www.mixmedya.com/referanslar.php"
+      }
+    ]
+  },
+  "cicek tursu|ciceksalamura.com.tr": {
+    "kind": "product",
+    "source": "https://www.ciceksalamura.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ciceksalamura.com.tr/assets/img/category/Slider3--1920x860.jpg?v=",
+        "source": "https://www.ciceksalamura.com.tr/"
+      },
+      {
+        "src": "https://www.ciceksalamura.com.tr/assets/img/category/slider2--1920x860.jpg?v=",
+        "source": "https://www.ciceksalamura.com.tr/"
+      },
+      {
+        "src": "https://www.ciceksalamura.com.tr/assets/img/banner/tursu-kutu--404x440.jpg?v=1742676127",
+        "source": "https://www.ciceksalamura.com.tr/"
+      },
+      {
+        "src": "https://www.ciceksalamura.com.tr/assets/img/banner/icecek-kutu--404x440.jpg?v=1742676123",
+        "source": "https://www.ciceksalamura.com.tr/"
+      }
+    ]
+  },
+  "elder elektronik|elderelectronics.com": {
+    "kind": "product",
+    "source": "https://www.elderelectronics.com/index.html",
+    "photos": [
+      {
+        "src": "https://www.elderelectronics.com/images/gallery/brake-control-1.jpg",
+        "source": "https://www.elderelectronics.com/index.html"
+      },
+      {
+        "src": "https://www.elderelectronics.com/images/gallery/loadcell-transmitter-1.jpg",
+        "source": "https://www.elderelectronics.com/index.html"
+      },
+      {
+        "src": "https://www.elderelectronics.com/images/gallery/loadcell-1.jpg",
+        "source": "https://www.elderelectronics.com/index.html"
+      },
+      {
+        "src": "https://www.elderelectronics.com/images/gallery/tension-controller.jpg",
+        "source": "https://www.elderelectronics.com/index.html"
+      }
+    ]
   }
 }

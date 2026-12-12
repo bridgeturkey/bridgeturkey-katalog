@@ -20396,5 +20396,60 @@
       "en": "Project lighting for indoor halls, sports facilities and buildings.",
       "sr": "Projektna rasveta za zatvorene hale, sportske objekte i zgrade."
     }
+  },
+  {
+    "name": "Mixmedya",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "location": "İçmeler Mah. Aktaş Sok. No:7/A, Tuzla, İstanbul",
+    "phone": "+90 530 123 94 58",
+    "email": "info@mixmedya.com",
+    "website": "https://www.mixmedya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mixmedya.com/uploads/references/lap3_69fb1bd9bcfbd.png",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Kurumsal web siteleri, e-ticaret ve işletmelere özel yazılım geliştirme.",
+      "en": "Corporate websites, e-commerce and custom business software development.",
+      "sr": "Izrada poslovnih veb-sajtova, e-trgovine i softvera po meri za firme."
+    }
+  },
+  {
+    "name": "Çiçek Turşu",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "İzmir",
+    "location": "75. Yıl Cumhuriyet Mah. 8001 Sok. No:14/1, Armutlu–Ören arası, Kemalpaşa, İzmir",
+    "phone": "+90 232 886 70 70",
+    "email": "info@ciceksalamura.com.tr",
+    "website": "https://www.ciceksalamura.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ciceksalamura.com.tr/assets/img/category/Slider3--1920x860.jpg?v=",
+    "services": {
+      "tr": "Turşu, salamura, sirke ve fermente içecek üretimi.",
+      "en": "Production of pickles, brined products, vinegar and fermented beverages.",
+      "sr": "Proizvodnja turšije, proizvoda u salamuri, sirćeta i fermentisanih napitaka."
+    }
+  },
+  {
+    "name": "Elder Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Tekstilkent Sitesi G2 Blok 10AD İç Kapı No:2087, Esenler, İstanbul",
+    "phone": "+90 537 453 49 42",
+    "email": "info@elderelectronics.com",
+    "website": "https://www.elderelectronics.com/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elderelectronics.com/images/gallery/brake-control-1.jpg",
+    "services": {
+      "tr": "Endüstriyel elektronik kontrol cihazları, yük hücreleri ve sensörler.",
+      "en": "Industrial electronic control devices, load cells and sensors.",
+      "sr": "Industrijski elektronski kontroleri, merne ćelije i senzori."
+    }
   }
 ]
