@@ -2648,24 +2648,16 @@
     ]
   },
   "hidrokon|hidrokon.com": {
-    "kind": "project",
-    "source": "https://www.hidrokon.com/urunliste/4/ozel-projeler",
+    "kind": "product",
+    "source": "https://www.hidrokon.com/en/home",
     "photos": [
       {
-        "src": "https://www.hidrokon.com/upload/urunler/thumb/small_demiryolu-vinc.png",
-        "source": "https://www.hidrokon.com/urunliste/4/ozel-projeler"
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/hidrokon/01.webp",
+        "source": "https://www.youtube.com/watch?v=yIuxoeziVNA"
       },
       {
-        "src": "https://www.hidrokon.com/upload/urunler/thumb/small_crash-crane.png",
-        "source": "https://www.hidrokon.com/urunliste/4/ozel-projeler"
-      },
-      {
-        "src": "https://www.hidrokon.com/upload/urunler/thumb/small_agir-kurtarici.png",
-        "source": "https://www.hidrokon.com/urunliste/4/ozel-projeler"
-      },
-      {
-        "src": "https://www.hidrokon.com/upload/urunler/thumb/small_at-4100.png",
-        "source": "https://www.hidrokon.com/urunliste/4/ozel-projeler"
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/hidrokon/02.webp",
+        "source": "https://www.youtube.com/watch?v=2JVgVW5U-ws"
       }
     ]
   },
@@ -4195,31 +4187,23 @@
   },
   "bakis kapi|bakisgrup.com": {
     "kind": "product",
-    "source": "https://bakisgrup.com/kategori.php?id=2",
+    "source": "https://www.kolayyapi.com/marka/bakis-door",
     "photos": [
       {
-        "src": "https://bakisgrup.com/images/kategoriler/5577666.jpg",
-        "source": "https://bakisgrup.com/kategori.php?id=2"
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/bakis-kapi/01.webp",
+        "source": "https://www.kolayyapi.com/urun/pvc-kapi-perge-soft-touch-beyaz"
       },
       {
-        "src": "https://bakisgrup.com/images/kategoriler/8788853.jpg",
-        "source": "https://bakisgrup.com/kategori.php?id=2"
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/bakis-kapi/02.webp",
+        "source": "https://www.kolayyapi.com/urun/pvc-kapi-shaker-1-soft-touch-tungsten-gri"
       },
       {
-        "src": "https://bakisgrup.com/images/kategoriler/6236586.jpg",
-        "source": "https://bakisgrup.com/kategori.php?id=2"
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/bakis-kapi/03.webp",
+        "source": "https://www.kolayyapi.com/urun/pvc-kapi-cubic-soft-touch-tungsten-gri"
       },
       {
-        "src": "https://bakisgrup.com/images/kategoriler/871629.jpg",
-        "source": "https://bakisgrup.com/kategori.php?id=2"
-      },
-      {
-        "src": "https://bakisgrup.com/images/kategoriler/1009731.jpg",
-        "source": "https://bakisgrup.com/kategori.php?id=2"
-      },
-      {
-        "src": "https://bakisgrup.com/images/kategoriler/698375.jpg",
-        "source": "https://bakisgrup.com/kategori.php?id=2"
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/bakis-kapi/04.webp",
+        "source": "https://www.kolayyapi.com/urun/pvc-kapi-roma-soft-touch-vizon"
       }
     ]
   },
@@ -13771,15 +13755,15 @@
     "source": "https://protonmakina.com.tr/",
     "photos": [
       {
-        "src": "https://protonmakina.com.tr/wp-content/uploads/2022/05/makine3-2.jpg",
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/proton-makina/01.webp",
         "source": "https://protonmakina.com.tr/"
       },
       {
-        "src": "https://protonmakina.com.tr/wp-content/uploads/2022/04/m1-1.jpg",
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/proton-makina/02.webp",
         "source": "https://protonmakina.com.tr/"
       },
       {
-        "src": "https://protonmakina.com.tr/wp-content/uploads/2021/08/dkp2.png",
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/proton-makina/03.webp",
         "source": "https://protonmakina.com.tr/"
       }
     ]
@@ -22379,15 +22363,15 @@
     "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri",
     "photos": [
       {
-        "src": "https://avizella.com.tr//Resim/Dosyalar/fab2.jpeg",
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/avizella-aydinlatma/01.webp",
         "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri"
       },
       {
-        "src": "https://avizella.com.tr//Resim/Dosyalar/fab1.jpeg",
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/avizella-aydinlatma/02.webp",
         "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri"
       },
       {
-        "src": "https://avizella.com.tr//Resim/Dosyalar/fab%20bakan1.jpeg",
+        "src": "https://www.rotafirma.com/media/kart/2026-12-12/avizella-aydinlatma/03.webp",
         "source": "https://avizella.com.tr/icerik/showroom-fabrika-gorselleri"
       }
     ]
