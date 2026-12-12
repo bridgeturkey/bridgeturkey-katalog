@@ -18394,5 +18394,24 @@
       "en": "Supply of medical devices, wound-care products and medical consumables to healthcare organizations.",
       "sr": "Snabdevanje zdravstvenih ustanova medicinskim uređajima, proizvodima za negu rana i potrošnim materijalom."
     }
+  },
+  {
+    "name": "Frenbu · Akışoğlu Döküm",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Büyükkayacık Mah., Konya OSB 422. Sok. No:11, Selçuklu, Konya",
+    "phone": "+90 332 239 07 29",
+    "email": "info@frenbu.com",
+    "website": "https://frenbu.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akisasansor.com.tr/storage/pages/March2022/frenbu1.jpg",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Ağır vasıta ve ticari araçlar için fren diski, kampana ve poyra üretimi.",
+      "en": "Brake disc, drum and wheel hub manufacturing for heavy and commercial vehicles.",
+      "sr": "Proizvodnja kočionih diskova, doboša i glavčina za teška i komercijalna vozila."
+    }
   }
 ]
