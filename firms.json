@@ -19636,5 +19636,59 @@
       "en": "Yarn production, dyeing and twisting, plus fabric dyeing and finishing.",
       "sr": "Proizvodnja, bojenje i upredanje prediva, kao i bojenje i dorada tkanina."
     }
+  },
+  {
+    "name": "Adam Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kocaeli",
+    "location": "GOSB Teknopark Hibrid 2/3, Gebze, Kocaeli",
+    "phone": "+90 262 678 72 46",
+    "email": "info@adam.com.tr",
+    "website": "https://www.adam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adam.com.tr/images/sampledata/Uretim/uretim3.jpg",
+    "services": {
+      "tr": "Veri, ses ve görüntü iletişimi için endüstriyel elektronik ürün geliştirme ve üretimi.",
+      "en": "Design and manufacture of industrial electronics for data, voice and video communications.",
+      "sr": "Razvoj i proizvodnja industrijske elektronike za prenos podataka, zvuka i slike."
+    }
+  },
+  {
+    "name": "Makro PCB",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Ferhatpaşa Mah. Anadolu Cad. 43. Sok. No:58-60A, Ataşehir, İstanbul",
+    "phone": "+90 216 471 01 60",
+    "email": "sales@makropcb.com.tr",
+    "website": "https://makropcb.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://makropcb.com.tr/wp-content/uploads/2022/08/Tek-yuzlu-Cift-Yuzlu-ve-Cok-Katli-FR4-PCB-scaled.jpg",
+    "services": {
+      "tr": "Baskılı devre kartı üretimi ve elektronik kart dizgi hizmeti.",
+      "en": "Printed circuit board manufacturing and electronic board assembly.",
+      "sr": "Proizvodnja štampanih ploča i montaža elektronskih komponenti."
+    }
+  },
+  {
+    "name": "Çelik Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Aydın",
+    "location": "ASTİM OSB 1. Cad. No:3, Efeler, Aydın",
+    "phone": "+90 256 231 04 79",
+    "email": "info@celikmakine.net",
+    "website": "https://www.celikmakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.celikmakine.com/images/KovaliYikayici.jpg",
+    "services": {
+      "tr": "Taş ve maden için kırma, eleme ve yıkama makine ve tesisleri.",
+      "en": "Crushing, screening and washing machinery and plants for stone and minerals.",
+      "sr": "Mašine i postrojenja za drobljenje, prosejavanje i pranje kamena i minerala."
+    }
   }
 ]

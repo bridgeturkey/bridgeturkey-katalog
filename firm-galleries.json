@@ -30165,5 +30165,91 @@
         "source": "https://ispartamensucat.com.tr/uretim/"
       }
     ]
+  },
+  "adam elektronik|adam.com.tr": {
+    "kind": "product",
+    "source": "https://www.adam.com.tr/uretim.html",
+    "photos": [
+      {
+        "src": "https://www.adam.com.tr/images/sampledata/Uretim/uretim3.jpg",
+        "source": "https://www.adam.com.tr/uretim.html"
+      },
+      {
+        "src": "https://www.adam.com.tr/images/sampledata/Uretim/uretim1.jpg",
+        "source": "https://www.adam.com.tr/uretim.html"
+      },
+      {
+        "src": "https://www.adam.com.tr/images/sampledata/Uretim/uretim5.jpg",
+        "source": "https://www.adam.com.tr/uretim.html"
+      },
+      {
+        "src": "https://www.adam.com.tr/images/sampledata/Uretim/uretim7.jpg",
+        "source": "https://www.adam.com.tr/uretim.html"
+      },
+      {
+        "src": "https://www.adam.com.tr/images/sampledata/Uretim/uretim9.jpg",
+        "source": "https://www.adam.com.tr/uretim.html"
+      },
+      {
+        "src": "https://www.adam.com.tr/images/sampledata/Uretim/uretim10.jpg",
+        "source": "https://www.adam.com.tr/uretim.html"
+      }
+    ]
+  },
+  "makro pcb|makropcb.com.tr": {
+    "kind": "product",
+    "source": "https://makropcb.com.tr/pcb/",
+    "photos": [
+      {
+        "src": "https://makropcb.com.tr/wp-content/uploads/2022/08/Tek-yuzlu-Cift-Yuzlu-ve-Cok-Katli-FR4-PCB-scaled.jpg",
+        "source": "https://makropcb.com.tr/pcb/"
+      },
+      {
+        "src": "https://makropcb.com.tr/wp-content/uploads/2022/08/Aluminum-PCB-scaled.jpg",
+        "source": "https://makropcb.com.tr/pcb/"
+      },
+      {
+        "src": "https://makropcb.com.tr/wp-content/uploads/2022/08/Tek-Yuzlu-CEM-1-PCB-scaled.jpg",
+        "source": "https://makropcb.com.tr/pcb/"
+      },
+      {
+        "src": "https://makropcb.com.tr/wp-content/uploads/2022/08/Tek-Yuzlu-ve-Cift-Yuzlu-CEM-3-PCB-scaled.jpg",
+        "source": "https://makropcb.com.tr/pcb/"
+      },
+      {
+        "src": "https://makropcb.com.tr/wp-content/uploads/2022/08/gallery-2.png",
+        "source": "https://makropcb.com.tr/dizgi/"
+      },
+      {
+        "src": "https://makropcb.com.tr/wp-content/uploads/2022/08/gallery-4.png",
+        "source": "https://makropcb.com.tr/dizgi/"
+      }
+    ]
+  },
+  "celik makine|celikmakine.com": {
+    "kind": "product",
+    "source": "https://www.celikmakine.com/tr/urunlerimiz.html",
+    "photos": [
+      {
+        "src": "https://www.celikmakine.com/images/KovaliYikayici.jpg",
+        "source": "https://www.celikmakine.com/tr/urunlerimiz.html"
+      },
+      {
+        "src": "https://www.celikmakine.com/images/PrimerDarbeliKirici.jpg",
+        "source": "https://www.celikmakine.com/tr/urunlerimiz.html"
+      },
+      {
+        "src": "https://www.celikmakine.com/images/DikMilli.jpg",
+        "source": "https://www.celikmakine.com/tr/urunlerimiz.html"
+      },
+      {
+        "src": "https://www.celikmakine.com/images/TersiyerKirici2.jpg",
+        "source": "https://www.celikmakine.com/tr/urunlerimiz.html"
+      },
+      {
+        "src": "https://www.celikmakine.com/images/CeneliKirici.jpg",
+        "source": "https://www.celikmakine.com/tr/urunlerimiz.html"
+      }
+    ]
   }
 }
