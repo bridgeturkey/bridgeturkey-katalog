@@ -18247,5 +18247,23 @@
       "en": "Children’s and junior clothing collection development and garment production at the Doğubayazıt plant.",
       "sr": "Razvoj kolekcija dečje i omladinske odeće i proizvodnja u pogonu u Dogubajazitu."
     }
+  },
+  {
+    "name": "BLV Elektrik · Lightech",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Dudullu OSB 3. Cad. No:17/9-2, Ümraniye, İstanbul",
+    "phone": "+90 216 313 63 03",
+    "email": "info@blv.com.tr",
+    "website": "https://blv.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.blv.com.tr/tema/genel/uploads/haberler/LIGHTECH-ATECH-2026.pdf.jpg",
+    "services": {
+      "tr": "İç ve dış mekân LED armatürleri, mimari ve endüstriyel aydınlatma çözümleri.",
+      "en": "Indoor and outdoor LED fixtures, architectural and industrial lighting solutions.",
+      "sr": "Unutrašnje i spoljne LED svetiljke, arhitektonska i industrijska rasveta."
+    }
   }
 ]

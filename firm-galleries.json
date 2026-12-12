@@ -28487,5 +28487,19 @@
         "source": "https://www.verscon.com.tr/"
       }
     ]
+  },
+  "blv elektrik · lightech|blv.com.tr": {
+    "kind": "project",
+    "source": "https://www.blv.com.tr/haber-detay/lightech-a-tech-2025-i-butuncul-konut-aydinlatma-cozumleri",
+    "photos": [
+      {
+        "src": "https://www.blv.com.tr/tema/genel/uploads/haberler/LIGHTECH-ATECH-2026.pdf.jpg",
+        "source": "https://www.blv.com.tr/haber-detay/lightech-a-tech-2025-i-butuncul-konut-aydinlatma-cozumleri"
+      },
+      {
+        "src": "https://www.blv.com.tr/tema/genel/uploads/haberler/blv-elektrik-a-tech-fuar-blog.jpg",
+        "source": "https://www.blv.com.tr/haber-detay/blv-lightech-ile-a-tech-2024-fuarinda-yenilikci-aydinlatma-cozumleri"
+      }
+    ]
   }
 }
