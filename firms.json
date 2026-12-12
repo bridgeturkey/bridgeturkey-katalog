@@ -18995,7 +18995,7 @@
     "province": "Rize",
     "location": "Gülbahar Mah. 2 No’lu Manolya Sok. 25-C Blok, Merkez, Rize",
     "phone": "+90 538 258 13 53",
-    "email": "",
+    "email": "info@topcuyazilim.com",
     "website": "https://topcuyazilim.com/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -19005,6 +19005,80 @@
       "tr": "Kurumsal web siteleri, özel yazılım ve tedarik yönetimi çözümleri.",
       "en": "Business websites, custom software and procurement management tools.",
       "sr": "Poslovni veb-sajtovi, softver po meri i alati za upravljanje nabavkom."
+    }
+  },
+  {
+    "name": "Barmak Bartın Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bartın",
+    "location": "Yanaz Köyü, Organize Sanayi Bölgesi Mah. 7 No’lu Sok. No:10, Merkez, Bartın",
+    "phone": "+90 378 266 11 12",
+    "email": "info@barmak.com.tr",
+    "website": "https://barmak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.barmak.com.tr/images/factory/facility-01.jpg",
+    "services": {
+      "tr": "Dikey panel ebatlama makineleri ve demir-çelik yedek parça üretimi.",
+      "en": "Manufacturing of vertical panel saws and spare parts for the steel industry.",
+      "sr": "Proizvodnja vertikalnih testera za krojenje ploča i rezervnih delova za industriju čelika."
+    }
+  },
+  {
+    "name": "Eha Yapı ve Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Ankara",
+    "location": "Huzur Mah. 1134. Cad. No:4/6, Çankaya, Ankara",
+    "phone": "+90 312 476 26 65",
+    "email": "info@ehayapi.com",
+    "website": "https://ehayapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ehayapi.com/uploads/p/projeler/43/c00d2d081aac9ac488c14a246979dd2f.webp?v=53fac1ef",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Mimari tasarım, rölöve ve restorasyon projeleri.",
+      "en": "Architectural design, measured surveys and restoration projects.",
+      "sr": "Arhitektonsko projektovanje, snimanje postojećeg stanja i projekti restauracije."
+    }
+  },
+  {
+    "name": "Deka Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Akçaburgaz Mah. 1563. Sok. No:3, Esenyurt, İstanbul",
+    "phone": "+90 212 912 72 00",
+    "email": "infodeka@dekaelectronic.com",
+    "website": "https://www.dekaelectronic.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dekaelectronic.com/images/deka-electronic-slider-1-elektronik-imalat-hizmetleri.jpg",
+    "services": {
+      "tr": "Elektronik kart tasarımı, dizgi ve sözleşmeli elektronik üretimi.",
+      "en": "Printed circuit board design, assembly and contract electronics manufacturing.",
+      "sr": "Projektovanje i montaža štampanih ploča i ugovorna proizvodnja elektronike."
+    }
+  },
+  {
+    "name": "Beseka Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Bursa",
+    "phone": "+90 224 482 44 55",
+    "email": "info@beseka.com",
+    "website": "https://www.beseka.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.beseka.com/beseka/home-contact-facility.png",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Motor takozu, amortisör parçası ve kauçuk otomotiv yedek parçaları üretimi.",
+      "en": "Manufacturing of engine mounts, shock absorber parts and rubber automotive spares.",
+      "sr": "Proizvodnja nosača motora, delova amortizera i gumenih auto-delova."
     }
   }
 ]

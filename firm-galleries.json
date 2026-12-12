@@ -29345,5 +29345,93 @@
         "source": "https://topcuyazilim.com/referanslar"
       }
     ]
+  },
+  "barmak bartin makina|barmak.com.tr": {
+    "kind": "product",
+    "source": "https://barmak.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.barmak.com.tr/images/factory/facility-01.jpg",
+        "source": "https://barmak.com.tr/"
+      },
+      {
+        "src": "https://barmak.com.tr/images/products/klasik-serisi/02.jpg",
+        "source": "https://barmak.com.tr/"
+      },
+      {
+        "src": "https://barmak.com.tr/images/products/luks-plus-serisi/02.jpg",
+        "source": "https://barmak.com.tr/"
+      },
+      {
+        "src": "https://barmak.com.tr/images/products/otomatik-serisi/02.jpg",
+        "source": "https://barmak.com.tr/"
+      },
+      {
+        "src": "https://barmak.com.tr/images/products/luks-ustten-tutuculu/02.jpg",
+        "source": "https://barmak.com.tr/"
+      }
+    ]
+  },
+  "eha yapi ve mimarlik|ehayapi.com": {
+    "kind": "project",
+    "source": "https://ehayapi.com/proje/dede-sultan-hamami-kastamonu",
+    "photos": [
+      {
+        "src": "https://ehayapi.com/uploads/p/projeler/43/c00d2d081aac9ac488c14a246979dd2f.webp?v=53fac1ef",
+        "source": "https://ehayapi.com/proje/dede-sultan-hamami-kastamonu"
+      },
+      {
+        "src": "https://ehayapi.com/uploads/p/projeler/43/ae63294d084d76ce8c95e6c57f261d41.webp?v=53fac1ef",
+        "source": "https://ehayapi.com/proje/dede-sultan-hamami-kastamonu"
+      },
+      {
+        "src": "https://ehayapi.com/uploads/p/projeler/43/4db9c70edc21bbca5e98dacf30bf9093.webp?v=53fac1ef",
+        "source": "https://ehayapi.com/proje/dede-sultan-hamami-kastamonu"
+      },
+      {
+        "src": "https://ehayapi.com/uploads/p/projeler/43/1480e592b7a9f1ceadfe6a4b50fb3356.webp?v=53fac1ef",
+        "source": "https://ehayapi.com/proje/dede-sultan-hamami-kastamonu"
+      }
+    ]
+  },
+  "deka elektronik|dekaelectronic.com": {
+    "kind": "product",
+    "source": "https://www.dekaelectronic.com/tr/",
+    "photos": [
+      {
+        "src": "https://www.dekaelectronic.com/images/deka-electronic-slider-1-elektronik-imalat-hizmetleri.jpg",
+        "source": "https://www.dekaelectronic.com/tr/"
+      },
+      {
+        "src": "https://www.dekaelectronic.com/images/calisma-sureclerimiz-2.jpg",
+        "source": "https://www.dekaelectronic.com/tr/"
+      }
+    ]
+  },
+  "beseka otomotiv|beseka.com": {
+    "kind": "product",
+    "source": "https://www.beseka.com/tr",
+    "photos": [
+      {
+        "src": "https://www.beseka.com/beseka/home-contact-facility.png",
+        "source": "https://www.beseka.com/tr"
+      },
+      {
+        "src": "https://www.beseka.com/beseka/products/b8376.jpg",
+        "source": "https://www.beseka.com/tr"
+      },
+      {
+        "src": "https://www.beseka.com/beseka/products/b8306t.jpg",
+        "source": "https://www.beseka.com/tr"
+      },
+      {
+        "src": "https://www.beseka.com/beseka/products/b8550.jpg",
+        "source": "https://www.beseka.com/tr"
+      },
+      {
+        "src": "https://www.beseka.com/beseka/products/b2306.jpg",
+        "source": "https://www.beseka.com/tr"
+      }
+    ]
   }
 }
