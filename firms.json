@@ -20027,5 +20027,77 @@
       "en": "Custom solid-wood furniture for homes, offices and cafés.",
       "sr": "Nameštaj po meri od masivnog drveta za domove, kancelarije i kafiće."
     }
+  },
+  {
+    "name": "SP Atölyem Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Balıkesir",
+    "location": "Gönen Deri İhtisas Karma OSB, 5 No’lu Sok. No:10, Gönen, Balıkesir",
+    "phone": "+90 266 502 68 81",
+    "email": "info@spatolyem.com",
+    "website": "https://spatolyem.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://spatolyem.com/img/tesis/sisirme-hatti.webp",
+    "services": {
+      "tr": "Gönen’de PET ve HDPE şişe, kavanoz ve plastik kapak üretimi.",
+      "en": "PET and HDPE bottles, jars and plastic caps manufactured in Gönen.",
+      "sr": "Proizvodnja PET i HDPE boca, tegli i plastičnih zatvarača u Genenu."
+    }
+  },
+  {
+    "name": "Ganik Şekerleme",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çorum",
+    "location": "Çorum OSB 26. Cad. No:9, Merkez, Çorum",
+    "phone": "+90 364 531 22 96",
+    "email": "ganik@ganik.com",
+    "website": "https://www.ganik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ganik.com/wp-content/uploads/2024/07/fabrika-resim.jpg",
+    "services": {
+      "tr": "Çorum’da tahin helvası, lokum, reçel ve pekmez üretimi.",
+      "en": "Tahini halva, Turkish delight, preserves and molasses produced in Çorum.",
+      "sr": "Proizvodnja tahini-alve, ratluka, džema i pekmeza u Čorumu."
+    }
+  },
+  {
+    "name": "Denizli Kaya Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Pınarkent Mah. 204. Sok. No:1, Pamukkale, Denizli",
+    "phone": "+90 258 286 60 30",
+    "email": "info@denizlikayatekstil.com",
+    "website": "https://www.denizlikayatekstil.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.denizlikayatekstil.com/assets/img/tesis-havadan.webp",
+    "services": {
+      "tr": "Örme ve dokuma kumaş, kumaş baskısı ve ev tekstili üretimi.",
+      "en": "Knitted and woven fabric, fabric printing and home textiles.",
+      "sr": "Proizvodnja pletenih i tkanih materijala, štampa tkanina i kućni tekstil."
+    }
+  },
+  {
+    "name": "Seca Outdoor",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Mustafa Kemal Mah. 3068. Sok. No:3/3, Ataşehir, İstanbul",
+    "phone": "+90 505 767 10 84",
+    "email": "info@secaoutdoor.com",
+    "website": "https://www.secaoutdoor.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.secaoutdoor.com/wp-content/uploads/2025/03/IMG_7488-2048x1152.jpg",
+    "services": {
+      "tr": "Pergola, tente ve hareketli dış mekân sistemleri uygulamaları.",
+      "en": "Installation of pergolas, awnings and retractable outdoor systems.",
+      "sr": "Ugradnja pergola, tendi i pokretnih sistema za eksterijer."
+    }
   }
 ]

@@ -30679,5 +30679,85 @@
         "source": "https://lotuswood.com.tr/projeler"
       }
     ]
+  },
+  "sp atolyem plastik ambalaj|spatolyem.com": {
+    "kind": "product",
+    "source": "https://spatolyem.com/",
+    "photos": [
+      {
+        "src": "https://spatolyem.com/img/tesis/sisirme-hatti.webp",
+        "source": "https://spatolyem.com/"
+      },
+      {
+        "src": "https://spatolyem.com/img/tesis/enjeksiyon-hatti.webp",
+        "source": "https://spatolyem.com/"
+      },
+      {
+        "src": "https://spatolyem.com/img/tesis/kontrol-panel.webp",
+        "source": "https://spatolyem.com/"
+      },
+      {
+        "src": "https://spatolyem.com/img/tesis/sevkiyat-depo.webp",
+        "source": "https://spatolyem.com/"
+      },
+      {
+        "src": "https://spatolyem.com/img/tesis/tesis-havadan.webp",
+        "source": "https://spatolyem.com/"
+      },
+      {
+        "src": "https://spatolyem.com/img/tesis/sisirme-makinesi.webp",
+        "source": "https://spatolyem.com/"
+      }
+    ]
+  },
+  "ganik sekerleme|ganik.com": {
+    "kind": "product",
+    "source": "https://www.ganik.com/",
+    "photos": [
+      {
+        "src": "https://www.ganik.com/wp-content/uploads/2024/07/fabrika-resim.jpg",
+        "source": "https://www.ganik.com/"
+      },
+      {
+        "src": "https://www.ganik.com/wp-content/uploads/2024/07/tahinhelva-min.jpg",
+        "source": "https://www.ganik.com/"
+      },
+      {
+        "src": "https://www.ganik.com/wp-content/uploads/2024/07/marmelat-min.jpg",
+        "source": "https://www.ganik.com/"
+      }
+    ]
+  },
+  "denizli kaya tekstil|denizlikayatekstil.com": {
+    "kind": "product",
+    "source": "https://www.denizlikayatekstil.com/tr/",
+    "photos": [
+      {
+        "src": "https://www.denizlikayatekstil.com/assets/img/tesis-havadan.webp",
+        "source": "https://www.denizlikayatekstil.com/tr/"
+      }
+    ]
+  },
+  "seca outdoor|secaoutdoor.com": {
+    "kind": "project",
+    "source": "https://www.secaoutdoor.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.secaoutdoor.com/wp-content/uploads/2025/03/IMG_7488-2048x1152.jpg",
+        "source": "https://www.secaoutdoor.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.secaoutdoor.com/wp-content/uploads/2026/02/0.jpg",
+        "source": "https://www.secaoutdoor.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.secaoutdoor.com/wp-content/uploads/2026/02/17-3-2048x1152.jpg",
+        "source": "https://www.secaoutdoor.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.secaoutdoor.com/wp-content/uploads/2025/03/IMG_7483-2048x1152.jpg",
+        "source": "https://www.secaoutdoor.com/projelerimiz/"
+      }
+    ]
   }
 }
