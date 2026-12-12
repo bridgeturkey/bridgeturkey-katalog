@@ -31417,5 +31417,61 @@
         "source": "https://www.merart.com.tr/gorsel-galeri/dis-mekan"
       }
     ]
+  },
+  "oney52 rent a car|oney52rentacar.com": {
+    "kind": "product",
+    "source": "https://oney52rentacar.com/",
+    "photos": [
+      {
+        "src": "https://oney52rentacar.com/g/oney52-fethiye-ofis-2-3f85ec84-1200.webp",
+        "source": "https://oney52rentacar.com/"
+      }
+    ]
+  },
+  "iskenderun gunes rent a car|iskenderungunesrentacar.com": {
+    "kind": "product",
+    "source": "https://iskenderungunesrentacar.com/#galeri",
+    "photos": [
+      {
+        "src": "https://iskenderungunesrentacar.com/static/images/galeri-ofis-1.jpg",
+        "source": "https://iskenderungunesrentacar.com/#galeri"
+      },
+      {
+        "src": "https://iskenderungunesrentacar.com/static/images/galeri-egea-deniz.jpg",
+        "source": "https://iskenderungunesrentacar.com/#galeri"
+      },
+      {
+        "src": "https://iskenderungunesrentacar.com/static/images/galeri-clio-deniz.jpg",
+        "source": "https://iskenderungunesrentacar.com/#galeri"
+      }
+    ]
+  },
+  "guven filo kiralama|guvenfilo.tr": {
+    "kind": "product",
+    "source": "https://guvenfilo.tr/",
+    "photos": [
+      {
+        "src": "https://guvenfilo.tr/wp-content/uploads/2026/04/Adsiz-tasarim-6.png",
+        "source": "https://guvenfilo.tr/"
+      }
+    ]
+  },
+  "sad rent a car|diyarbakirarackiralama.com": {
+    "kind": "product",
+    "source": "https://www.diyarbakirarackiralama.com/",
+    "photos": [
+      {
+        "src": "https://www.diyarbakirarackiralama.com/Content/arac/renault-taliant-1-0-turbo-joy-diyarbakir-kiralik-arac.webp",
+        "source": "https://www.diyarbakirarackiralama.com/"
+      },
+      {
+        "src": "https://www.diyarbakirarackiralama.com/Content/arac/fiat-egea-1-6-multijet-urban-plus-diyarbakir-kiralik-arac-4.webp",
+        "source": "https://www.diyarbakirarackiralama.com/"
+      },
+      {
+        "src": "https://www.diyarbakirarackiralama.com/Content/arac/dacia-sandero-stepway-1-0-tce-diyarbakir-kiralik-arac.webp",
+        "source": "https://www.diyarbakirarackiralama.com/"
+      }
+    ]
   }
 }

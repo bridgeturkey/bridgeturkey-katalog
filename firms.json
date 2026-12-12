@@ -20635,5 +20635,89 @@
       "en": "Production of cast stone, natural stone cladding and architectural stone products for interiors and exteriors.",
       "sr": "Proizvodnja dekorativnog kamena, obloga od prirodnog kamena i arhitektonskih kamenih elemenata za enterijere i eksterijere."
     }
+  },
+  {
+    "name": "Oney52 Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Muğla",
+    "district": "Fethiye",
+    "location": "Babataşı Mah. Mustafa Kemal Blv. No:75, Fethiye, Muğla",
+    "phone": "+90 252 612 44 52",
+    "email": "",
+    "website": "https://oney52rentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oney52rentacar.com/g/oney52-fethiye-ofis-2-3f85ec84-1200.webp",
+    "services": {
+      "tr": "Binek ve hafif ticari araç kiralama.",
+      "en": "Passenger car and light commercial vehicle rental.",
+      "sr": "Iznajmljivanje putničkih i lakih komercijalnih vozila."
+    },
+    "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "İskenderun Güneş Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Hatay",
+    "district": "İskenderun",
+    "location": "Savaş Mah. 47. Sok. Zarif Plaza No:38 Kat:2 Daire:6, İskenderun, Hatay",
+    "phone": "+90 537 471 68 70",
+    "email": "",
+    "website": "https://iskenderungunesrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://iskenderungunesrentacar.com/static/images/galeri-ofis-1.jpg",
+    "services": {
+      "tr": "Binek araç kiralama.",
+      "en": "Passenger car rental.",
+      "sr": "Iznajmljivanje putničkih automobila."
+    },
+    "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "Güven Filo Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Van",
+    "district": "Edremit",
+    "location": "Minpaşa Mah. Galericiler Küme Evler A3 Blok No:5 A, Edremit, Van",
+    "phone": "+90 545 509 91 35",
+    "email": "info@guvenfilo.tr",
+    "website": "https://guvenfilo.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guvenfilo.tr/wp-content/uploads/2026/04/Adsiz-tasarim-6.png",
+    "services": {
+      "tr": "Bireysel araç ve kurumsal uzun dönem filo kiralama.",
+      "en": "Personal car and long-term corporate fleet rental.",
+      "sr": "Iznajmljivanje vozila za fizička lica i dugoročni najam poslovnih flota."
+    },
+    "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "SAD Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Diyarbakır",
+    "district": "Kayapınar",
+    "location": "Aziziye Mah. 624. Sok. No:2 (Didekent), Kayapınar, Diyarbakır",
+    "phone": "+90 532 508 58 67",
+    "email": "info@sadozleyengrup.com",
+    "website": "https://www.diyarbakirarackiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.diyarbakirarackiralama.com/Content/arac/renault-taliant-1-0-turbo-joy-diyarbakir-kiralik-arac.webp",
+    "services": {
+      "tr": "Günlük, haftalık ve uzun dönem araç kiralama; kurumsal filo.",
+      "en": "Daily, weekly and long-term car rental and corporate fleet rental.",
+      "sr": "Dnevni, nedeljni i dugoročni najam vozila i poslovnih flota."
+    },
+    "keywords": "oto kiralama rent a car araba kiralama"
   }
 ]

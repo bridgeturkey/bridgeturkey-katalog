@@ -1,6 +1,10 @@
 'use strict';
 // Editorial scope and buyer guidance; listings are built from firms.json, not from this file.
 const topics=[
+ ['arac-kiralama','carRental','Araç Kiralama','Türkiye’de Araç Kiralama Firmaları',
+  'Günlük araç, uzun dönem kiralama ve kurumsal filo hizmeti sunan yerel firmaları keşfedin. Kiralama ofislerini il ve ilçelerine göre karşılaştırın.',
+  'Araç kiralama ofislerini il ve ilçe bilgileriyle bulun.',
+  [['Teslim yerini ve süreyi belirtin','Alış ve iade noktalarını, tarihleri, kilometre ihtiyacını ve araç tipini firmaya bildirin.'],['Toplam ücreti sorun','Kira dışında depozito, ek sürücü, kilometre sınırı ve farklı ofise iade ücretlerini netleştirin.'],['Kurumsal kiralamayı ayrı değerlendirin','Uzun dönem ve hafif ticari araç için bakım, lastik, ikame araç ve erken iade koşullarını yazılı alın.']]],
  ['aydinlatma-elektrik','lighting','Aydınlatma ve Elektrik','Aydınlatma ve Elektrik Tedarikçileri',
   'Armatür, LED aydınlatma, pano ve elektrik malzemesi üreten veya tedarik eden firmaları birlikte inceleyin. Mağaza, otel, ofis ve dış mekân projelerine uygun firmaları illere göre ayırın.',
   'Armatür, LED, pano ve elektrik malzemesi firmalarını şehir bazında bulun.',

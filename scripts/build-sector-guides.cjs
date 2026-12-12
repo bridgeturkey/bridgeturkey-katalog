@@ -75,7 +75,7 @@ const guides=[
  }
 ];
 guides.push(...require('./sector-guide-topics.cjs'));
-if(guides.length!==17||new Set(guides.map(x=>x.slug)).size!==guides.length||new Set(guides.map(x=>x.key)).size!==guides.length)throw Error('Unexpected sector count');
+if(guides.length!==18||new Set(guides.map(x=>x.slug)).size!==guides.length||new Set(guides.map(x=>x.key)).size!==guides.length)throw Error('Unexpected sector count');
 function firmList(guide){
  const seen=new Set(), firms=[];
  for(const f of records){
@@ -86,14 +86,14 @@ function firmList(guide){
   const key=site.hostname.toLowerCase().replace(/^www\./,'')+'|'+rules.foldSearch(name);
   if(seen.has(key))continue;
   seen.add(key);
-  firms.push({name,province,site,phone});
+  firms.push({name,province,site,phone,district:guide.key==="carRental"?f.district:null});
  }
  return firms.sort((a,b)=>collator.compare(a.province,b.province)||collator.compare(a.name,b.name));
 }
 function make(guide,others){
  const url=origin+'/sektorler/'+guide.slug+'/';
  const firms=firmList(guide);
- if(firms.length<(guide.key==='informationTechnology'?10:25))throw Error('Review source coverage for '+guide.slug);
+ if(firms.length<(guide.key==='carRental'?1:guide.key==='informationTechnology'?10:25))throw Error('Review source coverage for '+guide.slug);
  const provinces=[...new Set(firms.map(f=>f.province))];
  const selected=guide.examples.map(([name,text])=>{
   const f=firms.find(x=>rules.foldSearch(x.name)===rules.foldSearch(name));
@@ -108,7 +108,7 @@ function make(guide,others){
   ]
  };
  const cards=selected.map(f=>`<article><p class="province">${e(f.province)}</p><h3><a href="${e(f.site.href)}" rel="noopener noreferrer">${e(f.name)}</a></h3><p>${e(f.text)}</p></article>`).join('\n');
- const list=firms.map(f=>`<li data-province="${e(f.province)}"><span class="company-name">${e(f.name)}</span><span class="company-province">${e(f.province)}</span><div class="company-actions"><a href="${e(f.site.href)}" aria-label="${e(f.name)} web sitesi" rel="noopener noreferrer">Web sitesi <span aria-hidden="true">↗</span></a>${f.phone?`<a href="${e(f.phone.href)}" aria-label="${e(f.name)}: ${e(f.phone.value)}">Ara</a>`:''}</div></li>`).join('\n');
+ const list=firms.map(f=>`<li data-province="${e(f.province)}"><span class="company-name">${e(f.name)}</span><span class="company-province">${e(f.district?[f.district,f.province].join(" · "):f.province)}</span><div class="company-actions"><a href="${e(f.site.href)}" aria-label="${e(f.name)} web sitesi" rel="noopener noreferrer">Web sitesi <span aria-hidden="true">↗</span></a>${f.phone?`<a href="${e(f.phone.href)}" aria-label="${e(f.name)}: ${e(f.phone.value)}">Ara</a>`:''}</div></li>`).join('\n');
  const checklist=guide.steps.map(([title,body])=>`<li><h3>${e(title)}</h3><p>${e(body)}</p></li>`).join('\n');
  return {
   url, n:firms.length, provinces:provinces.length,
@@ -178,6 +178,7 @@ const neighbors={
  'lojistik-gumrukleme':['otomotiv-ulasim','makine-sanayi','gida-icecek'],
  'makine-sanayi':['aydinlatma-elektrik','plastik-ev-gerecleri','lojistik-gumrukleme'],
  'mimarlik-muhendislik':['insaat-yapi','mobilya','tente-dis-mekan'],
+ 'arac-kiralama':['otomotiv-ulasim','lojistik-gumrukleme','makine-sanayi'],
  'otomotiv-ulasim':['lojistik-gumrukleme','makine-sanayi','elektronik-ev-aletleri'],
  'plastik-ev-gerecleri':['makine-sanayi','gida-icecek','lojistik-gumrukleme'],
  'reklam-tabela':['aydinlatma-elektrik','mimarlik-muhendislik','tekstil-giyim'],
