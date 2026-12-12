@@ -17826,20 +17826,6 @@
     "sector_sr": "Građevinarstvo"
   },
   {
-    "name": "Sonseq Yazılım",
-    "sector": "Bilişim ve Teknoloji",
-    "sector_en": "IT & Technology",
-    "province": "Erzurum",
-    "location": "Kazım Karabekir Paşa Mah. Kongre Cad. No:61, Kongre Özel İdare İş Merkezi Daire:209, Yakutiye, Erzurum",
-    "phone": "+90 540 620 70 70",
-    "email": "bilgi@sonseq.com",
-    "website": "https://sonseq.com/",
-    "profile": "",
-    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
-    "image": "https://sonseq.com/images/services/nextImageExportOptimizer/software-opt-3840.WEBP",
-    "sector_sr": "IT i tehnologija"
-  },
-  {
     "name": "Wesoco Web Yazılım",
     "sector": "Bilişim ve Teknoloji",
     "sector_en": "IT & Technology",
@@ -17852,5 +17838,32 @@
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://samsunwebyazilim.com/assets/refs/web/web-03.png",
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Estaş Eksantrik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sivas",
+    "location": "Şeyh Şamil OSB Mah. Halis Vermezoğlu Cad. No:57, Merkez, Sivas",
+    "phone": "+90 346 218 12 20",
+    "email": "estas@estas.com.tr",
+    "website": "https://estas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://estas.com.tr/images/main-slider/3.jpg",
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Seymen Mobilya · Guzzine",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Trabzon",
+    "location": "Ortahisar Mah. Uzun Sok. No:65/B, Ortahisar, Trabzon",
+    "phone": "+90 532 274 70 48",
+    "email": "info@seymenltdsti.com.tr",
+    "website": "https://seymenltdsti.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://seymenltdsti.com.tr/assets/tv-detay.webp"
   }
 ]

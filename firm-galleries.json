@@ -27936,20 +27936,6 @@
       }
     ]
   },
-  "sonseq yazilim|sonseq.com": {
-    "kind": "project",
-    "source": "https://sonseq.com/",
-    "photos": [
-      {
-        "src": "https://sonseq.com/images/services/nextImageExportOptimizer/software-opt-3840.WEBP",
-        "source": "https://sonseq.com/"
-      },
-      {
-        "src": "https://sonseq.com/images/content/nextImageExportOptimizer/sa-restorasyon-79e83340-3016-4ab1-a758-8fbe6089e7b4-opt-3840.WEBP",
-        "source": "https://sonseq.com/"
-      }
-    ]
-  },
   "wesoco web yazilim|wesoco.com": {
     "kind": "project",
     "source": "https://samsunwebyazilim.com/#referanslar",
@@ -27969,6 +27955,50 @@
       {
         "src": "https://samsunwebyazilim.com/assets/refs/web/web-04.png",
         "source": "https://samsunwebyazilim.com/#referanslar"
+      }
+    ]
+  },
+  "estas eksantrik|estas.com.tr": {
+    "kind": "product",
+    "source": "https://estas.com.tr/",
+    "photos": [
+      {
+        "src": "https://estas.com.tr/images/main-slider/3.jpg",
+        "source": "https://estas.com.tr/"
+      },
+      {
+        "src": "https://estas.com.tr/images/resource/innovator.jpg",
+        "source": "https://estas.com.tr/"
+      },
+      {
+        "src": "https://estas.com.tr/images/main-slider/2.jpg",
+        "source": "https://estas.com.tr/"
+      }
+    ]
+  },
+  "seymen mobilya · guzzine|seymenltdsti.com.tr": {
+    "kind": "project",
+    "source": "https://seymenltdsti.com.tr/",
+    "photos": [
+      {
+        "src": "https://seymenltdsti.com.tr/assets/tv-detay.webp",
+        "source": "https://seymenltdsti.com.tr/"
+      },
+      {
+        "src": "https://seymenltdsti.com.tr/assets/mutfak-banyo.jpg",
+        "source": "https://seymenltdsti.com.tr/"
+      },
+      {
+        "src": "https://seymenltdsti.com.tr/assets/vkn-kahve-kosesi-1.webp",
+        "source": "https://seymenltdsti.com.tr/"
+      },
+      {
+        "src": "https://seymenltdsti.com.tr/assets/lake-vestiyer.webp",
+        "source": "https://seymenltdsti.com.tr/"
+      },
+      {
+        "src": "https://seymenltdsti.com.tr/assets/dolap.jpg",
+        "source": "https://seymenltdsti.com.tr/"
       }
     ]
   }
