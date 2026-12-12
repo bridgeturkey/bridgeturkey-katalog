@@ -20190,5 +20190,24 @@
       "en": "Manufacture and installation of commercial kitchens, stainless service counters and display equipment.",
       "sr": "Proizvodnja i montaža profesionalnih kuhinja, pultova od nerđajućeg čelika i izložbene opreme."
     }
+  },
+  {
+    "name": "BEK Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Mermerli Mah. Ziya Gökalp Cad. No:147/D, Menemen, İzmir",
+    "phone": "+90 551 351 35 93",
+    "email": "info@bekkepenk.com",
+    "website": "https://izmirseksiyonelkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://izmirseksiyonelkapi.com/assets/img/otopark-seksiyonel-kapi-beyaz.webp",
+    "sector_sr": "Vrata",
+    "services": {
+      "tr": "Endüstriyel seksiyonel kapı ve garaj kapısı satışı, montajı ve servisi.",
+      "en": "Sales, installation and servicing of industrial sectional doors and garage doors.",
+      "sr": "Prodaja, montaža i servis industrijskih segmentnih i garažnih vrata."
+    }
   }
 ]
