@@ -18911,5 +18911,24 @@
       "en": "Manufacturing of drip and sprinkler irrigation pipes, coiled PE pipes and electrical conduits.",
       "sr": "Proizvodnja cevi za kap po kap i rasprskivače, PE cevi u koturu i instalacionih cevi."
     }
+  },
+  {
+    "name": "Magnasand",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Kazım Karabekir Mah. Bekir Saydam Cad. No:104/1 Daire:9, Torbalı, İzmir",
+    "phone": "+90 232 999 88 23",
+    "email": "",
+    "website": "https://www.magnasand.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rotafirma.com/assets/catalog/magnasand-heel-sleeve.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Dizlik, omuzluk ve topukluk gibi destek ürünleri.",
+      "en": "Support products such as knee sleeves, shoulder supports and heel sleeves.",
+      "sr": "Potporni proizvodi poput steznika za kolena i ramena i štitnika za pete."
+    }
   }
 ]

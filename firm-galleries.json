@@ -29243,5 +29243,23 @@
         "source": "https://gungorboru.com.tr/topraksiz-tarim-sera-borulari/"
       }
     ]
+  },
+  "magnasand|magnasand.com.tr": {
+    "kind": "product",
+    "source": "https://www.magnasand.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/magnasand-heel-sleeve.webp",
+        "source": "https://www.magnasand.com.tr/dogal-manyetik-kumlu-topukluk"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/magnasand-knee-sleeve.webp",
+        "source": "https://www.magnasand.com.tr/dogal-manyetik-kumlu-dizlik"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/magnasand-shoulder-support.webp",
+        "source": "https://www.magnasand.com.tr/dogal-manyetik-kumlu-omuzluk"
+      }
+    ]
   }
 }
