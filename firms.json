@@ -17594,5 +17594,24 @@
       "en": "Produces and installs concrete paving, curbs and precast infrastructure elements.",
       "sr": "Proizvodi i ugrađuje betonske ploče, ivičnjake i prefabrikovane infrastrukturne elemente."
     }
+  },
+  {
+    "name": "Saray Metal",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İstanbul",
+    "location": "Anadolu Mah. Oktay Sok. No:2-4 A, Arnavutköy, İstanbul",
+    "phone": "+90 535 654 13 36",
+    "email": "satis@saraymetalcelik.com",
+    "website": "https://www.saraymetalcelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.saraymetalcelik.com/images/galeri/saray-metal-villa-arac-giris-kapilari-galeri-05-1280.webp",
+    "sector_sr": "Vrata",
+    "services": {
+      "tr": "Çelik bina ve villa giriş kapılarının atölyede imalatı ve sahada montajı.",
+      "en": "Workshop fabrication and on-site installation of steel building and villa entrance doors.",
+      "sr": "Radionička izrada i montaža čeličnih ulaznih vrata za zgrade i vile."
+    }
   }
 ]

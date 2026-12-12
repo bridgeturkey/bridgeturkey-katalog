@@ -27657,5 +27657,27 @@
         "source": "https://www.tezdoksan.com.tr/"
       }
     ]
+  },
+  "saray metal|saraymetalcelik.com": {
+    "kind": "project",
+    "source": "https://www.saraymetalcelik.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.saraymetalcelik.com/images/galeri/saray-metal-villa-arac-giris-kapilari-galeri-05-1280.webp",
+        "source": "https://www.saraymetalcelik.com/projeler/"
+      },
+      {
+        "src": "https://www.saraymetalcelik.com/images/galeri/saray-metal-villa-arac-giris-kapilari-galeri-07-1280.webp",
+        "source": "https://www.saraymetalcelik.com/projeler/"
+      },
+      {
+        "src": "https://www.saraymetalcelik.com/images/galeri/saray-metal-bina-giris-kapilari-galeri-06-1280.webp",
+        "source": "https://www.saraymetalcelik.com/projeler/"
+      },
+      {
+        "src": "https://www.saraymetalcelik.com/images/galeri/saray-metal-villa-arac-giris-kapilari-galeri-02-1280.webp",
+        "source": "https://www.saraymetalcelik.com/projeler/"
+      }
+    ]
   }
 }
