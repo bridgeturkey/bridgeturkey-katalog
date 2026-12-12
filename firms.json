@@ -19080,5 +19080,24 @@
       "en": "Manufacturing of engine mounts, shock absorber parts and rubber automotive spares.",
       "sr": "Proizvodnja nosača motora, delova amortizera i gumenih auto-delova."
     }
+  },
+  {
+    "name": "Kurtsan Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Çanakkale",
+    "location": "Sakarya Mah. Çan Cad. No:110–112, Biga, Çanakkale",
+    "phone": "+90 547 317 17 00",
+    "email": "kurtsanelektrik@gmail.com",
+    "website": "https://www.kurtsanelektrik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rotafirma.com/assets/catalog/kurtsan-elektrik-pano-bakimi.webp",
+    "sector_sr": "Rasveta i elektrika",
+    "services": {
+      "tr": "Elektrik panosu kurulumu ve bakımı, dış aydınlatma ve elektrikli araç şarj istasyonu kurulumu.",
+      "en": "Electrical panel installation and maintenance, outdoor lighting and electric vehicle charger installation.",
+      "sr": "Ugradnja i održavanje elektro-ormana, spoljna rasveta i ugradnja punjača za električna vozila."
+    }
   }
 ]

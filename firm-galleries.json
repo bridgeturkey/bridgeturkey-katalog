@@ -29433,5 +29433,31 @@
         "source": "https://www.beseka.com/tr"
       }
     ]
+  },
+  "kurtsan elektrik|kurtsanelektrik.com.tr": {
+    "kind": "project",
+    "source": "https://www.kurtsanelektrik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/kurtsan-elektrik-pano-bakimi.webp",
+        "source": "https://www.kurtsanelektrik.com.tr/"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/kurtsan-elektrik-sarj-istasyonu.webp",
+        "source": "https://www.kurtsanelektrik.com.tr/"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/kurtsan-elektrik-endustriyel-pano.webp",
+        "source": "https://www.kurtsanelektrik.com.tr/"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/kurtsan-elektrik-cevre-aydinlatma.webp",
+        "source": "https://www.kurtsanelektrik.com.tr/"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/kurtsan-elektrik-platform-hizmeti.webp",
+        "source": "https://www.kurtsanelektrik.com.tr/"
+      }
+    ]
   }
 }
