@@ -27809,5 +27809,109 @@
         "source": "https://endostallmedikal.com/"
       }
     ]
+  },
+  "f.t. gida · sezi|ftgida.com.tr": {
+    "kind": "product",
+    "source": "https://www.ftgida.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ftgida.com.tr/resource/themes/ftgida/assets/img/slider-01.jpg",
+        "source": "https://www.ftgida.com.tr/"
+      }
+    ]
+  },
+  "gokay tente ve branda|samsundatentebranda.com": {
+    "kind": "project",
+    "source": "https://www.samsundatentebranda.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/c95d87_ae41772488064fbb8673432262355be6~mv2.jpg",
+        "source": "https://www.samsundatentebranda.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/c95d87_f1dc4344567c4c6cbaa6ad07e20d31de~mv2.jpg",
+        "source": "https://www.samsundatentebranda.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/c95d87_c7f095a763054e9ebdcad285bce3a32d~mv2.jpg",
+        "source": "https://www.samsundatentebranda.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/c95d87_2dff88c9104141a69e4185b57bed8b96~mv2.jpg",
+        "source": "https://www.samsundatentebranda.com/"
+      }
+    ]
+  },
+  "kaner tekstil|kanertekstil.com.tr": {
+    "kind": "product",
+    "source": "https://www.kanertekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kanertekstil.com.tr/images/luleburgaz.jpg",
+        "source": "https://www.kanertekstil.com.tr/"
+      },
+      {
+        "src": "https://www.kanertekstil.com.tr/images/slider.jpg",
+        "source": "https://www.kanertekstil.com.tr/"
+      }
+    ]
+  },
+  "efe reklam erzurum|erzurumreklam.net": {
+    "kind": "project",
+    "source": "https://erzurumreklam.net/",
+    "photos": [
+      {
+        "src": "https://erzurumreklam.net/assets/portfolio/ustapilav.jpeg",
+        "source": "https://erzurumreklam.net/"
+      },
+      {
+        "src": "https://erzurumreklam.net/assets/portfolio/Dada%C5%9F%20Asans%C3%B6r.jpeg",
+        "source": "https://erzurumreklam.net/"
+      },
+      {
+        "src": "https://erzurumreklam.net/assets/portfolio/Er%20Zen%20Kuyumculuk.jpeg",
+        "source": "https://erzurumreklam.net/"
+      },
+      {
+        "src": "https://erzurumreklam.net/assets/portfolio/Mones%20Totem.jpeg",
+        "source": "https://erzurumreklam.net/"
+      }
+    ]
+  },
+  "emsas medikal|medikal.emsas-as.com.tr": {
+    "kind": "product",
+    "source": "https://medikal.emsas-as.com.tr/",
+    "photos": [
+      {
+        "src": "https://medikal.emsas-as.com.tr/wp-content/uploads/2022/05/Trombosit-inkubator-trombosit-ajitator-EAJ-L-09.png",
+        "source": "https://medikal.emsas-as.com.tr/"
+      },
+      {
+        "src": "https://medikal.emsas-as.com.tr/wp-content/uploads/2022/05/Kan-Saklama-Dolabi-EKN-600.png",
+        "source": "https://medikal.emsas-as.com.tr/"
+      },
+      {
+        "src": "https://medikal.emsas-as.com.tr/wp-content/uploads/2026/05/ept-6.png",
+        "source": "https://medikal.emsas-as.com.tr/"
+      },
+      {
+        "src": "https://medikal.emsas-as.com.tr/wp-content/uploads/2025/09/EKT-1450-2025-1.png",
+        "source": "https://medikal.emsas-as.com.tr/"
+      },
+      {
+        "src": "https://medikal.emsas-as.com.tr/wp-content/uploads/2022/05/Etuv-Su-Banyosu-ESB-10.png",
+        "source": "https://medikal.emsas-as.com.tr/"
+      }
+    ]
+  },
+  "cubuk led · ikon aydinlatma|cubukled.com": {
+    "kind": "product",
+    "source": "https://cubukled.com/dis-cephe-led-uygulamalari/",
+    "photos": [
+      {
+        "src": "https://cubukled.com/wp-content/uploads/2024/08/ledline-parcalari-1.jpg",
+        "source": "https://cubukled.com/dis-cephe-led-uygulamalari/"
+      }
+    ]
   }
 }

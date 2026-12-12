@@ -17730,5 +17730,85 @@
       "en": "Supply of ENT examination units, endoscopy systems and medical equipment.",
       "sr": "Nabavka ORL jedinica za preglede, endoskopskih sistema i medicinske opreme."
     }
+  },
+  {
+    "name": "F.T. Gıda · Sezi",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Manisa",
+    "location": "Atatürk Mah. (Koşukırı Mevkii) 217. Sok. No:60, Turgutlu, Manisa",
+    "phone": "+90 236 312 97 30",
+    "email": "info@ftgida.com.tr",
+    "website": "https://www.ftgida.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ftgida.com.tr/resource/themes/ftgida/assets/img/slider-01.jpg"
+  },
+  {
+    "name": "Gökay Tente ve Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Samsun",
+    "location": "Samsun",
+    "phone": "+90 539 925 97 05",
+    "email": "",
+    "website": "https://www.samsundatentebranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/c95d87_ae41772488064fbb8673432262355be6~mv2.jpg"
+  },
+  {
+    "name": "Kaner Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kırklareli",
+    "location": "Atatürk Mah. Yeni Sanayi Sitesi Arkası, 1. Bölge Habib Sok. No:5, Lüleburgaz, Kırklareli",
+    "phone": "+90 288 413 22 29",
+    "email": "kanertrakya@kanertekstil.com.tr",
+    "website": "https://www.kanertekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kanertekstil.com.tr/images/luleburgaz.jpg",
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Efe Reklam Erzurum",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Erzurum",
+    "location": "Lalapaşa Mah. Şelale Evler Cad., İdeal Evler Blok No:12, Yakutiye, Erzurum",
+    "phone": "+90 530 255 39 25",
+    "email": "efereklam25@gmail.com",
+    "website": "https://erzurumreklam.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erzurumreklam.net/assets/portfolio/ustapilav.jpeg"
+  },
+  {
+    "name": "Emsaş Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Manisa",
+    "location": "Muradiye Sanayi Bölgesi 28. Sok. No:6, Yunusemre, Manisa",
+    "phone": "+90 236 214 03 96",
+    "email": "info@emsas-as.com.tr",
+    "website": "https://medikal.emsas-as.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medikal.emsas-as.com.tr/wp-content/uploads/2022/05/Trombosit-inkubator-trombosit-ajitator-EAJ-L-09.png",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Çubuk LED · İkon Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kayseri",
+    "location": "Mimarsinan OSB 25. Cad. No:19, Melikgazi, Kayseri",
+    "phone": "+90 554 806 90 64",
+    "email": "info@cubukled.com",
+    "website": "https://cubukled.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cubukled.com/wp-content/uploads/2024/08/ledline-parcalari-1.jpg"
   }
 ]
