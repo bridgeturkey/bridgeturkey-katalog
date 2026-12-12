@@ -31373,5 +31373,49 @@
         "source": "https://www.perkoopbal.com/galeri-listesi"
       }
     ]
+  },
+  "desar mermer|desarmermer.com": {
+    "kind": "product",
+    "source": "https://www.desarmermer.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/9ff805_955cb764c6ec447cb85f5a0ab20a7433%7Emv2.jpg",
+        "source": "https://www.desarmermer.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/9ff805_9dd7b881b42443c3b3269c4063b5fea0~mv2.jpg",
+        "source": "https://www.desarmermer.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/9ff805_d40d8908b57a47b596f5b88f90188e5a~mv2.jpg",
+        "source": "https://www.desarmermer.com/"
+      }
+    ]
+  },
+  "merart stone|merart.com.tr": {
+    "kind": "project",
+    "source": "https://www.merart.com.tr/gorsel-galeri/dis-mekan",
+    "photos": [
+      {
+        "src": "https://www.merart.com.tr/uploads/galeri/dara-castle-2jpg1784200192.jpg",
+        "source": "https://www.merart.com.tr/gorsel-galeri/dis-mekan"
+      },
+      {
+        "src": "https://www.merart.com.tr/uploads/galeri/122-visne-1jpeg1670574351jpg1784200178.jpg",
+        "source": "https://www.merart.com.tr/gorsel-galeri/dis-mekan"
+      },
+      {
+        "src": "https://www.merart.com.tr/uploads/galeri/bk-e1-eightart2jpg1784200185.jpg",
+        "source": "https://www.merart.com.tr/gorsel-galeri/dis-mekan"
+      },
+      {
+        "src": "https://www.merart.com.tr/uploads/galeri/kt-s6-sedir-botan-1jpg1784200198.jpg",
+        "source": "https://www.merart.com.tr/gorsel-galeri/dis-mekan"
+      },
+      {
+        "src": "https://www.merart.com.tr/uploads/galeri/kt-s6-sedir-botan-3jpg1784200199.jpg",
+        "source": "https://www.merart.com.tr/gorsel-galeri/dis-mekan"
+      }
+    ]
   }
 }

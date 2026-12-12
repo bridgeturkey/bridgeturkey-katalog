@@ -20597,5 +20597,43 @@
       "en": "Honeycomb, traditional log-hive honey and strained honey from a Pervari beekeeping cooperative.",
       "sr": "Med u saću, med iz tradicionalnih košnica i ceđeni med iz pčelarske zadruge u Pervariju."
     }
+  },
+  {
+    "name": "Desar Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Adıyaman",
+    "location": "Kaşköy Küme Evleri No:48, Kaşköy, Merkez, Adıyaman",
+    "phone": "+90 532 176 02 39",
+    "email": "",
+    "website": "https://www.desarmermer.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/9ff805_955cb764c6ec447cb85f5a0ab20a7433%7Emv2.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Adıyaman’da Light ve Dark Emperador doğal mermer üretimi.",
+      "en": "Production of Light and Dark Emperador natural marble in Adıyaman.",
+      "sr": "Proizvodnja prirodnog mermera Light i Dark Emperador u Adıyamanu."
+    }
+  },
+  {
+    "name": "Merart Stone",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Batman",
+    "location": "Örmegöze Köyü Organize Sanayi Bölgesi Mevkii 19. Cad. No:7, Beşiri, Batman",
+    "phone": "+90 850 305 31 11",
+    "email": "",
+    "website": "https://www.merart.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.merart.com.tr/uploads/galeri/dara-castle-2jpg1784200192.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "İç ve dış mekânlar için kültür taşı, doğal taş kaplama ve mimari taş ürünleri üretimi.",
+      "en": "Production of cast stone, natural stone cladding and architectural stone products for interiors and exteriors.",
+      "sr": "Proizvodnja dekorativnog kamena, obloga od prirodnog kamena i arhitektonskih kamenih elemenata za enterijere i eksterijere."
+    }
   }
 ]
