@@ -29659,5 +29659,31 @@
         "source": "https://a2reklam.com/galeri/"
       }
     ]
+  },
+  "blue network software|bluenetwork.com.tr": {
+    "kind": "project",
+    "source": "https://bluenetwork.com.tr/projeler/trafiq/index.html",
+    "photos": [
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/blue-network-trafiq-ozet.webp",
+        "source": "https://bluenetwork.com.tr/projeler/trafiq/index.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/blue-network-trafiq-site-listesi.webp",
+        "source": "https://bluenetwork.com.tr/projeler/trafiq/index.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/blue-network-trafiq-isi-haritasi.webp",
+        "source": "https://bluenetwork.com.tr/projeler/trafiq/index.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/blue-network-trafiq-bildirimler.webp",
+        "source": "https://bluenetwork.com.tr/projeler/trafiq/index.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/blue-network-trafiq-hedefler.webp",
+        "source": "https://bluenetwork.com.tr/projeler/trafiq/index.html"
+      }
+    ]
   }
 }

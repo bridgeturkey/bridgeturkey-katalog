@@ -19244,5 +19244,24 @@
       "en": "Illuminated and non-illuminated signs, channel letters, roof signage and vehicle wraps.",
       "sr": "Svetleće i nesvetleće reklame, 3D slova, krovne reklame i brendiranje vozila."
     }
+  },
+  {
+    "name": "Blue Network Software",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Zonguldak",
+    "location": "Zonguldak",
+    "phone": "+90 850 346 44 17",
+    "email": "",
+    "website": "https://bluenetwork.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rotafirma.com/assets/catalog/blue-network-trafiq-ozet.webp",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Kurumsal web ve mobil uygulamalar, özel yazılım ve web analitiği.",
+      "en": "Business websites and mobile apps, custom software and web analytics.",
+      "sr": "Poslovni veb-sajtovi i mobilne aplikacije, softver po meri i veb analitika."
+    }
   }
 ]
