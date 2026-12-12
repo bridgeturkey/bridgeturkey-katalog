@@ -17406,5 +17406,61 @@
       "en": "Indoor and outdoor lighting, LED spotlights and electrical installations.",
       "sr": "Unutrašnja i spoljna rasveta, LED reflektori i elektroinstalacije."
     }
+  },
+  {
+    "name": "Güler Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Tekirdağ",
+    "location": "Veliköy Mah. Dere Cad. B Blok No:4/1, İç Kapı No:110, Çerkezköy, Tekirdağ",
+    "phone": "+90 537 824 40 19",
+    "email": "satis@gulerreklam.com.tr",
+    "website": "https://gulerreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulerreklam.com.tr/img/proje/guler-reklam-magaza-isikli-kutu-harf-01.jpg",
+    "services": {
+      "tr": "Işıklı tabela, totem, dijital baskı ve cephe giydirme uygulamaları.",
+      "en": "Illuminated signs, freestanding signs, digital printing and facade cladding.",
+      "sr": "Svetleće reklame, samostojeći natpisi, digitalna štampa i oblaganje fasada."
+    }
+  },
+  {
+    "name": "Akgün Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İstanbul",
+    "location": "Merdivenköy Mah. Hoşgörü Sok. No:14A, Kadıköy, İstanbul",
+    "phone": "+90 551 340 30 30",
+    "email": "info@akgunnakliyat.com.tr",
+    "website": "https://www.akgunnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akgunnakliyat.com.tr/wp-content/uploads/2026/08/ofis-dis-cepesi.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Evden eve, asansörlü, ofis ve şehirlerarası taşımacılık.",
+      "en": "Home and office moves, lift-assisted moving and intercity transport.",
+      "sr": "Selidbe stanova i kancelarija, selidbe uz pomoć lifta i međugradski prevoz."
+    }
+  },
+  {
+    "name": "Güneyinoks",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Pınar Mah. 19 Mayıs Blv. 1260. Sok., Esilakent Sitesi No:1/H Bodrum Kat, Esenyurt, İstanbul",
+    "phone": "+90 212 237 10 67",
+    "email": "proje@guneyinoks.com",
+    "website": "https://www.guneyinoks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/625e17_a50f80b6beaf4a8591310ff6ef920dff~mv2.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Endüstriyel mutfak tasarımı ve paslanmaz ekipman ile servis tezgâhı üretimi.",
+      "en": "Commercial kitchen design and production of stainless-steel equipment and service counters.",
+      "sr": "Projektovanje profesionalnih kuhinja i proizvodnja opreme od nerđajućeg čelika i uslužnih pultova."
+    }
   }
 ]

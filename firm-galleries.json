@@ -27489,5 +27489,63 @@
         "source": "https://www.nigdeeminelektrik.com/tente/fotograf-galerisi/"
       }
     ]
+  },
+  "guler reklam|gulerreklam.com.tr": {
+    "kind": "project",
+    "source": "https://gulerreklam.com.tr/projelerimiz",
+    "photos": [
+      {
+        "src": "https://gulerreklam.com.tr/img/proje/guler-reklam-magaza-isikli-kutu-harf-01.jpg",
+        "source": "https://gulerreklam.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://gulerreklam.com.tr/img/68d08bfc-6110-40a0-b53e-e14688b13050.jpg",
+        "source": "https://gulerreklam.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://gulerreklam.com.tr/img/7f73365f-8136-42cc-920d-a423c0ae33ea.jpg",
+        "source": "https://gulerreklam.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://gulerreklam.com.tr/img/proje/guler-reklam-eczane-cephe-tabela-01.jpg",
+        "source": "https://gulerreklam.com.tr/projelerimiz"
+      }
+    ]
+  },
+  "akgun nakliyat|akgunnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.akgunnakliyat.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.akgunnakliyat.com.tr/wp-content/uploads/2026/08/ofis-dis-cepesi.webp",
+        "source": "https://www.akgunnakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.akgunnakliyat.com.tr/wp-content/uploads/2026/08/asansorlu-nakliyat-3.webp",
+        "source": "https://www.akgunnakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.akgunnakliyat.com.tr/wp-content/uploads/2026/08/arac-yukleme-2.webp",
+        "source": "https://www.akgunnakliyat.com.tr/galeri/"
+      }
+    ]
+  },
+  "guneyinoks|guneyinoks.com": {
+    "kind": "project",
+    "source": "https://www.guneyinoks.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/625e17_a50f80b6beaf4a8591310ff6ef920dff~mv2.jpg",
+        "source": "https://www.guneyinoks.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/625e17_d36774b7859c46bfbe0eb832e06e588e~mv2.jpg",
+        "source": "https://www.guneyinoks.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/625e17_1a5e9d7a0e82461bb0d17661047a8856~mv2.jpg",
+        "source": "https://www.guneyinoks.com/"
+      }
+    ]
   }
 }
