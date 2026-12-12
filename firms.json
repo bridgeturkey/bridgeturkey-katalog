@@ -18265,5 +18265,134 @@
       "en": "Indoor and outdoor LED fixtures, architectural and industrial lighting solutions.",
       "sr": "Unutrašnje i spoljne LED svetiljke, arhitektonska i industrijska rasveta."
     }
+  },
+  {
+    "name": "UST Bilişim · Kastamonu Tasarım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Kastamonu",
+    "location": "Kuzeykent Mah. Karayılan Sok. No:1A/31, İŞGEM, Merkez, Kastamonu",
+    "phone": "+90 534 943 60 33",
+    "email": "info@ustbilisim.com.tr",
+    "website": "https://ustbilisim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ustbilisim.com.tr/assets/img/ust/projects/2026/derekoy-custom-e-ticaret.webp",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Kurumsal web tasarımı, özel yazılım, e-ticaret ve sunucu hizmetleri.",
+      "en": "Corporate web design, custom software, e-commerce and hosting services.",
+      "sr": "Izrada poslovnih veb-sajtova, prilagođen softver, e-trgovina i hosting."
+    }
+  },
+  {
+    "name": "Akyüz Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İzmir",
+    "location": "Ansızca Kümeevleri No:271/A, Ansızca Köyü, Kemalpaşa, İzmir",
+    "phone": "+90 533 053 08 35",
+    "email": "info@akyuzreklam.com.tr",
+    "website": "https://akyuzreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akyuzreklam.com.tr/wp-content/uploads/2025/01/WhatsApp-Gorsel-2024-11-30-saat-19.39.43_f5baae55-1024x768.jpg",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, totem, dış cephe ve araç giydirme hizmetleri.",
+      "en": "Illuminated signs, channel letters, totems, façade and vehicle wraps.",
+      "sr": "Svetleće table, 3D slova, reklamni totemi i oblaganje fasada i vozila."
+    }
+  },
+  {
+    "name": "Ekin Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "location": "Saray Mah. Keresteciler Sitesi 4. Cad. No:29, Kahramankazan, Ankara",
+    "phone": "+90 312 385 91 41",
+    "email": "bilgi@ekincadir.com.tr",
+    "website": "https://www.hangardepocadir.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hangardepocadir.com.tr/wp-content/uploads/samsun-havza-depo-cadiri-2.jpg",
+    "services": {
+      "tr": "Depo, hangar ve şantiye çadırlarının imalatı ve kurulumu.",
+      "en": "Manufacture and installation of warehouse, hangar and construction-site tents.",
+      "sr": "Proizvodnja i montaža šatora za skladišta, hangare i gradilišta."
+    }
+  },
+  {
+    "name": "Under Cover Pergola",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Ferhatpaşa Mah. Yeditepe Cad. No:109/1 A, Ataşehir, İstanbul",
+    "phone": "+90 532 706 71 72",
+    "email": "info@undercoverpergola.com",
+    "website": "https://www.undercoverpergola.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.undercoverpergola.com/img/bioclimatic-pergola-resim17-710.dfbd6fd8.jpg",
+    "services": {
+      "tr": "Alüminyum ve biyoklimatik pergola, giyotin cam ve zip perde sistemleri.",
+      "en": "Aluminium and bioclimatic pergolas, vertical sliding glass and zip screen systems.",
+      "sr": "Aluminijumske i bioklimatske pergole, vertikalno klizno staklo i ZIP zavese."
+    }
+  },
+  {
+    "name": "Mattaş Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Barakfakih OSB Vatan Cad. No:82, Kestel, Bursa",
+    "phone": "+90 224 384 14 10",
+    "email": "info@mattas.com.tr",
+    "website": "https://mattas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mattas.com.tr/wp-content/uploads/2020/07/Expressonist-1-800x800.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Paslanmaz çelik mutfak ekipmanları, soğuk odalar ve anahtar teslim yemekhane projeleri.",
+      "en": "Stainless steel kitchen equipment, cold rooms and turnkey canteen projects.",
+      "sr": "Oprema za kuhinje od nerđajućeg čelika, rashladne komore i kompletni projekti menzi."
+    }
+  },
+  {
+    "name": "Atlantik Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "İstanbul",
+    "location": "Yakuplu Mah. 61. Sok. No:2, Atlantik Plaza Kat:3 Daire:5, Beylikdüzü, İstanbul",
+    "phone": "+90 212 244 63 10",
+    "email": "",
+    "website": "https://atlantikmakina.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atlantikmakina.com.tr/uploads/content/default-slugimage_1tr_1793611324.webp",
+    "services": {
+      "tr": "Endüstriyel çamaşırhane ve kuru temizleme ekipmanları, projelendirme ve teknik servis.",
+      "en": "Industrial laundry and dry-cleaning equipment, project design and technical support.",
+      "sr": "Industrijska oprema za vešeraje i hemijsko čišćenje, projektovanje i tehnička podrška."
+    }
+  },
+  {
+    "name": "May Global Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Prof. Dr. Ahmet Taner Kışlalı Mah. 2762. Cad. No:61, Çankaya, Ankara",
+    "phone": "+90 312 446 18 88",
+    "email": "info@mayglobal.com.tr",
+    "website": "https://www.mayglobal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mayglobal.com.tr/wp-content/uploads/elementor/thumbs/image-001-min-pnp5gbts5kmojo8szlyuptw6oxiliko5whlr72lips.png",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Sağlık kuruluşlarına tıbbi cihaz, yara bakım ve medikal sarf malzemesi tedariki.",
+      "en": "Supply of medical devices, wound-care products and medical consumables to healthcare organizations.",
+      "sr": "Snabdevanje zdravstvenih ustanova medicinskim uređajima, proizvodima za negu rana i potrošnim materijalom."
+    }
   }
 ]
