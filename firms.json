@@ -19690,5 +19690,98 @@
       "en": "Crushing, screening and washing machinery and plants for stone and minerals.",
       "sr": "Mašine i postrojenja za drobljenje, prosejavanje i pranje kamena i minerala."
     }
+  },
+  {
+    "name": "Batman Konteyner",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Batman",
+    "location": "Organize Sanayi Bölgesi 1. Cad. No:29, Merkez, Batman",
+    "phone": "+90 532 610 42 10",
+    "email": "",
+    "website": "https://www.batmankonteyner.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.batmankonteyner.com/assets/prefabrik-ev-verandali-CGDDM_6D.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Konteyner ve prefabrik yapı üretimi ve montajı.",
+      "en": "Manufacture and installation of containers and prefabricated buildings.",
+      "sr": "Proizvodnja i montaža kontejnera i montažnih objekata."
+    }
+  },
+  {
+    "name": "Saskom Teknik Hırdavat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Batman",
+    "location": "Cumhuriyet Mah. Ahmet Arif Blv. No:2/24, Merkez, Batman",
+    "phone": "+90 488 213 83 53",
+    "email": "info@saskom.com.tr",
+    "website": "https://saskom.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://saskom.com.tr/img/anasayfa/saskomfirmaAnaResim.webp",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "İnşaat malzemeleri, teknik hırdavat ve el aletleri tedariki.",
+      "en": "Supply of building materials, hardware and hand tools.",
+      "sr": "Nabavka građevinskog materijala, tehničke robe i ručnog alata."
+    }
+  },
+  {
+    "name": "Batman Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Batman",
+    "location": "Şafak Mah. 3414. Sok. No:5, Merkez, Batman",
+    "phone": "+90 507 696 11 01",
+    "email": "batmantabelaa@gmail.com",
+    "website": "https://www.batmantabela.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.batmantabela.com/trex/assets/img/projeler/2821328038.jpg",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela, kutu harf, totem ve cephe uygulamaları.",
+      "en": "Illuminated and non-illuminated signs, channel letters, pylons and façade applications.",
+      "sr": "Svetleće i nesvetleće reklame, reljefna slova, reklamni stubovi i obloge fasada."
+    }
+  },
+  {
+    "name": "Stillay Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Düzce",
+    "location": "Merkez Mah. Kumbaşı Cad. No:8, Gümüşova, Düzce",
+    "phone": "+90 380 731 28 00",
+    "email": "info@stillay.com.tr",
+    "website": "https://stillay.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://stillay.com.tr/yonetim/images/c1d4fa3ec3c6.jpg",
+    "services": {
+      "tr": "Mobilya için dekoratif ve akrilik paneller ile dolap kapakları üretimi.",
+      "en": "Manufacture of decorative and acrylic furniture panels and cabinet doors.",
+      "sr": "Proizvodnja dekorativnih i akrilnih ploča za nameštaj i frontova za ormare."
+    }
+  },
+  {
+    "name": "Larin Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İzmir",
+    "location": "İzmir",
+    "phone": "+90 553 053 02 76",
+    "email": "iletisim@larinyazilim.com.tr",
+    "website": "https://larinyazilim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://larinyazilim.com.tr/assets/desktop-warehouse-stock.png",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Üretim, stok, depo ve maliyet süreçleri için ERP yazılımı.",
+      "en": "ERP software for manufacturing, inventory, warehousing and costing.",
+      "sr": "ERP softver za proizvodnju, zalihe, skladištenje i obračun troškova."
+    }
   }
 ]

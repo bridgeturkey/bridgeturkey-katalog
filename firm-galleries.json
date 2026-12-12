@@ -30251,5 +30251,123 @@
         "source": "https://www.celikmakine.com/tr/urunlerimiz.html"
       }
     ]
+  },
+  "batman konteyner|batmankonteyner.com": {
+    "kind": "project",
+    "source": "https://www.batmankonteyner.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.batmankonteyner.com/assets/prefabrik-ev-verandali-CGDDM_6D.jpg",
+        "source": "https://www.batmankonteyner.com/projeler"
+      },
+      {
+        "src": "https://www.batmankonteyner.com/assets/konteyner-30m2-a-DiKce3fk.jpg",
+        "source": "https://www.batmankonteyner.com/projeler"
+      },
+      {
+        "src": "https://www.batmankonteyner.com/assets/depo-isyeri-Be7L4BE8.jpg",
+        "source": "https://www.batmankonteyner.com/projeler"
+      },
+      {
+        "src": "https://www.batmankonteyner.com/assets/konteyner-ofis-iki-katli-YGz3eitS.jpg",
+        "source": "https://www.batmankonteyner.com/projeler"
+      },
+      {
+        "src": "https://www.batmankonteyner.com/assets/bufe-kavisli-nsKfhDdH.jpg",
+        "source": "https://www.batmankonteyner.com/projeler"
+      },
+      {
+        "src": "https://www.batmankonteyner.com/assets/mobil-konteyner-atolye-BbQFdHM1.jpg",
+        "source": "https://www.batmankonteyner.com/projeler"
+      }
+    ]
+  },
+  "saskom teknik hirdavat|saskom.com.tr": {
+    "kind": "project",
+    "source": "https://saskom.com.tr/Galeri/Picture",
+    "photos": [
+      {
+        "src": "https://saskom.com.tr/img/anasayfa/saskomfirmaAnaResim.webp",
+        "source": "https://saskom.com.tr/Galeri/Picture"
+      },
+      {
+        "src": "https://saskom.com.tr/Temp/img/Galeri/f1f9aad66b0a4275828f66517d23e65a.jpeg",
+        "source": "https://saskom.com.tr/Galeri/Picture"
+      },
+      {
+        "src": "https://saskom.com.tr/Temp/img/Galeri/cc83ef32fcba4ac2b3b15b1bf421bf08.jpeg",
+        "source": "https://saskom.com.tr/Galeri/Picture"
+      },
+      {
+        "src": "https://saskom.com.tr/Temp/img/Galeri/9532164e2b6b460ebbcccf5165506134.jpeg",
+        "source": "https://saskom.com.tr/Galeri/Picture"
+      },
+      {
+        "src": "https://saskom.com.tr/Temp/img/Galeri/cff8be4825de420e92c109bdde8ac186.jpeg",
+        "source": "https://saskom.com.tr/Galeri/Picture"
+      }
+    ]
+  },
+  "batman tabela|batmantabela.com": {
+    "kind": "project",
+    "source": "https://www.batmantabela.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.batmantabela.com/trex/assets/img/projeler/2821328038.jpg",
+        "source": "https://www.batmantabela.com/projeler"
+      },
+      {
+        "src": "https://www.batmantabela.com/trex/assets/img/projeler/2581529018.jpg",
+        "source": "https://www.batmantabela.com/projeler"
+      },
+      {
+        "src": "https://www.batmantabela.com/trex/assets/img/projeler/2529727992.jpg",
+        "source": "https://www.batmantabela.com/projeler"
+      },
+      {
+        "src": "https://www.batmantabela.com/trex/assets/img/projeler/2459930299.jpg",
+        "source": "https://www.batmantabela.com/projeler"
+      },
+      {
+        "src": "https://www.batmantabela.com/trex/assets/img/projeler/2484829809.jpg",
+        "source": "https://www.batmantabela.com/projeler"
+      },
+      {
+        "src": "https://www.batmantabela.com/trex/assets/img/projeler/2639630302.jpg",
+        "source": "https://www.batmantabela.com/projeler"
+      }
+    ]
+  },
+  "stillay mobilya|stillay.com.tr": {
+    "kind": "product",
+    "source": "https://stillay.com.tr/",
+    "photos": [
+      {
+        "src": "https://stillay.com.tr/yonetim/images/c1d4fa3ec3c6.jpg",
+        "source": "https://stillay.com.tr/"
+      },
+      {
+        "src": "https://stillay.com.tr/yonetim/images/e0e7ddba7d6e.jpg",
+        "source": "https://stillay.com.tr/"
+      },
+      {
+        "src": "https://stillay.com.tr/yonetim/images/23ecb05156be.jpg",
+        "source": "https://stillay.com.tr/"
+      }
+    ]
+  },
+  "larin yazilim|larinyazilim.com.tr": {
+    "kind": "product",
+    "source": "https://larinyazilim.com.tr/",
+    "photos": [
+      {
+        "src": "https://larinyazilim.com.tr/assets/desktop-warehouse-stock.png",
+        "source": "https://larinyazilim.com.tr/"
+      },
+      {
+        "src": "https://larinyazilim.com.tr/assets/desktop-cost-analysis.png",
+        "source": "https://larinyazilim.com.tr/"
+      }
+    ]
   }
 }
