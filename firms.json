@@ -20209,5 +20209,61 @@
       "en": "Sales, installation and servicing of industrial sectional doors and garage doors.",
       "sr": "Prodaja, montaža i servis industrijskih segmentnih i garažnih vrata."
     }
+  },
+  {
+    "name": "Sky Grup",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Muğla",
+    "location": "Patlangıç Mah. Baha Şıkman Cad. No:155/A, Fethiye, Muğla",
+    "phone": "+90 532 777 03 77",
+    "email": "info@sky-grup.com",
+    "website": "https://sky-grup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sky-grup.com/assets/images/isler/bioclimatic-pergola/bioclimatic-pergola-sky-grup-01.jpg",
+    "services": {
+      "tr": "Bioklimatik pergola, tente ve dış mekân cam sistemleri üretimi ve montajı.",
+      "en": "Manufacture and installation of bioclimatic pergolas, awnings and outdoor glazing.",
+      "sr": "Proizvodnja i ugradnja bioklimatskih pergola, tendi i staklenih sistema za spoljne prostore."
+    }
+  },
+  {
+    "name": "Kayden Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Denizli",
+    "location": "Şemikler Mah. 4804. Sok. No:142/6, Merkezefendi, Denizli",
+    "phone": "+90 507 079 37 39",
+    "email": "info@kaydenyazilim.com",
+    "website": "https://kaydenyazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaydenyazilim.com/assets/dash-harita.png",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Netsis ERP danışmanlığı, özel yazılım ve raporlama entegrasyonları.",
+      "en": "Netsis ERP consulting, custom software and reporting integrations.",
+      "sr": "Netsis ERP konsalting, razvoj softvera po meri i integracija izveštavanja."
+    }
+  },
+  {
+    "name": "Reform Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Gülbahçe Mah. Vardar Cad. No:135, Osmangazi, Bursa",
+    "phone": "+90 534 216 84 55",
+    "email": "info@reformsogutma.com",
+    "website": "https://reformsogutma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://reformsogutma.com/wp-content/uploads/2024/03/pastane-teshir-dolaplari-06-1.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Pastane ve marketler için ticari soğutma, teşhir dolapları ve mutfak uygulamaları.",
+      "en": "Commercial refrigeration, display cabinets and kitchen installations for bakeries and markets.",
+      "sr": "Komercijalno hlađenje, vitrine i opremanje kuhinja za pekare i markete."
+    }
   }
 ]

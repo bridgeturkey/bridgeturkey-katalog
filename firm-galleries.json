@@ -30919,5 +30919,67 @@
         "source": "https://izmirseksiyonelkapi.com/#galeri"
       }
     ]
+  },
+  "sky grup|sky-grup.com": {
+    "kind": "project",
+    "source": "https://sky-grup.com/galeri",
+    "photos": [
+      {
+        "src": "https://sky-grup.com/assets/images/isler/bioclimatic-pergola/bioclimatic-pergola-sky-grup-01.jpg",
+        "source": "https://sky-grup.com/galeri"
+      },
+      {
+        "src": "https://sky-grup.com/assets/images/isler/bioclimatic-pergola/bioclimatic-pergola-sky-grup-03.jpg",
+        "source": "https://sky-grup.com/galeri"
+      },
+      {
+        "src": "https://sky-grup.com/assets/images/isler/bioclimatic-pergola/bioclimatic-pergola-sky-grup-04.jpg",
+        "source": "https://sky-grup.com/galeri"
+      },
+      {
+        "src": "https://sky-grup.com/assets/images/isler/bioclimatic-pergola/bioclimatic-pergola-sky-grup-07.jpg",
+        "source": "https://sky-grup.com/galeri"
+      }
+    ]
+  },
+  "kayden yazilim|kaydenyazilim.com": {
+    "kind": "project",
+    "source": "https://kaydenyazilim.com/projeler.html",
+    "photos": [
+      {
+        "src": "https://kaydenyazilim.com/assets/dash-harita.png",
+        "source": "https://kaydenyazilim.com/projeler.html"
+      },
+      {
+        "src": "https://kaydenyazilim.com/assets/uretim-gantt.png",
+        "source": "https://kaydenyazilim.com/projeler.html"
+      }
+    ]
+  },
+  "reform sogutma|reformsogutma.com": {
+    "kind": "project",
+    "source": "https://reformsogutma.com/unlu-mamul-uygulamalari/",
+    "photos": [
+      {
+        "src": "https://reformsogutma.com/wp-content/uploads/2024/03/pastane-teshir-dolaplari-06-1.jpg",
+        "source": "https://reformsogutma.com/unlu-mamul-uygulamalari/"
+      },
+      {
+        "src": "https://reformsogutma.com/wp-content/uploads/2024/03/663c9b42e8.jpg",
+        "source": "https://reformsogutma.com/unlu-mamul-uygulamalari/"
+      },
+      {
+        "src": "https://reformsogutma.com/wp-content/uploads/2024/03/alsancak-unlu-mamulleri-urla_2429.jpg",
+        "source": "https://reformsogutma.com/unlu-mamul-uygulamalari/"
+      },
+      {
+        "src": "https://reformsogutma.com/wp-content/uploads/2024/03/fb9c806461.jpg",
+        "source": "https://reformsogutma.com/unlu-mamul-uygulamalari/"
+      },
+      {
+        "src": "https://reformsogutma.com/wp-content/uploads/2024/03/termokrom-pastane-teshir-11-1.jpg",
+        "source": "https://reformsogutma.com/unlu-mamul-uygulamalari/"
+      }
+    ]
   }
 }
