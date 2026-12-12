@@ -27467,5 +27467,27 @@
         "source": "https://hisiroglu.com.tr/"
       }
     ]
+  },
+  "emin elektrik|nigdeeminelektrik.com": {
+    "kind": "project",
+    "source": "https://www.nigdeeminelektrik.com/tente/fotograf-galerisi/",
+    "photos": [
+      {
+        "src": "https://www.nigdeeminelektrik.com/modules/gallery/galleries/folio/IMG_3CCCF7-89358D-66993B-BEF30D-20DB31-BCE938.jpeg",
+        "source": "https://www.nigdeeminelektrik.com/tente/fotograf-galerisi/"
+      },
+      {
+        "src": "https://www.nigdeeminelektrik.com/modules/gallery/galleries/folio/IMG_5AC889-46C013-71B657-B0F038-2126FD-A57561.jpeg",
+        "source": "https://www.nigdeeminelektrik.com/tente/fotograf-galerisi/"
+      },
+      {
+        "src": "https://www.nigdeeminelektrik.com/modules/gallery/galleries/folio/IMG_A5BE28-F1FE76-E52047-995382-129FE3-58865B.jpeg",
+        "source": "https://www.nigdeeminelektrik.com/tente/fotograf-galerisi/"
+      },
+      {
+        "src": "https://www.nigdeeminelektrik.com/modules/gallery/galleries/folio/IMG_0A8D03-9F7E1C-5AC59C-6AE133-2999C9-BEA694.jpeg",
+        "source": "https://www.nigdeeminelektrik.com/tente/fotograf-galerisi/"
+      }
+    ]
   }
 }

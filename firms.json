@@ -17388,5 +17388,23 @@
       "en": "Produces Çorum roasted chickpeas and sells nuts, dragees and Turkish delight.",
       "sr": "Proizvodnja pečenih leblebija iz Čoruma i prodaja orašastih plodova, dražeja i ratluka."
     }
+  },
+  {
+    "name": "Emin Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Niğde",
+    "location": "Çayır Mah., Mustafa Üçler Cad. No:6–10, Merkez, Niğde",
+    "phone": "+90 543 501 45 34",
+    "email": "",
+    "website": "https://www.nigdeeminelektrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nigdeeminelektrik.com/modules/gallery/galleries/folio/IMG_3CCCF7-89358D-66993B-BEF30D-20DB31-BCE938.jpeg",
+    "services": {
+      "tr": "İç ve dış mekân aydınlatması, LED spot ve elektrik tesisatı uygulamaları.",
+      "en": "Indoor and outdoor lighting, LED spotlights and electrical installations.",
+      "sr": "Unutrašnja i spoljna rasveta, LED reflektori i elektroinstalacije."
+    }
   }
 ]
