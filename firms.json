@@ -20451,5 +20451,60 @@
       "en": "Industrial electronic control devices, load cells and sensors.",
       "sr": "Industrijski elektronski kontroleri, merne ćelije i senzori."
     }
+  },
+  {
+    "name": "Anatolia LED",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kocaeli",
+    "location": "Atatürk Mah. Turnaoğlu Cad. No:52, İzmit, Kocaeli",
+    "phone": "+90 262 239 14 08",
+    "email": "",
+    "website": "https://www.anatolialed.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.anatolialed.com/wp-content/uploads/2025/07/WhatsApp-Gorsel-2025-03-10-saat-20.12.59_18d406a0.jpg",
+    "sector_sr": "Rasveta i elektrika",
+    "services": {
+      "tr": "Dış mekân aydınlatma direkleri ve belediye uygulamaları.",
+      "en": "Outdoor lighting poles and municipal lighting projects.",
+      "sr": "Stubovi za spoljnu rasvetu i projekti javne rasvete."
+    }
+  },
+  {
+    "name": "Byte Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Armağanevler Mah. Sırt Sok. No:117, Ümraniye, İstanbul",
+    "phone": "+90 216 443 29 83",
+    "email": "info@byteelektronik.com.tr",
+    "website": "https://www.byteelektronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.byteelektronik.com.tr/content/base/sirket/large/4.jpg",
+    "services": {
+      "tr": "Elektronik kart dizgi, montaj ve test hizmetleri.",
+      "en": "Electronic board assembly and testing services.",
+      "sr": "Montaža i ispitivanje elektronskih ploča."
+    }
+  },
+  {
+    "name": "Ansu Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Antalya",
+    "location": "Altınova Sinan Mah. Serik Cad. No:145/1, Kepez, Antalya",
+    "phone": "+90 242 340 10 30",
+    "email": "info@ansugida.com",
+    "website": "https://ansugida.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ansugida.com/wp-content/uploads/2025/06/ansu_gida_tahin_.jpg",
+    "services": {
+      "tr": "Reçel, tahin ve pekmez üretimi.",
+      "en": "Production of jams, tahini and molasses.",
+      "sr": "Proizvodnja džemova, tahinija i melase."
+    }
   }
 ]

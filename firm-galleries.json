@@ -31217,5 +31217,63 @@
         "source": "https://www.elderelectronics.com/index.html"
       }
     ]
+  },
+  "anatolia led|anatolialed.com": {
+    "kind": "project",
+    "source": "https://www.anatolialed.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.anatolialed.com/wp-content/uploads/2025/07/WhatsApp-Gorsel-2025-03-10-saat-20.12.59_18d406a0.jpg",
+        "source": "https://www.anatolialed.com/projeler/"
+      },
+      {
+        "src": "https://www.anatolialed.com/wp-content/uploads/2026/04/IMG_20220930_222327_317-scaled.jpg",
+        "source": "https://www.anatolialed.com/projeler/"
+      },
+      {
+        "src": "https://www.anatolialed.com/wp-content/uploads/2026/04/1669187930157.jpg",
+        "source": "https://www.anatolialed.com/projeler/"
+      }
+    ]
+  },
+  "byte elektronik|byteelektronik.com.tr": {
+    "kind": "project",
+    "source": "https://www.byteelektronik.com.tr/page/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.byteelektronik.com.tr/content/base/sirket/large/4.jpg",
+        "source": "https://www.byteelektronik.com.tr/page/hakkimizda"
+      },
+      {
+        "src": "https://www.byteelektronik.com.tr/content/base/sirket/large/3.jpg",
+        "source": "https://www.byteelektronik.com.tr/page/hakkimizda"
+      },
+      {
+        "src": "https://www.byteelektronik.com.tr/content/base/sirket/large/6.jpg",
+        "source": "https://www.byteelektronik.com.tr/page/hakkimizda"
+      },
+      {
+        "src": "https://www.byteelektronik.com.tr/content/base/sirket/large/9.jpg",
+        "source": "https://www.byteelektronik.com.tr/page/hakkimizda"
+      }
+    ]
+  },
+  "ansu gida|ansugida.com": {
+    "kind": "product",
+    "source": "https://ansugida.com/",
+    "photos": [
+      {
+        "src": "https://ansugida.com/wp-content/uploads/2025/06/ansu_gida_tahin_.jpg",
+        "source": "https://ansugida.com/"
+      },
+      {
+        "src": "https://ansugida.com/wp-content/uploads/2025/06/ansu_gida_pekmez_.jpg",
+        "source": "https://ansugida.com/"
+      },
+      {
+        "src": "https://ansugida.com/wp-content/uploads/2025/06/cilek_receli_ansu_gida.jpg",
+        "source": "https://ansugida.com/"
+      }
+    ]
   }
 }
