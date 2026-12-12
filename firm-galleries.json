@@ -30527,5 +30527,45 @@
         "source": "https://bysurotomatikkapi.com/projeler/"
       }
     ]
+  },
+  "bbc yapi muhendislik|bbcmuhendislik.com.tr": {
+    "kind": "project",
+    "source": "https://bbcmuhendislik.com.tr/#projects",
+    "photos": [
+      {
+        "src": "https://bbcmuhendislik.com.tr/wp-content/uploads/2026/10/discephe.jpeg",
+        "source": "https://bbcmuhendislik.com.tr/#projects"
+      },
+      {
+        "src": "https://bbcmuhendislik.com.tr/wp-content/uploads/2026/10/kilic.jpeg",
+        "source": "https://bbcmuhendislik.com.tr/#projects"
+      },
+      {
+        "src": "https://bbcmuhendislik.com.tr/wp-content/uploads/2026/10/fix.jpeg",
+        "source": "https://bbcmuhendislik.com.tr/#projects"
+      },
+      {
+        "src": "https://bbcmuhendislik.com.tr/wp-content/uploads/2026/10/manas.jpeg",
+        "source": "https://bbcmuhendislik.com.tr/#projects"
+      }
+    ]
+  },
+  "karvar insaat|karvar.com.tr": {
+    "kind": "project",
+    "source": "https://www.karvar.com.tr/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/4a57af_6eb639b4f5b04827bb025b666309a815~mv2.jpg/v1/fit/w_960,h_851,q_90,enc_avif,quality_auto/4a57af_6eb639b4f5b04827bb025b666309a815~mv2.jpg",
+        "source": "https://www.karvar.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/4a57af_fb5796690d744d52b9ab6b0189ff23ef~mv2.jpg/v1/fill/w_480,h_320,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0625_JPG.jpg",
+        "source": "https://www.karvar.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/4a57af_7d1b460662a746ac8ea34e2adc8caac4~mv2.jpg/v1/fit/w_480,h_863,q_90,enc_avif,quality_auto/4a57af_7d1b460662a746ac8ea34e2adc8caac4~mv2.jpg",
+        "source": "https://www.karvar.com.tr/"
+      }
+    ]
   }
 }

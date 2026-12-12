@@ -19916,5 +19916,43 @@
       "en": "Industrial sectional doors, automatic doors and loading dock installations.",
       "sr": "Industrijska segmentna vrata, automatska vrata i ugradnja utovarnih rampi."
     }
+  },
+  {
+    "name": "BBC Yapı Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Adıyaman",
+    "location": "Atatürk Blv. No:12, Merkez, Adıyaman",
+    "phone": "+90 546 543 95 99",
+    "email": "info@bbcmuhendislik.com.tr",
+    "website": "https://bbcmuhendislik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bbcmuhendislik.com.tr/wp-content/uploads/2026/10/discephe.jpeg",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Statik proje, mimari tasarım ve yapı mühendisliği hizmetleri.",
+      "en": "Structural design, architectural design and construction engineering services.",
+      "sr": "Projektovanje konstrukcija, arhitektonsko projektovanje i građevinsko inženjerstvo."
+    }
+  },
+  {
+    "name": "Karvar İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Adıyaman",
+    "location": "Siteler Mah. Atatürk Blv. No:421/1A, Merkez, Adıyaman",
+    "phone": "+90 532 314 31 12",
+    "email": "karvar.insaat@gmail.com",
+    "website": "https://www.karvar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/4a57af_6eb639b4f5b04827bb025b666309a815~mv2.jpg/v1/fit/w_960,h_851,q_90,enc_avif,quality_auto/4a57af_6eb639b4f5b04827bb025b666309a815~mv2.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Konut inşaatı, yerinde dönüşüm ve yapı güçlendirme.",
+      "en": "Residential construction, on-site redevelopment and structural strengthening.",
+      "sr": "Stambena izgradnja, obnova na postojećoj lokaciji i ojačanje konstrukcija."
+    }
   }
 ]
