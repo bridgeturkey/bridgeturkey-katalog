@@ -18766,5 +18766,59 @@
       "en": "Illuminated signs, channel letters, pylon signs and facade cladding.",
       "sr": "Svetleće reklame, reljefna slova, reklamni piloni i obloge fasada."
     }
+  },
+  {
+    "name": "DMD Diamond",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Iğdır",
+    "location": "Çalpala Mah. Iğdır OSB 2. Etap No:47, Merkez, Iğdır",
+    "phone": "+90 530 918 44 54",
+    "email": "satisplanlama@dmddiamond.com.tr",
+    "website": "https://dmddiamond.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rotafirma.com/assets/catalog/dmd-diamond-showroom.webp",
+    "services": {
+      "tr": "İç mekân kapısı, mobilya kapağı ve banyo dolabı üretimi.",
+      "en": "Manufacturing of interior doors, cabinet fronts and bathroom furniture.",
+      "sr": "Proizvodnja unutrašnjih vrata, frontova za nameštaj i kupatilskih ormarića."
+    }
+  },
+  {
+    "name": "Bostanlar Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Yalova",
+    "location": "Kirazlı Sanayi Sitesi 3. Yol No:1–3–5, Merkez, Yalova",
+    "phone": "+90 533 458 13 76",
+    "email": "",
+    "website": "https://bostanlarmobilya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bostanlarmobilya.com.tr/uploads/documents/20141028_193629.jpg",
+    "services": {
+      "tr": "Özel ölçü mobilya, mutfak dolabı, ahşap işçiliği ve iç mekân uygulamaları.",
+      "en": "Custom furniture, kitchen cabinetry, woodworking and interior installations.",
+      "sr": "Nameštaj po meri, kuhinjski elementi, obrada drveta i uređenje enterijera."
+    }
+  },
+  {
+    "name": "Altınökçe Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Nevşehir",
+    "location": "Merkez, Nevşehir",
+    "phone": "+90 384 212 23 56",
+    "email": "info@altinokcebranda.com",
+    "website": "https://www.altinokcebranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.altinokcebranda.com/resim/reklam/pergole-sistem-7.jpg",
+    "services": {
+      "tr": "Raylı tente, pergola, özel çadır ve araç brandası uygulamaları.",
+      "en": "Retractable awnings, pergolas, custom tents and vehicle covers.",
+      "sr": "Klizne tende, pergole, šatori po meri i cerade za vozila."
+    }
   }
 ]

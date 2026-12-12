@@ -29055,5 +29055,83 @@
         "source": "https://hazarreklam.com/pages/galeri"
       }
     ]
+  },
+  "dmd diamond|dmddiamond.com.tr": {
+    "kind": "project",
+    "source": "https://dmddiamond.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/dmd-diamond-showroom.webp",
+        "source": "https://dmddiamond.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/dmd-diamond-doors.webp",
+        "source": "https://dmddiamond.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/dmd-diamond-bathroom.webp",
+        "source": "https://dmddiamond.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/dmd-diamond-factory.webp",
+        "source": "https://dmddiamond.com.tr/galeri.html"
+      },
+      {
+        "src": "https://www.rotafirma.com/assets/catalog/dmd-diamond-workshop.webp",
+        "source": "https://dmddiamond.com.tr/galeri.html"
+      }
+    ]
+  },
+  "bostanlar mobilya|bostanlarmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://bostanlarmobilya.com.tr/ic-mimari-uygulamalar",
+    "photos": [
+      {
+        "src": "https://bostanlarmobilya.com.tr/uploads/documents/20141028_193629.jpg",
+        "source": "https://bostanlarmobilya.com.tr/ic-mimari-uygulamalar"
+      },
+      {
+        "src": "https://bostanlarmobilya.com.tr/uploads/documents/20140531_220802.jpg",
+        "source": "https://bostanlarmobilya.com.tr/ic-mimari-uygulamalar"
+      },
+      {
+        "src": "https://bostanlarmobilya.com.tr/uploads/documents/20140313_195604.jpg",
+        "source": "https://bostanlarmobilya.com.tr/ic-mimari-uygulamalar"
+      },
+      {
+        "src": "https://bostanlarmobilya.com.tr/uploads/documents/img-20190216-wa0011.jpg",
+        "source": "https://bostanlarmobilya.com.tr/ic-mimari-uygulamalar"
+      },
+      {
+        "src": "https://bostanlarmobilya.com.tr/uploads/documents/20141226_100648.jpg",
+        "source": "https://bostanlarmobilya.com.tr/ic-mimari-uygulamalar"
+      }
+    ]
+  },
+  "altinokce branda|altinokcebranda.com": {
+    "kind": "project",
+    "source": "https://www.altinokcebranda.com/",
+    "photos": [
+      {
+        "src": "https://www.altinokcebranda.com/resim/reklam/pergole-sistem-7.jpg",
+        "source": "https://www.altinokcebranda.com/"
+      },
+      {
+        "src": "https://www.altinokcebranda.com/resim/reklam/pergole-sistem-3.jpg",
+        "source": "https://www.altinokcebranda.com/"
+      },
+      {
+        "src": "https://www.altinokcebranda.com/resim/reklam/pergole-sistem-5%20%281%29.jpg",
+        "source": "https://www.altinokcebranda.com/"
+      },
+      {
+        "src": "https://www.altinokcebranda.com/resim/reklam/cam-balkon-sistemleri.jpg",
+        "source": "https://www.altinokcebranda.com/"
+      },
+      {
+        "src": "https://www.altinokcebranda.com/resim/reklam/pergole-sistem-8.jpg",
+        "source": "https://www.altinokcebranda.com/"
+      }
+    ]
   }
 }
