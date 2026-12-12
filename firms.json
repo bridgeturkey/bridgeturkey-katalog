@@ -19171,5 +19171,78 @@
       "en": "Sign manufacturing, digital printing, façade graphics and branch fit-outs.",
       "sr": "Izrada reklama, digitalna štampa, brendiranje fasada i opremanje poslovnica."
     }
+  },
+  {
+    "name": "Bakraç Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Amasya",
+    "location": "Boğazköy Mah. Yavuz Sultan Selim Cad. No:27/1, Merkez, Amasya",
+    "phone": "+90 358 233 81 00",
+    "email": "bakrac@bakrac.com.tr",
+    "website": "https://www.fimar.com.tr/sektorler/sut-gida/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fimar.com.tr/assets/media/gallery/08-bakrac-sut-fabrikasi-havadan-01.webp",
+    "services": {
+      "tr": "Süt, ayran, yoğurt, peynir ve tereyağı üretimi.",
+      "en": "Production of milk, ayran, yogurt, cheese and butter.",
+      "sr": "Proizvodnja mleka, ajrana, jogurta, sira i maslaca."
+    }
+  },
+  {
+    "name": "Hayalim Dekor",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bingöl",
+    "location": "Ekinyolu Yeni Sanayi Sitesi 3. Kısım No:123/5C, Merkez, Bingöl",
+    "phone": "+90 546 630 99 19",
+    "email": "",
+    "website": "https://hayalimdekor.github.io/hayalim-dekor/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hayalimdekor.github.io/hayalim-dekor/mutfak-1.webp",
+    "services": {
+      "tr": "Özel ölçü mutfak dolabı, gardırop, TV ünitesi ve vestiyer imalatı.",
+      "en": "Custom kitchen cabinets, wardrobes, TV units and hallway storage.",
+      "sr": "Izrada kuhinjskih elemenata, plakara, TV komoda i predsoblja po meri."
+    }
+  },
+  {
+    "name": "Boğaziçi Makina",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Karadeniz Mah. Cebeci Cad. No:171/A, Küçükköy, Gaziosmanpaşa, İstanbul",
+    "phone": "+90 212 945 14 90",
+    "email": "info@bogazicimakina.com",
+    "website": "https://bogazicimakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bogazicimakina.com/wp-content/uploads/2026/03/Bogazici-Hamur-Yogurma-Makinesi-1024x576.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Endüstriyel hamur hazırlama, sebze ve et işleme makineleri üretimi.",
+      "en": "Manufacturing of commercial dough preparation, vegetable and meat processing machines.",
+      "sr": "Proizvodnja profesionalnih mašina za pripremu testa i obradu povrća i mesa."
+    }
+  },
+  {
+    "name": "A2 Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Şirintepe Mah. Açelya Sok. Uğur Apt. No:4/A, Kâğıthane, İstanbul",
+    "phone": "+90 531 618 16 72",
+    "email": "",
+    "website": "https://a2reklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://a2reklam.com/assets/img/cephe-tabela/a2reklam-cephe-tabela-029-1600.webp",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela, kutu harf, çatı tabelası ve araç giydirme.",
+      "en": "Illuminated and non-illuminated signs, channel letters, roof signage and vehicle wraps.",
+      "sr": "Svetleće i nesvetleće reklame, 3D slova, krovne reklame i brendiranje vozila."
+    }
   }
 ]

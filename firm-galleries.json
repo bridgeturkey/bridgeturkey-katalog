@@ -29555,5 +29555,109 @@
         "source": "https://www.vahareklam.com/projelerimiz"
       }
     ]
+  },
+  "bakrac sut urunleri|fimar.com.tr": {
+    "kind": "product",
+    "source": "https://www.fimar.com.tr/sektorler/sut-gida/",
+    "photos": [
+      {
+        "src": "https://www.fimar.com.tr/assets/media/gallery/08-bakrac-sut-fabrikasi-havadan-01.webp",
+        "source": "https://www.fimar.com.tr/sektorler/sut-gida/"
+      },
+      {
+        "src": "https://www.fimar.com.tr/assets/media/hero-food.webp",
+        "source": "https://www.fimar.com.tr/sektorler/sut-gida/"
+      },
+      {
+        "src": "https://www.fimar.com.tr/assets/media/gallery/09-bakrac-sut-fabrikasi-lojistik.webp",
+        "source": "https://www.fimar.com.tr/sektorler/sut-gida/"
+      },
+      {
+        "src": "https://www.fimar.com.tr/assets/media/gallery/10-bakrac-sut-fabrikasi-tank-sahasi.webp",
+        "source": "https://www.fimar.com.tr/sektorler/sut-gida/"
+      },
+      {
+        "src": "https://www.fimar.com.tr/assets/media/gallery/12-bakrac-sut-fabrikasi-havadan-02.webp",
+        "source": "https://www.fimar.com.tr/sektorler/sut-gida/"
+      }
+    ]
+  },
+  "hayalim dekor|hayalimdekor.github.io": {
+    "kind": "project",
+    "source": "https://hayalimdekor.github.io/hayalim-dekor/",
+    "photos": [
+      {
+        "src": "https://hayalimdekor.github.io/hayalim-dekor/mutfak-1.webp",
+        "source": "https://hayalimdekor.github.io/hayalim-dekor/"
+      },
+      {
+        "src": "https://hayalimdekor.github.io/hayalim-dekor/mutfak-2.webp",
+        "source": "https://hayalimdekor.github.io/hayalim-dekor/"
+      },
+      {
+        "src": "https://hayalimdekor.github.io/hayalim-dekor/gardrop-2.webp",
+        "source": "https://hayalimdekor.github.io/hayalim-dekor/"
+      },
+      {
+        "src": "https://hayalimdekor.github.io/hayalim-dekor/tv-2.webp",
+        "source": "https://hayalimdekor.github.io/hayalim-dekor/"
+      },
+      {
+        "src": "https://hayalimdekor.github.io/hayalim-dekor/vestiyer-1.webp",
+        "source": "https://hayalimdekor.github.io/hayalim-dekor/"
+      }
+    ]
+  },
+  "bogazici makina|bogazicimakina.com": {
+    "kind": "product",
+    "source": "https://bogazicimakina.com/",
+    "photos": [
+      {
+        "src": "https://bogazicimakina.com/wp-content/uploads/2026/03/Bogazici-Hamur-Yogurma-Makinesi-1024x576.jpg",
+        "source": "https://bogazicimakina.com/"
+      },
+      {
+        "src": "https://bogazicimakina.com/wp-content/uploads/2026/03/Bogazici-Hamur-Acma-Makinesi-1024x576.jpg",
+        "source": "https://bogazicimakina.com/"
+      },
+      {
+        "src": "https://bogazicimakina.com/wp-content/uploads/2026/03/Bogazici-Sebze-Dograma-Makinesi-1024x576.jpg",
+        "source": "https://bogazicimakina.com/"
+      },
+      {
+        "src": "https://bogazicimakina.com/wp-content/uploads/2026/03/Bogazici-Patates-Dograma-Makinesi.jpg",
+        "source": "https://bogazicimakina.com/"
+      },
+      {
+        "src": "https://bogazicimakina.com/wp-content/uploads/2026/03/Bogazici-Kusbasi-Dograma-Makinesi-1024x576.jpg",
+        "source": "https://bogazicimakina.com/"
+      }
+    ]
+  },
+  "a2 reklam|a2reklam.com": {
+    "kind": "project",
+    "source": "https://a2reklam.com/galeri/",
+    "photos": [
+      {
+        "src": "https://a2reklam.com/assets/img/cephe-tabela/a2reklam-cephe-tabela-029-1600.webp",
+        "source": "https://a2reklam.com/galeri/"
+      },
+      {
+        "src": "https://a2reklam.com/assets/img/cephe-tabela/a2reklam-cephe-tabela-023-1600.webp",
+        "source": "https://a2reklam.com/galeri/"
+      },
+      {
+        "src": "https://a2reklam.com/assets/img/cephe-tabela/a2reklam-cephe-tabela-015-1600.webp",
+        "source": "https://a2reklam.com/galeri/"
+      },
+      {
+        "src": "https://a2reklam.com/assets/img/paslanmaz-harfler/a2reklam-paslanmaz-harfler-008-1600.webp",
+        "source": "https://a2reklam.com/galeri/"
+      },
+      {
+        "src": "https://a2reklam.com/assets/img/paslanmaz-harfler/a2reklam-paslanmaz-harfler-012-1600.webp",
+        "source": "https://a2reklam.com/galeri/"
+      }
+    ]
   }
 }
