@@ -19840,5 +19840,81 @@
       "en": "Commercial kitchen equipment and turnkey kitchen installations.",
       "sr": "Oprema za profesionalne kuhinje i kompletna realizacija kuhinjskih projekata."
     }
+  },
+  {
+    "name": "Soyuyüce Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Elazığ",
+    "location": "Sürsürü Mah. İmam Efendi Blv. No:27/B, Merkez, Elazığ",
+    "phone": "+90 424 218 33 00",
+    "email": "info@soyuyuceelektrik.com",
+    "website": "https://soyuyuceelektrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://soyuyuceelektrik.com/wp-content/uploads/2026/05/Kekliktepe-Kavsagi-1-scaled.jpg",
+    "sector_sr": "Rasveta i elektrika",
+    "services": {
+      "tr": "Çevre ve yol aydınlatması, elektrik altyapısı ve trafo tesisi uygulamaları.",
+      "en": "Road and outdoor lighting, electrical infrastructure and transformer installations.",
+      "sr": "Rasveta puteva i spoljašnjih prostora, elektroinstalacije i transformatorske stanice."
+    }
+  },
+  {
+    "name": "Disegna Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Küçükbakkalköy Mah. Selvili Sok. No:4-48, Ataşehir, İstanbul",
+    "phone": "+90 533 542 74 84",
+    "email": "info@disegnapeyzaj.com",
+    "website": "https://disegnapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://disegnapeyzaj.com/wp-content/uploads/2026/11/Galataport-Avlu-DISEGNA-Peyzaj-Kapak.webp",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Peyzaj tasarımı, proje, danışmanlık ve saha uygulamaları.",
+      "en": "Landscape design, project development, consulting and on-site implementation.",
+      "sr": "Projektovanje pejzaža, savetovanje i izvođenje radova na terenu."
+    }
+  },
+  {
+    "name": "Teslayapı İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Siirt",
+    "location": "Bahçelievler Mah. Cumhur Potumak Cad. Şendur Apt. No:9/3, Merkez, Siirt",
+    "phone": "",
+    "email": "teslayapi@outlook.com",
+    "website": "https://teslayapiinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://teslayapiinsaat.com/assets/img/65f3ff3049a3a.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Konut, eğitim yapıları, kültür merkezleri ve spor tesisi inşaatı.",
+      "en": "Residential, educational, cultural and sports facility construction.",
+      "sr": "Izgradnja stambenih, obrazovnih, kulturnih i sportskih objekata."
+    }
+  },
+  {
+    "name": "By Sur Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İstanbul",
+    "location": "Ferhatpaşa Mah. Mareşal Fevzi Çakmak Cad. No:12/A, D:9003, Ataşehir, İstanbul",
+    "phone": "+90 216 575 09 29",
+    "email": "info@bysurotomatikkapi.com",
+    "website": "https://bysurotomatikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bysurotomatikkapi.com/wp-content/uploads/2025/09/WhatsApp-Image-2025-08-18-at-14.28.26-3.jpeg",
+    "sector_sr": "Vrata",
+    "services": {
+      "tr": "Endüstriyel seksiyonel kapı, otomatik kapı ve yükleme rampası uygulamaları.",
+      "en": "Industrial sectional doors, automatic doors and loading dock installations.",
+      "sr": "Industrijska segmentna vrata, automatska vrata i ugradnja utovarnih rampi."
+    }
   }
 ]
