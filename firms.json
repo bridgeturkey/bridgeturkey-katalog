@@ -18413,5 +18413,96 @@
       "en": "Brake disc, drum and wheel hub manufacturing for heavy and commercial vehicles.",
       "sr": "Proizvodnja kočionih diskova, doboša i glavčina za teška i komercijalna vozila."
     }
+  },
+  {
+    "name": "Artvin Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Tokat",
+    "location": "Yeniyurt Mah. İsmail Altıngövde Cad. 7. Sok. No:20, Merkez, Tokat",
+    "phone": "+90 535 642 89 11",
+    "email": "info@artvinmobilya.com",
+    "website": "https://artvinmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://artvinmobilya.com/resimler/mutfak/img_20260128_163311.webp",
+    "services": {
+      "tr": "Özel ölçü mutfak dolabı, vestiyer ve TV ünitesi üretimi.",
+      "en": "Made-to-measure kitchen cabinets, hallway units and TV units.",
+      "sr": "Izrada kuhinjskih elemenata, predsoblja i TV komoda po meri."
+    }
+  },
+  {
+    "name": "Yayla Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Malatya",
+    "location": "Karşıyaka Mah. Eşref Bitlis Cad. No:1/B, Doğanşehir, Malatya",
+    "phone": "+90 422 504 56 58",
+    "email": "info@yaylaelektrik.com",
+    "website": "https://yaylaelektrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yaylaelektrik.com/assets/img/s/store-day.webp?v=1793790541",
+    "services": {
+      "tr": "Aydınlatma ve elektrik malzemeleri satışı, elektrik tesisatı ve uygulama hizmetleri.",
+      "en": "Lighting and electrical supplies, wiring and electrical installation.",
+      "sr": "Prodaja rasvete i elektromaterijala, ožičenje i elektroinstalacije."
+    }
+  },
+  {
+    "name": "Muş Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Muş",
+    "location": "Organize Sanayi Bölgesi 5. Cad. No:1/1, Konukbekler, Merkez, Muş",
+    "phone": "+90 436 215 19 37",
+    "email": "musplastik@musplastik.com.tr",
+    "website": "https://www.musplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.musplastik.com.tr/wp-content/uploads/2022/11/muhtelif.jpg",
+    "services": {
+      "tr": "Plastik gıda ambalajı, kova, bidon ve kasa üretimi.",
+      "en": "Manufacturing of plastic food packaging, buckets, jerry cans and crates.",
+      "sr": "Proizvodnja plastične ambalaže za hranu, kanti, kanistera i gajbi."
+    }
+  },
+  {
+    "name": "Kare Pen",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sinop",
+    "location": "Demirci Köyü Organize Sanayi Bölgesi Kadir Bozkurt Cad. No:14/1, Merkez, Sinop",
+    "phone": "+90 368 261 46 56",
+    "email": "",
+    "website": "https://www.karepen.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karepen.com.tr/wp-content/uploads/2019/09/referans-fotolar-cambalkon3.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "PVC doğrama ve kapı sistemleri, cam balkon ve montaj.",
+      "en": "PVC joinery, door systems, balcony glazing and installation.",
+      "sr": "PVC stolarija, sistemi vrata, zastakljivanje balkona i montaža."
+    }
+  },
+  {
+    "name": "Akdeniz Elektrik Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Hatay",
+    "location": "İstiklal Mah. Atatürk Cad. No:148/C, Payas, Hatay",
+    "phone": "+90 546 626 64 01",
+    "email": "info@akdenizelektrikelektronik.com",
+    "website": "https://akdenizelektrikelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akdenizelektrikelektronik.com/assets/img/portfolio/portfolio-7.jpg",
+    "services": {
+      "tr": "Elektrik tesisatı, otomasyon panosu, aydınlatma ve montaj hizmetleri.",
+      "en": "Electrical installations, automation panels, lighting and fitting.",
+      "sr": "Elektroinstalacije, ormani za automatizaciju, rasveta i montaža."
+    }
   }
 ]

@@ -28645,5 +28645,131 @@
         "source": "https://www.akisasansor.com.tr/grup-sirketlerimiz/frenbu"
       }
     ]
+  },
+  "artvin mobilya|artvinmobilya.com": {
+    "kind": "project",
+    "source": "https://artvinmobilya.com/",
+    "photos": [
+      {
+        "src": "https://artvinmobilya.com/resimler/mutfak/img_20260128_163311.webp",
+        "source": "https://artvinmobilya.com/"
+      },
+      {
+        "src": "https://artvinmobilya.com/resimler/mutfak/img_20251023_160037.webp",
+        "source": "https://artvinmobilya.com/"
+      },
+      {
+        "src": "https://artvinmobilya.com/resimler/mutfak/WhatsApp_Image_2026-05-20_at_20.45.51.webp",
+        "source": "https://artvinmobilya.com/"
+      }
+    ]
+  },
+  "yayla elektrik|yaylaelektrik.com": {
+    "kind": "project",
+    "source": "https://yaylaelektrik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://yaylaelektrik.com/assets/img/s/store-day.webp?v=1793790541",
+        "source": "https://yaylaelektrik.com/galeri/"
+      },
+      {
+        "src": "https://yaylaelektrik.com/assets/img/s/store-inside.webp?v=1793790541",
+        "source": "https://yaylaelektrik.com/galeri/"
+      },
+      {
+        "src": "https://yaylaelektrik.com/assets/img/s/store-panels.webp?v=1793790541",
+        "source": "https://yaylaelektrik.com/galeri/"
+      },
+      {
+        "src": "https://yaylaelektrik.com/assets/img/g/0SZOlKHLjNvCRcmW3P6KeXwPaaAfSwo6UHIgGOuy.webp?v=1793790541",
+        "source": "https://yaylaelektrik.com/galeri/"
+      },
+      {
+        "src": "https://yaylaelektrik.com/assets/img/g/18Q2ClUUILDuljUqnmRDGTlabwv19wtrvPi26U3M.webp?v=1793790541",
+        "source": "https://yaylaelektrik.com/galeri/"
+      }
+    ]
+  },
+  "mus plastik|musplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.musplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.musplastik.com.tr/wp-content/uploads/2022/11/muhtelif.jpg",
+        "source": "https://www.musplastik.com.tr/"
+      },
+      {
+        "src": "https://www.musplastik.com.tr/wp-content/uploads/2022/11/tutumlar.jpg",
+        "source": "https://www.musplastik.com.tr/"
+      },
+      {
+        "src": "https://www.musplastik.com.tr/wp-content/uploads/2022/11/IBRIK.jpg",
+        "source": "https://www.musplastik.com.tr/"
+      },
+      {
+        "src": "https://www.musplastik.com.tr/wp-content/uploads/2022/11/petler.jpg",
+        "source": "https://www.musplastik.com.tr/"
+      },
+      {
+        "src": "https://www.musplastik.com.tr/wp-content/uploads/2022/11/kovalar.jpg",
+        "source": "https://www.musplastik.com.tr/"
+      },
+      {
+        "src": "https://www.musplastik.com.tr/wp-content/uploads/2022/11/bidonlar.jpg",
+        "source": "https://www.musplastik.com.tr/"
+      }
+    ]
+  },
+  "kare pen|karepen.com.tr": {
+    "kind": "project",
+    "source": "https://www.karepen.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.karepen.com.tr/wp-content/uploads/2019/09/referans-fotolar-cambalkon3.jpg",
+        "source": "https://www.karepen.com.tr/"
+      },
+      {
+        "src": "https://www.karepen.com.tr/wp-content/uploads/2019/09/referans-fotolar-pvc3.jpg",
+        "source": "https://www.karepen.com.tr/"
+      },
+      {
+        "src": "https://www.karepen.com.tr/wp-content/uploads/2019/09/referans-fotolar-pvc2.jpg",
+        "source": "https://www.karepen.com.tr/"
+      },
+      {
+        "src": "https://www.karepen.com.tr/wp-content/uploads/2019/09/referans-fotolar-pvc1.jpg",
+        "source": "https://www.karepen.com.tr/"
+      },
+      {
+        "src": "https://www.karepen.com.tr/wp-content/uploads/2019/09/referans-fotolar-oda2.jpg",
+        "source": "https://www.karepen.com.tr/"
+      },
+      {
+        "src": "https://www.karepen.com.tr/wp-content/uploads/2019/09/referans-fotolar-oda1.jpg",
+        "source": "https://www.karepen.com.tr/"
+      }
+    ]
+  },
+  "akdeniz elektrik elektronik|akdenizelektrikelektronik.com": {
+    "kind": "project",
+    "source": "https://akdenizelektrikelektronik.com/#portfolio",
+    "photos": [
+      {
+        "src": "https://akdenizelektrikelektronik.com/assets/img/portfolio/portfolio-7.jpg",
+        "source": "https://akdenizelektrikelektronik.com/#portfolio"
+      },
+      {
+        "src": "https://akdenizelektrikelektronik.com/assets/img/portfolio/portfolio-3.jpg",
+        "source": "https://akdenizelektrikelektronik.com/#portfolio"
+      },
+      {
+        "src": "https://akdenizelektrikelektronik.com/assets/img/portfolio/portfolio-4.jpg",
+        "source": "https://akdenizelektrikelektronik.com/#portfolio"
+      },
+      {
+        "src": "https://akdenizelektrikelektronik.com/assets/img/portfolio/portfolio-8.jpg",
+        "source": "https://akdenizelektrikelektronik.com/#portfolio"
+      }
+    ]
   }
 }
