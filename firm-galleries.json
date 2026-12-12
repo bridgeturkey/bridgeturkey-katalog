@@ -29459,5 +29459,101 @@
         "source": "https://www.kurtsanelektrik.com.tr/"
       }
     ]
+  },
+  "oktay reklam|kdzereglireklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.kdzereglireklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kdzereglireklam.com.tr/img/yuklenen/buyuk-isikli-tabela-794309-1776079315.png",
+        "source": "https://www.kdzereglireklam.com.tr/"
+      },
+      {
+        "src": "https://www.kdzereglireklam.com.tr/img/yuklenen/buyuk-cephe-mesh-germe-674454-1592645340.jpg",
+        "source": "https://www.kdzereglireklam.com.tr/"
+      },
+      {
+        "src": "https://www.kdzereglireklam.com.tr/img/yuklenen/buyuk-duvar-folyo-uygulama-648431-1592645721.jpg",
+        "source": "https://www.kdzereglireklam.com.tr/"
+      },
+      {
+        "src": "https://www.kdzereglireklam.com.tr/img/yuklenen/buyuk-giris-tagi-136902-1592650171.jpg",
+        "source": "https://www.kdzereglireklam.com.tr/"
+      }
+    ]
+  },
+  "haci ahmet zeytinyaglari|haciahmetzeytinyaglari.com": {
+    "kind": "product",
+    "source": "https://www.haciahmetzeytinyaglari.com/",
+    "photos": [
+      {
+        "src": "https://www.haciahmetzeytinyaglari.com/idea/oh/78/themes/selftpl_684bc5cf72a96/assets/uploads/theme_banner_image.jpeg?revision=8.4.4.4-6-1770222957",
+        "source": "https://www.haciahmetzeytinyaglari.com/"
+      },
+      {
+        "src": "https://www.haciahmetzeytinyaglari.com/idea/oh/78/myassets/products/024/d1916359-5440-4d9b-aee2-4272baa8f508_min.jpg?revision=1795985673",
+        "source": "https://www.haciahmetzeytinyaglari.com/"
+      },
+      {
+        "src": "https://www.haciahmetzeytinyaglari.com/idea/oh/78/myassets/products/020/haciahmet-750ml_min.png?revision=1765315206",
+        "source": "https://www.haciahmetzeytinyaglari.com/"
+      },
+      {
+        "src": "https://www.haciahmetzeytinyaglari.com/idea/oh/78/myassets/products/007/haciahmet-1000ml-2_min.png?revision=1765316328",
+        "source": "https://www.haciahmetzeytinyaglari.com/"
+      },
+      {
+        "src": "https://www.haciahmetzeytinyaglari.com/idea/oh/78/myassets/products/006/20260724-d79a4726-jpg_min.jpeg?revision=1785773509",
+        "source": "https://www.haciahmetzeytinyaglari.com/"
+      }
+    ]
+  },
+  "iki tarim|ikilimited.com.tr": {
+    "kind": "product",
+    "source": "https://www.ikilimited.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ikilimited.com.tr/assets/uploads/1744871221-68009f351fa2f.jpg",
+        "source": "https://www.ikilimited.com.tr/"
+      },
+      {
+        "src": "https://www.ikilimited.com.tr/assets/uploads/1744872430-6800a3ee80b03.jpg",
+        "source": "https://www.ikilimited.com.tr/"
+      },
+      {
+        "src": "https://www.ikilimited.com.tr/assets/uploads/1752223410-6870ceb265174.jpeg",
+        "source": "https://www.ikilimited.com.tr/"
+      },
+      {
+        "src": "https://www.ikilimited.com.tr/assets/uploads/1746273080-6816033877093.jpg",
+        "source": "https://www.ikilimited.com.tr/"
+      },
+      {
+        "src": "https://www.ikilimited.com.tr/assets/uploads/1756105058-68ac096290419.jpg",
+        "source": "https://www.ikilimited.com.tr/"
+      }
+    ]
+  },
+  "vaha reklam|vahareklam.com": {
+    "kind": "project",
+    "source": "https://www.vahareklam.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://www.vahareklam.com/uploads/f71332233e4d0fb9b3ea.png",
+        "source": "https://www.vahareklam.com/projelerimiz"
+      },
+      {
+        "src": "https://www.vahareklam.com/uploads/1f1ec25b6a8f1bdef87a.png",
+        "source": "https://www.vahareklam.com/projelerimiz"
+      },
+      {
+        "src": "https://www.vahareklam.com/uploads/3d68085f8f7ce7cea00b.jpg",
+        "source": "https://www.vahareklam.com/projelerimiz"
+      },
+      {
+        "src": "https://www.vahareklam.com/uploads/9c96bfd54a2a1bb8fc36.png",
+        "source": "https://www.vahareklam.com/projelerimiz"
+      }
+    ]
   }
 }

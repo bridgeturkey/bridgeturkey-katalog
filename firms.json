@@ -19099,5 +19099,77 @@
       "en": "Electrical panel installation and maintenance, outdoor lighting and electric vehicle charger installation.",
       "sr": "Ugradnja i održavanje elektro-ormana, spoljna rasveta i ugradnja punjača za električna vozila."
     }
+  },
+  {
+    "name": "Oktay Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Zonguldak",
+    "location": "Müftü Mah. Şehit Ömer Halisdemir Blv. No:41, Karadeniz Ereğli, Zonguldak",
+    "phone": "+90 372 322 66 66",
+    "email": "oktayreklam67@gmail.com",
+    "website": "https://www.kdzereglireklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kdzereglireklam.com.tr/img/yuklenen/buyuk-isikli-tabela-794309-1776079315.png",
+    "services": {
+      "tr": "Işıklı tabela, cephe kaplama, folyo ve araç giydirme uygulamaları.",
+      "en": "Illuminated signage, façade branding, vinyl graphics and vehicle wraps.",
+      "sr": "Svetleće reklame, brendiranje fasada, folije i brendiranje vozila."
+    }
+  },
+  {
+    "name": "Hacı Ahmet Zeytinyağları",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kilis",
+    "location": "Canpolat Paşa Sabah Pazarı Yeri, Merkez, Kilis",
+    "phone": "+90 348 606 04 79",
+    "email": "info@haciahmetzeytinyaglari.com",
+    "website": "https://www.haciahmetzeytinyaglari.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.haciahmetzeytinyaglari.com/idea/oh/78/themes/selftpl_684bc5cf72a96/assets/uploads/theme_banner_image.jpeg?revision=8.4.4.4-6-1770222957",
+    "services": {
+      "tr": "Kilis yerli yağlık zeytininden naturel sızma ve erken hasat zeytinyağı üretimi.",
+      "en": "Extra-virgin and early-harvest olive oil made from local Kilis olives.",
+      "sr": "Proizvodnja ekstra devičanskog i maslinovog ulja rane berbe od lokalnih maslina iz Kilisa."
+    }
+  },
+  {
+    "name": "İki Tarım",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Amasya",
+    "location": "Harmanlar Mah. Gazi Cad. No:114, Merzifon, Amasya",
+    "phone": "+90 358 505 00 01",
+    "email": "info@ikilimited.com",
+    "website": "https://www.ikilimited.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ikilimited.com.tr/assets/uploads/1744871221-68009f351fa2f.jpg",
+    "services": {
+      "tr": "Topraksız çilek üretimi ve satışı.",
+      "en": "Soilless strawberry production and sales.",
+      "sr": "Proizvodnja i prodaja jagoda uzgajanih bez zemlje."
+    }
+  },
+  {
+    "name": "Vaha Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Kavakpınar Mah. Keleş Sok. No:34/A, Pendik, İstanbul",
+    "phone": "+90 216 511 58 58",
+    "email": "info@vahareklam.com",
+    "website": "https://www.vahareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vahareklam.com/uploads/f71332233e4d0fb9b3ea.png",
+    "services": {
+      "tr": "Tabela üretimi, dijital baskı, cephe giydirme ve şube kurulumu.",
+      "en": "Sign manufacturing, digital printing, façade graphics and branch fit-outs.",
+      "sr": "Izrada reklama, digitalna štampa, brendiranje fasada i opremanje poslovnica."
+    }
   }
 ]
