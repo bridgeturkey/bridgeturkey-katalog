@@ -19783,5 +19783,62 @@
       "en": "ERP software for manufacturing, inventory, warehousing and costing.",
       "sr": "ERP softver za proizvodnju, zalihe, skladištenje i obračun troškova."
     }
+  },
+  {
+    "name": "Ego Garaj",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Kırıkkale",
+    "location": "Bağlarbaşı Mah. Alparslan Türkeş Blv. Güven Apt. No:5/A, Merkez, Kırıkkale",
+    "phone": "+90 552 208 73 71",
+    "email": "info@egogaraj.com",
+    "website": "https://www.egogaraj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.egogaraj.com/wp-content/uploads/2026/10/ego_garaj_Siyah_bizim_isimiz_2024-02-29_C38UEHxNpP0_3313611669987824628_06.webp",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Oto detaylı bakım, kaporta onarımı ve boyasız göçük düzeltme.",
+      "en": "Vehicle detailing, bodywork and paintless dent repair.",
+      "sr": "Detaljno održavanje vozila, popravke karoserije i uklanjanje udubljenja bez farbanja."
+    }
+  },
+  {
+    "name": "Avanox Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "location": "Orhangazi Mah. 1649. Sok. No:4A A Blok D:3, Esenyurt, İstanbul",
+    "phone": "+90 533 553 93 46",
+    "email": "info@avanox.com.tr",
+    "website": "https://avanox.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avanox.com.tr/shots/mutfac/01-dashboard.png",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Üretim planlama, stok yönetimi ve kurumsal iş yazılımları.",
+      "en": "Software for production planning, inventory management and business operations.",
+      "sr": "Softver za planiranje proizvodnje, upravljanje zalihama i poslovne procese."
+    }
+  },
+  {
+    "name": "Hüner Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Gaziantep",
+    "location": "Tekstilkent Mah. İbrahim Tevfik Kutlar Cad. No:143/1, Şahinbey, Gaziantep",
+    "phone": "+90 342 502 11 55",
+    "email": "info@hunermutfak.com",
+    "website": "https://hunermutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hunermutfak.com/Dosyalar/Blog/camliyayla-belediyesi-asevi-projesi-tamamlandi_27491.jpg",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Profesyonel mutfak ekipmanları ve anahtar teslim mutfak uygulamaları.",
+      "en": "Commercial kitchen equipment and turnkey kitchen installations.",
+      "sr": "Oprema za profesionalne kuhinje i kompletna realizacija kuhinjskih projekata."
+    }
   }
 ]

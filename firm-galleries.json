@@ -30369,5 +30369,59 @@
         "source": "https://larinyazilim.com.tr/"
       }
     ]
+  },
+  "ego garaj|egogaraj.com": {
+    "kind": "project",
+    "source": "https://www.egogaraj.com/galeri/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.egogaraj.com/wp-content/uploads/2026/10/ego_garaj_Siyah_bizim_isimiz_2024-02-29_C38UEHxNpP0_3313611669987824628_06.webp",
+        "source": "https://www.egogaraj.com/galeri/foto-galeri/"
+      },
+      {
+        "src": "https://www.egogaraj.com/wp-content/uploads/2026/10/ego_garaj_Polisaj_ve_boya_onarim_islemi_bitti_2023-07-27_CvMk6zrIYtV_3156059809768377173_02.webp",
+        "source": "https://www.egogaraj.com/galeri/foto-galeri/"
+      },
+      {
+        "src": "https://www.egogaraj.com/wp-content/uploads/2026/10/ego_garaj_A180_boyasiz_onarim_2022-11-20_ClL75h1IMNW_2975735416887493462_08.jpg",
+        "source": "https://www.egogaraj.com/galeri/foto-galeri/"
+      },
+      {
+        "src": "https://www.egogaraj.com/wp-content/uploads/2026/10/ego_garaj_A180_boyasiz_onarim_2022-11-20_ClL75h1IMNW_2975735416887493462_04.jpg",
+        "source": "https://www.egogaraj.com/galeri/foto-galeri/"
+      },
+      {
+        "src": "https://www.egogaraj.com/wp-content/uploads/2026/10/ego_garaj_Siyah_bizim_isimiz_2024-02-29_C38UEHxNpP0_3313611669987824628_05.webp",
+        "source": "https://www.egogaraj.com/galeri/foto-galeri/"
+      }
+    ]
+  },
+  "avanox bilisim|avanox.com.tr": {
+    "kind": "product",
+    "source": "https://avanox.com.tr/projeler/mutfac-mrp",
+    "photos": [
+      {
+        "src": "https://avanox.com.tr/shots/mutfac/01-dashboard.png",
+        "source": "https://avanox.com.tr/projeler/mutfac-mrp"
+      }
+    ]
+  },
+  "huner endustriyel mutfak|hunermutfak.com": {
+    "kind": "project",
+    "source": "https://hunermutfak.com/",
+    "photos": [
+      {
+        "src": "https://hunermutfak.com/Dosyalar/Blog/camliyayla-belediyesi-asevi-projesi-tamamlandi_27491.jpg",
+        "source": "https://hunermutfak.com/blog/#8/camliyayla-belediyesi-asevi-projesi-tamamlandi"
+      },
+      {
+        "src": "https://hunermutfak.com/images/hakkimizda-gorsel.jpg?ver=2",
+        "source": "https://hunermutfak.com/"
+      },
+      {
+        "src": "https://hunermutfak.com/Dosyalar/Blog/temmuz-agustos-aylarinda-tamamladigimiz-projeler_27500.jpg",
+        "source": "https://hunermutfak.com/blog/#9/temmuz-agustos-aylarinda-tamamladigimiz-projeler"
+      }
+    ]
   }
 }
