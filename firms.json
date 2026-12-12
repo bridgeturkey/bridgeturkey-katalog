@@ -20340,5 +20340,61 @@
       "en": "Manufacture of printed and unprinted plastic bags and sacks.",
       "sr": "Proizvodnja štampanih i neštampanih plastičnih kesa i vreća."
     }
+  },
+  {
+    "name": "Uz Pamuk",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "İzmir",
+    "location": "Torbalı Mah. 2574 Sok. No:3, Torbalı, İzmir",
+    "phone": "+90 232 853 17 64",
+    "email": "uz@uzpamuk.com",
+    "website": "https://www.uzpamuk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uzpamuk.com/img/portfolio/10-large.jpg",
+    "services": {
+      "tr": "Pamuk ve karışımlı iplik ile örme kumaş üretimi.",
+      "en": "Manufacture of cotton and blended yarns and knitted fabrics.",
+      "sr": "Proizvodnja pamučnog i mešovitog prediva i pletenih tkanina."
+    }
+  },
+  {
+    "name": "Verdeon Garden",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Antalya",
+    "location": "Oba Mah. Hatipoğlu Cad. No:40 D:2, Alanya, Antalya",
+    "phone": "+90 507 487 72 24",
+    "email": "",
+    "website": "https://verdeongarden.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://verdeongarden.com/uploads/21328836-3e02-42ce-b675-c98dc3493174.webp",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Otel ve konutlar için peyzaj tasarımı ve uygulaması.",
+      "en": "Landscape design and installation for hotels and residential properties.",
+      "sr": "Projektovanje i izvođenje pejzažnog uređenja za hotele i stambene objekte."
+    }
+  },
+  {
+    "name": "Işıl Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Atatürk Mah. Eylül Sok. No:4/A, Sancaktepe, İstanbul",
+    "phone": "+90 533 094 51 28",
+    "email": "info@isilaydinlatma.com",
+    "website": "https://www.isilaydinlatma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://admin.isilaydinlatma.com/uploads/projelerimiz_site_goerselleri_Calisma_Yuezeyi_1_kopya_6_35fbbbfd5d.jpg",
+    "sector_sr": "Rasveta i elektrika",
+    "services": {
+      "tr": "Kapalı salon, spor sahası ve bina projeleri için aydınlatma çözümleri.",
+      "en": "Project lighting for indoor halls, sports facilities and buildings.",
+      "sr": "Projektna rasveta za zatvorene hale, sportske objekte i zgrade."
+    }
   }
 ]

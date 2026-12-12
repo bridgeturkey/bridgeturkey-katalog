@@ -31077,5 +31077,75 @@
         "source": "https://www.rulosanambalaj.com.tr/"
       }
     ]
+  },
+  "uz pamuk|uzpamuk.com": {
+    "kind": "product",
+    "source": "https://www.uzpamuk.com/#portfolio",
+    "photos": [
+      {
+        "src": "https://www.uzpamuk.com/img/portfolio/10-large.jpg",
+        "source": "https://www.uzpamuk.com/#portfolio"
+      },
+      {
+        "src": "https://www.uzpamuk.com/img/portfolio/01-large.jpg",
+        "source": "https://www.uzpamuk.com/#portfolio"
+      },
+      {
+        "src": "https://www.uzpamuk.com/img/portfolio/03-large.jpg",
+        "source": "https://www.uzpamuk.com/#portfolio"
+      },
+      {
+        "src": "https://www.uzpamuk.com/img/portfolio/06-large.jpg",
+        "source": "https://www.uzpamuk.com/#portfolio"
+      },
+      {
+        "src": "https://www.uzpamuk.com/img/portfolio/08-large.jpg",
+        "source": "https://www.uzpamuk.com/#portfolio"
+      }
+    ]
+  },
+  "verdeon garden|verdeongarden.com": {
+    "kind": "project",
+    "source": "https://verdeongarden.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://verdeongarden.com/uploads/21328836-3e02-42ce-b675-c98dc3493174.webp",
+        "source": "https://verdeongarden.com/projelerimiz"
+      },
+      {
+        "src": "https://verdeongarden.com/uploads/70638073-8938-4e0f-8709-2c5ad7ec9093.webp",
+        "source": "https://verdeongarden.com/projelerimiz"
+      },
+      {
+        "src": "https://verdeongarden.com/uploads/cb71564f-6723-4104-8ff7-59f022437e9a.webp",
+        "source": "https://verdeongarden.com/projelerimiz"
+      },
+      {
+        "src": "https://verdeongarden.com/uploads/c8a501d4-a5ba-4fb4-aa08-6f99cda1c4b5.webp",
+        "source": "https://verdeongarden.com/projelerimiz"
+      },
+      {
+        "src": "https://verdeongarden.com/uploads/d8d115e9-1c28-4679-8f01-df0905adefb6.webp",
+        "source": "https://verdeongarden.com/projelerimiz"
+      }
+    ]
+  },
+  "isil aydinlatma|isilaydinlatma.com": {
+    "kind": "project",
+    "source": "https://www.isilaydinlatma.com/Projeler",
+    "photos": [
+      {
+        "src": "https://admin.isilaydinlatma.com/uploads/projelerimiz_site_goerselleri_Calisma_Yuezeyi_1_kopya_6_35fbbbfd5d.jpg",
+        "source": "https://www.isilaydinlatma.com/Projeler"
+      },
+      {
+        "src": "https://admin.isilaydinlatma.com/uploads/projelerimiz_site_goerselleri_Calisma_Yuezeyi_1_kopya_5_a999533094.jpg",
+        "source": "https://www.isilaydinlatma.com/Projeler"
+      },
+      {
+        "src": "https://admin.isilaydinlatma.com/uploads/projelerimiz_site_goerselleri_Calisma_Yuezeyi_1_kopya_12_860e06b6df.jpg",
+        "source": "https://www.isilaydinlatma.com/Projeler"
+      }
+    ]
   }
 }
