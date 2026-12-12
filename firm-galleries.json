@@ -27913,5 +27913,63 @@
         "source": "https://cubukled.com/dis-cephe-led-uygulamalari/"
       }
     ]
+  },
+  "ahlat pasam bims|ahlatpasambims.com.tr": {
+    "kind": "product",
+    "source": "https://www.ahlatpasambims.com.tr/galeri/fabrika-resimleri-7",
+    "photos": [
+      {
+        "src": "https://www.ahlatpasambims.com.tr/Upload/Sayfa/fabrika_resimleri_59664f7a-2162-4c61-a6be-9dcb10edbb2b.JPG",
+        "source": "https://www.ahlatpasambims.com.tr/galeri/fabrika-resimleri-7"
+      },
+      {
+        "src": "https://www.ahlatpasambims.com.tr/Upload/Sayfa/pomza_ocagimiz_d66060e3-4d95-48fc-8c4e-c8e6b64586a4.JPG",
+        "source": "https://www.ahlatpasambims.com.tr/galeri/pomza-ocagimiz-8"
+      },
+      {
+        "src": "https://www.ahlatpasambims.com.tr/Upload/Urun/bims_10_luk_a157627a-663a-4174-8b96-f22e40124b8d.png",
+        "source": "https://www.ahlatpasambims.com.tr/"
+      },
+      {
+        "src": "https://www.ahlatpasambims.com.tr/Upload/Urun/bims_25_lik_78b3c380-9f20-4206-b58b-296252c17dfb.png",
+        "source": "https://www.ahlatpasambims.com.tr/"
+      }
+    ]
+  },
+  "sonseq yazilim|sonseq.com": {
+    "kind": "project",
+    "source": "https://sonseq.com/",
+    "photos": [
+      {
+        "src": "https://sonseq.com/images/services/nextImageExportOptimizer/software-opt-3840.WEBP",
+        "source": "https://sonseq.com/"
+      },
+      {
+        "src": "https://sonseq.com/images/content/nextImageExportOptimizer/sa-restorasyon-79e83340-3016-4ab1-a758-8fbe6089e7b4-opt-3840.WEBP",
+        "source": "https://sonseq.com/"
+      }
+    ]
+  },
+  "wesoco web yazilim|wesoco.com": {
+    "kind": "project",
+    "source": "https://samsunwebyazilim.com/#referanslar",
+    "photos": [
+      {
+        "src": "https://samsunwebyazilim.com/assets/refs/web/web-03.png",
+        "source": "https://samsunwebyazilim.com/#referanslar"
+      },
+      {
+        "src": "https://samsunwebyazilim.com/assets/refs/web/web-01.png",
+        "source": "https://samsunwebyazilim.com/#referanslar"
+      },
+      {
+        "src": "https://samsunwebyazilim.com/assets/refs/web/web-02.webp",
+        "source": "https://samsunwebyazilim.com/#referanslar"
+      },
+      {
+        "src": "https://samsunwebyazilim.com/assets/refs/web/web-04.png",
+        "source": "https://samsunwebyazilim.com/#referanslar"
+      }
+    ]
   }
 }

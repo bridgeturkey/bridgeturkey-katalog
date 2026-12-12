@@ -17810,5 +17810,47 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cubukled.com/wp-content/uploads/2024/08/ledline-parcalari-1.jpg"
+  },
+  {
+    "name": "Ahlat Paşam Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bitlis",
+    "location": "Kırklar Mah. Ovakışla Yolu 5. Km, Ahlat, Bitlis",
+    "phone": "+90 505 119 91 19",
+    "email": "pasambims@gmail.com",
+    "website": "https://www.ahlatpasambims.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ahlatpasambims.com.tr/Upload/Sayfa/fabrika_resimleri_59664f7a-2162-4c61-a6be-9dcb10edbb2b.JPG",
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Sonseq Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Erzurum",
+    "location": "Kazım Karabekir Paşa Mah. Kongre Cad. No:61, Kongre Özel İdare İş Merkezi Daire:209, Yakutiye, Erzurum",
+    "phone": "+90 540 620 70 70",
+    "email": "bilgi@sonseq.com",
+    "website": "https://sonseq.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sonseq.com/images/services/nextImageExportOptimizer/software-opt-3840.WEBP",
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Wesoco Web Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Trabzon",
+    "location": "Gazipaşa Mah. Uzun Sok., Can Bakkal İş Merkezi Kat:7 Daire:61, Ortahisar, Trabzon",
+    "phone": "+90 538 058 11 22",
+    "email": "info@wesoco.com",
+    "website": "https://wesoco.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://samsunwebyazilim.com/assets/refs/web/web-03.png",
+    "sector_sr": "IT i tehnologija"
   }
 ]
