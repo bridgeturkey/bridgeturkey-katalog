@@ -30567,5 +30567,117 @@
         "source": "https://www.karvar.com.tr/"
       }
     ]
+  },
+  "dema insaat|demainsaat.com": {
+    "kind": "project",
+    "source": "https://www.demainsaat.com/",
+    "photos": [
+      {
+        "src": "https://www.demainsaat.com/wp-content/uploads/2015/07/demain%C5%9Faat-3-850x570.jpg",
+        "source": "https://www.demainsaat.com/emlak/dema-insaat/"
+      },
+      {
+        "src": "https://www.demainsaat.com/wp-content/uploads/2019/04/demain%C5%9Faat-10-800x570.jpg",
+        "source": "https://www.demainsaat.com/emlak/dema-insaat/"
+      },
+      {
+        "src": "https://www.demainsaat.com/wp-content/uploads/2019/03/2-850x570.jpg",
+        "source": "https://www.demainsaat.com/emlak/dema-insaat/"
+      },
+      {
+        "src": "https://www.demainsaat.com/wp-content/uploads/2015/07/demain%C5%9Faat-68.jpg",
+        "source": "https://www.demainsaat.com/"
+      },
+      {
+        "src": "https://www.demainsaat.com/wp-content/uploads/2015/07/demain%C5%9Faat-63.jpg",
+        "source": "https://www.demainsaat.com/"
+      }
+    ]
+  },
+  "ey-berk mobilya|eyberkmobilya.com": {
+    "kind": "project",
+    "source": "https://www.eyberkmobilya.com/index.html",
+    "photos": [
+      {
+        "src": "https://www.eyberkmobilya.com/images/11059761_865743996833311_7195391213821668105_n.jpg",
+        "source": "https://www.eyberkmobilya.com/index.html"
+      },
+      {
+        "src": "https://www.eyberkmobilya.com/images/1959257_600099880064392_661383893_n.jpg",
+        "source": "https://www.eyberkmobilya.com/index.html"
+      },
+      {
+        "src": "https://www.eyberkmobilya.com/images/184403_409810822426633_592673890_n.jpg",
+        "source": "https://www.eyberkmobilya.com/index.html"
+      },
+      {
+        "src": "https://www.eyberkmobilya.com/images/527166_447465601994488_860361554_n.jpg",
+        "source": "https://www.eyberkmobilya.com/index.html"
+      },
+      {
+        "src": "https://www.eyberkmobilya.com/images/1525713_582545345153179_358196187_n.jpg",
+        "source": "https://www.eyberkmobilya.com/index.html"
+      }
+    ]
+  },
+  "saray ahsap ve dekorasyon|sarayahsap.com": {
+    "kind": "project",
+    "source": "https://sarayahsap.com/projeler/",
+    "photos": [
+      {
+        "src": "https://sarayahsap.com/images/uygulama-krem-kasetli-mutfak-2000.jpg",
+        "source": "https://sarayahsap.com/projeler/"
+      },
+      {
+        "src": "https://sarayahsap.com/images/uygulama-mese-tv-ve-kitaplik-duvari-2000.jpg",
+        "source": "https://sarayahsap.com/projeler/"
+      },
+      {
+        "src": "https://sarayahsap.com/images/uygulama-platform-yatak-ve-baslik-2000.jpg",
+        "source": "https://sarayahsap.com/projeler/"
+      },
+      {
+        "src": "https://sarayahsap.com/images/uygulama-numarali-soyunma-dolaplari-2000.jpg",
+        "source": "https://sarayahsap.com/projeler/"
+      },
+      {
+        "src": "https://sarayahsap.com/images/uygulama-lazer-kesim-soyunma-dolabi-2000.jpg",
+        "source": "https://sarayahsap.com/projeler/"
+      },
+      {
+        "src": "https://sarayahsap.com/images/uygulama-antrasit-alcak-tv-unitesi-2000.jpg",
+        "source": "https://sarayahsap.com/projeler/"
+      }
+    ]
+  },
+  "lotus wood|lotuswood.com.tr": {
+    "kind": "project",
+    "source": "https://lotuswood.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://lotuswood.com.tr/assets/img/proje/somineli-tv-unitesi-salon.jpg",
+        "source": "https://lotuswood.com.tr/projeler"
+      },
+      {
+        "src": "https://lotuswood.com.tr/assets/img/proje/restoran-ic-mekan.jpg",
+        "source": "https://lotuswood.com.tr/projeler"
+      },
+      {
+        "src": "https://lotuswood.com.tr/assets/img/proje/zeytinyagi-magazasi-genel.jpg",
+        "source": "https://lotuswood.com.tr/projeler"
+      },
+      {
+        "src": "https://lotuswood.com.tr/assets/img/proje/bolmeli-ofis-calisma-masasi.jpg",
+        "source": "https://lotuswood.com.tr/projeler"
+      },
+      {
+        "src": "https://lotuswood.com.tr/assets/img/proje/kahve-kosesi-urla.jpg",
+        "source": "https://lotuswood.com.tr/projeler"
+      },
+      {
+        "src": "https://lotuswood.com.tr/assets/img/proje/bodrum-villa-sauna.jpg",
+        "source": "https://lotuswood.com.tr/projeler"
+      }
+    ]
   }
 }

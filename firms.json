@@ -19954,5 +19954,78 @@
       "en": "Residential construction, on-site redevelopment and structural strengthening.",
       "sr": "Stambena izgradnja, obnova na postojećoj lokaciji i ojačanje konstrukcija."
     }
+  },
+  {
+    "name": "Dema İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Tunceli",
+    "location": "Cumhuriyet Cad., Merkez, Tunceli",
+    "phone": "+90 428 212 19 91",
+    "email": "info@demainsaat.com",
+    "website": "https://www.demainsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.demainsaat.com/wp-content/uploads/2015/07/demain%C5%9Faat-3-850x570.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Tunceli’de konut ve ticari yapı projeleri.",
+      "en": "Residential and commercial construction projects in Tunceli.",
+      "sr": "Stambeni i komercijalni građevinski projekti u Tundželiju."
+    }
+  },
+  {
+    "name": "Ey-Berk Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Balıkesir",
+    "location": "600 Evler Mah. 1310. Sok. No:14, Bandırma, Balıkesir",
+    "phone": "+90 543 608 77 28",
+    "email": "",
+    "website": "https://www.eyberkmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eyberkmobilya.com/images/11059761_865743996833311_7195391213821668105_n.jpg",
+    "services": {
+      "tr": "Bandırma’da ölçüye özel mutfak, banyo ve ev mobilyası.",
+      "en": "Made-to-measure kitchen, bathroom and home furniture in Bandırma.",
+      "sr": "Kuhinjski, kupatilski i kućni nameštaj po meri u Bandirmi."
+    }
+  },
+  {
+    "name": "Saray Ahşap ve Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Yalı Mah. Mareşal Fevzi Çakmak Cad., Maltepe, İstanbul",
+    "phone": "+90 536 029 60 33",
+    "email": "",
+    "website": "https://sarayahsap.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sarayahsap.com/images/uygulama-krem-kasetli-mutfak-2000.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak, giyinme odası ve kurumsal mobilya imalatı.",
+      "en": "Custom kitchen, dressing-room and contract furniture production.",
+      "sr": "Izrada kuhinja, garderobera i poslovnog nameštaja po meri."
+    }
+  },
+  {
+    "name": "Lotus Wood",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İzmir",
+    "location": "Kazımdirik Mah. 364/6 Sok. No:9, Bornova, İzmir",
+    "phone": "+90 532 421 20 30",
+    "email": "",
+    "website": "https://lotuswood.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lotuswood.com.tr/assets/img/proje/somineli-tv-unitesi-salon.jpg",
+    "services": {
+      "tr": "Masif ahşaptan ölçüye özel ev, ofis ve kafe mobilyası.",
+      "en": "Custom solid-wood furniture for homes, offices and cafés.",
+      "sr": "Nameštaj po meri od masivnog drveta za domove, kancelarije i kafiće."
+    }
   }
 ]
