@@ -18569,7 +18569,7 @@
     "province": "Artvin",
     "location": "Seyitler Mah. Aydoğan Mevkii Sok. No:30/A, Merkez, Artvin",
     "phone": "+90 533 030 03 43",
-    "email": "",
+    "email": "info@sertpen.com.tr",
     "website": "https://www.sertpen.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -18635,6 +18635,136 @@
       "tr": "Endüstriyel mutfak ekipmanları, çay kazanları ve pişirme ekipmanı üretimi.",
       "en": "Manufacturing of commercial kitchen equipment, tea boilers and cooking equipment.",
       "sr": "Proizvodnja opreme za profesionalne kuhinje, aparata za čaj i opreme za kuvanje."
+    }
+  },
+  {
+    "name": "Forest Orman Ürünleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Iğdır",
+    "location": "Söğütlü Mah. Çevreyolu Cad. No:46, Merkez, Iğdır",
+    "phone": "+90 541 943 73 38",
+    "email": "dogarmazlum1@gmail.com",
+    "website": "https://www.forestorman.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.forestorman.com/medya/resimler/60.webp",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Tomruk işleme, inşaatlık ve çatılık kereste üretimi ve tedariki.",
+      "en": "Log processing, manufacturing and supply of construction and roofing timber.",
+      "sr": "Prerada trupaca, proizvodnja i isporuka građevinske i krovne građe."
+    }
+  },
+  {
+    "name": "Meka Reklam Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Elazığ",
+    "location": "Abdullah Paşa Mah. 252. Sok. No:4/F, Merkez, Elazığ",
+    "phone": "+90 553 898 51 23",
+    "email": "",
+    "website": "https://mekareklamtabela.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mekareklamtabela.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-21-at-22.56.48.jpeg",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf ve dijital baskı uygulamaları.",
+      "en": "Illuminated signs, channel letters and digital printing.",
+      "sr": "Svetleće reklame, reljefna slova i digitalna štampa."
+    }
+  },
+  {
+    "name": "Hotec Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Keçeci Piri Mah. Ahmet Turan Sok. No:6, Beyoğlu, İstanbul",
+    "phone": "+90 530 599 30 70",
+    "email": "info@hotec.com.tr",
+    "website": "https://hotec.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hotec.com.tr/wp-content/uploads/iyi-bir-sey-ekmek-sanat-bodrum-mugla-03.webp",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "services": {
+      "tr": "Restoran, otel ve fırınlar için endüstriyel mutfak projeleri ve ekipman temini.",
+      "en": "Commercial kitchen projects and equipment supply for restaurants, hotels and bakeries.",
+      "sr": "Projekti profesionalnih kuhinja i isporuka opreme za restorane, hotele i pekare."
+    }
+  },
+  {
+    "name": "Datakent Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Trabzon",
+    "location": "Üniversite Mah. Hastane Cad. No:33 C-211, Trabzon Teknoloji Geliştirme Bölgesi, Ortahisar, Trabzon",
+    "phone": "+90 462 326 98 55",
+    "email": "info@datakent.com",
+    "website": "https://datakent.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://datakent.com/resimler/Stok_Takip_programi_small.JPG",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Özel yazılım, mobil uygulama ve ticari yazılım entegrasyonları.",
+      "en": "Custom software, mobile apps and business software integrations.",
+      "sr": "Softver po meri, mobilne aplikacije i integracije poslovnog softvera."
+    }
+  },
+  {
+    "name": "Uyart Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Aksaray",
+    "location": "Taşpazar Mah. 856. Sok. No:5/35, Cadde Park, Merkez, Aksaray",
+    "phone": "+90 546 433 13 46",
+    "email": "info@uyartmimarlik.com",
+    "website": "https://uyartmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uyartmimarlik.com/assets/images/og/projects-sirakyan-kosku-dogu-cephe-kamyonsuz-v2-1086.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "services": {
+      "tr": "Mimari proje, iç mekân tasarımı, rölöve ve koruma projeleri.",
+      "en": "Architectural design, interiors, measured building surveys and conservation projects.",
+      "sr": "Arhitektonsko projektovanje, enterijeri, snimanje postojećeg stanja i projekti zaštite objekata."
+    }
+  },
+  {
+    "name": "Platin Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Bursa",
+    "location": "Üçevler Mah. NİLTİM, 67. Sok. No:19, Nilüfer, Bursa",
+    "phone": "+90 224 441 50 99",
+    "email": "info@platinelektronik.com.tr",
+    "website": "https://platinelektronik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://platinelektronik.com.tr/wp-content/uploads/2026/12/2023.webp",
+    "services": {
+      "tr": "Endüstriyel elektronik kontrol cihazı, kart dizgisi ve cihaz kontrol panelleri üretimi.",
+      "en": "Industrial electronic controllers, circuit board assembly and equipment control panels.",
+      "sr": "Industrijski elektronski kontroleri, montaža štampanih ploča i upravljački paneli."
+    }
+  },
+  {
+    "name": "Hazar Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Adana",
+    "location": "Akdeniz Mah. Karataş Blv. Yetsan İş Merkezi A Blok No:455/22, Yüreğir, Adana",
+    "phone": "+90 322 450 88 88",
+    "email": "hazardijital@gmail.com",
+    "website": "https://hazarreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hazarreklam.com/cdn/shop/t/3/assets/hazar-isikli-tabela-03.jpg?v=45108255139553733601787254890",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, totem tabela ve cephe giydirme.",
+      "en": "Illuminated signs, channel letters, pylon signs and facade cladding.",
+      "sr": "Svetleće reklame, reljefna slova, reklamni piloni i obloge fasada."
     }
   }
 ]

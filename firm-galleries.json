@@ -28913,5 +28913,147 @@
         "source": "https://www.kaplanli.com.tr/"
       }
     ]
+  },
+  "forest orman urunleri|forestorman.com": {
+    "kind": "project",
+    "source": "https://www.forestorman.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.forestorman.com/medya/resimler/60.webp",
+        "source": "https://www.forestorman.com/galeri"
+      },
+      {
+        "src": "https://www.forestorman.com/medya/resimler/27.webp",
+        "source": "https://www.forestorman.com/galeri"
+      },
+      {
+        "src": "https://www.forestorman.com/medya/resimler/35.webp",
+        "source": "https://www.forestorman.com/galeri"
+      },
+      {
+        "src": "https://www.forestorman.com/medya/resimler/13.webp",
+        "source": "https://www.forestorman.com/galeri"
+      },
+      {
+        "src": "https://www.forestorman.com/medya/resimler/33.webp",
+        "source": "https://www.forestorman.com/galeri"
+      },
+      {
+        "src": "https://www.forestorman.com/medya/resimler/12.webp",
+        "source": "https://www.forestorman.com/galeri"
+      }
+    ]
+  },
+  "meka reklam tabela|mekareklamtabela.com": {
+    "kind": "project",
+    "source": "https://mekareklamtabela.com/galeri/",
+    "photos": [
+      {
+        "src": "https://mekareklamtabela.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-21-at-22.56.48.jpeg",
+        "source": "https://mekareklamtabela.com/galeri/"
+      },
+      {
+        "src": "https://mekareklamtabela.com/wp-content/uploads/2026/07/Branda-uzeri-aluminyum-isikli-kutu-harf.png",
+        "source": "https://mekareklamtabela.com/galeri/"
+      },
+      {
+        "src": "https://mekareklamtabela.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-08-23-at-01.35.31.jpeg",
+        "source": "https://mekareklamtabela.com/galeri/"
+      },
+      {
+        "src": "https://mekareklamtabela.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-10-at-22.25.16.jpeg",
+        "source": "https://mekareklamtabela.com/galeri/"
+      },
+      {
+        "src": "https://mekareklamtabela.com/wp-content/uploads/2026/07/Neon-Alitekin-LED-Tabela.png",
+        "source": "https://mekareklamtabela.com/galeri/"
+      }
+    ]
+  },
+  "hotec endustriyel mutfak|hotec.com.tr": {
+    "kind": "project",
+    "source": "https://hotec.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://hotec.com.tr/wp-content/uploads/iyi-bir-sey-ekmek-sanat-bodrum-mugla-03.webp",
+        "source": "https://hotec.com.tr/projeler/iyi-bir-sey-ekmek-sanat"
+      },
+      {
+        "src": "https://hotec.com.tr/wp-content/uploads/iyi-bir-sey-ekmek-sanat-bodrum-mugla-02.webp",
+        "source": "https://hotec.com.tr/projeler/iyi-bir-sey-ekmek-sanat"
+      },
+      {
+        "src": "https://hotec.com.tr/wp-content/uploads/iyi-bir-sey-ekmek-sanat-bodrum-mugla-05.webp",
+        "source": "https://hotec.com.tr/projeler/iyi-bir-sey-ekmek-sanat"
+      },
+      {
+        "src": "https://hotec.com.tr/wp-content/uploads/ofis-mutfak-istanbul-turkiye-03.webp",
+        "source": "https://hotec.com.tr/projeler/ofis-mutfak"
+      },
+      {
+        "src": "https://hotec.com.tr/wp-content/uploads/ofis-mutfak-istanbul-turkiye-05.webp",
+        "source": "https://hotec.com.tr/projeler/ofis-mutfak"
+      }
+    ]
+  },
+  "datakent yazilim|datakent.com": {
+    "kind": "product",
+    "source": "https://datakent.com/",
+    "photos": [
+      {
+        "src": "https://datakent.com/resimler/Stok_Takip_programi_small.JPG",
+        "source": "https://datakent.com/"
+      }
+    ]
+  },
+  "uyart mimarlik|uyartmimarlik.com": {
+    "kind": "project",
+    "source": "https://uyartmimarlik.com/proje-sirakyan-kosku.html",
+    "photos": [
+      {
+        "src": "https://uyartmimarlik.com/assets/images/og/projects-sirakyan-kosku-dogu-cephe-kamyonsuz-v2-1086.jpg",
+        "source": "https://uyartmimarlik.com/proje-sirakyan-kosku.html"
+      },
+      {
+        "src": "https://uyartmimarlik.com/assets/sirakyan-arsiv-v2/fotograflar/mevcut-durum-02-800.webp",
+        "source": "https://uyartmimarlik.com/proje-sirakyan-kosku.html"
+      }
+    ]
+  },
+  "platin elektronik|platinelektronik.com.tr": {
+    "kind": "product",
+    "source": "https://platinelektronik.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://platinelektronik.com.tr/wp-content/uploads/2026/12/2023.webp",
+        "source": "https://platinelektronik.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "hazar reklam|hazarreklam.com": {
+    "kind": "project",
+    "source": "https://hazarreklam.com/pages/galeri",
+    "photos": [
+      {
+        "src": "https://hazarreklam.com/cdn/shop/t/3/assets/hazar-isikli-tabela-03.jpg?v=45108255139553733601787254890",
+        "source": "https://hazarreklam.com/pages/galeri"
+      },
+      {
+        "src": "https://hazarreklam.com/cdn/shop/t/3/assets/hazar-totem-24.jpg?v=54676534919568678851787254890",
+        "source": "https://hazarreklam.com/pages/galeri"
+      },
+      {
+        "src": "https://hazarreklam.com/cdn/shop/t/3/assets/hazar-totem-13.jpg?v=21161434409800045971787254890",
+        "source": "https://hazarreklam.com/pages/galeri"
+      },
+      {
+        "src": "https://hazarreklam.com/cdn/shop/t/3/assets/hazar-isikli-tabela-23.jpg?v=7820557657589458211787254890",
+        "source": "https://hazarreklam.com/pages/galeri"
+      },
+      {
+        "src": "https://hazarreklam.com/cdn/shop/t/3/assets/hazar-kutu-harf-08.jpg?v=186866302417787091787254890",
+        "source": "https://hazarreklam.com/pages/galeri"
+      }
+    ]
   }
 }
