@@ -19503,5 +19503,62 @@
       "en": "Manufacturing recycled fibre from textile waste.",
       "sr": "Proizvodnja recikliranih vlakana iz tekstilnog otpada."
     }
+  },
+  {
+    "name": "Bolu Beyi Uluslararası Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bolu",
+    "location": "Hürriyet Cad. Şerbetçi Apt. No:6/4, Merkez, Bolu",
+    "phone": "+90 374 217 21 05",
+    "email": "info@bolubeyi.com",
+    "website": "https://www.bolubeyi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bolubeyi.com/images/services-2.jpg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Avrupa güzergâhlarında tenteli araçlarla uluslararası karayolu yük taşımacılığı.",
+      "en": "International road freight on European routes using curtain-sided vehicles.",
+      "sr": "Međunarodni drumski prevoz tereta ceradnim vozilima na evropskim rutama."
+    }
+  },
+  {
+    "name": "Ulu Uluslararası Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bolu",
+    "location": "Aktaş Mah. Öney Sok. Uğur İş Hanı No:6 Kat:2, Merkez, Bolu",
+    "phone": "+90 374 215 37 67",
+    "email": "",
+    "website": "https://ulunakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ulunakliyat.com.tr/ulutir7.jpeg",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Avrupa ve Balkanlar’a frigorifik ve standart karayolu yük taşımacılığı.",
+      "en": "Refrigerated and standard road freight to Europe and the Balkans.",
+      "sr": "Drumski prevoz rashlađenog i standardnog tereta ka Evropi i Balkanu."
+    }
+  },
+  {
+    "name": "Edirne Meriç Evden Eve Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Edirne",
+    "location": "Sarıcapaşa Mah. İsmail Erdoğan Cad. No:5, Merkez, Edirne",
+    "phone": "+90 507 120 90 79",
+    "email": "",
+    "website": "https://edirneevdenevetasima.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://edirneevdenevetasima.com/assets/gallery/meric-is-08.webp",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Edirne’de evden eve, asansörlü, ofis ve parça eşya taşıma.",
+      "en": "Household, lift-assisted, office and small-load moves in Edirne.",
+      "sr": "Selidbe domaćinstava i kancelarija, prevoz manjih pošiljki i selidbe uz spoljni lift u Edirneu."
+    }
   }
 ]

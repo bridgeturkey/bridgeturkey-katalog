@@ -29991,5 +29991,75 @@
         "source": "https://kayraelyaf.com/foto-galeri.html"
       }
     ]
+  },
+  "bolu beyi uluslararasi nakliyat|bolubeyi.com": {
+    "kind": "project",
+    "source": "https://www.bolubeyi.com/#projects",
+    "photos": [
+      {
+        "src": "https://www.bolubeyi.com/images/services-2.jpg",
+        "source": "https://www.bolubeyi.com/#projects"
+      },
+      {
+        "src": "https://www.bolubeyi.com/images/project-1.jpg",
+        "source": "https://www.bolubeyi.com/#projects"
+      },
+      {
+        "src": "https://www.bolubeyi.com/images/project-3.jpg",
+        "source": "https://www.bolubeyi.com/#projects"
+      },
+      {
+        "src": "https://www.bolubeyi.com/images/project-6.jpg",
+        "source": "https://www.bolubeyi.com/#projects"
+      }
+    ]
+  },
+  "ulu uluslararasi nakliyat|ulunakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://ulunakliyat.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://ulunakliyat.com.tr/ulutir7.jpeg",
+        "source": "https://ulunakliyat.com.tr/galeri.html"
+      },
+      {
+        "src": "https://ulunakliyat.com.tr/uludorse1.jpeg",
+        "source": "https://ulunakliyat.com.tr/galeri.html"
+      },
+      {
+        "src": "https://ulunakliyat.com.tr/ulutir4.jpeg",
+        "source": "https://ulunakliyat.com.tr/galeri.html"
+      },
+      {
+        "src": "https://ulunakliyat.com.tr/ulutir5.jpeg",
+        "source": "https://ulunakliyat.com.tr/galeri.html"
+      }
+    ]
+  },
+  "edirne meric evden eve tasimacilik|edirneevdenevetasima.com": {
+    "kind": "project",
+    "source": "https://edirneevdenevetasima.com/galeri/",
+    "photos": [
+      {
+        "src": "https://edirneevdenevetasima.com/assets/gallery/meric-is-08.webp",
+        "source": "https://edirneevdenevetasima.com/galeri/"
+      },
+      {
+        "src": "https://edirneevdenevetasima.com/assets/gallery/meric-is-02.webp",
+        "source": "https://edirneevdenevetasima.com/galeri/"
+      },
+      {
+        "src": "https://edirneevdenevetasima.com/assets/gallery/meric-is-07.webp",
+        "source": "https://edirneevdenevetasima.com/galeri/"
+      },
+      {
+        "src": "https://edirneevdenevetasima.com/assets/gallery/meric-is-11.webp",
+        "source": "https://edirneevdenevetasima.com/galeri/"
+      },
+      {
+        "src": "https://edirneevdenevetasima.com/assets/gallery/meric-is-12.webp",
+        "source": "https://edirneevdenevetasima.com/galeri/"
+      }
+    ]
   }
 }
