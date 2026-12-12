@@ -31275,5 +31275,37 @@
         "source": "https://ansugida.com/"
       }
     ]
+  },
+  "soyhan plastik · onplast|soyhanplastik.com.tr": {
+    "kind": "project",
+    "source": "https://www.soyhanplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.soyhanplastik.com.tr/assets/images/slider7.jpg",
+        "source": "https://www.soyhanplastik.com.tr/"
+      }
+    ]
+  },
+  "oztek sogutma|sogutmaunitesi.com": {
+    "kind": "product",
+    "source": "https://sogutmaunitesi.com/",
+    "photos": [
+      {
+        "src": "https://sogutmaunitesi.com/wp-content/uploads/oz-img/fvjB4C9Niw_4_1679338942-720.webp",
+        "source": "https://sogutmaunitesi.com/"
+      },
+      {
+        "src": "https://sogutmaunitesi.com/wp-content/uploads/oz-img/cFvpY04jxN_7_1695888317-720.webp",
+        "source": "https://sogutmaunitesi.com/"
+      },
+      {
+        "src": "https://sogutmaunitesi.com/wp-content/uploads/oz-img/Y3FW07DTQe_sogutma-uniteleri2_1668850718-720.webp",
+        "source": "https://sogutmaunitesi.com/"
+      },
+      {
+        "src": "https://sogutmaunitesi.com/wp-content/uploads/oz-img/jXOovfCYTA_dry-cooler2_1668850761-720.webp",
+        "source": "https://sogutmaunitesi.com/"
+      }
+    ]
   }
 }

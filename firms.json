@@ -20506,5 +20506,41 @@
       "en": "Production of jams, tahini and molasses.",
       "sr": "Proizvodnja džemova, tahinija i melase."
     }
+  },
+  {
+    "name": "Soyhan Plastik · Onplast",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastics & Housewares",
+    "province": "Balıkesir",
+    "location": "2. Oruçgazi Mah. Dereboyu Cad. No:41-45, Karesi, Balıkesir",
+    "phone": "+90 266 249 93 91",
+    "email": "info@soyhanplastik.com.tr",
+    "website": "https://www.soyhanplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.soyhanplastik.com.tr/assets/images/slider7.jpg",
+    "services": {
+      "tr": "Polietilen rulo film, streç film ve baskılı plastik ambalaj üretimi.",
+      "en": "Manufactures polyethylene roll film, stretch film and printed plastic packaging.",
+      "sr": "Proizvodnja polietilenskih folija u rolnama, streč folija i štampane plastične ambalaže."
+    }
+  },
+  {
+    "name": "Öztek Soğutma",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. Ahmet Petekçi Cad. No:11/C, Karatay, Konya",
+    "phone": "+90 332 235 32 90",
+    "email": "sales@ozteksogutma.com.tr",
+    "website": "https://sogutmaunitesi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sogutmaunitesi.com/wp-content/uploads/oz-img/fvjB4C9Niw_4_1679338942-720.webp",
+    "services": {
+      "tr": "Endüstriyel soğutma üniteleri ve su soğutma grupları üretimi.",
+      "en": "Manufactures industrial refrigeration units and water chillers.",
+      "sr": "Proizvodnja industrijskih rashladnih jedinica i čilera za vodu."
+    }
   }
 ]
