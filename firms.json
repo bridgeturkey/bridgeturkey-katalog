@@ -17613,5 +17613,84 @@
       "en": "Workshop fabrication and on-site installation of steel building and villa entrance doors.",
       "sr": "Radionička izrada i montaža čeličnih ulaznih vrata za zgrade i vile."
     }
+  },
+  {
+    "name": "Marfa Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Eskişehir",
+    "location": "Osmangazi Mah. Basın Şehitleri Cad. No:174/F, Odunpazarı, Eskişehir",
+    "phone": "+90 530 414 44 15",
+    "email": "info@marfa.com.tr",
+    "website": "https://www.marfamimarlik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.marfamimarlik.com.tr/img/proje/carsi-balik-sogutonu/carsi-balik-sogutonu-4.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Moba Tasarım Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "İçerenköy Mah. Topçu İbrahim Sok. No:8/10D, Kozyatağı Quick Tower, Ataşehir, İstanbul",
+    "phone": "+90 532 635 32 31",
+    "email": "info@mobatasarim.com",
+    "website": "https://mobatasarim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mobatasarim.com/wp-content/uploads/2025/07/Picture157.jpg",
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Poliner Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Bursa",
+    "location": "Minareliçavuş OSB Mah. Erguvan Cad. No:10/10A, Nilüfer, Bursa",
+    "phone": "444 3 786",
+    "email": "poliner@poliner.com.tr",
+    "website": "https://poliner.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://poliner.com.tr/app/themes/classic/assets/images/uretim.jpg?v=1"
+  },
+  {
+    "name": "İşkar Teknoloji · Champion",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Adana",
+    "location": "Yeşiloba Mah. 46085 Sok. No:8/A, Seyhan, Adana",
+    "phone": "+90 850 888 78 88",
+    "email": "info@iskarteknoloji.com.tr",
+    "website": "https://www.iskarteknoloji.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.iskarteknoloji.com.tr/wp-content/uploads/2026/03/Istanbul-Fuar-Gorselleri-3-768x1024.jpeg",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Profesyonel estetik ve cilt bakım cihazlarının üretimi ve teknik servisi.",
+      "en": "Manufacture and technical service of professional aesthetics and skincare devices.",
+      "sr": "Proizvodnja i tehnički servis profesionalnih uređaja za estetiku i negu kože."
+    }
+  },
+  {
+    "name": "Alim Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Denizli",
+    "location": "Deliktaş Mah. 2008 Sok. No:20, Pamukkale, Denizli",
+    "phone": "+90 533 023 31 13",
+    "email": "info@alimnakliyat.com.tr",
+    "website": "https://alimnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alimnakliyat.com.tr/wp-content/uploads/2025/11/alimnakliyat-2026-0001-5.png",
+    "sector_sr": "Logistika i carinjenje",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve nakliye, asansörlü taşıma ve eşya paketleme.",
+      "en": "Local and intercity household moving, furniture lifts and packing.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava, selidbe liftom i pakovanje."
+    }
   }
 ]

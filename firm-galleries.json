@@ -27679,5 +27679,99 @@
         "source": "https://www.saraymetalcelik.com/projeler/"
       }
     ]
+  },
+  "marfa mimarlik|marfamimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://www.marfamimarlik.com.tr/proje/carsi-balik-sogutonu",
+    "photos": [
+      {
+        "src": "https://www.marfamimarlik.com.tr/img/proje/carsi-balik-sogutonu/carsi-balik-sogutonu-4.jpg",
+        "source": "https://www.marfamimarlik.com.tr/proje/carsi-balik-sogutonu"
+      },
+      {
+        "src": "https://www.marfamimarlik.com.tr/img/proje/fermento-modern-italian-kitchen/fermento-1.jpg",
+        "source": "https://www.marfamimarlik.com.tr/proje/fermento-modern-italian-kitchen"
+      },
+      {
+        "src": "https://www.marfamimarlik.com.tr/img/proje/fermento-modern-italian-kitchen/fermento-4.jpg",
+        "source": "https://www.marfamimarlik.com.tr/proje/fermento-modern-italian-kitchen"
+      }
+    ]
+  },
+  "moba tasarim mimarlik|mobatasarim.com": {
+    "kind": "project",
+    "source": "https://mobatasarim.com/projeler/",
+    "photos": [
+      {
+        "src": "https://mobatasarim.com/wp-content/uploads/2025/07/Picture157.jpg",
+        "source": "https://mobatasarim.com/projeler/"
+      }
+    ]
+  },
+  "poliner plastik ambalaj|poliner.com.tr": {
+    "kind": "product",
+    "source": "https://poliner.com.tr/tr/",
+    "photos": [
+      {
+        "src": "https://poliner.com.tr/app/themes/classic/assets/images/uretim.jpg?v=1",
+        "source": "https://poliner.com.tr/tr/"
+      },
+      {
+        "src": "https://poliner.com.tr/picture/strec-688.webp",
+        "source": "https://poliner.com.tr/tr/urunlerimiz/strecleme-cozumleri"
+      },
+      {
+        "src": "https://poliner.com.tr/picture/on.webp",
+        "source": "https://poliner.com.tr/tr/urunlerimiz/strecleme-cozumleri"
+      }
+    ]
+  },
+  "iskar teknoloji · champion|iskarteknoloji.com.tr": {
+    "kind": "product",
+    "source": "https://www.iskarteknoloji.com.tr/fuarlar/38-guzellik-bakim-istanbul/",
+    "photos": [
+      {
+        "src": "https://www.iskarteknoloji.com.tr/wp-content/uploads/2026/03/Istanbul-Fuar-Gorselleri-3-768x1024.jpeg",
+        "source": "https://www.iskarteknoloji.com.tr/fuarlar/38-guzellik-bakim-istanbul/"
+      },
+      {
+        "src": "https://www.iskarteknoloji.com.tr/wp-content/uploads/2026/03/Istanbul-Fuar-Gorselleri-2-768x1024.jpeg",
+        "source": "https://www.iskarteknoloji.com.tr/fuarlar/38-guzellik-bakim-istanbul/"
+      },
+      {
+        "src": "https://www.iskarteknoloji.com.tr/wp-content/uploads/2026/03/Istanbul-Fuar-Gorselleri-5-768x1024.jpeg",
+        "source": "https://www.iskarteknoloji.com.tr/fuarlar/38-guzellik-bakim-istanbul/"
+      },
+      {
+        "src": "https://www.iskarteknoloji.com.tr/wp-content/uploads/2026/08/Maximus-XL.webp",
+        "source": "https://www.iskarteknoloji.com.tr/cihazlarimiz/"
+      },
+      {
+        "src": "https://www.iskarteknoloji.com.tr/wp-content/uploads/2026/08/Hydra-Pro-14in1.webp",
+        "source": "https://www.iskarteknoloji.com.tr/cihazlarimiz/"
+      }
+    ]
+  },
+  "alim nakliyat|alimnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://alimnakliyat.com.tr/",
+    "photos": [
+      {
+        "src": "https://alimnakliyat.com.tr/wp-content/uploads/2025/11/alimnakliyat-2026-0001-5.png",
+        "source": "https://alimnakliyat.com.tr/"
+      },
+      {
+        "src": "https://alimnakliyat.com.tr/wp-content/uploads/2025/11/dhn-2024-0002-1.jpg",
+        "source": "https://alimnakliyat.com.tr/"
+      },
+      {
+        "src": "https://alimnakliyat.com.tr/wp-content/uploads/2025/11/dhn-2024-0005.jpg",
+        "source": "https://alimnakliyat.com.tr/"
+      },
+      {
+        "src": "https://alimnakliyat.com.tr/wp-content/uploads/2025/11/dhn-2024-0006.jpg",
+        "source": "https://alimnakliyat.com.tr/"
+      }
+    ]
   }
 }
