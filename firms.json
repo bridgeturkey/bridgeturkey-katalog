@@ -18365,7 +18365,7 @@
     "province": "İstanbul",
     "location": "Yakuplu Mah. 61. Sok. No:2, Atlantik Plaza Kat:3 Daire:5, Beylikdüzü, İstanbul",
     "phone": "+90 212 244 63 10",
-    "email": "",
+    "email": "info@atlantikmakina.com.tr",
     "website": "https://atlantikmakina.com.tr/tr",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -18475,7 +18475,7 @@
     "province": "Sinop",
     "location": "Demirci Köyü Organize Sanayi Bölgesi Kadir Bozkurt Cad. No:14/1, Merkez, Sinop",
     "phone": "+90 368 261 46 56",
-    "email": "",
+    "email": "info@karepen.com.tr",
     "website": "https://www.karepen.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -18503,6 +18503,63 @@
       "tr": "Elektrik tesisatı, otomasyon panosu, aydınlatma ve montaj hizmetleri.",
       "en": "Electrical installations, automation panels, lighting and fitting.",
       "sr": "Elektroinstalacije, ormani za automatizaciju, rasveta i montaža."
+    }
+  },
+  {
+    "name": "SCA Metal",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Adana",
+    "location": "Hacı Sabancı OSB Hilal Cad. No:5/A, Sarıçam, Adana",
+    "phone": "+90 322 502 08 80",
+    "email": "satis@scametal.com.tr",
+    "website": "https://scametal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://scametal.com.tr/wp-content/uploads/2025/08/Galvanizli-Rulo-scaled-1.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Çelik servis, trapez sac ve soğuk oda, çatı ve cephe panelleri.",
+      "en": "Steel processing, profiled sheet and cold-room, roof and facade panels.",
+      "sr": "Obrada čelika, profilisani lim i paneli za hladnjače, krovove i fasade."
+    }
+  },
+  {
+    "name": "Karadaş Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. KOSTİM Sanayi Sitesi Hüdai Cad. Nur Sok. No:12, Karatay, Konya",
+    "phone": "+90 332 342 22 33",
+    "email": "info@karadasotomotiv.com.tr",
+    "website": "https://karadasotomotiv.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karadasotomotiv.com.tr/wp-content/uploads/2025/08/755bbcb8d11b31ed82d70f7b604dd1d8.jpg",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Kamyon, çekici ve otobüsler için yedek parça tedariki.",
+      "en": "Spare parts supply for trucks, tractor units and buses.",
+      "sr": "Snabdevanje rezervnim delovima za kamione, tegljače i autobuse."
+    }
+  },
+  {
+    "name": "Atılım Sağlık",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Yakuplu Mah. Hürriyet Blv. 59. Sok. No:32/A Kat:3, Beylikdüzü, İstanbul",
+    "phone": "+90 212 667 77 87",
+    "email": "info@atilimsaglik.net",
+    "website": "https://atilimsaglik.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atilimsaglik.net/wp-content/uploads/2026/11/OnlyOne-Hijyen-Urunleri-Koleksiyonu-1024x576.png",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Yetişkin hasta bezleri, yatak koruyucular ve medikal sarf malzemeleri.",
+      "en": "Adult incontinence products, underpads and medical consumables.",
+      "sr": "Pelene za odrasle, zaštitne podloge za krevet i medicinski potrošni materijal."
     }
   }
 ]

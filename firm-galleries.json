@@ -28771,5 +28771,63 @@
         "source": "https://akdenizelektrikelektronik.com/#portfolio"
       }
     ]
+  },
+  "sca metal|scametal.com.tr": {
+    "kind": "product",
+    "source": "https://scametal.com.tr/",
+    "photos": [
+      {
+        "src": "https://scametal.com.tr/wp-content/uploads/2025/08/Galvanizli-Rulo-scaled-1.jpg",
+        "source": "https://scametal.com.tr/"
+      },
+      {
+        "src": "https://scametal.com.tr/wp-content/uploads/2025/08/anasayfa-hakkimizda-gorsel-1-650x650-1.jpg",
+        "source": "https://scametal.com.tr/"
+      },
+      {
+        "src": "https://scametal.com.tr/wp-content/uploads/2025/08/celik-servis-hizmeti.jpg",
+        "source": "https://scametal.com.tr/"
+      },
+      {
+        "src": "https://scametal.com.tr/wp-content/uploads/2025/08/GALVANIZED-PAINTED-SHEET-1.jpg",
+        "source": "https://scametal.com.tr/"
+      }
+    ]
+  },
+  "karadas otomotiv|karadasotomotiv.com.tr": {
+    "kind": "product",
+    "source": "https://karadasotomotiv.com.tr/",
+    "photos": [
+      {
+        "src": "https://karadasotomotiv.com.tr/wp-content/uploads/2025/08/755bbcb8d11b31ed82d70f7b604dd1d8.jpg",
+        "source": "https://karadasotomotiv.com.tr/"
+      }
+    ]
+  },
+  "atilim saglik|atilimsaglik.net": {
+    "kind": "product",
+    "source": "https://atilimsaglik.net/",
+    "photos": [
+      {
+        "src": "https://atilimsaglik.net/wp-content/uploads/2026/11/OnlyOne-Hijyen-Urunleri-Koleksiyonu-1024x576.png",
+        "source": "https://atilimsaglik.net/"
+      },
+      {
+        "src": "https://atilimsaglik.net/wp-content/uploads/2024/03/onlyone-kulot-1024x614.png",
+        "source": "https://atilimsaglik.net/product-category/inkontinans/onlyone/"
+      },
+      {
+        "src": "https://atilimsaglik.net/wp-content/uploads/2024/03/Onlyone-Yatak-Koruyucu-1024x813.png",
+        "source": "https://atilimsaglik.net/product-category/inkontinans/onlyone/"
+      },
+      {
+        "src": "https://atilimsaglik.net/wp-content/uploads/2024/03/Puffix-Hasta-Bezi-M-L-1024x758.png",
+        "source": "https://atilimsaglik.net/product-category/inkontinans/puffix/"
+      },
+      {
+        "src": "https://atilimsaglik.net/wp-content/uploads/2024/03/puffiz-perine-1024x815.png",
+        "source": "https://atilimsaglik.net/product-category/inkontinans/puffix/"
+      }
+    ]
   }
 }
