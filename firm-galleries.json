@@ -30981,5 +30981,101 @@
         "source": "https://reformsogutma.com/unlu-mamul-uygulamalari/"
       }
     ]
+  },
+  "idol kapi sistemleri|idolkapisistemleri.com": {
+    "kind": "product",
+    "source": "https://www.idolkapisistemleri.com/",
+    "photos": [
+      {
+        "src": "https://www.idolkapisistemleri.com/yuklemeler/idol/galeri-19.jpg",
+        "source": "https://www.idolkapisistemleri.com/"
+      },
+      {
+        "src": "https://www.idolkapisistemleri.com/yuklemeler/idol/galeri-13.jpg",
+        "source": "https://www.idolkapisistemleri.com/"
+      },
+      {
+        "src": "https://www.idolkapisistemleri.com/yuklemeler/idol/galeri-11.jpg",
+        "source": "https://www.idolkapisistemleri.com/"
+      },
+      {
+        "src": "https://www.idolkapisistemleri.com/yuklemeler/idol/galeri-17.jpg",
+        "source": "https://www.idolkapisistemleri.com/"
+      },
+      {
+        "src": "https://www.idolkapisistemleri.com/yuklemeler/idol/galeri-21.jpg",
+        "source": "https://www.idolkapisistemleri.com/"
+      }
+    ]
+  },
+  "otoka otomatik kapi|otoka.com.tr": {
+    "kind": "project",
+    "source": "https://otoka.com.tr/",
+    "photos": [
+      {
+        "src": "https://otoka.com.tr/wp-content/uploads/2022/06/I%CC%87zmir-Otomatok-Kapi-Sistemleri1.jpg",
+        "source": "https://otoka.com.tr/"
+      },
+      {
+        "src": "https://otoka.com.tr/wp-content/uploads/2022/06/I%CC%87zmir-Otomatok-Kapi-Sistemleri3.jpg",
+        "source": "https://otoka.com.tr/"
+      },
+      {
+        "src": "https://otoka.com.tr/wp-content/uploads/2022/06/I%CC%87zmir-Otomatok-Kapi-Sistemleri2.jpg",
+        "source": "https://otoka.com.tr/"
+      },
+      {
+        "src": "https://otoka.com.tr/wp-content/uploads/2022/06/I%CC%87zmir-Otomatok-Kapi-Sistemleri4.jpg",
+        "source": "https://otoka.com.tr/"
+      }
+    ]
+  },
+  "redi aydinlatma|redi.com.tr": {
+    "kind": "project",
+    "source": "https://www.redi.com.tr/#projeler",
+    "photos": [
+      {
+        "src": "https://www.redi.com.tr/projects/beyazit-kutuphanesi-hd.jpg",
+        "source": "https://www.redi.com.tr/#projeler"
+      },
+      {
+        "src": "https://www.redi.com.tr/projects/regnum-crown-atrium.webp",
+        "source": "https://www.redi.com.tr/#projeler"
+      },
+      {
+        "src": "https://www.redi.com.tr/projects/maslak/maslak-42.webp",
+        "source": "https://www.redi.com.tr/#projeler"
+      },
+      {
+        "src": "https://www.redi.com.tr/projects/regnum-crown-lobby.webp",
+        "source": "https://www.redi.com.tr/#projeler"
+      },
+      {
+        "src": "https://www.redi.com.tr/projects/regnum-wellbeing.webp",
+        "source": "https://www.redi.com.tr/#projeler"
+      }
+    ]
+  },
+  "rulosan ambalaj|rulosanambalaj.com.tr": {
+    "kind": "product",
+    "source": "https://www.rulosanambalaj.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.rulosanambalaj.com.tr/wp-content/uploads/2017/12/rulosan-ambalaj-2.jpg",
+        "source": "https://www.rulosanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.rulosanambalaj.com.tr/wp-content/uploads/2017/12/rulosan-ambalaj-6.jpg",
+        "source": "https://www.rulosanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.rulosanambalaj.com.tr/wp-content/uploads/2017/12/rulosan-ambalaj-5.jpg",
+        "source": "https://www.rulosanambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.rulosanambalaj.com.tr/wp-content/uploads/2017/12/rulosan-ambalaj-3.jpg",
+        "source": "https://www.rulosanambalaj.com.tr/"
+      }
+    ]
   }
 }

@@ -20265,5 +20265,80 @@
       "en": "Commercial refrigeration, display cabinets and kitchen installations for bakeries and markets.",
       "sr": "Komercijalno hlađenje, vitrine i opremanje kuhinja za pekare i markete."
     }
+  },
+  {
+    "name": "İdol Kapı Sistemleri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Mersin",
+    "location": "Atakent Mah. Söğütlügöz Sok. No:15, Silifke, Mersin",
+    "phone": "+90 324 722 48 50",
+    "email": "info@idolkapisistemleri.com",
+    "website": "https://www.idolkapisistemleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.idolkapisistemleri.com/yuklemeler/idol/galeri-19.jpg",
+    "sector_sr": "Vrata",
+    "services": {
+      "tr": "Yangın kapısı, otel oda kapısı ve çelik kapı üretimi.",
+      "en": "Manufacture of fire doors, hotel room doors and steel doors.",
+      "sr": "Proizvodnja protivpožarnih, hotelskih i čeličnih vrata."
+    }
+  },
+  {
+    "name": "Otoka Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "4. Sanayi Sitesi 129/30 Sok. No:4/D, Bornova, İzmir",
+    "phone": "+90 232 375 06 08",
+    "email": "info@otoka.com.tr",
+    "website": "https://otoka.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://otoka.com.tr/wp-content/uploads/2022/06/I%CC%87zmir-Otomatok-Kapi-Sistemleri1.jpg",
+    "sector_sr": "Vrata",
+    "services": {
+      "tr": "Fotoselli cam kapı, tek ve çift kanatlı otomatik kapı sistemleri.",
+      "en": "Automatic glass doors with sensors and single- and double-leaf automatic entrances.",
+      "sr": "Automatska staklena vrata sa senzorima i jednokrilni i dvokrilni automatski ulazi."
+    }
+  },
+  {
+    "name": "Redi Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Oruçreis Mah. Tekstilciler Cad. No:10/2, Esenler, İstanbul",
+    "phone": "+90 212 438 04 27",
+    "email": "info@redi.com.tr",
+    "website": "https://www.redi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.redi.com.tr/projects/beyazit-kutuphanesi-hd.jpg",
+    "sector_sr": "Rasveta i elektrika",
+    "services": {
+      "tr": "Mimari lineer LED armatür ve projeye özel iç ve dış mekân aydınlatma çözümleri.",
+      "en": "Architectural linear LED luminaires and project-specific indoor and outdoor lighting.",
+      "sr": "Arhitektonske linearne LED svetiljke i unutrašnja i spoljna rasveta po meri projekta."
+    }
+  },
+  {
+    "name": "Rulosan Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Zafer Mah. Tonguç Baba Cad. No:96/23, Esenyurt, İstanbul",
+    "phone": "+90 212 616 62 26",
+    "email": "",
+    "website": "https://www.rulosanambalaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rulosanambalaj.com.tr/wp-content/uploads/2017/12/rulosan-ambalaj-2.jpg",
+    "services": {
+      "tr": "Baskılı ve baskısız plastik poşet ve torba üretimi.",
+      "en": "Manufacture of printed and unprinted plastic bags and sacks.",
+      "sr": "Proizvodnja štampanih i neštampanih plastičnih kesa i vreća."
+    }
   }
 ]
