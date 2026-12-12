@@ -28143,5 +28143,41 @@
         "source": "https://e-teba.com/"
       }
     ]
+  },
+  "tms medikal · alpha|tmsmedikal.com": {
+    "kind": "product",
+    "source": "https://tmsmedikal.com/",
+    "photos": [
+      {
+        "src": "https://tmsmedikal.com/assets/img/foto/fuar-standi-6.webp",
+        "source": "https://tmsmedikal.com/"
+      },
+      {
+        "src": "https://tmsmedikal.com/assets/img/foto/ihracat-yukleme-2.webp",
+        "source": "https://tmsmedikal.com/"
+      },
+      {
+        "src": "https://tmsmedikal.com/assets/img/urun/oksijen-maskesi-4.webp",
+        "source": "https://tmsmedikal.com/"
+      },
+      {
+        "src": "https://tmsmedikal.com/assets/img/urun/vajinal-spekulum-1.webp",
+        "source": "https://tmsmedikal.com/"
+      }
+    ]
+  },
+  "egefarma medikal · healthox|egefarmamedikal.com": {
+    "kind": "product",
+    "source": "https://egefarmamedikal.com/",
+    "photos": [
+      {
+        "src": "https://egefarma.tsoft.biz/Data/meta-uploads/vent.webp?v=1797002330",
+        "source": "https://egefarmamedikal.com/"
+      },
+      {
+        "src": "https://egefarma.tsoft.biz/Data/meta-uploads/7da085e9d55fd5f65967dbe612c33adb-1781275299.png?v=1797002330",
+        "source": "https://egefarmamedikal.com/"
+      }
+    ]
   }
 }

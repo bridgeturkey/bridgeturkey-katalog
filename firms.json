@@ -17958,5 +17958,33 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://e-teba.com/wp-content/uploads/2024/02/firin.png"
+  },
+  {
+    "name": "TMS Medikal · Alpha",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "İstanbul Deri OSB Mah. Alsancak Sok. No:3/A, Tuzla, İstanbul",
+    "phone": "+90 216 504 18 67",
+    "email": "info@tmsmedikal.com",
+    "website": "https://tmsmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tmsmedikal.com/assets/img/foto/fuar-standi-6.webp",
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Egefarma Medikal · Healthox",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Orta Mah. Topkapı Maltepe Cad. No:38/A, Bayrampaşa, İstanbul",
+    "phone": "+90 212 444 79 51",
+    "email": "online@egefarmamedikal.com",
+    "website": "https://egefarmamedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egefarma.tsoft.biz/Data/meta-uploads/vent.webp?v=1797002330",
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
