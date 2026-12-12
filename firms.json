@@ -18117,5 +18117,135 @@
       "en": "Production of fine, pilaf and coarse bulgur varieties.",
       "sr": "Proizvodnja finog bulgura, bulgura za pilav i krupnog bulgura."
     }
+  },
+  {
+    "name": "Dak Yapı Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bayburt",
+    "location": "Çiçekli Mah., Arpalı, Bayburt",
+    "phone": "+90 546 669 02 69",
+    "email": "dakyapi69@gmail.com",
+    "website": "https://www.dakyapiprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dakyapiprefabrik.com/wp-content/uploads/2025/10/rize-cayeli-teslimatimiz.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Prefabrik ev, ahşap bungalov, konteyner ve hafif çelik yapı imalatı ve montajı.",
+      "en": "Manufacture and installation of prefab homes, wooden bungalows, container units and light steel buildings.",
+      "sr": "Proizvodnja i montaža montažnih kuća, drvenih bungalova, kontejnerskih i lakih čeličnih objekata."
+    }
+  },
+  {
+    "name": "Tekno Yapı Sistemleri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Van",
+    "location": "Abdurrahman Gazi Mah. Kısmet 1. Sok. No:1, Tuşba, Van",
+    "phone": "+90 541 872 56 71",
+    "email": "celalseker65@gmail.com",
+    "website": "https://www.teknoyapisistemleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teknoyapisistemleri.com/uploads/slider_v/1920x600/img-2985.jpeg",
+    "sector_sr": "Vrata",
+    "services": {
+      "tr": "Seksiyonel garaj ve endüstriyel kapı, fotoselli kapı, kepenk ve bariyer satışı, montajı ve servisi.",
+      "en": "Sales, installation and servicing of sectional garage and industrial doors, automatic sliding doors, shutters and barriers.",
+      "sr": "Prodaja, montaža i servis sekcionih garažnih i industrijskih vrata, automatskih kliznih vrata, roletni i rampi."
+    }
+  },
+  {
+    "name": "Ora Makine · Oratek",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çankırı",
+    "location": "Yenimahalle, Şabanözü OSB 1. Cad. No:4, Şabanözü, Çankırı",
+    "phone": "+90 376 518 20 90",
+    "email": "bilgi@oratar.com.tr",
+    "website": "https://www.oratar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.oratar.com.tr/wp-content/uploads/2021/05/20210204_090851-1024x768.jpg",
+    "services": {
+      "tr": "Ceviz kırma ve boylama, salatalık iğneleme ve lahana doğrama makineleri.",
+      "en": "Walnut cracking and grading, cucumber perforating and cabbage cutting machines.",
+      "sr": "Mašine za lomljenje i klasiranje oraha, perforiranje krastavaca i rezanje kupusa."
+    }
+  },
+  {
+    "name": "Haser Makine ve Otomasyon",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çankırı",
+    "location": "Çerkeş OSB 2. Cad. No:7, Çerkeş, Çankırı",
+    "phone": "+90 376 766 10 10",
+    "email": "info@hasermak.com",
+    "website": "https://hasermak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hasermak.com/images/index/info-slider/image-1.png",
+    "services": {
+      "tr": "CNC tel şekillendirme, yay imalatı ve tel bükme makineleri.",
+      "en": "CNC wire forming, spring making and wire bending machines.",
+      "sr": "CNC mašine za oblikovanje i savijanje žice i izradu opruga."
+    }
+  },
+  {
+    "name": "Baskın Miran Beton",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Hakkâri",
+    "location": "Kerem Zeydan Mah., Van Yolu Üzeri, Ünlüce Köyü Girişi, Yüksekova, Hakkâri",
+    "phone": "+90 541 604 54 52",
+    "email": "info@baskingrup.com",
+    "website": "https://www.baskingrup.com/hizmetlerimiz/baskin-miran-beton/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.baskingrup.com/resimb/whatsapp-image-2025-08-28-at-123801-7j.jpeg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Yüksekova tesisinde hazır beton üretimi ve şantiyelere beton tedariki.",
+      "en": "Ready-mix concrete production at the Yüksekova plant and supply to construction sites.",
+      "sr": "Proizvodnja gotovog betona u pogonu u Juksekovoj i isporuka na gradilišta."
+    }
+  },
+  {
+    "name": "Van Resa Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Van",
+    "location": "Şabaniye Mah. İpekyolu Blv. No:169/G, Edremit, Van",
+    "phone": "+90 432 504 15 71",
+    "email": "info@vanresamutfak.com",
+    "website": "https://www.vanresamutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vanresamutfak.com/admin/uploads/images/magazamiz/11.jpg",
+    "services": {
+      "tr": "Özel ölçü mutfak dolabı ve vestiyer tasarımı, üretimi ve montajı.",
+      "en": "Custom kitchen cabinetry and entryway storage design, manufacture and installation.",
+      "sr": "Dizajn, izrada i ugradnja kuhinjskih elemenata i plakara za predsoblje po meri."
+    }
+  },
+  {
+    "name": "Verscon Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Ağrı",
+    "location": "Gültepe Köyü Gültepe Küme Evleri, Tekstil Kent A Blok No:120, Doğubayazıt, Ağrı",
+    "phone": "",
+    "email": "global@verscon.com.tr",
+    "website": "https://www.verscon.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.verscon.com.tr/assets/factory.jpg",
+    "sector_sr": "Tekstil i odeća",
+    "services": {
+      "tr": "Çocuk ve genç giyiminde koleksiyon geliştirme ve Doğubayazıt tesisinde konfeksiyon üretimi.",
+      "en": "Children’s and junior clothing collection development and garment production at the Doğubayazıt plant.",
+      "sr": "Razvoj kolekcija dečje i omladinske odeće i proizvodnja u pogonu u Dogubajazitu."
+    }
   }
 ]
