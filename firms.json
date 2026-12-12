@@ -17462,5 +17462,137 @@
       "en": "Commercial kitchen design and production of stainless-steel equipment and service counters.",
       "sr": "Projektovanje profesionalnih kuhinja i proizvodnja opreme od nerđajućeg čelika i uslužnih pultova."
     }
+  },
+  {
+    "name": "Diyaval",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Konya",
+    "location": "Selçuk Üniversitesi Teknoloji Geliştirme Bölgesi No:67, Selçuklu, Konya",
+    "phone": "+90 332 606 29 94",
+    "email": "destek@diyaval.com",
+    "website": "https://diyaval.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://diyaval.com/images/product/screen-overview.webp",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Kurumsal yazılım, e-ticaret, web siteleri ve mobil uygulamalar geliştirir.",
+      "en": "Develops business software, e-commerce sites, websites and mobile apps.",
+      "sr": "Razvija poslovni softver, e-trgovinu, veb-sajtove i mobilne aplikacije."
+    }
+  },
+  {
+    "name": "Gürgen Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Sümer Mah. 2507 Sok. No:45 B/Z2, Merkezefendi, Denizli",
+    "phone": "+90 532 557 09 71",
+    "email": "",
+    "website": "https://xn--grgentekstil-dlb.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://xn--grgentekstil-dlb.com/images/fabrika-ici.webp",
+    "sector_sr": "Tekstil i odeća",
+    "services": {
+      "tr": "Toptan ve siparişe özel dokuma havlu üretimi.",
+      "en": "Wholesale and custom-woven towel production.",
+      "sr": "Proizvodnja tkanih peškira za veleprodaju i po narudžbini."
+    }
+  },
+  {
+    "name": "Medisan Tıp · Gold Sleep",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "location": "Başpınar (Organize) OSB Mah. 1. Bölge, 83104 No’lu Cad. No:13, Şehitkamil, Gaziantep",
+    "phone": "+90 537 248 00 96",
+    "email": "",
+    "website": "https://goldsleep.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://goldsleep.com.tr/wp-content/uploads/2026/03/apap.jpeg",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Gold Sleep markalı CPAP ve APAP cihazları.",
+      "en": "Gold Sleep branded CPAP and APAP devices.",
+      "sr": "CPAP i APAP uređaji brenda Gold Sleep."
+    }
+  },
+  {
+    "name": "As Mühendislik Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Aşık Veysel Mah. 5853. Sok. No:8, Karabağlar, İzmir",
+    "phone": "+90 232 254 81 80",
+    "email": "info@asmedikal.com.tr",
+    "website": "https://www.asmedikal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/36db63_0765f59e4e4b48168c34131982d24221~mv2.jpg",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "services": {
+      "tr": "Hastaneler için pnömatik tüp taşıma ve ilaç yönetim sistemleri.",
+      "en": "Pneumatic tube transport and medication management systems for hospitals.",
+      "sr": "Sistemi pneumatskog cevnog transporta i upravljanja lekovima za bolnice."
+    }
+  },
+  {
+    "name": "Plasten Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Düzce",
+    "location": "Topçular Mah. Düzce Cad. No:107, Çilimli, Düzce",
+    "phone": "+90 380 549 73 42",
+    "email": "info@plastenltd.com",
+    "website": "https://plastenltd.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://plastenltd.com/app/files/2917_9662_5194-7_-_oynanmis.jpg",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Ticari araçlar için termoplastik iç trim ve gövde parçaları üretimi.",
+      "en": "Manufactures thermoplastic interior trim and body parts for commercial vehicles.",
+      "sr": "Proizvodi termoplastične delove enterijera i karoserije komercijalnih vozila."
+    }
+  },
+  {
+    "name": "Ege Elektrik · Simtech ve Gatech",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Sanayi Mah. Ergani Sok. No:6, Kurtköy, Pendik, İstanbul",
+    "phone": "+90 533 579 42 27",
+    "email": "",
+    "website": "https://egeelektrik.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egeelektrik.com.tr/katalog/km-2514-2.webp",
+    "services": {
+      "tr": "Simtech ve Gatech markalarıyla ısıtıcı, vantilatör ve küçük ev aletleri üretimi.",
+      "en": "Manufactures heaters, fans and small appliances under the Simtech and Gatech brands.",
+      "sr": "Proizvodi grejalice, ventilatore i male kućne aparate pod brendovima Simtech i Gatech."
+    }
+  },
+  {
+    "name": "Tezdöksan",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bilecik",
+    "location": "1. Organize Sanayi Bölgesi 3. Cad. No:4, Merkez, Bilecik",
+    "phone": "+90 228 216 02 46",
+    "email": "info@tezdoksan.com.tr",
+    "website": "https://www.tezdoksan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tezdoksan.com.tr/wp-content/uploads/tezdoksan_fabrika_havadan3_535x250px.jpg",
+    "sector_sr": "Građevinarstvo",
+    "services": {
+      "tr": "Beton parke, bordür ve prefabrik altyapı elemanları üretimi ve uygulaması.",
+      "en": "Produces and installs concrete paving, curbs and precast infrastructure elements.",
+      "sr": "Proizvodi i ugrađuje betonske ploče, ivičnjake i prefabrikovane infrastrukturne elemente."
+    }
   }
 ]

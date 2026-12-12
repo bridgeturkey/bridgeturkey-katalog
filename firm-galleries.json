@@ -27547,5 +27547,115 @@
         "source": "https://www.guneyinoks.com/"
       }
     ]
+  },
+  "diyaval|diyaval.com": {
+    "kind": "product",
+    "source": "https://diyaval.com/",
+    "photos": [
+      {
+        "src": "https://diyaval.com/images/product/screen-overview.webp",
+        "source": "https://diyaval.com/"
+      },
+      {
+        "src": "https://diyaval.com/images/product/screen-products.webp",
+        "source": "https://diyaval.com/"
+      },
+      {
+        "src": "https://diyaval.com/images/projects/konya-kultur.webp",
+        "source": "https://diyaval.com/"
+      },
+      {
+        "src": "https://diyaval.com/images/projects/apa-technic.webp",
+        "source": "https://diyaval.com/"
+      }
+    ]
+  },
+  "gurgen tekstil|xn--grgentekstil-dlb.com": {
+    "kind": "product",
+    "source": "https://xn--grgentekstil-dlb.com/kurumsal",
+    "photos": [
+      {
+        "src": "https://xn--grgentekstil-dlb.com/images/fabrika-ici.webp",
+        "source": "https://xn--grgentekstil-dlb.com/kurumsal"
+      },
+      {
+        "src": "https://xn--grgentekstil-dlb.com/images/fabrika-dis-cekim.webp",
+        "source": "https://xn--grgentekstil-dlb.com/kurumsal"
+      }
+    ]
+  },
+  "medisan tip · gold sleep|goldsleep.com.tr": {
+    "kind": "product",
+    "source": "https://goldsleep.com.tr/product/",
+    "photos": [
+      {
+        "src": "https://goldsleep.com.tr/wp-content/uploads/2026/03/apap.jpeg",
+        "source": "https://goldsleep.com.tr/product/"
+      },
+      {
+        "src": "https://goldsleep.com.tr/wp-content/uploads/2026/03/cpap.jpg",
+        "source": "https://goldsleep.com.tr/product/"
+      }
+    ]
+  },
+  "as muhendislik medikal|asmedikal.com.tr": {
+    "kind": "product",
+    "source": "https://www.asmedikal.com.tr/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/36db63_0765f59e4e4b48168c34131982d24221~mv2.jpg",
+        "source": "https://www.asmedikal.com.tr/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/36db63_d95ae0377ca0462784aecd74f28913f8~mv2.jpg",
+        "source": "https://www.asmedikal.com.tr/"
+      }
+    ]
+  },
+  "plasten otomotiv|plastenltd.com": {
+    "kind": "product",
+    "source": "https://plastenltd.com/",
+    "photos": [
+      {
+        "src": "https://plastenltd.com/app/files/2917_9662_5194-7_-_oynanmis.jpg",
+        "source": "https://plastenltd.com/"
+      }
+    ]
+  },
+  "ege elektrik · simtech ve gatech|egeelektrik.com.tr": {
+    "kind": "product",
+    "source": "https://egeelektrik.com.tr/tr/urun/km-2514",
+    "photos": [
+      {
+        "src": "https://egeelektrik.com.tr/katalog/km-2514-2.webp",
+        "source": "https://egeelektrik.com.tr/tr/urun/km-2514"
+      },
+      {
+        "src": "https://egeelektrik.com.tr/katalog/yeni/ma-2021-kapak.webp",
+        "source": "https://egeelektrik.com.tr/tr"
+      },
+      {
+        "src": "https://egeelektrik.com.tr/katalog/yeni/km-4717-kapak.webp",
+        "source": "https://egeelektrik.com.tr/tr"
+      },
+      {
+        "src": "https://egeelektrik.com.tr/katalog/yeni/km-1994-bldc-kapak.webp",
+        "source": "https://egeelektrik.com.tr/tr"
+      }
+    ]
+  },
+  "tezdoksan|tezdoksan.com.tr": {
+    "kind": "product",
+    "source": "https://www.tezdoksan.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.tezdoksan.com.tr/wp-content/uploads/tezdoksan_fabrika_havadan3_535x250px.jpg",
+        "source": "https://www.tezdoksan.com.tr/"
+      },
+      {
+        "src": "https://www.tezdoksan.com.tr/wp-content/uploads/tezdoksan-kalite-kontrol-laboratuvari-2.jpg",
+        "source": "https://www.tezdoksan.com.tr/"
+      }
+    ]
   }
 }
