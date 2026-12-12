@@ -18930,5 +18930,81 @@
       "en": "Support products such as knee sleeves, shoulder supports and heel sleeves.",
       "sr": "Potporni proizvodi poput steznika za kolena i ramena i štitnika za pete."
     }
+  },
+  {
+    "name": "Maxem Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. Konsan Özel OSB, 10727. Sok. No:29, Karatay, Konya",
+    "phone": "+90 332 342 68 82",
+    "email": "",
+    "website": "https://maxemotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://maxemotomotiv.com/Upload/0003ART09004.jpg",
+    "sector_sr": "Automobilska industrija i transport",
+    "services": {
+      "tr": "Tampon demiri, radyatör traversi ve motor beşiği üretimi.",
+      "en": "Manufacturing of bumper reinforcements, radiator supports and engine cradles.",
+      "sr": "Proizvodnja ojačanja branika, nosača hladnjaka i pomoćnih ramova motora."
+    }
+  },
+  {
+    "name": "MSF İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Şanlıurfa",
+    "location": "1. Organize Sanayi Bölgesi 5. Cad. No:46/1, Eyyübiye, Şanlıurfa",
+    "phone": "+90 414 502 00 35",
+    "email": "info@msfiplik.com",
+    "website": "https://msfiplik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://msfiplik.com.tr/wp-content/uploads/2021/04/3makinalar-1024x683.jpg",
+    "sector_sr": "Tekstil i odeća",
+    "services": {
+      "tr": "Havlu, dokuma ve triko için iplik üretimi.",
+      "en": "Yarn manufacturing for towels, weaving and knitwear.",
+      "sr": "Proizvodnja prediva za peškire, tkanje i trikotažu."
+    }
+  },
+  {
+    "name": "Oluşum İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Şanlıurfa",
+    "location": "Koçören OSB Mah. 103. Cad. No:7, Eyyübiye, Şanlıurfa",
+    "phone": "+90 414 369 16 80",
+    "email": "info@olusumiplik.com.tr",
+    "website": "https://www.olusumiplik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.olusumiplik.com.tr/storage/pages/2.png",
+    "sector_sr": "Tekstil i odeća",
+    "services": {
+      "tr": "Rejenere open-end iplik üretimi.",
+      "en": "Manufacturing of recycled open-end yarn.",
+      "sr": "Proizvodnja recikliranog open-end prediva."
+    }
+  },
+  {
+    "name": "Topçu Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Rize",
+    "location": "Gülbahar Mah. 2 No’lu Manolya Sok. 25-C Blok, Merkez, Rize",
+    "phone": "+90 538 258 13 53",
+    "email": "",
+    "website": "https://topcuyazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://topcuyazilim.com/images/referanslar/tedarise.jpg",
+    "sector_sr": "IT i tehnologija",
+    "services": {
+      "tr": "Kurumsal web siteleri, özel yazılım ve tedarik yönetimi çözümleri.",
+      "en": "Business websites, custom software and procurement management tools.",
+      "sr": "Poslovni veb-sajtovi, softver po meri i alati za upravljanje nabavkom."
+    }
   }
 ]

@@ -29261,5 +29261,89 @@
         "source": "https://www.magnasand.com.tr/dogal-manyetik-kumlu-omuzluk"
       }
     ]
+  },
+  "maxem otomotiv|maxemotomotiv.com": {
+    "kind": "product",
+    "source": "https://maxemotomotiv.com/tr/uretim/galeri-203",
+    "photos": [
+      {
+        "src": "https://maxemotomotiv.com/Upload/0003ART09004.jpg",
+        "source": "https://maxemotomotiv.com/tr/uretim/galeri-203"
+      },
+      {
+        "src": "https://maxemotomotiv.com/Upload/0025ART08896.jpg",
+        "source": "https://maxemotomotiv.com/tr/uretim/galeri-203"
+      },
+      {
+        "src": "https://maxemotomotiv.com/Upload/0040ART09053.jpg",
+        "source": "https://maxemotomotiv.com/tr/uretim/galeri-203"
+      },
+      {
+        "src": "https://maxemotomotiv.com/Upload/0011ART08960.jpg",
+        "source": "https://maxemotomotiv.com/tr/uretim/galeri-203"
+      },
+      {
+        "src": "https://maxemotomotiv.com/Upload/0015ART08932.jpg",
+        "source": "https://maxemotomotiv.com/tr/uretim/galeri-203"
+      }
+    ]
+  },
+  "msf iplik|msfiplik.com.tr": {
+    "kind": "product",
+    "source": "https://msfiplik.com.tr/",
+    "photos": [
+      {
+        "src": "https://msfiplik.com.tr/wp-content/uploads/2021/04/3makinalar-1024x683.jpg",
+        "source": "https://msfiplik.com.tr/"
+      },
+      {
+        "src": "https://msfiplik.com.tr/wp-content/uploads/2021/04/2makinalar-768x512.jpg",
+        "source": "https://msfiplik.com.tr/"
+      },
+      {
+        "src": "https://msfiplik.com.tr/wp-content/uploads/2021/04/1makinalar-768x432.jpg",
+        "source": "https://msfiplik.com.tr/"
+      }
+    ]
+  },
+  "olusum iplik|olusumiplik.com.tr": {
+    "kind": "product",
+    "source": "https://www.olusumiplik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.olusumiplik.com.tr/storage/pages/2.png",
+        "source": "https://www.olusumiplik.com.tr/"
+      },
+      {
+        "src": "https://www.olusumiplik.com.tr/storage/pages/3.png",
+        "source": "https://www.olusumiplik.com.tr/"
+      },
+      {
+        "src": "https://www.olusumiplik.com.tr/storage/pages/4.png",
+        "source": "https://www.olusumiplik.com.tr/"
+      },
+      {
+        "src": "https://www.olusumiplik.com.tr/storage/pages/6.png",
+        "source": "https://www.olusumiplik.com.tr/"
+      }
+    ]
+  },
+  "topcu yazilim|topcuyazilim.com": {
+    "kind": "project",
+    "source": "https://topcuyazilim.com/referanslar",
+    "photos": [
+      {
+        "src": "https://topcuyazilim.com/images/referanslar/tedarise.jpg",
+        "source": "https://topcuyazilim.com/referanslar"
+      },
+      {
+        "src": "https://topcuyazilim.com/images/referanslar/skcarcare.jpg",
+        "source": "https://topcuyazilim.com/referanslar"
+      },
+      {
+        "src": "https://topcuyazilim.com/images/referanslar/mbagency.jpg",
+        "source": "https://topcuyazilim.com/referanslar"
+      }
+    ]
   }
 }
