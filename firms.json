@@ -23518,7 +23518,7 @@
     "sector_en": "Automotive & Transport",
     "province": "Konya",
     "location": "Büyükkayacık Mah. 516 Sok. No:10, 5. OSB, Selçuklu, Konya",
-    "phone": "",
+    "phone": "+90 332 345 31 31",
     "email": "info@meydangroup.com.tr",
     "website": "https://www.meydangroup.com.tr/",
     "profile": "",
@@ -23530,5 +23530,299 @@
       "sr": "Proizvodnja i isporuka rezervnih delova za vozila i metalnih delova karoserije."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Duru Mobilya Kayseri",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kayseri",
+    "location": "Oymaağaç Mah. 5073 Sok. No:14A, Kocasinan, Kayseri",
+    "phone": "+90 536 346 71 78",
+    "email": "duru_mobilya@hotmail.com",
+    "website": "https://www.durufurniture.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.durufurniture.com/assets/img/atolye-levha.webp",
+    "services": {
+      "tr": "Ölçüye özel mobilya üretimi ve montajı.",
+      "en": "Made-to-measure furniture manufacturing and installation.",
+      "sr": "Izrada i montaža nameštaja po meri."
+    }
+  },
+  {
+    "name": "Kayra Mobilya Tasarım",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "İsmetiye Mah. 3. İzci Sok. No:80, Osmangazi, Bursa",
+    "phone": "+90 531 813 07 76",
+    "email": "info@kayramobilyatasarim.com.tr",
+    "website": "https://kayramobilyatasarim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayramobilyatasarim.com.tr/uploads/gallery/gallery-kayra-004.jpg",
+    "services": {
+      "tr": "Davet ve organizasyonlar için masa, sandalye ve dekor mobilyası üretimi.",
+      "en": "Manufacture of tables, chairs and decorative furniture for events.",
+      "sr": "Proizvodnja stolova, stolica i dekorativnog nameštaja za događaje."
+    }
+  },
+  {
+    "name": "NS Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Örnek Mah. Erfelek Sok. No:23/A, Ataşehir, İstanbul",
+    "phone": "+90 551 977 80 40",
+    "email": "satis@nsmobilya.com",
+    "website": "https://nsmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nsmobilya.com/assets/projects/living-install-01.jpg",
+    "services": {
+      "tr": "Özel ölçü mobilya, dolap ve mağaza donanımı üretimi ve montajı.",
+      "en": "Manufacture and installation of fitted furniture, cabinetry and retail fixtures.",
+      "sr": "Izrada i montaža nameštaja po meri, ormana i opreme za prodavnice."
+    }
+  },
+  {
+    "name": "Mikro Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Ulubey Mah. Özgü Sok. No:16/1, Siteler, Altındağ, Ankara",
+    "phone": "+90 533 511 15 49",
+    "email": "info@mikromedikal.com",
+    "website": "https://www.mikromedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mikromedikal.com/uploads/images/products/4/2016092111374379917800.jpg",
+    "services": {
+      "tr": "Fizik tedavi için paralel bar, egzersiz ekipmanı ve muayene yatakları imalatı.",
+      "en": "Manufacture of parallel bars, exercise equipment and examination tables for physiotherapy.",
+      "sr": "Proizvodnja paralelnih razboja, opreme za vežbanje i stolova za pregled za fizikalnu terapiju."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Fizyomed",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Alacaatlı Mah. 3375. Cad. Ra&Da Konakları No:1/4, Çankaya, Ankara",
+    "phone": "+90 312 394 47 47",
+    "email": "info@fizyomed.com.tr",
+    "website": "https://www.fizyomed.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fizyomed.com.tr/img/-/sites/other/fizyomed/uploads/urunlerimiz/breva.jpg",
+    "services": {
+      "tr": "Fizik tedavi ve rehabilitasyon ekipmanları, egzersiz ve denge sistemleri.",
+      "en": "Physiotherapy and rehabilitation equipment, exercise and balance systems.",
+      "sr": "Oprema za fizikalnu terapiju i rehabilitaciju, sistemi za vežbanje i ravnotežu."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Fizmed",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Halil Rıfat Paşa Mah. Perpa İş Merkezi B Blok Kat:5 No:527, Şişli, İstanbul",
+    "phone": "+90 545 919 38 14",
+    "email": "info@fizmed.com.tr",
+    "website": "https://fizmed.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fizmed.com.tr/medya/urun/f54a6d95-9f46-46d0-874a-5beef2b5dd4d-960.webp",
+    "services": {
+      "tr": "Fizyoterapi ve rehabilitasyon ürünleri ile klinik ekipman tedariki.",
+      "en": "Supply of physiotherapy and rehabilitation products and clinical equipment.",
+      "sr": "Snabdevanje proizvodima za fizioterapiju i rehabilitaciju i kliničkom opremom."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Tulpar Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Çakmaklı Mah. Hadımköy Yolu Cad., Ufuk Plaza No:57/11, Büyükçekmece, İstanbul",
+    "phone": "+90 212 886 86 38",
+    "email": "info@tulparelektronik.com",
+    "website": "https://www.tulparelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tulparelektronik.com/assets/production-line-matte.webp",
+    "services": {
+      "tr": "Prototip ve seri elektronik kart dizgisi ve montajı.",
+      "en": "Prototype and series electronic circuit board assembly.",
+      "sr": "Montaža prototipova i serijska montaža elektronskih ploča."
+    }
+  },
+  {
+    "name": "Hocalar Tarım",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Denizli",
+    "location": "Haytabey Mah. Haytabey Küme Evleri No:166/A, Pamukkale, Denizli",
+    "phone": "+90 534 581 17 15",
+    "email": "info@hocalartarim.com",
+    "website": "https://www.hocalartarim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hocalartarim.com/_astro/hocalar-tarim-uretim.CnxzNG3V_21Cln1.webp",
+    "services": {
+      "tr": "Kekik, defne ve diğer kurutulmuş baharatların işlenmesi ve tedariki.",
+      "en": "Processing and supply of oregano, bay leaves and other dried herbs.",
+      "sr": "Prerada i isporuka origana, lovorovog lista i drugog sušenog začinskog bilja."
+    }
+  },
+  {
+    "name": "BG Grup İnşaat · BG Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sivas",
+    "location": "Şeyh Şamil OSB Mah. 1. Kısım 2. Cad. Halis Vermezoğlu Cad. No:23, Merkez, Sivas",
+    "phone": "+90 346 502 05 06",
+    "email": "info@bggrupinsaat.com.tr",
+    "website": "https://www.bggrupinsaat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bggrupinsaat.com.tr/assets/video/bg-grup-hero-poster.jpg",
+    "services": {
+      "tr": "Prefabrik ve çelik yapı sistemleri ile yapı paneli üretimi ve uygulaması.",
+      "en": "Production and installation of prefabricated and steel building systems and construction panels.",
+      "sr": "Proizvodnja i montaža montažnih i čeličnih građevinskih sistema i građevinskih panela."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Arslanlar Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Ankara",
+    "location": "Batı Sitesi Mah. Gersan Sanayi Sitesi 2310/1 Sok. No:46, Yenimahalle, Ankara",
+    "phone": "+90 312 256 64 45",
+    "email": "info@arslanlarprefabrik.com.tr",
+    "website": "https://arslanlarprefabrik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arslanlarprefabrik.com.tr/uploads/Images/bb2_B25ZeErPJ8MS6eFP7kDjff1pwzihOHKJ.jpg",
+    "services": {
+      "tr": "Prefabrik ev ve hafif çelik konut imalatı ve kurulumu.",
+      "en": "Manufacture and installation of prefabricated homes and light-steel housing.",
+      "sr": "Proizvodnja i montaža montažnih kuća i stambenih objekata od lakog čelika."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Cömert Branda ve Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Antalya",
+    "location": "Oba Mah. Metro Kavşağı, Eskum Sitesi B Blok No:28, Alanya, Antalya",
+    "phone": "+90 242 514 27 07",
+    "email": "bilgi@comertbranda.com",
+    "website": "https://comertbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://comertbranda.com/assets/comertbranda-slide03.jpg",
+    "services": {
+      "tr": "Tente, branda ve açık alan gölgelendirme uygulamaları.",
+      "en": "Installation of awnings, tarpaulins and outdoor shading.",
+      "sr": "Montaža tendi, cerada i sistema za zasenjivanje otvorenih prostora."
+    }
+  },
+  {
+    "name": "KAAN Tarım Makinaları · Basmacıoğlu",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Burdur",
+    "location": "Organize Sanayi Bölgesi Milli Egemenlik Cad. No:14, Merkez, Burdur",
+    "phone": "+90 248 252 93 55",
+    "email": "info@kaangarden.com",
+    "website": "https://kaangarden.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaangarden.com/toocdesign/img/bg-corporate-menu.jpg",
+    "services": {
+      "tr": "Çapa ve ilaçlama makineleri, süt sağım makineleri ve tarım motorları üretimi.",
+      "en": "Manufacture of cultivators, sprayers, milking machinery and agricultural engines.",
+      "sr": "Proizvodnja kultivatora, prskalica, muznih uređaja i motora za poljoprivredu."
+    }
+  },
+  {
+    "name": "Çoruh Ekmek",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Eskişehir",
+    "location": "Baksan Sanayi Sitesi 50. Blok No:1–7, Tepebaşı, Eskişehir",
+    "phone": "+90 222 340 05 74",
+    "email": "",
+    "website": "https://coruhekmek.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://coruhekmek.com/assets/img/tesis/tunel-firin.jpg",
+    "services": {
+      "tr": "Ekmek, tost ve sandviç ekmeği üretimi ve işletmelere tedarik.",
+      "en": "Production of bread, toast loaves and sandwich rolls and supply to businesses.",
+      "sr": "Proizvodnja hleba, tost hleba i peciva za sendviče i isporuka preduzećima."
+    }
+  },
+  {
+    "name": "Dizgi.tr",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Aydınlar Mah. Cumhuriyet Cad. No:62/A Kat:3, Çekmeköy, İstanbul",
+    "phone": "+90 542 839 30 90",
+    "email": "destek@dizgi.tr",
+    "website": "https://dizgi.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dizgi.tr/assets/images/tam-otomatik-smd-dizgi-hatti.webp",
+    "services": {
+      "tr": "Fason elektronik kart, SMD ve delikten montajlı devre kartı dizgisi.",
+      "en": "Contract assembly of electronic boards, including surface-mount and through-hole components.",
+      "sr": "Uslužna montaža elektronskih ploča sa površinskim i komponentama za montažu kroz otvore."
+    }
+  },
+  {
+    "name": "Selçuk Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İzmir",
+    "location": "Kazım Karabekir Mah. Bekir Saydam Cad. C4 No:104/4 İç Kapı No:14, Çetmen Sanayi Sitesi, Pancar, Torbalı, İzmir",
+    "phone": "+90 532 612 12 94",
+    "email": "info@selcuktente.com.tr",
+    "website": "https://selcuktente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://selcuktente.com/metraj_tente_website/static/src/img/images/project-bongo.webp?v=filigran-20261209-3",
+    "services": {
+      "tr": "Tente, dış mekân şemsiyesi ve minder üretimi ve uygulaması.",
+      "en": "Manufacture and installation of awnings, outdoor umbrellas and cushions.",
+      "sr": "Izrada i montaža tendi i suncobrana, kao i proizvodnja jastuka za otvoreni prostor."
+    }
+  },
+  {
+    "name": "Pakset Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Konya 3. OSB Vali İhsan Dede Cad. No:5, Selçuklu, Konya",
+    "phone": "+90 332 239 06 17",
+    "email": "info@pakset.com.tr",
+    "website": "https://www.pakset.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pakset.com.tr//img/fabrika.jpg",
+    "services": {
+      "tr": "Plastik enjeksiyonla ambalaj ve ambalaj kalıbı imalatı.",
+      "en": "Injection-moulded plastic packaging and packaging mould manufacturing.",
+      "sr": "Proizvodnja brizgane plastične ambalaže i kalupa za ambalažu."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
