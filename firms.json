@@ -21924,5 +21924,135 @@
       "sr": "Proizvodnja spoljne opreme od plastike i fiberglasa za automobile i laka komercijalna vozila."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Türkaylar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Deri Karma OSB, 9. Cad. No:27, Merkez, Uşak",
+    "phone": "+90 276 231 37 44",
+    "email": "info@turkaylartekstil.com",
+    "website": "https://turkaylartekstil.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://turkaylartekstil.com/wp-content/uploads/2024/01/05.jpg",
+    "services": {
+      "tr": "Rejenere elyaf ve iplik üretimi.",
+      "en": "Recycled fiber and yarn manufacturing.",
+      "sr": "Proizvodnja recikliranih vlakana i prediva."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Gülay Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Bursa",
+    "location": "Ahmet Vefik Paşa OSB, Güneşli Sok. No:2, Kestel, Bursa",
+    "phone": "+90 224 331 91 11",
+    "email": "info@gulaytekstil.com",
+    "website": "https://gulaytekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulaytekstil.com/wp-content/uploads/2025/08/2.png",
+    "services": {
+      "tr": "Jakarlı kumaş dokuma, iplik büküm, brode ve süzene nakış üretimi.",
+      "en": "Jacquard weaving, yarn twisting and embroidery, including chain-stitch embroidery.",
+      "sr": "Žakarsko tkanje, upredanje prediva i vez, uključujući lančani vez."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "ACL Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Ziya Gökalp Mah. Abdullah Paşa Cad. G-1019 Sok. No:2–4, Başakşehir, İstanbul",
+    "phone": "+90 212 659 28 62",
+    "email": "info@aclplastik.com",
+    "website": "https://aclplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aclplastik.com/wp-content/uploads/2025/03/acl-plastik-drone.jpg",
+    "services": {
+      "tr": "Plastik gıda ambalajı, kapak ve plastik palet üretimi.",
+      "en": "Manufactures plastic food packaging, lids and plastic pallets.",
+      "sr": "Proizvodnja plastične ambalaže za hranu, poklopaca i plastičnih paleta."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Sarpak Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Gaziantep",
+    "location": "3. Organize Sanayi Bölgesi, 83325 No’lu Cad. No:7, Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 88 60",
+    "email": "info@sarpak.com.tr",
+    "website": "https://www.sarpak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sarpak.com.tr/img/galeri/1.jpg",
+    "services": {
+      "tr": "Plastik kova ve gıda saklama kabı imalatı; ofset baskı ve kalıp içi etiketleme.",
+      "en": "Manufactures plastic pails and food containers with offset printing and in-mold labeling.",
+      "sr": "Proizvodnja plastičnih kanti i posuda za hranu uz ofset štampu i etiketiranje u kalupu."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Erbaa Mis Yaprak",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Tokat",
+    "location": "Kelkit OSB, Boğazkesen Cad. No:9, Erbaa, Tokat",
+    "phone": "+90 356 716 08 20",
+    "email": "",
+    "website": "https://erbaamisyaprak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erbaamisyaprak.com.tr/wp-content/uploads/2026/08/DSF0309-scaled.jpg",
+    "services": {
+      "tr": "Erbaa asma yaprağı üretimi, salamura, ambalajlama ve toptan satış.",
+      "en": "Produces, brines, packages and wholesales Erbaa grape leaves.",
+      "sr": "Proizvodnja, salamurenje, pakovanje i veleprodaja listova vinove loze iz Erbae."
+    }
+  },
+  {
+    "name": "ESN Gıda ve Konserve",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Sivas",
+    "location": "Ahmetturangazi OSB, 18. Sok. No:29, Merkez, Sivas",
+    "phone": "",
+    "email": "info@esngida.com.tr",
+    "website": "https://esngida.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://esngida.com.tr/assets/images/fabrika-giris.jpg",
+    "services": {
+      "tr": "Salamura asma yaprağı, konserve ürün ve fason dolum.",
+      "en": "Brined grape leaves, canned foods and contract filling.",
+      "sr": "Salamureni listovi vinove loze, konzervirana hrana i uslužno punjenje."
+    }
+  },
+  {
+    "name": "Ayvada Zeytinyağı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Balıkesir",
+    "location": "Küçükköy Mah. İzmir Yolu Üzeri, Telli Kavak Mevkii No:123, Ayvalık, Balıkesir",
+    "phone": "+90 506 955 17 75",
+    "email": "info@ayvada.com.tr",
+    "website": "https://www.ayvada.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ayvada.com.tr/class/INNOVAEditor/assets/ayvada_fabrika_satis_magazasi_1200x675.webp",
+    "services": {
+      "tr": "Zeytin ve zeytinyağı üretimi, fabrika satışı ve profesyonel mutfaklara toptan tedarik.",
+      "en": "Produces olives and olive oil, with factory sales and wholesale supply for foodservice.",
+      "sr": "Proizvodnja maslina i maslinovog ulja, fabrička prodaja i veleprodaja za ugostiteljstvo."
+    }
   }
 ]

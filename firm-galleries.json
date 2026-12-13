@@ -32721,5 +32721,151 @@
         "source": "https://osmanliotoaksesuar.com/galeri"
       }
     ]
+  },
+  "turkaylar tekstil|turkaylartekstil.com": {
+    "kind": "project",
+    "source": "https://turkaylartekstil.com/tr/uretim/",
+    "photos": [
+      {
+        "src": "https://turkaylartekstil.com/wp-content/uploads/2024/01/05.jpg",
+        "source": "https://turkaylartekstil.com/tr/uretim/"
+      },
+      {
+        "src": "https://turkaylartekstil.com/wp-content/uploads/2024/01/06.jpg",
+        "source": "https://turkaylartekstil.com/tr/uretim/"
+      },
+      {
+        "src": "https://turkaylartekstil.com/wp-content/uploads/2024/01/10.jpg",
+        "source": "https://turkaylartekstil.com/tr/uretim/"
+      },
+      {
+        "src": "https://turkaylartekstil.com/wp-content/uploads/2024/01/03.jpg",
+        "source": "https://turkaylartekstil.com/tr/uretim/"
+      },
+      {
+        "src": "https://turkaylartekstil.com/wp-content/uploads/2024/01/11.jpg",
+        "source": "https://turkaylartekstil.com/tr/uretim/"
+      }
+    ]
+  },
+  "gulay tekstil|gulaytekstil.com": {
+    "kind": "project",
+    "source": "https://gulaytekstil.com/galeri/",
+    "photos": [
+      {
+        "src": "https://gulaytekstil.com/wp-content/uploads/2025/08/2.png",
+        "source": "https://gulaytekstil.com/galeri/"
+      },
+      {
+        "src": "https://gulaytekstil.com/wp-content/uploads/2025/08/5.png",
+        "source": "https://gulaytekstil.com/galeri/"
+      },
+      {
+        "src": "https://gulaytekstil.com/wp-content/uploads/2025/08/8.png",
+        "source": "https://gulaytekstil.com/galeri/"
+      },
+      {
+        "src": "https://gulaytekstil.com/wp-content/uploads/2025/08/11.png",
+        "source": "https://gulaytekstil.com/galeri/"
+      }
+    ]
+  },
+  "acl plastik|aclplastik.com": {
+    "kind": "project",
+    "source": "https://aclplastik.com/#galeri",
+    "photos": [
+      {
+        "src": "https://aclplastik.com/wp-content/uploads/2025/03/acl-plastik-drone.jpg",
+        "source": "https://aclplastik.com/#galeri"
+      },
+      {
+        "src": "https://aclplastik.com/wp-content/uploads/2025/03/galeri-9.jpg",
+        "source": "https://aclplastik.com/#galeri"
+      },
+      {
+        "src": "https://aclplastik.com/wp-content/uploads/2025/03/galeri1.jpg",
+        "source": "https://aclplastik.com/#galeri"
+      },
+      {
+        "src": "https://aclplastik.com/wp-content/uploads/2025/03/galeri-5.jpg",
+        "source": "https://aclplastik.com/#galeri"
+      },
+      {
+        "src": "https://aclplastik.com/wp-content/uploads/2025/03/galeri-6.jpg",
+        "source": "https://aclplastik.com/#galeri"
+      }
+    ]
+  },
+  "sarpak plastik|sarpak.com.tr": {
+    "kind": "project",
+    "source": "https://www.sarpak.com.tr/galeri.php",
+    "photos": [
+      {
+        "src": "https://www.sarpak.com.tr/img/galeri/1.jpg",
+        "source": "https://www.sarpak.com.tr/galeri.php"
+      },
+      {
+        "src": "https://www.sarpak.com.tr/img/galeri/3.jpg",
+        "source": "https://www.sarpak.com.tr/galeri.php"
+      },
+      {
+        "src": "https://www.sarpak.com.tr/img/galeri/2.jpg",
+        "source": "https://www.sarpak.com.tr/galeri.php"
+      }
+    ]
+  },
+  "erbaa mis yaprak|erbaamisyaprak.com.tr": {
+    "kind": "project",
+    "source": "https://erbaamisyaprak.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://erbaamisyaprak.com.tr/wp-content/uploads/2026/08/DSF0309-scaled.jpg",
+        "source": "https://erbaamisyaprak.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://erbaamisyaprak.com.tr/wp-content/uploads/2026/08/DSF0263-scaled.jpg",
+        "source": "https://erbaamisyaprak.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://erbaamisyaprak.com.tr/wp-content/uploads/2026/08/DSF0325-scaled.jpg",
+        "source": "https://erbaamisyaprak.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://erbaamisyaprak.com.tr/wp-content/uploads/2026/08/DSF0313-scaled.jpg",
+        "source": "https://erbaamisyaprak.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://erbaamisyaprak.com.tr/wp-content/uploads/2026/08/DSF0317-scaled.jpg",
+        "source": "https://erbaamisyaprak.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "esn gida ve konserve|esngida.com.tr": {
+    "kind": "project",
+    "source": "https://esngida.com.tr/fabrikamiz",
+    "photos": [
+      {
+        "src": "https://esngida.com.tr/assets/images/fabrika-giris.jpg",
+        "source": "https://esngida.com.tr/fabrikamiz"
+      }
+    ]
+  },
+  "ayvada zeytinyagi|ayvada.com.tr": {
+    "kind": "project",
+    "source": "https://www.ayvada.com.tr/sayfa/ayvalik-zeytinyagi-magazasi",
+    "photos": [
+      {
+        "src": "https://www.ayvada.com.tr/class/INNOVAEditor/assets/ayvada_fabrika_satis_magazasi_1200x675.webp",
+        "source": "https://www.ayvada.com.tr/sayfa/ayvalik-zeytinyagi-magazasi"
+      },
+      {
+        "src": "https://www.ayvada.com.tr/class/INNOVAEditor/assets/ayvada_fabrika_turu_1200x675.webp",
+        "source": "https://www.ayvada.com.tr/sayfa/ayvalik-zeytinyagi-magazasi"
+      },
+      {
+        "src": "https://www.ayvada.com.tr/class/INNOVAEditor/assets/ayvada_cunda_magazasi_1200x675.webp",
+        "source": "https://www.ayvada.com.tr/sayfa/ayvalik-zeytinyagi-magazasi"
+      }
+    ]
   }
 }
