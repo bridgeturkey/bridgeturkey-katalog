@@ -34245,5 +34245,221 @@
         "source": "https://www.akferendustriyel.com.tr/mutfak-Proje"
       }
     ]
+  },
+  "inoven|inoven.com.tr": {
+    "kind": "project",
+    "source": "https://inoven.com.tr/tr/haberler/",
+    "photos": [
+      {
+        "src": "https://inoven.com.tr/_astro/00.wdpxikkJ_2h4leV.webp",
+        "source": "https://inoven.com.tr/tr/haberler/"
+      },
+      {
+        "src": "https://inoven.com.tr/_astro/00.C1cKL-If_2cV5d.webp",
+        "source": "https://inoven.com.tr/tr/haberler/"
+      },
+      {
+        "src": "https://inoven.com.tr/_astro/00._konXJ7N_2q9SYa.webp",
+        "source": "https://inoven.com.tr/tr/haberler/"
+      }
+    ]
+  },
+  "mikrotek kalip|mikrotekkalip.com.tr": {
+    "kind": "project",
+    "source": "https://mikrotekkalip.com.tr/uretim/galeri",
+    "photos": [
+      {
+        "src": "https://mikrotekkalip.com.tr/storage/74/galeri-10.jpg",
+        "source": "https://mikrotekkalip.com.tr/uretim/galeri"
+      },
+      {
+        "src": "https://mikrotekkalip.com.tr/storage/34/galeri.jpg",
+        "source": "https://mikrotekkalip.com.tr/uretim/galeri"
+      },
+      {
+        "src": "https://mikrotekkalip.com.tr/storage/35/galeri-2.jpg",
+        "source": "https://mikrotekkalip.com.tr/uretim/galeri"
+      },
+      {
+        "src": "https://mikrotekkalip.com.tr/storage/38/galeri-5.jpg",
+        "source": "https://mikrotekkalip.com.tr/uretim/galeri"
+      },
+      {
+        "src": "https://mikrotekkalip.com.tr/storage/42/galeri-9.png",
+        "source": "https://mikrotekkalip.com.tr/uretim/galeri"
+      }
+    ]
+  },
+  "fs dokuma|fsdokuma.com": {
+    "kind": "project",
+    "source": "https://fsdokuma.com/tr/",
+    "photos": [
+      {
+        "src": "https://fsdokuma.com/images/loom.jpg",
+        "source": "https://fsdokuma.com/tr/"
+      },
+      {
+        "src": "https://fsdokuma.com/images/creel.jpg",
+        "source": "https://fsdokuma.com/tr/"
+      }
+    ]
+  },
+  "meda tente|medatente.com": {
+    "kind": "project",
+    "source": "https://medatente.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://medatente.com/wp-content/uploads/2026/11/meda-tente-barlys-friends-otomatik-pergola-izmir-bornova-ledli-isikli-motorlu.webp",
+        "source": "https://medatente.com/projelerimiz/"
+      },
+      {
+        "src": "https://medatente.com/wp-content/uploads/2026/11/meda-tente-pergola-agora-eczanesi-tente.webp",
+        "source": "https://medatente.com/projelerimiz/"
+      },
+      {
+        "src": "https://medatente.com/wp-content/uploads/2026/12/meda-tente-graff-mafsalli-koruklu-tente-izmir-foca.webp",
+        "source": "https://medatente.com/projelerimiz/"
+      },
+      {
+        "src": "https://medatente.com/wp-content/uploads/2026/11/meda-tente-mafsalli-tente-bornova-unlu-mamuller.webp",
+        "source": "https://medatente.com/projelerimiz/"
+      },
+      {
+        "src": "https://medatente.com/wp-content/uploads/2026/11/meda-tente-kumsal-cafe-koruklu-tente.webp",
+        "source": "https://medatente.com/projelerimiz/"
+      }
+    ]
+  },
+  "viola peyzaj|violapeyzaj.com": {
+    "kind": "project",
+    "source": "https://violapeyzaj.com/projelerimiz.aspx",
+    "photos": [
+      {
+        "src": "https://violapeyzaj.com/images/galeri/konakkale/viola_KNKL3.jpg",
+        "source": "https://violapeyzaj.com/projelerimiz.aspx"
+      },
+      {
+        "src": "https://violapeyzaj.com/images/galeri/konakkale/viola_KNKL2.jpg",
+        "source": "https://violapeyzaj.com/projelerimiz.aspx"
+      },
+      {
+        "src": "https://violapeyzaj.com/images/galeri/kepez_evleri/Viola_kepez_evleri4.jpg",
+        "source": "https://violapeyzaj.com/projelerimiz.aspx"
+      },
+      {
+        "src": "https://violapeyzaj.com/images/galeri/Aktur_Twins/viola_CatiBahcesi1.jpg",
+        "source": "https://violapeyzaj.com/projelerimiz.aspx"
+      },
+      {
+        "src": "https://violapeyzaj.com/images/galeri/Casa_Galini_Hotel/viola_CasaGalini14.jpg",
+        "source": "https://violapeyzaj.com/projelerimiz.aspx"
+      }
+    ]
+  },
+  "sade software|sadesoftware.com": {
+    "kind": "project",
+    "source": "https://sadesoftware.com/projeler",
+    "photos": [
+      {
+        "src": "https://cdn.arsiv.me/media/2026/08/9fb242c7-1b21-47e7-a7eb-2b857c529a6b-stok-takip-ve-yonetim-sistemi.webp",
+        "source": "https://sadesoftware.com/projeler"
+      },
+      {
+        "src": "https://cdn.arsiv.me/media/2026/08/d1c3a4ca-3d95-4b1a-a3a7-c949c6fcd824-bc-doner-kapak.webp",
+        "source": "https://sadesoftware.com/projeler"
+      },
+      {
+        "src": "https://cdn.arsiv.me/media/2026/08/cb873165-ff61-451e-9ebd-3e7026372758-dis-hekimi-can-yavuz-1536x864.webp",
+        "source": "https://sadesoftware.com/projeler"
+      },
+      {
+        "src": "https://cdn.arsiv.me/media/2026/08/81671631-6d24-4083-b701-ff4aea0d646f-midas-agiz-ve-dis-sagligi-poliklinigi-web-yazilimi.webp",
+        "source": "https://sadesoftware.com/projeler"
+      }
+    ]
+  },
+  "magvia · magnesia elektrik elektronik|magvia.com.tr": {
+    "kind": "project",
+    "source": "https://magvia.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://magvia.com.tr/wp-content/uploads/2026/10/fabrika-led-kart.jpg",
+        "source": "https://magvia.com.tr/uretim/"
+      },
+      {
+        "src": "https://magvia.com.tr/wp-content/uploads/2026/10/fabrika-montaj-hatti.jpg",
+        "source": "https://magvia.com.tr/uretim/"
+      },
+      {
+        "src": "https://magvia.com.tr/wp-content/uploads/2026/10/fabrika-termal.jpg",
+        "source": "https://magvia.com.tr/uretim/"
+      },
+      {
+        "src": "https://magvia.com.tr/wp-content/uploads/2026/10/fabrika-montaj.jpg",
+        "source": "https://magvia.com.tr/uretim/"
+      }
+    ]
+  },
+  "koca reklam|kocareklam.com": {
+    "kind": "project",
+    "source": "https://www.kocareklam.com/",
+    "photos": [
+      {
+        "src": "https://www.kocareklam.com/assets/img/projeler/isikli-cephe-tabela/p-005.jpg",
+        "source": "https://www.kocareklam.com/"
+      },
+      {
+        "src": "https://www.kocareklam.com/assets/img/projeler/isikli-cephe-tabela/p-000.jpg",
+        "source": "https://www.kocareklam.com/"
+      },
+      {
+        "src": "https://www.kocareklam.com/assets/img/projeler/isikli-cephe-tabela/p-003.jpg",
+        "source": "https://www.kocareklam.com/"
+      },
+      {
+        "src": "https://www.kocareklam.com/assets/img/projeler/isikli-cephe-tabela/p-004.jpg",
+        "source": "https://www.kocareklam.com/"
+      }
+    ]
+  },
+  "kentpar otomotiv|kentpar.com.tr": {
+    "kind": "project",
+    "source": "https://kentpar.com.tr/tr-TR/Media/Actual/Haberler/Fabrika-Resimle",
+    "photos": [
+      {
+        "src": "https://kentpar.com.tr/Storage/Hotload/Upload/cache/638507575314322853-75-233-3840-2160.jpeg",
+        "source": "https://kentpar.com.tr/tr-TR/Media/Actual/Haberler/Fabrika-Resimle"
+      },
+      {
+        "src": "https://kentpar.com.tr/Storage/Hotload/Upload/cache/638507577973147799-75-235-3840-2160.jpeg",
+        "source": "https://kentpar.com.tr/tr-TR/Media/Actual/Haberler/Fabrika-Resimle"
+      },
+      {
+        "src": "https://kentpar.com.tr/Storage/Hotload/Upload/cache/636269141800000000-b75-fabrika-resimleri12-3840-2160.jpeg",
+        "source": "https://kentpar.com.tr/tr-TR/Media/Actual/Haberler/Fabrika-Resimle"
+      }
+    ]
+  },
+  "meydan group · sevgili metal|meydangroup.com.tr": {
+    "kind": "project",
+    "source": "https://www.meydangroup.com.tr/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.meydangroup.com.tr/images/Uploaded/d29c1311-2507-442b-b29d-20690e39fb9e.jpg",
+        "source": "https://www.meydangroup.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.meydangroup.com.tr/images/Uploaded/1b4bf641-e9ec-4df9-9f7c-cbb899026d24.jpg",
+        "source": "https://www.meydangroup.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.meydangroup.com.tr/images/Uploaded/4871282a-3ee7-4ae8-a7a6-1f6232d71931.jpg",
+        "source": "https://www.meydangroup.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.meydangroup.com.tr/images/Uploaded/b4eda4ac-e6d8-4a60-8908-573d28e10e71.jpg",
+        "source": "https://www.meydangroup.com.tr/tr/galeri"
+      }
+    ]
   }
 }

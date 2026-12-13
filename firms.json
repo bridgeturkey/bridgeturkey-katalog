@@ -23343,5 +23343,192 @@
       "sr": "Projektovanje profesionalnih kuhinja, oprema od nerđajućeg čelika i ugradnja pultova."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "İnoven",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Küçükbalıklı Mah. Çağlayan Sok. No:19, Osmangazi, Bursa",
+    "phone": "+90 224 342 63 61",
+    "email": "info@inoven.com.tr",
+    "website": "https://inoven.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://inoven.com.tr/_astro/00.wdpxikkJ_2h4leV.webp",
+    "services": {
+      "tr": "Endüstriyel fırın, hamur mikseri ve unlu mamul üretim ekipmanları.",
+      "en": "Commercial ovens, dough mixers and bakery production equipment.",
+      "sr": "Industrijske peći, mešalice za testo i oprema za pekarsku proizvodnju."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Mikrotek Kalıp",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Manisa",
+    "location": "Güzelyurt Mah. 5750 Sok. No:19/A, Yunusemre, Manisa",
+    "phone": "+90 236 236 01 16",
+    "email": "info@mikrotekkalip.com.tr",
+    "website": "https://mikrotekkalip.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mikrotekkalip.com.tr/storage/74/galeri-10.jpg",
+    "services": {
+      "tr": "Plastik enjeksiyon kalıbı, fikstür ve hassas parça imalatı.",
+      "en": "Plastic injection moulds, fixtures and precision parts manufacturing.",
+      "sr": "Izrada kalupa za brizganje plastike, steznih naprava i preciznih delova."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "FS Dokuma",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Saraylar Mah. 367. Sok. No:17, Merkezefendi, Denizli",
+    "phone": "+90 533 713 02 26",
+    "email": "info@fsdokuma.com",
+    "website": "https://fsdokuma.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fsdokuma.com/images/loom.jpg",
+    "services": {
+      "tr": "Dokuma ve terbiye görmüş kumaşlar ile hazır ev tekstili üretimi.",
+      "en": "Manufacture of woven and finished fabrics and ready-made home textiles.",
+      "sr": "Proizvodnja tkanina, dorađenih tkanina i gotovog kućnog tekstila."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Meda Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İzmir",
+    "location": "Aydın Mah. 4307 Sok. No:44/A, Karabağlar, İzmir",
+    "phone": "+90 541 781 35 45",
+    "email": "",
+    "website": "https://medatente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medatente.com/wp-content/uploads/2026/11/meda-tente-barlys-friends-otomatik-pergola-izmir-bornova-ledli-isikli-motorlu.webp",
+    "services": {
+      "tr": "Özel ölçü tente, pergola ve zip perde üretimi ve montajı.",
+      "en": "Manufacture and installation of made-to-measure awnings, pergolas and zip screens.",
+      "sr": "Izrada po meri i montaža tendi, pergola i zip rolo sistema."
+    }
+  },
+  {
+    "name": "Viola Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Çanakkale",
+    "location": "Cumhuriyet Mah. Atatürk Cad. No:219/B, Kepez, Merkez, Çanakkale",
+    "phone": "+90 286 263 58 99",
+    "email": "info@violapeyzaj.com",
+    "website": "https://violapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://violapeyzaj.com/images/galeri/konakkale/viola_KNKL3.jpg",
+    "services": {
+      "tr": "Peyzaj tasarımı, açık alan düzenleme ve uygulama.",
+      "en": "Landscape design, outdoor landscaping and installation.",
+      "sr": "Pejzažno projektovanje, uređenje i izvođenje radova na otvorenim površinama."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Sade Software",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Samsun",
+    "location": "Atakum, Samsun",
+    "phone": "+90 551 120 51 25",
+    "email": "iletisim@sadesoftware.com",
+    "website": "https://sadesoftware.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.arsiv.me/media/2026/08/9fb242c7-1b21-47e7-a7eb-2b857c529a6b-stok-takip-ve-yonetim-sistemi.webp",
+    "services": {
+      "tr": "Kurumsal web siteleri, özel yazılım, stok ve iş yönetimi sistemleri.",
+      "en": "Corporate websites, custom software, inventory and business management systems.",
+      "sr": "Poslovni veb-sajtovi, namenski softver i sistemi za upravljanje zalihama i poslovanjem."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "MAGVIA · Magnesia Elektrik Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Manisa",
+    "location": "Keçiliköy OSB Mah. Necip Turagankur Cad. No:11, Yunusemre, Manisa",
+    "phone": "",
+    "email": "info@magvia.com.tr",
+    "website": "https://magvia.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://magvia.com.tr/wp-content/uploads/2026/10/fabrika-led-kart.jpg",
+    "services": {
+      "tr": "İç mekân ve endüstriyel alanlar için panel, lineer ve etanj LED armatür üretimi.",
+      "en": "Manufacture of panel, linear and sealed LED luminaires for interior and industrial spaces.",
+      "sr": "Proizvodnja panelnih, linearnih i zaptivenih LED svetiljki za unutrašnje i industrijske prostore."
+    }
+  },
+  {
+    "name": "Koca Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kocaeli",
+    "location": "Gaziler Mah. 1731. Sok. No:12/A, Gebze, Kocaeli",
+    "phone": "+90 262 641 11 21",
+    "email": "info@kocareklam.com",
+    "website": "https://www.kocareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kocareklam.com/assets/img/projeler/isikli-cephe-tabela/p-005.jpg",
+    "services": {
+      "tr": "Işıklı ve cephe tabelaları, kutu harf, totem ve yönlendirme üretimi ve montajı.",
+      "en": "Manufacture and installation of illuminated signs, facade signage, channel letters, pylons and wayfinding.",
+      "sr": "Izrada i montaža svetlećih i fasadnih reklama, 3D slova, reklamnih stubova i putokaza."
+    }
+  },
+  {
+    "name": "Kentpar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Büyükkayacık Mah. 4. OSB 103. Cad. No:13/1, Selçuklu, Konya",
+    "phone": "+90 332 345 13 56",
+    "email": "",
+    "website": "https://kentpar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kentpar.com.tr/Storage/Hotload/Upload/cache/638507575314322853-75-233-3840-2160.jpeg",
+    "services": {
+      "tr": "Otomotiv yedek parça üretimi.",
+      "en": "Manufacture of automotive spare parts.",
+      "sr": "Proizvodnja rezervnih delova za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Meydan Group · Sevgili Metal",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Büyükkayacık Mah. 516 Sok. No:10, 5. OSB, Selçuklu, Konya",
+    "phone": "",
+    "email": "info@meydangroup.com.tr",
+    "website": "https://www.meydangroup.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.meydangroup.com.tr/images/Uploaded/d29c1311-2507-442b-b29d-20690e39fb9e.jpg",
+    "services": {
+      "tr": "Otomotiv yedek parçaları ve metal gövde parçalarının üretimi ve tedariki.",
+      "en": "Manufacture and supply of automotive spare parts and metal body components.",
+      "sr": "Proizvodnja i isporuka rezervnih delova za vozila i metalnih delova karoserije."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]
