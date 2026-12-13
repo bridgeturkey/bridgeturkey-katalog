@@ -22967,5 +22967,191 @@
       "en": "Manufactures vacuum cleaners, carpet washers and small home appliances for OEM/ODM projects.",
       "sr": "Proizvodnja usisivača, mašina za pranje tepiha i malih kućnih aparata za OEM/ODM projekte."
     }
+  },
+  {
+    "name": "Dijitasyon",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Samsun",
+    "location": "Denizevleri Mah. Alaçam Cad. Tema Ofis No:8/2, Atakum, Samsun",
+    "phone": "+90 543 394 51 21",
+    "email": "web@dijitasyon.com.tr",
+    "website": "https://dijitasyon.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dijitasyon.com.tr/uploads/referanslar/6a3194cd4c1d3.jpg",
+    "services": {
+      "tr": "Kurumsal web siteleri, özel web yazılımı ve mobil uygulama geliştirme.",
+      "en": "Corporate websites, custom web software and mobile app development.",
+      "sr": "Izrada poslovnih veb-sajtova, veb-softvera po meri i mobilnih aplikacija."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "TMC Web Tasarım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Samsun",
+    "location": "Kılıçdede Mah. Alkan Sok. No:4 Ofis:5, İlkadım, Samsun",
+    "phone": "",
+    "email": "",
+    "website": "https://www.tmc.web.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tmc.web.tr/assets/img/office/ofis-3.webp",
+    "services": {
+      "tr": "Kurumsal web tasarımı, e-ticaret siteleri ve yazılım çözümleri.",
+      "en": "Corporate web design, e-commerce websites and software solutions.",
+      "sr": "Dizajn poslovnih veb-sajtova, internet prodavnice i softverska rešenja."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Kırklareli Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kırklareli",
+    "location": "Karakaş Mah. Karakaşbey Sok. Ayhan İş Merkezi A Blok No:33/25, Merkez, Kırklareli",
+    "phone": "+90 546 933 85 17",
+    "email": "",
+    "website": "https://www.kirklarelireklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kirklarelireklam.com/tema/webajansv4/uploads/referanslar/tek-motors-tabela.jpg",
+    "services": {
+      "tr": "Işıklı tabela, cephe ve vitrin uygulamaları, dijital baskı.",
+      "en": "Illuminated signs, storefront and window graphics, and digital printing.",
+      "sr": "Svetleće reklame, grafika za fasade i izloge i digitalna štampa."
+    }
+  },
+  {
+    "name": "Kükrer Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Bursa",
+    "location": "Kestel OSB, Doğan Sok. No:3, Kestel, Bursa",
+    "phone": "+90 224 261 30 14",
+    "email": "info@kukrertekstil.com",
+    "website": "https://kukrertekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kukrertekstil.com/dimg/galeri/23107249162048620306g-1.jpg",
+    "services": {
+      "tr": "Kadın ve erkek dış giyimine yönelik dokuma kumaş ve kumaş baskısı.",
+      "en": "Woven fabrics and textile printing for womenswear and menswear.",
+      "sr": "Tkane tkanine i štampa na tekstilu za žensku i mušku odeću."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Gülçek Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tekirdağ",
+    "location": "Gazi Osman Paşa Mah. OSB 23. Sok. No:1, Çerkezköy, Tekirdağ",
+    "phone": "+90 282 726 23 33",
+    "email": "gulcek@gulcektekstil.com.tr",
+    "website": "https://gulcektekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulcektekstil.com.tr/galeri/anasayfa/orgu.JPG",
+    "services": {
+      "tr": "Örme kumaş üretimi, boyama, baskı ve apre uygulamaları.",
+      "en": "Knitted fabric manufacturing, dyeing, printing and finishing.",
+      "sr": "Proizvodnja pletenih tkanina, bojenje, štampa i završna obrada."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Sultan Pestil ve Köme",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Gümüşhane",
+    "location": "Karaca Mah. Hoca Ahmet Yesevi Cad. No:252, Şiran, Gümüşhane",
+    "phone": "+90 850 304 13 29",
+    "email": "",
+    "website": "https://sultanpestil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.myikas.com/images/theme-images/739e3675-6196-42f0-9b37-4e989e199388/image_3840.webp",
+    "services": {
+      "tr": "Gümüşhane pestili, köme ve yöresel tatlı üretimi.",
+      "en": "Production of Gümüşhane fruit leather, walnut köme and regional sweets.",
+      "sr": "Proizvodnja gumišhanskog pestila, kömea sa orasima i lokalnih poslastica."
+    }
+  },
+  {
+    "name": "Pronto Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Elazığ",
+    "location": "Sanayi OSB Mah. 46. Sok. No:16, Yazıkonak, Merkez, Elazığ",
+    "phone": "+90 424 502 53 42",
+    "email": "info@prontotekstil.com.tr",
+    "website": "https://prontotekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://prontotekstil.com.tr/uploads/gallery/products/a43494486c93d672db34e6f88c63a577.jpeg",
+    "services": {
+      "tr": "Örme hazır giyim, modelhane, kesim ve konfeksiyon üretimi.",
+      "en": "Knitted apparel, sample development, cutting and garment manufacturing.",
+      "sr": "Pletena konfekcija, izrada uzoraka, krojenje i proizvodnja odeće."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Hanka Mobilya ve Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Yalova",
+    "location": "Kirazlı Mah. Yalova Sanayi Sitesi, Merkez, Yalova",
+    "phone": "+90 532 521 99 64",
+    "email": "yalovamarangoz@gmail.com",
+    "website": "https://yalovamarangoz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yalovamarangoz.com/_astro/bar-tezgahli-mutfak-1.C6CrV8TW_Z1Uek11.webp",
+    "services": {
+      "tr": "Özel ölçü mutfak dolabı, ev ve ofis mobilyası ile ahşap dekorasyon imalatı.",
+      "en": "Custom kitchen cabinetry, home and office furniture, and interior woodwork.",
+      "sr": "Izrada kuhinjskih elemenata, kućnog i kancelarijskog nameštaja i enterijerske stolarije po meri."
+    }
+  },
+  {
+    "name": "Sidaş Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Yozgat",
+    "location": "Yozgat OSB 5. Bölge, Yerköy, Yozgat",
+    "phone": "+90 850 800 66 00",
+    "email": "info@sidasgida.com.tr",
+    "website": "https://www.sidasgida.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sidasgida.com/wp-content/uploads/2019/03/tekwebbanner.jpg",
+    "services": {
+      "tr": "Tüketime hazır paketli yemek ve uzun raf ömürlü gıda üretimi.",
+      "en": "Production of ready-to-eat packaged meals and shelf-stable foods.",
+      "sr": "Proizvodnja gotovih pakovanih obroka i hrane dugog roka trajanja."
+    }
+  },
+  {
+    "name": "Webioo",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Samsun",
+    "location": "Yenimahalle Mah. 100. Yıl Blv. No:5/2 Daire:9, Canik, Samsun",
+    "phone": "+90 850 309 43 08",
+    "email": "info@webioo.com.tr",
+    "website": "https://www.webioo.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.webioo.com.tr/images/referanslar2/referans-20260523230924-7554.webp",
+    "services": {
+      "tr": "Özel web yazılımı, e-ticaret altyapısı ve mobil uygulama geliştirme.",
+      "en": "Custom web software, e-commerce platforms and mobile app development.",
+      "sr": "Veb-softver po meri, platforme za e-trgovinu i razvoj mobilnih aplikacija."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]
