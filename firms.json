@@ -22515,5 +22515,26 @@
       "sr": "Proizvodnja opreme i projektovanje profesionalnih kuhinja za kafiće i restorane."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Han Araç Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Ankara",
+    "district": "Etimesgut",
+    "location": "Ahi Mesut Mah. 2207. Cad. Şehriyar AVM No:9, İç Kapı No:11, Etimesgut, Ankara",
+    "phone": "+90 531 786 60 80",
+    "email": "",
+    "website": "https://www.instagram.com/hanarackiralama/",
+    "profile": "",
+    "note": "Kapak temsili bir tanıtım görselidir; araç müsaitliğini göstermez.",
+    "image": "https://www.rotafirma.com/firm-images/han-arac-kiralama-kapak.webp",
+    "services": {
+      "tr": "Etimesgut’ta binek ve hafif ticari araç kiralama.",
+      "en": "Passenger car and light commercial vehicle rental in Etimesgut.",
+      "sr": "Iznajmljivanje putničkih i lakih komercijalnih vozila u Etimesgutu."
+    },
+    "keywords": "oto kiralama rent a car araba kiralama"
   }
 ]

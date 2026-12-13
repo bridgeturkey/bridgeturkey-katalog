@@ -33397,5 +33397,17 @@
         "source": "https://endustriyelmutfakciyiz.com/"
       }
     ]
+  },
+  "han arac kiralama|instagram.com": {
+    "kind": "product",
+    "source": "https://www.instagram.com/hanarackiralama/",
+    "attribution": "catalog",
+    "photos": [
+      {
+        "src": "https://www.rotafirma.com/firm-images/han-arac-kiralama-kapak.webp",
+        "source": "https://www.instagram.com/hanarackiralama/",
+        "name": "Tanıtım görseli · Temsilî araç"
+      }
+    ]
   }
 }
