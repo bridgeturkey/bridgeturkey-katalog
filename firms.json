@@ -20833,5 +20833,41 @@
       "en": "Ventilation systems and mechanical contracting.",
       "sr": "Ventilacioni sistemi i izvođenje mašinskih instalacija."
     }
+  },
+  {
+    "name": "Bismak Vural Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Karaman",
+    "location": "Karaman OSB 6. Sok. No:8, Merkez, Karaman",
+    "phone": "+90 338 224 11 74",
+    "email": "",
+    "website": "https://bismakmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bismakmakina.com/uploads/vitrin/2105c0afc10161eb56ca39153f705fa3.webp",
+    "services": {
+      "tr": "Gofret, çikolata, nuga ve kornet için üretim hatları ve makineler.",
+      "en": "Wafer, chocolate, nougat and cone production lines and machinery.",
+      "sr": "Proizvodne linije i mašine za vafle, čokoladu, nugat i kornete."
+    }
+  },
+  {
+    "name": "Er Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Kocaeli",
+    "location": "İbrikdere Mah. 145. Sok. No:4, Kartepe, Kocaeli",
+    "phone": "+90 533 243 41 53",
+    "email": "",
+    "website": "https://www.erbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erbranda.com/wp-content/uploads/photo-gallery/imported_from_media_libray/celik-sundurma-brandalari2.jpeg?bwg=1755756644",
+    "services": {
+      "tr": "Branda, çadır, tente ve gölgelik sistemleri imalatı ve uygulaması.",
+      "en": "Manufacture and installation of tarpaulins, tents, awnings and shade systems.",
+      "sr": "Izrada i montaža cerada, šatora, tendi i sistema za zasenjivanje."
+    }
   }
 ]

@@ -31573,5 +31573,49 @@
         "source": "https://momentumisi.com.tr/projeler/"
       }
     ]
+  },
+  "bismak vural makina|bismakmakina.com": {
+    "kind": "product",
+    "source": "https://bismakmakina.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.bismakmakina.com/uploads/vitrin/2105c0afc10161eb56ca39153f705fa3.webp",
+        "source": "https://bismakmakina.com/foto-galeri"
+      },
+      {
+        "src": "https://bismakmakina.com/uploads/vitrin/1c108187cff8ef55c88f661e6d215851.webp",
+        "source": "https://bismakmakina.com/foto-galeri"
+      },
+      {
+        "src": "https://bismakmakina.com/uploads/vitrin/c4db349772b0c9efc72c91877eae8550.webp",
+        "source": "https://bismakmakina.com/foto-galeri"
+      },
+      {
+        "src": "https://bismakmakina.com/uploads/vitrin/c443397abcb13bf8c1d7db0d781fbedc.webp",
+        "source": "https://bismakmakina.com/foto-galeri"
+      },
+      {
+        "src": "https://bismakmakina.com/uploads/vitrin/fa7446bead9e32b27caf9bbda6ac380a.webp",
+        "source": "https://bismakmakina.com/foto-galeri"
+      }
+    ]
+  },
+  "er branda|erbranda.com": {
+    "kind": "project",
+    "source": "https://www.erbranda.com/",
+    "photos": [
+      {
+        "src": "https://www.erbranda.com/wp-content/uploads/photo-gallery/imported_from_media_libray/celik-sundurma-brandalari2.jpeg?bwg=1755756644",
+        "source": "https://www.erbranda.com/"
+      },
+      {
+        "src": "https://www.erbranda.com/wp-content/uploads/photo-gallery/imported_from_media_libray/golgelik-sistemleri2.jpeg?bwg=1755756644",
+        "source": "https://www.erbranda.com/"
+      },
+      {
+        "src": "https://www.erbranda.com/wp-content/uploads/2022/06/erbrandaornek55-528x550.jpg",
+        "source": "https://www.erbranda.com/"
+      }
+    ]
   }
 }
