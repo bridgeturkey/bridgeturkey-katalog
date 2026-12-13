@@ -21098,5 +21098,178 @@
       "en": "Bus bodywork repairs, model conversions and vehicle interior design.",
       "sr": "Popravka karoserije autobusa, konverzije modela i uređenje unutrašnjosti vozila."
     }
+  },
+  {
+    "name": "Atakay Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Adana",
+    "location": "Cemalpaşa Mah. Cevat Yurdakul Cad. Fazilet Hanım Apt. D:5/B, Seyhan, Adana",
+    "phone": "+90 322 459 65 55",
+    "email": "info@atakayoto.com",
+    "website": "https://www.atakayoto.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atakayoto.com/atakaytemplate/images/atakay-oto-banner-1.jpg",
+    "services": {
+      "tr": "Günlük otomobil ve kurumsal filo kiralama.",
+      "en": "Daily car hire and corporate fleet rental.",
+      "sr": "Dnevni najam automobila i poslovni najam voznog parka."
+    },
+    "district": "Seyhan",
+    "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "Fikir Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Gaziantep",
+    "location": "Başpınar OSB 2. Bölge 83235 No’lu Cad. No:8, OSB Teknopark, Şehitkamil, Gaziantep",
+    "phone": "+90 532 337 30 47",
+    "email": "info@fikiryazilim.com",
+    "website": "https://fikiryazilim.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lumaweft.fikiryazilim.com/assets/gameplay-greybox.jpg",
+    "services": {
+      "tr": "Kurumsal yazılım ve mobil uygulama geliştirme.",
+      "en": "Enterprise software and mobile app development.",
+      "sr": "Razvoj poslovnog softvera i mobilnih aplikacija."
+    }
+  },
+  {
+    "name": "Hakan Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Tekirdağ",
+    "location": "Atatürk Bulvarı, Durak Apt. No:74/B, Çorlu, Tekirdağ",
+    "phone": "+90 282 651 59 66",
+    "email": "hakanmutfakcorlu@gmail.com",
+    "website": "https://www.corlumutfakdolabi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.corlumutfakdolabi.com/img/anasayfa/8.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak ve banyo dolapları, vestiyer ve portmanto üretimi.",
+      "en": "Made-to-measure kitchen and bathroom cabinets, wardrobes and hall furniture.",
+      "sr": "Izrada kuhinjskih i kupatilskih elemenata, garderobera i nameštaja za predsoblje po meri."
+    }
+  },
+  {
+    "name": "İyon Sağlık Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "location": "Osmangazi Mah. Battalgazi Cad. No:15, Sancaktepe, İstanbul",
+    "phone": "+90 216 365 38 83",
+    "email": "",
+    "website": "https://iyonmedical.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://iyonmedical.com/wp-content/uploads/2026/07/1-720x405.webp",
+    "services": {
+      "tr": "Medikal sarf malzemeleri ve burun bakım ürünleri üretimi.",
+      "en": "Manufacture of medical consumables and nasal care products.",
+      "sr": "Proizvodnja potrošnog medicinskog materijala i proizvoda za negu nosa."
+    }
+  },
+  {
+    "name": "Ares Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İzmir",
+    "location": "Egemenlik Mah. 6094 Sok. No:6, Bornova, İzmir",
+    "phone": "+90 232 264 70 00",
+    "email": "info@ares-medikal.com",
+    "website": "https://ares-medikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ares-medikal.com/images/gallery/6135735388113-130-IMG-20240124-WA0004.jpg",
+    "services": {
+      "tr": "Kateter, kılavuz tel ve giriş setleri gibi medikal sarf ürünleri.",
+      "en": "Medical consumables including catheters, guidewires and introducer sets.",
+      "sr": "Medicinski potrošni materijal, uključujući katetere, žice vodiče i uvodne setove."
+    }
+  },
+  {
+    "name": "Arthrotech Medical",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "location": "İvedik OSB 1411. Sok. No:35/2, Yenimahalle, Ankara",
+    "phone": "+90 312 367 84 67",
+    "email": "",
+    "website": "https://arthrotech.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arthrotech.com.tr/images/diger/61edc797bc93f.jpg",
+    "services": {
+      "tr": "Ortopedik implant üretimi ve ihracatı.",
+      "en": "Manufacture and export of orthopaedic implants.",
+      "sr": "Proizvodnja i izvoz ortopedskih implantata."
+    }
+  },
+  {
+    "name": "EAC Car Rental",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Gaziantep",
+    "location": "Kavaklık Mah. Ordu Cad. No:40/D, Şahinbey, Gaziantep",
+    "phone": "+90 342 230 18 05",
+    "email": "info@eminalirentacars.com",
+    "website": "https://www.eminalirentacars.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eminalirentacars.com/images/ofis/onden.jpg",
+    "services": {
+      "tr": "Günlük, aylık ve uzun dönem araç kiralama; filo kiralama.",
+      "en": "Daily, monthly and long-term vehicle hire; fleet rental.",
+      "sr": "Dnevni, mesečni i dugoročni najam vozila; najam voznog parka."
+    },
+    "district": "Şahinbey",
+    "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "Arslan Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Yukarı Dudullu, DES Sanayi Sitesi 117. Sok. C28 Blok No:20, Ümraniye, İstanbul",
+    "phone": "+90 554 499 58 19",
+    "email": "",
+    "website": "https://arslanbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arslanbranda.com/wp-content/uploads/2021/09/tente-1.jpg",
+    "services": {
+      "tr": "Tente, pergola ve dış mekân gölgelendirme sistemleri.",
+      "en": "Awnings, pergolas and outdoor shading systems.",
+      "sr": "Tende, pergole i sistemi za zasenčenje otvorenog prostora."
+    }
+  },
+  {
+    "name": "Mekmar Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "province": "Denizli",
+    "location": "Bozburun Mah. 7022. Sok. No:6, Gümüşler, Denizli",
+    "phone": "+90 258 371 01 03",
+    "email": "",
+    "website": "https://www.mekmarambalaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mekmarambalaj.com/upload/resimler/6c38bee3a2.webp",
+    "services": {
+      "tr": "Baskılı plastik poşet ve rulo çöp torbası üretimi.",
+      "en": "Manufacture of printed plastic bags and refuse bags on rolls.",
+      "sr": "Proizvodnja štampanih plastičnih kesa i kesa za otpad na rolni."
+    }
   }
 ]
