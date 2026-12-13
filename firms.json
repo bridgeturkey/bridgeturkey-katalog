@@ -21718,5 +21718,99 @@
       "en": "Circuit board and display repair, assembly support and electronics testing.",
       "sr": "Popravka elektronskih ploča i ekrana, podrška u montaži i testiranje elektronike."
     }
+  },
+  {
+    "name": "Acar İş Çelik Çatı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Balıkesir",
+    "location": "Orta Mah. Demokrasi Cad. No:1/A–1/B, Susurluk, Balıkesir",
+    "phone": "+90 536 979 78 37",
+    "email": "info@acariscelikcati.com",
+    "website": "https://www.acariscelikcati.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.acariscelikcati.com/wp-content/gallery/FOTO-GALER%C4%B0-GENEL/ACAR-%C4%B0%C5%9E-%C3%87EL%C4%B0K-KONSTR%C3%9CKS%C4%B0YON-SUSRLUK-101.jpg",
+    "services": {
+      "tr": "Çelik konstrüksiyon, fabrika çatısı ve tarımsal yapı imalatı ve montajı.",
+      "en": "Fabrication and installation of steel structures, industrial roofs and farm buildings.",
+      "sr": "Izrada i montaža čeličnih konstrukcija, industrijskih krovova i objekata za poljoprivredu."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "NCM Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Maltepe Mah. Davutpaşa Cad., TİM 1 İş Merkezi No:6/91, Zeytinburnu, İstanbul",
+    "phone": "+90 212 647 83 07",
+    "email": "info@ncmendustriyel.com.tr",
+    "website": "https://www.ncmendustriyel.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ncmendustriyel.com.tr/tema/genel/uploads/banner/WhatsApp-Image-2026-09-17-at-11.25.26.jpeg",
+    "services": {
+      "tr": "Endüstriyel mutfaklar için paslanmaz tezgâh, servis ve teşhir ekipmanı imalatı.",
+      "en": "Manufacture of stainless worktops, serving and display equipment for commercial kitchens.",
+      "sr": "Proizvodnja radnih površina od nerđajućeg čelika, opreme za serviranje i vitrina za profesionalne kuhinje."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Zafer Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Kütahya",
+    "location": "Fuatpaşa Mah. Lalegül Sok. No:3/A, Merkez, Kütahya",
+    "phone": "+90 274 231 78 88",
+    "email": "info@zafermetal.com.tr",
+    "website": "https://zafermetal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zafermetal.com.tr/wp-content/uploads/2021/06/zafer-metal-1.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanı ve paslanmaz çelik imalatı; projelendirme ve montaj.",
+      "en": "Commercial kitchen equipment and stainless-steel fabrication; project design and installation.",
+      "sr": "Oprema za profesionalne kuhinje, izrada od nerđajućeg čelika, projektovanje i montaža."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "MEEZ Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Trabzon",
+    "location": "Kaşüstü Mah. Hukuk Sok., Ayam İş Merkezi Kat:3 No:14, Yomra, Trabzon",
+    "phone": "+90 545 542 15 18",
+    "email": "info@meezmimarlik.com",
+    "website": "https://meezmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://meezmimarlik.com/images/projeler/elif-perde/elif-3.webp",
+    "services": {
+      "tr": "Mimari tasarım, iç mimari ve proje uygulaması.",
+      "en": "Architectural design, interiors and project implementation.",
+      "sr": "Arhitektonsko projektovanje, uređenje enterijera i realizacija projekata."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Farg Elektrikli Ev Aletleri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Cevizli Mah. Ulubey Sok., Nursanlar Plaza A Blok No:4/Ac, Kartal, İstanbul",
+    "phone": "+90 216 509 55 55",
+    "email": "musteridestek@farg.com.tr",
+    "website": "https://www.farg.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.farg.com.tr/wp-content/uploads/2024/02/velox-epa-1014-su-isitici-kettle-paslanmaz-celik-farg.jpg",
+    "services": {
+      "tr": "Elektrikli mutfak, temizlik ve kişisel bakım aletleri.",
+      "en": "Electric kitchen appliances, cleaning devices and personal-care products.",
+      "sr": "Električni kuhinjski aparati, uređaji za čišćenje i ličnu negu."
+    }
   }
 ]

@@ -32503,5 +32503,107 @@
         "source": "https://febaelectronics.com/esb.html"
       }
     ]
+  },
+  "acar is celik cati|acariscelikcati.com": {
+    "kind": "project",
+    "source": "https://www.acariscelikcati.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.acariscelikcati.com/wp-content/gallery/FOTO-GALER%C4%B0-GENEL/ACAR-%C4%B0%C5%9E-%C3%87EL%C4%B0K-KONSTR%C3%9CKS%C4%B0YON-SUSRLUK-101.jpg",
+        "source": "https://www.acariscelikcati.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.acariscelikcati.com/wp-content/gallery/FOTO-GALER%C4%B0-GENEL/ACAR-%C4%B0%C5%9E-%C3%87EL%C4%B0K-KONSTR%C3%9CKS%C4%B0YON-SUSRLUK-1.jpg",
+        "source": "https://www.acariscelikcati.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.acariscelikcati.com/wp-content/gallery/FOTO-GALER%C4%B0-GENEL/ACAR-%C4%B0%C5%9E-%C3%87EL%C4%B0K-KONSTR%C3%9CKS%C4%B0YON-SUSRLUK-102.jpg",
+        "source": "https://www.acariscelikcati.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.acariscelikcati.com/wp-content/gallery/FOTO-GALER%C4%B0-GENEL/ACAR-%C4%B0%C5%9E-%C3%87EL%C4%B0K-KONSTR%C3%9CKS%C4%B0YON-SUSRLUK-103.jpg",
+        "source": "https://www.acariscelikcati.com/foto-galeri/"
+      }
+    ]
+  },
+  "ncm endustriyel|ncmendustriyel.com.tr": {
+    "kind": "product",
+    "source": "https://www.ncmendustriyel.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ncmendustriyel.com.tr/tema/genel/uploads/banner/WhatsApp-Image-2026-09-17-at-11.25.26.jpeg",
+        "source": "https://www.ncmendustriyel.com.tr/"
+      },
+      {
+        "src": "https://www.ncmendustriyel.com.tr/tema/genel/uploads/urunler/18268122_1725689034389449_778471070012778154_n.jpg",
+        "source": "https://www.ncmendustriyel.com.tr/"
+      },
+      {
+        "src": "https://www.ncmendustriyel.com.tr/tema/genel/uploads/urunler/16143446_1683845155240504_1507402580482612596_o.jpg",
+        "source": "https://www.ncmendustriyel.com.tr/"
+      },
+      {
+        "src": "https://www.ncmendustriyel.com.tr/tema/genel/uploads/urunler/59388914_2102942943330721_1868717575882407936_n.jpg",
+        "source": "https://www.ncmendustriyel.com.tr/"
+      },
+      {
+        "src": "https://www.ncmendustriyel.com.tr/tema/genel/uploads/kategoriler/82617085_2292886461003034_2039959146039607296_n.jpg",
+        "source": "https://www.ncmendustriyel.com.tr/"
+      }
+    ]
+  },
+  "zafer endustriyel|zafermetal.com.tr": {
+    "kind": "project",
+    "source": "https://zafermetal.com.tr/",
+    "photos": [
+      {
+        "src": "https://zafermetal.com.tr/wp-content/uploads/2021/06/zafer-metal-1.jpg",
+        "source": "https://zafermetal.com.tr/"
+      }
+    ]
+  },
+  "meez mimarlik|meezmimarlik.com": {
+    "kind": "project",
+    "source": "https://meezmimarlik.com/projeler/elif-perde/",
+    "photos": [
+      {
+        "src": "https://meezmimarlik.com/images/projeler/elif-perde/elif-3.webp",
+        "source": "https://meezmimarlik.com/projeler/elif-perde/"
+      },
+      {
+        "src": "https://meezmimarlik.com/images/projeler/elif-perde/elif-5.webp",
+        "source": "https://meezmimarlik.com/projeler/elif-perde/"
+      },
+      {
+        "src": "https://meezmimarlik.com/images/projeler/elif-perde/elif-4.webp",
+        "source": "https://meezmimarlik.com/projeler/elif-perde/"
+      },
+      {
+        "src": "https://meezmimarlik.com/images/projeler/elif-perde/elif-9.webp",
+        "source": "https://meezmimarlik.com/projeler/elif-perde/"
+      }
+    ]
+  },
+  "farg elektrikli ev aletleri|farg.com.tr": {
+    "kind": "product",
+    "source": "https://www.farg.com.tr/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://www.farg.com.tr/wp-content/uploads/2024/02/velox-epa-1014-su-isitici-kettle-paslanmaz-celik-farg.jpg",
+        "source": "https://www.farg.com.tr/urunlerimiz/"
+      },
+      {
+        "src": "https://www.farg.com.tr/wp-content/uploads/2024/05/turk-kahve-makinesi-farg.jpg",
+        "source": "https://www.farg.com.tr/urunlerimiz/"
+      },
+      {
+        "src": "https://www.farg.com.tr/wp-content/uploads/2022/10/farg-airfryer-mychef-yagsiz-kizartma-sicak-hava-fritozu.jpg",
+        "source": "https://www.farg.com.tr/urunlerimiz/"
+      },
+      {
+        "src": "https://www.farg.com.tr/wp-content/uploads/2022/07/farg-sac-kurutma-epa-1112-fon-makinesi.jpg",
+        "source": "https://www.farg.com.tr/urunlerimiz/"
+      }
+    ]
   }
 }
