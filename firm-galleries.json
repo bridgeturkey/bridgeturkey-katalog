@@ -31711,5 +31711,81 @@
         "source": "https://www.leonrentacar.com.tr/"
       }
     ]
+  },
+  "keser nakliyat|kesernakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.kesernakliyat.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.kesernakliyat.com.tr/wp-content/uploads/2024/01/4.jpeg",
+        "source": "https://www.kesernakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.kesernakliyat.com.tr/wp-content/uploads/2024/01/8.jpeg",
+        "source": "https://www.kesernakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.kesernakliyat.com.tr/wp-content/uploads/2024/01/11.jpeg",
+        "source": "https://www.kesernakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.kesernakliyat.com.tr/wp-content/uploads/2024/01/6.jpeg",
+        "source": "https://www.kesernakliyat.com.tr/galeri/"
+      }
+    ]
+  },
+  "kaha lojistik|kahalojistik.com": {
+    "kind": "project",
+    "source": "https://kahalojistik.com/",
+    "photos": [
+      {
+        "src": "https://kahalojistik.com/foto/frigorifik.jpg",
+        "source": "https://kahalojistik.com/"
+      },
+      {
+        "src": "https://kahalojistik.com/foto/yukleme.jpg",
+        "source": "https://kahalojistik.com/"
+      },
+      {
+        "src": "https://kahalojistik.com/foto/silobas.jpg",
+        "source": "https://kahalojistik.com/"
+      }
+    ]
+  },
+  "cagin karoser|caginkaroser.com": {
+    "kind": "project",
+    "source": "https://caginkaroser.com/galeri/",
+    "photos": [
+      {
+        "src": "https://caginkaroser.com/wp-content/uploads/2025/05/Cagin-karoser-resimler-3.jpg",
+        "source": "https://caginkaroser.com/galeri/"
+      },
+      {
+        "src": "https://caginkaroser.com/wp-content/uploads/2025/05/Cagin-karoser-resimler-4.jpg",
+        "source": "https://caginkaroser.com/galeri/"
+      },
+      {
+        "src": "https://caginkaroser.com/wp-content/uploads/2025/05/cagin-karavan-1.webp",
+        "source": "https://caginkaroser.com/galeri/"
+      },
+      {
+        "src": "https://caginkaroser.com/wp-content/uploads/2025/05/Cagin-karoser-resimler-1.jpg",
+        "source": "https://caginkaroser.com/galeri/"
+      },
+      {
+        "src": "https://caginkaroser.com/wp-content/uploads/2025/05/Volvo-karavan.jpg",
+        "source": "https://caginkaroser.com/galeri/"
+      }
+    ]
+  },
+  "imaj kalip|imajkalip.com.tr": {
+    "kind": "product",
+    "source": "https://imajkalip.com.tr/",
+    "photos": [
+      {
+        "src": "https://imajkalip.com.tr/wp-content/uploads/2022/12/elevator-kovasi.jpg",
+        "source": "https://imajkalip.com.tr/"
+      }
+    ]
   }
 }

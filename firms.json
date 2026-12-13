@@ -20966,5 +20966,81 @@
       "en": "Daily, weekly and long-term car rental.",
       "sr": "Dnevni, nedeljni i dugoročni najam vozila."
     }
+  },
+  {
+    "name": "Keser Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Adana",
+    "location": "Sarıhamzalı Mah. 47101 Sok. Nakliyatçılar Sitesi D Blok No:5/5, Seyhan, Adana",
+    "phone": "+90 322 445 31 65",
+    "email": "info@kesernakliyat.com.tr",
+    "website": "https://www.kesernakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kesernakliyat.com.tr/wp-content/uploads/2024/01/4.jpeg",
+    "services": {
+      "tr": "Endüstriyel yük, proje taşımacılığı ve depolama.",
+      "en": "Industrial freight, project transport and warehousing.",
+      "sr": "Industrijski teret, projektni transport i skladištenje."
+    }
+  },
+  {
+    "name": "Kaha Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Artvin",
+    "location": "Kuledibi Mah. Turgay Ciner Cad. Behçet Osmanoğlu İşhanı No:11 İç Kapı No:9, Hopa, Artvin",
+    "phone": "+90 466 351 53 20",
+    "email": "kaha_08@hotmail.com",
+    "website": "https://kahalojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kahalojistik.com/foto/frigorifik.jpg",
+    "services": {
+      "tr": "Yurt içi komple ve parsiyel yük, uluslararası ve frigorifik taşımacılık.",
+      "en": "Domestic full and part loads, international and refrigerated transport.",
+      "sr": "Domaći puni i zbirni utovar, međunarodni i rashladni transport."
+    }
+  },
+  {
+    "name": "Çağın Karoser",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport",
+    "province": "Bursa",
+    "location": "Küçükbalıklı Mah. Eski Gemlik Yolu Cad. No:233/A, Osmangazi, Bursa",
+    "phone": "+90 224 215 52 74",
+    "email": "info@caginkaroser.com",
+    "website": "https://caginkaroser.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://caginkaroser.com/wp-content/uploads/2025/05/Cagin-karoser-resimler-3.jpg",
+    "services": {
+      "tr": "Karavan ve minibüs karoseri ile araç içi tasarım.",
+      "en": "Camper and minibus bodywork and vehicle interior design.",
+      "sr": "Karoserije za kampere i minibuseve i uređenje unutrašnjosti vozila."
+    }
+  },
+  {
+    "name": "İmaj Kalıp",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "province": "Çorum",
+    "location": "Organize Sanayi Bölgesi 7. Cad. No:40, Merkez, Çorum",
+    "phone": "+90 364 234 88 11",
+    "email": "info@imajkalip.com.tr",
+    "website": "https://imajkalip.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://imajkalip.com.tr/wp-content/uploads/2022/12/elevator-kovasi.jpg",
+    "services": {
+      "tr": "Plastik enjeksiyon, kalıp üretimi ve plastik elevatör kovaları.",
+      "en": "Plastic injection moulding, mould manufacturing and plastic elevator buckets.",
+      "sr": "Brizganje plastike, proizvodnja kalupa i plastične kofice za elevatore."
+    }
   }
 ]
