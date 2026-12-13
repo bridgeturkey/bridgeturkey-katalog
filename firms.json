@@ -22856,5 +22856,116 @@
       "en": "Electronic controllers for refrigeration and climate control systems.",
       "sr": "Elektronski kontroleri za rashladne i klimatizacione sisteme."
     }
+  },
+  {
+    "name": "SB Doğuş Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "location": "Ostim OSB Mah. 1136. Sok. No:12, Yenimahalle, Ankara",
+    "phone": "+90 312 354 24 93",
+    "email": "sbdogusmutfak@gmail.com",
+    "website": "https://www.sbdogusmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sbdogusmutfak.com/assets/uploads/685556a642101175042320689.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, mutfak projelendirme ve mobil mutfak uygulamaları.",
+      "en": "Commercial kitchen equipment, kitchen planning and mobile kitchen fit-outs.",
+      "sr": "Oprema za profesionalne kuhinje, projektovanje kuhinja i opremanje mobilnih kuhinja."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Dündar Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Diyarbakır",
+    "location": "Bağcılar Mah. Yeni Hal Cad., Gıda Toptancılar Sitesi I Blok No:2FF, Bağlar, Diyarbakır",
+    "phone": "+90 553 447 84 30",
+    "email": "bilgi@dundarmutfak.com",
+    "website": "https://dundarmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dundarmutfak.com/images/hakkimizda.webp",
+    "services": {
+      "tr": "Restoran, otel ve kafelere endüstriyel mutfak ekipmanı ve sofra ürünleri tedariki.",
+      "en": "Supplier of commercial kitchen equipment and tableware for restaurants, hotels and cafés.",
+      "sr": "Dobavljač opreme za profesionalne kuhinje i posuđa za restorane, hotele i kafiće."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Ekvator Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Yeni Mah. 602. Sok. No:9, Küçükköy, Gaziosmanpaşa, İstanbul",
+    "phone": "+90 212 477 17 16",
+    "email": "iletisim@ekvatorbranda.com",
+    "website": "https://www.ekvatorbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekvatorbranda.com/wp-content/uploads/2024/11/ekvator-cift-acilir-tente.jpg",
+    "services": {
+      "tr": "Tente, branda, pergola ve açık alan kapama sistemlerinin üretimi ve montajı.",
+      "en": "Manufacture and installation of awnings, tarpaulins, pergolas and outdoor enclosures.",
+      "sr": "Izrada i montaža tendi, cerada, pergola i sistema za zatvaranje otvorenih prostora."
+    }
+  },
+  {
+    "name": "Reyhan Peyzaj ve Fidanlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Aksaray",
+    "location": "Büyük Bölcek Mah. 2427. Sok. No:13, Merkez, Aksaray",
+    "phone": "+90 544 762 11 05",
+    "email": "info@aksarayreyhanpeyzaj.com",
+    "website": "https://www.aksarayreyhanpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aksarayreyhanpeyzaj.com/upload/foto-galeri-3b7ed.jpg",
+    "services": {
+      "tr": "Peyzaj tasarımı, bitkilendirme ve saha uygulamaları ile fidanlık hizmetleri.",
+      "en": "Landscape design, planting, on-site landscaping and nursery services.",
+      "sr": "Projektovanje pejzaža, sadnja, uređenje terena i usluge rasadnika."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "ERMAS Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Zonguldak",
+    "location": "Karadeniz Ereğli OSB, Yaşar Tetiker Blv. No:28, Ereğli, Zonguldak",
+    "phone": "+90 372 334 30 82",
+    "email": "info@er-mas.com.tr",
+    "website": "https://er-mas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://er-mas.com.tr/wp-content/uploads/2023/01/hakkimizda-1-e1675273781885.jpg",
+    "services": {
+      "tr": "Demir-çelik tesislerine yönelik talaşlı imalat, dişli, redüktör ve özel makine parçaları.",
+      "en": "Machining, gears, gearboxes and custom machinery parts for iron and steel facilities.",
+      "sr": "Mašinska obrada, zupčanici, reduktori i namenski delovi mašina za industriju gvožđa i čelika."
+    }
+  },
+  {
+    "name": "Orca · Bahat Elektrikli Ev Aletleri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Çakıl Mah. Elbasan Cad. No:130/1, Çatalca, İstanbul",
+    "phone": "+90 212 605 11 87",
+    "email": "info@orca.com.tr",
+    "website": "https://orca.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://orca.com.tr/files/urunlerimiz/islak_kuru/wd401/pro_wd401_03.jpg",
+    "services": {
+      "tr": "Elektrikli süpürge, halı yıkama makinesi ve OEM/ODM küçük ev aleti üretimi.",
+      "en": "Manufactures vacuum cleaners, carpet washers and small home appliances for OEM/ODM projects.",
+      "sr": "Proizvodnja usisivača, mašina za pranje tepiha i malih kućnih aparata za OEM/ODM projekte."
+    }
   }
 ]

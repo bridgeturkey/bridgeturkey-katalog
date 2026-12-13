@@ -33743,5 +33743,131 @@
         "source": "https://www.drcelektronik.com/"
       }
     ]
+  },
+  "sb dogus endustriyel|sbdogusmutfak.com": {
+    "kind": "project",
+    "source": "https://www.sbdogusmutfak.com/hak-is-sendika-gezici-yemek-dagitim-araci-projemiz",
+    "photos": [
+      {
+        "src": "https://www.sbdogusmutfak.com/assets/uploads/685556a642101175042320689.jpg",
+        "source": "https://www.sbdogusmutfak.com/hak-is-sendika-gezici-yemek-dagitim-araci-projemiz"
+      },
+      {
+        "src": "https://www.sbdogusmutfak.com/assets/uploads/685556a8d5b9a175042320852.jpg",
+        "source": "https://www.sbdogusmutfak.com/hak-is-sendika-gezici-yemek-dagitim-araci-projemiz"
+      },
+      {
+        "src": "https://www.sbdogusmutfak.com/assets/uploads/685556aa62833175042321099.jpg",
+        "source": "https://www.sbdogusmutfak.com/hak-is-sendika-gezici-yemek-dagitim-araci-projemiz"
+      },
+      {
+        "src": "https://www.sbdogusmutfak.com/assets/uploads/685556a3449ba175042320384.jpg",
+        "source": "https://www.sbdogusmutfak.com/hak-is-sendika-gezici-yemek-dagitim-araci-projemiz"
+      }
+    ]
+  },
+  "dundar endustriyel mutfak|dundarmutfak.com": {
+    "kind": "project",
+    "source": "https://dundarmutfak.com/",
+    "photos": [
+      {
+        "src": "https://dundarmutfak.com/images/hakkimizda.webp",
+        "source": "https://dundarmutfak.com/"
+      }
+    ]
+  },
+  "ekvator branda|ekvatorbranda.com": {
+    "kind": "project",
+    "source": "https://www.ekvatorbranda.com/",
+    "photos": [
+      {
+        "src": "https://www.ekvatorbranda.com/wp-content/uploads/2024/11/ekvator-cift-acilir-tente.jpg",
+        "source": "https://www.ekvatorbranda.com/"
+      },
+      {
+        "src": "https://www.ekvatorbranda.com/wp-content/uploads/2024/11/ekvator-asma-germe-cadir.jpg",
+        "source": "https://www.ekvatorbranda.com/"
+      },
+      {
+        "src": "https://www.ekvatorbranda.com/wp-content/uploads/2024/11/ekvator-seffaf-kapama.jpg",
+        "source": "https://www.ekvatorbranda.com/"
+      },
+      {
+        "src": "https://www.ekvatorbranda.com/wp-content/uploads/2024/11/ekvator-hali-saha.jpg",
+        "source": "https://www.ekvatorbranda.com/"
+      },
+      {
+        "src": "https://www.ekvatorbranda.com/wp-content/uploads/2024/11/ekvator-tente.jpg",
+        "source": "https://www.ekvatorbranda.com/"
+      }
+    ]
+  },
+  "reyhan peyzaj ve fidanlik|aksarayreyhanpeyzaj.com": {
+    "kind": [
+      "rey_more29",
+      "reyg_13",
+      "reyg_5",
+      "rey_more27",
+      "reyg_9"
+    ],
+    "source": "https://www.aksarayreyhanpeyzaj.com/tr/page/fotogaleri",
+    "photos": [
+      {
+        "src": "https://www.aksarayreyhanpeyzaj.com/upload/foto-galeri-3b7ed.jpg",
+        "source": "https://www.aksarayreyhanpeyzaj.com/tr/page/fotogaleri"
+      },
+      {
+        "src": "https://www.aksarayreyhanpeyzaj.com/upload/foto-galeri-4ec6a.jpg",
+        "source": "https://www.aksarayreyhanpeyzaj.com/tr/page/fotogaleri"
+      },
+      {
+        "src": "https://www.aksarayreyhanpeyzaj.com/upload/foto-galeri-eeb95.jpg",
+        "source": "https://www.aksarayreyhanpeyzaj.com/tr/page/fotogaleri"
+      },
+      {
+        "src": "https://www.aksarayreyhanpeyzaj.com/upload/foto-galeri-220a3.jpg",
+        "source": "https://www.aksarayreyhanpeyzaj.com/tr/page/fotogaleri"
+      },
+      {
+        "src": "https://www.aksarayreyhanpeyzaj.com/upload/foto-galeri-c7615.jpg",
+        "source": "https://www.aksarayreyhanpeyzaj.com/tr/page/fotogaleri"
+      }
+    ]
+  },
+  "ermas muhendislik|er-mas.com.tr": {
+    "kind": "product",
+    "source": "https://er-mas.com.tr/",
+    "photos": [
+      {
+        "src": "https://er-mas.com.tr/wp-content/uploads/2023/01/hakkimizda-1-e1675273781885.jpg",
+        "source": "https://er-mas.com.tr/"
+      },
+      {
+        "src": "https://er-mas.com.tr/wp-content/uploads/2023/01/fason.jpg",
+        "source": "https://er-mas.com.tr/"
+      },
+      {
+        "src": "https://er-mas.com.tr/wp-content/uploads/2023/01/tambur.jpg",
+        "source": "https://er-mas.com.tr/"
+      },
+      {
+        "src": "https://er-mas.com.tr/wp-content/uploads/2023/01/saft-e1675273753218.jpg",
+        "source": "https://er-mas.com.tr/"
+      }
+    ]
+  },
+  "orca · bahat elektrikli ev aletleri|orca.com.tr": {
+    "kind": "product",
+    "source": "https://orca.com.tr/tr/urunlerimiz/islak-kuru-elektrikli-supurgeler",
+    "photos": [
+      {
+        "src": "https://orca.com.tr/files/urunlerimiz/islak_kuru/wd401/pro_wd401_03.jpg",
+        "source": "https://orca.com.tr/tr/urunlerimiz/islak-kuru-elektrikli-supurgeler"
+      },
+      {
+        "src": "https://orca.com.tr/files/urunlerimiz/islak_kuru/wd201/meridyen_sar.jpg",
+        "source": "https://orca.com.tr/tr/urunlerimiz/islak-kuru-elektrikli-supurgeler"
+      }
+    ]
   }
 }
