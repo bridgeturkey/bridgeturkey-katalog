@@ -22369,5 +22369,151 @@
       "en": "Lighting controllers, receivers and LED drivers for architectural and stage lighting.",
       "sr": "Kontroleri, prijemnici i LED drajveri za arhitektonsku i scensku rasvetu."
     }
+  },
+  {
+    "name": "Yonga Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Denizli",
+    "location": "Kale Mah. Atatürk Bul. No:196, Pamukkale, Denizli",
+    "phone": "+90 258 267 15 15",
+    "email": "yongamobilya@yongamobilya.com",
+    "website": "https://www.yongamobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yongamobilya.com/dosya/slide/fabrika/2.jpg",
+    "services": {
+      "tr": "Ahşap mobilya tasarımı ve üretimi.",
+      "en": "Wooden furniture design and manufacturing.",
+      "sr": "Dizajn i proizvodnja drvenog nameštaja."
+    }
+  },
+  {
+    "name": "Özgül Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Denizli",
+    "location": "Sevindik Mah., Merkezefendi, Denizli",
+    "phone": "+90 533 328 29 45",
+    "email": "ozgulmobilyaaa20@gmail.com",
+    "website": "https://www.ozgulmobilyadenizli.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozgulmobilyadenizli.com/_nuxt/homeImages.DnVpKSwq.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak ve banyo dolapları, gardırop ve vestiyer üretimi.",
+      "en": "Custom kitchen and bathroom cabinets, wardrobes and hallway furniture.",
+      "sr": "Izrada kuhinjskih i kupatilskih elemenata, ormara i predsoblja po meri."
+    }
+  },
+  {
+    "name": "Seyo Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çorum",
+    "location": "Pınarçay OSB Mah. OSB 1. Cad. No:38, Merkez, Çorum",
+    "phone": "+90 535 522 86 82",
+    "email": "info@seyomakine.com",
+    "website": "https://www.seyomakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.seyomakine.com/wp-content/uploads/2023/12/neler-yapiyoruz-19.jpeg",
+    "services": {
+      "tr": "Makine tasarımı ve imalatı, CNC talaşlı parça üretimi.",
+      "en": "Machine design and manufacturing, and CNC machining of parts.",
+      "sr": "Projektovanje i proizvodnja mašina i CNC obrada delova."
+    }
+  },
+  {
+    "name": "Miraç Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Afyonkarahisar",
+    "location": "Yenice Mah., Merkez, Afyonkarahisar",
+    "phone": "+90 506 717 80 98",
+    "email": "",
+    "website": "https://www.miracbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.miracbranda.com/images/acilirkapanirpergola2.jpeg",
+    "services": {
+      "tr": "Ölçüye özel tente, pergola, branda ve çadır üretimi.",
+      "en": "Made-to-measure awnings, pergolas, tarpaulins and tents.",
+      "sr": "Izrada tendi, pergola, cerada i šatora po meri."
+    }
+  },
+  {
+    "name": "Class Reklam Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Balıkesir",
+    "location": "Hamidiye Mah. Mithatpaşa Cad. No:18/C, Edremit, Balıkesir",
+    "phone": "+90 546 936 42 71",
+    "email": "classreklam0@gmail.com",
+    "website": "https://classreklamtabela.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://classreklamtabela.com.tr/wp-content/uploads/2026/06/IMG_3198-scaled-referans-16x9-1-768x432.jpg",
+    "services": {
+      "tr": "Işıklı tabela, totem tabela ve cephe uygulamaları.",
+      "en": "Illuminated signs, freestanding signs and storefront installations.",
+      "sr": "Svetleće reklame, samostojeće table i montaža reklama na fasadama."
+    }
+  },
+  {
+    "name": "Hoyrantur Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Isparta",
+    "location": "Sanayi Mah. 3337. Sok. No:66/1, Merkez, Isparta",
+    "phone": "+90 542 628 23 78",
+    "email": "hoyrantur32@gmail.com",
+    "website": "https://hoyrantur.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hoyrantur.com.tr/assets/uploads/1.jpeg",
+    "services": {
+      "tr": "Ticari yükler için komple tır taşımacılığı.",
+      "en": "Full-truckload transport for commercial freight.",
+      "sr": "Prevoz komercijalnog tereta punim kamionskim utovarom."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Grafen Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Samsun",
+    "location": "Kerimbey Mah. Organize Sanayi Yolu No:30, Tekkeköy, Samsun",
+    "phone": "+90 362 266 95 00",
+    "email": "info@grafenmakine.com",
+    "website": "https://grafenmakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://grafenmakine.com/Uploads/Large/grafen-1000-b-MG3RF5LXCCxg.jpg",
+    "services": {
+      "tr": "Ahşap işleme makineleri; kesim, kenar bantlama, pres ve zımpara ekipmanları.",
+      "en": "Woodworking machinery for cutting, edge banding, pressing and sanding.",
+      "sr": "Mašine za obradu drveta, sečenje, kantovanje, presovanje i brušenje."
+    }
+  },
+  {
+    "name": "Akkar Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Kahramanmaraş",
+    "location": "Dumlupınar Mah. Onbaşı Osman Cad. No:64, Onikişubat, Kahramanmaraş",
+    "phone": "+90 543 889 44 48",
+    "email": "info@endustriyelmutfakciyiz.com",
+    "website": "https://endustriyelmutfakciyiz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://endustriyelmutfakciyiz.com/wp-content/uploads/2020/05/end%C3%BCstriyel-mutfak-projeleri-3.jpg",
+    "services": {
+      "tr": "Kafe ve restoranlar için endüstriyel mutfak ekipmanları imalatı ve projelendirme.",
+      "en": "Commercial kitchen equipment manufacturing and design for cafés and restaurants.",
+      "sr": "Proizvodnja opreme i projektovanje profesionalnih kuhinja za kafiće i restorane."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

@@ -33217,5 +33217,185 @@
         "source": "https://argetron.com/"
       }
     ]
+  },
+  "yonga mobilya|yongamobilya.com": {
+    "kind": "project",
+    "source": "https://www.yongamobilya.com/tr/fabrika",
+    "photos": [
+      {
+        "src": "https://www.yongamobilya.com/dosya/slide/fabrika/2.jpg",
+        "source": "https://www.yongamobilya.com/tr/fabrika"
+      },
+      {
+        "src": "https://www.yongamobilya.com/dosya/slide/fabrika/1.jpg",
+        "source": "https://www.yongamobilya.com/tr/fabrika"
+      },
+      {
+        "src": "https://www.yongamobilya.com/dosya/slide/fabrika/3.jpg",
+        "source": "https://www.yongamobilya.com/tr/fabrika"
+      },
+      {
+        "src": "https://www.yongamobilya.com/dosya/slide/fabrika/4.jpg",
+        "source": "https://www.yongamobilya.com/tr/fabrika"
+      },
+      {
+        "src": "https://www.yongamobilya.com/dosya/slide/fabrika/5.jpg",
+        "source": "https://www.yongamobilya.com/tr/fabrika"
+      }
+    ]
+  },
+  "ozgul mobilya|ozgulmobilyadenizli.com": {
+    "kind": "project",
+    "source": "https://www.ozgulmobilyadenizli.com/",
+    "photos": [
+      {
+        "src": "https://www.ozgulmobilyadenizli.com/_nuxt/homeImages.DnVpKSwq.jpg",
+        "source": "https://www.ozgulmobilyadenizli.com/"
+      },
+      {
+        "src": "https://www.ozgulmobilyadenizli.com/_nuxt/heroSlide1.5_f_lo1b.jpg",
+        "source": "https://www.ozgulmobilyadenizli.com/"
+      },
+      {
+        "src": "https://www.ozgulmobilyadenizli.com/_nuxt/heroSlide3.DBDwLyNB.jpg",
+        "source": "https://www.ozgulmobilyadenizli.com/"
+      },
+      {
+        "src": "https://www.ozgulmobilyadenizli.com/images/homeProduct/productSlider1.jpeg",
+        "source": "https://www.ozgulmobilyadenizli.com/"
+      },
+      {
+        "src": "https://www.ozgulmobilyadenizli.com/images/homeProduct/productSlider4.jpeg",
+        "source": "https://www.ozgulmobilyadenizli.com/"
+      }
+    ]
+  },
+  "seyo makine|seyomakine.com": {
+    "kind": "product",
+    "source": "https://www.seyomakine.com/",
+    "photos": [
+      {
+        "src": "https://www.seyomakine.com/wp-content/uploads/2023/12/neler-yapiyoruz-19.jpeg",
+        "source": "https://www.seyomakine.com/"
+      },
+      {
+        "src": "https://www.seyomakine.com/wp-content/uploads/2023/12/neler-yapiyoruz-1.jpg",
+        "source": "https://www.seyomakine.com/"
+      },
+      {
+        "src": "https://www.seyomakine.com/wp-content/uploads/2023/12/neler-yapiyoruz-20.jpeg",
+        "source": "https://www.seyomakine.com/"
+      },
+      {
+        "src": "https://www.seyomakine.com/wp-content/uploads/2023/12/neler-yapiyoruz-5.jpg",
+        "source": "https://www.seyomakine.com/"
+      }
+    ]
+  },
+  "mirac branda|miracbranda.com": {
+    "kind": "project",
+    "source": "https://www.miracbranda.com/#urunler",
+    "photos": [
+      {
+        "src": "https://www.miracbranda.com/images/acilirkapanirpergola2.jpeg",
+        "source": "https://www.miracbranda.com/#urunler"
+      },
+      {
+        "src": "https://www.miracbranda.com/images/kisbahcesi2.jpg",
+        "source": "https://www.miracbranda.com/#urunler"
+      },
+      {
+        "src": "https://www.miracbranda.com/images/karpuztente.jpg",
+        "source": "https://www.miracbranda.com/#urunler"
+      },
+      {
+        "src": "https://www.miracbranda.com/images/motorlupergola.jpg",
+        "source": "https://www.miracbranda.com/#urunler"
+      },
+      {
+        "src": "https://www.miracbranda.com/images/seffafbranda2.jpg",
+        "source": "https://www.miracbranda.com/#urunler"
+      }
+    ]
+  },
+  "class reklam tabela|classreklamtabela.com.tr": {
+    "kind": "project",
+    "source": "https://classreklamtabela.com.tr/referanslar/",
+    "photos": [
+      {
+        "src": "https://classreklamtabela.com.tr/wp-content/uploads/2026/06/IMG_3198-scaled-referans-16x9-1-768x432.jpg",
+        "source": "https://classreklamtabela.com.tr/referanslar/"
+      },
+      {
+        "src": "https://classreklamtabela.com.tr/wp-content/uploads/2026/06/IMG_3107-scaled-referans-16x9-1-768x432.jpg",
+        "source": "https://classreklamtabela.com.tr/referanslar/"
+      },
+      {
+        "src": "https://classreklamtabela.com.tr/wp-content/uploads/2026/06/IMG_3387-scaled-referans-16x9-1-768x432.jpg",
+        "source": "https://classreklamtabela.com.tr/referanslar/"
+      },
+      {
+        "src": "https://classreklamtabela.com.tr/wp-content/uploads/2026/06/IMG_2289-scaled-referans-16x9-1-768x432.jpg",
+        "source": "https://classreklamtabela.com.tr/referanslar/"
+      },
+      {
+        "src": "https://classreklamtabela.com.tr/wp-content/uploads/2026/06/IMG_3466-scaled-referans-16x9-1-768x432.jpg",
+        "source": "https://classreklamtabela.com.tr/referanslar/"
+      }
+    ]
+  },
+  "hoyrantur nakliyat|hoyrantur.com.tr": {
+    "kind": "project",
+    "source": "https://hoyrantur.com.tr/",
+    "photos": [
+      {
+        "src": "https://hoyrantur.com.tr/assets/uploads/1.jpeg",
+        "source": "https://hoyrantur.com.tr/"
+      },
+      {
+        "src": "https://hoyrantur.com.tr/assets/uploads/1769765097_WhatsApp%20Image%202026-01-30%20at54%2011.25.32.jpeg",
+        "source": "https://hoyrantur.com.tr/"
+      },
+      {
+        "src": "https://hoyrantur.com.tr/assets/uploads/1769764715_WhatsApp%20Image%202026-01-30%20at%201461.25.32.jpeg",
+        "source": "https://hoyrantur.com.tr/"
+      }
+    ]
+  },
+  "grafen makine|grafenmakine.com": {
+    "kind": "product",
+    "source": "https://grafenmakine.com/makine/grafen-1000-b/",
+    "photos": [
+      {
+        "src": "https://grafenmakine.com/Uploads/Large/grafen-1000-b-MG3RF5LXCCxg.jpg",
+        "source": "https://grafenmakine.com/makine/grafen-1000-b/"
+      },
+      {
+        "src": "https://grafenmakine.com/Uploads/Large/grafen-1000-b-EfuBp0tyTEB5.jpg",
+        "source": "https://grafenmakine.com/makine/grafen-1000-b/"
+      },
+      {
+        "src": "https://grafenmakine.com/Uploads/Large/grafen-1000-b-t6zYrDbyreGR.jpg",
+        "source": "https://grafenmakine.com/makine/grafen-1000-b/"
+      }
+    ]
+  },
+  "akkar endustriyel mutfak|endustriyelmutfakciyiz.com": {
+    "kind": "project",
+    "source": "https://endustriyelmutfakciyiz.com/",
+    "photos": [
+      {
+        "src": "https://endustriyelmutfakciyiz.com/wp-content/uploads/2020/05/end%C3%BCstriyel-mutfak-projeleri-3.jpg",
+        "source": "https://endustriyelmutfakciyiz.com/"
+      },
+      {
+        "src": "https://endustriyelmutfakciyiz.com/wp-content/uploads/2017/01/end%C3%BCstriyel-mutfak-projeleri-4.jpg",
+        "source": "https://endustriyelmutfakciyiz.com/"
+      },
+      {
+        "src": "https://endustriyelmutfakciyiz.com/wp-content/uploads/2017/01/end%C3%BCstriyel-mutfak-projeleri-2.jpg",
+        "source": "https://endustriyelmutfakciyiz.com/"
+      }
+    ]
   }
 }
