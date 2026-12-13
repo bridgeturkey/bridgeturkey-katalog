@@ -33065,5 +33065,157 @@
         "source": "https://www.sudemed.com/en/galleries"
       }
     ]
+  },
+  "detasoft|detasoft.com.tr": {
+    "kind": "project",
+    "source": "https://detasoft.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://detasoft.com.tr/wp-content/uploads/2026/12/brifo.com_.tr-2026-720x450.webp",
+        "source": "https://detasoft.com.tr/projeler/"
+      },
+      {
+        "src": "https://detasoft.com.tr/wp-content/uploads/2026/09/gloriaa-720x450.webp",
+        "source": "https://detasoft.com.tr/projeler/"
+      },
+      {
+        "src": "https://detasoft.com.tr/wp-content/uploads/2026/08/www.setisan.com_tr-720x450.webp",
+        "source": "https://detasoft.com.tr/projeler/"
+      },
+      {
+        "src": "https://detasoft.com.tr/wp-content/uploads/2026/12/surgit.com_.tr-2026-720x450.webp",
+        "source": "https://detasoft.com.tr/projeler/"
+      }
+    ]
+  },
+  "trabzon web yazilim ajansi|trabzonwebyazilimajansi.com": {
+    "kind": "project",
+    "source": "https://trabzonwebyazilimajansi.com/#projeler",
+    "photos": [
+      {
+        "src": "https://trabzonwebyazilimajansi.com/Upload/Hizmet/special_construction_-_web_sitesi.jpg",
+        "source": "https://trabzonwebyazilimajansi.com/#projeler"
+      },
+      {
+        "src": "https://trabzonwebyazilimajansi.com/Upload/Hizmet/full_tek_pano_-_web_sitesi.jpg",
+        "source": "https://trabzonwebyazilimajansi.com/#projeler"
+      },
+      {
+        "src": "https://trabzonwebyazilimajansi.com/Upload/Hizmet/atilim_yapi_-_web_sitesi.jpg",
+        "source": "https://trabzonwebyazilimajansi.com/#projeler"
+      },
+      {
+        "src": "https://trabzonwebyazilimajansi.com/Upload/Hizmet/jasmine_beauty_center_-_web_sitesi.jpg",
+        "source": "https://trabzonwebyazilimajansi.com/#projeler"
+      }
+    ]
+  },
+  "bulut sistem dijital donusum|bulutsystem.com": {
+    "kind": "project",
+    "source": "https://www.bulutsystem.com/tr",
+    "photos": [
+      {
+        "src": "https://www.bulutsystem.com/_next/image?url=%2Fimages%2Fprojects%2Ftexpro-cover.jpg&w=1080&q=75",
+        "source": "https://www.bulutsystem.com/tr"
+      },
+      {
+        "src": "https://www.bulutsystem.com/_next/image?url=%2Fimages%2Fprojects%2Ftexoff-cover.jpg&w=1080&q=75",
+        "source": "https://www.bulutsystem.com/tr"
+      },
+      {
+        "src": "https://www.bulutsystem.com/_next/image?url=%2Fimages%2Fprojects%2Fbardia-cover.jpg&w=1080&q=75",
+        "source": "https://www.bulutsystem.com/tr"
+      },
+      {
+        "src": "https://www.bulutsystem.com/_next/image?url=%2Fimages%2Fprojects%2Falsatya-cover.jpg&w=1080&q=75",
+        "source": "https://www.bulutsystem.com/tr"
+      }
+    ]
+  },
+  "saray madeni esya|saraymetal.com": {
+    "kind": "product",
+    "source": "https://saraymetal.com/index-2.html",
+    "photos": [
+      {
+        "src": "https://saraymetal.com/depo/urunlerimiz/ongorsel/_0004_picture_10240_wMzI.jpg",
+        "source": "https://saraymetal.com/index-2.html"
+      },
+      {
+        "src": "https://saraymetal.com/depo/urunlerimiz/ongorsel/_0006_layer-81-copy_zMSw.jpg",
+        "source": "https://saraymetal.com/index-2.html"
+      },
+      {
+        "src": "https://saraymetal.com/depo/urunlerimiz/ongorsel/_0003_layer-5_5NTc.jpg",
+        "source": "https://saraymetal.com/index-2.html"
+      },
+      {
+        "src": "https://saraymetal.com/depo/urunlerimiz/ongorsel/_0002_layer-3_1Nzg.jpg",
+        "source": "https://saraymetal.com/index-2.html"
+      }
+    ]
+  },
+  "elimko elektronik|elimko.com.tr": {
+    "kind": "project",
+    "source": "https://www.elimko.com.tr/tr/elimkoyu-taniyin",
+    "photos": [
+      {
+        "src": "https://www.elimko.com.tr/files/Fab_giris1.png",
+        "source": "https://www.elimko.com.tr/tr/elimkoyu-taniyin"
+      }
+    ]
+  },
+  "vitateks|vitateks.com": {
+    "kind": "project",
+    "source": "https://vitateks.com/",
+    "photos": [
+      {
+        "src": "https://vitateks.com/images/t4.jpg",
+        "source": "https://vitateks.com/"
+      },
+      {
+        "src": "https://vitateks.com/images/t2.jpg",
+        "source": "https://vitateks.com/"
+      },
+      {
+        "src": "https://vitateks.com/images/t3.jpg",
+        "source": "https://vitateks.com/"
+      },
+      {
+        "src": "https://vitateks.com/images/t5.jpg",
+        "source": "https://vitateks.com/"
+      }
+    ]
+  },
+  "agora peyzaj|agorapeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.agorapeyzaj.com/uygulama-proje",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/71d75d_a247af5cde5344b4a6d1a448098037c6~mv2.jpg/v1/fit/w_480,h_271,q_90,enc_avif,quality_auto/71d75d_a247af5cde5344b4a6d1a448098037c6~mv2.jpg",
+        "source": "https://www.agorapeyzaj.com/uygulama-proje"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/71d75d_99f151f806c64d55beaa66b4fc44b21d~mv2.jpeg/v1/fit/w_480,h_270,q_90,enc_avif,quality_auto/71d75d_99f151f806c64d55beaa66b4fc44b21d~mv2.jpeg",
+        "source": "https://www.agorapeyzaj.com/uygulama-proje"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/71d75d_2d302aac947c4c1daf2325dc86714e81f003.jpg/v1/fit/w_480,h_270,q_90,enc_avif,quality_auto/71d75d_2d302aac947c4c1daf2325dc86714e81f003.jpg",
+        "source": "https://www.agorapeyzaj.com/uygulama-proje"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/71d75d_52b60b29db3e440fa8fcbf5b617561b4~mv2.jpg/v1/fit/w_480,h_854,q_90,enc_avif,quality_auto/71d75d_52b60b29db3e440fa8fcbf5b617561b4~mv2.jpg",
+        "source": "https://www.agorapeyzaj.com/uygulama-proje"
+      }
+    ]
+  },
+  "argetron|argetron.com": {
+    "kind": "product",
+    "source": "https://argetron.com/",
+    "photos": [
+      {
+        "src": "https://argetron.com/wp-content/uploads/2022/12/Norval-Art-Nettt.jpg",
+        "source": "https://argetron.com/"
+      }
+    ]
   }
 }

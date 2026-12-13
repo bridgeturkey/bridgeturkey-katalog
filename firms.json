@@ -22008,7 +22008,7 @@
     "province": "Tokat",
     "location": "Kelkit OSB, Boğazkesen Cad. No:9, Erbaa, Tokat",
     "phone": "+90 356 716 08 20",
-    "email": "",
+    "email": "destek@erbaamisyaprak.com.tr",
     "website": "https://erbaamisyaprak.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -22220,5 +22220,154 @@
       "sr": "Proizvodnja rolni i kesa za sterilizaciju i potrošnog materijala za kontrolu sterilizacije."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "DetaSoft",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Mersin",
+    "location": "Ferahimşalvuz Mah. 1606 Sok. No:8, Tarsus, Mersin",
+    "phone": "+90 850 305 55 29",
+    "email": "info@detasoft.com.tr",
+    "website": "https://detasoft.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://detasoft.com.tr/wp-content/uploads/2026/12/brifo.com_.tr-2026-720x450.webp",
+    "services": {
+      "tr": "Özel web yazılımı, mobil uygulama, e-ticaret ve sistem entegrasyonu.",
+      "en": "Custom web software, mobile apps, e-commerce and systems integration.",
+      "sr": "Izrada veb softvera i mobilnih aplikacija, e-trgovina i integracija sistema."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Trabzon Web Yazılım Ajansı",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Trabzon",
+    "location": "Kalkınma Mah. Akif Saruhan Cad., Ortahisar, Trabzon",
+    "phone": "+90 543 551 88 75",
+    "email": "",
+    "website": "https://trabzonwebyazilimajansi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://trabzonwebyazilimajansi.com/Upload/Hizmet/special_construction_-_web_sitesi.jpg",
+    "services": {
+      "tr": "Kurumsal web sitesi, özel web yazılımı ve e-ticaret geliştirme.",
+      "en": "Corporate websites, custom web software and e-commerce development.",
+      "sr": "Izrada poslovnih veb sajtova, veb softvera po meri i rešenja za e-trgovinu."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Bulut Sistem Dijital Dönüşüm",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Çorum",
+    "location": "Pınarçay OSB Mevkii, Organize Sanayi Tesis Cad. Teknokent No:7/1, Merkez, Çorum",
+    "phone": "+90 532 485 17 33",
+    "email": "info@bulutsystem.com",
+    "website": "https://www.bulutsystem.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bulutsystem.com/_next/image?url=%2Fimages%2Fprojects%2Ftexpro-cover.jpg&w=1080&q=75",
+    "services": {
+      "tr": "Mobil uygulama, web yazılımı ve ERP çözümleri.",
+      "en": "Mobile applications, web software and ERP solutions.",
+      "sr": "Mobilne aplikacije, veb softver i ERP rešenja."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Saray Madeni Eşya",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kayseri",
+    "location": "Kayseri OSB, 16. Cad. No:50, Melikgazi, Kayseri",
+    "phone": "+90 352 321 39 90",
+    "email": "info@saraymetal.com",
+    "website": "https://saraymetal.com/index-2.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://saraymetal.com/depo/urunlerimiz/ongorsel/_0004_picture_10240_wMzI.jpg",
+    "services": {
+      "tr": "Elektrikli fırın, ısıtıcı, ızgara, aspiratör ve davlumbaz üretimi.",
+      "en": "Manufactures electric ovens, heaters, grills and extractor hoods.",
+      "sr": "Proizvodnja električnih rerni, grejalica, roštilja i aspiratora."
+    }
+  },
+  {
+    "name": "Elimko Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "Alcı OSB Mah. ASO 2. OSB, 2001. Cad. No:14, Temelli, Sincan, Ankara",
+    "phone": "+90 312 212 64 50",
+    "email": "elimko@elimko.com.tr",
+    "website": "https://www.elimko.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elimko.com.tr/files/Fab_giris1.png",
+    "services": {
+      "tr": "Elektronik ölçüm ve proses kontrol cihazları, sıcaklık sensörleri ve endüstriyel tartım sistemleri.",
+      "en": "Electronic measurement and process controllers, temperature sensors and industrial weighing systems.",
+      "sr": "Elektronski merni i procesni kontroleri, senzori temperature i industrijski sistemi za merenje težine."
+    }
+  },
+  {
+    "name": "Vitateks",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "İzmir",
+    "location": "Fatih Mah. 1191. Sok. No:21, Sarnıç, Gaziemir, İzmir",
+    "phone": "+90 232 431 24 16",
+    "email": "info@vitateks.com",
+    "website": "https://vitateks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vitateks.com/images/t4.jpg",
+    "services": {
+      "tr": "Hastane ve otel tekstili üretimi; çarşaf, nevresim ve sağlık personeli kıyafetleri.",
+      "en": "Manufactures healthcare and hotel textiles, including bed linen and healthcare uniforms.",
+      "sr": "Proizvodnja bolničkog i hotelskog tekstila, posteljine i uniformi za zdravstvene radnike."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Agora Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Büyükreşitpaşa Cad. Kurultay Sok. No:35/A, Laleli, Fatih, İstanbul",
+    "phone": "+90 539 460 23 41",
+    "email": "agorapeyzaj@gmail.com",
+    "website": "https://www.agorapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/71d75d_a247af5cde5344b4a6d1a448098037c6~mv2.jpg/v1/fit/w_480,h_271,q_90,enc_avif,quality_auto/71d75d_a247af5cde5344b4a6d1a448098037c6~mv2.jpg",
+    "services": {
+      "tr": "Konut ve ticari alanlarda peyzaj tasarımı ve uygulaması.",
+      "en": "Landscape design and installation for residential and commercial spaces.",
+      "sr": "Projektovanje i izvođenje uređenja pejzaža za stambene i poslovne prostore."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Argetron",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Bedrettin Dalan Blv. Metro İş Merkezi B Blok Kat:1 No:27, İkitelli, Başakşehir, İstanbul",
+    "phone": "+90 212 407 01 81",
+    "email": "info@argetron.com",
+    "website": "https://argetron.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://argetron.com/wp-content/uploads/2022/12/Norval-Art-Nettt.jpg",
+    "services": {
+      "tr": "Mimari ve sahne aydınlatması için kontrol üniteleri, alıcılar ve LED sürücüler.",
+      "en": "Lighting controllers, receivers and LED drivers for architectural and stage lighting.",
+      "sr": "Kontroleri, prijemnici i LED drajveri za arhitektonsku i scensku rasvetu."
+    }
   }
 ]
