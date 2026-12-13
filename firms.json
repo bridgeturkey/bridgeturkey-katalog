@@ -22054,5 +22054,171 @@
       "en": "Produces olives and olive oil, with factory sales and wholesale supply for foodservice.",
       "sr": "Proizvodnja maslina i maslinovog ulja, fabrička prodaja i veleprodaja za ugostiteljstvo."
     }
+  },
+  {
+    "name": "Özkaradeniz Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Kayseri",
+    "location": "Kayabaşı Mah. Kocasinan Blv. No:389, Kocasinan, Kayseri",
+    "phone": "+90 544 542 28 00",
+    "email": "info@ozkaradeniztente.com",
+    "website": "https://ozkaradeniztente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozkaradeniztente.com/uploads/Kartal%20Tente-1014-ozkaradeniz-tente.jpg",
+    "services": {
+      "tr": "Tente, pergola ve zip perde üretimi ve uygulaması.",
+      "en": "Manufactures and installs awnings, pergolas and zip screens.",
+      "sr": "Proizvodnja i montaža tendi, pergola i zip rolo sistema."
+    }
+  },
+  {
+    "name": "Remka Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Bursa",
+    "location": "Millet Mah. 11 Eylül Blv. No:104 D:1A, Yıldırım, Bursa",
+    "phone": "+90 224 351 04 10",
+    "email": "info@remkakapi.com",
+    "website": "https://remkakapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://remkakapi.com/wp-content/uploads/2025/02/celik-sarmal-kapi-2.jpg",
+    "services": {
+      "tr": "Otomatik kepenk, fotoselli, seksiyonel ve endüstriyel kapı sistemleri.",
+      "en": "Automatic shutters, sensor-operated doors, sectional and industrial doors.",
+      "sr": "Automatske roletne, senzorska, sekciona i industrijska vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Eksen Peyzaj Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Ankara",
+    "location": "Bahçelievler Mah. 35. Cad. No:69, Gölbaşı, Ankara",
+    "phone": "+90 535 961 92 33",
+    "email": "",
+    "website": "https://eksenpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eksenpeyzaj.com/images/proje-1.jpg",
+    "services": {
+      "tr": "Peyzaj tasarımı ve uygulaması, fidancılık, çim ve sert zemin düzenlemesi.",
+      "en": "Landscape design and installation, nursery plants, turf and hardscaping.",
+      "sr": "Projektovanje i uređenje pejzaža, rasadnik, travnjaci i uređenje staza."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Doğuşled Lighting Design",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Havzan Mah. Şehir Cad. No:23/A, Meram, Konya",
+    "phone": "+90 332 236 33 50",
+    "email": "info@dogusled.com.tr",
+    "website": "https://www.dld.com.tr/index.php",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dld.com.tr/upload/projeler/mevlana/21.jpg",
+    "services": {
+      "tr": "İç ve dış mekân LED aydınlatma ürünleri ve mimari aydınlatma projeleri.",
+      "en": "Indoor and outdoor LED products and architectural lighting projects.",
+      "sr": "Unutrašnja i spoljašnja LED rasveta i projekti arhitektonske rasvete."
+    }
+  },
+  {
+    "name": "Maya Luga Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Ağaçişleri Sanayi Sitesi, 1371. Cad. No:13, Yenimahalle, Ankara",
+    "phone": "+90 312 395 99 41",
+    "email": "info@mayalugalighting.com.tr",
+    "website": "https://www.mayalugalighting.com.tr/yeni/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mayalugalighting.com.tr/yeni/wp-content/uploads/2022/10/IMG_4450-750x499.jpg",
+    "services": {
+      "tr": "Otel, restoran, kafe ve ticari mekânlara dekoratif ve LED aydınlatma.",
+      "en": "Decorative and LED lighting for hotels, restaurants, cafés and commercial spaces.",
+      "sr": "Dekorativna i LED rasveta za hotele, restorane, kafiće i poslovne prostore."
+    }
+  },
+  {
+    "name": "Montemo Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Mustafa Kemal Paşa Mah. Kanarya Sok. No:136/A, Avcılar, İstanbul",
+    "phone": "+90 212 428 82 38",
+    "email": "info@montemo.com.tr",
+    "website": "https://montemo.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://montemo.com.tr/uploads/gallery/images/lake-mutfak-dolabi/lake-mutfak-dolabi-3262246.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak ve banyo dolabı, gardırop ve ev mobilyası imalatı.",
+      "en": "Makes custom kitchen and bathroom cabinetry, wardrobes and home furniture.",
+      "sr": "Izrada kuhinjskih i kupatilskih elemenata, plakara i kućnog nameštaja po meri."
+    }
+  },
+  {
+    "name": "Hassas Çelik",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İstanbul",
+    "location": "Kayışdağı Mah. Akyazı Cad. Pala Apt. No:95, Ataşehir, İstanbul",
+    "phone": "+90 216 420 95 63",
+    "email": "",
+    "website": "https://www.hassascelik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hassascelik.com.tr/wp-content/uploads/hassascelik/Galeri/Dairesel/dairesel6.jpg",
+    "services": {
+      "tr": "Otomatik bahçe ve garaj kapısı, fotoselli kapı, kepenk ve bariyer uygulamaları.",
+      "en": "Installs automatic gates, garage doors, sensor-operated doors, shutters and barriers.",
+      "sr": "Ugradnja automatskih dvorišnih, garažnih i senzorskih vrata, roletni i rampi."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Detay Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kocaeli",
+    "location": "Çerkeşli OSB, İMES 2. Blv. No:12, Dilovası, Kocaeli",
+    "phone": "+90 216 602 11 41",
+    "email": "satis@detayaydinlatma.com.tr",
+    "website": "https://detayaydinlatma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://detayaydinlatma.com.tr/upload/2025/02/detayaydinlatma-atakoy-kapali-atletizm-salonu.jpg",
+    "services": {
+      "tr": "Yol, spor tesisi ve endüstriyel alanlara LED armatür üretimi ve aydınlatma projeleri.",
+      "en": "Manufactures LED luminaires and delivers lighting projects for roads, sports venues and industrial facilities.",
+      "sr": "Proizvodnja LED svetiljki i projekti rasvete za puteve, sportske i industrijske objekte."
+    }
+  },
+  {
+    "name": "Sudemed Tıbbi Ürünler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "İvedik OSB, 1357. Sok. No:26/28, Yenimahalle, Ankara",
+    "phone": "+90 312 397 90 01",
+    "email": "info@sudemed.com",
+    "website": "https://www.sudemed.com/tr/anasayfa",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sudemed.com/sudemed/uploads/galeri-sudemed-2024-yeni/uretimflg10_10_11zon.webp",
+    "services": {
+      "tr": "Sterilizasyon rulosu, sterilizasyon poşeti ve sterilizasyon kontrol sarf malzemesi üretimi.",
+      "en": "Manufactures sterilization rolls, pouches and monitoring consumables.",
+      "sr": "Proizvodnja rolni i kesa za sterilizaciju i potrošnog materijala za kontrolu sterilizacije."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
