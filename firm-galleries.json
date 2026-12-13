@@ -32371,5 +32371,137 @@
         "source": "https://eedigi.com/tr/portfolio"
       }
     ]
+  },
+  "sivas tasimacilik|sivastasimacilik.com": {
+    "kind": "project",
+    "source": "https://www.sivastasimacilik.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.sivastasimacilik.com/resimler/1.jpg",
+        "source": "https://www.sivastasimacilik.com/galeri.html"
+      },
+      {
+        "src": "https://www.sivastasimacilik.com/resimler/3.jpg",
+        "source": "https://www.sivastasimacilik.com/galeri.html"
+      },
+      {
+        "src": "https://www.sivastasimacilik.com/resimler/4.jpg",
+        "source": "https://www.sivastasimacilik.com/galeri.html"
+      },
+      {
+        "src": "https://www.sivastasimacilik.com/resimler/8.jpg",
+        "source": "https://www.sivastasimacilik.com/galeri.html"
+      }
+    ]
+  },
+  "sivas ceylan nakliyat|sivasceylannakliyat.com": {
+    "kind": "project",
+    "source": "https://sivasceylannakliyat.com/galeri",
+    "photos": [
+      {
+        "src": "https://sivasceylannakliyat.com/uploads/b/sivasasansorlunakliyat-261104-1369f6f018.webp",
+        "source": "https://sivasceylannakliyat.com/galeri"
+      },
+      {
+        "src": "https://sivasceylannakliyat.com/uploads/b/ceylan-261104-aef640d385.webp",
+        "source": "https://sivasceylannakliyat.com/galeri"
+      },
+      {
+        "src": "https://sivasceylannakliyat.com/uploads/b/asansorluarac-261104-3c9ae1bff4.webp",
+        "source": "https://sivasceylannakliyat.com/galeri"
+      },
+      {
+        "src": "https://sivasceylannakliyat.com/uploads/b/sivasnakliyat-261104-90b7132ea1.webp",
+        "source": "https://sivasceylannakliyat.com/galeri"
+      }
+    ]
+  },
+  "demirezen gida|demirezengida.com": {
+    "kind": "project",
+    "source": "https://demirezengida.com/",
+    "photos": [
+      {
+        "src": "https://demirezengida.com/wp-content/uploads/2022/11/DSCN0763-768x576.jpg",
+        "source": "https://demirezengida.com/"
+      },
+      {
+        "src": "https://demirezengida.com/wp-content/uploads/2022/11/DSCN0773.webp",
+        "source": "https://demirezengida.com/"
+      },
+      {
+        "src": "https://demirezengida.com/wp-content/uploads/2022/11/DSCN0774.webp",
+        "source": "https://demirezengida.com/"
+      },
+      {
+        "src": "https://demirezengida.com/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-11-at-12.51.21-1.jpeg",
+        "source": "https://demirezengida.com/"
+      }
+    ]
+  },
+  "efe cadir ve branda|efecadir.com.tr": {
+    "kind": "project",
+    "source": "https://www.efecadir.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.efecadir.com.tr/wp-content/uploads/efe-cadir-galeri-3-1024x576.webp",
+        "source": "https://www.efecadir.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.efecadir.com.tr/wp-content/uploads/efe-cadir-galeri-6-1024x768.webp",
+        "source": "https://www.efecadir.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.efecadir.com.tr/wp-content/uploads/efe-cadir-galeri-7-1024x767.webp",
+        "source": "https://www.efecadir.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.efecadir.com.tr/wp-content/uploads/efe-cadir-galeri-11-1024x768.webp",
+        "source": "https://www.efecadir.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "mardem insaat|mardem.com.tr": {
+    "kind": "project",
+    "source": "https://www.mardem.com.tr/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://www.mardem.com.tr/uploads/thumb/mavisehir-sitesi-1etap.jpg",
+        "source": "https://www.mardem.com.tr/tamamlanan-projeler"
+      },
+      {
+        "src": "https://www.mardem.com.tr/uploads/thumb/mavisehir-park-cafe--restaurant.jpg",
+        "source": "https://www.mardem.com.tr/tamamlanan-projeler"
+      },
+      {
+        "src": "https://www.mardem.com.tr/uploads/thumb/enes-kent.jpg",
+        "source": "https://www.mardem.com.tr/tamamlanan-projeler"
+      },
+      {
+        "src": "https://www.mardem.com.tr/uploads/thumb/mardem-is-merkezi.jpg",
+        "source": "https://www.mardem.com.tr/tamamlanan-projeler"
+      }
+    ]
+  },
+  "feba elektronik|febaelectronics.com": {
+    "kind": "project",
+    "source": "https://febaelectronics.com/esb.html",
+    "photos": [
+      {
+        "src": "https://febaelectronics.com/assets/img/esb/esb-0.jpg",
+        "source": "https://febaelectronics.com/esb.html"
+      },
+      {
+        "src": "https://febaelectronics.com/assets/img/esb/esb-1.jpg",
+        "source": "https://febaelectronics.com/esb.html"
+      },
+      {
+        "src": "https://febaelectronics.com/assets/img/esb/esb-2.jpg",
+        "source": "https://febaelectronics.com/esb.html"
+      },
+      {
+        "src": "https://febaelectronics.com/assets/img/esb/esb-3-2.jpg",
+        "source": "https://febaelectronics.com/esb.html"
+      }
+    ]
   }
 }

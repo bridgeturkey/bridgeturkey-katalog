@@ -21607,5 +21607,116 @@
       "sr": "Razvoj poslovnih veb-sajtova, mobilnih aplikacija i prilagođenog softvera."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Sivas Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Sivas",
+    "location": "Pulur Mah. Ahiemir Cad. No:15/9, Merkez, Sivas",
+    "phone": "+90 346 221 05 13",
+    "email": "info@sivastasimacilik.com",
+    "website": "https://www.sivastasimacilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sivastasimacilik.com/resimler/1.jpg",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası evden eve, asansörlü eşya taşıma.",
+      "en": "Local and intercity household removals with external lifts.",
+      "sr": "Lokalne i međugradske selidbe uz spoljne liftove."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Sivas Ceylan Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Sivas",
+    "location": "Pulur Mah. Güneşli Sok. No:3, Merkez, Sivas",
+    "phone": "+90 346 224 22 04",
+    "email": "info@sivasceylannakliyat.com",
+    "website": "https://sivasceylannakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sivasceylannakliyat.com/uploads/b/sivasasansorlunakliyat-261104-1369f6f018.webp",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası ev ve ofis taşıma, paketleme ve asansörlü nakliyat.",
+      "en": "Local and intercity home and office removals, packing and external-lift moves.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava i kancelarija, pakovanje i prevoz uz spoljni lift."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Demirezen Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kayseri",
+    "location": "Mimarsinan OSB 4. Cad. No:4/Z, Melikgazi, Kayseri",
+    "phone": "+90 352 240 41 30",
+    "email": "info@demirezen.com.tr",
+    "website": "https://demirezengida.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demirezengida.com/wp-content/uploads/2022/11/DSCN0763-768x576.jpg",
+    "services": {
+      "tr": "Gıda ve hızlı tüketim ürünlerinin toptan dağıtımı.",
+      "en": "Wholesale distribution of food and fast-moving consumer goods.",
+      "sr": "Veleprodaja i distribucija prehrambenih proizvoda i robe široke potrošnje."
+    }
+  },
+  {
+    "name": "Efe Çadır ve Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "location": "Ostim OSB 1174. Sok. No:19, Yenimahalle, Ankara",
+    "phone": "+90 534 338 58 14",
+    "email": "info@efecadir.com.tr",
+    "website": "https://www.efecadir.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.efecadir.com.tr/wp-content/uploads/efe-cadir-galeri-3-1024x576.webp",
+    "services": {
+      "tr": "Tente, çadır, branda ve kış bahçesi sistemleri imalatı ve uygulaması.",
+      "en": "Manufacture and installation of awnings, tents, tarpaulins and winter gardens.",
+      "sr": "Izrada i montaža tendi, šatora, cerada i zimskih bašti."
+    }
+  },
+  {
+    "name": "Mardem İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Mardin",
+    "location": "Yenişehir Mah. Vali Ozan Cad., Davut Kösesoy Apt. No:21, Artuklu, Mardin",
+    "phone": "+90 482 212 26 46",
+    "email": "mardem@mardem.com.tr",
+    "website": "https://www.mardem.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mardem.com.tr/uploads/thumb/mavisehir-sitesi-1etap.jpg",
+    "services": {
+      "tr": "Konut, ticari yapı ve diğer bina projelerinin inşaatı.",
+      "en": "Construction of residential, commercial and other building projects.",
+      "sr": "Izgradnja stambenih, poslovnih i drugih zgrada."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "FEBA Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "location": "Zafer Mah. Ayhan Sok. No:12/C, Ege Serbest Bölge T1 Üretim 3–4, Gaziemir, İzmir",
+    "phone": "",
+    "email": "contact@febaelectronics.com",
+    "website": "https://febaelectronics.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://febaelectronics.com/assets/img/esb/esb-0.jpg",
+    "services": {
+      "tr": "Elektronik kart ve ekran onarımı, montaj desteği ve elektronik test hizmetleri.",
+      "en": "Circuit board and display repair, assembly support and electronics testing.",
+      "sr": "Popravka elektronskih ploča i ekrana, podrška u montaži i testiranje elektronike."
+    }
   }
 ]
