@@ -31501,5 +31501,77 @@
         "source": "https://www.metasmermer.com/uygulamalar/mermer-basamak-uygulamalari"
       }
     ]
+  },
+  "unity tekstil|unitytekstil.com.tr": {
+    "kind": "product",
+    "source": "https://www.unitytekstil.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.unitytekstil.com.tr/wp-content/uploads/2026/05/fabrika.jpg",
+        "source": "https://www.unitytekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://www.unitytekstil.com.tr/wp-content/uploads/2026/05/VNT9416-scaled.jpg",
+        "source": "https://www.unitytekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://www.unitytekstil.com.tr/wp-content/uploads/2026/05/VNT9437-scaled.jpg",
+        "source": "https://www.unitytekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://www.unitytekstil.com.tr/wp-content/uploads/2026/05/VNT9443-scaled.jpg",
+        "source": "https://www.unitytekstil.com.tr/galeri"
+      }
+    ]
+  },
+  "ens gida · ens un|ensgida.com.tr": {
+    "kind": "product",
+    "source": "https://ensgida.com.tr/galeri.asp",
+    "photos": [
+      {
+        "src": "https://ensgida.com.tr/img/ens1.jpg",
+        "source": "https://ensgida.com.tr/galeri.asp"
+      },
+      {
+        "src": "https://ensgida.com.tr/img/ens3.jpg",
+        "source": "https://ensgida.com.tr/galeri.asp"
+      },
+      {
+        "src": "https://ensgida.com.tr/img/ens2.jpg",
+        "source": "https://ensgida.com.tr/galeri.asp"
+      }
+    ]
+  },
+  "karadas tulum peyniri|karadastulumpeyniri.com": {
+    "kind": "product",
+    "source": "https://www.karadastulumpeyniri.com/fotogaleri",
+    "photos": [
+      {
+        "src": "https://www.karadastulumpeyniri.com/images/fotogaleri/kkk.jpg",
+        "source": "https://www.karadastulumpeyniri.com/fotogaleri"
+      },
+      {
+        "src": "https://www.karadastulumpeyniri.com/images/fotogaleri/32081313_617368448598806_6847237532745203712_n.jpg",
+        "source": "https://www.karadastulumpeyniri.com/fotogaleri"
+      },
+      {
+        "src": "https://www.karadastulumpeyniri.com/images/fotogaleri/32079843_616365418699109_1471779314021171200_n.jpg",
+        "source": "https://www.karadastulumpeyniri.com/fotogaleri"
+      }
+    ]
+  },
+  "momentum isi ve muhendislik|momentumisi.com.tr": {
+    "kind": "project",
+    "source": "https://momentumisi.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://momentumisi.com.tr/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-21-at-13.08.46-1030x579.jpeg",
+        "source": "https://momentumisi.com.tr/projeler/"
+      },
+      {
+        "src": "https://momentumisi.com.tr/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-21-at-13.17.15-1030x630.jpeg",
+        "source": "https://momentumisi.com.tr/projeler/"
+      }
+    ]
   }
 }

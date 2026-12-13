@@ -20759,5 +20759,79 @@
       "en": "Marble stairs, floor installation and wall cladding.",
       "sr": "Izrada mermernih stepenica, podova i zidnih obloga."
     }
+  },
+  {
+    "name": "Unity Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Tekirdağ",
+    "location": "Velimeşe OSB, 6. Yan Yol, Ergene, Tekirdağ",
+    "phone": "+90 282 748 63 00",
+    "email": "info@unitytekstil.com",
+    "website": "https://www.unitytekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.unitytekstil.com.tr/wp-content/uploads/2026/05/fabrika.jpg",
+    "services": {
+      "tr": "İplik, örme kumaş, boya ve konfeksiyon üretimi.",
+      "en": "Yarn, knitted fabrics, dyeing and garment manufacturing.",
+      "sr": "Proizvodnja prediva, pletenih tkanina, bojenje i izrada odeće."
+    }
+  },
+  {
+    "name": "Ens Gıda · Ens Un",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Mardin",
+    "location": "Yukarı Azıklı OSB Mah. Ahmet Kayhan Cad. No:41, Mardin",
+    "phone": "+90 482 215 22 98",
+    "email": "info@ensgida.com.tr",
+    "website": "https://ensgida.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ensgida.com.tr/img/ens1.jpg",
+    "services": {
+      "tr": "Ekmek, pastacılık ve baklava için buğday unu üretimi.",
+      "en": "Wheat flour production for bread, pastries and baklava.",
+      "sr": "Proizvodnja pšeničnog brašna za hleb, peciva i baklavu."
+    }
+  },
+  {
+    "name": "Karadaş Tulum Peyniri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Erzincan",
+    "location": "Saztepe Köyü Küme Evler No:2/1, Merkez, Erzincan",
+    "phone": "+90 537 883 06 09",
+    "email": "destek@karadastulumpeyniri.com",
+    "website": "https://www.karadastulumpeyniri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karadastulumpeyniri.com/images/fotogaleri/kkk.jpg",
+    "services": {
+      "tr": "Erzincan tulum peyniri ve tereyağı.",
+      "en": "Erzincan tulum cheese and butter.",
+      "sr": "Tulum sir iz Erzincana i maslac."
+    }
+  },
+  {
+    "name": "Momentum Isı ve Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Rize",
+    "location": "İslampaşa Mah. Menderes Blv. No:554, Merkez, Rize",
+    "phone": "+90 533 573 51 40",
+    "email": "",
+    "website": "https://momentumisi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://momentumisi.com.tr/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-21-at-13.08.46-1030x579.jpeg",
+    "services": {
+      "tr": "Havalandırma tesisatı ve mekanik taahhüt.",
+      "en": "Ventilation systems and mechanical contracting.",
+      "sr": "Ventilacioni sistemi i izvođenje mašinskih instalacija."
+    }
   }
 ]
