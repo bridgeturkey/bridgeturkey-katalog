@@ -31473,5 +31473,33 @@
         "source": "https://www.diyarbakirarackiralama.com/"
       }
     ]
+  },
+  "emre rent a car|bolurentacar.com.tr": {
+    "kind": "product",
+    "source": "https://bolurentacar.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://bolurentacar.com.tr/assets/resimler/emre-rent-a-car-slider-2.webp",
+        "source": "https://bolurentacar.com.tr/#galeri"
+      }
+    ]
+  },
+  "metas mermer|metasmermer.com": {
+    "kind": "project",
+    "source": "https://www.metasmermer.com/uygulamalar/mermer-basamak-uygulamalari",
+    "photos": [
+      {
+        "src": "https://www.metasmermer.com/wp-content/uploads/2019/09/basamak-037.jpg",
+        "source": "https://www.metasmermer.com/uygulamalar/mermer-basamak-uygulamalari"
+      },
+      {
+        "src": "https://www.metasmermer.com/wp-content/uploads/2019/09/basamak-029.jpg",
+        "source": "https://www.metasmermer.com/uygulamalar/mermer-basamak-uygulamalari"
+      },
+      {
+        "src": "https://www.metasmermer.com/wp-content/uploads/2019/09/basamak-036.jpg",
+        "source": "https://www.metasmermer.com/uygulamalar/mermer-basamak-uygulamalari"
+      }
+    ]
   }
 }

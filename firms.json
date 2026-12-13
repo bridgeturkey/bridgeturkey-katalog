@@ -20719,5 +20719,45 @@
       "sr": "Dnevni, nedeljni i dugoročni najam vozila i poslovnih flota."
     },
     "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "Emre Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Tabaklar Mah. İzzet Baysal Cad. Karakoç Sok. No:11, Merkez, Bolu",
+    "phone": "+90 541 468 00 08",
+    "email": "info@bolurentacar.com.tr",
+    "website": "https://bolurentacar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bolurentacar.com.tr/assets/resimler/emre-rent-a-car-slider-2.webp",
+    "services": {
+      "tr": "Günlük, haftalık, aylık ve kurumsal araç kiralama.",
+      "en": "Daily, weekly, monthly and corporate car rental.",
+      "sr": "Dnevni, nedeljni, mesečni i poslovni najam vozila."
+    },
+    "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "Metaş Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "Adıyaman",
+    "location": "Karapınar Mah. Mermerciler Sitesi No:1, Merkez, Adıyaman",
+    "phone": "+90 532 431 29 64",
+    "email": "info@metasmermer.com",
+    "website": "https://www.metasmermer.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.metasmermer.com/wp-content/uploads/2019/09/basamak-037.jpg",
+    "services": {
+      "tr": "Mermer basamak, zemin döşeme ve duvar kaplama uygulamaları.",
+      "en": "Marble stairs, floor installation and wall cladding.",
+      "sr": "Izrada mermernih stepenica, podova i zidnih obloga."
+    }
   }
 ]
