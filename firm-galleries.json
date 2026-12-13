@@ -31617,5 +31617,99 @@
         "source": "https://www.erbranda.com/"
       }
     ]
+  },
+  "aygun elektrik|aygunelektrik.net": {
+    "kind": "product",
+    "source": "https://www.aygunelektrik.net/galeri",
+    "photos": [
+      {
+        "src": "https://www.aygunelektrik.net/uploads/images/magaza-cephe.webp",
+        "source": "https://www.aygunelektrik.net/galeri"
+      },
+      {
+        "src": "https://www.aygunelektrik.net/uploads/images/magaza-avize-showroom.webp",
+        "source": "https://www.aygunelektrik.net/galeri"
+      },
+      {
+        "src": "https://www.aygunelektrik.net/uploads/images/magaza-aydinlatma-1.webp",
+        "source": "https://www.aygunelektrik.net/galeri"
+      },
+      {
+        "src": "https://www.aygunelektrik.net/uploads/images/magaza-pano-salt-reyon.webp",
+        "source": "https://www.aygunelektrik.net/galeri"
+      },
+      {
+        "src": "https://www.aygunelektrik.net/uploads/images/magaza-aydinlatma-2.webp",
+        "source": "https://www.aygunelektrik.net/galeri"
+      }
+    ]
+  },
+  "reklamatik|reklamatik.com.tr": {
+    "kind": "project",
+    "source": "https://reklamatik.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://reklamatik.com.tr/_ipx/s_680x680/gorseller/uploads/pictures/proje-eksioglu-birkent.webp",
+        "source": "https://reklamatik.com.tr/galeri"
+      },
+      {
+        "src": "https://reklamatik.com.tr/_ipx/s_680x680/gorseller/uploads/pictures/proje-petamin-pet-shop.webp",
+        "source": "https://reklamatik.com.tr/galeri"
+      },
+      {
+        "src": "https://reklamatik.com.tr/_ipx/s_680x680/gorseller/uploads/pictures/proje-yigit-saat.webp",
+        "source": "https://reklamatik.com.tr/galeri"
+      },
+      {
+        "src": "https://reklamatik.com.tr/_ipx/s_680x680/gorseller/uploads/pictures/proje-faturamatik-izmirgaz-bergama.webp",
+        "source": "https://reklamatik.com.tr/galeri"
+      }
+    ]
+  },
+  "polat endustriyel mutfak|polatmutfak.com": {
+    "kind": "project",
+    "source": "https://polatmutfak.com/referanslar.html",
+    "photos": [
+      {
+        "src": "https://polatmutfak.com/images/restaurant_01.jpg",
+        "source": "https://polatmutfak.com/referanslar.html"
+      },
+      {
+        "src": "https://polatmutfak.com/images/pattiserie_01.jpg",
+        "source": "https://polatmutfak.com/referanslar.html"
+      },
+      {
+        "src": "https://polatmutfak.com/images/fabrika_01.jpg",
+        "source": "https://polatmutfak.com/referanslar.html"
+      }
+    ]
+  },
+  "mfs filo rent a car|mfsfilorentacar.com.tr": {
+    "kind": "product",
+    "source": "https://www.mfsfilorentacar.com.tr/magazamiz/",
+    "photos": [
+      {
+        "src": "https://www.mfsfilorentacar.com.tr/front/gorsel/gorsel/corlu-arac-kiralama-2.jpg",
+        "source": "https://www.mfsfilorentacar.com.tr/magazamiz/"
+      },
+      {
+        "src": "https://www.mfsfilorentacar.com.tr/front/gorsel/gorsel/corlu-arac-kiralama-3.jpg",
+        "source": "https://www.mfsfilorentacar.com.tr/magazamiz/"
+      },
+      {
+        "src": "https://www.mfsfilorentacar.com.tr/front/gorsel/gorsel/corlu-arac-kiralama-5.jpg",
+        "source": "https://www.mfsfilorentacar.com.tr/magazamiz/"
+      }
+    ]
+  },
+  "leon rent a car|leonrentacar.com.tr": {
+    "kind": "product",
+    "source": "https://www.leonrentacar.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.leonrentacar.com.tr/images/475/13323826/leon-maps1.jpg",
+        "source": "https://www.leonrentacar.com.tr/"
+      }
+    ]
   }
 }

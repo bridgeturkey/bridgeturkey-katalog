@@ -20869,5 +20869,102 @@
       "en": "Manufacture and installation of tarpaulins, tents, awnings and shade systems.",
       "sr": "Izrada i montaža cerada, šatora, tendi i sistema za zasenjivanje."
     }
+  },
+  {
+    "name": "Aygün Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Gaziantep",
+    "location": "Batıkent Mah. Dr. Cemil Sait Barlas Cad. No:10/D-E, Şehitkamil, Gaziantep",
+    "phone": "+90 342 322 18 99",
+    "email": "info@aygunelektrik.com",
+    "website": "https://www.aygunelektrik.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aygunelektrik.net/uploads/images/magaza-cephe.webp",
+    "services": {
+      "tr": "Aydınlatma, elektrik ve pano malzemeleri tedariki.",
+      "en": "Lighting, electrical and panel equipment supply.",
+      "sr": "Snabdevanje rasvetnom i električnom opremom i opremom za razvodne table."
+    }
+  },
+  {
+    "name": "Reklamatik",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Zümrütevler Mah. Acarlar Sok. No:16, Maltepe, İstanbul",
+    "phone": "+90 216 311 28 28",
+    "email": "",
+    "website": "https://reklamatik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://reklamatik.com.tr/_ipx/s_680x680/gorseller/uploads/pictures/proje-eksioglu-birkent.webp",
+    "services": {
+      "tr": "Işıklı tabela, dijital baskı ve mağaza cephesi uygulamaları.",
+      "en": "Illuminated signs, digital printing and storefront installations.",
+      "sr": "Svetleće reklame, digitalna štampa i uređenje fasada prodavnica."
+    }
+  },
+  {
+    "name": "Polat Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "location": "Aşık Veysel Mah. 4001. Sok. No:10, Karabağlar, İzmir",
+    "phone": "+90 232 265 51 00",
+    "email": "info@polatmutfak.com",
+    "website": "https://polatmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://polatmutfak.com/images/restaurant_01.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak, paslanmaz ekipman ve soğutma sistemleri.",
+      "en": "Commercial kitchens, stainless steel equipment and refrigeration systems.",
+      "sr": "Profesionalne kuhinje, oprema od nerđajućeg čelika i rashladni sistemi."
+    }
+  },
+  {
+    "name": "MFS Filo Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "keywords": "oto kiralama rent a car araba kiralama",
+    "location": "Şeyh Sinan Mah. Fazıl Hüsnü Dağlarca Cad. Koç Apt. No:45/B, Çorlu, Tekirdağ",
+    "phone": "+90 545 950 01 03",
+    "email": "info@mfsfilorentacar.com.tr",
+    "website": "https://www.mfsfilorentacar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mfsfilorentacar.com.tr/front/gorsel/gorsel/corlu-arac-kiralama-2.jpg",
+    "services": {
+      "tr": "Günlük, haftalık, aylık ve kurumsal araç kiralama.",
+      "en": "Daily, weekly, monthly and corporate vehicle rental.",
+      "sr": "Dnevni, nedeljni, mesečni i poslovni najam vozila."
+    }
+  },
+  {
+    "name": "Leon Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Isparta",
+    "district": "Merkez",
+    "keywords": "oto kiralama rent a car araba kiralama",
+    "location": "Sanayi Mah. 104. Cad. No:19 Zemin:1, Merkez, Isparta",
+    "phone": "+90 545 675 32 00",
+    "email": "",
+    "website": "https://www.leonrentacar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.leonrentacar.com.tr/images/475/13323826/leon-maps1.jpg",
+    "services": {
+      "tr": "Günlük, haftalık ve uzun dönem araç kiralama.",
+      "en": "Daily, weekly and long-term car rental.",
+      "sr": "Dnevni, nedeljni i dugoročni najam vozila."
+    }
   }
 ]
