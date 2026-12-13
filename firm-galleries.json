@@ -33409,5 +33409,165 @@
         "name": "Tanıtım görseli · Temsilî araç"
       }
     ]
+  },
+  "tkg otomotiv|tkg.com.tr": {
+    "kind": "product",
+    "source": "https://www.tkg.com.tr/urunlerimiz",
+    "photos": [
+      {
+        "src": "https://www.tkg.com.tr/wp-content/uploads/2023/10/b01.jpg",
+        "source": "https://www.tkg.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.tkg.com.tr/wp-content/uploads/2023/10/b02.jpg",
+        "source": "https://www.tkg.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.tkg.com.tr/wp-content/uploads/2023/10/b06.jpg",
+        "source": "https://www.tkg.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.tkg.com.tr/wp-content/uploads/2023/10/b07.jpg",
+        "source": "https://www.tkg.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.tkg.com.tr/wp-content/uploads/2023/10/b08.jpg",
+        "source": "https://www.tkg.com.tr/urunlerimiz"
+      }
+    ]
+  },
+  "cimsan otomotiv|cimsan.com": {
+    "kind": "product",
+    "source": "https://www.cimsan.com/",
+    "photos": [
+      {
+        "src": "https://www.cimsan.com/assets/img/products/cms-1302.png",
+        "source": "https://www.cimsan.com/"
+      }
+    ]
+  },
+  "444 automotive products|444.com.tr": {
+    "kind": "product",
+    "source": "https://444.com.tr/",
+    "photos": [
+      {
+        "src": "https://444.com.tr/img/PUtLRrqi.png",
+        "source": "https://444.com.tr/"
+      },
+      {
+        "src": "https://444.com.tr/img/iKUOGz5g.png",
+        "source": "https://444.com.tr/"
+      },
+      {
+        "src": "https://444.com.tr/img/huaaOynq.png",
+        "source": "https://444.com.tr/"
+      }
+    ]
+  },
+  "kare medikal|karemedikal.com.tr": {
+    "kind": "product",
+    "source": "https://karemedikal.com.tr/urunler/",
+    "photos": [
+      {
+        "src": "https://karemedikal.com.tr/yeninesil/wp-content/uploads/2026/10/bmc-g2s-b25s-on.webp",
+        "source": "https://karemedikal.com.tr/urunler/"
+      },
+      {
+        "src": "https://karemedikal.com.tr/yeninesil/wp-content/uploads/2026/10/bmc-g2s-on.webp",
+        "source": "https://karemedikal.com.tr/urunler/"
+      },
+      {
+        "src": "https://karemedikal.com.tr/yeninesil/wp-content/uploads/2026/10/bmc-f5a-fullface-maske-on.webp",
+        "source": "https://karemedikal.com.tr/urunler/"
+      }
+    ]
+  },
+  "avs muhendislik|avs.com.tr": {
+    "kind": "product",
+    "source": "https://avs.com.tr/#urunler",
+    "photos": [
+      {
+        "src": "https://avs.com.tr/assets/transport-ventilator-transparent.webp",
+        "source": "https://avs.com.tr/#urunler"
+      },
+      {
+        "src": "https://avs.com.tr/assets/syringe-pump-transparent.webp",
+        "source": "https://avs.com.tr/#urunler"
+      },
+      {
+        "src": "https://avs.com.tr/assets/transport-aspirator-transparent.webp",
+        "source": "https://avs.com.tr/#urunler"
+      }
+    ]
+  },
+  "medstein|tr.medstein.com": {
+    "kind": "product",
+    "source": "https://tr.medstein.com/urun/prime-e4-careline-electronic-bed/",
+    "photos": [
+      {
+        "src": "https://medstein.com/wp-content/uploads/2026/02/prime_e4_1-1-1024x749.jpg",
+        "source": "https://tr.medstein.com/urun/prime-e4-careline-electronic-bed/"
+      },
+      {
+        "src": "https://medstein.com/wp-content/uploads/2026/02/prime_e4_2-1.jpg",
+        "source": "https://tr.medstein.com/urun/prime-e4-careline-electronic-bed/"
+      },
+      {
+        "src": "https://medstein.com/wp-content/uploads/2026/02/prime_e4_4-1.jpg",
+        "source": "https://tr.medstein.com/urun/prime-e4-careline-electronic-bed/"
+      }
+    ]
+  },
+  "kozmik tente|kozmiktente.com": {
+    "kind": "project",
+    "source": "https://www.kozmiktente.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/a26920_a0bc4bc598784bb98ef11ceda8594f1c~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/a26920_a0bc4bc598784bb98ef11ceda8594f1c~mv2.jpg",
+        "source": "https://www.kozmiktente.com/projelerimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a26920_a8359deb64e94a6aba3afaab07f11111~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/a26920_a8359deb64e94a6aba3afaab07f11111~mv2.jpg",
+        "source": "https://www.kozmiktente.com/projelerimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a26920_de732c20c19e42a48534118e3fc34e5e~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/a26920_de732c20c19e42a48534118e3fc34e5e~mv2.jpg",
+        "source": "https://www.kozmiktente.com/projelerimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a26920_29aa40c11f2543ceb249f9f4deb91b78~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/a26920_29aa40c11f2543ceb249f9f4deb91b78~mv2.jpg",
+        "source": "https://www.kozmiktente.com/projelerimiz"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a26920_4644455ff00a464dbb0ce941b52e69b7~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/a26920_4644455ff00a464dbb0ce941b52e69b7~mv2.jpg",
+        "source": "https://www.kozmiktente.com/projelerimiz"
+      }
+    ]
+  },
+  "goreme nakliyat|goremenakliyat.com": {
+    "kind": "project",
+    "source": "https://goremenakliyat.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://goremenakliyat.com/assets/images/legacy/gallery/istanbul-nakliye-hizmeti.jpg",
+        "source": "https://goremenakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://goremenakliyat.com/assets/images/legacy/gallery/havalandirma-tasimaciligi.jpg",
+        "source": "https://goremenakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://goremenakliyat.com/assets/images/legacy/gallery/ofis-tasimaciligi.jpg",
+        "source": "https://goremenakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://goremenakliyat.com/assets/images/legacy/gallery/parsiyel-tasimacilik.jpg",
+        "source": "https://goremenakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://goremenakliyat.com/assets/images/legacy/gallery/tekstil-tasimaciligi.jpg",
+        "source": "https://goremenakliyat.com/foto-galeri"
+      }
+    ]
   }
 }
