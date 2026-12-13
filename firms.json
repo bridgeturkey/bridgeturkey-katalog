@@ -22687,5 +22687,174 @@
       "sr": "Domaći zbirni i puni komercijalni prevoz tereta, logistika za fabrike i sajmove."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Börekçiler Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kastamonu",
+    "location": "Marangozlar Sanayi Sitesi 7. Sok. No:3, Tosya, Kastamonu",
+    "phone": "+90 366 313 18 79",
+    "email": "",
+    "website": "https://borekcilerkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://borekcilerkapi.com/assets/vitrin-4.webp",
+    "services": {
+      "tr": "Çelik, ahşap ve yangın çıkış kapıları üretimi.",
+      "en": "Manufacture of steel, wooden and fire-exit doors.",
+      "sr": "Proizvodnja čeličnih, drvenih i protivpožarnih izlaznih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Aterko Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kocaeli",
+    "location": "Köseler Mah. KOBİ OSB 3. Cad. No:25, Dilovası, Kocaeli",
+    "phone": "",
+    "email": "",
+    "website": "https://www.aterko.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aterko.com/assets/img/prj-yht-prefabrik-santiye-binalari-a1.jpg",
+    "services": {
+      "tr": "Prefabrik yapılar ve şantiye yerleşkeleri için üretim ve montaj.",
+      "en": "Manufacture and assembly of prefabricated buildings and site compounds.",
+      "sr": "Proizvodnja i montaža montažnih objekata i gradilišnih kompleksa."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Süha Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kırıkkale",
+    "location": "Erenler Mah. Cengiz Topel Sok. No:15/A, Yahşihan, Kırıkkale",
+    "phone": "+90 505 680 17 76",
+    "email": "suhayapi@gmail.com",
+    "website": "https://suhayapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://suhayapi.com/uploads/projects/20260720163544-733352de63aea674.webp",
+    "services": {
+      "tr": "Hafif çelik ev, modüler yapı ve küçük ev uygulamaları.",
+      "en": "Light steel homes, modular buildings and tiny house projects.",
+      "sr": "Kuće od lakog čelika, modularni objekti i male kuće."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Makro Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "İstanbul",
+    "location": "Orhanlı Mah. Barbaros Sok. No:3, Daire 1, Tuzla, İstanbul",
+    "phone": "+90 216 396 32 00",
+    "email": "info@makroprefabrik.com",
+    "website": "https://www.makroprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.makroprefabrik.com/uploads/webp/kapak-gorseli.webp",
+    "services": {
+      "tr": "Prefabrik ve çelik yapılar, modüler şantiye ve ofis binaları.",
+      "en": "Prefabricated and steel structures, modular site and office buildings.",
+      "sr": "Montažni i čelični objekti, modularne gradilišne i kancelarijske zgrade."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Prokap Plastik Kapak",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. Yakamoz Cad. No:1/S, Karatay, Konya",
+    "phone": "+90 332 503 03 36",
+    "email": "info@prokapplastik.com",
+    "website": "https://prokapplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://prokapplastik.com/storage/gallery/files/6840b5a2d1f2c-1749071266.webp",
+    "services": {
+      "tr": "Plastik şişe ve ambalajlar için endüstriyel kapak üretimi.",
+      "en": "Industrial closures for plastic bottles and packaging.",
+      "sr": "Proizvodnja industrijskih čepova za plastične boce i ambalažu."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Baran Reklam Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Konya",
+    "location": "24 Ağustos Bul. No:34, Akşehir, Konya",
+    "phone": "+90 332 813 83 08",
+    "email": "info@baranreklam.com.tr",
+    "website": "https://www.baranreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.baranreklam.com.tr/uploads/1000x1000/202301201040521245891049.jpg",
+    "services": {
+      "tr": "Tabela, ışıklı reklam uygulamaları ve araç giydirme.",
+      "en": "Signs, illuminated displays and vehicle wrapping.",
+      "sr": "Reklamne table, svetleće reklame i oblaganje vozila folijom."
+    }
+  },
+  {
+    "name": "Ran-Ekol İnşaat Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Malatya",
+    "location": "Fırat Mah. Şefik Tugay Cad. Bozyiğit Apt. No:20/1, Battalgazi, Malatya",
+    "phone": "+90 533 614 16 84",
+    "email": "info@ranekol.com.tr",
+    "website": "https://www.ranekol.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ranekol.com.tr/public/detay_resimler/small/1767094238_kuluncak-baskan-e.jpg",
+    "services": {
+      "tr": "Mimari proje, mühendislik ve uygulama hizmetleri.",
+      "en": "Architectural design, engineering and project delivery.",
+      "sr": "Arhitektonsko projektovanje, inženjering i realizacija projekata."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Eslem Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. 10773. Sok. No:2, Daire 1A, Karatay, Konya",
+    "phone": "+90 552 655 13 47",
+    "email": "info@eslemplastik.com",
+    "website": "https://eslemplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eslemplastik.com/assets/categories/kapak-grubu.png",
+    "services": {
+      "tr": "Gıda, temizlik ve kozmetik sektörleri için plastik ambalaj ve kapak üretimi.",
+      "en": "Plastic packaging and closures for food, cleaning and cosmetics.",
+      "sr": "Proizvodnja plastične ambalaže i čepova za prehranu, sredstva za čišćenje i kozmetiku."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "DRC Cooling · Elektrosan",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Eski Çırpıcı Yolu Sok. No:3, NEF12 B Blok Kat:4 Daire:31, Zeytinburnu, İstanbul",
+    "phone": "+90 505 408 72 89",
+    "email": "",
+    "website": "https://drcelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://drcelektronik.com/images/drc_lhs14_rh.jpg",
+    "services": {
+      "tr": "Soğutma ve iklimlendirme sistemleri için elektronik kontrol cihazları.",
+      "en": "Electronic controllers for refrigeration and climate control systems.",
+      "sr": "Elektronski kontroleri za rashladne i klimatizacione sisteme."
+    }
   }
 ]
