@@ -32605,5 +32605,121 @@
         "source": "https://www.farg.com.tr/urunlerimiz/"
       }
     ]
+  },
+  "kilic pen|kilicpen.com.tr": {
+    "kind": "project",
+    "source": "https://www.kilicpen.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kilicpen.com.tr/images/galeri/whatsapp-image-226-6-16-at-18..28-3.-17062026-15-111127.jpg",
+        "source": "https://www.kilicpen.com.tr/"
+      },
+      {
+        "src": "https://www.kilicpen.com.tr/images/galeri/whatsapp-image-226-6-16-at-18..29.-17062026-14-111127.jpg",
+        "source": "https://www.kilicpen.com.tr/"
+      },
+      {
+        "src": "https://www.kilicpen.com.tr/images/galeri/whatsapp-image-226-6-16-at-18..3-3.-17062026-19-111126.jpg",
+        "source": "https://www.kilicpen.com.tr/"
+      },
+      {
+        "src": "https://www.kilicpen.com.tr/images/galeri/whatsapp-image-226-6-16-at-18..27-1.-17062026-16-111127.jpg",
+        "source": "https://www.kilicpen.com.tr/"
+      }
+    ]
+  },
+  "ozdoor ahsap kapi|ozdoorahsap.com": {
+    "kind": "project",
+    "source": "https://www.ozdoorahsap.com/",
+    "photos": [
+      {
+        "src": "https://www.ozdoorahsap.com/upload/temp/resim-237846_w548_h355.jpeg",
+        "source": "https://www.ozdoorahsap.com/"
+      }
+    ]
+  },
+  "aygun reklam tabela|aygunreklam.com": {
+    "kind": "project",
+    "source": "https://aygunreklam.com/galeri/",
+    "photos": [
+      {
+        "src": "https://aygunreklam.com/wp-content/uploads/2024/06/atasehir-tabelaci-16.webp",
+        "source": "https://aygunreklam.com/galeri/"
+      },
+      {
+        "src": "https://aygunreklam.com/wp-content/uploads/2024/06/atasehir-tabelaci-11.webp",
+        "source": "https://aygunreklam.com/galeri/"
+      },
+      {
+        "src": "https://aygunreklam.com/wp-content/uploads/2024/06/atasehir-tabelaci-14.webp",
+        "source": "https://aygunreklam.com/galeri/"
+      },
+      {
+        "src": "https://aygunreklam.com/wp-content/uploads/2024/06/atasehir-tabelaci-20.webp",
+        "source": "https://aygunreklam.com/galeri/"
+      },
+      {
+        "src": "https://aygunreklam.com/wp-content/uploads/2024/06/atasehir-tabelaci-31.webp",
+        "source": "https://aygunreklam.com/galeri/"
+      }
+    ]
+  },
+  "kerem reklam|keremreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.keremreklam.com.tr/kurumsal-tabela/",
+    "photos": [
+      {
+        "src": "https://www.keremreklam.com.tr/wp-content/uploads/2023/10/kamu-sektoru-1.jpg",
+        "source": "https://www.keremreklam.com.tr/kurumsal-tabela/"
+      },
+      {
+        "src": "https://www.keremreklam.com.tr/wp-content/uploads/2023/10/universiteler001.png",
+        "source": "https://www.keremreklam.com.tr/kurumsal-tabela/"
+      },
+      {
+        "src": "https://www.keremreklam.com.tr/wp-content/uploads/2023/10/hastaneler002.png",
+        "source": "https://www.keremreklam.com.tr/kurumsal-tabela/"
+      }
+    ]
+  },
+  "kardes otomotiv|kardesotomotiv.com": {
+    "kind": "project",
+    "source": "https://www.kardesotomotiv.com/galeri.asp",
+    "photos": [
+      {
+        "src": "https://www.kardesotomotiv.com/Galeri/kardes-otomotiv-tir-kamyon-cekici-yetkili-servisi-sakarya-21.jpg",
+        "source": "https://www.kardesotomotiv.com/galeri.asp"
+      },
+      {
+        "src": "https://www.kardesotomotiv.com/Galeri/kardes-otomotiv-tir-kamyon-cekici-yetkili-servisi-sakarya-10.jpg",
+        "source": "https://www.kardesotomotiv.com/galeri.asp"
+      },
+      {
+        "src": "https://www.kardesotomotiv.com/Galeri/kardes-otomotiv-tir-kamyon-cekici-yetkili-servisi-sakarya-12.jpg",
+        "source": "https://www.kardesotomotiv.com/galeri.asp"
+      },
+      {
+        "src": "https://www.kardesotomotiv.com/Galeri/kardes-otomotiv-tir-kamyon-cekici-yetkili-servisi-sakarya-28.jpg",
+        "source": "https://www.kardesotomotiv.com/galeri.asp"
+      }
+    ]
+  },
+  "osmanli oto aksesuar · oto plexi|osmanliotoaksesuar.com": {
+    "kind": "project",
+    "source": "https://osmanliotoaksesuar.com/galeri",
+    "photos": [
+      {
+        "src": "https://osmanliotoaksesuar.com/uploads/gallery/9f3309db40786a17.jpg",
+        "source": "https://osmanliotoaksesuar.com/galeri"
+      },
+      {
+        "src": "https://osmanliotoaksesuar.com/uploads/gallery/bf5d6e6b2eeedbf4.jpg",
+        "source": "https://osmanliotoaksesuar.com/galeri"
+      },
+      {
+        "src": "https://osmanliotoaksesuar.com/uploads/gallery/fb8906218ec1de2d.jpg",
+        "source": "https://osmanliotoaksesuar.com/galeri"
+      }
+    ]
   }
 }

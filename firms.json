@@ -21812,5 +21812,117 @@
       "en": "Electric kitchen appliances, cleaning devices and personal-care products.",
       "sr": "Električni kuhinjski aparati, uređaji za čišćenje i ličnu negu."
     }
+  },
+  {
+    "name": "Kılıç Pen",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Şanlıurfa",
+    "location": "Sarayaltı Mah. Sanayi Cad. No:3, Suruç, Şanlıurfa",
+    "phone": "+90 533 048 22 63",
+    "email": "",
+    "website": "https://www.kilicpen.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kilicpen.com.tr/images/galeri/whatsapp-image-226-6-16-at-18..28-3.-17062026-15-111127.jpg",
+    "services": {
+      "tr": "PVC kapı ve pencere imalatı, çelik kapı ve montaj.",
+      "en": "PVC door and window production, steel doors and installation.",
+      "sr": "Izrada PVC vrata i prozora, čelična vrata i montaža."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Özdoor Ahşap Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Gaziantep",
+    "location": "Sanayi Mah. 60722 No’lu Cad. No:6/1, Şehitkamil, Gaziantep",
+    "phone": "+90 342 503 54 24",
+    "email": "info@ozdoorahsap.com",
+    "website": "https://www.ozdoorahsap.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozdoorahsap.com/upload/temp/resim-237846_w548_h355.jpeg",
+    "services": {
+      "tr": "İç mekânlar için ahşap kapı imalatı ve satışı.",
+      "en": "Manufacture and sale of wooden interior doors.",
+      "sr": "Proizvodnja i prodaja drvenih unutrašnjih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Aygün Reklam Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Ferhatpaşa Mah. G132 Sok. No:9, Ataşehir, İstanbul",
+    "phone": "+90 553 775 07 38",
+    "email": "reklam.aygun@gmail.com",
+    "website": "https://aygunreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aygunreklam.com/wp-content/uploads/2024/06/atasehir-tabelaci-16.webp",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela üretimi, dijital baskı ve araç giydirme.",
+      "en": "Illuminated and non-illuminated signage, digital printing and vehicle wrapping.",
+      "sr": "Svetleće i nesvetleće reklame, digitalna štampa i brendiranje vozila."
+    }
+  },
+  {
+    "name": "Kerem Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Cemil Meriç Mah. Alemdağ Cad. No:297 Kat:1 D:1–2, Ümraniye, İstanbul",
+    "phone": "+90 216 611 64 22",
+    "email": "keremreklam@gmail.com",
+    "website": "https://www.keremreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.keremreklam.com.tr/wp-content/uploads/2023/10/kamu-sektoru-1.jpg",
+    "services": {
+      "tr": "Kurumsal tabela, ışıklı tabela ve yönlendirme sistemleri.",
+      "en": "Corporate, illuminated and wayfinding signs.",
+      "sr": "Korporativne i svetleće reklame i sistemi za usmeravanje."
+    }
+  },
+  {
+    "name": "Kardeş Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sakarya",
+    "location": "Meşelik Mevkii, Tırsan Treyler Fabrikası yanı, Arifiye, Sakarya",
+    "phone": "+90 264 888 10 10",
+    "email": "info@kardesotomotiv.com",
+    "website": "https://www.kardesotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kardesotomotiv.com/Galeri/kardes-otomotiv-tir-kamyon-cekici-yetkili-servisi-sakarya-21.jpg",
+    "services": {
+      "tr": "Ağır ticari araç ve treyler bakım-onarımı, kaporta ve yedek parça.",
+      "en": "Heavy commercial vehicle and trailer repairs, bodywork and spare parts.",
+      "sr": "Servis teških komercijalnih vozila i prikolica, limarija i rezervni delovi."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Osmanlı Oto Aksesuar · Oto Plexi",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Kayseri",
+    "location": "Sivas Bulv. No:417, Kocasinan, Kayseri",
+    "phone": "+90 352 332 60 60",
+    "email": "otoplexi@osmanliotoaksesuar.com",
+    "website": "https://osmanliotoaksesuar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://osmanliotoaksesuar.com/uploads/gallery/9f3309db40786a17.jpg",
+    "services": {
+      "tr": "Otomobiller ve hafif ticari araçlar için plastik ve fiberglas dış aksesuar üretimi.",
+      "en": "Manufacture of plastic and fiberglass exterior accessories for cars and light commercial vehicles.",
+      "sr": "Proizvodnja spoljne opreme od plastike i fiberglasa za automobile i laka komercijalna vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]
