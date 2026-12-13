@@ -21458,5 +21458,154 @@
       "en": "Welded metal fabrication, machining and industrial handling equipment.",
       "sr": "Izrada zavarenih metalnih proizvoda, mašinska obrada i industrijska oprema za rukovanje."
     }
+  },
+  {
+    "name": "Timutti",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Kavakpınar Mah. Zambak Cad. No:27 C, Pendik, İstanbul",
+    "phone": "+90 531 383 90 40",
+    "email": "info@timutti.com",
+    "website": "https://www.timutti.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.timutti.com/wp-content/uploads/2026/10/umit-bey-guzelce-villa-tv-unitesi-salon.webp",
+    "services": {
+      "tr": "Ölçüye özel mobilya tasarımı, üretimi ve montajı.",
+      "en": "Custom furniture design, fabrication and installation.",
+      "sr": "Dizajn, izrada i montaža nameštaja po meri."
+    }
+  },
+  {
+    "name": "Aydınlık Metal ve Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Kazlıçeşme Cad. J-1, Özel Parsel No:9, Tuzla, İstanbul",
+    "phone": "+90 501 133 89 60",
+    "email": "info@aydinlikmetal.com.tr",
+    "website": "https://www.aydinlikmetal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aydinlikmetal.com.tr/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-14.30.52.jpeg",
+    "services": {
+      "tr": "Mağaza mobilyaları ve özel metal uygulamaları; üretim ve montaj.",
+      "en": "Retail fixtures and custom metalwork; manufacturing and installation.",
+      "sr": "Nameštaj za prodavnice i metalni elementi po meri; izrada i montaža."
+    }
+  },
+  {
+    "name": "İbişler Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Ordu",
+    "location": "Fatsa OSB Mah. 101. Sok. No:1/1, Fatsa, Ordu",
+    "phone": "",
+    "email": "info@ibisler.com",
+    "website": "https://www.ibisler.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ibisler.com/wp-content/uploads/2022/01/h-L1004990-1024x680.jpg",
+    "services": {
+      "tr": "Tişört, sweatshirt ve diğer hazır giyim ürünlerinin üretimi.",
+      "en": "Manufacture of T-shirts, sweatshirts and other ready-made garments.",
+      "sr": "Proizvodnja majica, dukseva i druge konfekcije."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "HFA Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Manisa",
+    "location": "Evrenos Mah. Evrenos Küme Evleri No:76, Yunusemre, Manisa",
+    "phone": "+90 236 503 05 33",
+    "email": "info@hfaelektrik.com",
+    "website": "https://hfaelektrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hfaelektrik.com/up/galeri/59028hfa-elektrik-cephe.jpg",
+    "services": {
+      "tr": "Kablo gruplama, alçak gerilim pano üretimi ve etiketleme.",
+      "en": "Wire harness assembly, low-voltage panel production and labeling.",
+      "sr": "Izrada kablovskih snopova i niskonaponskih ormara, uz obeležavanje."
+    }
+  },
+  {
+    "name": "Özbosan Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Fatih Mah. Çamlık Cad. No:24, Sarnıç, Gaziemir, İzmir",
+    "phone": "+90 232 281 35 35",
+    "email": "info@ozbosan.com.tr",
+    "website": "https://ozbosan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozbosan.com.tr/wp-content/uploads/2023/08/DSC_0535-scaled.jpg",
+    "services": {
+      "tr": "Otomatik, seksiyonel ve endüstriyel kapılar ile kepenk sistemleri.",
+      "en": "Automatic, sectional and industrial doors and shutter systems.",
+      "sr": "Automatska, segmentna i industrijska vrata i sistemi roletni."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Ersa Kalıp Makina",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Antalya",
+    "location": "Kömürcüler Mah. Kırkgöz Sanayi Sitesi 2885. Sok. No:8/1, Döşemealtı, Antalya",
+    "phone": "+90 541 912 26 49",
+    "email": "info@ersakalip.com.tr",
+    "website": "https://www.ersakalip.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ersakalip.com.tr/tema/genel/uploads/fotogaleri/kapak/se-212_4f522904e9cbc.jpg",
+    "services": {
+      "tr": "Plastik kalıp tasarımı ve imalatı; elektrik, medikal ve otomotiv uygulamaları.",
+      "en": "Plastic mold design and manufacturing for electrical, medical and automotive applications.",
+      "sr": "Projektovanje i izrada kalupa za plastiku za elektrotehniku, medicinu i autoindustriju."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Bursa Yazılım Ajansı",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Bursa",
+    "location": "Konak Mah. Lefkoşa Cad., Ofis+ Plaza, Nilüfer, Bursa",
+    "phone": "+90 541 466 99 86",
+    "email": "info@bursayazilimajansi.com",
+    "website": "https://bursayazilimajansi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bursayazilimajansi.com/assets/img/work/gifthoria-web.jpg",
+    "services": {
+      "tr": "Kurumsal web siteleri, e-ticaret, mobil uygulama ve özel yazılım geliştirme.",
+      "en": "Corporate websites, e-commerce, mobile apps and custom software development.",
+      "sr": "Izrada poslovnih sajtova, e-prodavnica, mobilnih aplikacija i softvera po meri."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "eeDigi",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Sakarya",
+    "location": "Kurtuluş Mah. Bankalar Cad., Arısoy İş Hanı Kat:2 Daire:6, Adapazarı, Sakarya",
+    "phone": "+90 264 281 30 02",
+    "email": "info@eedigi.com",
+    "website": "https://eedigi.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eedigi.com/assets/images/portfolio/digiscore-web.webp",
+    "services": {
+      "tr": "Kurumsal web, mobil uygulama ve işletmeye özel yazılım geliştirme.",
+      "en": "Corporate websites, mobile apps and business-specific software development.",
+      "sr": "Razvoj poslovnih veb-sajtova, mobilnih aplikacija i prilagođenog softvera."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]

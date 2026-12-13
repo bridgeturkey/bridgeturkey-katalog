@@ -32203,5 +32203,173 @@
         "source": "https://www.kataendustri.com.tr/tr/galeri/kaynakli-imalat"
       }
     ]
+  },
+  "timutti|timutti.com": {
+    "kind": "project",
+    "source": "https://www.timutti.com/projeler/umit-bey-guzelce-villa-mobilya-imalati/",
+    "photos": [
+      {
+        "src": "https://www.timutti.com/wp-content/uploads/2026/10/umit-bey-guzelce-villa-tv-unitesi-salon.webp",
+        "source": "https://www.timutti.com/projeler/umit-bey-guzelce-villa-mobilya-imalati/"
+      },
+      {
+        "src": "https://www.timutti.com/timutti-app/cache/images/3eaa2b33e2d74573556298288c74ec897692288d.webp",
+        "source": "https://www.timutti.com/projeler/umit-bey-guzelce-villa-mobilya-imalati/"
+      },
+      {
+        "src": "https://www.timutti.com/timutti-app/cache/images/7012cbd1a8e7c41a6ec30a8c2745d09dba21bcb9.webp",
+        "source": "https://www.timutti.com/projeler/umit-bey-guzelce-villa-mobilya-imalati/"
+      },
+      {
+        "src": "https://www.timutti.com/timutti-app/cache/images/fff1ddd604232b104c53847d4960d13fa7dc0a8b.webp",
+        "source": "https://www.timutti.com/projeler/umit-bey-guzelce-villa-mobilya-imalati/"
+      }
+    ]
+  },
+  "aydinlik metal ve mobilya|aydinlikmetal.com.tr": {
+    "kind": "project",
+    "source": "https://www.aydinlikmetal.com.tr/#projeler",
+    "photos": [
+      {
+        "src": "https://aydinlikmetal.com.tr/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-14.30.52.jpeg",
+        "source": "https://www.aydinlikmetal.com.tr/#projeler"
+      },
+      {
+        "src": "https://aydinlikmetal.com.tr/wp-content/uploads/2026/07/20260701-WhatsApp-Image-2026-07-01-at-21.30.47-1-1.jpeg",
+        "source": "https://www.aydinlikmetal.com.tr/#projeler"
+      },
+      {
+        "src": "https://aydinlikmetal.com.tr/wp-content/uploads/2026/07/20260701-222-1.jpeg",
+        "source": "https://www.aydinlikmetal.com.tr/#projeler"
+      },
+      {
+        "src": "https://aydinlikmetal.com.tr/wp-content/uploads/2026/07/20260701-adsa-1.jpeg",
+        "source": "https://www.aydinlikmetal.com.tr/#projeler"
+      }
+    ]
+  },
+  "ibisler tekstil|ibisler.com": {
+    "kind": "project",
+    "source": "https://www.ibisler.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.ibisler.com/wp-content/uploads/2022/01/h-L1004990-1024x680.jpg",
+        "source": "https://www.ibisler.com/galeri/"
+      },
+      {
+        "src": "https://www.ibisler.com/wp-content/uploads/2022/01/mv-L1004851-1024x680.jpg",
+        "source": "https://www.ibisler.com/galeri/"
+      },
+      {
+        "src": "https://www.ibisler.com/wp-content/uploads/2022/01/L1004811-1024x680.jpg",
+        "source": "https://www.ibisler.com/galeri/"
+      },
+      {
+        "src": "https://www.ibisler.com/wp-content/uploads/2022/01/a-L1004848-1024x680.jpg",
+        "source": "https://www.ibisler.com/galeri/"
+      }
+    ]
+  },
+  "hfa elektrik|hfaelektrik.com": {
+    "kind": "project",
+    "source": "https://hfaelektrik.com/",
+    "photos": [
+      {
+        "src": "https://hfaelektrik.com/up/galeri/59028hfa-elektrik-cephe.jpg",
+        "source": "https://hfaelektrik.com/"
+      },
+      {
+        "src": "https://hfaelektrik.com/up/galeri/0252fag-dolap-1-uretim.jpg",
+        "source": "https://hfaelektrik.com/"
+      },
+      {
+        "src": "https://hfaelektrik.com/up/galeri/e3246ag-dolap-2-uretim.jpg",
+        "source": "https://hfaelektrik.com/"
+      },
+      {
+        "src": "https://hfaelektrik.com/up/galeri/ffe34ag-dolap-4-uretim.jpg",
+        "source": "https://hfaelektrik.com/"
+      }
+    ]
+  },
+  "ozbosan otomatik kapi|ozbosan.com.tr": {
+    "kind": "project",
+    "source": "https://ozbosan.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://ozbosan.com.tr/wp-content/uploads/2023/08/DSC_0535-scaled.jpg",
+        "source": "https://ozbosan.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozbosan.com.tr/wp-content/uploads/2023/08/IMG_20210910_091118-scaled.jpg",
+        "source": "https://ozbosan.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozbosan.com.tr/wp-content/uploads/2023/08/katlanir-pvc-kapi-kirmizi.jpg",
+        "source": "https://ozbosan.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozbosan.com.tr/wp-content/uploads/2023/08/fotoselli-kapi-1.jpg",
+        "source": "https://ozbosan.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "ersa kalip makina|ersakalip.com.tr": {
+    "kind": "product",
+    "source": "https://www.ersakalip.com.tr/foto/elektrik-elektronik-plastik-kalip-imalat-urunlerimiz",
+    "photos": [
+      {
+        "src": "https://www.ersakalip.com.tr/tema/genel/uploads/fotogaleri/kapak/se-212_4f522904e9cbc.jpg",
+        "source": "https://www.ersakalip.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ersakalip.com.tr//tema/genel/uploads/fotogaleri/diger/4_1.png",
+        "source": "https://www.ersakalip.com.tr/foto/elektrik-elektronik-plastik-kalip-imalat-urunlerimiz"
+      },
+      {
+        "src": "https://www.ersakalip.com.tr//tema/genel/uploads/fotogaleri/diger/5_1.png",
+        "source": "https://www.ersakalip.com.tr/foto/elektrik-elektronik-plastik-kalip-imalat-urunlerimiz"
+      },
+      {
+        "src": "https://www.ersakalip.com.tr//tema/genel/uploads/fotogaleri/diger/7_1.png",
+        "source": "https://www.ersakalip.com.tr/foto/elektrik-elektronik-plastik-kalip-imalat-urunlerimiz"
+      }
+    ]
+  },
+  "bursa yazilim ajansi|bursayazilimajansi.com": {
+    "kind": "project",
+    "source": "https://bursayazilimajansi.com/referanslar",
+    "photos": [
+      {
+        "src": "https://bursayazilimajansi.com/assets/img/work/gifthoria-web.jpg",
+        "source": "https://bursayazilimajansi.com/referanslar"
+      },
+      {
+        "src": "https://bursayazilimajansi.com/assets/img/work/ikiiz.jpg",
+        "source": "https://bursayazilimajansi.com/referanslar"
+      },
+      {
+        "src": "https://bursayazilimajansi.com/assets/img/work/mossart.jpg",
+        "source": "https://bursayazilimajansi.com/referanslar"
+      }
+    ]
+  },
+  "eedigi|eedigi.com": {
+    "kind": "project",
+    "source": "https://eedigi.com/tr/portfolio",
+    "photos": [
+      {
+        "src": "https://eedigi.com/assets/images/portfolio/digiscore-web.webp",
+        "source": "https://eedigi.com/tr/portfolio"
+      },
+      {
+        "src": "https://eedigi.com/assets/images/portfolio/deniz-ofset.webp",
+        "source": "https://eedigi.com/tr/portfolio"
+      },
+      {
+        "src": "https://eedigi.com/assets/images/portfolio/gazetelistesi-web.webp",
+        "source": "https://eedigi.com/tr/portfolio"
+      }
+    ]
   }
 }
