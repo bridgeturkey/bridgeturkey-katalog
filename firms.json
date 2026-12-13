@@ -21042,5 +21042,61 @@
       "en": "Plastic injection moulding, mould manufacturing and plastic elevator buckets.",
       "sr": "Brizganje plastike, proizvodnja kalupa i plastične kofice za elevatore."
     }
+  },
+  {
+    "name": "Mahmutoğulları Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İzmir",
+    "location": "Kurtuluş Mah. Fatih Cad. No:12/1-B, Aliağa, İzmir",
+    "phone": "+90 539 413 49 48",
+    "email": "",
+    "website": "https://mahmutogullaricelikkapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mahmutogullaricelikkapi.com.tr/yonetim/uploads/galeri/galeri-37928605.jpg",
+    "services": {
+      "tr": "Çelik giriş kapıları ve kapı montajı.",
+      "en": "Steel entrance doors and door installation.",
+      "sr": "Čelična ulazna vrata i ugradnja vrata."
+    }
+  },
+  {
+    "name": "ElektronikArge",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kahramanmaraş",
+    "location": "Onikişubat, Kahramanmaraş",
+    "phone": "+90 542 461 46 00",
+    "email": "",
+    "website": "https://www.elektronikarge.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elektronikarge.com/uploads/media/6aabfe8f87097_1789656719.webp",
+    "services": {
+      "tr": "Elektronik kart tasarımı ve üretimi, endüstriyel otomasyon.",
+      "en": "Electronic board design and production, industrial automation.",
+      "sr": "Projektovanje i proizvodnja elektronskih ploča, industrijska automatizacija."
+    }
+  },
+  {
+    "name": "Aykar Karoser",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport",
+    "province": "Bursa",
+    "location": "Veysel Karani Mah. 17. Ay Sok. No:28, Osmangazi, Bursa",
+    "phone": "+90 534 421 49 27",
+    "email": "info@aykarkaroser.com",
+    "website": "https://aykarkaroser.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aykarkaroser.com.tr/img/tadilat-4.jpeg",
+    "services": {
+      "tr": "Otobüs karoser onarımı, model dönüşümü ve araç içi tasarım.",
+      "en": "Bus bodywork repairs, model conversions and vehicle interior design.",
+      "sr": "Popravka karoserije autobusa, konverzije modela i uređenje unutrašnjosti vozila."
+    }
   }
 ]

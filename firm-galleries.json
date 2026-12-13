@@ -31787,5 +31787,63 @@
         "source": "https://imajkalip.com.tr/"
       }
     ]
+  },
+  "mahmutogullari celik kapi|mahmutogullaricelikkapi.com.tr": {
+    "kind": "project",
+    "source": "https://mahmutogullaricelikkapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://mahmutogullaricelikkapi.com.tr/yonetim/uploads/galeri/galeri-37928605.jpg",
+        "source": "https://mahmutogullaricelikkapi.com.tr/"
+      },
+      {
+        "src": "https://mahmutogullaricelikkapi.com.tr/yonetim/uploads/galeri/galeri-18252372.jpg",
+        "source": "https://mahmutogullaricelikkapi.com.tr/"
+      },
+      {
+        "src": "https://mahmutogullaricelikkapi.com.tr/yonetim/uploads/galeri/galeri-91676976.jpg",
+        "source": "https://mahmutogullaricelikkapi.com.tr/"
+      },
+      {
+        "src": "https://mahmutogullaricelikkapi.com.tr/yonetim/uploads/galeri/galeri-32231492.jpg",
+        "source": "https://mahmutogullaricelikkapi.com.tr/"
+      }
+    ]
+  },
+  "elektronikarge|elektronikarge.com": {
+    "kind": "product",
+    "source": "https://www.elektronikarge.com/tr/",
+    "photos": [
+      {
+        "src": "https://www.elektronikarge.com/uploads/media/6aabfe8f87097_1789656719.webp",
+        "source": "https://www.elektronikarge.com/tr/"
+      },
+      {
+        "src": "https://www.elektronikarge.com/uploads/media/6aabfe6ad0096_1789656682.webp",
+        "source": "https://www.elektronikarge.com/tr/"
+      }
+    ]
+  },
+  "aykar karoser|aykarkaroser.com.tr": {
+    "kind": "project",
+    "source": "https://aykarkaroser.com.tr/#projeler",
+    "photos": [
+      {
+        "src": "https://aykarkaroser.com.tr/img/tadilat-4.jpeg",
+        "source": "https://aykarkaroser.com.tr/#projeler"
+      },
+      {
+        "src": "https://aykarkaroser.com.tr/img/otobus4.jpg",
+        "source": "https://aykarkaroser.com.tr/#projeler"
+      },
+      {
+        "src": "https://aykarkaroser.com.tr/img/tadilat-5.jpeg",
+        "source": "https://aykarkaroser.com.tr/#projeler"
+      },
+      {
+        "src": "https://aykarkaroser.com.tr/img/dukkan-ic.jpeg",
+        "source": "https://aykarkaroser.com.tr/#projeler"
+      }
+    ]
   }
 }
