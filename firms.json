@@ -23153,5 +23153,195 @@
       "sr": "Veb-softver po meri, platforme za e-trgovinu i razvoj mobilnih aplikacija."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Dursun Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kayseri",
+    "location": "Sahabiye Mah. Konak Sok. Pınar Apt. No:16/B, Kocasinan, Kayseri",
+    "phone": "+90 539 988 02 29",
+    "email": "dursunevdeneve@hotmail.com",
+    "website": "https://dursunevdenevenakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dursunevdenevenakliyat.com/assets/company-lift-20-960.webp?v=1791117808",
+    "services": {
+      "tr": "Ev ve ofis taşımacılığı, eşya paketleme ve asansörlü nakliyat.",
+      "en": "Home and office removals, packing and lift-assisted moving.",
+      "sr": "Selidbe domova i kancelarija, pakovanje i selidbe pomoću spoljnog lifta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Erpolat Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kayseri",
+    "location": "Anbar Mah. Nakliyeciler Sitesi Küme Evleri No:40/A, Melikgazi, Kayseri",
+    "phone": "+90 507 331 59 23",
+    "email": "bilgi@erpolatlojistik.com",
+    "website": "https://erpolatlojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erpolatlojistik.com/wp-content/uploads/2024/05/erpolat-lojistik-tir-kayseri4.png",
+    "services": {
+      "tr": "Yurt içi karayolu yük taşımacılığı ve lojistik hizmetleri.",
+      "en": "Domestic road freight and logistics services.",
+      "sr": "Domaći drumski prevoz tereta i logističke usluge."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Ankara Karadeniz Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ankara",
+    "location": "Başpınar Mah. 1211. Cad. No:3/C, Altındağ, Ankara",
+    "phone": "+90 312 353 08 61",
+    "email": "info@ankarakaradeniznakliyat.com",
+    "website": "https://www.ankarakaradeniznakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ankarakaradeniznakliyat.com/dosyalar/1072021233902karadeniznak-8.jpeg",
+    "services": {
+      "tr": "Şehirler arası parsiyel taşıma ve parça yük nakliyesi.",
+      "en": "Intercity partial-load and consolidated freight transport.",
+      "sr": "Međugradski prevoz delimičnih i zbirnih pošiljaka."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "BKS Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Gaziantep",
+    "location": "Sanayi Mah. Lojistik Blv. No:12, Şehitkamil, Gaziantep",
+    "phone": "+90 507 920 55 66",
+    "email": "info@bkslojistik.com",
+    "website": "https://www.bkslojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bkslojistik.com/Assets/bksotomotiv.png",
+    "services": {
+      "tr": "Yurt içi karayolu taşımacılığı, parsiyel dağıtım ve depolama.",
+      "en": "Domestic road transport, partial-load distribution and warehousing.",
+      "sr": "Domaći drumski prevoz, distribucija delimičnih pošiljaka i skladištenje."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Volkan Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Çınardere Mah. Ankara Cad. No:39/B, Pendik, İstanbul",
+    "phone": "+90 216 379 81 17",
+    "email": "v.endustriyelmutfak@gmail.com",
+    "website": "https://volkanendustriyelmutfak.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://volkanendustriyelmutfak.net/images/Galeri/32ee7eb4-e7b7-466c-a49e-733a0659f8b4%C4%B0BB-TES%C4%B0SLER%C4%B0-2.JPG",
+    "services": {
+      "tr": "Endüstriyel mutfak, paslanmaz ekipman ve teşhir tezgâhı imalatı.",
+      "en": "Manufacture of commercial kitchens, stainless steel equipment and display counters.",
+      "sr": "Izrada profesionalnih kuhinja, opreme od nerđajućeg čelika i izložbenih pultova."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "ECM Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kayseri",
+    "location": "Kayseri OSB 10. Cad. No:9, Melikgazi, Kayseri",
+    "phone": "+90 352 321 21 15",
+    "email": "info@ecm.com.tr",
+    "website": "https://ecm.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ecm.com.tr/assets/img/urunler/otomatik-kapilar.jpg?v=1791893404",
+    "services": {
+      "tr": "Otomatik giriş kapıları, endüstriyel kapılar ve kepenk sistemleri.",
+      "en": "Automatic entrance doors, industrial doors and shutter systems.",
+      "sr": "Automatska ulazna vrata, industrijska vrata i rolo sistemi."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "KAGE Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Trabzon",
+    "location": "Gülbaharhatun Mah. Yavuz Selim Blv. No:112, Ortahisar, Trabzon",
+    "phone": "444 84 90",
+    "email": "kagesanayi@gmail.com",
+    "website": "https://kageotomasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kageotomasyon.com/uploads/projects/karadeniz-makine/karadeniz-makine-scaled.jpg",
+    "services": {
+      "tr": "Otomatik kapı, kepenk ve endüstriyel giriş sistemleri için montaj ve servis.",
+      "en": "Installation and servicing of automatic doors, shutters and industrial entrance systems.",
+      "sr": "Montaža i servis automatskih vrata, rolo sistema i industrijskih ulaza."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Niğde Otomasyon Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Niğde",
+    "location": "Nar Mah. 401. Cad. Gıda Toptancılar Sitesi B-2 No:29, Merkez, Niğde",
+    "phone": "+90 533 721 90 20",
+    "email": "nigdeotomatikkepenk@gmail.com",
+    "website": "https://www.nigdeotomatikkepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nigdeotomatikkepenk.com/modules/gallery/galleries/demo/IMG_F9B08A-4F1F94-67DFCB-D662AB-D7C4F5-D25EEA.jpg",
+    "services": {
+      "tr": "Otomatik kepenk, garaj ve endüstriyel kapı satışı, montajı ve servisi.",
+      "en": "Sales, installation and servicing of automatic shutters, garage doors and industrial doors.",
+      "sr": "Prodaja, montaža i servis automatskih rolo vrata, garažnih i industrijskih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Şahoğlu Otomatik Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Eskişehir",
+    "location": "Kumlubel Mah. Esenli Sok. No:46/B, Tepebaşı, Eskişehir",
+    "phone": "+90 533 561 10 30",
+    "email": "sahoglu@sahogluotomatikkepenk.com",
+    "website": "https://www.sahogluotomatikkepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sahogluotomatikkepenk.com/uploads/ed365bc4ddc358dd04dd9162b1be0422.jpg",
+    "services": {
+      "tr": "Otomatik çelik kepenk ve garaj kapısı imalatı ve montajı.",
+      "en": "Manufacture and installation of automatic steel shutters and garage doors.",
+      "sr": "Izrada i montaža automatskih čeličnih rolo vrata i garažnih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Akfer Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Çakmak Mah. Tavukçuyolu Cad. No:60, Ümraniye, İstanbul",
+    "phone": "+90 216 651 88 55",
+    "email": "",
+    "website": "https://www.akferendustriyel.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akferendustriyel.com.tr/image/cache/catalog/proje/anadolu-yakasi-endustriyel-mutfak-07-10-2074-800x599.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak projelendirme, paslanmaz mutfak ekipmanı ve tezgâh uygulamaları.",
+      "en": "Commercial kitchen design, stainless kitchen equipment and counter installations.",
+      "sr": "Projektovanje profesionalnih kuhinja, oprema od nerđajućeg čelika i ugradnja pultova."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
