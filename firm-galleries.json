@@ -32007,5 +32007,201 @@
         "source": "https://www.mekmarambalaj.com/"
       }
     ]
+  },
+  "his tekstil|histekstil.com.tr": {
+    "kind": "project",
+    "source": "https://histekstil.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://histekstil.com.tr/images/galeri/histekstil-galeri-his-tekstil-fabrika-161c0df5d51289.jpg",
+        "source": "https://histekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://histekstil.com.tr/images/galeri/histekstil-galeri-his-tekstil-makine-161c0e06fbf559.jpg",
+        "source": "https://histekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://histekstil.com.tr/images/galeri/histekstil-galeri-his-tekstil-iplik-rulolari-161c0e05b8cf7e.jpg",
+        "source": "https://histekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://histekstil.com.tr/images/galeri/histekstil-galeri-his-tekstil-iplik-161c0dfb13ec47.jpg",
+        "source": "https://histekstil.com.tr/galeri"
+      }
+    ]
+  },
+  "bugra proje|bugraproje.com.tr": {
+    "kind": "project",
+    "source": "https://www.bugraproje.com.tr/referans-projeler/",
+    "photos": [
+      {
+        "src": "https://www.bugraproje.com.tr/assets/img/bridge/bridge-4.jpg",
+        "source": "https://www.bugraproje.com.tr/referans-projeler/"
+      },
+      {
+        "src": "https://www.bugraproje.com.tr/assets/img/road/road-1.jpg",
+        "source": "https://www.bugraproje.com.tr/referans-projeler/"
+      },
+      {
+        "src": "https://www.bugraproje.com.tr/assets/img/gallery/tekkale-bridge-construction.jpg",
+        "source": "https://www.bugraproje.com.tr/referans-projeler/"
+      },
+      {
+        "src": "https://www.bugraproje.com.tr/assets/img/road/road-3.jpg",
+        "source": "https://www.bugraproje.com.tr/referans-projeler/"
+      }
+    ]
+  },
+  "abs yapi · volimax|volimax.com.tr": {
+    "kind": "project",
+    "source": "https://www.volimax.com.tr/referans-projeler/",
+    "photos": [
+      {
+        "src": "https://www.volimax.com.tr/images/wp/vcomtr/2021/11/birgen-insaat-volimax-drone-1920.jpg",
+        "source": "https://www.volimax.com.tr/referans-projeler/"
+      },
+      {
+        "src": "https://www.volimax.com.tr/images/wp/vcomtr/2022/11/eskisehir-mupasan-kurulum-beton-kurulum.jpg",
+        "source": "https://www.volimax.com.tr/referans-projeler/"
+      },
+      {
+        "src": "https://www.volimax.com.tr/images/wp/vcomtr/2021/01/DJI_0153.jpg",
+        "source": "https://www.volimax.com.tr/referans-projeler/"
+      }
+    ]
+  },
+  "oliptek|oliptek.com": {
+    "kind": "project",
+    "source": "https://oliptek.com/projeler/",
+    "photos": [
+      {
+        "src": "https://oliptek.com/assets/img/projects/van-ipekyolu-bilim-merkezi/van-ipekyolu-bilim-merkezi-3-card.webp",
+        "source": "https://oliptek.com/projeler/"
+      },
+      {
+        "src": "https://oliptek.com/assets/img/projects/antalya-expo-kule/antalya-expo-kule-skyliner-neo-rgb-mimari-aydinlatma-card.webp",
+        "source": "https://oliptek.com/projeler/"
+      },
+      {
+        "src": "https://oliptek.com/assets/img/projects/dunya-katilim/dunya-katilim-1.webp",
+        "source": "https://oliptek.com/projeler/"
+      },
+      {
+        "src": "https://oliptek.com/assets/img/projects/water-garden-mall/water-garden-mall-water-garden.webp",
+        "source": "https://oliptek.com/projeler/"
+      }
+    ]
+  },
+  "w reklam|wreklam.com.tr": {
+    "kind": "project",
+    "source": "https://wreklam.com.tr/hizmetlerimiz/duzce-tabela.html",
+    "photos": [
+      {
+        "src": "https://wreklam.com.tr/assets/resimler/tabela/akcakoca-orman-isletme-tabelasi-wreklam.webp",
+        "source": "https://wreklam.com.tr/hizmetlerimiz/duzce-tabela.html"
+      },
+      {
+        "src": "https://wreklam.com.tr/assets/resimler/tabela/duzce-propak-tetri-tabela-yapimi.webp",
+        "source": "https://wreklam.com.tr/hizmetlerimiz/duzce-tabela.html"
+      },
+      {
+        "src": "https://wreklam.com.tr/assets/resimler/tabela/tabela-duzce-ates-seramik.png",
+        "source": "https://wreklam.com.tr/hizmetlerimiz/duzce-tabela.html"
+      },
+      {
+        "src": "https://wreklam.com.tr/assets/resimler/tabela/tabela-shell-fethiye-wreklam-duzce.webp",
+        "source": "https://wreklam.com.tr/hizmetlerimiz/duzce-tabela.html"
+      }
+    ]
+  },
+  "ata endustriyel mutfak|ataendustriyelmutfak.com": {
+    "kind": "product",
+    "source": "https://www.ataendustriyelmutfak.com/galeri.asp?d=346&islem=detay",
+    "photos": [
+      {
+        "src": "https://www.ataendustriyelmutfak.com/db/galeri/346.jpg",
+        "source": "https://www.ataendustriyelmutfak.com/galeri.asp?d=346&islem=detay"
+      }
+    ]
+  },
+  "acar premium rent a car|acarpremium.com": {
+    "kind": "project",
+    "source": "https://www.sincanarackiralama.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.sincanarackiralama.com/uploads/galeriler/large/f841ad22_04f4_412f_b985_551353e07aec.jpg",
+        "source": "https://www.sincanarackiralama.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.sincanarackiralama.com/uploads/galeriler/large/3230861c_3d9a_4bfd_8788_512e462919a2.jpg",
+        "source": "https://www.sincanarackiralama.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.sincanarackiralama.com/uploads/galeriler/large/02d9c7f9_0d69_4e91_ba05_e17597d9d849.jpg",
+        "source": "https://www.sincanarackiralama.com/foto-galeri.html"
+      }
+    ]
+  },
+  "lineer kalip makine|lineermakine.com": {
+    "kind": "project",
+    "source": "https://lineermakine.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://lineermakine.com/images/large/20210111120636329447.jpg",
+        "source": "https://lineermakine.com/foto-galeri"
+      },
+      {
+        "src": "https://lineermakine.com/images/large/20210111115533610935.jpg",
+        "source": "https://lineermakine.com/foto-galeri"
+      },
+      {
+        "src": "https://lineermakine.com/images/large/20210111115806922312.jpg",
+        "source": "https://lineermakine.com/foto-galeri"
+      },
+      {
+        "src": "https://lineermakine.com/images/large/20220214122400878720.jpg",
+        "source": "https://lineermakine.com/foto-galeri"
+      }
+    ]
+  },
+  "yapici celik makina|yapicicelik.com": {
+    "kind": "project",
+    "source": "https://yapicicelik.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://yapicicelik.com/wp-content/uploads/2020/01/slider-2-1-1200x800.jpg",
+        "source": "https://yapicicelik.com/foto-galeri/"
+      },
+      {
+        "src": "https://yapicicelik.com/wp-content/uploads/2020/01/20160201T1942351057989020018.jpg",
+        "source": "https://yapicicelik.com/foto-galeri/"
+      },
+      {
+        "src": "https://yapicicelik.com/wp-content/uploads/2020/01/20160201T1942384808005020014.jpg",
+        "source": "https://yapicicelik.com/foto-galeri/"
+      },
+      {
+        "src": "https://yapicicelik.com/wp-content/uploads/2020/01/20160201T2009560016942020020150827_111413.jpg",
+        "source": "https://yapicicelik.com/foto-galeri/"
+      }
+    ]
+  },
+  "kata endustri|kataendustri.com.tr": {
+    "kind": "project",
+    "source": "https://www.kataendustri.com.tr/tr/galeri/kaynakli-imalat",
+    "photos": [
+      {
+        "src": "https://www.kataendustri.com.tr/rsmlr/galerithumb/resim876.jpg",
+        "source": "https://www.kataendustri.com.tr/tr/galeri/kaynakli-imalat"
+      },
+      {
+        "src": "https://www.kataendustri.com.tr/rsmlr/galerithumb/resim881.jpg",
+        "source": "https://www.kataendustri.com.tr/tr/galeri/kaynakli-imalat"
+      },
+      {
+        "src": "https://www.kataendustri.com.tr/rsmlr/galerithumb/resim879.jpg",
+        "source": "https://www.kataendustri.com.tr/tr/galeri/kaynakli-imalat"
+      }
+    ]
   }
 }

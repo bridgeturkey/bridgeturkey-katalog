@@ -21165,7 +21165,7 @@
     "province": "İstanbul",
     "location": "Osmangazi Mah. Battalgazi Cad. No:15, Sancaktepe, İstanbul",
     "phone": "+90 216 365 38 83",
-    "email": "",
+    "email": "bilgi@iyonmedical.com",
     "website": "https://iyonmedical.com/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -21270,6 +21270,193 @@
       "tr": "Baskılı plastik poşet ve rulo çöp torbası üretimi.",
       "en": "Manufacture of printed plastic bags and refuse bags on rolls.",
       "sr": "Proizvodnja štampanih plastičnih kesa i kesa za otpad na rolni."
+    }
+  },
+  {
+    "name": "His Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Kayseri",
+    "location": "1. OSB 18. Cad. No:58, Melikgazi, Kayseri",
+    "phone": "+90 352 322 01 54",
+    "email": "info@histekstil.com.tr",
+    "website": "https://histekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://histekstil.com.tr/images/galeri/histekstil-galeri-his-tekstil-fabrika-161c0df5d51289.jpg",
+    "services": {
+      "tr": "Pamuk ve elyaf karışımlı iplik üretimi.",
+      "en": "Cotton and fibre-blend yarn manufacturing.",
+      "sr": "Proizvodnja pamučnog i mešanog prediva."
+    }
+  },
+  {
+    "name": "Buğra Proje",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ankara",
+    "location": "Aşağı Öveçler Mah. 1317. Sok. No:2/2, Çankaya, Ankara",
+    "phone": "+90 312 472 53 30",
+    "email": "bilgi@bugraproje.com.tr",
+    "website": "https://www.bugraproje.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bugraproje.com.tr/assets/img/bridge/bridge-4.jpg",
+    "services": {
+      "tr": "Ulaşım altyapısı, köprü ve tünel projeleri için mühendislik ve müşavirlik.",
+      "en": "Engineering and consultancy for transport infrastructure, bridge and tunnel projects.",
+      "sr": "Inženjering i savetovanje za saobraćajnu infrastrukturu, mostove i tunele."
+    }
+  },
+  {
+    "name": "ABS Yapı · Volimax",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "İstanbul",
+    "location": "Aydınevler Mah. Sanayi Cad. Centrum Plaza No:3/Z03, Maltepe, İstanbul",
+    "phone": "+90 216 518 02 55",
+    "email": "info@absyapi.com.tr",
+    "website": "https://www.volimax.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.volimax.com.tr/images/wp/vcomtr/2021/11/birgen-insaat-volimax-drone-1920.jpg",
+    "services": {
+      "tr": "Betonarme boşluklu döşeme sistemleri.",
+      "en": "Voided reinforced-concrete slab systems.",
+      "sr": "Sistemi armiranobetonskih ploča sa šupljinama."
+    }
+  },
+  {
+    "name": "Oliptek",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Esenşehir Mah. Kuru Sok. No:17 İç Kapı No:3, Ümraniye, İstanbul",
+    "phone": "+90 216 222 11 00",
+    "email": "info@oliptek.com",
+    "website": "https://oliptek.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oliptek.com/assets/img/projects/van-ipekyolu-bilim-merkezi/van-ipekyolu-bilim-merkezi-3-card.webp",
+    "services": {
+      "tr": "Mimari cephe aydınlatması ve aydınlatma otomasyonu.",
+      "en": "Architectural facade lighting and lighting automation.",
+      "sr": "Arhitektonsko osvetljenje fasada i automatizacija rasvete."
+    }
+  },
+  {
+    "name": "W Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Düzce",
+    "location": "Darıcı Mah. Aziz Yıldırım Cad. Terminal Yolu No:50/A, Merkez, Düzce",
+    "phone": "+90 553 943 21 81",
+    "email": "",
+    "website": "https://wreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://wreklam.com.tr/assets/resimler/tabela/akcakoca-orman-isletme-tabelasi-wreklam.webp",
+    "services": {
+      "tr": "Kurumsal tabela imalatı ve saha montajı.",
+      "en": "Business signage manufacture and on-site installation.",
+      "sr": "Izrada poslovnih natpisa i montaža na lokaciji."
+    }
+  },
+  {
+    "name": "Ata Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Malatya",
+    "location": "Büyük Mustafa Paşa Mah. Hasanbey Cad. Kültür Apt. Altı No:22/A, Battalgazi, Malatya",
+    "phone": "+90 422 325 53 97",
+    "email": "info@ataendustriyelmutfak.com",
+    "website": "https://ataendustriyelmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ataendustriyelmutfak.com/db/galeri/346.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanı ve soğutmalı teşhir ürünleri.",
+      "en": "Commercial kitchen equipment and refrigerated display units.",
+      "sr": "Oprema za profesionalne kuhinje i rashladne vitrine."
+    }
+  },
+  {
+    "name": "Acar Premium Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Ankara",
+    "location": "Altay Mah. Orhan Bey Cad. Galeria İş Merkezi No:3/15, Etimesgut, Ankara",
+    "phone": "+90 312 280 00 31",
+    "email": "info@acarpremium.com",
+    "website": "https://acarpremium.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sincanarackiralama.com/uploads/galeriler/large/f841ad22_04f4_412f_b985_551353e07aec.jpg",
+    "services": {
+      "tr": "Bireysel araç kiralama ve kurumsal filo kiralama.",
+      "en": "Personal car hire and corporate fleet rental.",
+      "sr": "Najam automobila za fizička lica i poslovni najam voznog parka."
+    },
+    "district": "Etimesgut",
+    "keywords": "oto kiralama rent a car araba kiralama"
+  },
+  {
+    "name": "Lineer Kalıp Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bursa",
+    "location": "Tahtalı Mah. Fiçonoz Sok. No:22/1, Nilüfer, Bursa",
+    "phone": "+90 224 493 20 93",
+    "email": "",
+    "website": "https://lineermakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lineermakine.com/images/large/20210111120636329447.jpg",
+    "services": {
+      "tr": "Özel makine, kalıp ve fason talaşlı imalat.",
+      "en": "Custom machinery, moulds and subcontract machining.",
+      "sr": "Izrada namenskih mašina, kalupa i ugovorna mašinska obrada."
+    }
+  },
+  {
+    "name": "Yapıcı Çelik Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Mersin",
+    "location": "Sarıibrahimli Mah. Kızılkaya Küme Evler No:12 A, Akdeniz, Mersin",
+    "phone": "+90 324 234 14 14",
+    "email": "",
+    "website": "https://yapicicelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yapicicelik.com/wp-content/uploads/2020/01/slider-2-1-1200x800.jpg",
+    "services": {
+      "tr": "Endüstriyel tesisler için çelik konstrüksiyon ve mekanik ekipman imalatı.",
+      "en": "Steel structures and mechanical equipment manufacture for industrial facilities.",
+      "sr": "Izrada čeličnih konstrukcija i mehaničke opreme za industrijska postrojenja."
+    }
+  },
+  {
+    "name": "Kata Endüstri",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Sakarya",
+    "location": "Hanlıköy Mah. Sanayi Cad. No:54, Arifiye, Sakarya",
+    "phone": "",
+    "email": "info@kataendustri.com.tr",
+    "website": "https://www.kataendustri.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kataendustri.com.tr/rsmlr/galerithumb/resim876.jpg",
+    "services": {
+      "tr": "Kaynaklı metal imalatı, talaşlı imalat ve sanayi taşıma ekipmanları.",
+      "en": "Welded metal fabrication, machining and industrial handling equipment.",
+      "sr": "Izrada zavarenih metalnih proizvoda, mašinska obrada i industrijska oprema za rukovanje."
     }
   }
 ]
