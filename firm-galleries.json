@@ -35559,5 +35559,97 @@
         "source": "https://dekoraluminyum.com.tr/projeler/dis-cephe-kaplama"
       }
     ]
+  },
+  "usak metropol nakliyat|usakmetropolnakliyat.com": {
+    "kind": "project",
+    "source": "https://www.usakmetropolnakliyat.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.usakmetropolnakliyat.com/wp-content/uploads/2024/09/3.jpg",
+        "source": "https://www.usakmetropolnakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.usakmetropolnakliyat.com/wp-content/uploads/2024/09/6.jpg",
+        "source": "https://www.usakmetropolnakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.usakmetropolnakliyat.com/wp-content/uploads/2021/06/usak-asansorlu-nakliyat.jpg",
+        "source": "https://www.usakmetropolnakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.usakmetropolnakliyat.com/wp-content/uploads/2024/09/2.jpg",
+        "source": "https://www.usakmetropolnakliyat.com/galeri/"
+      },
+      {
+        "src": "https://www.usakmetropolnakliyat.com/wp-content/uploads/2024/09/1.jpg",
+        "source": "https://www.usakmetropolnakliyat.com/galeri/"
+      }
+    ]
+  },
+  "deneks lojistik|deneks.tr": {
+    "kind": "project",
+    "source": "https://www.deneks.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.deneks.tr/wp-content/uploads/2025/04/CLIP.00_00_16_31.Still023-1024x576.jpg",
+        "source": "https://www.deneks.tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.deneks.tr/wp-content/uploads/2025/04/CLIP.00_01_07_41.Still040-1024x576.jpg",
+        "source": "https://www.deneks.tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.deneks.tr/wp-content/uploads/2025/04/CLIP.00_00_29_21.Still027.jpg",
+        "source": "https://www.deneks.tr/hakkimizda/"
+      }
+    ]
+  },
+  "gesu aritma|gesu.com.tr": {
+    "kind": "project",
+    "source": "https://www.gesu.com.tr/kurumsal/fabrika",
+    "photos": [
+      {
+        "src": "https://www.gesu.com.tr/images/fabrika/fabrika-36.jpg",
+        "source": "https://www.gesu.com.tr/kurumsal/fabrika"
+      },
+      {
+        "src": "https://www.gesu.com.tr/images/fabrika/fabrika-67.jpg",
+        "source": "https://www.gesu.com.tr/kurumsal/fabrika"
+      },
+      {
+        "src": "https://www.gesu.com.tr/images/fabrika/fabrika-05.jpg",
+        "source": "https://www.gesu.com.tr/kurumsal/fabrika"
+      },
+      {
+        "src": "https://www.gesu.com.tr/images/fabrika/fabrika-71.jpg",
+        "source": "https://www.gesu.com.tr/kurumsal/fabrika"
+      },
+      {
+        "src": "https://www.gesu.com.tr/images/fabrika/fabrika-03.jpg",
+        "source": "https://www.gesu.com.tr/kurumsal/fabrika"
+      },
+      {
+        "src": "https://www.gesu.com.tr/images/fabrika/fabrika-69.jpg",
+        "source": "https://www.gesu.com.tr/kurumsal/fabrika"
+      }
+    ]
+  },
+  "akmeda medikal|akmeda.com": {
+    "kind": "project",
+    "source": "https://akmeda.com/",
+    "photos": [
+      {
+        "src": "https://akmeda.com/wp-content/uploads/2018/01/tibbi-onluk-ureticisi.jpg",
+        "source": "https://akmeda.com/"
+      },
+      {
+        "src": "https://akmeda.com/wp-content/uploads/2022/11/kesim-departmani-scaled.jpg",
+        "source": "https://akmeda.com/"
+      },
+      {
+        "src": "https://akmeda.com/wp-content/uploads/2022/11/sterilizasyon-scaled.jpg",
+        "source": "https://akmeda.com/"
+      }
+    ]
   }
 }

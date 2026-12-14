@@ -24511,5 +24511,80 @@
       "sr": "Aluminijumska stolarija, kompozitne fasadne obloge, zastakljivanje balkona i ugradnja ograda."
     },
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Uşak Metropol Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Uşak",
+    "location": "Cumhuriyet Mah. Saffet Efendi Sok. No:49/A, Merkez, Uşak",
+    "phone": "+90 276 223 67 39",
+    "email": "info@usakmetropolnakliyat.com",
+    "website": "https://www.usakmetropolnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.usakmetropolnakliyat.com/wp-content/uploads/2024/09/3.jpg",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve, ofis ve asansörlü taşımacılık.",
+      "en": "Local and intercity home and office removals, including external lift service.",
+      "sr": "Lokalne i međugradske selidbe stanova i kancelarija, uključujući spoljni lift."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Deneks Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Denizli",
+    "location": "Kale Mah. 524. Sok. No:9, Pamukkale, Denizli",
+    "phone": "+90 258 274 74 34",
+    "email": "info@deneks.net",
+    "website": "https://www.deneks.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.deneks.tr/wp-content/uploads/2025/04/CLIP.00_00_16_31.Still023-1024x576.jpg",
+    "services": {
+      "tr": "Yurt içi ve uluslararası karayolu taşımacılığı; komple ve parsiyel yük.",
+      "en": "Domestic and international road freight, including full and part loads.",
+      "sr": "Domaći i međunarodni drumski transport punih i delimičnih tereta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "GESU Arıtma",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bursa",
+    "location": "Badırga Mah. 11. Sok. No:6, Deri İhtisas ve Karma OSB, Nilüfer, Bursa",
+    "phone": "+90 224 483 59 39",
+    "email": "info@gesu.com.tr",
+    "website": "https://www.gesu.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gesu.com.tr/images/fabrika/fabrika-36.jpg",
+    "services": {
+      "tr": "Atık su arıtma sistemleri ve paslanmaz çelik ile polipropilen proses ekipmanları imalatı.",
+      "en": "Manufacture of wastewater treatment systems and stainless-steel and polypropylene process equipment.",
+      "sr": "Proizvodnja sistema za prečišćavanje otpadnih voda i procesne opreme od nerđajućeg čelika i polipropilena."
+    }
+  },
+  {
+    "name": "Akmeda Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Ostim OSB Mah. 1212. Sok. No:2, Yenimahalle, Ankara",
+    "phone": "+90 312 354 22 22",
+    "email": "info@akmeda.com",
+    "website": "https://akmeda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akmeda.com/wp-content/uploads/2018/01/tibbi-onluk-ureticisi.jpg",
+    "services": {
+      "tr": "Tek kullanımlık tıbbi tekstil, cerrahi önlük ve örtü üretimi.",
+      "en": "Manufacture of disposable medical textiles, surgical gowns and drapes.",
+      "sr": "Proizvodnja jednokratnog medicinskog tekstila, hirurških mantila i prekrivki."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
