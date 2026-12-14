@@ -25242,5 +25242,134 @@
       "sr": "Proizvodnja automobilskih poluosovina i homokinetičkih zglobova."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Seva Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İzmir",
+    "location": "Meriç Mah. 5619. Sok. No:6/1, Bornova, İzmir",
+    "phone": "+90 232 864 16 00",
+    "email": "info@sevaaydinlatma.com.tr",
+    "website": "https://sevaaydinlatma.com.tr/TR/icerik/kurumsal-66",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sevaaydinlatma.com.tr/upload/images/Seva/Fabrika/Fabrika/Fabrika-dis-Gorunum2-popup.jpg",
+    "services": {
+      "tr": "LED aydınlatma armatürleri üretimi.",
+      "en": "Manufacture of LED lighting fixtures.",
+      "sr": "Proizvodnja LED rasvetnih tela."
+    }
+  },
+  {
+    "name": "Bahar Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Susuz, İstanbul Yolu 26. km, Yenimahalle, Ankara",
+    "phone": "+90 312 351 76 86",
+    "email": "proje@baharaydinlatma.com.tr",
+    "website": "https://baharaydinlatma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baharaydinlatma.com.tr/storage/projects/bahar-live/waldorf-astoria-hotel-doha-303/cover-00-0d4fd9357b-24931235672309524653gthbng-900x900-q85.png",
+    "services": {
+      "tr": "Oteller, restoranlar ve ticari alanlar için özel aydınlatma tasarımı ve üretimi.",
+      "en": "Custom lighting design and manufacturing for hotels, restaurants and commercial spaces.",
+      "sr": "Projektovanje i proizvodnja rasvete po meri za hotele, restorane i poslovne prostore."
+    }
+  },
+  {
+    "name": "7Lux · Tunga Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Yenidoğan Mah. Eyüp Sultan Cad. No:28, Bayrampaşa, İstanbul",
+    "phone": "+90 533 945 13 02",
+    "email": "info@tungaaydinlatma.com",
+    "website": "https://www.7lux.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.7lux.com.tr/dosya/7lux-lineer-led-montaj.webp",
+    "services": {
+      "tr": "Lineer, dekoratif ve cephe LED armatürleri üretimi.",
+      "en": "Manufacture of linear, decorative and facade LED fixtures.",
+      "sr": "Proizvodnja linearnih, dekorativnih i fasadnih LED svetiljki."
+    }
+  },
+  {
+    "name": "RBR Aydınlatma · Rona",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Hadımköy, Ayasofya Cad. No:10, Arnavutköy, İstanbul",
+    "phone": "+90 212 245 05 25",
+    "email": "info@rbrelektrik.com",
+    "website": "https://rbraydinlatma.com/about-us/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rbraydinlatma.com/wp-content/uploads/2025/11/arnavutkoy.png",
+    "services": {
+      "tr": "İç ve dış mekân için LED armatür ve endüstriyel aydınlatma üretimi.",
+      "en": "Manufacture of indoor, outdoor and industrial LED lighting.",
+      "sr": "Proizvodnja unutrašnje, spoljne i industrijske LED rasvete."
+    }
+  },
+  {
+    "name": "Yücesan Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Fatih Mah. 1192. Sok. No:6/A, Sarnıç, Gaziemir, İzmir",
+    "phone": "+90 232 281 13 30",
+    "email": "info@yucesankepenk.com.tr",
+    "website": "https://yucesankepenk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yucesankepenk.com.tr/Dosyalar/FotoGaleri/yerinde-montaj_54.jpg",
+    "services": {
+      "tr": "Ticari ve endüstriyel otomatik kepenk üretimi, montajı ve servisi.",
+      "en": "Manufacture, installation and servicing of commercial and industrial roller shutters.",
+      "sr": "Proizvodnja, montaža i servis automatskih roletni za poslovne i industrijske objekte."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "İzkale Otomatik Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Köyiçi, Dere Cad. No:75/A, Çiğli, İzmir",
+    "phone": "+90 232 202 77 79",
+    "email": "izkaleotokepenk@gmail.com",
+    "website": "https://izkale.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://izkale.com/media/gallery/1764532570_355f19c9217873c766df.jpeg",
+    "services": {
+      "tr": "Otomatik kepenk ve garaj kapısı montajı ve servisi.",
+      "en": "Installation and servicing of automatic roller shutters and garage doors.",
+      "sr": "Montaža i servis automatskih roletni i garažnih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "CBS Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Yalı Mah. 6523. Sok. No:23, Karşıyaka, İzmir",
+    "phone": "+90 232 376 04 46",
+    "email": "info@cbskepenk.com",
+    "website": "https://cbskepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cbskepenk.com/uploads/2025/01/WhatsApp-Image-2019-11-25-at-20.41.28-1024x768-1-960w.webp",
+    "services": {
+      "tr": "Otomatik kepenk, endüstriyel kepenk ve garaj kapısı uygulamaları.",
+      "en": "Automatic shutters, industrial roller shutters and garage door installations.",
+      "sr": "Montaža automatskih i industrijskih roletni i garažnih vrata."
+    },
+    "sector_sr": "Vrata"
   }
 ]

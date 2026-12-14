@@ -36357,5 +36357,183 @@
         "source": "https://www.ankaautomotive.com.tr/foto_tr.html"
       }
     ]
+  },
+  "seva aydinlatma|sevaaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://sevaaydinlatma.com.tr/TR/tabgaleri/fabrika-77",
+    "photos": [
+      {
+        "src": "https://sevaaydinlatma.com.tr/upload/images/Seva/Fabrika/Fabrika/Fabrika-dis-Gorunum2-popup.jpg",
+        "source": "https://sevaaydinlatma.com.tr/TR/tabgaleri/fabrika-77"
+      },
+      {
+        "src": "https://sevaaydinlatma.com.tr/upload/images/Seva/Fabrika/Uretim/SMT-Elektronik-Dizgi-Hatti.jpg",
+        "source": "https://sevaaydinlatma.com.tr/TR/tabgaleri/fabrika-77"
+      },
+      {
+        "src": "https://sevaaydinlatma.com.tr/upload/images/Seva/Fabrika/Uretim/Toz-Boyama-Unitesi.jpg",
+        "source": "https://sevaaydinlatma.com.tr/TR/tabgaleri/fabrika-77"
+      },
+      {
+        "src": "https://sevaaydinlatma.com.tr/upload/files/Uretim-Montaj-Hatti.jpg",
+        "source": "https://sevaaydinlatma.com.tr/TR/tabgaleri/fabrika-77"
+      },
+      {
+        "src": "https://sevaaydinlatma.com.tr/upload/images/Seva/Fabrika/Sevkiyat/Sevkiyat-Popup.jpg",
+        "source": "https://sevaaydinlatma.com.tr/TR/tabgaleri/fabrika-77"
+      },
+      {
+        "src": "https://sevaaydinlatma.com.tr/upload/images/Seva/Laboratuvar/Laboratuvar-Popup%282%29.jpg",
+        "source": "https://sevaaydinlatma.com.tr/TR/tabgaleri/fabrika-77"
+      }
+    ]
+  },
+  "bahar aydinlatma|baharaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://baharaydinlatma.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://baharaydinlatma.com.tr/storage/projects/bahar-live/waldorf-astoria-hotel-doha-303/cover-00-0d4fd9357b-24931235672309524653gthbng-900x900-q85.png",
+        "source": "https://baharaydinlatma.com.tr/projeler"
+      },
+      {
+        "src": "https://baharaydinlatma.com.tr/storage/projects/bahar-live/aliee-hotel-tersane-istanbul-321/cover-00-7507e05d32-25848262842688920021otel-web-kapak-aliee-istanbul-900x900-q85.png",
+        "source": "https://baharaydinlatma.com.tr/projeler"
+      },
+      {
+        "src": "https://baharaydinlatma.com.tr/storage/projects/bahar-live/sabanci-center-319/cover-00-a3beefcf89-22609280742113520900otel-web-kapak-900x900-q85.png",
+        "source": "https://baharaydinlatma.com.tr/projeler"
+      },
+      {
+        "src": "https://baharaydinlatma.com.tr/storage/projects/bahar-live/kirman-leodikya-resort-308/cover-00-3ca4957efd-22728284262947821910kirmankapak-900x900-q85.png",
+        "source": "https://baharaydinlatma.com.tr/projeler"
+      }
+    ]
+  },
+  "7lux · tunga aydinlatma|7lux.com.tr": {
+    "kind": "project",
+    "source": "https://www.7lux.com.tr/sayfa/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.7lux.com.tr/dosya/7lux-lineer-led-montaj.webp",
+        "source": "https://www.7lux.com.tr/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.7lux.com.tr/dosya/7lux-kaynak-atolyesi.webp",
+        "source": "https://www.7lux.com.tr/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.7lux.com.tr/dosya/7lux-abkant-pres-bukum.webp",
+        "source": "https://www.7lux.com.tr/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.7lux.com.tr/dosya/7lux-boya-firini.webp",
+        "source": "https://www.7lux.com.tr/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.7lux.com.tr/dosya/7lux-dekoratif-armatur-montaj.webp",
+        "source": "https://www.7lux.com.tr/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.7lux.com.tr/dosya/7lux-lineer-armatur-uretim.webp",
+        "source": "https://www.7lux.com.tr/sayfa/hakkimizda"
+      }
+    ]
+  },
+  "rbr aydinlatma · rona|rbraydinlatma.com": {
+    "kind": "project",
+    "source": "https://rbraydinlatma.com/about-us/",
+    "photos": [
+      {
+        "src": "https://rbraydinlatma.com/wp-content/uploads/2025/11/arnavutkoy.png",
+        "source": "https://rbraydinlatma.com/about-us/"
+      },
+      {
+        "src": "https://rbraydinlatma.com/wp-content/uploads/2025/11/esenyurt.png",
+        "source": "https://rbraydinlatma.com/about-us/"
+      }
+    ]
+  },
+  "yucesan kepenk|yucesankepenk.com.tr": {
+    "kind": "project",
+    "source": "https://yucesankepenk.com.tr/foto-galeri/1/yerinde-montaj-kepenk-1",
+    "photos": [
+      {
+        "src": "https://yucesankepenk.com.tr/Dosyalar/FotoGaleri/yerinde-montaj_54.jpg",
+        "source": "https://yucesankepenk.com.tr/foto-galeri/1/yerinde-montaj-kepenk-1"
+      },
+      {
+        "src": "https://yucesankepenk.com.tr/Dosyalar/FotoGaleri/yerinde-montaj_219.jpg",
+        "source": "https://yucesankepenk.com.tr/foto-galeri/1/yerinde-montaj-kepenk-1"
+      },
+      {
+        "src": "https://yucesankepenk.com.tr/Dosyalar/FotoGaleri/yerinde-montaj_239.jpg",
+        "source": "https://yucesankepenk.com.tr/foto-galeri/1/yerinde-montaj-kepenk-1"
+      },
+      {
+        "src": "https://yucesankepenk.com.tr/Dosyalar/FotoGaleri/yerinde-montaj_241.jpg",
+        "source": "https://yucesankepenk.com.tr/foto-galeri/1/yerinde-montaj-kepenk-1"
+      },
+      {
+        "src": "https://yucesankepenk.com.tr/Dosyalar/FotoGaleri/yerinde-montaj_52.jpg",
+        "source": "https://yucesankepenk.com.tr/foto-galeri/1/yerinde-montaj-kepenk-1"
+      },
+      {
+        "src": "https://yucesankepenk.com.tr/Dosyalar/FotoGaleri/yerinde-montaj_224.jpg",
+        "source": "https://yucesankepenk.com.tr/foto-galeri/1/yerinde-montaj-kepenk-1"
+      }
+    ]
+  },
+  "izkale otomatik kepenk|izkale.com": {
+    "kind": "project",
+    "source": "https://izkale.com/galeri/",
+    "photos": [
+      {
+        "src": "https://izkale.com/media/gallery/1764532570_355f19c9217873c766df.jpeg",
+        "source": "https://izkale.com/galeri/"
+      },
+      {
+        "src": "https://izkale.com/media/gallery/1764532570_9ef42bf2c9cc9e0428ea.jpeg",
+        "source": "https://izkale.com/galeri/"
+      },
+      {
+        "src": "https://izkale.com/media/gallery/1764532570_f267ecccd758b45f8596.jpeg",
+        "source": "https://izkale.com/galeri/"
+      },
+      {
+        "src": "https://izkale.com/media/gallery/1764532693_14475f1c5df8debcbcec.jpeg",
+        "source": "https://izkale.com/galeri/"
+      }
+    ]
+  },
+  "cbs kepenk|cbskepenk.com": {
+    "kind": "project",
+    "source": "https://cbskepenk.com/galeri",
+    "photos": [
+      {
+        "src": "https://cbskepenk.com/uploads/2025/01/WhatsApp-Image-2019-11-25-at-20.41.28-1024x768-1-960w.webp",
+        "source": "https://cbskepenk.com/galeri"
+      },
+      {
+        "src": "https://cbskepenk.com/uploads/2025/01/WhatsApp-Image-2019-11-25-at-20.37.04-1024x768-1-960w.webp",
+        "source": "https://cbskepenk.com/galeri"
+      },
+      {
+        "src": "https://cbskepenk.com/uploads/2025/01/WhatsApp-Image-2019-11-25-at-20.41.33-1024x768-1-960w.webp",
+        "source": "https://cbskepenk.com/galeri"
+      },
+      {
+        "src": "https://cbskepenk.com/uploads/2025/01/WhatsApp-Image-2025-01-25-at-17.51.53-2-960w.webp",
+        "source": "https://cbskepenk.com/galeri"
+      },
+      {
+        "src": "https://cbskepenk.com/uploads/2025/01/WhatsApp-Image-2025-01-25-at-17.51.54-960w.webp",
+        "source": "https://cbskepenk.com/galeri"
+      },
+      {
+        "src": "https://cbskepenk.com/uploads/2025/01/WhatsApp-Image-2025-01-25-at-17.51.50-960w.webp",
+        "source": "https://cbskepenk.com/galeri"
+      }
+    ]
   }
 }
