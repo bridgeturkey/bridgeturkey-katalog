@@ -25110,5 +25110,137 @@
       "sr": "Proizvodnja gotove odeće."
     },
     "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Kaptanoğlu Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Rize",
+    "location": "Karadeniz Cad. No:7, Pazar, Rize",
+    "phone": "+90 464 612 47 00",
+    "email": "info@kaptanoglunakliyat.com.tr",
+    "website": "https://kaptanoglunakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaptanoglunakliyat.com.tr/uploads/p/g/topic_10.jpg",
+    "services": {
+      "tr": "Uluslararası karayolu yük taşımacılığı.",
+      "en": "International road freight transport.",
+      "sr": "Međunarodni drumski prevoz tereta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Manisa Moda Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Manisa",
+    "location": "75. Yıl Mah. 5319. Sok. No:29/A, Yunusemre, Manisa",
+    "phone": "+90 532 650 97 20",
+    "email": "info@manisamodamutfak.com",
+    "website": "https://www.manisamodamutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.manisamodamutfak.com/images/20391294942518024356106688013_2663475687273346_3905190194436084071_n.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, banyo mobilyası ve dekorasyon.",
+      "en": "Custom kitchen cabinets, bathroom furniture and interiors.",
+      "sr": "Kuhinjski elementi po meri, kupatilski nameštaj i uređenje enterijera."
+    }
+  },
+  {
+    "name": "Akbulut Çelik Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Aksaray",
+    "location": "Erenler OSB Mah. 1. Sok. No:31, Merkez, Aksaray",
+    "phone": "+90 539 890 22 44",
+    "email": "akbulutmetal@gmail.com",
+    "website": "https://akbulutcelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akbulutcelik.com/files/galleries/slaytlar/fabrika.jpg",
+    "services": {
+      "tr": "Çelik konstrüksiyon fabrika, tarım ve spor yapıları ile çelik merdiven uygulamaları.",
+      "en": "Steel structures for industrial, agricultural and sports buildings, and steel stairways.",
+      "sr": "Čelične konstrukcije za industrijske, poljoprivredne i sportske objekte, kao i čelična stepeništa."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Opal Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sakarya",
+    "location": "Sakarya 3. Organize Sanayi Bölgesi, Söğütlü, Sakarya",
+    "phone": "+90 264 681 24 44",
+    "email": "info@opalcelik.com",
+    "website": "https://www.opalcelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.opalcelik.com/media/img/drone/kurumsal-hava.webp",
+    "services": {
+      "tr": "Çelik konstrüksiyon tasarımı, üretimi ve montajı.",
+      "en": "Structural steel design, fabrication and installation.",
+      "sr": "Projektovanje, izrada i montaža čeličnih konstrukcija."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Uşak Ensar Metal",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Uşak",
+    "location": "Durak Mah. Aslan Sok. No:11/A, Merkez, Uşak",
+    "phone": "+90 276 224 10 66",
+    "email": "info@usakensarmetal.com",
+    "website": "https://www.usakensarmetal.com/usak-endustriyel-mutfak-ekipmanlari/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.usakensarmetal.com/wp-content/uploads/2018/03/evyeli-krom-tezgah-1.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanı, paslanmaz tezgâh ve evye satışı ve montajı.",
+      "en": "Supply and installation of commercial kitchen equipment, stainless worktables and sinks.",
+      "sr": "Prodaja i montaža opreme za profesionalne kuhinje, radnih stolova i sudopera od nerđajućeg čelika."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Akra Global Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kayseri",
+    "location": "Hacı Saki Mah. Hastane Cad., Ulutaş İş Merkezi No:85/301, Kocasinan, Kayseri",
+    "phone": "+90 352 336 11 65",
+    "email": "info@akraglobal.com",
+    "website": "https://akrainsaatyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akrainsaatyapi.com/tema/img/galeri/10.jpg",
+    "services": {
+      "tr": "Sanayi tesisleri, konut, prefabrik yapı ve altyapı taahhüt işleri.",
+      "en": "Industrial and residential construction, prefabricated buildings and infrastructure contracting.",
+      "sr": "Izgradnja industrijskih i stambenih objekata, montažne zgrade i infrastrukturni radovi."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Anka Kalıp ve Üretim",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Büyükkayacık Mah. Konya OSB Lalehan Cad. No:2, Selçuklu, Konya",
+    "phone": "+90 332 239 10 00",
+    "email": "info@ankaautomotive.com.tr",
+    "website": "https://www.ankaautomotive.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ankaautomotive.com.tr/upload/i_anka-firma-binasi-1_1781768646.png",
+    "services": {
+      "tr": "Otomotiv için aks ve aks başlığı üretimi.",
+      "en": "Manufacture of automotive axles and CV joints.",
+      "sr": "Proizvodnja automobilskih poluosovina i homokinetičkih zglobova."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]
