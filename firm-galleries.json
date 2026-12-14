@@ -37185,5 +37185,121 @@
         "source": "https://efendireklam.com/"
       }
     ]
+  },
+  "on4 otomotiv|on4otomotiv.com": {
+    "kind": "product",
+    "source": "https://www.on4otomotiv.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.on4otomotiv.com/wp-content/gallery/ga/IMG-20241226-WA0013.jpg",
+        "source": "https://www.on4otomotiv.com/galeri/"
+      },
+      {
+        "src": "https://www.on4otomotiv.com/wp-content/gallery/ga/IMG-20241226-WA0002.jpg",
+        "source": "https://www.on4otomotiv.com/galeri/"
+      },
+      {
+        "src": "https://www.on4otomotiv.com/wp-content/gallery/ga/IMG-20241226-WA0006.jpg",
+        "source": "https://www.on4otomotiv.com/galeri/"
+      },
+      {
+        "src": "https://www.on4otomotiv.com/wp-content/gallery/ga/IMG-20241226-WA0009.jpg",
+        "source": "https://www.on4otomotiv.com/galeri/"
+      },
+      {
+        "src": "https://www.on4otomotiv.com/wp-content/gallery/ga/IMG-20241226-WA0015.jpg",
+        "source": "https://www.on4otomotiv.com/galeri/"
+      }
+    ]
+  },
+  "kutal mimarlik|kutalmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.kutalmimarlik.com/proje/storks-beyoglu/",
+    "photos": [
+      {
+        "src": "https://www.kutalmimarlik.com/assets/images/urunler/kutal-mimarlik-storks-beyoglu-HDTAzzJIL6.jpg",
+        "source": "https://www.kutalmimarlik.com/proje/storks-beyoglu/"
+      },
+      {
+        "src": "https://www.kutalmimarlik.com/assets/images/urunler/storks-beyoglu-wF044rVDMK.jpg",
+        "source": "https://www.kutalmimarlik.com/proje/storks-beyoglu/"
+      }
+    ]
+  },
+  "medikal galeri|medikalgalerias.com": {
+    "kind": "project",
+    "source": "https://www.medikalgalerias.com/iletisim/",
+    "photos": [
+      {
+        "src": "https://www.medikalgalerias.com/wp-content/uploads/2025/07/merkez-ofis-2.jpg",
+        "source": "https://www.medikalgalerias.com/iletisim/"
+      },
+      {
+        "src": "https://www.medikalgalerias.com/wp-content/uploads/2025/07/merkez-ofis-3.jpg",
+        "source": "https://www.medikalgalerias.com/iletisim/"
+      },
+      {
+        "src": "https://www.medikalgalerias.com/wp-content/uploads/2025/07/merkez-ofis-4.jpg",
+        "source": "https://www.medikalgalerias.com/iletisim/"
+      },
+      {
+        "src": "https://www.medikalgalerias.com/wp-content/uploads/2025/07/merkez-ofis-1.jpg",
+        "source": "https://www.medikalgalerias.com/iletisim/"
+      }
+    ]
+  },
+  "erpomed|erpomed.com": {
+    "kind": "product",
+    "source": "https://erpomed.com/tr/haberler-ve-projeler/erpomed-kimdir-gaziantepten-dunyaya-hastane-ekipmanlari",
+    "photos": [
+      {
+        "src": "https://erpomed.com/uploads/yazilar/01m5mcjx1gmtte4gb1a38x3eaw.webp",
+        "source": "https://erpomed.com/tr/haberler-ve-projeler/erpomed-kimdir-gaziantepten-dunyaya-hastane-ekipmanlari"
+      }
+    ]
+  },
+  "sistemmed|sistemmed.com": {
+    "kind": "product",
+    "source": "https://www.sistemmed.com/",
+    "photos": [
+      {
+        "src": "https://www.sistemmed.com/public/urun/mikromix-1m-r1-orta.png",
+        "source": "https://www.sistemmed.com/"
+      },
+      {
+        "src": "https://www.sistemmed.com/public/urun/sm6-orta.png",
+        "source": "https://www.sistemmed.com/"
+      },
+      {
+        "src": "https://www.sistemmed.com/public/urun/sm14-orta.png",
+        "source": "https://www.sistemmed.com/"
+      }
+    ]
+  },
+  "elif mobilya · kirsehir|elifmobilya.tr": {
+    "kind": "project",
+    "source": "https://elifmobilya.tr/portfoy.html",
+    "photos": [
+      {
+        "src": "https://elifmobilya.tr/websitesi%C3%A7al%C4%B1%C5%9Fmalar/mutfak%C3%B6rnekler/Akrilik%20Kapak%20Modern%20Ledli%20Mutfak/Akrilik-Kapak-Modern-Ledli-Mutfak%20%28kapak%29.webp",
+        "source": "https://elifmobilya.tr/portfoy.html"
+      },
+      {
+        "src": "https://elifmobilya.tr/websitesi%C3%A7al%C4%B1%C5%9Fmalar/i%C3%A7mekantasar%C4%B1m%C4%B1%C3%B6rnekler/Kaman%20Almina%20Kafe%20Projesi/Kaman-Almina-Kafe-Projesi%20%28kapak%29.webp",
+        "source": "https://elifmobilya.tr/portfoy.html"
+      },
+      {
+        "src": "https://elifmobilya.tr/websitesi%C3%A7al%C4%B1%C5%9Fmalar/i%C3%A7mekantasar%C4%B1m%C4%B1%C3%B6rnekler/Murat%20Erg%C3%BCl%20Ofis%20Tadilat%20Projesi/Murat-Erg%C3%BCl-Ofis-Tadilat-Projesi%20%28kapak%29.webp",
+        "source": "https://elifmobilya.tr/portfoy.html"
+      },
+      {
+        "src": "https://elifmobilya.tr/websitesi%C3%A7al%C4%B1%C5%9Fmalar/mutfak%C3%B6rnekler/Modern%20Membran%20Kapakl%C4%B1%20Mutfak/Modern-Membran-Kapakl%C4%B1-Mutfak%20%28kapak%29.webp",
+        "source": "https://elifmobilya.tr/portfoy.html"
+      },
+      {
+        "src": "https://elifmobilya.tr/websitesi%C3%A7al%C4%B1%C5%9Fmalar/vestiyer%C3%B6rnekler/Balon%20Kapak%20Vestiyer/Balon-Kapak-Vestiyer%20%28kapak%29.webp",
+        "source": "https://elifmobilya.tr/portfoy.html"
+      }
+    ]
   }
 }

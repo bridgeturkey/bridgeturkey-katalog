@@ -25951,5 +25951,119 @@
       "en": "Design and installation of storefront signs, freestanding signs, window graphics and vehicle wraps.",
       "sr": "Dizajn i montaža fasadnih reklama, reklamnih stubova, folija za izloge i grafike za vozila."
     }
+  },
+  {
+    "name": "On4 Otomotiv",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Kocaeli",
+    "location": "Yeşilyurt Mah. Bursa Cad. Asalet Sok. No:5, Başiskele, Kocaeli",
+    "phone": "+90 534 959 99 76",
+    "email": "",
+    "website": "https://www.on4otomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.on4otomotiv.com/wp-content/gallery/ga/IMG-20241226-WA0013.jpg",
+    "services": {
+      "tr": "Başiskele ofisinden günlük, haftalık ve aylık binek araç kiralama.",
+      "en": "Daily, weekly and monthly passenger car rental from its Başiskele office.",
+      "sr": "Dnevno, nedeljno i mesečno iznajmljivanje putničkih automobila iz poslovnice u Başiskeleu."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Başiskele"
+  },
+  {
+    "name": "Kutal Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Atakent Mah. Dicle Cad. No:25A, Ümraniye, İstanbul",
+    "phone": "+90 533 608 68 07",
+    "email": "info@kutalmimarlik.com",
+    "website": "https://www.kutalmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kutalmimarlik.com/assets/images/urunler/kutal-mimarlik-storks-beyoglu-HDTAzzJIL6.jpg",
+    "services": {
+      "tr": "Konut ve mağazalar için mimari tasarım ve iç mekân uygulaması.",
+      "en": "Architectural design and interior fit-out for homes and shops.",
+      "sr": "Arhitektonsko projektovanje i uređenje enterijera za stambene i prodajne prostore."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Medikal Galeri",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Samsun",
+    "location": "Kale Mah. Gazi Cad. Mecidiye Çarşısı No:64/2, İlkadım, Samsun",
+    "phone": "+90 362 432 52 30",
+    "email": "",
+    "website": "https://www.medikalgalerias.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.medikalgalerias.com/wp-content/uploads/2025/07/merkez-ofis-2.jpg",
+    "services": {
+      "tr": "Laboratuvar cihazları, cerrahi aletler ve medikal sarf malzemeleri tedariki.",
+      "en": "Supplier of laboratory equipment, surgical instruments and medical consumables.",
+      "sr": "Dobavljač laboratorijske opreme, hirurških instrumenata i medicinskog potrošnog materijala."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Erpomed",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "location": "Taşlıca Mah. 70154 No’lu Cad. Büsem Gıdacılar Sitesi No:10 M/5, Şehitkamil, Gaziantep",
+    "phone": "+90 342 238 10 45",
+    "email": "export@erpomed.com",
+    "website": "https://erpomed.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erpomed.com/uploads/yazilar/01m5mcjx1gmtte4gb1a38x3eaw.webp",
+    "services": {
+      "tr": "Hastane yatakları, sedyeler, tedavi koltukları ve hastane mobilyaları üretimi.",
+      "en": "Manufactures hospital beds, stretchers, treatment chairs and hospital furniture.",
+      "sr": "Proizvodnja bolničkih kreveta, nosila, terapijskih stolica i bolničkog nameštaja."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Sistemmed",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Bursa",
+    "location": "Kızılcıklı Mah. Bostan Sok. Hasanağa İş Hanı No:10/8, Nilüfer, Bursa",
+    "phone": "",
+    "email": "",
+    "website": "https://www.sistemmed.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sistemmed.com/public/urun/mikromix-1m-r1-orta.png",
+    "services": {
+      "tr": "Laboratuvarlar için mikroplaka çalkalayıcı, numune mikseri ve inkübasyon cihazları tasarımı ve üretimi.",
+      "en": "Designs and manufactures microplate shakers, sample mixers and incubation equipment for laboratories.",
+      "sr": "Projektovanje i proizvodnja tresilica za mikroploče, mešalica za uzorke i opreme za inkubaciju u laboratorijama."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Elif Mobilya · Kırşehir",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kırşehir",
+    "location": "Bahçelievler Mah. Kılıçözü Sanayi Sitesi D:27 Blok No:5, Merkez, Kırşehir",
+    "phone": "+90 542 614 50 73",
+    "email": "",
+    "website": "https://elifmobilya.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elifmobilya.tr/websitesi%C3%A7al%C4%B1%C5%9Fmalar/mutfak%C3%B6rnekler/Akrilik%20Kapak%20Modern%20Ledli%20Mutfak/Akrilik-Kapak-Modern-Ledli-Mutfak%20%28kapak%29.webp",
+    "services": {
+      "tr": "Ölçüye göre mutfak dolabı, vestiyer ve ev, ofis veya mağaza için mobilya uygulaması.",
+      "en": "Made-to-measure kitchen cabinets, hallway storage and furniture fit-outs for homes, offices and shops.",
+      "sr": "Kuhinjski elementi, plakari i izrada nameštaja po meri za stanove, kancelarije i prodavnice."
+    }
   }
 ]
