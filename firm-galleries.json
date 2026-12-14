@@ -35911,5 +35911,115 @@
         "source": "https://dunyaambalajplastik.com/"
       }
     ]
+  },
+  "cenk rent a car|cenkrentacar.com.tr": {
+    "kind": "product",
+    "source": "https://cenkrentacar.com.tr/igdir-oto-kiralama-galeri",
+    "photos": [
+      {
+        "src": "https://cenkrentacar.com.tr/storage/galleries/February2021/oG7x7gCDt0Ox83pVd2RE.JPG",
+        "source": "https://cenkrentacar.com.tr/igdir-oto-kiralama-galeri"
+      },
+      {
+        "src": "https://cenkrentacar.com.tr/storage/galleries/October2019/dAlYbqTB36MF8u4EFl9s.JPG",
+        "source": "https://cenkrentacar.com.tr/igdir-oto-kiralama-galeri"
+      },
+      {
+        "src": "https://cenkrentacar.com.tr/storage/galleries/February2021/UpQjx80dlwJrw857MtCw.JPG",
+        "source": "https://cenkrentacar.com.tr/igdir-oto-kiralama-galeri"
+      },
+      {
+        "src": "https://cenkrentacar.com.tr/storage/galleries/February2021/YRdRJxqvxvFo8Djwn9ry.JPG",
+        "source": "https://cenkrentacar.com.tr/igdir-oto-kiralama-galeri"
+      },
+      {
+        "src": "https://cenkrentacar.com.tr/storage/galleries/February2021/aASQ7saTwyKG7eEs8WO8.JPG",
+        "source": "https://cenkrentacar.com.tr/igdir-oto-kiralama-galeri"
+      }
+    ]
+  },
+  "meissa · meysa tibbi cihazlar|meissa.com.tr": {
+    "kind": "project",
+    "source": "https://www.meissa.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.meissa.com.tr/wp-content/uploads/2022/03/corporate-menu-image-1.jpg",
+        "source": "https://www.meissa.com.tr/"
+      },
+      {
+        "src": "https://www.meissa.com.tr/wp-content/uploads/2022/05/hakkimizda-0644-670x446.jpg",
+        "source": "https://www.meissa.com.tr/"
+      },
+      {
+        "src": "https://www.meissa.com.tr/wp-content/uploads/2022/05/hakkimizda-0636-670x446.jpg",
+        "source": "https://www.meissa.com.tr/"
+      }
+    ]
+  },
+  "moyt medikal|moyt.com.tr": {
+    "kind": "product",
+    "source": "https://moyt.com.tr/",
+    "photos": [
+      {
+        "src": "https://moyt.com.tr/vitrin/img/p/hk600-1f.webp",
+        "source": "https://moyt.com.tr/"
+      },
+      {
+        "src": "https://moyt.com.tr/vitrin/img/p/ts200-1f.webp",
+        "source": "https://moyt.com.tr/"
+      },
+      {
+        "src": "https://moyt.com.tr/vitrin/img/p/hjm634-1f.webp",
+        "source": "https://moyt.com.tr/"
+      },
+      {
+        "src": "https://moyt.com.tr/storage/kategori/rkl3210-1f.webp",
+        "source": "https://moyt.com.tr/"
+      }
+    ]
+  },
+  "trs prime door|trsprimedoor.com.tr": {
+    "kind": "project",
+    "source": "https://trsprimedoor.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://trsprimedoor.com.tr/wp-content/uploads/2026/02/balikesir-otomatik-kapi.jpeg",
+        "source": "https://trsprimedoor.com.tr/galeri/"
+      },
+      {
+        "src": "https://trsprimedoor.com.tr/wp-content/uploads/2026/02/karesi-otomatik-kepenk.jpeg",
+        "source": "https://trsprimedoor.com.tr/galeri/"
+      }
+    ]
+  },
+  "ozkrom endustriyel mutfak|ozkromendustriyelmutfak.com": {
+    "kind": "product",
+    "source": "https://ozkromendustriyelmutfak.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://ozkromendustriyelmutfak.com/album/ozkromendustriyelmutfak/albumler/-ITE.jpg",
+        "source": "https://ozkromendustriyelmutfak.com/foto-galeri"
+      },
+      {
+        "src": "https://ozkromendustriyelmutfak.com/album/ozkromendustriyelmutfak/albumler/-00i.jpg",
+        "source": "https://ozkromendustriyelmutfak.com/foto-galeri"
+      },
+      {
+        "src": "https://ozkromendustriyelmutfak.com/album/ozkromendustriyelmutfak/albumler/-VcO.jpg",
+        "source": "https://ozkromendustriyelmutfak.com/foto-galeri"
+      },
+      {
+        "src": "https://ozkromendustriyelmutfak.com/album/ozkromendustriyelmutfak/albumler/-l3O.jpg",
+        "source": "https://ozkromendustriyelmutfak.com/foto-galeri"
+      },
+      {
+        "src": "https://ozkromendustriyelmutfak.com/album/ozkromendustriyelmutfak/albumler/-OTq.jpg",
+        "source": "https://ozkromendustriyelmutfak.com/foto-galeri"
+      },
+      {
+        "src": "https://ozkromendustriyelmutfak.com/album/ozkromendustriyelmutfak/albumler/-iL6.jpg",
+        "source": "https://ozkromendustriyelmutfak.com/foto-galeri"
+      }
+    ]
   }
 }

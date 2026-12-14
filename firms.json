@@ -24847,5 +24847,101 @@
       "sr": "Proizvodnja štampanih plastičnih kesa, kesa za dostavu i ambalaže sa zatvaračem."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Cenk Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Iğdır",
+    "location": "Bağlar Mah. Mehmet Akif Ersoy Cad., Ünsallar Apt. No:44, Merkez, Iğdır",
+    "phone": "+90 554 978 66 84",
+    "email": "",
+    "website": "https://cenkrentacar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cenkrentacar.com.tr/storage/galleries/February2021/oG7x7gCDt0Ox83pVd2RE.JPG",
+    "services": {
+      "tr": "Iğdır Merkez’de araç kiralama ve kurumsal filo kiralama.",
+      "en": "Car rental and corporate fleet rental in central Iğdır.",
+      "sr": "Iznajmljivanje automobila i poslovnih voznih parkova u centru Iğdıra."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Meissa · Meysa Tıbbi Cihazlar",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi 16. Cad. No:73, Melikgazi, Kayseri",
+    "phone": "+90 352 503 16 60",
+    "email": "info@meissa.com.tr",
+    "website": "https://www.meissa.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.meissa.com.tr/wp-content/uploads/2022/03/corporate-menu-image-1.jpg",
+    "services": {
+      "tr": "Hasta yatakları, sedyeler ve hastane odası mobilyaları üretimi.",
+      "en": "Manufactures patient beds, stretchers and hospital room furniture.",
+      "sr": "Proizvodnja bolničkih kreveta, nosila i nameštaja za bolničke sobe."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Moyt Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Kayseri",
+    "location": "Anbar Mah. Osman Kavuncu Blv., Ankara Yolu 14. km No:558/A, Kocasinan, Kayseri",
+    "phone": "+90 543 129 57 38",
+    "email": "moyt@moyt.com.tr",
+    "website": "https://moyt.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://moyt.com.tr/vitrin/img/p/hk600-1f.webp",
+    "services": {
+      "tr": "Hasta karyolaları, tekerlekli sandalyeler ve klinik mobilyalar üretir.",
+      "en": "Manufactures patient beds, wheelchairs and clinical furniture.",
+      "sr": "Proizvodi bolničke krevete, invalidska kolica i klinički nameštaj."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Trs Prime Door",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Balıkesir",
+    "location": "Çay Mah. 10008. Sok. No:6D, Karesi, Balıkesir",
+    "phone": "+90 546 736 72 52",
+    "email": "",
+    "website": "https://trsprimedoor.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://trsprimedoor.com.tr/wp-content/uploads/2026/02/balikesir-otomatik-kapi.jpeg",
+    "services": {
+      "tr": "Otomatik kepenk ve kapı sistemleri kurulumu ve teknik servisi.",
+      "en": "Installation and maintenance of automatic doors and roller shutters.",
+      "sr": "Ugradnja i servis automatskih vrata i rolo rešetki."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Özkrom Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "location": "Önder Mah. Çamlıtepe Cad. No:260, Altındağ, Ankara",
+    "phone": "+90 312 348 55 71",
+    "email": "info@ozkromendustriyelmutfak.com",
+    "website": "https://ozkromendustriyelmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozkromendustriyelmutfak.com/album/ozkromendustriyelmutfak/albumler/-ITE.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, pişirme ve soğutma üniteleri ile anahtar teslim mutfak kurulumu.",
+      "en": "Commercial kitchen equipment, cooking and refrigeration units, and turnkey kitchen installations.",
+      "sr": "Profesionalna kuhinjska oprema, jedinice za kuvanje i hlađenje i ugradnja kuhinja po sistemu ključ u ruke."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
