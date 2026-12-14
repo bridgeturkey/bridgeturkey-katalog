@@ -36145,5 +36145,67 @@
         "source": "https://www.solmazbranda.com/"
       }
     ]
+  },
+  "canakkale peyzaj|canakkalepeyzaj.com.tr": {
+    "kind": "project",
+    "source": "https://canakkalepeyzaj.com.tr/",
+    "photos": [
+      {
+        "src": "https://canakkalepeyzaj.com.tr/tema/genel/uploads/slider/5-tam-cim-sonra.jpg",
+        "source": "https://canakkalepeyzaj.com.tr/"
+      },
+      {
+        "src": "https://canakkalepeyzaj.com.tr/tema/genel/uploads/slider/rulo-cim-uygulama.jpg",
+        "source": "https://canakkalepeyzaj.com.tr/"
+      },
+      {
+        "src": "https://canakkalepeyzaj.com.tr/tema/genel/uploads/sayfalar/yazl%C4%B1k-cim-villa.jpg",
+        "source": "https://canakkalepeyzaj.com.tr/"
+      }
+    ]
+  },
+  "gemba elektronik|gembaelektronik.com": {
+    "kind": "project",
+    "source": "https://gembaelektronik.com/",
+    "photos": [
+      {
+        "src": "https://gembaelektronik.com/Images/Sliders/35c096a7-b15b-4876-8371-429741ce8c5e8320EC92-832D-4FC2-9CFA-F5BBDC359A88.jpeg",
+        "source": "https://gembaelektronik.com/"
+      },
+      {
+        "src": "https://gembaelektronik.com/Images/Sliders/3607f6b5-69d9-452a-b586-a9124bbe6738CA9B7C72-01A4-4146-9D38-8ABA9355CB1E.jpeg",
+        "source": "https://gembaelektronik.com/"
+      }
+    ]
+  },
+  "estilo moda tekstil|estilomodatekstil.com.tr": {
+    "kind": "project",
+    "source": "https://www.estilomodatekstil.com.tr/uretim_tesisimiz.html",
+    "photos": [
+      {
+        "src": "https://www.estilomodatekstil.com.tr/images/galeri/Estilo-Moda-Tekstil9_13_362_5574_52499_400404.jpeg",
+        "source": "https://www.estilomodatekstil.com.tr/uretim_tesisimiz.html"
+      },
+      {
+        "src": "https://www.estilomodatekstil.com.tr/images/galeri/Estilo-Moda-Tekstil6_79_702_2023_71994_51992.jpeg",
+        "source": "https://www.estilomodatekstil.com.tr/uretim_tesisimiz.html"
+      },
+      {
+        "src": "https://www.estilomodatekstil.com.tr/images/galeri/Estilo-Moda-Tekstil0_81_397_1036_30342_689508.jpeg",
+        "source": "https://www.estilomodatekstil.com.tr/uretim_tesisimiz.html"
+      },
+      {
+        "src": "https://www.estilomodatekstil.com.tr/images/galeri/Estilo-Moda-Tekstil9_67_66_4887_59634_590656.jpeg",
+        "source": "https://www.estilomodatekstil.com.tr/uretim_tesisimiz.html"
+      },
+      {
+        "src": "https://www.estilomodatekstil.com.tr/images/galeri/Estilo-Moda-Tekstil7_95_393_7538_81945_616394.jpeg",
+        "source": "https://www.estilomodatekstil.com.tr/uretim_tesisimiz.html"
+      },
+      {
+        "src": "https://www.estilomodatekstil.com.tr/images/galeri/Estilo-Moda-Tekstil4_56_707_2708_26533_162886.jpeg",
+        "source": "https://www.estilomodatekstil.com.tr/uretim_tesisimiz.html"
+      }
+    ]
   }
 }

@@ -25054,5 +25054,61 @@
       "en": "Manufactures, installs and services awnings, pergolas and vehicle covers in İskenderun.",
       "sr": "Proizvodnja, montaža i održavanje tendi, pergola i cerada za vozila u İskenderunu."
     }
+  },
+  {
+    "name": "Çanakkale Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Çanakkale",
+    "location": "Çanakkale",
+    "phone": "+90 535 869 47 75",
+    "email": "info@canakkalepeyzaj.com.tr",
+    "website": "https://canakkalepeyzaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canakkalepeyzaj.com.tr/tema/genel/uploads/slider/5-tam-cim-sonra.jpg",
+    "services": {
+      "tr": "Bahçe peyzajı, rulo çim uygulaması ve otomatik sulama.",
+      "en": "Garden landscaping, turf installation and automatic irrigation.",
+      "sr": "Uređenje vrtova, postavljanje travnih tepiha i automatsko zalivanje."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Gemba Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Nevşehir",
+    "location": "Nevşehir OSB 3. Cad. No:2/1, Merkez, Nevşehir",
+    "phone": "+90 216 411 00 10",
+    "email": "info@gembaelektronik.com",
+    "website": "https://gembaelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gembaelektronik.com/Images/Sliders/35c096a7-b15b-4876-8371-429741ce8c5e8320EC92-832D-4FC2-9CFA-F5BBDC359A88.jpeg",
+    "services": {
+      "tr": "Elektronik kart dizgi ve montaj hizmetleri (SMT).",
+      "en": "Electronic circuit board assembly services (SMT).",
+      "sr": "Usluge montaže elektronskih ploča (SMT)."
+    }
+  },
+  {
+    "name": "Estilo Moda Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tokat",
+    "location": "Gazi Osman Paşa Mah. Kolej Sok. No:2/A, Turhal, Tokat",
+    "phone": "+90 356 276 88 82",
+    "email": "info@estilomodatekstil.com.tr",
+    "website": "https://www.estilomodatekstil.com.tr/hakkimizda.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.estilomodatekstil.com.tr/images/galeri/Estilo-Moda-Tekstil9_13_362_5574_52499_400404.jpeg",
+    "services": {
+      "tr": "Hazır giyim üretimi.",
+      "en": "Ready-to-wear garment manufacturing.",
+      "sr": "Proizvodnja gotove odeće."
+    },
+    "sector_sr": "Tekstil i odeća"
   }
 ]
