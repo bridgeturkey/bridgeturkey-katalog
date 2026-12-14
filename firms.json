@@ -26213,5 +26213,79 @@
       "en": "Designs, manufactures and installs made-to-measure kitchen cabinetry for homes.",
       "sr": "Projektovanje, proizvodnja i ugradnja kuhinjskih elemenata po meri za stambene objekte."
     }
+  },
+  {
+    "name": "Haser Otomat CNC Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Manisa",
+    "location": "75. Yıl Mah. 5315 Sok. No:60/A, Yunusemre, Manisa",
+    "phone": "+90 236 233 00 88",
+    "email": "info@haserotomat.com",
+    "website": "https://www.haserotomat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.haserotomat.com/img/hero.jpg",
+    "services": {
+      "tr": "CNC torna, talaşlı imalat ve özel sanayi parçaları üretimi.",
+      "en": "CNC turning, machining and custom industrial part production.",
+      "sr": "CNC struganje, mašinska obrada i proizvodnja industrijskih delova po meri."
+    }
+  },
+  {
+    "name": "Çorum Yumurta",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çorum",
+    "location": "Akkent Mah. Ankara Yolu Blv. No:6, Merkez, Çorum",
+    "phone": "+90 364 235 01 63",
+    "email": "info@corumyumurta.com",
+    "website": "https://corumyumurta.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://corumyumurta.com/media/tasnif9.webp",
+    "services": {
+      "tr": "Yumurta paketleme, depolama ve dağıtım.",
+      "en": "Egg packing, storage and distribution.",
+      "sr": "Pakovanje, skladištenje i distribucija jaja."
+    }
+  },
+  {
+    "name": "Duman Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İstanbul",
+    "location": "Oruç Reis Mah. Şehit Cevdet Cad. No:16/A, Esenler, İstanbul",
+    "phone": "+90 212 431 30 93",
+    "email": "info@dumankepenk.com.tr",
+    "website": "https://www.dumankepenk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dumankepenk.com.tr/wp-content/uploads/2024/03/duman-kepenk-15.jpg",
+    "services": {
+      "tr": "Mağaza ve iş yerleri için otomatik kepenk sistemleri ve montaj.",
+      "en": "Automatic rolling shutter systems and installation for shops and businesses.",
+      "sr": "Automatske roletne i montaža za prodavnice i poslovne objekte."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Çınar Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Tepeüstü Mah. Alemdağ Cad. Öztürk Sok. No:6, Ümraniye, İstanbul",
+    "phone": "+90 537 440 10 90",
+    "email": "",
+    "website": "https://cinarendustriyelmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cinarendustriyelmutfak.com/assets/img/poster-isler.jpg",
+    "services": {
+      "tr": "Ölçüye özel paslanmaz mutfak ekipmanları ve profesyonel mutfak kurulumu.",
+      "en": "Made-to-measure stainless steel kitchen equipment and professional kitchen installation.",
+      "sr": "Inoks kuhinjska oprema po meri i montaža profesionalnih kuhinja."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

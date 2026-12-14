@@ -37501,5 +37501,113 @@
         "source": "https://www.ekolaymutfak.com/ekolay-mutfak-uretim.html"
       }
     ]
+  },
+  "haser otomat cnc makina|haserotomat.com": {
+    "kind": "product",
+    "source": "https://www.haserotomat.com/#galeri",
+    "photos": [
+      {
+        "src": "https://www.haserotomat.com/img/hero.jpg",
+        "source": "https://www.haserotomat.com/#galeri"
+      },
+      {
+        "src": "https://www.haserotomat.com/img/parca.webp",
+        "source": "https://www.haserotomat.com/#galeri"
+      },
+      {
+        "src": "https://www.haserotomat.com/img/m1.webp",
+        "source": "https://www.haserotomat.com/#galeri"
+      },
+      {
+        "src": "https://www.haserotomat.com/img/p2.webp",
+        "source": "https://www.haserotomat.com/#galeri"
+      },
+      {
+        "src": "https://www.haserotomat.com/img/p7.webp",
+        "source": "https://www.haserotomat.com/#galeri"
+      },
+      {
+        "src": "https://www.haserotomat.com/img/p10.webp",
+        "source": "https://www.haserotomat.com/#galeri"
+      }
+    ]
+  },
+  "corum yumurta|corumyumurta.com": {
+    "kind": "project",
+    "source": "https://corumyumurta.com/galeri",
+    "photos": [
+      {
+        "src": "https://corumyumurta.com/media/tasnif9.webp",
+        "source": "https://corumyumurta.com/galeri"
+      },
+      {
+        "src": "https://corumyumurta.com/media/depo3.webp",
+        "source": "https://corumyumurta.com/galeri"
+      },
+      {
+        "src": "https://corumyumurta.com/media/depo21.webp",
+        "source": "https://corumyumurta.com/galeri"
+      },
+      {
+        "src": "https://corumyumurta.com/media/genel-depo-d-grnt.webp",
+        "source": "https://corumyumurta.com/galeri"
+      },
+      {
+        "src": "https://corumyumurta.com/media/tasnif-k-2.webp",
+        "source": "https://corumyumurta.com/galeri"
+      },
+      {
+        "src": "https://corumyumurta.com/media/y-tr.webp",
+        "source": "https://corumyumurta.com/galeri"
+      }
+    ]
+  },
+  "duman kepenk|dumankepenk.com.tr": {
+    "kind": "project",
+    "source": "https://www.dumankepenk.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.dumankepenk.com.tr/wp-content/uploads/2024/03/duman-kepenk-15.jpg",
+        "source": "https://www.dumankepenk.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.dumankepenk.com.tr/wp-content/uploads/2024/03/duman-kepenk-38.jpg",
+        "source": "https://www.dumankepenk.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.dumankepenk.com.tr/wp-content/uploads/2024/03/duman-kepenk-5.jpg",
+        "source": "https://www.dumankepenk.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.dumankepenk.com.tr/wp-content/uploads/2024/03/duman-kepenk-8.jpg",
+        "source": "https://www.dumankepenk.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.dumankepenk.com.tr/wp-content/uploads/2024/03/duman-kepenk-23.jpg",
+        "source": "https://www.dumankepenk.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.dumankepenk.com.tr/wp-content/uploads/2024/03/duman-kepenk-22.jpg",
+        "source": "https://www.dumankepenk.com.tr/galeri/"
+      }
+    ]
+  },
+  "cinar endustriyel mutfak|cinarendustriyelmutfak.com": {
+    "kind": "project",
+    "source": "https://cinarendustriyelmutfak.com/galeri/",
+    "photos": [
+      {
+        "src": "https://cinarendustriyelmutfak.com/assets/img/poster-isler.jpg",
+        "source": "https://cinarendustriyelmutfak.com/galeri/"
+      },
+      {
+        "src": "https://cinarendustriyelmutfak.com/assets/img/ic-mutfak.jpg",
+        "source": "https://cinarendustriyelmutfak.com/galeri/"
+      },
+      {
+        "src": "https://cinarendustriyelmutfak.com/assets/img/ic-depo.jpg",
+        "source": "https://cinarendustriyelmutfak.com/galeri/"
+      }
+    ]
   }
 }
