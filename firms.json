@@ -25597,5 +25597,153 @@
       "sr": "Oprema od nerđajućeg čelika za kuvanje, pripremu i hlađenje u profesionalnim kuhinjama."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Electrocod",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Mersin",
+    "location": "Batıkent Mah. 2645. Sok. Dükkan No:2, Yenişehir, Mersin",
+    "phone": "+90 506 554 50 59",
+    "email": "",
+    "website": "https://www.electrocod.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.electrocod.com/images/og-electrocod.jpg",
+    "services": {
+      "tr": "Elektronik kart tasarımı, güç elektroniği, üretim ve montaj hizmetleri.",
+      "en": "Circuit-board design, power electronics, manufacturing and assembly services.",
+      "sr": "Projektovanje elektronskih ploča, energetska elektronika, proizvodnja i montaža."
+    }
+  },
+  {
+    "name": "Kirpi Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "İvedik OSB 1495. Cad., Eksen İş Merkezi A Blok No:47, Yenimahalle, Ankara",
+    "phone": "+90 542 105 68 64",
+    "email": "",
+    "website": "https://www.kirpielektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/3dfcd6_c45b5cf4af094c148ec95ca5d7e792d4~mv2.jpeg",
+    "services": {
+      "tr": "Elektronik kartlar için SMD dizgi ve montaj hizmetleri.",
+      "en": "Surface-mount assembly and production services for electronic boards.",
+      "sr": "Usluge SMD montaže i izrade elektronskih ploča."
+    }
+  },
+  {
+    "name": "AF Engineering",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kocaeli",
+    "location": "Karadenizliler Mah. Hacıbekir Sok. No:14/1, Başiskele, Kocaeli",
+    "phone": "+90 532 501 29 34",
+    "email": "info@afengineering.com.tr",
+    "website": "https://afengineering.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://afengineering.com.tr/assets/img/tesis-panorama-1600.webp",
+    "services": {
+      "tr": "Endüstriyel makine ve proses ekipmanı tasarımı, imalatı ve montajı.",
+      "en": "Design, manufacture and installation of industrial machinery and process equipment.",
+      "sr": "Projektovanje, proizvodnja i montaža industrijskih mašina i procesne opreme."
+    }
+  },
+  {
+    "name": "Erdu Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Ankara",
+    "location": "Ulubey Mah. Yapıcı Cad. No:68/4, Altındağ, Ankara",
+    "phone": "+90 546 655 74 77",
+    "email": "iletisim@erdumobilya.com",
+    "website": "https://erdumobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erdumobilya.com/wp-content/uploads/2026/07/15_HARPERS_COFFEE-BEYTEPE_1.jpeg",
+    "services": {
+      "tr": "Konutlar, oteller ve ticari mekânlar için özel ölçü mobilya üretimi ve uygulama.",
+      "en": "Custom-made furniture production and installation for homes, hotels and commercial spaces.",
+      "sr": "Izrada i ugradnja nameštaja po meri za domove, hotele i poslovne prostore."
+    }
+  },
+  {
+    "name": "West Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Samsun",
+    "location": "Samsun",
+    "phone": "+90 544 773 65 23",
+    "email": "info@westpeyzaj.com",
+    "website": "https://westpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://westpeyzaj.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-27-at-17.02.20.jpeg",
+    "services": {
+      "tr": "Peyzaj tasarımı ve uygulaması, rulo çim, bitkilendirme ve otomatik sulama.",
+      "en": "Landscape design and installation, roll turf, planting and automatic irrigation.",
+      "sr": "Projektovanje i uređenje pejzaža, travni busen, sadnja i automatsko navodnjavanje."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Mega-Tek Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "İzmir",
+    "location": "Ulukent Sanayi Bölgesi 10008. Sok. No:1/B, Menemen, İzmir",
+    "phone": "+90 232 461 04 04",
+    "email": "info@megatekotomotiv.com",
+    "website": "https://www.megatekotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.megatekotomotiv.com/images/galeri/galeri_1.jpg",
+    "services": {
+      "tr": "Otomotiv yedek parçalarının toptan ve perakende satışı.",
+      "en": "Wholesale and retail sales of automotive spare parts.",
+      "sr": "Veleprodaja i maloprodaja rezervnih delova za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Fırat Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Horozluhan Mah. Güven Cad., Uzman Sanayi Sitesi No:83, Selçuklu, Konya",
+    "phone": "+90 332 238 60 50",
+    "email": "bilgi@firatotomotiv.com",
+    "website": "https://www.firatotomotiv.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.firatotomotiv.com/UserFiles/PhotoGallery/33/nasbxuvx.jpg",
+    "services": {
+      "tr": "Otomotiv yedek parçaları ve araç elektrik kabloları tedariki.",
+      "en": "Supply of automotive spare parts and vehicle electrical cables.",
+      "sr": "Snabdevanje rezervnim delovima i električnim kablovima za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Yepar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Adana",
+    "location": "Yeşiloba Mah. 46211. Sok., Sanayi Sitesi No:6/8, Seyhan, Adana",
+    "phone": "+90 322 429 47 37",
+    "email": "info@yeparotomotiv.com.tr",
+    "website": "https://www.yeparotomotiv.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yeparotomotiv.com.tr/Uploads/FotoGaleri/e99f4239-56b0-4c11-92e0-5e6afc755698.jpg",
+    "services": {
+      "tr": "Talaşlı imalatla otomotiv bağlantı parçaları, kasnaklar ve iş makinesi bileşenleri üretimi.",
+      "en": "Machining of automotive fittings, pulleys and components for industrial vehicles.",
+      "sr": "Mašinska obrada automobilskih spojnih delova, remenica i komponenti za radna vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]

@@ -36791,5 +36791,165 @@
         "source": "https://www.urinoksmutfak.com/"
       }
     ]
+  },
+  "electrocod|electrocod.com": {
+    "kind": "project",
+    "source": "https://www.electrocod.com/",
+    "photos": [
+      {
+        "src": "https://www.electrocod.com/images/og-electrocod.jpg",
+        "source": "https://www.electrocod.com/"
+      },
+      {
+        "src": "https://www.electrocod.com/images/tesis-atolye-1440.jpg",
+        "source": "https://www.electrocod.com/"
+      },
+      {
+        "src": "https://www.electrocod.com/images/tesis-depo-859.jpg",
+        "source": "https://www.electrocod.com/"
+      },
+      {
+        "src": "https://www.electrocod.com/images/tesis-test-1120.jpg",
+        "source": "https://www.electrocod.com/"
+      }
+    ]
+  },
+  "kirpi elektronik|kirpielektronik.com": {
+    "kind": "product",
+    "source": "https://www.kirpielektronik.com/about",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/3dfcd6_c45b5cf4af094c148ec95ca5d7e792d4~mv2.jpeg",
+        "source": "https://www.kirpielektronik.com/about"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/3dfcd6_5051b341cd7f4fbeb7db369922ffd66a~mv2.jpeg",
+        "source": "https://www.kirpielektronik.com/about"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/3dfcd6_8717be096f0d42ce814c574f9094baff~mv2.jpeg",
+        "source": "https://www.kirpielektronik.com/about"
+      }
+    ]
+  },
+  "af engineering|afengineering.com.tr": {
+    "kind": "project",
+    "source": "https://afengineering.com.tr/tr/kurumsal/uretim-tesisi/",
+    "photos": [
+      {
+        "src": "https://afengineering.com.tr/assets/img/tesis-panorama-1600.webp",
+        "source": "https://afengineering.com.tr/tr/kurumsal/uretim-tesisi/"
+      },
+      {
+        "src": "https://afengineering.com.tr/assets/img/hero-tank-1600.webp",
+        "source": "https://afengineering.com.tr/tr/kurumsal/uretim-tesisi/"
+      },
+      {
+        "src": "https://afengineering.com.tr/assets/img/atolye-torna-1920.webp",
+        "source": "https://afengineering.com.tr/tr/kurumsal/uretim-tesisi/"
+      },
+      {
+        "src": "https://afengineering.com.tr/assets/img/atolye-takim-1920.webp",
+        "source": "https://afengineering.com.tr/tr/kurumsal/uretim-tesisi/"
+      }
+    ]
+  },
+  "erdu mobilya|erdumobilya.com": {
+    "kind": "project",
+    "source": "https://erdumobilya.com/projelerimiz/restaurant-cafe-projeleri/",
+    "photos": [
+      {
+        "src": "https://erdumobilya.com/wp-content/uploads/2026/07/15_HARPERS_COFFEE-BEYTEPE_1.jpeg",
+        "source": "https://erdumobilya.com/projelerimiz/restaurant-cafe-projeleri/"
+      },
+      {
+        "src": "https://erdumobilya.com/wp-content/uploads/2026/07/13_BIG_CHEFS-BAKU_1.jpeg",
+        "source": "https://erdumobilya.com/projelerimiz/restaurant-cafe-projeleri/"
+      },
+      {
+        "src": "https://erdumobilya.com/wp-content/uploads/2026/07/10_SIMPLE_CHOCOLATE_ve_DRINK-BEYTEPE_1-1.jpeg",
+        "source": "https://erdumobilya.com/projelerimiz/restaurant-cafe-projeleri/"
+      },
+      {
+        "src": "https://erdumobilya.com/wp-content/uploads/2026/07/14_YILDIZ_ASPAVA-CUKURAMBAR_2.jpeg",
+        "source": "https://erdumobilya.com/projelerimiz/restaurant-cafe-projeleri/"
+      }
+    ]
+  },
+  "west peyzaj|westpeyzaj.com": {
+    "kind": "project",
+    "source": "https://westpeyzaj.com/projeler/ordu-villa-bahcesi-peyzaj-uygulamasi/",
+    "photos": [
+      {
+        "src": "https://westpeyzaj.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-27-at-17.02.20.jpeg",
+        "source": "https://westpeyzaj.com/projeler/ordu-villa-bahcesi-peyzaj-uygulamasi/"
+      },
+      {
+        "src": "https://westpeyzaj.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-27-at-17.02.20-1-768x1024.jpeg",
+        "source": "https://westpeyzaj.com/projeler/ordu-villa-bahcesi-peyzaj-uygulamasi/"
+      }
+    ]
+  },
+  "mega-tek otomotiv|megatekotomotiv.com": {
+    "kind": "project",
+    "source": "https://www.megatekotomotiv.com/fotogaleri.html",
+    "photos": [
+      {
+        "src": "https://www.megatekotomotiv.com/images/galeri/galeri_1.jpg",
+        "source": "https://www.megatekotomotiv.com/fotogaleri.html"
+      },
+      {
+        "src": "https://www.megatekotomotiv.com/images/galeri/galeri_2.jpg",
+        "source": "https://www.megatekotomotiv.com/fotogaleri.html"
+      },
+      {
+        "src": "https://www.megatekotomotiv.com/images/galeri/galeri_4.jpg",
+        "source": "https://www.megatekotomotiv.com/fotogaleri.html"
+      }
+    ]
+  },
+  "firat otomotiv|firatotomotiv.com": {
+    "kind": "project",
+    "source": "https://www.firatotomotiv.com/tr/foto-galeri~87/i%C5%9Fyerimiz~33",
+    "photos": [
+      {
+        "src": "https://www.firatotomotiv.com/UserFiles/PhotoGallery/33/nasbxuvx.jpg",
+        "source": "https://www.firatotomotiv.com/tr/foto-galeri~87/i%C5%9Fyerimiz~33"
+      },
+      {
+        "src": "https://www.firatotomotiv.com/UserFiles/PhotoGallery/33/w1ey3xvx.jpg",
+        "source": "https://www.firatotomotiv.com/tr/foto-galeri~87/i%C5%9Fyerimiz~33"
+      },
+      {
+        "src": "https://www.firatotomotiv.com/UserFiles/PhotoGallery/33/m054iy5a.jpg",
+        "source": "https://www.firatotomotiv.com/tr/foto-galeri~87/i%C5%9Fyerimiz~33"
+      },
+      {
+        "src": "https://www.firatotomotiv.com/UserFiles/PhotoGallery/33/faka1zfj.jpg",
+        "source": "https://www.firatotomotiv.com/tr/foto-galeri~87/i%C5%9Fyerimiz~33"
+      }
+    ]
+  },
+  "yepar otomotiv|yeparotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://www.yeparotomotiv.com.tr/FotoGaleri.aspx?Id=3",
+    "photos": [
+      {
+        "src": "https://www.yeparotomotiv.com.tr/Uploads/FotoGaleri/e99f4239-56b0-4c11-92e0-5e6afc755698.jpg",
+        "source": "https://www.yeparotomotiv.com.tr/FotoGaleri.aspx?Id=3"
+      },
+      {
+        "src": "https://www.yeparotomotiv.com.tr/Uploads/FotoGaleri/9c7ae6f9-e087-407e-957b-19d5c79c82f5.jpg",
+        "source": "https://www.yeparotomotiv.com.tr/FotoGaleri.aspx?Id=3"
+      },
+      {
+        "src": "https://www.yeparotomotiv.com.tr/Uploads/FotoGaleri/328ee3fb-78ca-4fd6-83fb-1c7cd3e9fbca.jpg",
+        "source": "https://www.yeparotomotiv.com.tr/FotoGaleri.aspx?Id=3"
+      },
+      {
+        "src": "https://www.yeparotomotiv.com.tr/Uploads/FotoGaleri/95db9ba9-1ebc-461e-9494-8efcb4020bfa.jpg",
+        "source": "https://www.yeparotomotiv.com.tr/FotoGaleri.aspx?Id=3"
+      }
+    ]
   }
 }
