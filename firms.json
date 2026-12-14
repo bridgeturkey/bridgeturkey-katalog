@@ -24586,5 +24586,138 @@
       "sr": "Proizvodnja jednokratnog medicinskog tekstila, hirurških mantila i prekrivki."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Huzur Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Denizli",
+    "location": "15 Mayıs Mah. Atatürk Cad. No:23/A, Pamukkale, Denizli",
+    "phone": "+90 544 483 42 56",
+    "email": "",
+    "website": "https://www.huzurrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.huzurrentacar.com/assets/ofis-cephe.jpg",
+    "services": {
+      "tr": "Denizli Pamukkale ofisinden günlük ve aylık araç kiralama.",
+      "en": "Daily and monthly car rental from its office in Pamukkale, Denizli.",
+      "sr": "Dnevni i mesečni najam vozila iz poslovnice u Pamukkaleu, Denizli."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Pamukkale"
+  },
+  {
+    "name": "Ötüken Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Giresun",
+    "location": "Hacı Siyam Mah. Fatih Cad. No:157/B, Merkez, Giresun",
+    "phone": "+90 454 216 26 28",
+    "email": "",
+    "website": "https://www.otukenrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.otukenrentacar.com/Upload/Arac/Buyuk/638531096007998389-rd_20.jpeg",
+    "services": {
+      "tr": "Giresun Merkez ofisinden günlük araç kiralama.",
+      "en": "Daily car rental from its office in central Giresun.",
+      "sr": "Dnevni najam vozila iz poslovnice u centru Giresuna."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Aktek · Intouch",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "location": "Atatürk Plastik OSB Mah. 7. Cad. No:18, Menemen Plastik İhtisas OSB, Menemen, İzmir",
+    "phone": "+90 537 521 55 91",
+    "email": "admin@aktekteknoloji.com",
+    "website": "https://www.aktekteknoloji.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.intouch.com.tr/assets/images/factory/factory-main-1775299875.webp",
+    "services": {
+      "tr": "Menemen tesisinde taşınabilir şarj cihazı, şarj adaptörü ve bağlantı kablosu üretimi.",
+      "en": "Manufactures power banks, chargers and connection cables at its Menemen plant.",
+      "sr": "Proizvodnja prenosivih baterija, punjača i priključnih kablova u pogonu u Menemenu."
+    }
+  },
+  {
+    "name": "Emek İnovatif Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Tekirdağ",
+    "location": "Osman Uzun Cad. No:25, Veliköy OSB, Çerkezköy, Tekirdağ",
+    "phone": "+90 282 746 13 44",
+    "email": "info@emekinovatif.com.tr",
+    "website": "https://emekinovatif.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emekinovatif.com.tr/vendor/img/emek1.jpg",
+    "services": {
+      "tr": "Çerkezköy tesisinde LED televizyon ve küçük elektrikli ev aletleri üretimi.",
+      "en": "Manufactures LED televisions and small electrical appliances at its Çerkezköy plant.",
+      "sr": "Proizvodnja LED televizora i malih električnih kućnih aparata u pogonu u Çerkezköyu."
+    }
+  },
+  {
+    "name": "Monotech",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Antalya",
+    "location": "Kepez Mah. 3189/9 Sok. No:13, Yeşil Antalya Sanayi Sitesi, Kepez, Antalya",
+    "phone": "+90 242 221 44 65",
+    "email": "info@monotech.com.tr",
+    "website": "https://monotech.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://monotech.com.tr/img/slider/lusso.webp",
+    "services": {
+      "tr": "Otel ve restoranlara özel açık büfe üniteleri tasarımı ve üretimi.",
+      "en": "Designs and manufactures custom buffet units for hotels and restaurants.",
+      "sr": "Projektovanje i proizvodnja bife linija po meri za hotele i restorane."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Dekor Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Mersin",
+    "location": "Osmaniye Mah. Av. Ahmet Boz Cad. No:8/A, Akbulut Apt. Altı, Toroslar, Mersin",
+    "phone": "+90 544 289 14 70",
+    "email": "",
+    "website": "https://www.dekorkepenk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dekorkepenk.com.tr/wp-content/uploads/0004.jpg",
+    "services": {
+      "tr": "Otomatik kepenk, yana kayar kapı ve fotoselli kapı sistemleri uygulamaları.",
+      "en": "Installation of automatic shutters, sliding doors and sensor-operated doors.",
+      "sr": "Ugradnja automatskih roletni, kliznih vrata i vrata sa senzorima."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "YSM Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Kocaeli",
+    "location": "Yeniköy, Kocaeli Üniversitesi Teknoparkı A5, Başiskele, Kocaeli",
+    "phone": "+90 262 341 40 04",
+    "email": "ysm@ysm.com.tr",
+    "website": "https://www.ysm.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ysm.com.tr/wp-content/uploads/2014/09/1656002_978576142158366_1783657335163554117_n-630x472.jpg",
+    "services": {
+      "tr": "Kurumsal bulut yazılımları, proje yönetimi ve müşteri ilişkileri yönetimi çözümleri.",
+      "en": "Cloud business software for project and customer relationship management.",
+      "sr": "Poslovni softver u oblaku za upravljanje projektima i odnosima sa klijentima."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]

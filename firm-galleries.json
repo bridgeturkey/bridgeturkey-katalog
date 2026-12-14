@@ -35651,5 +35651,123 @@
         "source": "https://akmeda.com/"
       }
     ]
+  },
+  "huzur rent a car|huzurrentacar.com": {
+    "kind": "project",
+    "source": "https://www.huzurrentacar.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.huzurrentacar.com/assets/ofis-cephe.jpg",
+        "source": "https://www.huzurrentacar.com/galeri/"
+      },
+      {
+        "src": "https://www.huzurrentacar.com/assets/ofis-genel.jpg",
+        "source": "https://www.huzurrentacar.com/galeri/"
+      },
+      {
+        "src": "https://www.huzurrentacar.com/assets/ofis-dis.jpg",
+        "source": "https://www.huzurrentacar.com/galeri/"
+      }
+    ]
+  },
+  "otuken rent a car|otukenrentacar.com": {
+    "kind": "project",
+    "source": "https://www.otukenrentacar.com/renault-taliant-10-turbo-benzin-otomatik/19/AracDetay",
+    "photos": [
+      {
+        "src": "https://www.otukenrentacar.com/Upload/Arac/Buyuk/638531096007998389-rd_20.jpeg",
+        "source": "https://www.otukenrentacar.com/renault-taliant-10-turbo-benzin-otomatik/19/AracDetay"
+      },
+      {
+        "src": "https://www.otukenrentacar.com/Upload/Arac/Buyuk/638531096275977074-rd_47.jpeg",
+        "source": "https://www.otukenrentacar.com/renault-taliant-10-turbo-benzin-otomatik/19/AracDetay"
+      }
+    ]
+  },
+  "aktek · intouch|aktekteknoloji.com": {
+    "kind": "project",
+    "source": "https://www.intouch.com.tr/factory.php",
+    "photos": [
+      {
+        "src": "https://www.intouch.com.tr/assets/images/factory/factory-main-1775299875.webp",
+        "source": "https://www.intouch.com.tr/factory.php"
+      }
+    ]
+  },
+  "emek inovatif elektronik|emekinovatif.com.tr": {
+    "kind": "project",
+    "source": "https://emekinovatif.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://emekinovatif.com.tr/vendor/img/emek1.jpg",
+        "source": "https://emekinovatif.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://emekinovatif.com.tr/vendor/img/emek2.jpg",
+        "source": "https://emekinovatif.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://emekinovatif.com.tr/vendor/img/emek3.jpg",
+        "source": "https://emekinovatif.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "monotech|monotech.com.tr": {
+    "kind": "project",
+    "source": "https://monotech.com.tr/",
+    "photos": [
+      {
+        "src": "https://monotech.com.tr/img/slider/lusso.webp",
+        "source": "https://monotech.com.tr/"
+      },
+      {
+        "src": "https://monotech.com.tr/img/slider/ethno.webp",
+        "source": "https://monotech.com.tr/"
+      },
+      {
+        "src": "https://monotech.com.tr/img/slider/labranda.webp",
+        "source": "https://monotech.com.tr/"
+      },
+      {
+        "src": "https://monotech.com.tr/img/slider/palomaorenda.webp",
+        "source": "https://monotech.com.tr/"
+      },
+      {
+        "src": "https://monotech.com.tr/img/slider/royalwings2.webp",
+        "source": "https://monotech.com.tr/"
+      },
+      {
+        "src": "https://monotech.com.tr/img/slider/seginus1.webp",
+        "source": "https://monotech.com.tr/"
+      }
+    ]
+  },
+  "dekor kepenk|dekorkepenk.com.tr": {
+    "kind": "project",
+    "source": "https://www.dekorkepenk.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.dekorkepenk.com.tr/wp-content/uploads/0004.jpg",
+        "source": "https://www.dekorkepenk.com.tr/"
+      },
+      {
+        "src": "https://www.dekorkepenk.com.tr/wp-content/uploads/0005.jpg",
+        "source": "https://www.dekorkepenk.com.tr/"
+      },
+      {
+        "src": "https://www.dekorkepenk.com.tr/wp-content/uploads/0006.jpg",
+        "source": "https://www.dekorkepenk.com.tr/"
+      }
+    ]
+  },
+  "ysm yazilim|ysm.com.tr": {
+    "kind": "project",
+    "source": "https://www.ysm.com.tr/ysm-yazilim-santek-14-sanayi-ve-teknoloji-fuarinda/",
+    "photos": [
+      {
+        "src": "https://www.ysm.com.tr/wp-content/uploads/2014/09/1656002_978576142158366_1783657335163554117_n-630x472.jpg",
+        "source": "https://www.ysm.com.tr/ysm-yazilim-santek-14-sanayi-ve-teknoloji-fuarinda/"
+      }
+    ]
   }
 }
