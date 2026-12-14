@@ -25540,5 +25540,62 @@
       "en": "Design, manufacture and installation of illuminated signs, channel letters, pylons and exhibition stands.",
       "sr": "Projektovanje, izrada i montaža svetlećih reklama, 3D slova, reklamnih pilona i sajamskih štandova."
     }
+  },
+  {
+    "name": "EDC Çağlayan Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Gaziantep",
+    "location": "Değirmiçem Mah. Prof. Muammer Aksoy Blv. No:26/69, Şehitkamil, Gaziantep",
+    "phone": "+90 532 064 08 27",
+    "email": "",
+    "website": "https://www.edccaglayan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.edccaglayan.com.tr/images/galeri/4.jpeg",
+    "services": {
+      "tr": "Komple ve parsiyel uluslararası kara taşımacılığı ile proje lojistiği.",
+      "en": "International full and partial truckload freight and project logistics.",
+      "sr": "Kompletni i zbirni međunarodni drumski prevoz i projektna logistika."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Halhallı Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ankara",
+    "location": "Çayyolu Mah. 2673. Cad. No:38/29, Çankaya, Ankara",
+    "phone": "+90 312 502 83 06",
+    "email": "",
+    "website": "https://www.halhallilojistik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.halhallilojistik.com/assets/images/fleet/lineup.webp",
+    "services": {
+      "tr": "Ankara merkezli tanker ve çekici filosu, sahaya su taşımacılığı ve sulama desteği.",
+      "en": "Ankara-based fleet of tankers and tractor units for water transport and on-site watering.",
+      "sr": "Flota cisterni i tegljača iz Ankare za prevoz vode i zalivanje na terenu."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Urinoks Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "location": "Gültepe Mah. Plevne Cad. No:31/B, Altındağ, Ankara",
+    "phone": "+90 537 012 97 87",
+    "email": "urinoksmutfak@gmail.com",
+    "website": "https://www.urinoksmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.urinoksmutfak.com/wp-content/uploads/2025/12/urinoks-endustriyel-mutfak-pisiriciler-soguk-oda-hastane-camasirhane-ekipmanlari-2.jpeg",
+    "services": {
+      "tr": "Profesyonel mutfaklar için paslanmaz çelik pişirme, hazırlık ve soğutma ekipmanları.",
+      "en": "Stainless-steel cooking, preparation and refrigeration equipment for commercial kitchens.",
+      "sr": "Oprema od nerđajućeg čelika za kuvanje, pripremu i hlađenje u profesionalnim kuhinjama."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

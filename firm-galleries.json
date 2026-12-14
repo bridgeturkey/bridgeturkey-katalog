@@ -36737,5 +36737,59 @@
         "source": "https://yenicagreklam.com/"
       }
     ]
+  },
+  "edc caglayan nakliyat|edccaglayan.com.tr": {
+    "kind": "project",
+    "source": "https://www.edccaglayan.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.edccaglayan.com.tr/images/galeri/4.jpeg",
+        "source": "https://www.edccaglayan.com.tr/galeri"
+      },
+      {
+        "src": "https://www.edccaglayan.com.tr/images/galeri/5.jpeg",
+        "source": "https://www.edccaglayan.com.tr/galeri"
+      },
+      {
+        "src": "https://www.edccaglayan.com.tr/images/galeri/12.jpeg",
+        "source": "https://www.edccaglayan.com.tr/galeri"
+      },
+      {
+        "src": "https://www.edccaglayan.com.tr/images/galeri/1.jpeg",
+        "source": "https://www.edccaglayan.com.tr/galeri"
+      }
+    ]
+  },
+  "halhalli lojistik|halhallilojistik.com": {
+    "kind": "project",
+    "source": "https://www.halhallilojistik.com/filo",
+    "photos": [
+      {
+        "src": "https://www.halhallilojistik.com/assets/images/fleet/lineup.webp",
+        "source": "https://www.halhallilojistik.com/filo"
+      },
+      {
+        "src": "https://www.halhallilojistik.com/assets/images/sm/fleet/halhalli.webp?v=1787257548",
+        "source": "https://www.halhallilojistik.com/filo"
+      },
+      {
+        "src": "https://www.halhallilojistik.com/assets/images/sm/fleet/ford-line.webp?v=1787257548",
+        "source": "https://www.halhallilojistik.com/filo"
+      },
+      {
+        "src": "https://www.halhallilojistik.com/assets/images/sm/fleet/tanker-wash.webp",
+        "source": "https://www.halhallilojistik.com/filo"
+      }
+    ]
+  },
+  "urinoks endustriyel mutfak|urinoksmutfak.com": {
+    "kind": "project",
+    "source": "https://www.urinoksmutfak.com/",
+    "photos": [
+      {
+        "src": "https://www.urinoksmutfak.com/wp-content/uploads/2025/12/urinoks-endustriyel-mutfak-pisiriciler-soguk-oda-hastane-camasirhane-ekipmanlari-2.jpeg",
+        "source": "https://www.urinoksmutfak.com/"
+      }
+    ]
   }
 }
