@@ -26287,5 +26287,97 @@
       "sr": "Inoks kuhinjska oprema po meri i montaža profesionalnih kuhinja."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Polen Peyzaj · Polen Fidancılık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Uskumruköy, Kilyos Yolu Üzeri No:149, Sarıyer, İstanbul",
+    "phone": "+90 212 202 53 81",
+    "email": "info@polenpeyzaj.com.tr",
+    "website": "https://polenpeyzaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://polenpeyzaj.com.tr/img/albumler/4/orginal/153df2c006d9be.jpg",
+    "services": {
+      "tr": "Peyzaj tasarımı ve uygulaması, süs bitkisi ve fidan üretimi.",
+      "en": "Landscape design and installation, ornamental plant and nursery production.",
+      "sr": "Projektovanje i izvođenje pejzažnih radova, proizvodnja ukrasnog bilja i sadnica."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "YS Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Mevlana Mah. Atatürk Cad. No:446/A, Sancaktepe, İstanbul",
+    "phone": "+90 535 840 51 97",
+    "email": "info@ysbranda.com",
+    "website": "https://ysbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ysbranda.com/wp-content/uploads/2025/09/seffaf-branda-YS-Branda-17.webp",
+    "services": {
+      "tr": "Ölçüye özel branda, tente, pergola ve şemsiye sistemleri üretimi ve montajı.",
+      "en": "Made-to-measure tarpaulins, awnings, pergolas and parasol systems, with installation.",
+      "sr": "Izrada i montaža cerada, tendi, pergola i suncobrana po meri."
+    }
+  },
+  {
+    "name": "Ayma Grup İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Düzce",
+    "location": "Hamidiye Mah. D100 No:302, Merkez, Düzce",
+    "phone": "+90 532 392 50 98",
+    "email": "",
+    "website": "https://www.aymagrupinsaat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aymagrupinsaat.com.tr/_dir/site_web/resimler/2026-06-29_11-41-40.webp",
+    "services": {
+      "tr": "Çelik ve prefabrik yapı, dış cephe kaplama, yalıtım ve tadilat uygulamaları.",
+      "en": "Steel and prefabricated buildings, facade cladding, insulation and renovation.",
+      "sr": "Čelični i montažni objekti, oblaganje fasada, izolacija i adaptacije."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Hünka Kablo",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Ömerli Mah. Kurtini Sok. No:5, Arnavutköy, İstanbul",
+    "phone": "+90 212 886 93 41",
+    "email": "info@hunkakablo.com.tr",
+    "website": "https://hunkakablo.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hunkakablo.com/wp-content/uploads/2021/05/14.jpg",
+    "services": {
+      "tr": "Elektrik kabloları üretimi ve tedariki.",
+      "en": "Manufacture and supply of electrical cables.",
+      "sr": "Proizvodnja i isporuka električnih kablova."
+    }
+  },
+  {
+    "name": "Erat Kablo",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kayseri",
+    "location": "Kayseri OSB, 22. Cad. No:42, Melikgazi, Kayseri",
+    "phone": "+90 352 322 27 70",
+    "email": "erat@erat.com.tr",
+    "website": "https://www.erat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erat.com.tr/uploads/fabrika-fotograflari/1.webp",
+    "services": {
+      "tr": "Fiber optik, veri ve haberleşme kabloları üretimi.",
+      "en": "Manufacture of fiber-optic, data and communications cables.",
+      "sr": "Proizvodnja optičkih kablova i kablova za prenos podataka i komunikacije."
+    }
   }
 ]
