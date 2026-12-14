@@ -36021,5 +36021,129 @@
         "source": "https://ozkromendustriyelmutfak.com/foto-galeri"
       }
     ]
+  },
+  "arden yazilim|ardenyazilim.com": {
+    "kind": "project",
+    "source": "https://ardenyazilim.com/haberler/",
+    "photos": [
+      {
+        "src": "https://ardenyazilim.com/Content/HTML/img/slides/kalder23_stand-800.webp",
+        "source": "https://ardenyazilim.com/haberler/"
+      },
+      {
+        "src": "https://ardenyazilim.com/Content/HTML/img/slides/fuar0-800.webp",
+        "source": "https://ardenyazilim.com/haberler/"
+      },
+      {
+        "src": "https://ardenyazilim.com/Content/HTML/img/slides/ulutek-800.webp",
+        "source": "https://ardenyazilim.com/haberler/"
+      }
+    ]
+  },
+  "sios teknoloji|siosteknoloji.com": {
+    "kind": "project",
+    "source": "https://siosteknoloji.com/index.php/blog/15-18-mart-imatech-fuari",
+    "photos": [
+      {
+        "src": "https://siosteknoloji.com/media/files/15-18-mart-imatech-fuari-1680095982-2023-03-29133055.jpg",
+        "source": "https://siosteknoloji.com/index.php/blog/15-18-mart-imatech-fuari"
+      },
+      {
+        "src": "https://siosteknoloji.com/media/files/workcube-stone-denizli-lansmani-1716533080-2024-05-2458276.jpeg",
+        "source": "https://siosteknoloji.com/index.php/blog/15-18-mart-imatech-fuari"
+      }
+    ]
+  },
+  "odya teknoloji|odya.com.tr": {
+    "kind": "project",
+    "source": "https://odya.com.tr/kurumsal/odyadan-haberler/ankarada-solarwinds-ruzgari/",
+    "photos": [
+      {
+        "src": "https://odya.com.tr/wp-content/uploads/2023/07/1-1024x768-1.jpeg",
+        "source": "https://odya.com.tr/kurumsal/odyadan-haberler/ankarada-solarwinds-ruzgari/"
+      }
+    ]
+  },
+  "alfa tente · adana|adanaalfatente.com": {
+    "kind": "project",
+    "source": "https://www.adanaalfatente.com/",
+    "photos": [
+      {
+        "src": "https://www.adanaalfatente.com/uploads/slider/s-1.jpg",
+        "source": "https://www.adanaalfatente.com/"
+      },
+      {
+        "src": "https://www.adanaalfatente.com/uploads/slider/s-2.jpg",
+        "source": "https://www.adanaalfatente.com/"
+      },
+      {
+        "src": "https://www.adanaalfatente.com/uploads/products/p-giyotin-cam.jpg",
+        "source": "https://www.adanaalfatente.com/"
+      },
+      {
+        "src": "https://www.adanaalfatente.com/uploads/products/p-mafsalli-tente.jpg",
+        "source": "https://www.adanaalfatente.com/"
+      },
+      {
+        "src": "https://www.adanaalfatente.com/uploads/products/p-sabit-tente-markiz.jpg",
+        "source": "https://www.adanaalfatente.com/"
+      },
+      {
+        "src": "https://www.adanaalfatente.com/uploads/gallery/ig-08.jpg",
+        "source": "https://www.adanaalfatente.com/"
+      }
+    ]
+  },
+  "usenmez tente|usenmeztente.com.tr": {
+    "kind": "project",
+    "source": "https://usenmeztente.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://usenmeztente.com.tr/wp-content/uploads/2023/07/ekfjlkfjkaf-1030x579.jpg",
+        "source": "https://usenmeztente.com.tr/projeler/"
+      },
+      {
+        "src": "https://usenmeztente.com.tr/wp-content/uploads/2023/07/IMG_2934-1030x687.jpg",
+        "source": "https://usenmeztente.com.tr/projeler/"
+      },
+      {
+        "src": "https://usenmeztente.com.tr/wp-content/uploads/2023/07/IMG_3243-1030x687.jpg",
+        "source": "https://usenmeztente.com.tr/projeler/"
+      },
+      {
+        "src": "https://usenmeztente.com.tr/wp-content/uploads/2023/07/elfkjlkglkg-1030x579.jpg",
+        "source": "https://usenmeztente.com.tr/projeler/"
+      },
+      {
+        "src": "https://usenmeztente.com.tr/wp-content/uploads/2023/07/jhsdvlsjvsjvhb-1030x579.jpg",
+        "source": "https://usenmeztente.com.tr/projeler/"
+      },
+      {
+        "src": "https://usenmeztente.com.tr/wp-content/uploads/2023/07/IMG_2460-1030x687.jpg",
+        "source": "https://usenmeztente.com.tr/projeler/"
+      }
+    ]
+  },
+  "solmaz branda|solmazbranda.com": {
+    "kind": "project",
+    "source": "https://www.solmazbranda.com/",
+    "photos": [
+      {
+        "src": "https://www.solmazbranda.com/upload/webresim/file_gerdirme/sam_0824_1024_768.jpg",
+        "source": "https://www.solmazbranda.com/"
+      },
+      {
+        "src": "https://www.solmazbranda.com/upload/webresim/motor_branda/sam_4369_1024_768.jpg",
+        "source": "https://www.solmazbranda.com/"
+      },
+      {
+        "src": "https://www.solmazbranda.com/upload/webresim/mafsall_tente/sam_1010_1024_768_1.jpg",
+        "source": "https://www.solmazbranda.com/"
+      },
+      {
+        "src": "https://www.solmazbranda.com/upload/01_1024_736.jpg",
+        "source": "https://www.solmazbranda.com/"
+      }
+    ]
   }
 }

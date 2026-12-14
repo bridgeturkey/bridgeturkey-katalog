@@ -24943,5 +24943,116 @@
       "sr": "Profesionalna kuhinjska oprema, jedinice za kuvanje i hlađenje i ugradnja kuhinja po sistemu ključ u ruke."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Arden Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Bursa",
+    "location": "Görükle Mah. Üniversite-1 Cad., Ulutek Teknoloji Geliştirme Bölgesi No:933/B034, Nilüfer, Bursa",
+    "phone": "+90 505 664 37 12",
+    "email": "info@ardenyazilim.com",
+    "website": "https://ardenyazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ardenyazilim.com/Content/HTML/img/slides/kalder23_stand-800.webp",
+    "services": {
+      "tr": "Kurumsal kaynak planlama yazılımı danışmanlığı, kurulum ve entegrasyon.",
+      "en": "Enterprise resource planning software consulting, implementation and integration.",
+      "sr": "Savetovanje, implementacija i integracija ERP softvera."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Sios Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Denizli",
+    "location": "Topraklık Mah. Fevzi Çakmak Blv. No:16 Kat:3, Reff İş Merkezi, Pamukkale, Denizli",
+    "phone": "+90 258 265 16 67",
+    "email": "info@siosteknoloji.com",
+    "website": "https://siosteknoloji.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://siosteknoloji.com/media/files/15-18-mart-imatech-fuari-1680095982-2023-03-29133055.jpg",
+    "services": {
+      "tr": "Kurumsal kaynak planlama ve üretim takip yazılımları, kurulum ve endüstriyel otomasyon.",
+      "en": "ERP and production tracking software, implementation and industrial automation.",
+      "sr": "ERP softver, softver za praćenje proizvodnje, implementacija i industrijska automatizacija."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Odya Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "location": "Barbaros Mah. Begonya Sok. No:3, Nida Kule Kuzey Kat:12 Ofis:133, Ataşehir, İstanbul",
+    "phone": "+90 216 577 53 20",
+    "email": "info@odya.com.tr",
+    "website": "https://odya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://odya.com.tr/wp-content/uploads/2023/07/1-1024x768-1.jpeg",
+    "services": {
+      "tr": "BT altyapısı izleme, uygulama geliştirme ve teknik destek hizmetleri.",
+      "en": "IT infrastructure monitoring, application development and technical support.",
+      "sr": "Nadzor IT infrastrukture, razvoj aplikacija i tehnička podrška."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Alfa Tente · Adana",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Adana",
+    "location": "Adana",
+    "phone": "+90 544 943 53 29",
+    "email": "info@adanaalfatente.com",
+    "website": "https://www.adanaalfatente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adanaalfatente.com/uploads/slider/s-1.jpg",
+    "services": {
+      "tr": "Adana’da pergola, mafsallı tente ve giyotin cam imalatı ve montajı.",
+      "en": "Manufactures and installs pergolas, retractable awnings and vertical sliding glazing in Adana.",
+      "sr": "Proizvodnja i montaža pergola, sklopivih tendi i vertikalno kliznih stakala u Adani."
+    }
+  },
+  {
+    "name": "Üşenmez Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Adana",
+    "location": "Onur Mah. 45115. Sok., Sema Toplu İş Merkezi No:18/C, Seyhan, Adana",
+    "phone": "+90 322 365 50 50",
+    "email": "usenmez@usenmeztente.com.tr",
+    "website": "https://usenmeztente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://usenmeztente.com.tr/wp-content/uploads/2023/07/ekfjlkfjkaf-1030x579.jpg",
+    "services": {
+      "tr": "Pergola, kasetli ve mafsallı tente ile diğer dış mekân gölgelendirme uygulamaları.",
+      "en": "Pergolas, cassette and retractable awnings, and other outdoor shading installations.",
+      "sr": "Pergole, kasetne i sklopive tende i druga rešenja za zasenjivanje na otvorenom."
+    }
+  },
+  {
+    "name": "Solmaz Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Hatay",
+    "location": "Muradiye Mah., Sanayi Sitesi, Tayfur Sökmen Bulvarı No:58, İskenderun, Hatay",
+    "phone": "+90 507 248 74 44",
+    "email": "solmazbranda@gmail.com",
+    "website": "https://www.solmazbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.solmazbranda.com/upload/webresim/file_gerdirme/sam_0824_1024_768.jpg",
+    "services": {
+      "tr": "İskenderun’da tente, pergola ve araç brandası imalatı, montaj ve bakım.",
+      "en": "Manufactures, installs and services awnings, pergolas and vehicle covers in İskenderun.",
+      "sr": "Proizvodnja, montaža i održavanje tendi, pergola i cerada za vozila u İskenderunu."
+    }
   }
 ]
