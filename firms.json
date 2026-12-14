@@ -26379,5 +26379,80 @@
       "en": "Manufacture of fiber-optic, data and communications cables.",
       "sr": "Proizvodnja optičkih kablova i kablova za prenos podataka i komunikacije."
     }
+  },
+  {
+    "name": "Miralp Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Çankırı",
+    "location": "Cumhuriyet Mah. Tevfik Fikret Cad., Çokyücel Apt. No:8, Merkez, Çankırı",
+    "phone": "+90 532 283 51 87",
+    "email": "proje@miralpcelik.com",
+    "website": "https://miralpcelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://miralpcelik.com/images/sample/sample1.jpeg",
+    "services": {
+      "tr": "Sanayi, depo ve fabrika binaları için çelik konstrüksiyon.",
+      "en": "Structural steel construction for industrial buildings, warehouses and factories.",
+      "sr": "Čelične konstrukcije za industrijske objekte, skladišta i fabrike."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Nergis Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kütahya",
+    "location": "Fatih Sanayi Sitesi 42. Sok. No:1, Merkez, Kütahya",
+    "phone": "+90 274 223 65 17",
+    "email": "fey@nergismobilya.com.tr",
+    "website": "https://nergismobilya.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nergismobilya.com.tr/uploads/sayfalar/gorseller/galeri/buyuk/akrilik-kapakli-mutfak-dolaplari-9e11d45e-buyuk.webp",
+    "services": {
+      "tr": "Özel ölçü mutfak ve banyo dolabı, ray dolap ve portmanto üretimi.",
+      "en": "Made-to-measure kitchen and bathroom cabinets, sliding wardrobes and hall units.",
+      "sr": "Izrada kuhinjskih i kupatilskih elemenata, kliznih ormara i predsoblja po meri."
+    }
+  },
+  {
+    "name": "Eryiğit Oto Kurtarma",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Uşak",
+    "location": "Durak Mah. Üçyıldız Sok. No:18, V Blok, Daire:125, Merkez, Uşak",
+    "phone": "+90 276 223 36 00",
+    "email": "info@eryigitotokurtarma.com",
+    "website": "https://www.eryigitotokurtarma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eryigitotokurtarma.com/wp-content/gallery/arac/usak_oto_cekici.jpg",
+    "services": {
+      "tr": "Oto çekici, yol yardımı ve ağır ticari araç kurtarma hizmetleri.",
+      "en": "Vehicle towing, roadside assistance and heavy commercial vehicle recovery.",
+      "sr": "Šlepovanje vozila, pomoć na putu i izvlačenje teških komercijalnih vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Uşak Akın Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Uşak",
+    "location": "Fevzi Çakmak Mah. 1 Eylül Sanayi Sitesi 15. Sok. No:20, Merkez, Uşak",
+    "phone": "+90 276 231 32 11",
+    "email": "info@usakakinnakliyat.com",
+    "website": "https://usakakinnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://usakakinnakliyat.com/wp-content/uploads/2023/05/Basliksiz-1-y.webp",
+    "services": {
+      "tr": "Şehirlerarası ticari yük ve parsiyel taşımacılık.",
+      "en": "Intercity commercial freight and less-than-truckload transport.",
+      "sr": "Međugradski komercijalni teretni i zbirni transport."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]

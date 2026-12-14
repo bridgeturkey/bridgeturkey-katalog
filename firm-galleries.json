@@ -37735,5 +37735,93 @@
         "source": "https://www.erat.com.tr/galeri"
       }
     ]
+  },
+  "miralp celik|miralpcelik.com": {
+    "kind": "project",
+    "source": "https://miralpcelik.com/galeri",
+    "photos": [
+      {
+        "src": "https://miralpcelik.com/images/sample/sample1.jpeg",
+        "source": "https://miralpcelik.com/galeri"
+      },
+      {
+        "src": "https://miralpcelik.com/images/sample/sample6.jpeg",
+        "source": "https://miralpcelik.com/galeri"
+      },
+      {
+        "src": "https://miralpcelik.com/images/sample/sample3.jpeg",
+        "source": "https://miralpcelik.com/galeri"
+      },
+      {
+        "src": "https://miralpcelik.com/images/sample/sample.jpeg",
+        "source": "https://miralpcelik.com/galeri"
+      }
+    ]
+  },
+  "nergis mobilya|nergismobilya.com.tr": {
+    "kind": "product",
+    "source": "https://nergismobilya.com.tr/tr/urunler/mutfak-dolaplari/akrilik-kapakli-mutfak-dolaplari",
+    "photos": [
+      {
+        "src": "https://nergismobilya.com.tr/uploads/sayfalar/gorseller/galeri/buyuk/akrilik-kapakli-mutfak-dolaplari-9e11d45e-buyuk.webp",
+        "source": "https://nergismobilya.com.tr/tr/urunler/mutfak-dolaplari/akrilik-kapakli-mutfak-dolaplari"
+      }
+    ]
+  },
+  "eryigit oto kurtarma|eryigitotokurtarma.com": {
+    "kind": "project",
+    "source": "https://www.eryigitotokurtarma.com/araclarimiz",
+    "photos": [
+      {
+        "src": "https://www.eryigitotokurtarma.com/wp-content/gallery/arac/usak_oto_cekici.jpg",
+        "source": "https://www.eryigitotokurtarma.com/araclarimiz"
+      },
+      {
+        "src": "https://www.eryigitotokurtarma.com/wp-content/gallery/arac/usak_oto_kurtarici.jpg",
+        "source": "https://www.eryigitotokurtarma.com/araclarimiz"
+      },
+      {
+        "src": "https://www.eryigitotokurtarma.com/wp-content/gallery/arac/usak-oto-kurtarma.jpg",
+        "source": "https://www.eryigitotokurtarma.com/araclarimiz"
+      },
+      {
+        "src": "https://www.eryigitotokurtarma.com/wp-content/gallery/arac/AWVD1788.JPG",
+        "source": "https://www.eryigitotokurtarma.com/araclarimiz"
+      },
+      {
+        "src": "https://www.eryigitotokurtarma.com/wp-content/gallery/agir/7bb3ccfa-ba02-4570-831f-675c21e2e7cd.JPG",
+        "source": "https://www.eryigitotokurtarma.com/araclarimiz"
+      },
+      {
+        "src": "https://www.eryigitotokurtarma.com/wp-content/gallery/agir/C7EB6B50-2560-4A61-84D2-0C0394D5113A.jpeg",
+        "source": "https://www.eryigitotokurtarma.com/araclarimiz"
+      }
+    ]
+  },
+  "usak akin nakliyat|usakakinnakliyat.com": {
+    "kind": "project",
+    "source": "https://usakakinnakliyat.com/",
+    "photos": [
+      {
+        "src": "https://usakakinnakliyat.com/wp-content/uploads/2023/05/Basliksiz-1-y.webp",
+        "source": "https://usakakinnakliyat.com/"
+      },
+      {
+        "src": "https://usakakinnakliyat.com/wp-content/uploads/2023/05/Basliksiz-5-y.webp",
+        "source": "https://usakakinnakliyat.com/"
+      },
+      {
+        "src": "https://usakakinnakliyat.com/wp-content/uploads/2023/05/Basliksiz-1-d.webp",
+        "source": "https://usakakinnakliyat.com/"
+      },
+      {
+        "src": "https://usakakinnakliyat.com/wp-content/uploads/2023/05/Basliksiz-4-d.webp",
+        "source": "https://usakakinnakliyat.com/"
+      },
+      {
+        "src": "https://usakakinnakliyat.com/wp-content/uploads/2023/05/Basliksiz-5-d.webp",
+        "source": "https://usakakinnakliyat.com/"
+      }
+    ]
   }
 }
