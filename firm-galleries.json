@@ -37091,5 +37091,99 @@
         "source": "https://2emicmimarlik.com/projeler"
       }
     ]
+  },
+  "palandoken oto kiralama|palandokenrentacar.com": {
+    "kind": "product",
+    "source": "https://www.palandokenrentacar.com/fiyat-listesi",
+    "photos": [
+      {
+        "src": "https://www.palandokenrentacar.com/images/cars/erzurum-arac-kiralama-2017-625f0715b86e6.jpg",
+        "source": "https://www.palandokenrentacar.com/fiyat-listesi"
+      },
+      {
+        "src": "https://www.palandokenrentacar.com/images/cars/erzurum-oto-kiralama-2017-625f0806ee869.jpg",
+        "source": "https://www.palandokenrentacar.com/fiyat-listesi"
+      }
+    ]
+  },
+  "barkosoft|barkosoft.com.tr": {
+    "kind": "project",
+    "source": "https://www.barkosoft.com.tr/kurumsal-haberler/",
+    "photos": [
+      {
+        "src": "https://barkopazar.barkosoft.com.tr/uploads/hub_press/sm-facebook-meu-rektor-ttso-baskan-teknopark-ziyareti-2017-20014/cover.jpeg",
+        "source": "https://www.barkosoft.com.tr/kurumsal-haberler/"
+      },
+      {
+        "src": "https://www.barkosoft.com.tr/wp-content/uploads/2019/10/Dubai-GITEX-2019-3.jpeg",
+        "source": "https://www.barkosoft.com.tr/kurumsal-haberler/"
+      },
+      {
+        "src": "https://barkopazar.barkosoft.com.tr/uploads/hub_press/sm-facebook-mtso-ile-hesapcini-protokolu-b2b-20006/cover.jpg",
+        "source": "https://www.barkosoft.com.tr/kurumsal-haberler/"
+      },
+      {
+        "src": "https://barkopazar.barkosoft.com.tr/uploads/hub_press/sm-facebook-expo-turkey-by-qatar-2018-doha-20010/cover.jpeg",
+        "source": "https://www.barkosoft.com.tr/kurumsal-haberler/"
+      }
+    ]
+  },
+  "infudy|infudy.com": {
+    "kind": "product",
+    "source": "https://infudy.com/tr/projeler",
+    "photos": [
+      {
+        "src": "https://infudy.com/api/media/file/infudex-cover-900x563.webp",
+        "source": "https://infudy.com/tr/projeler"
+      },
+      {
+        "src": "https://infudy.com/api/media/file/chatxline-cover-900x563.webp",
+        "source": "https://infudy.com/tr/projeler"
+      }
+    ]
+  },
+  "ygt yazilim|production.ygtyazilim.com": {
+    "kind": "project",
+    "source": "https://production.ygtyazilim.com/projects",
+    "photos": [
+      {
+        "src": "https://production.ygtyazilim.com/assets/ref/parcayuvasi-home.webp",
+        "source": "https://production.ygtyazilim.com/projects"
+      },
+      {
+        "src": "https://production.ygtyazilim.com/assets/ref/desenportal-home.webp",
+        "source": "https://production.ygtyazilim.com/projects"
+      }
+    ]
+  },
+  "efendi reklam|efendireklam.com": {
+    "kind": "project",
+    "source": "https://efendireklam.com/",
+    "photos": [
+      {
+        "src": "https://efendireklam.com/images/1609166140389-7c953f.webp",
+        "source": "https://efendireklam.com/"
+      },
+      {
+        "src": "https://efendireklam.com/images/guvenle7-cephe-kaplama-1024x754-64900d.webp",
+        "source": "https://efendireklam.com/"
+      },
+      {
+        "src": "https://efendireklam.com/images/arac-giydirme-nasil-yapilir-0d6e08.webp",
+        "source": "https://efendireklam.com/"
+      },
+      {
+        "src": "https://efendireklam.com/images/totem-2-1-1024x897-d9bee6.webp",
+        "source": "https://efendireklam.com/"
+      },
+      {
+        "src": "https://efendireklam.com/images/konsept-8be461.webp",
+        "source": "https://efendireklam.com/"
+      },
+      {
+        "src": "https://efendireklam.com/images/cam-giydirme-unal-sut-1024x766-bdd000.webp",
+        "source": "https://efendireklam.com/"
+      }
+    ]
   }
 }

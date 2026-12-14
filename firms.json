@@ -25856,5 +25856,100 @@
       "en": "Production and installation of custom kitchen cabinets, wardrobes and interior furniture.",
       "sr": "Izrada i montaža kuhinjskih elemenata, plakara i nameštaja po meri."
     }
+  },
+  {
+    "name": "Palandöken Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Erzurum",
+    "location": "Lalapaşa Mah. Çaykara Cad. Yakamoz 1 Apt. No:10/D, Yakutiye, Erzurum",
+    "phone": "+90 442 235 45 24",
+    "email": "palandokenrentacar@hotmail.com",
+    "website": "https://www.palandokenrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.palandokenrentacar.com/images/cars/erzurum-arac-kiralama-2017-625f0715b86e6.jpg",
+    "services": {
+      "tr": "Yakutiye’de günlük araç kiralama; filo kiralama ve transfer hizmetleri.",
+      "en": "Daily car hire in Yakutiye, with fleet rental and transfer services.",
+      "sr": "Dnevni najam vozila u Jakutijeu, uz iznajmljivanje flote i usluge transfera."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Yakutiye"
+  },
+  {
+    "name": "Barkosoft",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Mersin",
+    "location": "Hürriyet Mah. 1782. Sok. No:2, Kat:1, Daire:1-2, Yenişehir, Mersin",
+    "phone": "+90 850 441 22 00",
+    "email": "bilgi@barkosoft.com.tr",
+    "website": "https://www.barkosoft.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://barkopazar.barkosoft.com.tr/uploads/hub_press/sm-facebook-meu-rektor-ttso-baskan-teknopark-ziyareti-2017-20014/cover.jpeg",
+    "services": {
+      "tr": "Saha satış, depo yönetimi, rota planlama ve ön muhasebe yazılımları geliştirir.",
+      "en": "Develops software for field sales, warehouse management, route planning and bookkeeping.",
+      "sr": "Razvija softver za terensku prodaju, upravljanje skladištem, planiranje ruta i knjigovodstvo."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "İnfudy",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Denizli",
+    "location": "Sırakapılar Mah. 1531/1 Sok. No:2, Merkezefendi, Denizli",
+    "phone": "+90 850 466 09 20",
+    "email": "",
+    "website": "https://infudy.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://infudy.com/api/media/file/infudex-cover-900x563.webp",
+    "services": {
+      "tr": "E-ticaret satış kanallarını ve çok kanallı müşteri iletişimini yöneten yazılımlar geliştirir.",
+      "en": "Develops software for managing e-commerce sales channels and multichannel customer communications.",
+      "sr": "Razvija softver za upravljanje kanalima e-trgovine i višekanalnom komunikacijom sa kupcima."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "YGT Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Kütahya",
+    "location": "Gaybiefendi Mah. Atatürk Blv. No:89/D, Merkez, Kütahya",
+    "phone": "+90 506 735 77 60",
+    "email": "bilgi@ygtyazilim.com",
+    "website": "https://production.ygtyazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://production.ygtyazilim.com/assets/ref/parcayuvasi-home.webp",
+    "services": {
+      "tr": "E-ticaret, pazaryeri entegrasyonu ve işletmelere özel yazılım geliştirir.",
+      "en": "Develops e-commerce systems, marketplace integrations and custom business software.",
+      "sr": "Razvija sisteme za e-trgovinu, integracije sa onlajn platformama i poslovni softver po meri."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Efendi Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kayseri",
+    "location": "Mimarsinan Organize Sanayi Bölgesi 7. Cad. No:2/D, Melikgazi, Kayseri",
+    "phone": "+90 530 113 72 94",
+    "email": "info@efendireklam.com",
+    "website": "https://efendireklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://efendireklam.com/images/1609166140389-7c953f.webp",
+    "services": {
+      "tr": "Cephe tabelası, totem, vitrin folyosu ve araç giydirme tasarımı ve uygulaması.",
+      "en": "Design and installation of storefront signs, freestanding signs, window graphics and vehicle wraps.",
+      "sr": "Dizajn i montaža fasadnih reklama, reklamnih stubova, folija za izloge i grafike za vozila."
+    }
   }
 ]
