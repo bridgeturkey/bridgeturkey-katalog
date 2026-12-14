@@ -35211,5 +35211,123 @@
         "source": "https://koralla.com.tr/tr/hakkimizda"
       }
     ]
+  },
+  "elazig tente|elazigtente.com.tr": {
+    "kind": "project",
+    "source": "https://elazigtente.com.tr/uygulamalar/",
+    "photos": [
+      {
+        "src": "https://elazigtente.com.tr/wp-content/uploads/2021/08/toki-mafsalli-tente-2.jpeg",
+        "source": "https://elazigtente.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://elazigtente.com.tr/wp-content/uploads/2021/08/hangar-cadiri-uygulama-1.jpeg",
+        "source": "https://elazigtente.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://elazigtente.com.tr/wp-content/uploads/2021/08/Serra-Anne-Cocuk-Giyim-Koruklu-Tente-1.jpeg",
+        "source": "https://elazigtente.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://elazigtente.com.tr/wp-content/uploads/2021/08/Salon-Elita-1.jpeg",
+        "source": "https://elazigtente.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://elazigtente.com.tr/wp-content/uploads/2021/08/su-apartmani-koruklu-tente-1.jpeg",
+        "source": "https://elazigtente.com.tr/uygulamalar/"
+      }
+    ]
+  },
+  "gok tente|goktente.com": {
+    "kind": "project",
+    "source": "https://goktente.com/galeri/",
+    "photos": [
+      {
+        "src": "https://goktente.com/wp-content/uploads/2021/03/1-4-4.jpeg",
+        "source": "https://goktente.com/galeri/"
+      },
+      {
+        "src": "https://goktente.com/wp-content/uploads/2021/03/1-1.jpeg",
+        "source": "https://goktente.com/galeri/"
+      },
+      {
+        "src": "https://goktente.com/wp-content/uploads/2021/03/1-1-1.jpeg",
+        "source": "https://goktente.com/galeri/"
+      },
+      {
+        "src": "https://goktente.com/wp-content/uploads/2021/03/1-5-1.jpeg",
+        "source": "https://goktente.com/galeri/"
+      },
+      {
+        "src": "https://goktente.com/wp-content/uploads/2021/03/1-1-4.jpeg",
+        "source": "https://goktente.com/galeri/"
+      },
+      {
+        "src": "https://goktente.com/wp-content/uploads/2021/03/1-2.jpeg",
+        "source": "https://goktente.com/galeri/"
+      }
+    ]
+  },
+  "star rent a car · bartin|bartinarackirala.com": {
+    "kind": "project",
+    "source": "https://bartinarackirala.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://bartinarackirala.com/wp-content/uploads/2025/03/IMG-20250304-WA0056-scaled.jpg",
+        "source": "https://bartinarackirala.com/foto-galeri/"
+      },
+      {
+        "src": "https://bartinarackirala.com/wp-content/uploads/2025/03/IMG-20250304-WA0055-scaled.jpg",
+        "source": "https://bartinarackirala.com/foto-galeri/"
+      },
+      {
+        "src": "https://bartinarackirala.com/wp-content/uploads/2025/03/IMG-20250304-WA0023-scaled.jpg",
+        "source": "https://bartinarackirala.com/foto-galeri/"
+      }
+    ]
+  },
+  "kuytaklar oto kurtarma|kuytaklarotokurtarma.com": {
+    "kind": "project",
+    "source": "https://kuytaklarotokurtarma.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://kuytaklarotokurtarma.com/assets/filo-4.webp",
+        "source": "https://kuytaklarotokurtarma.com/galeri.html"
+      },
+      {
+        "src": "https://kuytaklarotokurtarma.com/assets/filo-5.webp",
+        "source": "https://kuytaklarotokurtarma.com/galeri.html"
+      },
+      {
+        "src": "https://kuytaklarotokurtarma.com/assets/filo-2.webp",
+        "source": "https://kuytaklarotokurtarma.com/galeri.html"
+      }
+    ]
+  },
+  "aksa makina paslanmaz metal|aksapaslanmaz.com": {
+    "kind": "product",
+    "source": "https://www.aksapaslanmaz.com/blank",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/eee4d3_7b1065d2303f43b688c2b299df31be39~mv2.jpg",
+        "source": "https://www.aksapaslanmaz.com/blank"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/eee4d3_a46a919cb4664ba8a5557ebf86f9839b.jpg",
+        "source": "https://www.aksapaslanmaz.com/blank"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/eee4d3_872d3f4e4bd34b27b76a4f691cf3485c~mv2.jpg",
+        "source": "https://www.aksapaslanmaz.com/blank"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/eee4d3_ee09dcec16be433aabea06c84e44efa8.jpg",
+        "source": "https://www.aksapaslanmaz.com/blank"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/eee4d3_55643a29917f49d5b794ea2a44c85afc.jpg",
+        "source": "https://www.aksapaslanmaz.com/blank"
+      }
+    ]
   }
 }

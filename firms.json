@@ -24212,5 +24212,98 @@
       "en": "Production of roasted, blanched, chopped and sliced hazelnuts and hazelnut flour.",
       "sr": "Proizvodnja pečenih, blanširanih, seckanih i listićastih lešnika i brašna od lešnika."
     }
+  },
+  {
+    "name": "Elazığ Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Elazığ",
+    "location": "Karşıyaka Mah. Cahit Dalokay Cad. No:169/C, Ticari Blok 3, Merkez, Elazığ",
+    "phone": "+90 533 415 10 44",
+    "email": "info@elazigtente.com.tr",
+    "website": "https://elazigtente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elazigtente.com.tr/wp-content/uploads/2021/08/toki-mafsalli-tente-2.jpeg",
+    "services": {
+      "tr": "Mafsallı ve körüklü tente, pergola ve çadır sistemlerinin imalatı ve montajı.",
+      "en": "Manufacture and installation of retractable and hood awnings, pergolas and tent systems.",
+      "sr": "Izrada i montaža sklopivih i kupolastih tendi, pergola i šatorskih sistema."
+    }
+  },
+  {
+    "name": "Gök Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Malatya",
+    "location": "Çavuşoğlu Mah. Bahçeli Sok. No:1, Yeşilyurt, Malatya",
+    "phone": "+90 422 325 55 32",
+    "email": "goktente@gmail.com",
+    "website": "https://goktente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://goktente.com/wp-content/uploads/2021/03/1-4-4.jpeg",
+    "services": {
+      "tr": "İş yeri ve teraslar için tente, branda ve pergola uygulamaları.",
+      "en": "Awning, cover and pergola installations for businesses and terraces.",
+      "sr": "Montaža tendi, cerada i pergola za poslovne prostore i terase."
+    }
+  },
+  {
+    "name": "Star Rent A Car · Bartın",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Bartın",
+    "location": "Orta Mah. Piryancılar Cad. Fırıncıoğlu İş Hanı No:10/17, Merkez, Bartın",
+    "phone": "+90 541 538 00 23",
+    "email": "info@bartinarabakiralama.com",
+    "website": "https://bartinarackirala.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bartinarackirala.com/wp-content/uploads/2025/03/IMG-20250304-WA0056-scaled.jpg",
+    "services": {
+      "tr": "Bartın Merkez ofisinden günlük, aylık ve kurumsal filo kiralama.",
+      "en": "Daily, monthly and corporate fleet rental from its Bartın Merkez office.",
+      "sr": "Dnevno, mesečno i poslovno iznajmljivanje vozila iz kancelarije u centru Bartına."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Kuytaklar Oto Kurtarma",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Çorum",
+    "location": "Osmancık, Çorum",
+    "phone": "+90 543 614 60 65",
+    "email": "",
+    "website": "https://kuytaklarotokurtarma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kuytaklarotokurtarma.com/assets/filo-4.webp",
+    "services": {
+      "tr": "Osmancık merkezli oto kurtarma, çekici ve şehirler arası araç taşıma.",
+      "en": "Osmancık-based roadside recovery, towing and intercity vehicle transport.",
+      "sr": "Pomoć na putu, šlepovanje i međugradski prevoz vozila sa sedištem u Osmancıku."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Aksa Makina Paslanmaz Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Karaman",
+    "location": "Hamidiye Mah. Yeni Sanayi Sitesi, 731. Sok. No:1–2, Merkez, Karaman",
+    "phone": "+90 338 212 96 82",
+    "email": "aksapaslanmaz@hotmail.com",
+    "website": "https://www.aksapaslanmaz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/eee4d3_7b1065d2303f43b688c2b299df31be39~mv2.jpg",
+    "services": {
+      "tr": "Gıda üretimi için paslanmaz proses, stok ve taşıma tankları ile özel makine ekipmanları imalatı.",
+      "en": "Manufactures stainless steel process, storage and transport tanks and custom equipment for food production.",
+      "sr": "Proizvodnja inox procesnih, skladišnih i transportnih rezervoara i opreme po meri za prehrambenu industriju."
+    }
   }
 ]
