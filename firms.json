@@ -25745,5 +25745,116 @@
       "sr": "Mašinska obrada automobilskih spojnih delova, remenica i komponenti za radna vozila."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Edinoks Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Gaziantep",
+    "location": "Şenyurt Cad. No:29, Şahinbey, Gaziantep",
+    "phone": "+90 532 303 63 44",
+    "email": "edinoks@edinoks.com",
+    "website": "https://www.edinoks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.edinoks.com/delfpanel/images/b1ed58623b88393b74bdeb7d871a5e0f.jpg",
+    "services": {
+      "tr": "Profesyonel mutfaklara pişirme, hazırlık ve soğutma ekipmanları ile teşhir üniteleri.",
+      "en": "Cooking, preparation and refrigeration equipment and display cases for commercial kitchens.",
+      "sr": "Oprema za kuvanje, pripremu i hlađenje i izložbene vitrine za profesionalne kuhinje."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Promaster Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Kahramanmaraş",
+    "location": "Gayberli Mah. 28042. Sok. No:3/B, Onikişubat, Kahramanmaraş",
+    "phone": "+90 344 235 04 84",
+    "email": "bilgi@promasterplastik.com.tr",
+    "website": "https://promasterplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://promasterplastik.com.tr/wp-content/uploads/2021/02/DJI_0538-scaled.jpg",
+    "services": {
+      "tr": "Plastik varil ve farklı hacimlerde endüstriyel ambalaj bidonu üretimi.",
+      "en": "Manufacture of plastic drums and industrial containers in several capacities.",
+      "sr": "Proizvodnja plastičnih buradi i industrijskih kanistera različitih zapremina."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Pakform Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Bolu",
+    "location": "Bolu OSB Dr. Akın Çakmakçı Blv. No:6, Merkez, Bolu",
+    "phone": "+90 374 243 80 80",
+    "email": "",
+    "website": "https://pakformambalaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pakformambalaj.com/app/files/6815_0824_7248-Galeri28.jpg",
+    "services": {
+      "tr": "Gıda üreticileri için plastik ambalaj üretimi ve ürün kalıbı geliştirme.",
+      "en": "Plastic packaging production and mold development for food manufacturers.",
+      "sr": "Proizvodnja plastične ambalaže i razvoj kalupa za prehrambenu industriju."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Işık İsot",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Şanlıurfa",
+    "location": "Organize Sanayi Bölgesi Mah. 281. Cad., Eyyübiye, Şanlıurfa",
+    "phone": "+90 414 503 47 47",
+    "email": "bilgi@isikisot.com",
+    "website": "https://www.isikisot.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.isikisot.com/assets/galeri/01.JPG",
+    "services": {
+      "tr": "Kırmızı ve siyah isot ile biber salçası üretimi.",
+      "en": "Production of red and black isot pepper and pepper paste.",
+      "sr": "Proizvodnja crvene i crne isot paprike i paste od paprike."
+    }
+  },
+  {
+    "name": "AK Design Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "İnkılap Mah. Hatip Cad. Göktan Sok. No:10/A, Ümraniye, İstanbul",
+    "phone": "",
+    "email": "ak_designn@outlook.com",
+    "website": "https://akdesignmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akdesignmobilya.com/giyinme.jpg",
+    "services": {
+      "tr": "Konut ve ticari mekânlar için özel ölçü gardırop, dolap, tezgâh ve depolama üniteleri.",
+      "en": "Made-to-measure wardrobes, cabinets, counters and storage units for residential and commercial interiors.",
+      "sr": "Plakari, ormari, pultovi i elementi za odlaganje po meri za stambene i poslovne prostore."
+    }
+  },
+  {
+    "name": "2EM İç Mimarlık ve Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Hürriyet Mah. 90. Sok. No:12/A, Bağcılar, İstanbul",
+    "phone": "+90 551 860 18 42",
+    "email": "2emicmimarlik@gmail.com",
+    "website": "https://2emicmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://2emicmimarlik.com/assets/projects/modern-ankastre-mutfak-ada-yemek-masasi-tasarimi.webp",
+    "services": {
+      "tr": "Özel ölçü mutfak dolabı, gardırop ve iç mekân mobilyalarının üretimi ve montajı.",
+      "en": "Production and installation of custom kitchen cabinets, wardrobes and interior furniture.",
+      "sr": "Izrada i montaža kuhinjskih elemenata, plakara i nameštaja po meri."
+    }
   }
 ]
