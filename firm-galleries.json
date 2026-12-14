@@ -35465,5 +35465,99 @@
         "source": "https://www.marterm.com.tr/pages/galeri.html"
       }
     ]
+  },
+  "kaya yapisal celik|kayayapisalcelik.com": {
+    "kind": "project",
+    "source": "https://kayayapisalcelik.com/projeler/",
+    "photos": [
+      {
+        "src": "https://kayayapisalcelik.com/wp-content/uploads/2023/01/IMG_6775.jpg",
+        "source": "https://kayayapisalcelik.com/projeler/"
+      },
+      {
+        "src": "https://kayayapisalcelik.com/wp-content/uploads/2026/11/2db08fd0-5754-4232-967a-fe1c10a7544d.jpg",
+        "source": "https://kayayapisalcelik.com/projeler/"
+      },
+      {
+        "src": "https://kayayapisalcelik.com/wp-content/uploads/2026/11/IMG_7399-1-1024x768.jpeg",
+        "source": "https://kayayapisalcelik.com/projeler/"
+      }
+    ]
+  },
+  "dgn teknoloji|dgnteknoloji.com": {
+    "kind": "project",
+    "source": "https://www.dgnteknoloji.com/kurumsal",
+    "photos": [
+      {
+        "src": "https://www.dgnteknoloji.com/assets/_vmvpbovys/img/banner/14.webp",
+        "source": "https://www.dgnteknoloji.com/kurumsal"
+      },
+      {
+        "src": "https://www.dgnteknoloji.com/assets/_vmvpbovyo/img/about/11.webp",
+        "source": "https://www.dgnteknoloji.com/kurumsal"
+      }
+    ]
+  },
+  "dibeksan endustriyel mutfak|dibeksan.com": {
+    "kind": "project",
+    "source": "https://www.dibeksan.com/tr/gallery/image",
+    "photos": [
+      {
+        "src": "https://www.dibeksan.com/public/uploads/banks/9uyuj01m5PGth.webp",
+        "source": "https://www.dibeksan.com/tr/gallery/image"
+      }
+    ]
+  },
+  "sks kepenk · sardogan|skskepenk.com": {
+    "kind": "project",
+    "source": "https://skskepenk.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://skskepenk.com/files/galeri/1/whatsapp_image_2021_10_15_at_21.22.16.jpg",
+        "source": "https://skskepenk.com/galeri.html"
+      },
+      {
+        "src": "https://skskepenk.com/files/galeri/40fa7fde_b37f_4f38_acc7_4502652856c1.jpg",
+        "source": "https://skskepenk.com/galeri.html"
+      },
+      {
+        "src": "https://skskepenk.com/files/galeri/cb4e8068_1cda_452b_a65f_7d81e9ef8e0c.jpg",
+        "source": "https://skskepenk.com/galeri.html"
+      },
+      {
+        "src": "https://skskepenk.com/files/galeri/1/whatsapp_image_2021_10_15_at_21.04.14.jpg",
+        "source": "https://skskepenk.com/galeri.html"
+      },
+      {
+        "src": "https://skskepenk.com/files/galeri/1/whatsapp_image_2021_10_15_at_21.06.28_1.jpg",
+        "source": "https://skskepenk.com/galeri.html"
+      },
+      {
+        "src": "https://skskepenk.com/files/galeri/1/whatsapp_image_2021_10_15_at_21.20.39.jpg",
+        "source": "https://skskepenk.com/galeri.html"
+      }
+    ]
+  },
+  "dekor aluminyum · kocaali|dekoraluminyum.com.tr": {
+    "kind": "project",
+    "source": "https://dekoraluminyum.com.tr/projeler/dis-cephe-kaplama",
+    "photos": [
+      {
+        "src": "https://dekoraluminyum.com.tr/uploads/projects/dis-cephe-3.jpg",
+        "source": "https://dekoraluminyum.com.tr/projeler/dis-cephe-kaplama"
+      },
+      {
+        "src": "https://dekoraluminyum.com.tr/uploads/projects/dis-cephe-2.jpg",
+        "source": "https://dekoraluminyum.com.tr/projeler/dis-cephe-kaplama"
+      },
+      {
+        "src": "https://dekoraluminyum.com.tr/uploads/projects/dis-cephe-1.jpg",
+        "source": "https://dekoraluminyum.com.tr/projeler/dis-cephe-kaplama"
+      },
+      {
+        "src": "https://dekoraluminyum.com.tr/uploads/projects/dis-cephe-4.jpg",
+        "source": "https://dekoraluminyum.com.tr/projeler/dis-cephe-kaplama"
+      }
+    ]
   }
 }

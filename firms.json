@@ -24416,5 +24416,100 @@
       "sr": "Proizvodnja izolacionog filca od kozje dlake za krovove, zidove i podove."
     },
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Kaya Yapısal Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bilecik",
+    "location": "Pelitözü Mah. Osmanlı Cad. No:14, İç Kapı No:3, Merkez, Bilecik",
+    "phone": "+90 530 614 92 60",
+    "email": "info@kayayapisalcelik.com",
+    "website": "https://kayayapisalcelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayayapisalcelik.com/wp-content/uploads/2023/01/IMG_6775.jpg",
+    "services": {
+      "tr": "Çelik konstrüksiyon projelendirme, imalat, montaj ve fason metal işleri.",
+      "en": "Structural steel design, fabrication, installation and subcontract metalwork.",
+      "sr": "Projektovanje, izrada i montaža čeličnih konstrukcija i uslužna obrada metala."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "DGN Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Bursa",
+    "location": "Demirtaş Cumhuriyet Mah. 1240. Sok. No:3, Osmangazi, Bursa",
+    "phone": "+90 224 322 21 20",
+    "email": "bilgi@dgn.net.tr",
+    "website": "https://www.dgnteknoloji.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dgnteknoloji.com/assets/_vmvpbovys/img/banner/14.webp",
+    "services": {
+      "tr": "Bursa veri merkezinde sunucu ve kabin kiralama, sunucu barındırma.",
+      "en": "Dedicated server and rack rental and colocation at its Bursa data center.",
+      "sr": "Iznajmljivanje namenskih servera i ormara, kao i kolokacija u data centru u Bursi."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Dibeksan Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Manisa",
+    "location": "Turgutlu OSB, 2004. Cad. No:8/A, Turgutlu, Manisa",
+    "phone": "+90 236 313 65 10",
+    "email": "",
+    "website": "https://www.dibeksan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dibeksan.com/public/uploads/banks/9uyuj01m5PGth.webp",
+    "services": {
+      "tr": "Profesyonel döner ocakları ve otomatik döner kesme makineleri üretimi.",
+      "en": "Manufactures professional döner grills and automatic döner slicing machines.",
+      "sr": "Proizvodnja profesionalnih roštilja i automatskih sekača za doner."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "SKS Kepenk · Sardoğan",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kocaeli",
+    "location": "Gölcük, Kocaeli",
+    "phone": "+90 535 738 03 90",
+    "email": "bilgi@skskepenk.com",
+    "website": "https://skskepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://skskepenk.com/files/galeri/1/whatsapp_image_2021_10_15_at_21.22.16.jpg",
+    "services": {
+      "tr": "Otomatik kepenk ve garaj kapısı uygulamaları, bakım ve onarım.",
+      "en": "Automatic roller shutters and garage door installation, maintenance and repair.",
+      "sr": "Ugradnja, održavanje i popravka automatskih roletni i garažnih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Dekor Alüminyum · Kocaali",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sakarya",
+    "location": "Merkez Mah. Mevlana Cad., Şan Apt. No:21/2, Kocaali, Sakarya",
+    "phone": "+90 544 428 54 61",
+    "email": "info@dekoraluminyum.com.tr",
+    "website": "https://dekoraluminyum.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dekoraluminyum.com.tr/uploads/projects/dis-cephe-3.jpg",
+    "services": {
+      "tr": "Alüminyum doğrama, kompozit dış cephe kaplama, cam balkon ve korkuluk uygulamaları.",
+      "en": "Aluminum joinery, composite facade cladding, balcony glazing and railing installations.",
+      "sr": "Aluminijumska stolarija, kompozitne fasadne obloge, zastakljivanje balkona i ugradnja ograda."
+    },
+    "sector_sr": "Građevinarstvo"
   }
 ]
