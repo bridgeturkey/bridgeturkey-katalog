@@ -25446,5 +25446,99 @@
       "en": "Einkorn flour, bulgur, bread, noodles and other regional foods.",
       "sr": "Brašno, bulgur, hleb i rezanci od jednozrne pšenice i drugi lokalni prehrambeni proizvodi."
     }
+  },
+  {
+    "name": "MBS Garment",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Sinop",
+    "location": "Demirciköy OSB 9. Sok. No:4, Merkez, Sinop",
+    "phone": "+90 850 399 23 00",
+    "email": "info@mbsgarment.com",
+    "website": "https://mbsgarment.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mbsgarment.com/images/sinop-pipeline-sewingline.webp",
+    "services": {
+      "tr": "Yetişkin ve çocuk hazır giyiminde numune, kesim, dikim ve seri üretim.",
+      "en": "Sampling, cutting, sewing and series production of adult and children’s apparel.",
+      "sr": "Izrada uzoraka, krojenje, šivenje i serijska proizvodnja odeće za odrasle i decu."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Akarteks Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tokat",
+    "location": "Kelkit OSB, Beylikbükü No:11, Erbaa, Tokat",
+    "phone": "+90 212 657 90 90",
+    "email": "info@akarteks.com.tr",
+    "website": "https://www.akarteks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akarteks.com/images/Fabrika/Erba-1.jpg",
+    "services": {
+      "tr": "Denim ve dokuma hazır giyim üretimi. Erbaa üretim tesisleri; telefon İstanbul merkez hattıdır.",
+      "en": "Denim and woven apparel manufacturing. Erbaa production sites; phone number is for the Istanbul head office.",
+      "sr": "Proizvodnja teksasa i odeće od tkanih materijala u pogonima u Erbai; telefon je centrala u Istanbulu."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Fulmaks",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Bursa",
+    "location": "Yiğitler Mah. Otosansit Sanayi Sitesi, 8. Blok No:91–93, Yıldırım, Bursa",
+    "phone": "+90 224 346 01 36",
+    "email": "info@fulmaks.com",
+    "website": "https://www.fulmaks.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fulmaks.com/class/INNOVAEditor/assets/fulmaks-tekerlekli-sandalye.jpg",
+    "services": {
+      "tr": "Akülü tekerlekli sandalye satışı, yedek parça ve teknik servis.",
+      "en": "Powered wheelchair sales, spare parts and technical service.",
+      "sr": "Prodaja električnih invalidskih kolica, rezervni delovi i tehnički servis."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Özpolatlar İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Uşak",
+    "location": "Sarayaltı Mah. Yıldırım Beyazıt Cad. No:127, İç Kapı No: Zemin 03, Merkez, Uşak",
+    "phone": "+90 544 954 22 06",
+    "email": "info@ozpolatlarinsaat.com",
+    "website": "https://ozpolatlarinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozpolatlarinsaat.com/images/hizmetlerimiz/nest21/s1_1.webp",
+    "services": {
+      "tr": "Uşak Merkez’de apartman, konut ve ticari alan projeleri ile anahtar teslim inşaat.",
+      "en": "Apartment blocks, residential and commercial projects and turnkey construction in central Uşak.",
+      "sr": "Stambene zgrade, stambeno-poslovni projekti i gradnja po sistemu ključ u ruke u centru Ušaka."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Yeniçağ Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Ankara",
+    "location": "Ankara",
+    "phone": "+90 532 062 61 00",
+    "email": "info@yenicagreklam.com",
+    "website": "https://yenicagreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yenicagreklam.com/uploads/2026-11/01f0de7ce7684cf6baec56137f7c058b.jpg",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, totem ve fuar standı tasarımı, üretimi ve montajı.",
+      "en": "Design, manufacture and installation of illuminated signs, channel letters, pylons and exhibition stands.",
+      "sr": "Projektovanje, izrada i montaža svetlećih reklama, 3D slova, reklamnih pilona i sajamskih štandova."
+    }
   }
 ]

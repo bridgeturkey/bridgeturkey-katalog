@@ -36623,5 +36623,119 @@
         "source": "https://www.merguzeorganik.com/"
       }
     ]
+  },
+  "mbs garment|mbsgarment.com": {
+    "kind": "project",
+    "source": "https://mbsgarment.com/",
+    "photos": [
+      {
+        "src": "https://mbsgarment.com/images/sinop-pipeline-sewingline.webp",
+        "source": "https://mbsgarment.com/"
+      },
+      {
+        "src": "https://mbsgarment.com/images/sinop-pipeline-cutting-department.webp",
+        "source": "https://mbsgarment.com/"
+      },
+      {
+        "src": "https://mbsgarment.com/images/sinop-pipeline-assortment-area.webp",
+        "source": "https://mbsgarment.com/"
+      },
+      {
+        "src": "https://mbsgarment.com/images/sinop-pipeline-freezone-area.webp",
+        "source": "https://mbsgarment.com/"
+      }
+    ]
+  },
+  "akarteks tekstil|akarteks.com": {
+    "kind": "project",
+    "source": "https://www.akarteks.com/",
+    "photos": [
+      {
+        "src": "https://www.akarteks.com/images/Fabrika/Erba-1.jpg",
+        "source": "https://www.akarteks.com/"
+      },
+      {
+        "src": "https://www.akarteks.com/images/Fabrika/Erba-3.jpg",
+        "source": "https://www.akarteks.com/"
+      },
+      {
+        "src": "https://www.akarteks.com/images/Fabrika/Erba-4.jpg",
+        "source": "https://www.akarteks.com/"
+      },
+      {
+        "src": "https://www.akarteks.com/images/Fabrika/Erba-5.jpg",
+        "source": "https://www.akarteks.com/"
+      }
+    ]
+  },
+  "fulmaks|fulmaks.com": {
+    "kind": "product",
+    "source": "https://www.fulmaks.com/sayfa/hakkimizda-1951-den-bugune-fulmaks",
+    "photos": [
+      {
+        "src": "https://www.fulmaks.com/class/INNOVAEditor/assets/fulmaks-tekerlekli-sandalye.jpg",
+        "source": "https://www.fulmaks.com/sayfa/hakkimizda-1951-den-bugune-fulmaks"
+      },
+      {
+        "src": "https://www.fulmaks.com/class/INNOVAEditor/assets/fulmaks-akulu-tekerlekli-sandalye-016.jpg",
+        "source": "https://www.fulmaks.com/sayfa/hakkimizda-1951-den-bugune-fulmaks"
+      },
+      {
+        "src": "https://www.fulmaks.com/class/INNOVAEditor/assets/000055.jpg",
+        "source": "https://www.fulmaks.com/sayfa/hakkimizda-1951-den-bugune-fulmaks"
+      },
+      {
+        "src": "https://www.fulmaks.com/class/INNOVAEditor/assets/fulmaksdiscephe.jpg",
+        "source": "https://www.fulmaks.com/sayfa/hakkimizda-1951-den-bugune-fulmaks"
+      }
+    ]
+  },
+  "ozpolatlar insaat|ozpolatlarinsaat.com": {
+    "kind": "project",
+    "source": "https://ozpolatlarinsaat.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://ozpolatlarinsaat.com/images/hizmetlerimiz/nest21/s1_1.webp",
+        "source": "https://ozpolatlarinsaat.com/projelerimiz"
+      },
+      {
+        "src": "https://ozpolatlarinsaat.com/images/hizmetlerimiz/nest8/nest8_2.webp",
+        "source": "https://ozpolatlarinsaat.com/projelerimiz"
+      },
+      {
+        "src": "https://ozpolatlarinsaat.com/images/hizmetlerimiz/nest32/nest32_1.webp",
+        "source": "https://ozpolatlarinsaat.com/projelerimiz"
+      },
+      {
+        "src": "https://ozpolatlarinsaat.com/images/urunlerimiz/s2_2.webp",
+        "source": "https://ozpolatlarinsaat.com/projelerimiz"
+      },
+      {
+        "src": "https://ozpolatlarinsaat.com/images/hizmetlerimiz/nest36/i1.webp",
+        "source": "https://ozpolatlarinsaat.com/projelerimiz"
+      }
+    ]
+  },
+  "yenicag reklam|yenicagreklam.com": {
+    "kind": "project",
+    "source": "https://yenicagreklam.com/",
+    "photos": [
+      {
+        "src": "https://yenicagreklam.com/uploads/2026-11/01f0de7ce7684cf6baec56137f7c058b.jpg",
+        "source": "https://yenicagreklam.com/"
+      },
+      {
+        "src": "https://yenicagreklam.com/media/eski/projeler/kamiad-ahsap-lambri-tabela.jpg",
+        "source": "https://yenicagreklam.com/"
+      },
+      {
+        "src": "https://yenicagreklam.com/media/eski/projeler/totem-tabela.jpg",
+        "source": "https://yenicagreklam.com/"
+      },
+      {
+        "src": "https://yenicagreklam.com/uploads/2026-11/61678513ccac4417bca3619900430a0d.png",
+        "source": "https://yenicagreklam.com/"
+      }
+    ]
   }
 }
