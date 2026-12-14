@@ -26065,5 +26065,153 @@
       "en": "Made-to-measure kitchen cabinets, hallway storage and furniture fit-outs for homes, offices and shops.",
       "sr": "Kuhinjski elementi, plakari i izrada nameštaja po meri za stanove, kancelarije i prodavnice."
     }
+  },
+  {
+    "name": "Mim Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Ankara",
+    "location": "İvedikköy Mah. Melih Gökçek Blv. No:88, Yenimahalle, Ankara",
+    "phone": "+90 312 384 00 85",
+    "email": "",
+    "website": "https://www.mimreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mimreklam.com.tr/uploads/galeri-foto-20260710-212046-ba224a69.webp",
+    "services": {
+      "tr": "Tabela ve totem üretimi, cephe giydirme ve dijital baskı.",
+      "en": "Manufactures signs and freestanding totems, with facade branding and digital printing services.",
+      "sr": "Izrada reklama i samostojećih totema, oblaganje fasada i digitalna štampa."
+    }
+  },
+  {
+    "name": "Burak Reklam Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Atikali Mah. Yavuz Selim Cad. Silistre Sok. No:3, Fatih, İstanbul",
+    "phone": "+90 530 504 30 32",
+    "email": "",
+    "website": "https://burakreklamtabela.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://burakreklamtabela.com.tr/assets/img/Tabela/IS/4.webp",
+    "services": {
+      "tr": "Işıklı kutu harf, mağaza cephesi ve iş yeri tabelalarının üretimi ve montajı.",
+      "en": "Fabricates and installs illuminated channel letters, storefront signs and commercial signage.",
+      "sr": "Izrada i montaža svetlećih slova, reklama na izlozima i poslovnih natpisa."
+    }
+  },
+  {
+    "name": "Adaca Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Mimar Hayrettin Mah. Teyyareci Kemal Sok. No:5, Fatih, İstanbul",
+    "phone": "+90 212 518 63 42",
+    "email": "adacareklam@hotmail.com",
+    "website": "https://www.adacareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adacareklam.com/assets/dijital-baski/dijital-baski-21-scaled.jpg",
+    "services": {
+      "tr": "Işıklı tabela, kabartma harf, cam yazısı ve iş yeri cephesi kaplama uygulamaları.",
+      "en": "Illuminated signage, raised lettering, window graphics and commercial facade cladding.",
+      "sr": "Svetleće reklame, reljefna slova, natpisi na staklu i oblaganje poslovnih fasada."
+    }
+  },
+  {
+    "name": "Madosa Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kahramanmaraş",
+    "location": "Kayseri (Batı Çevre) Yolu 4. km, Onikişubat, Kahramanmaraş",
+    "phone": "+90 344 234 32 89",
+    "email": "info@madosatekstil.com",
+    "website": "https://madosatekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://madosatekstil.com/images%5Cslide3.jpg",
+    "services": {
+      "tr": "Pamuklu, polyester, Tencel ve viskon dokuma kumaş üretimi.",
+      "en": "Weaves cotton, polyester, Tencel and viscose fabrics.",
+      "sr": "Proizvodnja tkanina od pamuka, poliestera, tensela i viskoze."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "SKY Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Adana",
+    "location": "Çakaldere Mah. D-400 Karayolu Blv. No:4–6, Ceyhan, Adana",
+    "phone": "+90 322 393 53 77",
+    "email": "",
+    "website": "https://www.skylojistik.com.tr/anasayfa",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.skylojistik.com.tr/upload/525-.jpg",
+    "services": {
+      "tr": "İthalat ve ihracat yükleri için özel depolama ve gümrüklü antrepo hizmetleri.",
+      "en": "Private warehousing and bonded storage for import and export cargo.",
+      "sr": "Privatno i carinsko skladištenje uvozne i izvozne robe."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Bağlar Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Eskişehir",
+    "location": "Eskişehir",
+    "phone": "+90 537 540 21 15",
+    "email": "info@baglarnakliyat.com",
+    "website": "https://baglarnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baglarnakliyat.com.tr/wp-content/themes/ql-web-premium-nakliyat-v1/assets/img/gallery/packing-01.webp",
+    "services": {
+      "tr": "Ev ve ofis eşyası paketleme, Eskişehir içi ve şehirler arası nakliyat.",
+      "en": "Packs and moves household and office belongings locally in Eskişehir and between cities.",
+      "sr": "Pakovanje i selidbe stvari iz domova i kancelarija u Eskišehiru i između gradova."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Somer Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Seyrantepe Mah. Çığırtkan Sok. No:4, Giriş Kat, Kağıthane, İstanbul",
+    "phone": "+90 212 280 49 64",
+    "email": "info@somer.com.tr",
+    "website": "https://www.somer.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.somer.com.tr/P191012_21.27_02.jpg",
+    "services": {
+      "tr": "Otel, restoran ve üretim mutfakları için endüstriyel mutfak proje ve ekipman çözümleri.",
+      "en": "Commercial kitchen design and equipment solutions for hotels, restaurants and production kitchens.",
+      "sr": "Projektovanje i opremanje profesionalnih kuhinja za hotele, restorane i proizvodne pogone."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Ekolay Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kocaeli",
+    "location": "Yaylacık Mah. Ferhan Sok. No:19, Kullar, Başiskele, Kocaeli",
+    "phone": "+90 262 335 01 23",
+    "email": "info@ekolaymutfak.com",
+    "website": "https://www.ekolaymutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekolaymutfak.com/galeri/foto/02.jpg",
+    "services": {
+      "tr": "Konutlar için ölçüye özel mutfak dolabı tasarımı, üretimi ve montajı.",
+      "en": "Designs, manufactures and installs made-to-measure kitchen cabinetry for homes.",
+      "sr": "Projektovanje, proizvodnja i ugradnja kuhinjskih elemenata po meri za stambene objekte."
+    }
   }
 ]
