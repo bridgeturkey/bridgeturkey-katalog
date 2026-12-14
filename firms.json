@@ -25371,5 +25371,80 @@
       "sr": "Montaža automatskih i industrijskih roletni i garažnih vrata."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "GLS Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Ordu",
+    "location": "Mustafa Kemalpaşa Mah. Gonca Sok. No:1/A, Fatsa, Ordu",
+    "phone": "+90 533 939 40 52",
+    "email": "info@glsyapi.com.tr",
+    "website": "https://www.glsyapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.glsyapi.com.tr/wp-content/uploads/2026/10/4.webp",
+    "services": {
+      "tr": "PVC ve alüminyum doğrama, cam balkon ve korkuluk sistemleri üretimi ve montajı.",
+      "en": "Manufacture and installation of PVC and aluminium joinery, balcony glazing and railing systems.",
+      "sr": "Izrada i montaža PVC i aluminijumske stolarije, zastakljivanja balkona i ograda."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Ateş İnşaat · Ordu",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Ordu",
+    "location": "Karşıyaka Mah. 947. Sok. No:8/A, Altınordu, Ordu",
+    "phone": "+90 533 518 48 28",
+    "email": "",
+    "website": "https://orduatesinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://orduatesinsaat.com/assets/images/dukkanonu.jpg",
+    "services": {
+      "tr": "Yapı malzemeleri tedariki, PVC doğrama ve özel ölçü mobilya imalatı.",
+      "en": "Building material supply, PVC joinery and made-to-measure furniture production.",
+      "sr": "Snabdevanje građevinskim materijalom, izrada PVC stolarije i nameštaja po meri."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Dora Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi 7. Cad. No:2, Merkez, Karaman",
+    "phone": "+90 338 224 13 13",
+    "email": "bilgi@doraambalaj.com",
+    "website": "https://doraambalaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://doraambalaj.com/images/galeri/12.jpg",
+    "services": {
+      "tr": "Rotogravür baskılı, baskısız ve laminasyonlu esnek ambalaj üretimi.",
+      "en": "Production of gravure-printed, unprinted and laminated flexible packaging.",
+      "sr": "Proizvodnja fleksibilne ambalaže sa dubokom štampom, bez štampe i sa laminacijom."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Mergüze Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kastamonu",
+    "location": "Hepkebirler Mah. Mehmet Feyzi Efendi Cad., Münire Medresesi No:19, Merkez, Kastamonu",
+    "phone": "+90 366 212 51 58",
+    "email": "info@merguzeorganik.com",
+    "website": "https://www.merguzeorganik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.merguzeorganik.com/wp-content/uploads/2021/09/unnamed.jpg",
+    "services": {
+      "tr": "Siyez unu, bulguru, ekmeği, eriştesi ve diğer yöresel gıda ürünleri.",
+      "en": "Einkorn flour, bulgur, bread, noodles and other regional foods.",
+      "sr": "Brašno, bulgur, hleb i rezanci od jednozrne pšenice i drugi lokalni prehrambeni proizvodi."
+    }
   }
 ]

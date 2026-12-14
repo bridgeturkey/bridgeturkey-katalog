@@ -36535,5 +36535,93 @@
         "source": "https://cbskepenk.com/galeri"
       }
     ]
+  },
+  "gls yapi|glsyapi.com.tr": {
+    "kind": "project",
+    "source": "https://www.glsyapi.com.tr/galerimiz/",
+    "photos": [
+      {
+        "src": "https://www.glsyapi.com.tr/wp-content/uploads/2026/10/4.webp",
+        "source": "https://www.glsyapi.com.tr/galerimiz/"
+      },
+      {
+        "src": "https://www.glsyapi.com.tr/wp-content/uploads/2026/10/3.webp",
+        "source": "https://www.glsyapi.com.tr/galerimiz/"
+      },
+      {
+        "src": "https://www.glsyapi.com.tr/wp-content/uploads/2026/10/6.webp",
+        "source": "https://www.glsyapi.com.tr/galerimiz/"
+      }
+    ]
+  },
+  "ates insaat · ordu|orduatesinsaat.com": {
+    "kind": "project",
+    "source": "https://orduatesinsaat.com/",
+    "photos": [
+      {
+        "src": "https://orduatesinsaat.com/assets/images/dukkanonu.jpg",
+        "source": "https://orduatesinsaat.com/"
+      },
+      {
+        "src": "https://orduatesinsaat.com/assets/uploads/089ad9146870fc96bd8a6dc9948d3ca4.jpg",
+        "source": "https://orduatesinsaat.com/"
+      },
+      {
+        "src": "https://orduatesinsaat.com/assets/uploads/e2b1279ae5d6915c6e63a811a10e4a31.jpg",
+        "source": "https://orduatesinsaat.com/"
+      },
+      {
+        "src": "https://orduatesinsaat.com/assets/uploads/dcbfe4d26d32f6d264152c599c053d7b.jpg",
+        "source": "https://orduatesinsaat.com/"
+      }
+    ]
+  },
+  "dora ambalaj|doraambalaj.com": {
+    "kind": "project",
+    "source": "https://doraambalaj.com/galery.php",
+    "photos": [
+      {
+        "src": "https://doraambalaj.com/images/galeri/12.jpg",
+        "source": "https://doraambalaj.com/galery.php"
+      },
+      {
+        "src": "https://doraambalaj.com/images/galeri/10.jpg",
+        "source": "https://doraambalaj.com/galery.php"
+      },
+      {
+        "src": "https://doraambalaj.com/images/galeri/5.jpg",
+        "source": "https://doraambalaj.com/galery.php"
+      },
+      {
+        "src": "https://doraambalaj.com/images/galeri/6.jpg",
+        "source": "https://doraambalaj.com/galery.php"
+      },
+      {
+        "src": "https://doraambalaj.com/images/galeri/2.jpg",
+        "source": "https://doraambalaj.com/galery.php"
+      },
+      {
+        "src": "https://doraambalaj.com/images/galeri/29.jpg",
+        "source": "https://doraambalaj.com/galery.php"
+      }
+    ]
+  },
+  "merguze gida|merguzeorganik.com": {
+    "kind": "product",
+    "source": "https://www.merguzeorganik.com/",
+    "photos": [
+      {
+        "src": "https://www.merguzeorganik.com/wp-content/uploads/2021/09/unnamed.jpg",
+        "source": "https://www.merguzeorganik.com/"
+      },
+      {
+        "src": "https://www.merguzeorganik.com/wp-content/uploads/2020/04/IMG_0109.jpg",
+        "source": "https://www.merguzeorganik.com/"
+      },
+      {
+        "src": "https://www.merguzeorganik.com/wp-content/uploads/2020/04/PHOTO-2019-07-02-18-20-12.jpg",
+        "source": "https://www.merguzeorganik.com/"
+      }
+    ]
   }
 }
