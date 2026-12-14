@@ -24719,5 +24719,133 @@
       "sr": "Poslovni softver u oblaku za upravljanje projektima i odnosima sa klijentima."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Aydoğmuş Zeytinleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Bursa",
+    "location": "Umurbey Sanayi Bölgesi No:1, Umurbey, Gemlik, Bursa",
+    "phone": "+90 224 512 02 96",
+    "email": "info@aydogmuszeytinleri.com",
+    "website": "https://www.aydogmus.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aydogmus.com.tr/tesisler/gemlik.webp?v=20260927",
+    "services": {
+      "tr": "Gemlik tesisinde sofralık zeytin işleme ve ambalajlama.",
+      "en": "Table olive processing and packing at the Gemlik plant.",
+      "sr": "Prerada i pakovanje stonih maslina u pogonu u Gemliku."
+    }
+  },
+  {
+    "name": "Kartat Foods",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Manisa",
+    "location": "Lütfiye Mah. Lütfiye Sok. No:1, Saruhanlı, Manisa",
+    "phone": "+90 532 060 82 24",
+    "email": "info@kartat.com.tr",
+    "website": "https://kartat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kartat.com.tr/wp-content/uploads/2024/06/chery232154-1.jpg",
+    "services": {
+      "tr": "Kurutulmuş ve yarı kurutulmuş domates ve biber; dondurulmuş hazır gıda üretimi.",
+      "en": "Production of dried and semi-dried tomatoes and peppers, and frozen prepared foods.",
+      "sr": "Proizvodnja sušenog i polusušenog paradajza i paprike, kao i zamrznute gotove hrane."
+    }
+  },
+  {
+    "name": "Keşan Reklam Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Edirne",
+    "location": "Büyük Cami Mah. Rüzgarlı Sok., Sanayi Sitesi 16. Blok No:9, Keşan, Edirne",
+    "phone": "+90 284 714 55 51",
+    "email": "",
+    "website": "https://www.kesanreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kesanreklam.com/img/portfolio/gecer-oto-kutuharf.webp",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela, kutu harf, totem ve cephe uygulamaları.",
+      "en": "Illuminated and non-illuminated signs, channel letters, pylon signs and façade installations.",
+      "sr": "Svetleće i nesvetleće reklame, 3D slova, reklamni piloni i montaža na fasadama."
+    }
+  },
+  {
+    "name": "Kuşak Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bursa",
+    "location": "Uluyol 1. Sezen Sok. No:41/B, Osmangazi, Bursa",
+    "phone": "+90 224 273 08 31",
+    "email": "info@kusakreklam.com",
+    "website": "https://www.kusakreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kusakreklam.com/assets/img/facts-img.png",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, dijital baskı ve araç giydirme üretim ve montajı.",
+      "en": "Production and installation of illuminated signage, channel letters, digital printing and vehicle wraps.",
+      "sr": "Izrada i montaža svetlećih reklama, 3D slova, digitalne štampe i folija za vozila."
+    }
+  },
+  {
+    "name": "Doğan Tente ve Tabela",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İzmir",
+    "location": "Çukuraltı Mah. Atatürk Blv. No:164/A, Özdere, Menderes, İzmir",
+    "phone": "+90 542 816 45 25",
+    "email": "info@tentetabelaizmir.com",
+    "website": "https://tentetabelaizmir.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tentetabelaizmir.com/images/seed/ref-ozdere-kasetli-1339.webp",
+    "services": {
+      "tr": "Mafsallı ve kasetli tente, pergola ve dış mekân gölgelendirme uygulamaları.",
+      "en": "Installation of retractable and cassette awnings, pergolas and outdoor shading.",
+      "sr": "Montaža zglobnih i kasetnih tendi, pergola i sistema za spoljno zasenčenje."
+    }
+  },
+  {
+    "name": "MNG Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Mimar Sinan Mah. Candarlı Sok. No:7/1, Alipaşa, Silivri, İstanbul",
+    "phone": "+90 212 485 62 62",
+    "email": "info@mngplastik.com",
+    "website": "https://mngplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mngplastik.com/images/diger/664dbb4be3077.jpeg",
+    "services": {
+      "tr": "Termoform levhalar ve gıda ambalajına yönelik plastik malzeme üretimi.",
+      "en": "Manufacture of thermoforming sheets and plastic materials for food packaging.",
+      "sr": "Proizvodnja ploča za termoformiranje i plastičnih materijala za ambalažu hrane."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Dünya Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Yenidoğan Mah. Karakaş Sok. No:254, Emintaş Rami Sanayi Sitesi, Bayrampaşa, İstanbul",
+    "phone": "+90 533 592 44 29",
+    "email": "info@dunyaambalajplastik.com",
+    "website": "https://dunyaambalajplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dunyaambalajplastik.com/images/fermuarli-poset.webp",
+    "services": {
+      "tr": "Baskılı plastik poşet, kargo poşeti ve fermuarlı ambalaj üretimi.",
+      "en": "Manufacture of printed plastic bags, courier mailers and zip pouches.",
+      "sr": "Proizvodnja štampanih plastičnih kesa, kesa za dostavu i ambalaže sa zatvaračem."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]

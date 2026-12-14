@@ -35769,5 +35769,147 @@
         "source": "https://www.ysm.com.tr/ysm-yazilim-santek-14-sanayi-ve-teknoloji-fuarinda/"
       }
     ]
+  },
+  "aydogmus zeytinleri|aydogmus.com.tr": {
+    "kind": "project",
+    "source": "https://www.aydogmus.com.tr/uretim-tesisleri",
+    "photos": [
+      {
+        "src": "https://www.aydogmus.com.tr/tesisler/gemlik.webp?v=20260927",
+        "source": "https://www.aydogmus.com.tr/uretim-tesisleri"
+      },
+      {
+        "src": "https://www.aydogmus.com.tr/tesisler/hat-01.webp",
+        "source": "https://www.aydogmus.com.tr/uretim-tesisleri"
+      },
+      {
+        "src": "https://www.aydogmus.com.tr/tesisler/hat-05.webp",
+        "source": "https://www.aydogmus.com.tr/uretim-tesisleri"
+      },
+      {
+        "src": "https://www.aydogmus.com.tr/tesisler/hat-08.webp",
+        "source": "https://www.aydogmus.com.tr/uretim-tesisleri"
+      },
+      {
+        "src": "https://www.aydogmus.com.tr/tesisler/hat-10.webp",
+        "source": "https://www.aydogmus.com.tr/uretim-tesisleri"
+      }
+    ]
+  },
+  "kartat foods|kartat.com.tr": {
+    "kind": "product",
+    "source": "https://kartat.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://kartat.com.tr/wp-content/uploads/2024/06/chery232154-1.jpg",
+        "source": "https://kartat.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://kartat.com.tr/wp-content/uploads/2024/06/biber23.jpg",
+        "source": "https://kartat.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://kartat.com.tr/wp-content/uploads/2024/06/segment231.jpg",
+        "source": "https://kartat.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "kesan reklam tabela|kesanreklam.com": {
+    "kind": "project",
+    "source": "https://www.kesanreklam.com/referanslar.html",
+    "photos": [
+      {
+        "src": "https://www.kesanreklam.com/img/portfolio/gecer-oto-kutuharf.webp",
+        "source": "https://www.kesanreklam.com/referanslar.html"
+      },
+      {
+        "src": "https://www.kesanreklam.com/img/portfolio/otocetin-isikli-tabela.webp",
+        "source": "https://www.kesanreklam.com/referanslar.html"
+      },
+      {
+        "src": "https://www.kesanreklam.com/img/portfolio/tas-firin-mangal-neon.webp",
+        "source": "https://www.kesanreklam.com/referanslar.html"
+      },
+      {
+        "src": "https://www.kesanreklam.com/img/portfolio/ahmet-yenice-okul-isikli.webp",
+        "source": "https://www.kesanreklam.com/referanslar.html"
+      },
+      {
+        "src": "https://www.kesanreklam.com/img/portfolio/kokos-isler-isikli.webp",
+        "source": "https://www.kesanreklam.com/referanslar.html"
+      },
+      {
+        "src": "https://www.kesanreklam.com/img/portfolio/ozkesan-turizm-isikli.webp",
+        "source": "https://www.kesanreklam.com/referanslar.html"
+      }
+    ]
+  },
+  "kusak reklam|kusakreklam.com": {
+    "kind": "project",
+    "source": "https://www.kusakreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.kusakreklam.com/assets/img/facts-img.png",
+        "source": "https://www.kusakreklam.com/"
+      },
+      {
+        "src": "https://www.kusakreklam.com/assets/img/portfolio/kabartma-kutu-harf/bambi.jpg",
+        "source": "https://www.kusakreklam.com/"
+      },
+      {
+        "src": "https://www.kusakreklam.com/assets/img/portfolio/kabartma-kutu-harf/KamilKoc.jpg",
+        "source": "https://www.kusakreklam.com/"
+      },
+      {
+        "src": "https://www.kusakreklam.com/assets/img/portfolio/kabartma-kutu-harf/FestivalHal%C4%B1.jpg",
+        "source": "https://www.kusakreklam.com/"
+      },
+      {
+        "src": "https://www.kusakreklam.com/assets/img/portfolio/kabartma-kutu-harf/GozdeOto.jpg",
+        "source": "https://www.kusakreklam.com/"
+      },
+      {
+        "src": "https://www.kusakreklam.com/assets/img/portfolio/kabartma-kutu-harf/FlasPasta.jpg",
+        "source": "https://www.kusakreklam.com/"
+      }
+    ]
+  },
+  "dogan tente ve tabela|tentetabelaizmir.com": {
+    "kind": "project",
+    "source": "https://tentetabelaizmir.com/referanslar/tente",
+    "photos": [
+      {
+        "src": "https://tentetabelaizmir.com/images/seed/ref-ozdere-kasetli-1339.webp",
+        "source": "https://tentetabelaizmir.com/referanslar/tente"
+      },
+      {
+        "src": "https://tentetabelaizmir.com/images/seed/ref-ozdere-mafsalli-800.webp",
+        "source": "https://tentetabelaizmir.com/referanslar/tente"
+      }
+    ]
+  },
+  "mng plastik ambalaj|mngplastik.com": {
+    "kind": "project",
+    "source": "https://mngplastik.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://mngplastik.com/images/diger/664dbb4be3077.jpeg",
+        "source": "https://mngplastik.com/foto-galeri"
+      },
+      {
+        "src": "https://mngplastik.com/images/diger/664dbb4a53f1a.jpeg",
+        "source": "https://mngplastik.com/foto-galeri"
+      }
+    ]
+  },
+  "dunya ambalaj|dunyaambalajplastik.com": {
+    "kind": "product",
+    "source": "https://dunyaambalajplastik.com/",
+    "photos": [
+      {
+        "src": "https://dunyaambalajplastik.com/images/fermuarli-poset.webp",
+        "source": "https://dunyaambalajplastik.com/"
+      }
+    ]
   }
 }
