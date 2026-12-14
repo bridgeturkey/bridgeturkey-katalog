@@ -24305,5 +24305,116 @@
       "en": "Manufactures stainless steel process, storage and transport tanks and custom equipment for food production.",
       "sr": "Proizvodnja inox procesnih, skladišnih i transportnih rezervoara i opreme po meri za prehrambenu industriju."
     }
+  },
+  {
+    "name": "Zen Mutfak Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Aksaray",
+    "location": "Hasas Mah. Cumhuriyet Blv. No:141/B, Merkez, Aksaray",
+    "phone": "+90 541 380 32 38",
+    "email": "info@zenmutfakmobilya.com",
+    "website": "https://www.zenmutfakmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zenmutfakmobilya.com/wp-content/uploads/2016/11/mutfak/1.jpg",
+    "services": {
+      "tr": "Mutfak, banyo ve vestiyer dolapları ile genç odası mobilyası üretimi.",
+      "en": "Manufactures kitchen and bathroom cabinets, hallway storage and youth bedroom furniture.",
+      "sr": "Proizvodnja kuhinjskih i kupatilskih elemenata, plakara za predsoblje i nameštaja za omladinske sobe."
+    }
+  },
+  {
+    "name": "Ay Mobilya · Aksaray",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Aksaray",
+    "location": "Zafer Mah. Şehit Murat Cad., Merkez, Aksaray",
+    "phone": "+90 538 603 99 14",
+    "email": "info@aymobilyaaksaray.com",
+    "website": "https://aymobilyaaksaray.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aymobilyaaksaray.com.tr/assets/img/product/8.jpeg",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, TV ünitesi ve genç odası mobilyası.",
+      "en": "Makes fitted kitchen cabinets, media units and youth bedroom furniture.",
+      "sr": "Izrada kuhinjskih elemenata, TV komoda i nameštaja za omladinske sobe po meri."
+    }
+  },
+  {
+    "name": "Baydar Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Aksaray",
+    "location": "Sanayi Mah. 2009. Sok., Sanayi Sağlık Ocağı karşısı, Merkez, Aksaray",
+    "phone": "+90 546 670 35 16",
+    "email": "",
+    "website": "https://www.aksaraymobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aksaraymobilya.com/wp-content/uploads/2018/02/Mutfak-Dolab%C4%B127.jpg",
+    "services": {
+      "tr": "Mutfak ve banyo dolapları, gardırop ve ev içi mobilya uygulamaları.",
+      "en": "Kitchen and bathroom cabinets, wardrobes and interior furniture installations.",
+      "sr": "Kuhinjski i kupatilski elementi, garderoberi i ugradnja nameštaja za enterijer."
+    }
+  },
+  {
+    "name": "Esen Bilecik Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bilecik",
+    "location": "Gazipaşa Mah. Teyfikbey Cad., Uğurcan Pansiyon No:28/1, Merkez, Bilecik",
+    "phone": "+90 545 440 11 25",
+    "email": "",
+    "website": "https://www.bileciknakliyat.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bileciknakliyat.net/upload/fotograf-galeri_38.jpg",
+    "services": {
+      "tr": "Bilecik merkezli evden eve nakliyat ve asansörlü eşya taşıma.",
+      "en": "Household moving and furniture-lift transport based in Bilecik.",
+      "sr": "Selidbe domaćinstava i prevoz nameštaja uz spoljni lift iz Biledžika."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Şafak Enjektör",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Bolu",
+    "location": "Berk Köyü, Fabrika Cad. No:23, Merkez, Bolu",
+    "phone": "+90 374 222 14 04",
+    "email": "satis@safakenjektor.com",
+    "website": "https://safakenjektor.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://safakenjektor.com/images/source/DSC_0330.png",
+    "services": {
+      "tr": "Şırınga ve tıbbi sarf malzemeleri üretimi.",
+      "en": "Manufactures syringes and medical consumables.",
+      "sr": "Proizvodnja špriceva i medicinskog potrošnog materijala."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Marterm Yalıtım",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kahramanmaraş",
+    "location": "Organize Sanayi Bölgesi, 20. Cad. No:2, Onikişubat, Kahramanmaraş",
+    "phone": "+90 533 473 83 46",
+    "email": "info@marterm.com.tr",
+    "website": "https://www.marterm.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.marterm.com.tr/assets/images/galeri/10.webp",
+    "services": {
+      "tr": "Çatı, duvar ve zemin için keçi kılı esaslı yalıtım keçesi üretimi.",
+      "en": "Makes goat-hair felt insulation for roofs, walls and floors.",
+      "sr": "Proizvodnja izolacionog filca od kozje dlake za krovove, zidove i podove."
+    },
+    "sector_sr": "Građevinarstvo"
   }
 ]
