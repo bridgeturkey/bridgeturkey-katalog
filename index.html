@@ -1313,13 +1313,18 @@ function rfGuideLinksLanguage(){
 function applyLanguage(){const t=tx();rfPackageLanguage();rfGuideLinksLanguage();rfLoadNotice();document.documentElement.lang=lang;$('join').textContent=t.join;$('headline').textContent=t.headline;$('subtitle').textContent=t.subtitle;qBox.placeholder=t.search;qBox.setAttribute('aria-label',SUGGEST_COPY[lang].search);hideSuggestions();$('lang').textContent=order[(order.indexOf(lang)+1)%3].toUpperCase()+' · '+order[(order.indexOf(lang)+2)%3].toUpperCase();$('footnote').textContent=t.footnote;$('rf-https-note-text').textContent=t.httpsNote;populateSectors();renderFeatured();renderCategories();renderPromoCopy();renderDiscover();renderPromoStats();renderBackToFilters();renderCards();renderAds()}
 // Recovery stays on the project's public source, pinned to a known complete version.
 const RF_CATALOG_RECOVERY='https://raw.githubusercontent.com/bridgeturkey/bridgeturkey-katalog/11523d095fef1885f490e626f5aa37232e5e74b2/';
-let rfLoadState='';
+let rfLoadState='', rfGalleryLoadState='';
 const RF_LOAD_COPY={
- tr:{backup:'Bağlantı sorunu nedeniyle kataloğun son sağlam kopyası gösteriliyor.',failed:'Firma listesi şu an yüklenemedi. Biraz sonra sayfayı yenileyin.'},
- en:{backup:'Showing the last verified catalog copy due to a connection issue.',failed:'The company list could not load. Try refreshing the page shortly.'},
- sr:{backup:'Zbog problema sa vezom prikazana je poslednja proverena kopija kataloga.',failed:'Lista firmi nije učitana. Pokušajte ponovo za koji trenutak.'}
+ tr:{backup:'Bağlantı sorunu nedeniyle firma listesinin kayıtlı sürümü gösteriliyor.',galleryBackup:'Galerilerin kayıtlı sürümü gösteriliyor.',galleryFailed:'Galeriler şu an yüklenemedi.',failed:'Firma listesi şu an yüklenemedi. Biraz sonra sayfayı yenileyin.'},
+ en:{backup:'Showing a saved copy of the company list due to a connection issue.',galleryBackup:'Showing a saved copy of the galleries.',galleryFailed:'Galleries could not load right now.',failed:'The company list could not load. Try refreshing the page shortly.'},
+ sr:{backup:'Zbog problema sa vezom prikazana je sačuvana verzija liste firmi.',galleryBackup:'Prikazana je sačuvana verzija galerija.',galleryFailed:'Galerije trenutno nisu učitane.',failed:'Lista firmi nije učitana. Pokušajte ponovo za koji trenutak.'}
 };
-function rfLoadNotice(){const note=$('rf-load-notice');note.hidden=!rfLoadState;note.textContent=rfLoadState?(RF_LOAD_COPY[lang]||RF_LOAD_COPY.tr)[rfLoadState]:'';}
+function rfLoadNotice(){
+ const note=$('rf-load-notice'), copy=RF_LOAD_COPY[lang]||RF_LOAD_COPY.tr;
+ const message=[copy[rfLoadState],copy[rfGalleryLoadState]].filter(Boolean).join(' ');
+ if(note.textContent!==message)note.textContent=message;
+ note.hidden=!message;
+}
 async function rfGetCatalogJson(url, test){
  const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),6500);
  try{
@@ -1327,14 +1332,14 @@ async function rfGetCatalogJson(url, test){
   if(!response.ok||response.headers.get('content-length')==='0')throw Error('catalog response');
   const data=await response.json();
   if(!test(data))throw Error('catalog data');
-  return data;
+  return {data,backup:response.headers.get('X-RotaFirma-Fallback')==='1'};
  }finally{clearTimeout(timer);}
 }
 async function rfCatalogJson(file,test){
- try{return {data:await rfGetCatalogJson('./'+file,test),backup:false};}
- catch(_){return {data:await rfGetCatalogJson(RF_CATALOG_RECOVERY+file,test),backup:true};}
+ try{return await rfGetCatalogJson('./'+file,test);}
+ catch(_){const {data}=await rfGetCatalogJson(RF_CATALOG_RECOVERY+file,test);return {data,backup:true};}
 }
-rfCatalogJson('firm-galleries.json',d=>!!d&&typeof d==='object'&&!Array.isArray(d)&&Array.isArray(Object.values(d)[0]?.photos)).then(({data})=>{firmGalleries=data}).catch(()=>{});
+rfCatalogJson('firm-galleries.json',d=>!!d&&typeof d==='object'&&!Array.isArray(d)&&Array.isArray(Object.values(d)[0]?.photos)).then(({data,backup})=>{firmGalleries=data;rfGalleryLoadState=backup?'galleryBackup':'';rfLoadNotice();}).catch(()=>{rfGalleryLoadState='galleryFailed';rfLoadNotice();});
 rfCatalogJson('firms.json',d=>Array.isArray(d)&&typeof d[0]?.name==='string').then(({data,backup})=>{firms=data;rfLoadState=backup?'backup':'';rfLoadNotice();
  const guide=new URLSearchParams(location.search).get('sektor');
  const guideSector=Object.prototype.hasOwnProperty.call(RF_GUIDE_SECTORS,guide)?RF_GUIDE_SECTORS[guide]:null;
@@ -1345,7 +1350,7 @@ rfCatalogJson('firms.json',d=>Array.isArray(d)&&typeof d[0]?.name==='string').th
  }}).catch(()=>{rfLoadState='failed';rfLoadNotice();});
 $('q').addEventListener('input',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards();drawSuggestions()});$('sector').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
 rfPackageInit();
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js?v=71',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js?v=72',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
 </script>
 <a class="whatsapp-float rf-catalog-only" href="https://wa.me/381665882730?text=Merhaba%20RotaFirma%2C%20katalog%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden RotaFirma ile iletişime geç">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.75 6.46L3 29l6.82-1.79a12.95 12.95 0 0 0 6.21 1.58h.01c7.13 0 12.94-5.79 12.94-12.91 0-3.46-1.35-6.71-3.8-9.16A12.86 12.86 0 0 0 16.04 3zm0 23.6h-.01a10.7 10.7 0 0 1-5.45-1.5l-.39-.23-4.05 1.06 1.08-3.95-.25-.41a10.7 10.7 0 0 1-1.64-5.67c0-5.9 4.81-10.7 10.72-10.7 2.86 0 5.55 1.12 7.57 3.14a10.63 10.63 0 0 1 3.14 7.57c0 5.9-4.81 10.69-10.72 10.69zm5.88-8.01c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.32c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.37z"/></svg>

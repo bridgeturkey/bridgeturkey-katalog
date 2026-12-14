@@ -80,7 +80,16 @@ async function criticalResponse(request, key) {
   const fresh = await latest(request, key);
   if (fresh) { await save(store, key, fresh); return fresh; }
   const previous = await cached(store, key);
-  if (previous) return previous;
+  if (previous) {
+    if (key === SHELL) return previous;
+    // Label the served copy, not the stored response. A later successful
+    // network fetch must never inherit the fallback marker.
+    return new Response(previous.body, {headers:{
+      'Content-Type':'application/json; charset=utf-8',
+      'Cache-Control':'no-store',
+      'X-RotaFirma-Fallback':'1'
+    }});
+  }
   if (key === SHELL) {
     const url = new URL(request.url);
     const alternate = new URL(url.pathname.endsWith('/index.html') ? './' : SHELL, self.registration.scope);
