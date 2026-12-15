@@ -39097,5 +39097,27 @@
         "source": "https://erkalnakliyat.com.tr/galeri"
       }
     ]
+  },
+  "ozum nakliyat|ozumnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozumnakliyat.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.ozumnakliyat.com.tr/images/gallery/ozum-nakliyat-yol-ustu-tasimacilik.webp",
+        "source": "https://www.ozumnakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ozumnakliyat.com.tr/images/heroes/hero-galeri-ozum-nakliyat.webp",
+        "source": "https://www.ozumnakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ozumnakliyat.com.tr/images/gallery/ozum-nakliyat-kamyon-yukleme-1.webp",
+        "source": "https://www.ozumnakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ozumnakliyat.com.tr/images/gallery/ozum-nakliyat-osmaniye-sehir-ici-yukleme.webp",
+        "source": "https://www.ozumnakliyat.com.tr/galeri/"
+      }
+    ]
   }
 }

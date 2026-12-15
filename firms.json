@@ -27554,5 +27554,24 @@
       "sr": "Međunarodni drumski transport, zbirni i puni utovari, projektni teret i logistika uz skladištenje."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Özüm Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Osmaniye",
+    "location": "Kazım Karabekir Mah. 6514. Sok. No:18, Merkez, Osmaniye",
+    "phone": "+90 542 683 84 33",
+    "email": "info@ozumnakliyat.com.tr",
+    "website": "https://www.ozumnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozumnakliyat.com.tr/images/gallery/ozum-nakliyat-yol-ustu-tasimacilik.webp",
+    "services": {
+      "tr": "Evden eve taşımacılık, eşya ve yük nakliyesi ile şehirler arası taşımacılık.",
+      "en": "Home removals, goods and freight transport, and intercity transport.",
+      "sr": "Selidbe domaćinstava, prevoz stvari i tereta i međugradski transport."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]
