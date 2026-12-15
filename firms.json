@@ -27106,5 +27106,59 @@
       "sr": "Razvija softver po meri, veb i mobilne aplikacije. Nudi TİCİPOS softver za kasu, zalihe i ERP."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Belit Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Dudullu OSB, DES Sanayi Sitesi 105. Sok. No:34, A09 Blok, Ümraniye, İstanbul",
+    "phone": "+90 216 415 15 78",
+    "email": "info@belitelektronik.com",
+    "website": "https://belitelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://belitelektronik.com/wp-content/uploads/2021/03/87_1000-1.jpg",
+    "services": {
+      "tr": "Endüstriyel kablo grupları, konnektör montajı ve elektronik üretim hizmetleri sunar.",
+      "en": "Provides industrial cable harnesses, connector assembly and electronics manufacturing services.",
+      "sr": "Nudi industrijske kablovske snopove, montažu konektora i usluge proizvodnje elektronike."
+    }
+  },
+  {
+    "name": "Fotonik Teknoloji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kayseri",
+    "location": "Yıldırım Beyazıt Mah. Aşık Veysel Blv. Erciyes Üniversitesi TGB 4. Bina No:67-3/41, Melikgazi, Kayseri",
+    "phone": "+90 352 502 02 50",
+    "email": "info@fotonik.com.tr",
+    "website": "https://www.fotonik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fotonik.com.tr/uploads/photogallery/photogallery-121844468.JPG",
+    "services": {
+      "tr": "İç ve dış mekân LED armatürleri ile sera ve dikey tarım aydınlatması geliştirir. Kayseri’de Ar-Ge merkezi bulunur.",
+      "en": "Develops indoor and outdoor LED luminaires and lighting for greenhouses and vertical farming. Its R&D centre is in Kayseri.",
+      "sr": "Razvija unutrašnju i spoljašnju LED rasvetu i rasvetu za staklenike i vertikalnu poljoprivredu. Centar za istraživanje i razvoj je u Kajseriju."
+    }
+  },
+  {
+    "name": "Altın İş Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Ankara",
+    "location": "Önder Mah. Koçak Sok. No:33, Altındağ, Ankara",
+    "phone": "+90 533 202 75 31",
+    "email": "",
+    "website": "https://www.altinisahsap.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.altinisahsap.com.tr/storage/media-library/01M19DH7147Y0SE6PM4D8BGRQZ.png",
+    "services": {
+      "tr": "Ahşap mobilya ayakları, kulplar ve dekoratif profiller. Üretim Çankırı’da, satış ofisi Ankara’dadır.",
+      "en": "Wooden furniture legs, handles and decorative profiles. Production is in Çankırı, with a sales office in Ankara.",
+      "sr": "Drvene noge za nameštaj, ručke i dekorativni profili. Proizvodnja je u Čankiriju, a prodajna kancelarija u Ankari."
+    }
   }
 ]

@@ -38565,5 +38565,71 @@
         "source": "https://ertansoft.com/projeler/"
       }
     ]
+  },
+  "belit elektronik|belitelektronik.com": {
+    "kind": "product",
+    "source": "https://belitelektronik.com/urunler/",
+    "photos": [
+      {
+        "src": "https://belitelektronik.com/wp-content/uploads/2021/03/87_1000-1.jpg",
+        "source": "https://belitelektronik.com/urunler/"
+      },
+      {
+        "src": "https://belitelektronik.com/wp-content/uploads/2021/03/85_1000.jpg",
+        "source": "https://belitelektronik.com/urunler/"
+      },
+      {
+        "src": "https://belitelektronik.com/wp-content/uploads/2021/03/92_800.jpg",
+        "source": "https://belitelektronik.com/urunler/"
+      },
+      {
+        "src": "https://belitelektronik.com/wp-content/uploads/2021/03/64_800.jpg",
+        "source": "https://belitelektronik.com/urunler/"
+      },
+      {
+        "src": "https://belitelektronik.com/wp-content/uploads/2021/03/72_800.jpg",
+        "source": "https://belitelektronik.com/urunler/"
+      },
+      {
+        "src": "https://belitelektronik.com/wp-content/uploads/2021/03/56_800.jpg",
+        "source": "https://belitelektronik.com/urunler/"
+      }
+    ]
+  },
+  "fotonik teknoloji|fotonik.com.tr": {
+    "kind": "project",
+    "source": "https://www.fotonik.com.tr/photo-gallery",
+    "photos": [
+      {
+        "src": "https://www.fotonik.com.tr/uploads/photogallery/photogallery-121844468.JPG",
+        "source": "https://www.fotonik.com.tr/photo-gallery"
+      },
+      {
+        "src": "https://www.fotonik.com.tr/uploads/photogallery/photogallery-252148586.jpg",
+        "source": "https://www.fotonik.com.tr/photo-gallery"
+      }
+    ]
+  },
+  "altin is ahsap|altinisahsap.com.tr": {
+    "kind": "product",
+    "source": "https://www.altinisahsap.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.altinisahsap.com.tr/storage/media-library/01M19DH7147Y0SE6PM4D8BGRQZ.png",
+        "source": "https://www.altinisahsap.com.tr/uretim"
+      },
+      {
+        "src": "https://www.altinisahsap.com.tr/storage/media-library/01M19CNB7M39D3YF1VSS1TD4Q9.jpg",
+        "source": "https://www.altinisahsap.com.tr/uretim"
+      },
+      {
+        "src": "https://altinisahsap.com.tr/storage/page-content/tEbectpNtrYCiBLZBW7fYZOvOOccYbPRTNTUvrLL.jpg",
+        "source": "https://www.altinisahsap.com.tr/uretim"
+      },
+      {
+        "src": "https://www.altinisahsap.com.tr/storage/media-library/01M1E386CC602AMGNGB2BC0ZRP.jpg",
+        "source": "https://www.altinisahsap.com.tr/uretim"
+      }
+    ]
   }
 }
