@@ -26696,5 +26696,61 @@
       "sr": "Proizvodi medicinske stolice i opremu za bolnice i klinike."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "MS Dizayn Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah., Meramlı Sk. No:6, Karatay, Konya",
+    "phone": "+90 332 342 03 14",
+    "email": "bilgi@msdizaynpano.com",
+    "website": "https://www.msdizaynpano.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/0b4a71_163d12740c8d4e56bd4b8e6b41c35031~mv2.jpg",
+    "services": {
+      "tr": "Alçak gerilim dağıtım, kumanda ve endüstriyel elektrik panoları imalatı.",
+      "en": "Manufactures low-voltage distribution, control and industrial electrical panels.",
+      "sr": "Proizvodi niskonaponske razvodne, upravljačke i industrijske elektro-ormare."
+    }
+  },
+  {
+    "name": "Poyraz Çatı ve Oluk Sistemleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Trabzon",
+    "location": "Pelitli Mah., Şelale Sok. No:35/Z, Ortahisar, Trabzon",
+    "phone": "+90 541 383 36 56",
+    "email": "poyrazcati@gmail.com",
+    "website": "https://www.poyrazcati.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.poyrazcati.com/upload/resimler/trabzon_cati.jpg",
+    "services": {
+      "tr": "Ahşap ve çelik çatı uygulamaları, çatı kaplama ve eksiz oluk montajı.",
+      "en": "Installs timber and steel roofs, roofing materials and seamless gutters.",
+      "sr": "Izvodi drvene i čelične krovove, postavlja krovne pokrivače i bešavne oluke."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Elis Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Kurtköy Mah., Yenikent Sk. No:23, Optimum Yenişehir Sitesi B Blok Daire:81, Pendik, İstanbul",
+    "phone": "+90 216 606 27 36",
+    "email": "info@elispeyzaj.com",
+    "website": "https://elispeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elispeyzaj.com/wp-content/uploads/2025/08/GOL-ISTANBUL-EVLERI-2.jpg",
+    "services": {
+      "tr": "Konut ve ticari alanlar için peyzaj tasarımı, uygulama ve bakım.",
+      "en": "Landscape design, installation and maintenance for residential and commercial properties.",
+      "sr": "Projektovanje, izvođenje i održavanje zelenih površina za stambene i poslovne objekte."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

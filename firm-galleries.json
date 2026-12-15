@@ -38101,5 +38101,71 @@
         "source": "https://www.monemedical.com/"
       }
     ]
+  },
+  "ms dizayn pano|msdizaynpano.com": {
+    "kind": "product",
+    "source": "https://www.msdizaynpano.com/referanslar-1",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/0b4a71_163d12740c8d4e56bd4b8e6b41c35031~mv2.jpg",
+        "source": "https://www.msdizaynpano.com/referanslar-1"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/0b4a71_1ade99c77b2e400ba51b330821d182aa~mv2.jpeg",
+        "source": "https://www.msdizaynpano.com/referanslar-1"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/0b4a71_539d7f2d624f4f65aacf20c0ada4274b~mv2.jpg",
+        "source": "https://www.msdizaynpano.com/referanslar-1"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/0b4a71_32ebd96315e84f1fad81c09e11eb4ecc~mv2.jpg",
+        "source": "https://www.msdizaynpano.com/referanslar-1"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/0b4a71_f80fb81f6a244ae9be696e42496a08fd~mv2.jpg",
+        "source": "https://www.msdizaynpano.com/referanslar-1"
+      }
+    ]
+  },
+  "poyraz cati ve oluk sistemleri|poyrazcati.com": {
+    "kind": "project",
+    "source": "https://www.poyrazcati.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.poyrazcati.com/upload/resimler/trabzon_cati.jpg",
+        "source": "https://www.poyrazcati.com/galeri"
+      },
+      {
+        "src": "https://www.poyrazcati.com/upload/fdeb6ad7-57ba-481f-b470-a3d935977495.jpg",
+        "source": "https://www.poyrazcati.com/galeri"
+      },
+      {
+        "src": "https://www.poyrazcati.com/upload/galeri/329e02a0-6ebf-410d-8e0c-b71087d87948.jpg",
+        "source": "https://www.poyrazcati.com/galeri"
+      },
+      {
+        "src": "https://www.poyrazcati.com/upload/resimler/dolayli_trabzon4.jpg",
+        "source": "https://www.poyrazcati.com/galeri"
+      },
+      {
+        "src": "https://www.poyrazcati.com/upload/resimler/guney_zazana_trabzon5.jpg",
+        "source": "https://www.poyrazcati.com/galeri"
+      }
+    ]
+  },
+  "elis peyzaj|elispeyzaj.com": {
+    "kind": "project",
+    "source": "https://elispeyzaj.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://elispeyzaj.com/wp-content/uploads/2025/08/GOL-ISTANBUL-EVLERI-2.jpg",
+        "source": "https://elispeyzaj.com/projelerimiz/"
+      },
+      {
+        "src": "https://elispeyzaj.com/wp-content/uploads/2015/08/ISTANBUL-PARK-01.jpeg",
+        "source": "https://elispeyzaj.com/projelerimiz/"
+      }
+    ]
   }
 }
