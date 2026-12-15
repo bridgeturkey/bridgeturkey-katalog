@@ -27592,5 +27592,43 @@
       "sr": "Softver za prodaju, praćenje zaliha, osnovno knjigovodstvo i restoranske porudžbine."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Uygun Muhasebe",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Malatya",
+    "location": "Battalgazi, Malatya",
+    "phone": "",
+    "email": "destek@uygunmuhasebe.com",
+    "website": "https://uygunmuhasebe.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uygunmuhasebe.com/static/img/tanitim/pano.36f473d9cae4.webp",
+    "services": {
+      "tr": "KOBİ ve e-ticaret işletmeleri için bulut tabanlı ön muhasebe; stok, cari hesap ve e-belge takibi.",
+      "en": "Cloud bookkeeping for SMEs and online sellers, with inventory, customer accounts and e-document tracking.",
+      "sr": "Knjigovodstvo u oblaku za mala preduzeća i onlajn prodavce, uz praćenje zaliha, računa i elektronskih dokumenata."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Loft Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Şanlıurfa",
+    "location": "Alibaba Mah. 5030. Sok. No:23/A, Karaköprü, Şanlıurfa",
+    "phone": "+90 541 312 86 55",
+    "email": "bilgi@loftyazilim.com",
+    "website": "https://www.loftyazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.loftyazilim.com/images/portfolio/full/on-muhasebe-programi.F01.jpg",
+    "services": {
+      "tr": "İşletmeler için cari hesap, stok ve fatura takibi sunan ön muhasebe yazılımı.",
+      "en": "Bookkeeping software for business accounts, inventory and invoicing.",
+      "sr": "Softver za osnovno knjigovodstvo, praćenje poslovnih računa, zaliha i faktura."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]

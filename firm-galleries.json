@@ -39137,5 +39137,29 @@
         "source": "https://www.adzerp.com/"
       }
     ]
+  },
+  "uygun muhasebe|uygunmuhasebe.com": {
+    "kind": "product",
+    "source": "https://uygunmuhasebe.com/basin/",
+    "photos": [
+      {
+        "src": "https://uygunmuhasebe.com/static/img/tanitim/pano.36f473d9cae4.webp",
+        "source": "https://uygunmuhasebe.com/basin/"
+      },
+      {
+        "src": "https://uygunmuhasebe.com/static/img/tanitim/stok.82b189830658.webp",
+        "source": "https://uygunmuhasebe.com/basin/"
+      }
+    ]
+  },
+  "loft yazilim|loftyazilim.com": {
+    "kind": "product",
+    "source": "https://www.loftyazilim.com/loft-cari-on-muhasebe-programi.html",
+    "photos": [
+      {
+        "src": "https://www.loftyazilim.com/images/portfolio/full/on-muhasebe-programi.F01.jpg",
+        "source": "https://www.loftyazilim.com/loft-cari-on-muhasebe-programi.html"
+      }
+    ]
   }
 }
