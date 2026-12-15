@@ -27462,5 +27462,60 @@
       "sr": "Lokalne i međugradske selidbe stanova i kancelarija, prevoz manjih pošiljki, pakovanje i selidbe uz spoljašnju platformu."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Orpak Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İzmir",
+    "location": "Kazım Karabekir Mah. 6907/1 Sok. No:20, Pancar, Torbalı, İzmir",
+    "phone": "+90 554 763 41 70",
+    "email": "orpak@orpak.com.tr",
+    "website": "https://orpak.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://orpak.com.tr/foto/01-ebatlama.jpg",
+    "services": {
+      "tr": "Demonte panel mobilya, yatak odası koleksiyonları ve perakendeciler için özel markalı üretim.",
+      "en": "Flat-pack panel furniture, bedroom collections and private-label manufacturing for retailers.",
+      "sr": "Pločasti nameštaj za montažu, kolekcije za spavaće sobe i proizvodnja pod robnom markom trgovca."
+    }
+  },
+  {
+    "name": "Akgün Grup Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Ayazağa Mah. Kemerburgaz Cad. Çakırlar Sok. No:35, Sarıyer, İstanbul",
+    "phone": "+90 212 289 87 89",
+    "email": "info@akgungrup.com.tr",
+    "website": "https://www.akgungrup.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akgungrup.com.tr/wp-content/uploads/2021/01/akgu%CC%88n-grup-makine-parkuru.jpg",
+    "services": {
+      "tr": "Otel, ofis, mağaza ve konut projeleri için mobilya üretimi ve iç mekân uygulamaları.",
+      "en": "Furniture manufacturing and interior fit-outs for hotels, offices, stores and residential projects.",
+      "sr": "Proizvodnja nameštaja i opremanje enterijera za hotele, kancelarije, prodavnice i stambene projekte."
+    }
+  },
+  {
+    "name": "Sena Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Osmaniye",
+    "location": "Esenevler Mah. Kemal Satır Cad. No:83, Merkez, Osmaniye",
+    "phone": "+90 541 376 65 02",
+    "email": "",
+    "website": "https://senatasimacilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://senatasimacilik.com/gallery-filo-1.webp",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası ev, ofis ve parça eşya taşımacılığı; paketleme ve asansörlü nakliyat.",
+      "en": "Local and intercity home, office and part-load removals, packing and external moving-lift service.",
+      "sr": "Lokalne i međugradske selidbe stanova i kancelarija, prevoz pojedinačnih pošiljki, pakovanje i selidbe uz spoljašnju platformu."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]

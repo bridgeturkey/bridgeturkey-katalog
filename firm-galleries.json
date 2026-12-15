@@ -38979,5 +38979,67 @@
         "source": "https://www.bitliszirvenakliyat.com/galeri"
       }
     ]
+  },
+  "orpak mobilya|orpak.com.tr": {
+    "kind": "product",
+    "source": "https://orpak.com.tr/tr/",
+    "photos": [
+      {
+        "src": "https://orpak.com.tr/foto/01-ebatlama.jpg",
+        "source": "https://orpak.com.tr/tr/"
+      },
+      {
+        "src": "https://orpak.com.tr/foto/03-cnc.jpg",
+        "source": "https://orpak.com.tr/tr/"
+      },
+      {
+        "src": "https://orpak.com.tr/foto/04-paketleme.jpg",
+        "source": "https://orpak.com.tr/tr/"
+      },
+      {
+        "src": "https://orpak.com.tr/foto/tesis.jpg",
+        "source": "https://orpak.com.tr/tr/"
+      },
+      {
+        "src": "https://orpak.com.tr/foto/kalite-kontrol.jpg",
+        "source": "https://orpak.com.tr/tr/"
+      }
+    ]
+  },
+  "akgun grup mobilya|akgungrup.com.tr": {
+    "kind": "project",
+    "source": "https://www.akgungrup.com.tr/tr/kurumsal/uretim-tesisimiz/",
+    "photos": [
+      {
+        "src": "https://www.akgungrup.com.tr/wp-content/uploads/2021/01/akgu%CC%88n-grup-makine-parkuru.jpg",
+        "source": "https://www.akgungrup.com.tr/tr/kurumsal/uretim-tesisimiz/"
+      },
+      {
+        "src": "https://www.akgungrup.com.tr/wp-content/uploads/2021/01/akgu%CC%88n-grup-makine-parkuru-2.jpg",
+        "source": "https://www.akgungrup.com.tr/tr/kurumsal/uretim-tesisimiz/"
+      }
+    ]
+  },
+  "sena tasimacilik|senatasimacilik.com": {
+    "kind": "project",
+    "source": "https://senatasimacilik.com/galeri",
+    "photos": [
+      {
+        "src": "https://senatasimacilik.com/gallery-filo-1.webp",
+        "source": "https://senatasimacilik.com/galeri"
+      },
+      {
+        "src": "https://senatasimacilik.com/gallery-paketleme-2.webp",
+        "source": "https://senatasimacilik.com/galeri"
+      },
+      {
+        "src": "https://senatasimacilik.com/gallery-magaza.webp",
+        "source": "https://senatasimacilik.com/galeri"
+      },
+      {
+        "src": "https://senatasimacilik.com/gallery-paketleme-1.webp",
+        "source": "https://senatasimacilik.com/galeri"
+      }
+    ]
   }
 }
