@@ -27031,5 +27031,42 @@
       "sr": "Drvena panelna vrata, američka panelna vrata i stolarija, s radionicom i prodajnim mestom u Trabzonu."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Kuzey Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "location": "Batı Sitesi Mah. Tahsin Kahraman Cad. No:47, Yenimahalle, Ankara",
+    "phone": "+90 312 256 66 00",
+    "email": "info@kuzeytente.com.tr",
+    "website": "https://www.kuzeytente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kuzeytente.com.tr/wp-content/uploads/bahceli-desotti-coffee-shop-6.webp",
+    "services": {
+      "tr": "Konut ve işletmeler için pergola, tente ve cam kapama sistemleri.",
+      "en": "Pergolas, awnings and glass enclosures for homes and businesses.",
+      "sr": "Pergole, tende i sistemi zastakljivanja za stambene i poslovne objekte."
+    }
+  },
+  {
+    "name": "Norm Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Nevşehir",
+    "location": "Yeni Mahalle, İstiklal Cad. Nevyap Blokları No:13/11, Merkez, Nevşehir",
+    "phone": "+90 532 621 31 15",
+    "email": "normmimarlik@gmail.com",
+    "website": "https://www.normmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/da01b3_749bd7a3e6ea44d0aa54c2fb61972c74~mv2.jpg/v1/crop/x_0%2Cy_0%2Cw_604%2Ch_452/fill/w_725%2Ch_542%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/da01b3_749bd7a3e6ea44d0aa54c2fb61972c74~mv2.jpg",
+    "services": {
+      "tr": "Kapadokya’da otel projeleri, mimari tasarım ve restorasyon danışmanlığı.",
+      "en": "Hotel projects, architectural design and restoration consulting in Cappadocia.",
+      "sr": "Hotelski projekti, arhitektonsko projektovanje i savetovanje za restauraciju u Kapadokiji."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

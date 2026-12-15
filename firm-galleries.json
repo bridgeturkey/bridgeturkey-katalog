@@ -38497,5 +38497,45 @@
         "source": "https://www.cavdaroglu.net/cavdaroglu/galeri.html"
       }
     ]
+  },
+  "kuzey tente|kuzeytente.com.tr": {
+    "kind": "project",
+    "source": "https://www.kuzeytente.com.tr/projeler/bahceli-desotti-coffee-shop/",
+    "photos": [
+      {
+        "src": "https://www.kuzeytente.com.tr/wp-content/uploads/bahceli-desotti-coffee-shop-6.webp",
+        "source": "https://www.kuzeytente.com.tr/projeler/bahceli-desotti-coffee-shop/"
+      },
+      {
+        "src": "https://www.kuzeytente.com.tr/wp-content/uploads/bahceli-desotti-coffee-shop-1-scaled.webp",
+        "source": "https://www.kuzeytente.com.tr/projeler/bahceli-desotti-coffee-shop/"
+      },
+      {
+        "src": "https://www.kuzeytente.com.tr/wp-content/uploads/bahceli-desotti-coffee-shop-10.webp",
+        "source": "https://www.kuzeytente.com.tr/projeler/bahceli-desotti-coffee-shop/"
+      },
+      {
+        "src": "https://www.kuzeytente.com.tr/wp-content/uploads/bahceli-desotti-coffee-shop-2-scaled.webp",
+        "source": "https://www.kuzeytente.com.tr/projeler/bahceli-desotti-coffee-shop/"
+      },
+      {
+        "src": "https://www.kuzeytente.com.tr/wp-content/uploads/bahceli-desotti-coffee-shop-8.webp",
+        "source": "https://www.kuzeytente.com.tr/projeler/bahceli-desotti-coffee-shop/"
+      }
+    ]
+  },
+  "norm mimarlik|normmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.normmimarlik.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/da01b3_749bd7a3e6ea44d0aa54c2fb61972c74~mv2.jpg/v1/crop/x_0%2Cy_0%2Cw_604%2Ch_452/fill/w_725%2Ch_542%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/da01b3_749bd7a3e6ea44d0aa54c2fb61972c74~mv2.jpg",
+        "source": "https://www.normmimarlik.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/da01b3_196f9305a72b4da68e0280ccd7417750~mv2_d_3992_2992_s_4_2.jpg/v1/crop/x_0%2Cy_2%2Cw_3992%2Ch_2988/fill/w_962%2Ch_720%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/da01b3_196f9305a72b4da68e0280ccd7417750~mv2_d_3992_2992_s_4_2.jpg",
+        "source": "https://www.normmimarlik.com/"
+      }
+    ]
   }
 }
