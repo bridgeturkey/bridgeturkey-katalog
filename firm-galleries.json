@@ -38759,5 +38759,67 @@
         "source": "https://vitalmutfak.com/hakkimizda/"
       }
     ]
+  },
+  "isik peyzaj · bodrum fidanlik|bodrumfidanlik.com": {
+    "kind": "project",
+    "source": "https://www.bodrumfidanlik.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.bodrumfidanlik.com/wp-content/uploads/2026/02/7G1B2930-1080x1080-1.jpg",
+        "source": "https://www.bodrumfidanlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.bodrumfidanlik.com/wp-content/uploads/2026/02/ticari2.jpg",
+        "source": "https://www.bodrumfidanlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.bodrumfidanlik.com/wp-content/uploads/2026/02/ilbak_1-550x550-1.jpg",
+        "source": "https://www.bodrumfidanlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.bodrumfidanlik.com/wp-content/uploads/2026/02/bodrum-bodrum-03-550x550-2.jpg",
+        "source": "https://www.bodrumfidanlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.bodrumfidanlik.com/wp-content/uploads/2026/02/mesa-bodrum-05-550x550-1.jpg",
+        "source": "https://www.bodrumfidanlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.bodrumfidanlik.com/wp-content/uploads/2026/02/epique-island-03-550x550-1.jpg",
+        "source": "https://www.bodrumfidanlik.com/projelerimiz/"
+      }
+    ]
+  },
+  "teknopack plastik ambalaj|teknopack.com.tr": {
+    "kind": "project",
+    "source": "https://teknopack.com.tr/tr/haberler.html",
+    "photos": [
+      {
+        "src": "https://teknopack.com.tr/tr/public/uploads/ges.jpg",
+        "source": "https://teknopack.com.tr/tr/haberler.html"
+      }
+    ]
+  },
+  "melis plastik|melisplastik.com": {
+    "kind": "product",
+    "source": "https://www.melisplastik.com/",
+    "photos": [
+      {
+        "src": "https://www.melisplastik.com/images/slider-image/slide-1.jpg",
+        "source": "https://www.melisplastik.com/"
+      },
+      {
+        "src": "https://www.melisplastik.com/images/slider-image/slide-11.jpg",
+        "source": "https://www.melisplastik.com/"
+      },
+      {
+        "src": "https://www.melisplastik.com/images/slider-image/slide-2.jpg",
+        "source": "https://www.melisplastik.com/"
+      },
+      {
+        "src": "https://www.melisplastik.com/images/slider-image/slide-4.jpg",
+        "source": "https://www.melisplastik.com/"
+      }
+    ]
   }
 }

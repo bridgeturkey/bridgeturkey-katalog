@@ -27274,5 +27274,62 @@
       "sr": "Projektovanje profesionalnih kuhinja i proizvodnja opreme za kuvanje, hlađenje, pripremu i pranje posuđa."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Işık Peyzaj · Bodrum Fidanlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Muğla",
+    "location": "Gölköy Mah. Denizli Cad. No:86, Bodrum, Muğla",
+    "phone": "+90 538 056 39 92",
+    "email": "",
+    "website": "https://www.bodrumfidanlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bodrumfidanlik.com/wp-content/uploads/2026/02/7G1B2930-1080x1080-1.jpg",
+    "services": {
+      "tr": "Otel, villa ve konut projeleri için peyzaj tasarımı, saha uygulaması ve bitkilendirme.",
+      "en": "Landscape design, installation and planting for hotels, villas and residential projects.",
+      "sr": "Projektovanje i izvođenje pejzažnog uređenja i sadnja za hotele, vile i stambene objekte."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Teknopack Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Gaziantep",
+    "location": "5. Organize Sanayi Bölgesi 83545 No’lu Cad. No:3, Şehitkamil, Gaziantep",
+    "phone": "+90 342 502 13 66",
+    "email": "info@teknopack.com.tr",
+    "website": "https://teknopack.com.tr/tr/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://teknopack.com.tr/tr/public/uploads/ges.jpg",
+    "services": {
+      "tr": "Shrink film, palet örtüsü, endüstriyel torba ve laminasyonluk PE film üretimi.",
+      "en": "Manufactures shrink film, pallet covers, industrial bags and PE film for lamination.",
+      "sr": "Proizvodnja skupljajuće folije, pokrivki za palete, industrijskih vreća i PE folije za laminiranje."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Melis Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Gaziantep",
+    "location": "Sanayi Mah. 60240 No’lu Cad. No:62, Şehitkamil, Gaziantep",
+    "phone": "+90 342 239 01 42",
+    "email": "info@melisplastik.com",
+    "website": "https://www.melisplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.melisplastik.com/images/slider-image/slide-1.jpg",
+    "services": {
+      "tr": "Gıda ve içecek için plastik ambalaj, kapak, bardak ve şeffaf ürün tepsileri üretimi.",
+      "en": "Manufactures plastic packaging, lids, cups and transparent trays for food and beverages.",
+      "sr": "Proizvodnja plastične ambalaže, poklopaca, čaša i providnih posuda za hranu i piće."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
