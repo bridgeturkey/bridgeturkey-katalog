@@ -38905,5 +38905,49 @@
         "source": "https://www.ormedgrup.com.tr/uretim"
       }
     ]
+  },
+  "asel reklam atolyesi|aselreklam.com": {
+    "kind": "project",
+    "source": "https://www.aselreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.aselreklam.com/kullanici/icerik/vitrin_resimleri/17841196801315.jpg",
+        "source": "https://www.aselreklam.com/"
+      },
+      {
+        "src": "https://www.aselreklam.com/kullanici/icerik/icerik_resimleri/kucuk/682d0e64-6627-4baf-b856-c639bbf1bf4e-d5e78.webp",
+        "source": "https://www.aselreklam.com/"
+      },
+      {
+        "src": "https://www.aselreklam.com/kullanici/icerik/manset_resimleri/arac-gitdirme-0d591.jpg",
+        "source": "https://www.aselreklam.com/"
+      },
+      {
+        "src": "https://www.aselreklam.com/kullanici/icerik/icerik_resimleri/kucuk/mg20201215151952-4e42d.jpg",
+        "source": "https://www.aselreklam.com/"
+      },
+      {
+        "src": "https://www.aselreklam.com/kullanici/icerik/icerik_resimleri/kucuk/ed92c2d1-e8e8-4eac-83d9-49284c212894-4fee7.jpg",
+        "source": "https://www.aselreklam.com/"
+      },
+      {
+        "src": "https://www.aselreklam.com/kullanici/icerik/manset_resimleri/modisa-mobilya-ef509.jpg",
+        "source": "https://www.aselreklam.com/"
+      }
+    ]
+  },
+  "vms elektronik|vmselektronik.com": {
+    "kind": "product",
+    "source": "https://vmselektronik.com/hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://vmselektronik.com/images/hakkimizda/vms-bina-2.png",
+        "source": "https://vmselektronik.com/hakkimizda.html"
+      },
+      {
+        "src": "https://vmselektronik.com/images/uretim/cover.jpg",
+        "source": "https://vmselektronik.com/uretim.html"
+      }
+    ]
   }
 }

@@ -27407,5 +27407,41 @@
       "sr": "Proizvodnja implantata i pratećih medicinskih proizvoda za ortopedsku hirurgiju i hirurgiju kičme."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Asel Reklam Atölyesi",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Samsun",
+    "location": "19 Mayıs Sanayi Sitesi, Krom Cad. No:78/1, Tekkeköy, Samsun",
+    "phone": "+90 362 266 65 65",
+    "email": "",
+    "website": "https://www.aselreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aselreklam.com/kullanici/icerik/vitrin_resimleri/17841196801315.jpg",
+    "services": {
+      "tr": "Tabela ve totem üretimi, cephe ve araç giydirme, fuar standı tasarım ve uygulaması.",
+      "en": "Sign and pylon production, facade and vehicle wraps, and exhibition stand design and installation.",
+      "sr": "Izrada reklama i reklamnih pilona, brendiranje fasada i vozila, dizajn i montaža sajamskih štandova."
+    }
+  },
+  {
+    "name": "Vms Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Bursa",
+    "location": "Nilüfer Organize Sanayi Bölgesi (NOSAB), Zeytin Cad. No:14, Nilüfer, Bursa",
+    "phone": "+90 224 411 10 30",
+    "email": "info@vmselektronik.com",
+    "website": "https://vmselektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vmselektronik.com/images/hakkimizda/vms-bina-2.png",
+    "services": {
+      "tr": "Elektronik kart üretimi ve endüstriyel fırın ile profesyonel mutfak ekipmanları için elektronik kontrol çözümleri.",
+      "en": "Circuit board manufacturing and electronic control solutions for industrial ovens and professional kitchen equipment.",
+      "sr": "Proizvodnja elektronskih ploča i elektronska upravljačka rešenja za industrijske peći i profesionalnu kuhinjsku opremu."
+    }
   }
 ]
