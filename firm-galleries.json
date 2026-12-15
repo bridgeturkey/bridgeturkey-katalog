@@ -39041,5 +39041,61 @@
         "source": "https://senatasimacilik.com/galeri"
       }
     ]
+  },
+  "telcimaks makina|telcimaksan.com": {
+    "kind": "product",
+    "source": "https://telcimaksan.com/uretim-tesisi",
+    "photos": [
+      {
+        "src": "https://telcimaksan.com/storage/uploads/thumbs/hero/telcimaks-uretim-1-863eff-960.webp",
+        "source": "https://telcimaksan.com/uretim-tesisi"
+      },
+      {
+        "src": "https://telcimaksan.com/storage/uploads/thumbs/hero/telcimaks-uretim-3-f6f82c-960.webp",
+        "source": "https://telcimaksan.com/uretim-tesisi"
+      },
+      {
+        "src": "https://telcimaksan.com/storage/uploads/thumbs/hero/telcimaks-uretim-5-8c79dc-960.webp",
+        "source": "https://telcimaksan.com/uretim-tesisi"
+      },
+      {
+        "src": "https://telcimaksan.com/storage/uploads/thumbs/hero/telcimaks-uretim-9-721614-960.webp",
+        "source": "https://telcimaksan.com/uretim-tesisi"
+      },
+      {
+        "src": "https://telcimaksan.com/storage/uploads/thumbs/hero/telcimaks-uretim-15-5f368d-960.webp",
+        "source": "https://telcimaksan.com/uretim-tesisi"
+      },
+      {
+        "src": "https://telcimaksan.com/storage/uploads/thumbs/hero/telcimaks-uretim-19-670dd4-960.webp",
+        "source": "https://telcimaksan.com/uretim-tesisi"
+      }
+    ]
+  },
+  "erkal nakliyat|erkalnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://erkalnakliyat.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://erkalnakliyat.com.tr/media/gallery/route-truck-road.jpg",
+        "source": "https://erkalnakliyat.com.tr/galeri"
+      },
+      {
+        "src": "https://erkalnakliyat.com.tr/media/gallery/fleet-lineup.jpg",
+        "source": "https://erkalnakliyat.com.tr/galeri"
+      },
+      {
+        "src": "https://erkalnakliyat.com.tr/media/gallery/terminal-night.jpg",
+        "source": "https://erkalnakliyat.com.tr/galeri"
+      },
+      {
+        "src": "https://erkalnakliyat.com.tr/media/gallery/truck-front-yard.jpg",
+        "source": "https://erkalnakliyat.com.tr/galeri"
+      },
+      {
+        "src": "https://erkalnakliyat.com.tr/media/gallery/warehouse-yard.jpg",
+        "source": "https://erkalnakliyat.com.tr/galeri"
+      }
+    ]
   }
 }

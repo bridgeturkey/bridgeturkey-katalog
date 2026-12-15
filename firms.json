@@ -27517,5 +27517,42 @@
       "sr": "Lokalne i međugradske selidbe stanova i kancelarija, prevoz pojedinačnih pošiljki, pakovanje i selidbe uz spoljašnju platformu."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Telcimaks Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. 10753 Sok. No:5/A, Karatay, Konya",
+    "phone": "+90 332 342 02 52",
+    "email": "info@telcimaks.com.tr",
+    "website": "https://telcimaksan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://telcimaksan.com/storage/uploads/thumbs/hero/telcimaks-uretim-1-863eff-960.webp",
+    "services": {
+      "tr": "Tel örme, panel çit punta kaynak ve tel işleme makinelerinin tasarımı ve üretimi.",
+      "en": "Design and manufacture of wire-weaving, fence-panel spot-welding and wire-processing machinery.",
+      "sr": "Projektovanje i proizvodnja mašina za pletenje i obradu žice i tačkasto zavarivanje panelnih ograda."
+    }
+  },
+  {
+    "name": "Erkal Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İstanbul",
+    "location": "Çakmaklı Mah. Hadımköy Yolu No:53, Sarıbaş Plaza Kat:4 Daire:28, Büyükçekmece, İstanbul",
+    "phone": "+90 212 592 59 10",
+    "email": "info@erkalnakliyat.com.tr",
+    "website": "https://erkalnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erkalnakliyat.com.tr/media/gallery/route-truck-road.jpg",
+    "services": {
+      "tr": "Uluslararası karayolu taşımacılığı, parsiyel ve komple yük, proje taşımacılığı ve depolama destekli lojistik.",
+      "en": "International road transport, part and full loads, project cargo and warehouse-supported logistics.",
+      "sr": "Međunarodni drumski transport, zbirni i puni utovari, projektni teret i logistika uz skladištenje."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]
