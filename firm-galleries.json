@@ -38343,5 +38343,59 @@
         "source": "https://gunoziplik.com/uretim/"
       }
     ]
+  },
+  "panorama teknoloji|panoramateknoloji.com": {
+    "kind": "project",
+    "source": "https://panoramateknoloji.com/tr/content/3-galeri",
+    "photos": [
+      {
+        "src": "https://panoramateknoloji.com/galeri/u3.jpg",
+        "source": "https://panoramateknoloji.com/tr/content/3-galeri"
+      },
+      {
+        "src": "https://panoramateknoloji.com/galeri/u14.jpg",
+        "source": "https://panoramateknoloji.com/tr/content/3-galeri"
+      },
+      {
+        "src": "https://panoramateknoloji.com/galeri/u10.jpg",
+        "source": "https://panoramateknoloji.com/tr/content/3-galeri"
+      },
+      {
+        "src": "https://panoramateknoloji.com/galeri/u9.jpg",
+        "source": "https://panoramateknoloji.com/tr/content/3-galeri"
+      },
+      {
+        "src": "https://panoramateknoloji.com/galeri/u1.jpg",
+        "source": "https://panoramateknoloji.com/tr/content/3-galeri"
+      },
+      {
+        "src": "https://panoramateknoloji.com/galeri/u4.jpg",
+        "source": "https://panoramateknoloji.com/tr/content/3-galeri"
+      }
+    ]
+  },
+  "yon avize|yonchandeliers.com": {
+    "kind": "project",
+    "source": "https://www.yonchandeliers.com/referanslar",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/d74cf0_ffb824104b2347219060ee1042fb9d10~mv2.jpeg/v1/fit/w_2000%2Ch_2000%2Cq_80/d74cf0_ffb824104b2347219060ee1042fb9d10~mv2.jpeg",
+        "source": "https://www.yonchandeliers.com/referanslar"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/d74cf0_3ed99f7b08a54d02936b6dd62fa37700~mv2.jpg/v1/fit/w_2000%2Ch_2000%2Cq_80/d74cf0_3ed99f7b08a54d02936b6dd62fa37700~mv2.jpg",
+        "source": "https://www.yonchandeliers.com/referanslar"
+      }
+    ]
+  },
+  "innocap plastik ambalaj|innocap.com.tr": {
+    "kind": "project",
+    "source": "https://www.innocap.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.innocap.com.tr/img/video/tesis-poster.webp",
+        "source": "https://www.innocap.com.tr/hakkimizda"
+      }
+    ]
   }
 }

@@ -26902,5 +26902,60 @@
       "sr": "Proizvodnja, bojenje i upredanje pređe, s proizvodnim pogonom u Malatyi."
     },
     "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Panorama Teknoloji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Denizli",
+    "location": "Denizli OSB Mah. Ali Rıza Öztürk Cad. Bereket Enerji Üretim A.Ş. Sitesi No:14, Honaz, Denizli",
+    "phone": "+90 258 251 21 12",
+    "email": "info@panoramateknoloji.com.tr",
+    "website": "https://panoramateknoloji.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://panoramateknoloji.com/galeri/u3.jpg",
+    "services": {
+      "tr": "Elektrik panosu tasarımı ve imalatı; pano gövdeleri için sac işleme ve montaj.",
+      "en": "Electrical panel design and manufacturing, including sheet-metal work and assembly.",
+      "sr": "Projektovanje i izrada elektroormara, uključujući obradu lima i montažu."
+    }
+  },
+  {
+    "name": "Yön Avize",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Samsun",
+    "location": "Kirazlık, Örnek Sanayi Sitesi 1500. Sk. No:16/1, Tekkeköy, Samsun",
+    "phone": "+90 362 266 90 51",
+    "email": "info@yonavize.com.tr",
+    "website": "https://www.yonchandeliers.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/d74cf0_ffb824104b2347219060ee1042fb9d10~mv2.jpeg/v1/fit/w_2000%2Ch_2000%2Cq_80/d74cf0_ffb824104b2347219060ee1042fb9d10~mv2.jpeg",
+    "services": {
+      "tr": "Cami, otel ve ticari mekânlar için ölçüye özel avize tasarımı, imalatı ve montajı.",
+      "en": "Bespoke chandelier design, manufacturing and installation for mosques, hotels and commercial spaces.",
+      "sr": "Projektovanje, izrada i montaža lustera po meri za džamije, hotele i komercijalne prostore."
+    }
+  },
+  {
+    "name": "Innocap Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Büyükkayacık Mah. 2. OSB Lalehan Cad. No:6–6/1, Selçuklu, Konya",
+    "phone": "+90 332 502 12 73",
+    "email": "info@innocap.com.tr",
+    "website": "https://www.innocap.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.innocap.com.tr/img/video/tesis-poster.webp",
+    "services": {
+      "tr": "Tarım ve sanayi için HDPE şişe, bidon, kova ve kapak üretimi.",
+      "en": "Manufactures HDPE bottles, jerry cans, pails and caps for agriculture and industry.",
+      "sr": "Proizvodnja HDPE boca, kanistera, kanti i čepova za poljoprivredu i industriju."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
