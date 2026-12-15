@@ -38537,5 +38537,33 @@
         "source": "https://www.normmimarlik.com/"
       }
     ]
+  },
+  "pasifik medikal|pasifikmedikal.com": {
+    "kind": "project",
+    "source": "https://www.pasifikmedikal.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/42b7ac_6d59e7b06739454f914363eacb576231~mv2.jpg/v1/fit/w_960,h_640,q_90,enc_avif,quality_auto/42b7ac_6d59e7b06739454f914363eacb576231~mv2.jpg",
+        "source": "https://www.pasifikmedikal.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/42b7ac_d6d420e0c3f7432c9144aa74fae8a341~mv2.jpg/v1/fit/w_960,h_641,q_90,enc_avif,quality_auto/42b7ac_d6d420e0c3f7432c9144aa74fae8a341~mv2.jpg",
+        "source": "https://www.pasifikmedikal.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/42b7ac_4e6eca3000394608b504afd55eb152a5~mv2.jpg/v1/fit/w_960,h_641,q_90,enc_avif,quality_auto/42b7ac_4e6eca3000394608b504afd55eb152a5~mv2.jpg",
+        "source": "https://www.pasifikmedikal.com/"
+      }
+    ]
+  },
+  "ertansoft yazilim|ertansoft.com": {
+    "kind": "product",
+    "source": "https://ertansoft.com/projeler/",
+    "photos": [
+      {
+        "src": "https://ertansoft.com/varlik/gorsel/ekstra-kasa-satis.webp?v=bd894cd3",
+        "source": "https://ertansoft.com/projeler/"
+      }
+    ]
   }
 }

@@ -27068,5 +27068,43 @@
       "sr": "Hotelski projekti, arhitektonsko projektovanje i savetovanje za restauraciju u Kapadokiji."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Pasifik Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Ostim OSB Mah. Atisan Sanayi Sitesi 241. Sok. No:2, Yenimahalle, Ankara",
+    "phone": "+90 312 211 12 32",
+    "email": "info@pasifikmedikal.com",
+    "website": "https://www.pasifikmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/42b7ac_6d59e7b06739454f914363eacb576231~mv2.jpg/v1/fit/w_960,h_640,q_90,enc_avif,quality_auto/42b7ac_6d59e7b06739454f914363eacb576231~mv2.jpg",
+    "services": {
+      "tr": "Kalça ve diz protezleri, omurga ve spor cerrahisi için ortopedik implant üretimi.",
+      "en": "Manufactures hip and knee prostheses and orthopaedic implants for spine and sports surgery.",
+      "sr": "Proizvodnja proteza kuka i kolena i ortopedskih implantata za spinalnu i sportsku hirurgiju."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Ertansoft Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Van",
+    "location": "Van",
+    "phone": "+90 553 574 97 65",
+    "email": "info@ertansoft.com",
+    "website": "https://ertansoft.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ertansoft.com/varlik/gorsel/ekstra-kasa-satis.webp?v=bd894cd3",
+    "services": {
+      "tr": "Özel yazılım, web ve mobil uygulama geliştirir. TİCİPOS kasa, stok ve ERP yazılımını sunar.",
+      "en": "Develops custom software, web and mobile apps. Offers TİCİPOS software for checkout, inventory and ERP.",
+      "sr": "Razvija softver po meri, veb i mobilne aplikacije. Nudi TİCİPOS softver za kasu, zalihe i ERP."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]
