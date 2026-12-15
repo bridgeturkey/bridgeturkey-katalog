@@ -26957,5 +26957,79 @@
       "sr": "Proizvodnja HDPE boca, kanistera, kanti i čepova za poljoprivredu i industriju."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Olba Zeytinyağları",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Mersin",
+    "location": "Resulköy Mah. Resulköy Sok. No:362, Toroslar, Mersin",
+    "phone": "+90 537 441 62 24",
+    "email": "info@olbaoliveoil.com.tr",
+    "website": "https://olbaoliveoil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://olbaoliveoil.com.tr/wp-content/uploads/2025/03/Olba-Zeytinyaglari-2.jpg",
+    "services": {
+      "tr": "Toroslar’daki tesisinde erken hasat ve olgun hasat zeytinyağı üretiyor.",
+      "en": "Produces early-harvest and mature-harvest olive oil at its Toroslar facility.",
+      "sr": "U pogonu u Toroslaru proizvodi maslinovo ulje od ranih i zrelih berbi."
+    }
+  },
+  {
+    "name": "Erçevik Zeytin ve Zeytinyağı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Balıkesir",
+    "location": "Avcılar Mah. Avcılar Sok. No:144/1, Edremit, Balıkesir",
+    "phone": "+90 266 378 52 14",
+    "email": "bilgi@ercevik.com.tr",
+    "website": "https://www.ercevik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ercevik.com.tr/wp-content/uploads/2021/06/ercevik-urun-aile%40-885x500.jpg",
+    "services": {
+      "tr": "Edremit’te zeytin ve zeytinyağı üretiyor; zeytinlik bakımı, hasat ve yağ işleme faaliyetleri yürütüyor.",
+      "en": "Produces olives and olive oil in Edremit, with grove care, harvesting and oil processing.",
+      "sr": "U Edremitu proizvodi masline i maslinovo ulje, uz održavanje maslinjaka, berbu i preradu."
+    }
+  },
+  {
+    "name": "Inka Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İzmir",
+    "location": "Karacaoğlan Mah. Kemalpaşa Cad. No:287/C, Bornova, İzmir",
+    "phone": "+90 532 330 78 82",
+    "email": "info@inkamutfak.com.tr",
+    "website": "https://inkamutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://inkamutfak.com.tr/wp-content/uploads/2025/12/vogue-otel-fotograf-2-1.jpeg",
+    "services": {
+      "tr": "Endüstriyel mutfak ve soğutma ekipmanı projelendirme, imalat ve montajı; servis hatları ve teşhir dolapları.",
+      "en": "Design, fabrication and installation of commercial kitchen and refrigeration equipment, including serving lines and display cabinets.",
+      "sr": "Projektovanje, proizvodnja i montaža opreme za profesionalne kuhinje i hlađenje, uključujući servisne linije i vitrine."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Çavdaroğlu Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Trabzon",
+    "location": "Trabzon",
+    "phone": "+90 462 276 21 86",
+    "email": "info@cavdaroglu.net",
+    "website": "https://www.cavdaroglu.net/cavdaroglu/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cavdaroglu.net/cavdaroglu/images/galeri/2.jpg",
+    "services": {
+      "tr": "Ahşap göbekli kapı, Amerikan panel kapı ve doğrama; Trabzon’da atölye ve satış noktası.",
+      "en": "Solid wood-panel doors, American-style panel doors and joinery, with a workshop and sales location in Trabzon.",
+      "sr": "Drvena panelna vrata, američka panelna vrata i stolarija, s radionicom i prodajnim mestom u Trabzonu."
+    },
+    "sector_sr": "Vrata"
   }
 ]

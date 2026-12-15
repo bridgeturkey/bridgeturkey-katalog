@@ -38397,5 +38397,105 @@
         "source": "https://www.innocap.com.tr/hakkimizda"
       }
     ]
+  },
+  "olba zeytinyaglari|olbaoliveoil.com.tr": {
+    "kind": "project",
+    "source": "https://olbaoliveoil.com.tr/fabrika-uretim/",
+    "photos": [
+      {
+        "src": "https://olbaoliveoil.com.tr/wp-content/uploads/2025/03/Olba-Zeytinyaglari-2.jpg",
+        "source": "https://olbaoliveoil.com.tr/fabrika-uretim/"
+      },
+      {
+        "src": "https://olbaoliveoil.com.tr/wp-content/uploads/2025/03/Olba-Zeytinyaglari-28.jpg",
+        "source": "https://olbaoliveoil.com.tr/fabrika-uretim/"
+      },
+      {
+        "src": "https://olbaoliveoil.com.tr/wp-content/uploads/2025/03/Olba-Zeytinyaglari-24.jpg",
+        "source": "https://olbaoliveoil.com.tr/fabrika-uretim/"
+      },
+      {
+        "src": "https://olbaoliveoil.com.tr/wp-content/uploads/2025/03/Olba-Zeytinyaglari-20.jpg",
+        "source": "https://olbaoliveoil.com.tr/fabrika-uretim/"
+      },
+      {
+        "src": "https://olbaoliveoil.com.tr/wp-content/uploads/2025/03/Olba-Zeytinyaglari-19.jpg",
+        "source": "https://olbaoliveoil.com.tr/fabrika-uretim/"
+      },
+      {
+        "src": "https://olbaoliveoil.com.tr/wp-content/uploads/2025/03/Olba-Zeytinyaglari-21.jpg",
+        "source": "https://olbaoliveoil.com.tr/fabrika-uretim/"
+      }
+    ]
+  },
+  "ercevik zeytin ve zeytinyagi|ercevik.com.tr": {
+    "kind": "project",
+    "source": "https://www.ercevik.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://www.ercevik.com.tr/wp-content/uploads/2021/06/ercevik-urun-aile%40-885x500.jpg",
+        "source": "https://www.ercevik.com.tr/uretim/"
+      },
+      {
+        "src": "https://www.ercevik.com.tr/wp-content/uploads/2017/04/1-toprak-isleme-885x500.jpg",
+        "source": "https://www.ercevik.com.tr/uretim/"
+      },
+      {
+        "src": "https://www.ercevik.com.tr/wp-content/uploads/2017/04/2-gubreleme-885x500.jpg",
+        "source": "https://www.ercevik.com.tr/uretim/"
+      },
+      {
+        "src": "https://www.ercevik.com.tr/wp-content/uploads/2017/04/4-budama-885x500.jpg",
+        "source": "https://www.ercevik.com.tr/uretim/"
+      },
+      {
+        "src": "https://www.ercevik.com.tr/wp-content/uploads/2021/02/ercevik_uretim-new-885x500.jpg",
+        "source": "https://www.ercevik.com.tr/uretim/"
+      }
+    ]
+  },
+  "inka endustriyel mutfak|inkamutfak.com.tr": {
+    "kind": "project",
+    "source": "https://inkamutfak.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://inkamutfak.com.tr/wp-content/uploads/2025/12/vogue-otel-fotograf-2-1.jpeg",
+        "source": "https://inkamutfak.com.tr/projeler/"
+      },
+      {
+        "src": "https://inkamutfak.com.tr/wp-content/uploads/2025/12/buckin-1.jpeg",
+        "source": "https://inkamutfak.com.tr/projeler/"
+      },
+      {
+        "src": "https://inkamutfak.com.tr/wp-content/uploads/2025/12/Izmir-Katip-Celebi-Universitesi-Servis-Hatti-2.jpg",
+        "source": "https://inkamutfak.com.tr/projeler/"
+      },
+      {
+        "src": "https://inkamutfak.com.tr/wp-content/uploads/2025/12/7-kita-benzinlik-3.jpg",
+        "source": "https://inkamutfak.com.tr/projeler/"
+      }
+    ]
+  },
+  "cavdaroglu kapi|cavdaroglu.net": {
+    "kind": "project",
+    "source": "https://www.cavdaroglu.net/cavdaroglu/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.cavdaroglu.net/cavdaroglu/images/galeri/2.jpg",
+        "source": "https://www.cavdaroglu.net/cavdaroglu/galeri.html"
+      },
+      {
+        "src": "https://www.cavdaroglu.net/cavdaroglu/images/galeri/1.jpg",
+        "source": "https://www.cavdaroglu.net/cavdaroglu/galeri.html"
+      },
+      {
+        "src": "https://www.cavdaroglu.net/cavdaroglu/images/galeri/3.jpg",
+        "source": "https://www.cavdaroglu.net/cavdaroglu/galeri.html"
+      },
+      {
+        "src": "https://www.cavdaroglu.net/cavdaroglu/images/galeri/4.jpg",
+        "source": "https://www.cavdaroglu.net/cavdaroglu/galeri.html"
+      }
+    ]
   }
 }
