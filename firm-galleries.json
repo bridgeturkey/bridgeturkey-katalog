@@ -37949,5 +37949,107 @@
         "source": "https://zandoor.com.tr/uretim-tesisi"
       }
     ]
+  },
+  "mutlu makina|mutmak.com": {
+    "kind": "product",
+    "source": "https://www.mutmak.com/",
+    "photos": [
+      {
+        "src": "https://www.mutmak.com/uploads/banner/mutlubanner18.jpeg",
+        "source": "https://www.mutmak.com/"
+      },
+      {
+        "src": "https://www.mutmak.com/uploads/banner/mutlubanner02.png",
+        "source": "https://www.mutmak.com/"
+      },
+      {
+        "src": "https://www.mutmak.com/uploads/banner/mutlubanner03.png",
+        "source": "https://www.mutmak.com/"
+      }
+    ]
+  },
+  "yuceler makina|yucelermakine.com": {
+    "kind": "product",
+    "source": "https://yucelermakine.com/",
+    "photos": [
+      {
+        "src": "https://yucelermakine.com/Admin/Pictures/9f12fe0f-26d7-4ecd-9930-85908ced5a6dSlider4.jpg",
+        "source": "https://yucelermakine.com/"
+      },
+      {
+        "src": "https://yucelermakine.com/Admin/Pictures/b060f38a-b96d-495f-b416-ae1135f0a1e6Slider1.jpg",
+        "source": "https://yucelermakine.com/"
+      },
+      {
+        "src": "https://yucelermakine.com/Admin/Pictures/c3ced1b5-bb73-40d9-96f5-293b7c43d9d8Slider5.jpg",
+        "source": "https://yucelermakine.com/"
+      }
+    ]
+  },
+  "karece havalandirma|karecemarmaris.com.tr": {
+    "kind": "project",
+    "source": "https://karecemarmaris.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://karecemarmaris.com.tr/assets/img/optimized/photo-2a8a8038397a-960.webp",
+        "source": "https://karecemarmaris.com.tr/galeri"
+      },
+      {
+        "src": "https://karecemarmaris.com.tr/assets/img/optimized/photo-8c2dc0d4f62e-960.webp",
+        "source": "https://karecemarmaris.com.tr/galeri"
+      },
+      {
+        "src": "https://karecemarmaris.com.tr/assets/img/optimized/photo-e3f6ae75c3a0-960.webp",
+        "source": "https://karecemarmaris.com.tr/galeri"
+      },
+      {
+        "src": "https://karecemarmaris.com.tr/assets/img/optimized/photo-98614ff69a24-960.webp",
+        "source": "https://karecemarmaris.com.tr/galeri"
+      },
+      {
+        "src": "https://karecemarmaris.com.tr/assets/img/optimized/photo-b4c5bb63f614-960.webp",
+        "source": "https://karecemarmaris.com.tr/galeri"
+      }
+    ]
+  },
+  "bucak yoresel urunler · oguzhan bucak tarhanasi|bucakyoresel.com": {
+    "kind": "product",
+    "source": "https://bucakyoresel.com/",
+    "photos": [
+      {
+        "src": "https://cdn.myikas.com/images/47e2812b-418a-4b3f-867b-4c775622d968/d77c35e7-3c15-4bb4-9522-bee22e1d0967/image_3840.webp",
+        "source": "https://bucakyoresel.com/"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/47e2812b-418a-4b3f-867b-4c775622d968/30ed9b54-821d-485e-b4a6-35942575c7c9/image_3840.webp",
+        "source": "https://bucakyoresel.com/"
+      },
+      {
+        "src": "https://cdn.myikas.com/images/47e2812b-418a-4b3f-867b-4c775622d968/d71fd2a5-9dfe-468e-a430-8a56583b5563/image_3840.webp",
+        "source": "https://bucakyoresel.com/"
+      }
+    ]
+  },
+  "suex plastik|suex.com.tr": {
+    "kind": "product",
+    "source": "https://www.suex.com.tr/hakkimizda_tr.html",
+    "photos": [
+      {
+        "src": "https://www.suex.com.tr/upload/i_Hakkimizda_1510566611.jpg",
+        "source": "https://www.suex.com.tr/hakkimizda_tr.html"
+      },
+      {
+        "src": "https://www.suex.com.tr/upload/i_Hakkimizda_1510566614.jpg",
+        "source": "https://www.suex.com.tr/hakkimizda_tr.html"
+      },
+      {
+        "src": "https://www.suex.com.tr/upload/i_Hakkimizda_1510566617.jpg",
+        "source": "https://www.suex.com.tr/hakkimizda_tr.html"
+      },
+      {
+        "src": "https://www.suex.com.tr/upload/i_Hakkimizda_1510566620.jpg",
+        "source": "https://www.suex.com.tr/hakkimizda_tr.html"
+      }
+    ]
   }
 }

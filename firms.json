@@ -26547,5 +26547,97 @@
       "sr": "U fabrici u Tosyi proizvodi lakirana, PVC membranska i druga sobna vrata."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Mutlu Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Burdur",
+    "location": "Çamlıca OSB Mah. Adnan Menderes Blv. No:12–14, Bucak, Burdur",
+    "phone": "+90 248 317 12 20",
+    "email": "",
+    "website": "https://www.mutmak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mutmak.com/uploads/banner/mutlubanner18.jpeg",
+    "services": {
+      "tr": "Mermer blok kesme, ebatlama ve vakum makineleri imalatı.",
+      "en": "Manufactures marble block cutters, sizing machines and vacuum handling equipment.",
+      "sr": "Proizvodi mašine za sečenje mermernih blokova, dimenzionisanje i vakuumsko rukovanje."
+    }
+  },
+  {
+    "name": "Yüceler Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Burdur",
+    "location": "Organize Sanayi Bölgesi 1770. Sok. No:7, Bucak, Burdur",
+    "phone": "+90 248 325 16 22",
+    "email": "info@yucelermakine.com",
+    "website": "https://yucelermakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yucelermakine.com/Admin/Pictures/9f12fe0f-26d7-4ecd-9930-85908ced5a6dSlider4.jpg",
+    "services": {
+      "tr": "Mermer ve granit için ebatlama, kalibre ve cila makineleri.",
+      "en": "Sizing, calibrating and polishing machines for marble and granite.",
+      "sr": "Mašine za dimenzionisanje, kalibrisanje i poliranje mermera i granita."
+    }
+  },
+  {
+    "name": "Karece Havalandırma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Muğla",
+    "location": "Çıldır Mah. Hasan Işık Cad. No:29/B, Marmaris, Muğla",
+    "phone": "+90 535 760 05 09",
+    "email": "info@karecemarmaris.com",
+    "website": "https://karecemarmaris.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karecemarmaris.com.tr/assets/img/optimized/photo-2a8a8038397a-960.webp",
+    "services": {
+      "tr": "Marmaris showroom; endüstriyel mutfak davlumbazı, baca ve havalandırma sistemlerinin projelendirilmesi ve montajı.",
+      "en": "Marmaris showroom; design and installation of commercial kitchen hoods, exhaust ducts and ventilation.",
+      "sr": "Salon u Marmarisu; projektovanje i ugradnja napa, odvodnih kanala i ventilacije za profesionalne kuhinje."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Bucak Yöresel Ürünler · Oğuzhan Bucak Tarhanası",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Burdur",
+    "location": "Yeni Mah. 1228. Sok. No:3/A, Bucak, Burdur",
+    "phone": "+90 248 325 59 83",
+    "email": "",
+    "website": "https://bucakyoresel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.myikas.com/images/47e2812b-418a-4b3f-867b-4c775622d968/d77c35e7-3c15-4bb4-9522-bee22e1d0967/image_3840.webp",
+    "services": {
+      "tr": "Bucak tarhanası üretimi ve yöresel gıda satışı.",
+      "en": "Produces Bucak tarhana and sells regional foods.",
+      "sr": "Proizvodi tarhanu iz Bucaka i prodaje regionalne prehrambene proizvode."
+    }
+  },
+  {
+    "name": "SuEX Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Büyükkayacık Mah. 2. OSB, Vezirköy Cad. No:7, Selçuklu, Konya",
+    "phone": "+90 332 346 06 03",
+    "email": "export@suex.com.tr",
+    "website": "https://www.suex.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.suex.com.tr/upload/i_Hakkimizda_1510566611.jpg",
+    "services": {
+      "tr": "Tarımsal sulama için yağmurlama başlıkları, damla sulama ekipmanları ve plastik bağlantı parçaları.",
+      "en": "Sprinkler heads, drip irrigation equipment and plastic fittings for farming.",
+      "sr": "Prskalice, oprema za navodnjavanje kap po kap i plastične spojnice za poljoprivredu."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
