@@ -27160,5 +27160,44 @@
       "en": "Wooden furniture legs, handles and decorative profiles. Production is in Çankırı, with a sales office in Ankara.",
       "sr": "Drvene noge za nameštaj, ručke i dekorativni profili. Proizvodnja je u Čankiriju, a prodajna kancelarija u Ankari."
     }
+  },
+  {
+    "name": "Emir Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Batman",
+    "location": "GAP Mah. Fethi Sekin Sok. No:2/1, Merkez, Batman",
+    "phone": "+90 488 215 03 72",
+    "email": "",
+    "website": "https://emirotokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emirotokiralama.com/images/emir_oto_kiralama.webp?v=2",
+    "services": {
+      "tr": "Batman Merkez’de ofisten araç kiralama ve Batman Havalimanı’nda araç teslimi.",
+      "en": "Car rental from its Batman city office, with vehicle handover at Batman Airport.",
+      "sr": "Iznajmljivanje vozila iz poslovnice u centru Batmana i primopredaja vozila na aerodromu Batman."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Sky PVC",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kırklareli",
+    "location": "Atatürk İnan Sok. No:3, Lüleburgaz, Kırklareli",
+    "phone": "+90 546 615 63 57",
+    "email": "info@skypvc.com",
+    "website": "https://skypvc.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://skypvc.com/uploads/gallery/6a8750f88c159_1787252984.jpg",
+    "services": {
+      "tr": "PVC kapı ve pencere imalatı ile cephe uygulamaları. Üretim tesisi Lüleburgaz’dadır.",
+      "en": "Manufactures PVC doors and windows and works on façade installations. Its production facility is in Lüleburgaz.",
+      "sr": "Proizvodi PVC vrata i prozore i izvodi fasadne radove. Proizvodni pogon je u Lüleburgazu."
+    },
+    "sector_sr": "Vrata"
   }
 ]

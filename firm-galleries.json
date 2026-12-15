@@ -38631,5 +38631,45 @@
         "source": "https://www.altinisahsap.com.tr/uretim"
       }
     ]
+  },
+  "emir oto kiralama|emirotokiralama.com": {
+    "kind": "project",
+    "source": "https://emirotokiralama.com/batman-arac-kiralama",
+    "photos": [
+      {
+        "src": "https://emirotokiralama.com/images/emir_oto_kiralama.webp?v=2",
+        "source": "https://emirotokiralama.com/batman-arac-kiralama"
+      }
+    ]
+  },
+  "sky pvc|skypvc.com": {
+    "kind": "project",
+    "source": "https://skypvc.com/galeri.php",
+    "photos": [
+      {
+        "src": "https://skypvc.com/uploads/gallery/6a8750f88c159_1787252984.jpg",
+        "source": "https://skypvc.com/galeri.php"
+      },
+      {
+        "src": "https://skypvc.com/uploads/gallery/6a8750f88cd50_1787252984.jpg",
+        "source": "https://skypvc.com/galeri.php"
+      },
+      {
+        "src": "https://skypvc.com/uploads/gallery/6a8750f88b892_1787252984.jpg",
+        "source": "https://skypvc.com/galeri.php"
+      },
+      {
+        "src": "https://skypvc.com/uploads/gallery/6a8750f88ae2c_1787252984.jpg",
+        "source": "https://skypvc.com/galeri.php"
+      },
+      {
+        "src": "https://skypvc.com/uploads/gallery/6a8750f88a0a2_1787252984.jpg",
+        "source": "https://skypvc.com/galeri.php"
+      },
+      {
+        "src": "https://skypvc.com/uploads/gallery/6a8750f889471_1787252984.jpg",
+        "source": "https://skypvc.com/galeri.php"
+      }
+    ]
   }
 }
