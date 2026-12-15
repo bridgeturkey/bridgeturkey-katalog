@@ -37823,5 +37823,131 @@
         "source": "https://usakakinnakliyat.com/"
       }
     ]
+  },
+  "yakut reklam|yakutreklam.com": {
+    "kind": "project",
+    "source": "https://www.yakutreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.yakutreklam.com/upload/hizmetler/pala1.jpg",
+        "source": "https://www.yakutreklam.com/"
+      },
+      {
+        "src": "https://www.yakutreklam.com/upload/hizmetler/erzincan_reklamci.jpg",
+        "source": "https://www.yakutreklam.com/"
+      },
+      {
+        "src": "https://www.yakutreklam.com/upload/hizmetler/Tabelalar/Kompozit%20%20Tabela/smokin1.jpg",
+        "source": "https://www.yakutreklam.com/"
+      },
+      {
+        "src": "https://www.yakutreklam.com/upload/hizmetler/Tabelalar/Vinil%20Germe%20Tabela/vinil_germe_tabela.jpg",
+        "source": "https://www.yakutreklam.com/"
+      },
+      {
+        "src": "https://www.yakutreklam.com/upload/hizmetler/Tabelalar/yeni%20kategoriler/eczane%20tabelalari/yakut_reklam.jpg",
+        "source": "https://www.yakutreklam.com/"
+      }
+    ]
+  },
+  "tunc mermer|tuncmermer.com.tr": {
+    "kind": "project",
+    "source": "https://tuncmermer.com.tr/fabrika",
+    "photos": [
+      {
+        "src": "https://tuncmermer.com.tr/media/fabrika/mermer_fabrikasi_2.jpg",
+        "source": "https://tuncmermer.com.tr/fabrika"
+      },
+      {
+        "src": "https://tuncmermer.com.tr/media/fabrika/mermer_fabrikasi_1.jpg",
+        "source": "https://tuncmermer.com.tr/fabrika"
+      },
+      {
+        "src": "https://tuncmermer.com.tr/media/fabrika/mermer_fabrikasi_5.jpg",
+        "source": "https://tuncmermer.com.tr/fabrika"
+      },
+      {
+        "src": "https://tuncmermer.com.tr/media/fabrika/mermer_fabrikasi_6.jpg",
+        "source": "https://tuncmermer.com.tr/fabrika"
+      },
+      {
+        "src": "https://tuncmermer.com.tr/media/fabrika/mermer_fabrikasi_8.jpg",
+        "source": "https://tuncmermer.com.tr/fabrika"
+      },
+      {
+        "src": "https://tuncmermer.com.tr/media/fabrika/mermer_fabrikasi_9.jpg",
+        "source": "https://tuncmermer.com.tr/fabrika"
+      }
+    ]
+  },
+  "linea verde mobilya|verdemobilya.com": {
+    "kind": "product",
+    "source": "https://www.verdemobilya.com/",
+    "photos": [
+      {
+        "src": "https://img.verdemobilya.com/product/img_7995-36.webp",
+        "source": "https://www.verdemobilya.com/"
+      },
+      {
+        "src": "https://img.verdemobilya.com/product/20150520_194756-92.webp",
+        "source": "https://www.verdemobilya.com/"
+      },
+      {
+        "src": "https://img.verdemobilya.com/product/img_8020-95.webp",
+        "source": "https://www.verdemobilya.com/"
+      }
+    ]
+  },
+  "amasya dekorasyon|amasyadekorasyon.com": {
+    "kind": "project",
+    "source": "https://amasyadekorasyon.com/galeri/",
+    "photos": [
+      {
+        "src": "https://amasyadekorasyon.com/wp-content/uploads/2020/03/Amasya-dekorasyon-tas-kaplama2.jpg",
+        "source": "https://amasyadekorasyon.com/galeri/"
+      },
+      {
+        "src": "https://amasyadekorasyon.com/wp-content/uploads/2020/03/Amasya-dekorasyon-tas-kaplama1.jpg",
+        "source": "https://amasyadekorasyon.com/galeri/"
+      },
+      {
+        "src": "https://amasyadekorasyon.com/wp-content/uploads/2020/03/Amasya-dekorasyon-tas-kaplama3.jpg",
+        "source": "https://amasyadekorasyon.com/galeri/"
+      },
+      {
+        "src": "https://amasyadekorasyon.com/wp-content/uploads/2020/03/Amasya-dekorasyon-tas-kaplama8.jpg",
+        "source": "https://amasyadekorasyon.com/galeri/"
+      }
+    ]
+  },
+  "zan-door|zandoor.com.tr": {
+    "kind": "project",
+    "source": "https://zandoor.com.tr/uretim-tesisi",
+    "photos": [
+      {
+        "src": "https://zandoor.com.tr/assets/video/vid-08-fabrika-sevkiyat-poster.jpg",
+        "source": "https://zandoor.com.tr/uretim-tesisi"
+      },
+      {
+        "src": "https://zandoor.com.tr/assets/video/vid-05-pvc-membran-pres-poster.jpg",
+        "source": "https://zandoor.com.tr/uretim-tesisi"
+      },
+      {
+        "src": "https://zandoor.com.tr/assets/video/vid-07-cnc-kose-kesim-poster.jpg",
+        "source": "https://zandoor.com.tr/uretim-tesisi"
+      },
+      {
+        "src": "https://zandoor.com.tr/assets/video/vid-02-tutkallama-hatti-poster.jpg",
+        "source": "https://zandoor.com.tr/uretim-tesisi"
+      },
+      {
+        "src": "https://zandoor.com.tr/assets/video/vid-03-sicak-pres-poster.jpg",
+        "source": "https://zandoor.com.tr/uretim-tesisi"
+      },
+      {
+        "src": "https://zandoor.com.tr/assets/video/vid-01-iskelet-hazirlik-poster.jpg",
+        "source": "https://zandoor.com.tr/uretim-tesisi"
+      }
+    ]
   }
 }

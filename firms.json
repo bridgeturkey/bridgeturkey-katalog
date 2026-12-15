@@ -26454,5 +26454,98 @@
       "sr": "Međugradski komercijalni teretni i zbirni transport."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Yakut Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Erzincan",
+    "location": "Karaağaç Mah. 793. Sok. No:6/A, Merkez, Erzincan",
+    "phone": "+90 532 556 51 24",
+    "email": "yakutreklam@hotmail.com",
+    "website": "https://www.yakutreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yakutreklam.com/upload/hizmetler/pala1.jpg",
+    "services": {
+      "tr": "Tabela üretimi ve montajı, cephe kaplama ve araç giydirme.",
+      "en": "Sign fabrication and installation, facade cladding and vehicle wraps.",
+      "sr": "Izrada i montaža reklamnih tabli, oblaganje fasada i brendiranje vozila."
+    }
+  },
+  {
+    "name": "Tunç Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bilecik",
+    "location": "Cumhuriyet Mah. Bozüyük Cad. No:26, Söğüt, Bilecik",
+    "phone": "+90 532 651 10 70",
+    "email": "bilgi@tuncmermer.com.tr",
+    "website": "https://tuncmermer.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tuncmermer.com.tr/media/fabrika/mermer_fabrikasi_2.jpg",
+    "services": {
+      "tr": "Mermer ve doğal taş işleme; yapı ve otel projelerine mermer uygulamaları.",
+      "en": "Marble and natural stone processing; marble installation for buildings and hotels.",
+      "sr": "Obrada mermera i prirodnog kamena i ugradnja mermera u objekte i hotele."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Linea Verde Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Amasya",
+    "location": "Organize Sanayi Bölgesi 3. Sok. No:9, Merkez, Amasya",
+    "phone": "+90 358 218 73 13",
+    "email": "info@verdemobilya.com",
+    "website": "https://www.verdemobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://img.verdemobilya.com/product/img_7995-36.webp",
+    "services": {
+      "tr": "Fabrikasında mutfak ve banyo dolabı üretiyor.",
+      "en": "Manufactures kitchen and bathroom cabinets at its factory.",
+      "sr": "U svojoj fabrici proizvodi kuhinjske i kupatilske elemente."
+    }
+  },
+  {
+    "name": "Amasya Dekorasyon",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Amasya",
+    "location": "Serçe Sitesi A Blok No:50/A, Merkez, Amasya",
+    "phone": "+90 555 759 05 05",
+    "email": "info@amasyadekorasyon.com",
+    "website": "https://amasyadekorasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://amasyadekorasyon.com/wp-content/uploads/2020/03/Amasya-dekorasyon-tas-kaplama2.jpg",
+    "services": {
+      "tr": "İç mekân yenileme, taş duvar kaplama ve dekoratif tavan uygulamaları.",
+      "en": "Interior renovations, stone wall cladding and decorative ceilings.",
+      "sr": "Renoviranje enterijera, oblaganje zidova kamenom i dekorativni plafoni."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Zan-Door",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kastamonu",
+    "location": "Marangozlar Sanayi Sitesi 14. Yukarı Sanayi Sok. No:63, Tosya, Kastamonu",
+    "phone": "+90 544 322 66 60",
+    "email": "info@zandoor.com.tr",
+    "website": "https://zandoor.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zandoor.com.tr/assets/video/vid-08-fabrika-sevkiyat-poster.jpg",
+    "services": {
+      "tr": "Tosya tesisinde lake, PVC membran ve diğer iç mekân kapıları üretiyor.",
+      "en": "Produces lacquered, PVC membrane and other interior doors at its Tosya factory.",
+      "sr": "U fabrici u Tosyi proizvodi lakirana, PVC membranska i druga sobna vrata."
+    },
+    "sector_sr": "Vrata"
   }
 ]
