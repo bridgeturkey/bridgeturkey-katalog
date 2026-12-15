@@ -26752,5 +26752,80 @@
       "sr": "Projektovanje, izvođenje i održavanje zelenih površina za stambene i poslovne objekte."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Mavi Karadeniz Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Giresun",
+    "location": "Gedikkaya Mah., Büyük Sanayi Sitesi, 33. Sk. No:22/17, Merkez, Giresun",
+    "phone": "+90 454 215 00 22",
+    "email": "mavikaradeniztente@hotmail.com",
+    "website": "https://mavikaradeniztente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mavikaradeniztente.com/tema/genel/uploads/fotogaleri/diger/20190924_211246.jpg",
+    "services": {
+      "tr": "Pergola, mafsallı ve kasetli tente sistemleri ile kış bahçesi uygulamaları.",
+      "en": "Installs pergolas, folding-arm and cassette awnings, and winter gardens.",
+      "sr": "Ugrađuje pergole, zglobne i kasetne tende i zimske bašte."
+    }
+  },
+  {
+    "name": "Özden Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "Konya Sok., Kardeşler İşhanı No:10/A, Ulus, Altındağ, Ankara",
+    "phone": "+90 312 311 15 28",
+    "email": "ozdenguvenlik@gmail.com",
+    "website": "https://www.ozdenelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozdenelektronik.com/wp-content/uploads/2020/01/20190316_142326-scaled-1-1024x768.jpg",
+    "services": {
+      "tr": "Güvenlik kamerası, merkezi uydu, diafon ve geçiş kontrol sistemlerinin kurulumu.",
+      "en": "Installs CCTV, communal satellite, intercom and access-control systems.",
+      "sr": "Ugrađuje video-nadzor, zajedničke satelitske sisteme, interfonske sisteme i kontrolu pristupa."
+    }
+  },
+  {
+    "name": "Malcolm Technology",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Sivas",
+    "location": "Yenişehir Mah., Kardeşler Cad. No:7/2, Merkez, Sivas",
+    "phone": "+90 552 002 23 63",
+    "email": "info@malcolm.tech",
+    "website": "https://www.malcolm.tech/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.malcolm.tech/images/signage/malcolm-signage-system-app.webp",
+    "services": {
+      "tr": "Dijital ekran içeriklerini merkezi olarak yönetmek için yazılım geliştirir.",
+      "en": "Develops software to manage content on digital signage screens from a central dashboard.",
+      "sr": "Razvija softver za centralno upravljanje sadržajem na digitalnim ekranima."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Sima Rent a Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Çorum",
+    "location": "Çepni Mah., İnönü Cad. No:180/C, Merkez, Çorum",
+    "phone": "+90 530 061 27 91",
+    "email": "info@simaotokiralama.com",
+    "website": "https://www.simaotokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.simaotokiralama.com/images/sliderResim/0bbf7d32-656a-4a89-b35a-7766bbdc100b.png",
+    "services": {
+      "tr": "Çorum merkez ofisinden günlük araç kiralama ve kurumsal filo kiralama.",
+      "en": "Daily car rental and corporate fleet rental from its central Çorum office.",
+      "sr": "Dnevno iznajmljivanje vozila i najam voznog parka za firme iz poslovnice u centru Čoruma."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
   }
 ]

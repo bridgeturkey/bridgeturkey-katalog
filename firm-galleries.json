@@ -38167,5 +38167,77 @@
         "source": "https://elispeyzaj.com/projelerimiz/"
       }
     ]
+  },
+  "mavi karadeniz tente|mavikaradeniztente.com": {
+    "kind": "project",
+    "source": "https://mavikaradeniztente.com/foto/pergole-tente",
+    "photos": [
+      {
+        "src": "https://mavikaradeniztente.com/tema/genel/uploads/fotogaleri/diger/20190924_211246.jpg",
+        "source": "https://mavikaradeniztente.com/foto/pergole-tente"
+      },
+      {
+        "src": "https://mavikaradeniztente.com/tema/genel/uploads/fotogaleri/diger/20190725_212428.jpg",
+        "source": "https://mavikaradeniztente.com/foto/pergole-tente"
+      },
+      {
+        "src": "https://mavikaradeniztente.com/tema/genel/uploads/fotogaleri/diger/20200424_112552.jpg",
+        "source": "https://mavikaradeniztente.com/foto/pergole-tente"
+      },
+      {
+        "src": "https://mavikaradeniztente.com/tema/genel/uploads/fotogaleri/diger/20200519_094501.jpg",
+        "source": "https://mavikaradeniztente.com/foto/pergole-tente"
+      },
+      {
+        "src": "https://mavikaradeniztente.com/tema/genel/uploads/fotogaleri/diger/20200906_180611.jpg",
+        "source": "https://mavikaradeniztente.com/foto/pergole-tente"
+      }
+    ]
+  },
+  "ozden elektronik|ozdenelektronik.com": {
+    "kind": "project",
+    "source": "https://www.ozdenelektronik.com/fotograf-galerimiz-2/",
+    "photos": [
+      {
+        "src": "https://www.ozdenelektronik.com/wp-content/uploads/2020/01/20190316_142326-scaled-1-1024x768.jpg",
+        "source": "https://www.ozdenelektronik.com/fotograf-galerimiz-2/"
+      },
+      {
+        "src": "https://www.ozdenelektronik.com/wp-content/uploads/2020/01/20191107_155817-scaled-1-1024x768.jpeg",
+        "source": "https://www.ozdenelektronik.com/fotograf-galerimiz-2/"
+      },
+      {
+        "src": "https://www.ozdenelektronik.com/wp-content/uploads/2020/01/20190611_134525-scaled-1-1024x498.jpg",
+        "source": "https://www.ozdenelektronik.com/fotograf-galerimiz-2/"
+      },
+      {
+        "src": "https://www.ozdenelektronik.com/wp-content/uploads/2020/01/20190316_113357-scaled-1.jpg",
+        "source": "https://www.ozdenelektronik.com/fotograf-galerimiz-2/"
+      },
+      {
+        "src": "https://www.ozdenelektronik.com/wp-content/uploads/2020/01/15-scaled-1-1024x576.jpg",
+        "source": "https://www.ozdenelektronik.com/fotograf-galerimiz-2/"
+      }
+    ]
+  },
+  "malcolm technology|malcolm.tech": {
+    "kind": "product",
+    "source": "https://www.malcolm.tech/signage",
+    "photos": [
+      {
+        "src": "https://www.malcolm.tech/images/signage/malcolm-signage-system-app.webp",
+        "source": "https://www.malcolm.tech/signage"
+      }
+    ]
+  },
+  "sima rent a car|simaotokiralama.com": {
+    "kind": "product",
+    "source": "https://www.simaotokiralama.com/",
+    "photos": [
+      {
+        "src": "https://www.simaotokiralama.com/images/sliderResim/0bbf7d32-656a-4a89-b35a-7766bbdc100b.png",
+        "source": "https://www.simaotokiralama.com/"
+      }
+    ]
   }
 }
