@@ -26827,5 +26827,43 @@
     },
     "sector_sr": "Iznajmljivanje vozila",
     "district": "Merkez"
+  },
+  {
+    "name": "Destan Oto Kurtarma",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Uşak",
+    "location": "Uşak",
+    "phone": "+90 530 979 04 64",
+    "email": "",
+    "website": "https://www.destanotokurtarma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/b3b451_5db606a8411c48eca150153b822bc6d9~mv2.jpg/v1/fit/w_561%2Ch_421%2Cq_90%2Cenc_avif%2Cquality_auto/b3b451_5db606a8411c48eca150153b822bc6d9~mv2.jpg",
+    "services": {
+      "tr": "Uşak Merkez ve çevresinde oto çekici, yol yardımı ve araç taşıma.",
+      "en": "Vehicle towing, roadside assistance and vehicle transport in central Uşak and the surrounding area.",
+      "sr": "Šlepovanje, pomoć na putu i prevoz vozila u centru Uşaka i okolini."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Özcanlar Nakliyat · Iğdır",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Iğdır",
+    "location": "Iğdır",
+    "phone": "+90 545 407 70 89",
+    "email": "info@ozcanlarnakliye.com",
+    "website": "https://www.ozcanlarnakliye.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozcanlarnakliye.com.tr/uploads/images/8345c5730e95de837e04f5e2961856a7caec9da4.webp",
+    "services": {
+      "tr": "Iğdır merkezli şehir içi ve şehirler arası evden eve nakliyat, ofis taşıma ve dış cephe asansörlü taşıma.",
+      "en": "Iğdır-based local and intercity household removals, office moving and exterior lift-assisted moves.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava i kancelarija iz Iğdıra, uz mogućnost korišćenja spoljnog lifta."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]

@@ -38239,5 +38239,53 @@
         "source": "https://www.simaotokiralama.com/"
       }
     ]
+  },
+  "destan oto kurtarma|destanotokurtarma.com.tr": {
+    "kind": "project",
+    "source": "https://www.destanotokurtarma.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/b3b451_5db606a8411c48eca150153b822bc6d9~mv2.jpg/v1/fit/w_561%2Ch_421%2Cq_90%2Cenc_avif%2Cquality_auto/b3b451_5db606a8411c48eca150153b822bc6d9~mv2.jpg",
+        "source": "https://www.destanotokurtarma.com.tr/galeri"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/b3b451_76a27b014e4d455aa594c27a68956937~mv2.jpg/v1/fit/w_561%2Ch_421%2Cq_90%2Cenc_avif%2Cquality_auto/b3b451_76a27b014e4d455aa594c27a68956937~mv2.jpg",
+        "source": "https://www.destanotokurtarma.com.tr/galeri"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/b3b451_adb4ead5f8884c529a2f6e0eba447f77~mv2.jpg/v1/fit/w_732,h_548,q_90,enc_avif,quality_auto/b3b451_adb4ead5f8884c529a2f6e0eba447f77~mv2.jpg",
+        "source": "https://www.destanotokurtarma.com.tr/galeri"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/b3b451_914be60460034982840df628ae6d3967~mv2.jpg/v1/fit/w_730,h_548,q_90,enc_avif,quality_auto/b3b451_914be60460034982840df628ae6d3967~mv2.jpg",
+        "source": "https://www.destanotokurtarma.com.tr/galeri"
+      }
+    ]
+  },
+  "ozcanlar nakliyat · igdir|ozcanlarnakliye.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozcanlarnakliye.com.tr/foto-galeri-detay/evden-eve-tasimacilik-galerisi-7",
+    "photos": [
+      {
+        "src": "https://www.ozcanlarnakliye.com.tr/uploads/images/8345c5730e95de837e04f5e2961856a7caec9da4.webp",
+        "source": "https://www.ozcanlarnakliye.com.tr/foto-galeri-detay/evden-eve-tasimacilik-galerisi-7"
+      },
+      {
+        "src": "https://www.ozcanlarnakliye.com.tr/uploads/images/7868536573ab692663a3a23805cbbcc128683254.webp",
+        "source": "https://www.ozcanlarnakliye.com.tr/foto-galeri-detay/evden-eve-tasimacilik-galerisi-7"
+      },
+      {
+        "src": "https://www.ozcanlarnakliye.com.tr/uploads/images/5e64f173b2971f789cbdfbbf6eec45a1ab0edefe.webp",
+        "source": "https://www.ozcanlarnakliye.com.tr/foto-galeri-detay/evden-eve-tasimacilik-galerisi-7"
+      },
+      {
+        "src": "https://www.ozcanlarnakliye.com.tr/uploads/images/f457c075d66721bad34b9901d25d2bf969a0cb51.webp",
+        "source": "https://www.ozcanlarnakliye.com.tr/foto-galeri-detay/evden-eve-tasimacilik-galerisi-7"
+      },
+      {
+        "src": "https://www.ozcanlarnakliye.com.tr/uploads/images/973132c9d6fe00c939b8e911735113575547cd28.webp",
+        "source": "https://www.ozcanlarnakliye.com.tr/foto-galeri-detay/evden-eve-tasimacilik-galerisi-7"
+      }
+    ]
   }
 }
