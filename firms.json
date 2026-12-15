@@ -26865,5 +26865,42 @@
       "sr": "Lokalne i međugradske selidbe domaćinstava i kancelarija iz Iğdıra, uz mogućnost korišćenja spoljnog lifta."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Reklam 360 · Kütahya",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kütahya",
+    "location": "Yeni Sanayi Sitesi 12. Sok. No:48/A, Merkez, Kütahya",
+    "phone": "+90 543 274 03 60",
+    "email": "info@360reklam.com.tr",
+    "website": "https://360reklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://360reklam.com.tr/images/referans/2.webp",
+    "services": {
+      "tr": "Kütahya’da mağaza tabelası, kutu harf, dijital baskı ve araç kaplama uygulamaları.",
+      "en": "Storefront signage, channel letters, digital printing and vehicle wraps in Kütahya.",
+      "sr": "Izrada natpisa za lokale, 3D slova, digitalna štampa i brendiranje vozila u Kütahyi."
+    }
+  },
+  {
+    "name": "Günöz İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Malatya",
+    "location": "1. OSB 11. Cad. No:4, Yeşilyurt, Malatya",
+    "phone": "+90 422 504 34 34",
+    "email": "sales@gunoziplik.com",
+    "website": "https://gunoziplik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gunoziplik.com/uploads/2024/07/gunoz-tekstil-ve-kimya-isletmeleri-tanitim128-1.png",
+    "services": {
+      "tr": "İplik üretimi, boyama ve büküm; Malatya’da üretim tesisi bulunuyor.",
+      "en": "Yarn manufacturing, dyeing and twisting, with a production site in Malatya.",
+      "sr": "Proizvodnja, bojenje i upredanje pređe, s proizvodnim pogonom u Malatyi."
+    },
+    "sector_sr": "Tekstil i odeća"
   }
 ]

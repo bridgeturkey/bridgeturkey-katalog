@@ -38287,5 +38287,61 @@
         "source": "https://www.ozcanlarnakliye.com.tr/foto-galeri-detay/evden-eve-tasimacilik-galerisi-7"
       }
     ]
+  },
+  "reklam 360 · kutahya|360reklam.com.tr": {
+    "kind": "project",
+    "source": "https://360reklam.com.tr/#projects",
+    "photos": [
+      {
+        "src": "https://360reklam.com.tr/images/referans/2.webp",
+        "source": "https://360reklam.com.tr/#projects"
+      },
+      {
+        "src": "https://360reklam.com.tr/images/referans/8.webp",
+        "source": "https://360reklam.com.tr/#projects"
+      },
+      {
+        "src": "https://360reklam.com.tr/images/referans/7.webp",
+        "source": "https://360reklam.com.tr/#projects"
+      },
+      {
+        "src": "https://360reklam.com.tr/images/referans/9.webp",
+        "source": "https://360reklam.com.tr/#projects"
+      },
+      {
+        "src": "https://360reklam.com.tr/images/referans/10.webp",
+        "source": "https://360reklam.com.tr/#projects"
+      }
+    ]
+  },
+  "gunoz iplik|gunoziplik.com": {
+    "kind": "project",
+    "source": "https://gunoziplik.com/uretim/",
+    "photos": [
+      {
+        "src": "https://gunoziplik.com/uploads/2024/07/gunoz-tekstil-ve-kimya-isletmeleri-tanitim128-1.png",
+        "source": "https://gunoziplik.com/uretim/"
+      },
+      {
+        "src": "https://gunoziplik.com/uploads/2024/07/gunoz-tekstil-ve-kimya-isletmeleri-tanitim015-3.png",
+        "source": "https://gunoziplik.com/uretim/"
+      },
+      {
+        "src": "https://gunoziplik.com/uploads/2024/07/gunoz-tekstil-ve-kimya-isletmeleri-tanitim083-1.png",
+        "source": "https://gunoziplik.com/uretim/"
+      },
+      {
+        "src": "https://gunoziplik.com/uploads/2024/07/gunoz-tekstil-ve-kimya-isletmeleri-tanitim292-1.png",
+        "source": "https://gunoziplik.com/uretim/"
+      },
+      {
+        "src": "https://gunoziplik.com/uploads/2024/07/gunoz-tekstil-ve-kimya-isletmeleri-tanitim219-1.png",
+        "source": "https://gunoziplik.com/uretim/"
+      },
+      {
+        "src": "https://gunoziplik.com/uploads/2024/07/gunoz-tekstil-ve-kimya-isletmeleri-tanitim355-1.png",
+        "source": "https://gunoziplik.com/uretim/"
+      }
+    ]
   }
 }
