@@ -38671,5 +38671,65 @@
         "source": "https://skypvc.com/galeri.php"
       }
     ]
+  },
+  "pocan lojistik|pocanlojistik.com": {
+    "kind": "project",
+    "source": "https://www.pocanlojistik.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.pocanlojistik.com/assets/images/fotograflar/pocan-logistic.jpg",
+        "source": "https://www.pocanlojistik.com/tr/galeri"
+      },
+      {
+        "src": "https://www.pocanlojistik.com/assets/images/fotograflar/uluslararasi-tasimacilik.jpg",
+        "source": "https://www.pocanlojistik.com/tr/galeri"
+      },
+      {
+        "src": "https://www.pocanlojistik.com/assets/images/fotograflar/semitrailer.jpg",
+        "source": "https://www.pocanlojistik.com/tr/galeri"
+      },
+      {
+        "src": "https://www.pocanlojistik.com/assets/images/fotograflar/lojistik-emniyet.jpg",
+        "source": "https://www.pocanlojistik.com/tr/galeri"
+      },
+      {
+        "src": "https://www.pocanlojistik.com/assets/images/fotograflar/akaraykit-tasimaciligi.jpg",
+        "source": "https://www.pocanlojistik.com/tr/galeri"
+      },
+      {
+        "src": "https://www.pocanlojistik.com/assets/images/fotograflar/yurt-ici-tasimacilik.jpg",
+        "source": "https://www.pocanlojistik.com/tr/galeri"
+      }
+    ]
+  },
+  "nikel paslanmaz|nikelpaslanmaz.com": {
+    "kind": "project",
+    "source": "https://www.nikelpaslanmaz.com/",
+    "photos": [
+      {
+        "src": "https://www.nikelpaslanmaz.com/upload/banner/big/1662026-servismerkesi3-182551.webp",
+        "source": "https://www.nikelpaslanmaz.com/"
+      },
+      {
+        "src": "https://www.nikelpaslanmaz.com/upload/banner/big/1662026-2-png-183113.webp",
+        "source": "https://www.nikelpaslanmaz.com/"
+      },
+      {
+        "src": "https://www.nikelpaslanmaz.com/upload/content/big/2562026-incesogukboykesme-png-173637.webp",
+        "source": "https://www.nikelpaslanmaz.com/"
+      },
+      {
+        "src": "https://www.nikelpaslanmaz.com/upload/content/big/2562026-scotchbriteplakadanplakayamakinesi-png-173654.webp",
+        "source": "https://www.nikelpaslanmaz.com/"
+      },
+      {
+        "src": "https://www.nikelpaslanmaz.com/upload/content/big/1982026-dilmehatti-181945.webp",
+        "source": "https://www.nikelpaslanmaz.com/"
+      },
+      {
+        "src": "https://www.nikelpaslanmaz.com/upload/content/big/1982026-kalinsicakboykesmehatti-181843.webp",
+        "source": "https://www.nikelpaslanmaz.com/"
+      }
+    ]
   }
 }

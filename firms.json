@@ -27199,5 +27199,42 @@
       "sr": "Proizvodi PVC vrata i prozore i izvodi fasadne radove. Proizvodni pogon je u Lüleburgazu."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Poçan Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Konya",
+    "location": "Tatlıcak Mah. Ereğli Cad. No:55/2, Karatay, Konya",
+    "phone": "+90 533 694 07 97",
+    "email": "info@pocanlojistik.com",
+    "website": "https://www.pocanlojistik.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pocanlojistik.com/assets/images/fotograflar/pocan-logistic.jpg",
+    "services": {
+      "tr": "Yurt içi ve uluslararası yük taşımacılığı; komple ve parsiyel sevkiyat, karayolu ve intermodal lojistik.",
+      "en": "Domestic and international freight, full and part loads, road transport and intermodal logistics.",
+      "sr": "Domaći i međunarodni prevoz tereta, puni i zbirni utovar, drumski prevoz i intermodalna logistika."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Nikel Paslanmaz",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kocaeli",
+    "location": "Demirciler Mah. Makine İhtisas OSB 3. Cad. No:2, Dilovası, Kocaeli",
+    "phone": "+90 262 723 39 00",
+    "email": "info@nikel.com.tr",
+    "website": "https://www.nikelpaslanmaz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nikelpaslanmaz.com/upload/banner/big/1662026-servismerkesi3-182551.webp",
+    "services": {
+      "tr": "Paslanmaz çelik sac, boru ve profil; çelik servis merkezinde boy kesme, dilme ve yüzey işleme.",
+      "en": "Stainless steel sheets, tubes and profiles, with cut-to-length, slitting and surface finishing services.",
+      "sr": "Limovi, cevi i profili od nerđajućeg čelika, uz sečenje na meru, uzdužno sečenje i obradu površine."
+    }
   }
 ]
