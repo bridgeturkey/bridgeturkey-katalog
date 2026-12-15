@@ -26639,5 +26639,62 @@
       "sr": "Prskalice, oprema za navodnjavanje kap po kap i plastične spojnice za poljoprivredu."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Simfleks Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Sinop",
+    "location": "Sinop OSB, Kadir Bozkurt Cad. No:19/1, Demirci Köyü, Merkez, Sinop",
+    "phone": "+90 368 284 71 18",
+    "email": "info@simfleks.com.tr",
+    "website": "https://simfleks.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://simfleks.com.tr/upload/galeri/temp/genel-gorseller-29355_h1000.jpg",
+    "services": {
+      "tr": "Sinop tesisinde dokuma, örgü ve nakış için simli iplik üretimi.",
+      "en": "Manufactures metallic yarn for weaving, knitting and embroidery at its Sinop facility.",
+      "sr": "U pogonu u Sinopu proizvodi metalizovano predivo za tkanje, pletenje i vez."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Görkem Giyim",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Sinop",
+    "location": "Demirciköy OSB, Kadir Bozkurt Cad. No:14, Merkez, Sinop",
+    "phone": "+90 368 284 73 12",
+    "email": "info@gorkemgiyim.com.tr",
+    "website": "https://www.gorkemgiyim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gorkemgiyim.com.tr/dynamicfiles/anasayfa/parallax.jpg",
+    "services": {
+      "tr": "Sinop üretim tesisi; dokuma hazır giyim üretimi ve ihracatı.",
+      "en": "Sinop factory; makes and exports woven ready-to-wear garments.",
+      "sr": "Fabrika u Sinopu proizvodi i izvozi gotovu odeću od tkanih materijala."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Mone Medical",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Çorum",
+    "location": "Organize Sanayi Bölgesi 14. Cad. No:2, Merkez, Çorum",
+    "phone": "+90 364 254 97 87",
+    "email": "",
+    "website": "https://www.monemedical.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.monemedical.com/wp-content/uploads/285312img5620jpg.jpg",
+    "services": {
+      "tr": "Hastane ve klinikler için medikal koltuk ve ekipman üretimi.",
+      "en": "Manufactures medical chairs and equipment for hospitals and clinics.",
+      "sr": "Proizvodi medicinske stolice i opremu za bolnice i klinike."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

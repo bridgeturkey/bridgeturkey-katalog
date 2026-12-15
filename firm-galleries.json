@@ -38051,5 +38051,55 @@
         "source": "https://www.suex.com.tr/hakkimizda_tr.html"
       }
     ]
+  },
+  "simfleks tekstil|simfleks.com.tr": {
+    "kind": "product",
+    "source": "https://simfleks.com.tr/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://simfleks.com.tr/upload/galeri/temp/genel-gorseller-29355_h1000.jpg",
+        "source": "https://simfleks.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://simfleks.com.tr/upload/galeri/temp/genel-gorseller-35583_h1000.jpg",
+        "source": "https://simfleks.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://simfleks.com.tr/upload/galeri/temp/genel-gorseller-858390_h1000.jpg",
+        "source": "https://simfleks.com.tr/foto-galeri.html"
+      },
+      {
+        "src": "https://simfleks.com.tr/upload/galeri/temp/genel-gorseller-37337_h1000.jpg",
+        "source": "https://simfleks.com.tr/foto-galeri.html"
+      }
+    ]
+  },
+  "gorkem giyim|gorkemgiyim.com.tr": {
+    "kind": "product",
+    "source": "https://www.gorkemgiyim.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.gorkemgiyim.com.tr/dynamicfiles/anasayfa/parallax.jpg",
+        "source": "https://www.gorkemgiyim.com.tr/"
+      }
+    ]
+  },
+  "mone medical|monemedical.com": {
+    "kind": "product",
+    "source": "https://www.monemedical.com/",
+    "photos": [
+      {
+        "src": "https://www.monemedical.com/wp-content/uploads/285312img5620jpg.jpg",
+        "source": "https://www.monemedical.com/"
+      },
+      {
+        "src": "https://www.monemedical.com/wp-content/uploads/corumvaliligi_272012348_447831416879847_6797587068699056112_n.jpeg",
+        "source": "https://www.monemedical.com/"
+      },
+      {
+        "src": "https://www.monemedical.com/wp-content/uploads/MoneMedikalHaber-1.jpeg",
+        "source": "https://www.monemedical.com/"
+      }
+    ]
   }
 }
