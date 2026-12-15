@@ -39119,5 +39119,23 @@
         "source": "https://www.ozumnakliyat.com.tr/galeri/"
       }
     ]
+  },
+  "adz teknoloji · adz erp|adzerp.com": {
+    "kind": "product",
+    "source": "https://www.adzerp.com/",
+    "photos": [
+      {
+        "src": "https://www.adzerp.com/assets/ekran/hizli-satis.webp",
+        "source": "https://www.adzerp.com/"
+      },
+      {
+        "src": "https://www.adzerp.com/assets/ekran/panel-1366.webp",
+        "source": "https://www.adzerp.com/"
+      },
+      {
+        "src": "https://www.adzerp.com/assets/ekran/parcali-odeme.webp",
+        "source": "https://www.adzerp.com/"
+      }
+    ]
   }
 }

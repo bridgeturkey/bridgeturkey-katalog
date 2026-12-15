@@ -27573,5 +27573,24 @@
       "sr": "Selidbe domaćinstava, prevoz stvari i tereta i međugradski transport."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Adz Teknoloji · Adz ERP",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Kayseri",
+    "location": "Tacettinveli Mah. Bardak Sok. Melikşah Apt. No:13/D, Melikgazi, Kayseri",
+    "phone": "+90 533 056 20 78",
+    "email": "destek@adzteknoloji.com",
+    "website": "https://www.adzerp.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adzerp.com/assets/ekran/hizli-satis.webp",
+    "services": {
+      "tr": "Hızlı satış, stok takibi, ön muhasebe ve restoran adisyon yazılımları.",
+      "en": "Point-of-sale, inventory tracking, bookkeeping and restaurant order software.",
+      "sr": "Softver za prodaju, praćenje zaliha, osnovno knjigovodstvo i restoranske porudžbine."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]
