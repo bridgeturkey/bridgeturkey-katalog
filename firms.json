@@ -27370,5 +27370,42 @@
       "sr": "Snabdevanje, skladištenje i distribucija rezervnih delova za vozila."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "HLT Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Çorum",
+    "location": "Merkez, Çorum",
+    "phone": "+90 532 601 04 98",
+    "email": "",
+    "website": "https://hlttente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hlttente.com/images/yootheme/galeri/20201112_161320_0000.png",
+    "services": {
+      "tr": "Pergola, katlanır cam ve giyotin cam sistemlerinin imalatı ve uygulaması.",
+      "en": "Manufacture and installation of pergolas, folding glass and vertically sliding glazing systems.",
+      "sr": "Izrada i ugradnja pergola, sklopivih i vertikalno kliznih staklenih sistema."
+    }
+  },
+  {
+    "name": "Ormed Grup Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Macun Mah. 177. Cad. No:19 H/7, Yenimahalle, Ankara",
+    "phone": "+90 312 211 01 92",
+    "email": "info@ormedgrup.com.tr",
+    "website": "https://www.ormedgrup.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ormedgrup.com.tr/assets/menu-kurumsal.webp",
+    "services": {
+      "tr": "Ortopedi ve omurga cerrahisi için implant ve ilgili medikal ürünlerin üretimi.",
+      "en": "Manufacture of implants and related medical products for orthopedic and spine surgery.",
+      "sr": "Proizvodnja implantata i pratećih medicinskih proizvoda za ortopedsku hirurgiju i hirurgiju kičme."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

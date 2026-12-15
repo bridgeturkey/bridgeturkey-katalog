@@ -38869,5 +38869,41 @@
         "source": "https://www.uslularoto.com/foto-galeri.html"
       }
     ]
+  },
+  "hlt tente|hlttente.com": {
+    "kind": "project",
+    "source": "https://hlttente.com/index.php/galeri",
+    "photos": [
+      {
+        "src": "https://hlttente.com/images/yootheme/galeri/20201112_161320_0000.png",
+        "source": "https://hlttente.com/index.php/galeri"
+      },
+      {
+        "src": "https://hlttente.com/images/yootheme/galeri/20200913_174946_0000.png",
+        "source": "https://hlttente.com/index.php/galeri"
+      },
+      {
+        "src": "https://hlttente.com/images/yootheme/galeri/20200913_174440_0000.png",
+        "source": "https://hlttente.com/index.php/galeri"
+      },
+      {
+        "src": "https://hlttente.com/images/yootheme/galeri/20201121_181533.jpg",
+        "source": "https://hlttente.com/index.php/galeri"
+      },
+      {
+        "src": "https://hlttente.com/images/yootheme/galeri/kisbahcesi/20210214_081945.jpg",
+        "source": "https://hlttente.com/index.php/galeri"
+      }
+    ]
+  },
+  "ormed grup medikal|ormedgrup.com.tr": {
+    "kind": "project",
+    "source": "https://www.ormedgrup.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.ormedgrup.com.tr/assets/menu-kurumsal.webp",
+        "source": "https://www.ormedgrup.com.tr/uretim"
+      }
+    ]
   }
 }
