@@ -27331,5 +27331,44 @@
       "sr": "Proizvodnja plastične ambalaže, poklopaca, čaša i providnih posuda za hranu i piće."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Deniz Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Kırşehir",
+    "location": "Ahi Evran Mah. Aşıkpaşa Blv. Lise Cad. No:1, Merkez, Kırşehir",
+    "phone": "+90 507 931 84 64",
+    "email": "iletisim@kirsehirdenizotokiralama.com",
+    "website": "https://www.kirsehirdenizotokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kirsehirdenizotokiralama.com/uploads/7e5ed6f5-a0da-4793-8f4d-079343bb7968.jpeg",
+    "services": {
+      "tr": "Kırşehir Merkez’de binek araç kiralama ve kiralık araç teslimi.",
+      "en": "Passenger car rental and vehicle handover in central Kırşehir.",
+      "sr": "Iznajmljivanje putničkih automobila i preuzimanje vozila u centru Kiršehira."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Uslular Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Gaziantep",
+    "location": "Sanayi Mah. 60008 No’lu Cad. No:6, Şehitkamil, Gaziantep",
+    "phone": "+90 342 235 14 14",
+    "email": "info@uslularoto.com",
+    "website": "https://www.uslularoto.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uslularoto.com/upload/galeri/temp/uslularoto-638697_h1000.jpeg",
+    "services": {
+      "tr": "Otomotiv yedek parça tedariki, depolama ve dağıtım.",
+      "en": "Automotive spare-parts supply, warehousing and distribution.",
+      "sr": "Snabdevanje, skladištenje i distribucija rezervnih delova za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]

@@ -38821,5 +38821,53 @@
         "source": "https://www.melisplastik.com/"
       }
     ]
+  },
+  "deniz oto kiralama|kirsehirdenizotokiralama.com": {
+    "kind": "product",
+    "source": "https://www.kirsehirdenizotokiralama.com/",
+    "photos": [
+      {
+        "src": "https://www.kirsehirdenizotokiralama.com/uploads/7e5ed6f5-a0da-4793-8f4d-079343bb7968.jpeg",
+        "source": "https://www.kirsehirdenizotokiralama.com/"
+      },
+      {
+        "src": "https://www.kirsehirdenizotokiralama.com/uploads/c417594e-ecfe-4e91-a858-297648a8e2c9.jpeg",
+        "source": "https://www.kirsehirdenizotokiralama.com/"
+      },
+      {
+        "src": "https://www.kirsehirdenizotokiralama.com/uploads/e3aba10a-672a-453a-89f2-b1c1cf867acc.jpeg",
+        "source": "https://www.kirsehirdenizotokiralama.com/"
+      }
+    ]
+  },
+  "uslular otomotiv|uslularoto.com": {
+    "kind": "project",
+    "source": "https://www.uslularoto.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.uslularoto.com/upload/galeri/temp/uslularoto-638697_h1000.jpeg",
+        "source": "https://www.uslularoto.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.uslularoto.com/upload/galeri/temp/uslularoto-579963_h1000.jpeg",
+        "source": "https://www.uslularoto.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.uslularoto.com/upload/galeri/temp/uslularoto-792430_h1000.jpeg",
+        "source": "https://www.uslularoto.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.uslularoto.com/upload/galeri/temp/uslularoto-735532_h1000.jpeg",
+        "source": "https://www.uslularoto.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.uslularoto.com/upload/galeri/temp/uslularoto-325949_h1000.jpeg",
+        "source": "https://www.uslularoto.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.uslularoto.com/upload/galeri/temp/uslularoto-294132_h1000.jpeg",
+        "source": "https://www.uslularoto.com/foto-galeri.html"
+      }
+    ]
   }
 }
