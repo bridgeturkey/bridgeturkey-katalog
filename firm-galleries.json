@@ -38731,5 +38731,33 @@
         "source": "https://www.nikelpaslanmaz.com/"
       }
     ]
+  },
+  "ozkose mutfak|ozkosemutfak.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozkosemutfak.com.tr/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.ozkosemutfak.com.tr/wp-content/uploads/2018/06/ozkose-mutfak-referanslar-33.jpg",
+        "source": "https://www.ozkosemutfak.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://www.ozkosemutfak.com.tr/wp-content/uploads/2018/06/ozkose-mutfak-referanslar-28.jpg",
+        "source": "https://www.ozkosemutfak.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://www.ozkosemutfak.com.tr/wp-content/uploads/2018/06/ozkose-mutfak-referanslar-26.jpg",
+        "source": "https://www.ozkosemutfak.com.tr/projelerimiz/"
+      }
+    ]
+  },
+  "vital mutfak · mutas|vitalmutfak.com": {
+    "kind": "project",
+    "source": "https://vitalmutfak.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://vitalmutfak.com/wp-content/uploads/Screenshot-at-Dec-25-16-59-32-1920x993.png",
+        "source": "https://vitalmutfak.com/hakkimizda/"
+      }
+    ]
   }
 }

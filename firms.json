@@ -27236,5 +27236,43 @@
       "en": "Stainless steel sheets, tubes and profiles, with cut-to-length, slitting and surface finishing services.",
       "sr": "Limovi, cevi i profili od nerđajućeg čelika, uz sečenje na meru, uzdužno sečenje i obradu površine."
     }
+  },
+  {
+    "name": "Özköse Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Yahya Kahya Mah. Bahriye Cad. No:18/B, Beyoğlu, İstanbul",
+    "phone": "+90 212 253 09 77",
+    "email": "",
+    "website": "https://www.ozkosemutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozkosemutfak.com.tr/wp-content/uploads/2018/06/ozkose-mutfak-referanslar-33.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak projeleri; paslanmaz tezgâhlar, soğuk üniteler ve teşhir dolapları.",
+      "en": "Commercial kitchen projects, stainless steel counters, refrigeration units and display cabinets.",
+      "sr": "Projekti profesionalnih kuhinja, radni stolovi od nerđajućeg čelika, rashladne jedinice i vitrine."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Vital Mutfak · Mutaş",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "location": "Taşpınar Köyü Mevkii No:154, Çubuk, Ankara",
+    "phone": "+90 312 363 99 33",
+    "email": "info@vitalmutfak.com",
+    "website": "https://vitalmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vitalmutfak.com/wp-content/uploads/Screenshot-at-Dec-25-16-59-32-1920x993.png",
+    "services": {
+      "tr": "Profesyonel mutfak projeleri ve ekipman üretimi; pişirme, soğutma, hazırlık ve bulaşıkhane ekipmanları.",
+      "en": "Commercial kitchen design and equipment manufacturing for cooking, refrigeration, preparation and dishwashing.",
+      "sr": "Projektovanje profesionalnih kuhinja i proizvodnja opreme za kuvanje, hlađenje, pripremu i pranje posuđa."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
