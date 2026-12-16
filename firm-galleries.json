@@ -39787,5 +39787,141 @@
         "source": "https://ozkalite.com.tr/anasayfa"
       }
     ]
+  },
+  "app rent a car|apprentacar.com.tr": {
+    "kind": "project",
+    "source": "https://www.apprentacar.com.tr/article/Ofisimiz",
+    "photos": [
+      {
+        "src": "https://www.apprentacar.com.tr/Files/img/article/ed76ba37-3d6e-4642-b99b-76f766a08d80.jpg",
+        "source": "https://www.apprentacar.com.tr/article/Ofisimiz"
+      }
+    ]
+  },
+  "mobilup · cukurova havalimani|mobilupkiralama.com": {
+    "kind": "project",
+    "source": "https://www.mobilupkiralama.com/offices",
+    "photos": [
+      {
+        "src": "https://www.mobilupkiralama.com/Files/img/location/aeb2b20e-98e1-496c-ac9a-2eefae489b16-.jpeg",
+        "source": "https://www.mobilupkiralama.com/offices"
+      }
+    ]
+  },
+  "ozhas lojistik|ozhaslogistics.com": {
+    "kind": "project",
+    "source": "https://www.ozhaslogistics.com/#galeri",
+    "photos": [
+      {
+        "src": "https://www.ozhaslogistics.com/assets/images/galeri/1.jpg",
+        "source": "https://www.ozhaslogistics.com/#galeri"
+      },
+      {
+        "src": "https://www.ozhaslogistics.com/assets/images/galeri/4.jpg",
+        "source": "https://www.ozhaslogistics.com/#galeri"
+      },
+      {
+        "src": "https://www.ozhaslogistics.com/assets/images/galeri/3.jpg",
+        "source": "https://www.ozhaslogistics.com/#galeri"
+      }
+    ]
+  },
+  "nur lojistik|nurlojistik.com.tr": {
+    "kind": "project",
+    "source": "https://nurlojistik.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://nurlojistik.com.tr/wp-content/uploads/7.jpg",
+        "source": "https://nurlojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://nurlojistik.com.tr/wp-content/uploads/1.jpg",
+        "source": "https://nurlojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://nurlojistik.com.tr/wp-content/uploads/11.jpg",
+        "source": "https://nurlojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://nurlojistik.com.tr/wp-content/uploads/12.jpg",
+        "source": "https://nurlojistik.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "koran lojistik|koranlojistik.com.tr": {
+    "kind": "project",
+    "source": "https://koranlojistik.com.tr/#araclar",
+    "photos": [
+      {
+        "src": "https://koranlojistik.com.tr/images/koran-lojistik-3.jpg",
+        "source": "https://koranlojistik.com.tr/#araclar"
+      },
+      {
+        "src": "https://koranlojistik.com.tr/images/koran-lojistik-1.jpg",
+        "source": "https://koranlojistik.com.tr/#araclar"
+      },
+      {
+        "src": "https://koranlojistik.com.tr/images/koran-lojistik-6.jpg",
+        "source": "https://koranlojistik.com.tr/#araclar"
+      },
+      {
+        "src": "https://koranlojistik.com.tr/images/koran-lojistik-9.jpg",
+        "source": "https://koranlojistik.com.tr/#araclar"
+      }
+    ]
+  },
+  "dogac oto kiralama|dogacotokiralama.com": {
+    "kind": "project",
+    "source": "https://dogacotokiralama.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://dogacotokiralama.com/wp-content/uploads/2024/10/a8fb7IMG_3837-min-scaled.jpeg",
+        "source": "https://dogacotokiralama.com/hakkimizda/"
+      },
+      {
+        "src": "https://dogacotokiralama.com/wp-content/uploads/2024/10/85dfaIMG_3809-min-scaled.jpeg",
+        "source": "https://dogacotokiralama.com/hakkimizda/"
+      }
+    ]
+  },
+  "medipax mobilya|medipax.com.tr": {
+    "kind": "project",
+    "source": "https://medipax.com.tr/fotogaleri-detay/fabrika-gorseli-5",
+    "photos": [
+      {
+        "src": "https://medipax.com.tr/admin/uploads/imagess_list/fabrika-2.jpg",
+        "source": "https://medipax.com.tr/fotogaleri-detay/fabrika-gorseli-5"
+      },
+      {
+        "src": "https://medipax.com.tr/admin/uploads/imagess_list/fabrika-3.jpg",
+        "source": "https://medipax.com.tr/fotogaleri-detay/fabrika-gorseli-5"
+      },
+      {
+        "src": "https://medipax.com.tr/admin/uploads/imagess_list/fabrika-1.jpg",
+        "source": "https://medipax.com.tr/fotogaleri-detay/fabrika-gorseli-5"
+      }
+    ]
+  },
+  "ok endustri|ok-endustri.com": {
+    "kind": "project",
+    "source": "https://ok-endustri.com/galeri/",
+    "photos": [
+      {
+        "src": "https://ok-endustri.com/wp-content/themes/ok-endustri/assets/img/paslanmaz-ro-skid.webp",
+        "source": "https://ok-endustri.com/galeri/"
+      },
+      {
+        "src": "https://ok-endustri.com/wp-content/themes/ok-endustri/assets/img/pas-ekip-vana.webp",
+        "source": "https://ok-endustri.com/galeri/"
+      },
+      {
+        "src": "https://ok-endustri.com/wp-content/themes/ok-endustri/assets/img/zincir-imalat-kolektor.webp",
+        "source": "https://ok-endustri.com/galeri/"
+      },
+      {
+        "src": "https://ok-endustri.com/wp-content/themes/ok-endustri/assets/img/kart-celik-montaj.webp",
+        "source": "https://ok-endustri.com/galeri/"
+      }
+    ]
   }
 }

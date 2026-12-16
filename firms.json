@@ -28203,5 +28203,158 @@
       "sr": "Isporuka čeličnih profila i cevi, krovnih i fasadnih panela, kao i obrada metala."
     },
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "App Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Bursa",
+    "location": "İzmir Yolu Cad., Lotus Plaza No:81B, D:E, Nilüfer, Bursa",
+    "phone": "+90 224 234 05 55",
+    "email": "bursa@tolsentr.com",
+    "website": "https://www.apprentacar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.apprentacar.com.tr/Files/img/article/ed76ba37-3d6e-4642-b99b-76f766a08d80.jpg",
+    "services": {
+      "tr": "Günlük ve uzun dönem araç kiralama, Nilüfer merkez ofiste teslim ve iade.",
+      "en": "Daily and long-term car rental, with pickup and return at the Nilüfer main office.",
+      "sr": "Dnevni i dugoročni najam vozila, uz preuzimanje i vraćanje u sedištu u Nilüferu."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Nilüfer"
+  },
+  {
+    "name": "Mobilup · Çukurova Havalimanı",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Mersin",
+    "location": "Karsavran Mah., Karsavran Sok. No:65A, Tarsus, Mersin",
+    "phone": "+90 537 959 36 80",
+    "email": "mobilupcukurova@isotlar.com.tr",
+    "website": "https://www.mobilupkiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mobilupkiralama.com/Files/img/location/aeb2b20e-98e1-496c-ac9a-2eefae489b16-.jpeg",
+    "services": {
+      "tr": "Çukurova Uluslararası Havalimanı ofisinde araç kiralama, teslim ve iade.",
+      "en": "Car rental, pickup and return at the Çukurova International Airport office.",
+      "sr": "Iznajmljivanje, preuzimanje i vraćanje vozila u poslovnici na međunarodnom aerodromu Çukurova."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Tarsus"
+  },
+  {
+    "name": "Özhas Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Hatay",
+    "location": "Girne Mah., Karafakılı Cad. No:10/B, Hassa, Hatay",
+    "phone": "+90 326 771 50 57",
+    "email": "info@ozhaslogistics.com",
+    "website": "https://www.ozhaslogistics.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozhaslogistics.com/assets/images/galeri/1.jpg",
+    "services": {
+      "tr": "Uluslararası karayolu yük taşımacılığı.",
+      "en": "International road freight transport.",
+      "sr": "Međunarodni drumski prevoz tereta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Nur Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mardin",
+    "location": "Ortaköy Mah., Ümran Apt. Kat:1 No:1, Artuklu, Mardin",
+    "phone": "+90 544 370 35 75",
+    "email": "info@nurlojistik.com.tr",
+    "website": "https://nurlojistik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nurlojistik.com.tr/wp-content/uploads/7.jpg",
+    "services": {
+      "tr": "Türkiye’den uluslararası karayolu yük taşımacılığı.",
+      "en": "International road freight transport from Türkiye.",
+      "sr": "Međunarodni drumski prevoz tereta iz Turske."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Koran Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mardin",
+    "location": "Atatürk Mah., 840. Sok. No:24/3, Kızıltepe, Mardin",
+    "phone": "+90 532 054 27 12",
+    "email": "koranlojistik@hotmail.com",
+    "website": "https://koranlojistik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://koranlojistik.com.tr/images/koran-lojistik-3.jpg",
+    "services": {
+      "tr": "Uluslararası karayolu yük taşımacılığı.",
+      "en": "International road freight transport.",
+      "sr": "Međunarodni drumski prevoz tereta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Doğaç Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "İzmir",
+    "location": "Menderes Cad. No:30/C, Buca, İzmir",
+    "phone": "+90 232 438 23 22",
+    "email": "info@dogacotokiralama.com",
+    "website": "https://dogacotokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dogacotokiralama.com/wp-content/uploads/2024/10/a8fb7IMG_3837-min-scaled.jpeg",
+    "services": {
+      "tr": "Günlük, haftalık ve aylık araç kiralama; Buca ofisinden teslim.",
+      "en": "Daily, weekly and monthly car rental with pickup at the Buca office.",
+      "sr": "Dnevni, nedeljni i mesečni najam vozila uz preuzimanje u poslovnici u Buci."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Buca"
+  },
+  {
+    "name": "Medipax Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kayseri",
+    "location": "Mimarsinan OSB, 9. Cad. No:27, Melikgazi, Kayseri",
+    "phone": "+90 352 513 25 22",
+    "email": "info@medipax.com.tr",
+    "website": "https://medipax.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medipax.com.tr/admin/uploads/imagess_list/fabrika-2.jpg",
+    "services": {
+      "tr": "Oturma grupları, koltuk ve yatak-baza grubu üretimi.",
+      "en": "Manufacture of living room sets, sofas, beds and bed bases.",
+      "sr": "Proizvodnja garnitura za dnevne sobe, sofa, kreveta i podloga za krevete."
+    }
+  },
+  {
+    "name": "OK Endüstri",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Mersin",
+    "location": "Kemalpaşa Mah., 2541. Sok. No:6C, Tarsus, Mersin",
+    "phone": "+90 532 166 41 88",
+    "email": "info@ok-endustri.com",
+    "website": "https://ok-endustri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ok-endustri.com/wp-content/themes/ok-endustri/assets/img/paslanmaz-ro-skid.webp",
+    "services": {
+      "tr": "Endüstriyel borulama, paslanmaz proses hattı imalatı, makine montajı ve fabrika taşıma.",
+      "en": "Industrial piping, stainless steel process line fabrication, machine installation and factory relocation.",
+      "sr": "Industrijski cevovodi, izrada nerđajućih procesnih linija, montaža mašina i preseljenje fabrika."
+    }
   }
 ]
