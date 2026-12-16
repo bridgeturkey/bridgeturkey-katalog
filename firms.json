@@ -28822,5 +28822,116 @@
       "en": "Supplies iron and steel products and provides steel processing and project-based metal services.",
       "sr": "Snabdeva proizvodima od gvožđa i čelika i pruža usluge obrade čelika i projektnih rešenja."
     }
+  },
+  {
+    "name": "Köhler Elektrik Sayaçları",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Akçaburgaz Mah., 3055. Sok. No:3 İç Kapı No:1, Esenyurt, İstanbul",
+    "phone": "+90 212 886 26 39",
+    "email": "kohler@kohlersayac.com.tr",
+    "website": "https://kohlersayac.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kohlersayac.com.tr/wp-content/uploads/2026/08/Kohler_uretim2.jpg",
+    "services": {
+      "tr": "Elektronik elektrik sayaçları ve ölçüm sistemleri üretimi.",
+      "en": "Manufactures electronic electricity meters and metering systems.",
+      "sr": "Proizvodi elektronska brojila električne energije i merne sisteme."
+    }
+  },
+  {
+    "name": "Küpçüoğlu Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Nevşehir",
+    "location": "Suvermez Büyük Tesis, Derinkuyu, Nevşehir",
+    "phone": "+90 536 861 22 40",
+    "email": "kupcuoglumadencilik@hotmail.com",
+    "website": "https://www.kupcuoglubims.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kupcuoglubims.com.tr/images/gallery/kurumsal-mevcut-01.webp",
+    "services": {
+      "tr": "Bims blok imalatı ve yapı malzemesi tedariki.",
+      "en": "Manufactures pumice blocks and supplies building materials.",
+      "sr": "Proizvodi blokove od plovućca i snabdeva građevinskim materijalom."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Ync Otomasyon Makine",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Tekirdağ",
+    "location": "Mimar Sinan Mah., 101. Cad., Avrupa Sanayi Sitesi A Blok No:7A İç Kapı No:10, Kapaklı, Tekirdağ",
+    "phone": "+90 533 603 33 79",
+    "email": "info@yncotomasyon.com",
+    "website": "https://yncotomasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yncotomasyon.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-08-28-at-23.13.58.jpeg",
+    "services": {
+      "tr": "Endüstriyel otomasyon, makine modernizasyonu ve endüstriyel elektronik onarımı.",
+      "en": "Industrial automation, machine modernization and industrial electronics repair.",
+      "sr": "Industrijska automatizacija, modernizacija mašina i popravka industrijske elektronike."
+    }
+  },
+  {
+    "name": "Arsan Tıbbi ve Sınai Gazlar",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Adana",
+    "location": "Yeşiloba Mah., 46095. Sok. No:2/C, Seyhan, Adana",
+    "phone": "+90 554 846 28 14",
+    "email": "",
+    "website": "https://arsangaz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arsangaz.com/uploads/gallery/69e6962abe413_1776719402.jpg",
+    "services": {
+      "tr": "Sağlık kuruluşlarına ve sanayi işletmelerine gaz tedariki.",
+      "en": "Supplies gases to healthcare and industrial facilities.",
+      "sr": "Snabdeva zdravstvene i industrijske objekte gasovima."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Medsan Tıbbi Cihazlar",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "OSB Örnek Sanayi Sitesi, 1264. Sok. No:4, Yenimahalle, Ankara",
+    "phone": "+90 312 395 13 27",
+    "email": "info@med-san.com",
+    "website": "https://www.med-san.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.med-san.com/tema/genel/uploads/fotogaleri/diger/PHOTO-2020-07-17-16-00-16-1.jpg",
+    "services": {
+      "tr": "Hastane ekipmanı, ameliyat masası ve sterilizasyon cihazları tedariki ve teknik servis.",
+      "en": "Supplies and services hospital equipment, operating tables and sterilization equipment.",
+      "sr": "Snabdeva bolnice opremom, operacionim stolovima i uređajima za sterilizaciju i pruža servis."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Arm Mekatronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Orhangazi Mah., Mimsan Sanayi Sitesi, 1726. Sok. No:9, Esenyurt, İstanbul",
+    "phone": "+90 212 552 21 91",
+    "email": "info@armmekatronik.com",
+    "website": "https://www.armmekatronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.armmekatronik.com/images/facility-smd-line.jpg",
+    "services": {
+      "tr": "Elektronik kart tasarımı, kart dizgisi, gömülü yazılım ve endüstriyel test sistemleri.",
+      "en": "Electronic board design and assembly, embedded software and industrial test systems.",
+      "sr": "Projektuje i montira elektronske ploče, razvija ugrađeni softver i industrijske sisteme za testiranje."
+    }
   }
 ]

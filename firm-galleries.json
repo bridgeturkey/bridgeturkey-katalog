@@ -40373,5 +40373,97 @@
         "source": "https://www.gulezler.com/galeri/2"
       }
     ]
+  },
+  "kohler elektrik sayaclari|kohlersayac.com.tr": {
+    "kind": "references",
+    "source": "https://kohlersayac.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://kohlersayac.com.tr/wp-content/uploads/2026/08/Kohler_uretim2.jpg",
+        "source": "https://kohlersayac.com.tr/uretim/"
+      }
+    ]
+  },
+  "kupcuoglu bims|kupcuoglubims.com.tr": {
+    "kind": "references",
+    "source": "https://www.kupcuoglubims.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.kupcuoglubims.com.tr/images/gallery/kurumsal-mevcut-01.webp",
+        "source": "https://www.kupcuoglubims.com.tr/galeri"
+      },
+      {
+        "src": "https://www.kupcuoglubims.com.tr/images/gallery/kupcuoglu-bims-havadan-gorunum-04.webp",
+        "source": "https://www.kupcuoglubims.com.tr/galeri"
+      },
+      {
+        "src": "https://www.kupcuoglubims.com.tr/images/gallery/kurumsal-mevcut-04.webp",
+        "source": "https://www.kupcuoglubims.com.tr/galeri"
+      }
+    ]
+  },
+  "ync otomasyon makine|yncotomasyon.com": {
+    "kind": "references",
+    "source": "https://yncotomasyon.com/",
+    "photos": [
+      {
+        "src": "https://yncotomasyon.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-08-28-at-23.13.58.jpeg",
+        "source": "https://yncotomasyon.com/"
+      },
+      {
+        "src": "https://yncotomasyon.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-08-28-at-23.15.32-2.jpeg",
+        "source": "https://yncotomasyon.com/"
+      },
+      {
+        "src": "https://yncotomasyon.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-08-28-at-23.12.57.jpeg",
+        "source": "https://yncotomasyon.com/"
+      }
+    ]
+  },
+  "arsan tibbi ve sinai gazlar|arsangaz.com": {
+    "kind": "references",
+    "source": "https://arsangaz.com/galeri",
+    "photos": [
+      {
+        "src": "https://arsangaz.com/uploads/gallery/69e6962abe413_1776719402.jpg",
+        "source": "https://arsangaz.com/galeri"
+      },
+      {
+        "src": "https://arsangaz.com/uploads/gallery/69e6962ac353b_1776719402.jpg",
+        "source": "https://arsangaz.com/galeri"
+      }
+    ]
+  },
+  "medsan tibbi cihazlar|med-san.com": {
+    "kind": "references",
+    "source": "https://www.med-san.com/foto/fuardan-goruntuler",
+    "photos": [
+      {
+        "src": "https://www.med-san.com/tema/genel/uploads/fotogaleri/diger/PHOTO-2020-07-17-16-00-16-1.jpg",
+        "source": "https://www.med-san.com/foto/fuardan-goruntuler"
+      },
+      {
+        "src": "https://www.med-san.com/tema/genel/uploads/fotogaleri/diger/PHOTO-2020-07-17-16-01-03-1.jpg",
+        "source": "https://www.med-san.com/foto/fuardan-goruntuler"
+      },
+      {
+        "src": "https://www.med-san.com/tema/genel/uploads/fotogaleri/diger/fr.jpg",
+        "source": "https://www.med-san.com/foto/fuardan-goruntuler"
+      }
+    ]
+  },
+  "arm mekatronik|armmekatronik.com": {
+    "kind": "references",
+    "source": "https://www.armmekatronik.com/ornek-projeler/",
+    "photos": [
+      {
+        "src": "https://www.armmekatronik.com/images/facility-smd-line.jpg",
+        "source": "https://www.armmekatronik.com/ornek-projeler/"
+      },
+      {
+        "src": "https://www.armmekatronik.com/images/facility-ict-fct-tester.jpg",
+        "source": "https://www.armmekatronik.com/ornek-projeler/"
+      }
+    ]
   }
 }
