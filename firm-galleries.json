@@ -40265,5 +40265,113 @@
         "source": "https://umitmakine.com/galeri"
       }
     ]
+  },
+  "resha otomotiv|resha.com.tr": {
+    "kind": "references",
+    "source": "https://www.resha.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.resha.com.tr/asset/upload/photo-gallery-2790-1716102659364.webp",
+        "source": "https://www.resha.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "gasan gazli amortisor|gasan.com.tr": {
+    "kind": "references",
+    "source": "https://gasan.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://gasan.com.tr/wp-content/plugins/gasan-site-core/assets/media/factory-overview.jpeg",
+        "source": "https://gasan.com.tr/galeri/"
+      }
+    ]
+  },
+  "ulkem bafra bakliyat|bafrapirinc.com.tr": {
+    "kind": "references",
+    "source": "https://bafrapirinc.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://bafrapirinc.com.tr/Content/images/galeri/IMG_483463587.JPG",
+        "source": "https://bafrapirinc.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://bafrapirinc.com.tr/Content/images/galeri/IMG_483863587.JPG",
+        "source": "https://bafrapirinc.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://bafrapirinc.com.tr/Content/images/galeri/IMG_484063587.JPG",
+        "source": "https://bafrapirinc.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "simko seating|simko.com.tr": {
+    "kind": "references",
+    "source": "https://simko.com.tr/uretim-tesisi/uretim-ve-montaj-tesisimiz/83087",
+    "photos": [
+      {
+        "src": "https://simko.com.tr/index-image/facilityImages/7293cf70231f5318e9103935f9391f31.webp",
+        "source": "https://simko.com.tr/uretim-tesisi/uretim-ve-montaj-tesisimiz/83087"
+      },
+      {
+        "src": "https://simko.com.tr/index-image/facilityImages/85b582fcb14fbd721f2b9c1cb480a68d.webp",
+        "source": "https://simko.com.tr/uretim-tesisi/uretim-ve-montaj-tesisimiz/83087"
+      },
+      {
+        "src": "https://simko.com.tr/index-image/facilityImages/149af25e89937a5f60d0da06580942a1.webp",
+        "source": "https://simko.com.tr/uretim-tesisi/uretim-ve-montaj-tesisimiz/83087"
+      }
+    ]
+  },
+  "gezen cadir|gezencadir.com": {
+    "kind": "references",
+    "source": "https://www.gezencadir.com/referanslar/",
+    "photos": [
+      {
+        "src": "https://www.gezencadir.com/wp-content/uploads/2026/11/20x50-sanayi-depo-cadiri-768x578.jpg",
+        "source": "https://www.gezencadir.com/referanslar/"
+      },
+      {
+        "src": "https://www.gezencadir.com/wp-content/uploads/2026/11/bolu-7x14-depo-1-768x574.jpg",
+        "source": "https://www.gezencadir.com/referanslar/"
+      },
+      {
+        "src": "https://www.gezencadir.com/wp-content/uploads/2026/11/bursa-10x30-depo-1-768x576.jpg",
+        "source": "https://www.gezencadir.com/referanslar/"
+      },
+      {
+        "src": "https://www.gezencadir.com/wp-content/uploads/2026/11/nevsehir-20x30-depo-cadiri-768x576.jpg",
+        "source": "https://www.gezencadir.com/referanslar/"
+      },
+      {
+        "src": "https://www.gezencadir.com/wp-content/uploads/2026/11/denizli-12x60-koyun-cadiri-768x432.jpg",
+        "source": "https://www.gezencadir.com/referanslar/"
+      }
+    ]
+  },
+  "gulezler metal|gulezler.com": {
+    "kind": "references",
+    "source": "https://www.gulezler.com/galeri/2",
+    "photos": [
+      {
+        "src": "https://www.gulezler.com/upload/2026/06/imgi-198-gulezler-metal-panaroma-scaled-orta.png",
+        "source": "https://www.gulezler.com/galeri/2"
+      },
+      {
+        "src": "https://www.gulezler.com/upload/2026/06/imgi-188-glsm0191-min-orta.png",
+        "source": "https://www.gulezler.com/galeri/2"
+      },
+      {
+        "src": "https://www.gulezler.com/upload/2026/06/imgi-186-glsm0201-min-orta.png",
+        "source": "https://www.gulezler.com/galeri/2"
+      },
+      {
+        "src": "https://www.gulezler.com/upload/2026/06/imgi-152-glsm0120-min-orta.png",
+        "source": "https://www.gulezler.com/galeri/2"
+      },
+      {
+        "src": "https://www.gulezler.com/upload/2026/06/imgi-165-glsm0047-min-orta.png",
+        "source": "https://www.gulezler.com/galeri/2"
+      }
+    ]
   }
 }

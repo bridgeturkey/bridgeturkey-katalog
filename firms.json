@@ -28712,5 +28712,115 @@
       "en": "Manufactures vehicle-mounted equipment, tankers, trailers and industrial production equipment.",
       "sr": "Proizvodi nadogradnje za vozila, cisterne, prikolice i industrijsku proizvodnu opremu."
     }
+  },
+  {
+    "name": "Reşha Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Çalı Mah., Sarıyerler Cad. No:34, Nilüfer, Bursa",
+    "phone": "+90 224 364 39 00",
+    "email": "resha@resha.com.tr",
+    "website": "https://www.resha.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.resha.com.tr/asset/upload/photo-gallery-2790-1716102659364.webp",
+    "services": {
+      "tr": "Otomotiv ve diğer sektörler için plastik kalıp ve enjeksiyon parçası imalatı.",
+      "en": "Manufactures plastic molds and injection-molded parts for automotive and other industries.",
+      "sr": "Proizvodi kalupe za plastiku i brizgane delove za automobilsku i druge industrije."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Gasan Gazlı Amortisör",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Alaaddinbey Mah., Pazar Cad. No:10/1, Nilüfer, Bursa",
+    "phone": "+90 224 494 27 26",
+    "email": "info@gasan.com.tr",
+    "website": "https://gasan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gasan.com.tr/wp-content/plugins/gasan-site-core/assets/media/factory-overview.jpeg",
+    "services": {
+      "tr": "Otomotiv, mobilya ve makine uygulamaları için gazlı yay ve amortisör imalatı.",
+      "en": "Manufactures gas springs and dampers for automotive, furniture and machinery applications.",
+      "sr": "Proizvodi gasne opruge i amortizere za automobile, nameštaj i mašine."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Ülkem Bafra Bakliyat",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Samsun",
+    "location": "Bafra OSB 1. Cad. No:32, Bafra, Samsun",
+    "phone": "+90 362 577 72 22",
+    "email": "info@bafrabakliyat.com",
+    "website": "https://bafrapirinc.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bafrapirinc.com.tr/Content/images/galeri/IMG_483463587.JPG",
+    "services": {
+      "tr": "Pirinç işleme ve paketleme ile pirinç kepeği üretimi.",
+      "en": "Processes and packs rice and produces rice bran.",
+      "sr": "Prerađuje i pakuje pirinač i proizvodi pirinčane mekinje."
+    }
+  },
+  {
+    "name": "Simko Seating",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "BESOB Sanayi Sitesi, 3. Sok. No:11, Kestel, Bursa",
+    "phone": "+90 224 211 07 00",
+    "email": "simko@simko.com.tr",
+    "website": "https://simko.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://simko.com.tr/index-image/facilityImages/7293cf70231f5318e9103935f9391f31.webp",
+    "services": {
+      "tr": "Sinema, konferans salonu, oditoryum ve stadyumlar için oturma sistemleri üretimi.",
+      "en": "Manufactures seating systems for cinemas, conference halls, auditoriums and stadiums.",
+      "sr": "Proizvodi sisteme sedišta za bioskope, konferencijske sale, auditorijume i stadione."
+    }
+  },
+  {
+    "name": "Gezen Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "location": "Yakacık Mah., 3900. Sok. No:6, Yenimahalle, Ankara",
+    "phone": "+90 312 905 50 30",
+    "email": "info@gezencadir.com",
+    "website": "https://www.gezencadir.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gezencadir.com/wp-content/uploads/2026/11/20x50-sanayi-depo-cadiri-768x578.jpg",
+    "services": {
+      "tr": "Tarım, hayvancılık ve depolama için çadır imalatı ve yerinde montaj.",
+      "en": "Manufactures and installs tents for agriculture, livestock and storage.",
+      "sr": "Proizvodi i montira šatore za poljoprivredu, stočarstvo i skladištenje."
+    }
+  },
+  {
+    "name": "Gülezler Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Adana",
+    "location": "Onur Mah., 4. Cad. No:9/A, Seyhan, Adana",
+    "phone": "+90 552 679 51 51",
+    "email": "info@gulezler.com",
+    "website": "https://www.gulezler.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gulezler.com/upload/2026/06/imgi-198-gulezler-metal-panaroma-scaled-orta.png",
+    "services": {
+      "tr": "Demir-çelik ürünleri tedariki, çelik işleme ve proje bazlı metal çözümleri.",
+      "en": "Supplies iron and steel products and provides steel processing and project-based metal services.",
+      "sr": "Snabdeva proizvodima od gvožđa i čelika i pruža usluge obrade čelika i projektnih rešenja."
+    }
   }
 ]
