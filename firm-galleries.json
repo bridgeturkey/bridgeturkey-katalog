@@ -40583,5 +40583,91 @@
         "source": "https://www.gorpecelik.com/"
       }
     ]
+  },
+  "muhur mobilya|muhurmobilya.com": {
+    "kind": "project",
+    "source": "https://www.muhurmobilya.com/",
+    "photos": [
+      {
+        "src": "https://972ca8ffda.clvaw-cdnwnd.com/27c446858c2184cf158f6156d219020e/200000008-c78cfc78d0/700/IMG-20231006-WA0057.jpeg",
+        "source": "https://www.muhurmobilya.com/"
+      }
+    ]
+  },
+  "aygunduz yapi|aygunduzyapi.com": {
+    "kind": "project",
+    "source": "https://www.aygunduzyapi.com/",
+    "photos": [
+      {
+        "src": "https://www.aygunduzyapi.com/upload/galeri/cam-balkon-isparta1650d7de076f5eBig.jpeg",
+        "source": "https://www.aygunduzyapi.com/"
+      },
+      {
+        "src": "https://www.aygunduzyapi.com/upload/galeri/aygunduz-yapi-insaat1650d9d852fdecBig.jpeg",
+        "source": "https://www.aygunduzyapi.com/"
+      },
+      {
+        "src": "https://www.aygunduzyapi.com/upload/galeri/aygunduz-yapi-insaat1650d9d7c1e331Big.jpeg",
+        "source": "https://www.aygunduzyapi.com/"
+      }
+    ]
+  },
+  "3a tente|3atente.com": {
+    "kind": "project",
+    "source": "https://www.3atente.com/?Syf=4&pt=FOTO+GALER%C4%B0",
+    "photos": [
+      {
+        "src": "https://www.3atente.com/FileUpload/bs250592/Resim/avukatogullari_%281%29.jpg",
+        "source": "https://www.3atente.com/?Syf=4&pt=FOTO+GALER%C4%B0"
+      },
+      {
+        "src": "https://www.3atente.com/FileUpload/bs250592/Resim/30_%282%29_%28600x450%29.jpg",
+        "source": "https://www.3atente.com/?Syf=4&pt=FOTO+GALER%C4%B0"
+      },
+      {
+        "src": "https://www.3atente.com/FileUpload/bs250592/Resim/simit_dunyasi_%282%29.jpg",
+        "source": "https://www.3atente.com/?Syf=4&pt=FOTO+GALER%C4%B0"
+      }
+    ]
+  },
+  "has saha satis|hassahasatis.com.tr": {
+    "kind": "product",
+    "source": "https://hassahasatis.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://hassahasatis.com.tr/images/web-musteri-ekle.png",
+        "source": "https://hassahasatis.com.tr/galeri"
+      }
+    ]
+  },
+  "sarman soft yazilim|sarmansoft.com.tr": {
+    "kind": "product",
+    "source": "https://www.sarmansoft.com.tr/ozel-yazilim-hizmeti/modul-listesi",
+    "photos": [
+      {
+        "src": "https://www.sarmansoft.com.tr/images/s360/panel-960.webp",
+        "source": "https://www.sarmansoft.com.tr/ozel-yazilim-hizmeti/modul-listesi"
+      }
+    ]
+  },
+  "remsis teknoloji|remsis.com.tr": {
+    "kind": "product",
+    "source": "https://remsis.com.tr/konya-erp-yazilimi.php",
+    "photos": [
+      {
+        "src": "https://remsis.com.tr/wp-content/uploads/fluxa-erp/fluxa-erp-insan-kaynaklari.png",
+        "source": "https://remsis.com.tr/konya-erp-yazilimi.php"
+      }
+    ]
+  },
+  "tanitek|tanitek.com.tr": {
+    "kind": "product",
+    "source": "https://tanitek.com.tr/",
+    "photos": [
+      {
+        "src": "https://tanitek.com.tr/assets/img/urun/bakim724.webp?v=1794573572",
+        "source": "https://tanitek.com.tr/"
+      }
+    ]
   }
 }

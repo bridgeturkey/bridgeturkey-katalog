@@ -29063,5 +29063,135 @@
       "en": "Manufactures crusher and screen parts and provides steel forging, cutting and bending services.",
       "sr": "Proizvodi delove za drobilice i sita i pruža usluge kovanja, sečenja i savijanja čelika."
     }
+  },
+  {
+    "name": "Mühür Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Isparta",
+    "location": "Sanayi Mah. 3227. Sok. No:45, Merkez, Isparta",
+    "phone": "",
+    "email": "",
+    "website": "https://www.muhurmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://972ca8ffda.clvaw-cdnwnd.com/27c446858c2184cf158f6156d219020e/200000008-c78cfc78d0/700/IMG-20231006-WA0057.jpeg",
+    "services": {
+      "tr": "Ölçüye göre dolap, mobilya ve iç mekân donatıları üretir.",
+      "en": "Manufactures made-to-measure cabinetry, furniture and interior fittings.",
+      "sr": "Izrađuje ormare, nameštaj i unutrašnju opremu po meri."
+    }
+  },
+  {
+    "name": "Aygündüz Yapı",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Isparta",
+    "location": "Sanayi Mah. 280. Cad. No:37–45 A Blok No:10, Merkez, Isparta",
+    "phone": "+90 541 231 64 10",
+    "email": "",
+    "website": "https://www.aygunduzyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aygunduzyapi.com/upload/galeri/cam-balkon-isparta1650d7de076f5eBig.jpeg",
+    "services": {
+      "tr": "Pergola, cam balkon, cam tavan ve kış bahçesi sistemlerinin montajını yapar.",
+      "en": "Installs pergolas, balcony glazing, glass roofs and winter-garden systems.",
+      "sr": "Ugrađuje pergole, staklene sisteme za balkone, staklene krovove i zimske bašte."
+    }
+  },
+  {
+    "name": "3A Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Isparta",
+    "location": "Yeni Sanayi Sitesi 2. Blok No:44, Merkez, Isparta",
+    "phone": "+90 246 218 63 93",
+    "email": "info@3atente.com",
+    "website": "https://www.3atente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.3atente.com/FileUpload/bs250592/Resim/avukatogullari_%281%29.jpg",
+    "services": {
+      "tr": "İşletmeler ve konutlar için tente, pergola ve kış bahçesi uygulamaları yapar.",
+      "en": "Installs awnings, pergolas and winter gardens for businesses and homes.",
+      "sr": "Postavlja tende, pergole i zimske bašte za poslovne i stambene objekte."
+    }
+  },
+  {
+    "name": "HAS Saha Satış",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Elazığ",
+    "location": "Yeni Mah. Kemal Şedele Cad. No:13/A, Merkez, Elazığ",
+    "phone": "+90 533 658 00 01",
+    "email": "hassahasatis@gmail.com",
+    "website": "https://hassahasatis.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hassahasatis.com.tr/images/web-musteri-ekle.png",
+    "services": {
+      "tr": "Mobil saha satışı, stok, barkodlu satış ve ön muhasebe yazılımı geliştirir.",
+      "en": "Develops software for mobile field sales, inventory, barcode checkout and basic accounting.",
+      "sr": "Razvija softver za mobilnu terensku prodaju, zalihe, prodaju putem bar-koda i osnovno knjigovodstvo."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Sarman Soft Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "location": "Ataköy 7-8-9-10. Kısım Mah. Çobançeşme E-5 Yan Yol Cad. Ataköy Towers A Blok No:20/1 İç Kapı No:70, Bakırköy, İstanbul",
+    "phone": "+90 545 934 63 92",
+    "email": "info@sarmansoft.com.tr",
+    "website": "https://www.sarmansoft.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sarmansoft.com.tr/images/s360/panel-960.webp",
+    "services": {
+      "tr": "Özel iş yazılımları geliştirir; Sarman 360 ile satış, stok ve operasyon takibi sunar.",
+      "en": "Develops custom business software; Sarman 360 helps track sales, inventory and operations.",
+      "sr": "Razvija poslovni softver po meri; Sarman 360 omogućava praćenje prodaje, zaliha i poslovnih procesa."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Remsis Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Konya",
+    "location": "Nişantaş Mah. Dr. Hulusi Baybal Cad. Hazım Uluşahin İş Merkezi No:Z209, Selçuklu, Konya",
+    "phone": "+90 332 312 23 02",
+    "email": "bilgi@remsis.com.tr",
+    "website": "https://remsis.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://remsis.com.tr/wp-content/uploads/fluxa-erp/fluxa-erp-insan-kaynaklari.png",
+    "services": {
+      "tr": "Fluxa ERP, özel yazılım, bulut altyapısı ve kurumsal BT desteği sunar.",
+      "en": "Provides Fluxa ERP, custom software, cloud infrastructure and corporate IT support.",
+      "sr": "Nudi Fluxa ERP, softver po meri, infrastrukturu u oblaku i poslovnu IT podršku."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Tanitek",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İzmir",
+    "location": "Bostanlı Mah. 6345. Sok. PTT Binası No:35 İç Kapı No:1, Karşıyaka, İzmir",
+    "phone": "+90 553 640 56 98",
+    "email": "",
+    "website": "https://tanitek.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tanitek.com.tr/assets/img/urun/bakim724.webp?v=1794573572",
+    "services": {
+      "tr": "İşletmelere özel ERP ve bulut yazılımları ile bakım yönetimi araçları geliştirir.",
+      "en": "Develops custom ERP, cloud applications and maintenance-management tools for businesses.",
+      "sr": "Razvija prilagođeni ERP, aplikacije u oblaku i alate za upravljanje održavanjem."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]
