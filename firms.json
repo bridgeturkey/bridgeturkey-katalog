@@ -27854,5 +27854,42 @@
       "sr": "Proizvodnja melanž prediva i bojenje tekstilnih vlakana."
     },
     "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Yeni Çağ Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Konya",
+    "location": "Horozluhan Mah., Kayaeli Sok. No:64, Selçuklu, Konya",
+    "phone": "+90 535 648 67 52",
+    "email": "",
+    "website": "https://www.yenicagtente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yenicagtente.com/wp-content/uploads/2017/03/20180424_165559_resized-1030x579.jpg",
+    "services": {
+      "tr": "Tente, pergola ve branda sistemlerinin imalatı ve montajı.",
+      "en": "Manufactures and installs awnings, pergolas and tarpaulin systems.",
+      "sr": "Izrada i montaža tendi, pergola i sistema sa ceradom."
+    }
+  },
+  {
+    "name": "ADU Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Balıkesir",
+    "location": "Fevzipaşa Vehbibey Mah., Bedesten Sok. No:4, Ayvalık, Balıkesir",
+    "phone": "+90 541 278 98 72",
+    "email": "",
+    "website": "https://adumimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adumimarlik.com/wp-content/uploads/2026/02/5.jpeg",
+    "services": {
+      "tr": "Mimari tasarım, iç mimarlık ve restorasyon projeleri.",
+      "en": "Architectural design, interior design and restoration projects.",
+      "sr": "Arhitektonsko projektovanje, dizajn enterijera i projekti restauracije."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

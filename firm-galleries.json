@@ -39417,5 +39417,61 @@
         "source": "https://modasan.com.tr/tr/galeri"
       }
     ]
+  },
+  "yeni cag tente|yenicagtente.com": {
+    "kind": "project",
+    "source": "https://www.yenicagtente.com/referanslar/",
+    "photos": [
+      {
+        "src": "https://www.yenicagtente.com/wp-content/uploads/2017/03/20180424_165559_resized-1030x579.jpg",
+        "source": "https://www.yenicagtente.com/referanslar/"
+      },
+      {
+        "src": "https://www.yenicagtente.com/wp-content/uploads/2017/03/IMG-20180704-WA0003-1030x773.jpg",
+        "source": "https://www.yenicagtente.com/referanslar/"
+      },
+      {
+        "src": "https://www.yenicagtente.com/wp-content/uploads/2017/03/20181229_162437_resized.jpg",
+        "source": "https://www.yenicagtente.com/referanslar/"
+      },
+      {
+        "src": "https://www.yenicagtente.com/wp-content/uploads/2017/03/20181127_160921_resized.jpg",
+        "source": "https://www.yenicagtente.com/referanslar/"
+      },
+      {
+        "src": "https://www.yenicagtente.com/wp-content/uploads/2017/03/20180426_114530_resized-1030x579.jpg",
+        "source": "https://www.yenicagtente.com/referanslar/"
+      },
+      {
+        "src": "https://www.yenicagtente.com/wp-content/uploads/2017/03/IMG-20170404-WA00071-1030x773.jpg",
+        "source": "https://www.yenicagtente.com/referanslar/"
+      }
+    ]
+  },
+  "adu mimarlik|adumimarlik.com": {
+    "kind": "project",
+    "source": "https://adumimarlik.com/projeler/taris-fabrikasi-restorasyonu/",
+    "photos": [
+      {
+        "src": "https://adumimarlik.com/wp-content/uploads/2026/02/5.jpeg",
+        "source": "https://adumimarlik.com/projeler/taris-fabrikasi-restorasyonu/"
+      },
+      {
+        "src": "https://adumimarlik.com/wp-content/uploads/2026/02/Taris_1.jpg",
+        "source": "https://adumimarlik.com/projeler/taris-fabrikasi-restorasyonu/"
+      },
+      {
+        "src": "https://adumimarlik.com/wp-content/uploads/2026/02/Taris_2.jpg",
+        "source": "https://adumimarlik.com/projeler/taris-fabrikasi-restorasyonu/"
+      },
+      {
+        "src": "https://adumimarlik.com/wp-content/uploads/2026/02/9-scaled.jpeg",
+        "source": "https://adumimarlik.com/projeler/taris-fabrikasi-restorasyonu/"
+      },
+      {
+        "src": "https://adumimarlik.com/wp-content/uploads/2026/02/6-scaled.jpeg",
+        "source": "https://adumimarlik.com/projeler/taris-fabrikasi-restorasyonu/"
+      }
+    ]
   }
 }
