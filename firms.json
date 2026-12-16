@@ -29529,5 +29529,135 @@
       "sr": "Razvija i proizvodi kardanska vratila i delove pogonskog sklopa za vozila."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Sarıgözoğlu Hidrolik Makina",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Manisa",
+    "location": "Keçiliköy OSB Mah. Mustafa Kemal Paşa Cad. No:7, 2. Kısım, Yunusemre, Manisa",
+    "phone": "+90 236 233 70 50",
+    "email": "info@sarigozoglu.com.tr",
+    "website": "https://sarigozoglu.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sarigozoglu.com/wp-content/uploads/2023/05/Kalip-Tasarim.jpg",
+    "services": {
+      "tr": "Otomotiv ve beyaz eşya için sac kalıpları ve preslenmiş parçalar üretir.",
+      "en": "Makes sheet-metal dies and stamped parts for vehicles and household appliances.",
+      "sr": "Proizvodi alate za oblikovanje lima i presovane delove za vozila i kućne aparate."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Nox Professional",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "İkitelli OSB Mah. Giyim Sanatkârları Sosyal Tesis Sok. No:1/1, İç Kapı No:B002, Başakşehir, İstanbul",
+    "phone": "+90 541 181 35 35",
+    "email": "info@noxprofessional.com",
+    "website": "https://www.noxprofessional.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.noxprofessional.com/web/image/1399-516fc58c/celebrity-etiler.jpg",
+    "services": {
+      "tr": "Otel ve restoranlar için profesyonel mutfak, servis ve teşhir ekipmanı tasarlar ve kurar.",
+      "en": "Designs and installs commercial kitchen, serving and display equipment for hotels and restaurants.",
+      "sr": "Projektuje i ugrađuje profesionalnu kuhinjsku opremu, opremu za posluživanje i vitrine za hotele i restorane."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Kiralık Vosvos",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "İstanbul",
+    "location": "Fatih Sultan Mehmet Mah. Balkan Cad. No:62/A, Ümraniye, İstanbul",
+    "phone": "+90 216 386 78 67",
+    "email": "bilgi@kiralikvosvos.com",
+    "website": "https://www.kiralikvosvos.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kiralikvosvos.com.tr/images/kiralik-vosvos-fusya-krem-beetle-tersane-900.webp",
+    "services": {
+      "tr": "Düğün ve etkinlikler için sürücülü klasik Volkswagen kiralar; sürücüsüz kiralama yapmaz.",
+      "en": "Rents classic Volkswagens with a driver for weddings and events; no self-drive rentals.",
+      "sr": "Iznajmljuje klasične Volkswagene sa vozačem za venčanja i događaje; nema najma bez vozača."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Ümraniye"
+  },
+  {
+    "name": "Bursa Reklam · Orhangazi",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bursa",
+    "location": "Muradiye Mah. Yeşil Sok. Cemal Kaya Apt. No:3, Orhangazi, Bursa",
+    "phone": "+90 224 575 00 75",
+    "email": "info@bursareklam.com.tr",
+    "website": "https://bursareklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bursareklam.com.tr/wp-content/uploads/2020/04/k18.jpg",
+    "services": {
+      "tr": "Işıklı tabela ve kutu harf üretir; araç giydirme ve reklam montajı yapar.",
+      "en": "Makes illuminated signs and channel letters and provides vehicle wrapping and sign installation.",
+      "sr": "Izrađuje svetleće reklame i kutijasta slova, oblepljuje vozila i montira reklame."
+    }
+  },
+  {
+    "name": "Kimlik Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Diyarbakır",
+    "location": "Huzurevleri Mah. 90. Sok. Özgür 4 Apt. Altı No:6/A, Kayapınar, Diyarbakır",
+    "phone": "+90 507 956 95 18",
+    "email": "kimlikreklam21@gmail.com",
+    "website": "https://www.kimlikreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kimlikreklam.com/assets/img/gallery/miran-cicekcilik-isikli-tabela.webp",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, dijital baskı ve araç giydirme uygulamaları yapar.",
+      "en": "Makes illuminated signs and channel letters and provides digital printing and vehicle wrapping.",
+      "sr": "Izrađuje svetleće reklame i kutijasta slova, nudi digitalnu štampu i oblepljivanje vozila."
+    }
+  },
+  {
+    "name": "Reklamistanbul",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Fikirtepe Mah. Dispanser Sok. No:50/B, Kadıköy, İstanbul",
+    "phone": "+90 532 523 73 64",
+    "email": "info@reklamistanbul.com.tr",
+    "website": "https://www.reklamistanbul.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.reklamistanbul.com.tr/img/projeler/05-istikbal-cephe-tabela.webp",
+    "services": {
+      "tr": "Cephe tabelası, ışıklı kutu harf, totem ve açık hava reklamı üretip monte eder.",
+      "en": "Makes and installs facade signage, illuminated channel letters, freestanding signs and outdoor advertising.",
+      "sr": "Izrađuje i montira fasadne natpise, svetleća kutijasta slova, samostojeće reklame i spoljašnje panoe."
+    }
+  },
+  {
+    "name": "Technical Sign",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Merkez Mah. Engin Sok. No:19, Avcılar, İstanbul",
+    "phone": "+90 545 336 68 45",
+    "email": "info@technicalsign.com.tr",
+    "website": "https://technicalsign.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://technicalsign.com.tr/wp-content/uploads/2024/07/IMG_20240521_173809-2-scaled.jpg",
+    "services": {
+      "tr": "Cephe, ışıklı tabela ve iç mekân marka işaretleri üretip monte eder.",
+      "en": "Makes and installs facade signs, illuminated signs and indoor branding.",
+      "sr": "Izrađuje i montira fasadne natpise, svetleće reklame i unutrašnje oznake brendova."
+    }
   }
 ]

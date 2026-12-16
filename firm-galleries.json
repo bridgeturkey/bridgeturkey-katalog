@@ -40905,5 +40905,123 @@
         "source": "https://www.tirsankardan.com.tr/"
       }
     ]
+  },
+  "sarigozoglu hidrolik makina|sarigozoglu.com": {
+    "kind": "project",
+    "source": "https://www.sarigozoglu.com.tr/",
+    "photos": [
+      {
+        "src": "https://sarigozoglu.com/wp-content/uploads/2023/05/Kalip-Tasarim.jpg",
+        "source": "https://www.sarigozoglu.com.tr/"
+      },
+      {
+        "src": "https://sarigozoglu.com/wp-content/uploads/2023/05/Presli-Imalat-1.jpg",
+        "source": "https://www.sarigozoglu.com.tr/"
+      }
+    ]
+  },
+  "nox professional|noxprofessional.com": {
+    "kind": "project",
+    "source": "https://www.noxprofessional.com/projects",
+    "photos": [
+      {
+        "src": "https://www.noxprofessional.com/web/image/1399-516fc58c/celebrity-etiler.jpg",
+        "source": "https://www.noxprofessional.com/projects"
+      },
+      {
+        "src": "https://www.noxprofessional.com/web/image/1401-eb307337/barbary-vadistanbul.jpg",
+        "source": "https://www.noxprofessional.com/projects"
+      },
+      {
+        "src": "https://www.noxprofessional.com/web/image/1404-7acd9f8c/spago.jpg",
+        "source": "https://www.noxprofessional.com/projects"
+      }
+    ]
+  },
+  "kiralik vosvos|kiralikvosvos.com.tr": {
+    "kind": "project",
+    "source": "https://www.kiralikvosvos.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kiralikvosvos.com.tr/images/kiralik-vosvos-fusya-krem-beetle-tersane-900.webp",
+        "source": "https://www.kiralikvosvos.com.tr/"
+      },
+      {
+        "src": "https://www.kiralikvosvos.com.tr/images/kiralik-vosvos-kirmizi-standart-kasa-tul-susleme-640.webp",
+        "source": "https://www.kiralikvosvos.com.tr/"
+      },
+      {
+        "src": "https://www.kiralikvosvos.com.tr/images/kiralik-vosvos-krem-cabrio-cicek-susleme-640.webp",
+        "source": "https://www.kiralikvosvos.com.tr/"
+      }
+    ]
+  },
+  "bursa reklam · orhangazi|bursareklam.com.tr": {
+    "kind": "project",
+    "source": "https://bursareklam.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://bursareklam.com.tr/wp-content/uploads/2020/04/k18.jpg",
+        "source": "https://bursareklam.com.tr/#galeri"
+      },
+      {
+        "src": "https://bursareklam.com.tr/wp-content/uploads/2020/04/k8.jpg",
+        "source": "https://bursareklam.com.tr/#galeri"
+      },
+      {
+        "src": "https://bursareklam.com.tr/wp-content/uploads/2020/04/k2.jpg",
+        "source": "https://bursareklam.com.tr/#galeri"
+      }
+    ]
+  },
+  "kimlik reklam|kimlikreklam.com": {
+    "kind": "project",
+    "source": "https://www.kimlikreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.kimlikreklam.com/assets/img/gallery/miran-cicekcilik-isikli-tabela.webp",
+        "source": "https://www.kimlikreklam.com/"
+      },
+      {
+        "src": "https://www.kimlikreklam.com/assets/img/hero/kimlik-reklam-diyarbakir-magaza.webp",
+        "source": "https://www.kimlikreklam.com/"
+      }
+    ]
+  },
+  "reklamistanbul|reklamistanbul.com.tr": {
+    "kind": "project",
+    "source": "https://www.reklamistanbul.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://www.reklamistanbul.com.tr/img/projeler/05-istikbal-cephe-tabela.webp",
+        "source": "https://www.reklamistanbul.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.reklamistanbul.com.tr/img/projeler/02-umraniye-belediyesi-cephe-harf.webp",
+        "source": "https://www.reklamistanbul.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.reklamistanbul.com.tr/img/projeler/08-three-zero-isikli-kutu-harf.webp",
+        "source": "https://www.reklamistanbul.com.tr/projeler/"
+      }
+    ]
+  },
+  "technical sign|technicalsign.com.tr": {
+    "kind": "project",
+    "source": "https://technicalsign.com.tr/",
+    "photos": [
+      {
+        "src": "https://technicalsign.com.tr/wp-content/uploads/2024/07/IMG_20240521_173809-2-scaled.jpg",
+        "source": "https://technicalsign.com.tr/"
+      },
+      {
+        "src": "https://technicalsign.com.tr/wp-content/uploads/2024/07/IMG-20171012-WA0031-2-1024x576.jpg",
+        "source": "https://technicalsign.com.tr/"
+      },
+      {
+        "src": "https://technicalsign.com.tr/wp-content/uploads/2024/07/IMG-20170802-WA0051-2-1024x576.jpeg",
+        "source": "https://technicalsign.com.tr/"
+      }
+    ]
   }
 }
