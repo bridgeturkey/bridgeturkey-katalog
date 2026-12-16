@@ -27797,5 +27797,24 @@
       "en": "Manufactures kitchen cabinetry, wardrobes, hallway units and home furniture.",
       "sr": "Proizvodnja kuhinjskog nameštaja, garderobera, predsoblja i nameštaja za dom."
     }
+  },
+  {
+    "name": "Çelebi Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Duaçınarı Mah., Dalbastı Sok. No:1, Yıldırım, Bursa",
+    "phone": "+90 224 361 38 99",
+    "email": "info@celebimutfak.com",
+    "website": "https://www.celebimutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.celebimutfak.com/wp-content/uploads/2017/08/sicak-yemek-servis-L-seklinde.jpg",
+    "services": {
+      "tr": "Yemekhane, lokanta ve fabrika mutfakları için ölçüye özel paslanmaz ekipman imalatı ve montajı.",
+      "en": "Manufactures and installs custom stainless-steel equipment for canteens, restaurants and factory kitchens.",
+      "sr": "Izrađuje i ugrađuje opremu od nerđajućeg čelika po meri za menze, restorane i fabričke kuhinje."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

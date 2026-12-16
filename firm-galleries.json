@@ -39339,5 +39339,31 @@
         "source": "https://remoramobilya.com/"
       }
     ]
+  },
+  "celebi endustriyel mutfak|celebimutfak.com": {
+    "kind": "project",
+    "source": "https://www.celebimutfak.com/index.php/category/blog/projeler-referanslar/",
+    "photos": [
+      {
+        "src": "https://www.celebimutfak.com/wp-content/uploads/2017/08/sicak-yemek-servis-L-seklinde.jpg",
+        "source": "https://www.celebimutfak.com/index.php/category/blog/projeler-referanslar/"
+      },
+      {
+        "src": "https://www.celebimutfak.com/wp-content/uploads/2018/09/sercan-sahin-benmari-servis-1024x576.jpg",
+        "source": "https://www.celebimutfak.com/index.php/category/blog/projeler-referanslar/"
+      },
+      {
+        "src": "https://www.celebimutfak.com/wp-content/uploads/2021/05/fabrika-mutfak-ekipmanlari-1200x675.jpg",
+        "source": "https://www.celebimutfak.com/index.php/category/blog/projeler-referanslar/"
+      },
+      {
+        "src": "https://www.celebimutfak.com/wp-content/uploads/2021/05/fabrika-yemekhane-mutfak-malzemeleri.jpg",
+        "source": "https://www.celebimutfak.com/index.php/category/blog/projeler-referanslar/"
+      },
+      {
+        "src": "https://www.celebimutfak.com/wp-content/uploads/2020/05/davlumbaz_imalat_paslanmaz_sdf3.jpg",
+        "source": "https://www.celebimutfak.com/index.php/category/blog/projeler-referanslar/"
+      }
+    ]
   }
 }
