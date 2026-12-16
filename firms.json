@@ -27648,5 +27648,43 @@
       "en": "Manufactures sintered clutch friction parts for industrial machines and tractors, and produces metal powders.",
       "sr": "Proizvodnja sinterovanih frikcionih delova kvačila za industrijske mašine i traktore, kao i metalnih prahova."
     }
+  },
+  {
+    "name": "Nurdağ İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Elazığ",
+    "location": "Ataşehir Mah. Serdarlar Sok. No:1, Kat:1, Ofis:6, Merkez, Elazığ",
+    "phone": "+90 424 247 00 12",
+    "email": "info@nurdaginsaat.com",
+    "website": "https://nurdaginsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nurdaginsaat.com/wp-content/uploads/2025/02/nurdag-biten-projeler_Calisma-Yuzeyi-1-kopya.jpg",
+    "services": {
+      "tr": "Konut, plaza ve karma kullanımlı bina projeleri.",
+      "en": "Residential, office and mixed-use building projects.",
+      "sr": "Stambeni, poslovni i objekti mešovite namene."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Başçı Yapı Dekorasyon",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bingöl",
+    "location": "Karşıyaka Mah. Zeki Ergezen Cad. Mikado Apt. No:31/C, Merkez, Bingöl",
+    "phone": "+90 426 213 15 31",
+    "email": "iletisim@basciyapi.com",
+    "website": "https://www.basciyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.basciyapi.com/uploads/galleries/photos/tas-duvar-kjk.jpg",
+    "services": {
+      "tr": "İç mekân tadilatı, dekoratif duvar kaplaması ve asma tavan uygulamaları.",
+      "en": "Interior renovation, decorative wall cladding and suspended ceiling installation.",
+      "sr": "Renoviranje enterijera, dekorativne zidne obloge i ugradnja spuštenih plafona."
+    },
+    "sector_sr": "Građevinarstvo"
   }
 ]

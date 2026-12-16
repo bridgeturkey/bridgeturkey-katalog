@@ -39179,5 +39179,37 @@
         "source": "https://www.metoz.com.tr/tr/anasayfa"
       }
     ]
+  },
+  "nurdag insaat|nurdaginsaat.com": {
+    "kind": "project",
+    "source": "https://nurdaginsaat.com/tamamlanan-projeler/",
+    "photos": [
+      {
+        "src": "https://nurdaginsaat.com/wp-content/uploads/2025/02/nurdag-biten-projeler_Calisma-Yuzeyi-1-kopya.jpg",
+        "source": "https://nurdaginsaat.com/tamamlanan-projeler/"
+      },
+      {
+        "src": "https://nurdaginsaat.com/wp-content/uploads/2025/02/nurdag-biten-projeler_Calisma-Yuzeyi-1-kopya-2.jpg",
+        "source": "https://nurdaginsaat.com/tamamlanan-projeler/"
+      },
+      {
+        "src": "https://nurdaginsaat.com/wp-content/uploads/2025/02/nurdag-biten-projeler_Calisma-Yuzeyi-1.jpg",
+        "source": "https://nurdaginsaat.com/tamamlanan-projeler/"
+      }
+    ]
+  },
+  "basci yapi dekorasyon|basciyapi.com": {
+    "kind": "project",
+    "source": "https://www.basciyapi.com/foto-galeri/tas-duvar",
+    "photos": [
+      {
+        "src": "https://www.basciyapi.com/uploads/galleries/photos/tas-duvar-kjk.jpg",
+        "source": "https://www.basciyapi.com/foto-galeri/tas-duvar"
+      },
+      {
+        "src": "https://www.basciyapi.com/uploads/galleries/photos/tas-duvar-mbm.jpg",
+        "source": "https://www.basciyapi.com/foto-galeri/tas-duvar"
+      }
+    ]
   }
 }
