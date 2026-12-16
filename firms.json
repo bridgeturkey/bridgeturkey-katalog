@@ -27891,5 +27891,43 @@
       "sr": "Arhitektonsko projektovanje, dizajn enterijera i projekti restauracije."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Waspo · Fevzi Arçek",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Büyükkayacık OSB Mah., 13. Sok. No:29/1, Selçuklu, Konya",
+    "phone": "+90 332 345 12 22",
+    "email": "info@waspo.com.tr",
+    "website": "https://waspo.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://waspo.com.tr/writable/uploads/medias/files/x11.jpg",
+    "services": {
+      "tr": "Otomotiv motorları için su pompası imalatı.",
+      "en": "Manufactures water pumps for automotive engines.",
+      "sr": "Proizvodnja pumpi za vodu za automobilske motore."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Yumak Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Büyükkayacık OSB Mah., T. Ziyaeddin Cad. No:14, Selçuklu, Konya",
+    "phone": "+90 332 346 36 60",
+    "email": "info@mehmetyumak.com",
+    "website": "https://yumaktr.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yumaktr.com/uploads/pages/yumak-hq-2024-06-26-085532.webp",
+    "services": {
+      "tr": "Ağır vasıtalar için havalı fren sistemleri ve kompresör parçaları üretimi.",
+      "en": "Manufactures air brake systems and compressor components for heavy vehicles.",
+      "sr": "Proizvodnja pneumatskih kočionih sistema i delova kompresora za teška vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]

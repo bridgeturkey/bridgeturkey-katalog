@@ -39473,5 +39473,37 @@
         "source": "https://adumimarlik.com/projeler/taris-fabrikasi-restorasyonu/"
       }
     ]
+  },
+  "waspo · fevzi arcek|waspo.com.tr": {
+    "kind": "project",
+    "source": "https://waspo.com.tr/tr/sayfalar/foto-galeri",
+    "photos": [
+      {
+        "src": "https://waspo.com.tr/writable/uploads/medias/files/x11.jpg",
+        "source": "https://waspo.com.tr/tr/sayfalar/foto-galeri"
+      },
+      {
+        "src": "https://waspo.com.tr/writable/uploads/medias/files/x2.jpg",
+        "source": "https://waspo.com.tr/tr/sayfalar/foto-galeri"
+      },
+      {
+        "src": "https://waspo.com.tr/writable/uploads/medias/files/x3.jpg",
+        "source": "https://waspo.com.tr/tr/sayfalar/foto-galeri"
+      },
+      {
+        "src": "https://waspo.com.tr/writable/uploads/medias/files/x4.jpg",
+        "source": "https://waspo.com.tr/tr/sayfalar/foto-galeri"
+      }
+    ]
+  },
+  "yumak otomotiv|yumaktr.com": {
+    "kind": "project",
+    "source": "https://yumaktr.com/tr/yumak-hq",
+    "photos": [
+      {
+        "src": "https://yumaktr.com/uploads/pages/yumak-hq-2024-06-26-085532.webp",
+        "source": "https://yumaktr.com/tr/yumak-hq"
+      }
+    ]
   }
 }
