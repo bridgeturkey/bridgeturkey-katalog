@@ -39237,5 +39237,31 @@
         "source": "https://www.arifoglu.com.tr/tr-tr"
       }
     ]
+  },
+  "yozgat tutku nakliyat|tutkunakliyat.com": {
+    "kind": "project",
+    "source": "https://www.tutkunakliyat.com/Galeri",
+    "photos": [
+      {
+        "src": "https://www.tutkunakliyat.com/wupload/album/b9854df7-88eb-4a41-8d1f-627d937e9059.jpg",
+        "source": "https://www.tutkunakliyat.com/Galeri"
+      },
+      {
+        "src": "https://www.tutkunakliyat.com/wupload/album/dc3351f2-42a7-4ffa-9f71-f3de8fbf5663.jpg",
+        "source": "https://www.tutkunakliyat.com/Galeri"
+      },
+      {
+        "src": "https://www.tutkunakliyat.com/wupload/album/720f613d-dc82-4ab6-92c9-6d101664fe13.jpg",
+        "source": "https://www.tutkunakliyat.com/Galeri"
+      },
+      {
+        "src": "https://www.tutkunakliyat.com/wupload/album/a3da2861-9eba-49a6-92d4-82253d010e31.jpg",
+        "source": "https://www.tutkunakliyat.com/Galeri"
+      },
+      {
+        "src": "https://www.tutkunakliyat.com/wupload/album/a4105ba6-3ec4-4997-bd25-e4f7c7ddac21.jpg",
+        "source": "https://www.tutkunakliyat.com/Galeri"
+      }
+    ]
   }
 }

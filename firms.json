@@ -27704,5 +27704,24 @@
       "en": "Manufactures illuminated signs, pylon signs, façade cladding, vehicle wraps and wayfinding signage.",
       "sr": "Proizvodnja svetlećih reklama, totema, fasadnih obloga, folija za vozila i sistema za usmeravanje."
     }
+  },
+  {
+    "name": "Yozgat Tutku Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Yozgat",
+    "location": "Şeyh Osman Mah., Şehit Gökhan Peker Cad., Huzur Life Apt. Altı No:10, Merkez, Yozgat",
+    "phone": "+90 354 333 30 66",
+    "email": "info@tutkunakliyat.com",
+    "website": "https://www.tutkunakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tutkunakliyat.com/wupload/album/b9854df7-88eb-4a41-8d1f-627d937e9059.jpg",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası ev ve ofis taşıma, asansörlü nakliyat ve eşya paketleme hizmetleri.",
+      "en": "Local and intercity home and office removals, furniture-lift services and packing.",
+      "sr": "Lokalne i međugradske selidbe stanova i kancelarija, prevoz uz spoljni lift i pakovanje stvari."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]
