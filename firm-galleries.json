@@ -39923,5 +39923,127 @@
         "source": "https://ok-endustri.com/galeri/"
       }
     ]
+  },
+  "dora aydinlatma|dorateknoloji.com.tr": {
+    "kind": "references",
+    "source": "https://dorateknoloji.com.tr/aydinlatmaprojelerimiz/",
+    "photos": [
+      {
+        "src": "https://dorateknoloji.com.tr/media/media/a3c94a2d-b20d-4741-a1f6-8a8d8688df5c/xlarge-2385.webp",
+        "source": "https://dorateknoloji.com.tr/aydinlatmaprojelerimiz/"
+      },
+      {
+        "src": "https://dorateknoloji.com.tr/media/media/77f8117e-452a-4101-ab1e-628686a59d94/xlarge-2400.webp",
+        "source": "https://dorateknoloji.com.tr/aydinlatmaprojelerimiz/"
+      },
+      {
+        "src": "https://dorateknoloji.com.tr/media/media/a931841b-cc31-4649-8f28-83fc52b053f9/xlarge-2343.webp",
+        "source": "https://dorateknoloji.com.tr/aydinlatmaprojelerimiz/"
+      },
+      {
+        "src": "https://dorateknoloji.com.tr/media/media/22d53991-db69-486a-9660-2690737c1950/xlarge-2400.webp",
+        "source": "https://dorateknoloji.com.tr/aydinlatmaprojelerimiz/"
+      }
+    ]
+  },
+  "hsn enerji|hsnenerji.com": {
+    "kind": "references",
+    "source": "https://www.hsnenerji.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.hsnenerji.com/wp-content/uploads/2022/04/g1.jpeg",
+        "source": "https://www.hsnenerji.com/galeri/"
+      }
+    ]
+  },
+  "sahbaz nakliyat|sahbaznakliyat.com": {
+    "kind": "references",
+    "source": "https://sahbaznakliyat.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://sahbaznakliyat.com/images/_opt/gallery/sahbaz-nakliyat-man-kamyon-beysehir-1920.webp",
+        "source": "https://sahbaznakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://sahbaznakliyat.com/images/_opt/gallery/beysehir-sahbaz-nakliyat-kamyon-1920.webp",
+        "source": "https://sahbaznakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://sahbaznakliyat.com/images/_opt/gallery/sahbaz-nakliyat-kamyon-filosu-1920.webp",
+        "source": "https://sahbaznakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://sahbaznakliyat.com/images/_opt/gallery/yem-cuvali-yukleme-beysehir-1920.webp",
+        "source": "https://sahbaznakliyat.com/foto-galeri"
+      }
+    ]
+  },
+  "fidanci nakliyat|fidancinakliyat.com.tr": {
+    "kind": "references",
+    "source": "https://www.fidancinakliyat.com.tr/galeri/filomuz",
+    "photos": [
+      {
+        "src": "https://www.fidancinakliyat.com.tr/images/gallery/19184206870578resize_image_3f8ebeb2ccd6d5d1c09b5f7f974ad4cb_66c8f62dec6be.jpg",
+        "source": "https://www.fidancinakliyat.com.tr/galeri/filomuz"
+      }
+    ]
+  },
+  "mudanya tasiyicilar kooperatifi|mudanyatasiyicilarkoop.com": {
+    "kind": "references",
+    "source": "https://mudanyatasiyicilarkoop.com/foto-galeri.php",
+    "photos": [
+      {
+        "src": "https://mudanyatasiyicilarkoop.com/uploads/2_1612806289.jpg",
+        "source": "https://mudanyatasiyicilarkoop.com/foto-galeri.php"
+      },
+      {
+        "src": "https://mudanyatasiyicilarkoop.com/uploads/9_1612806255.jpg",
+        "source": "https://mudanyatasiyicilarkoop.com/foto-galeri.php"
+      },
+      {
+        "src": "https://mudanyatasiyicilarkoop.com/uploads/31_1612806120.jpg",
+        "source": "https://mudanyatasiyicilarkoop.com/foto-galeri.php"
+      },
+      {
+        "src": "https://mudanyatasiyicilarkoop.com/uploads/23_1612806105.jpg",
+        "source": "https://mudanyatasiyicilarkoop.com/foto-galeri.php"
+      }
+    ]
+  },
+  "mekdas otomatik kapi|mekdas.com": {
+    "kind": "references",
+    "source": "https://www.mekdas.com/",
+    "photos": [
+      {
+        "src": "https://www.mekdas.com/assets/uploads/slider/dbd58-aaa.png",
+        "source": "https://www.mekdas.com/"
+      },
+      {
+        "src": "https://www.mekdas.com/assets/uploads/slider/3b7d0-bbb.png",
+        "source": "https://www.mekdas.com/"
+      }
+    ]
+  },
+  "porium endustriyel mutfak|porium.com.tr": {
+    "kind": "references",
+    "source": "https://porium.com.tr/",
+    "photos": [
+      {
+        "src": "https://porium.com.tr/Dosyalar/Animasyon/porium-1_17622.jpg",
+        "source": "https://porium.com.tr/"
+      },
+      {
+        "src": "https://porium.com.tr/Dosyalar/Animasyon/porium-2_17624.jpg",
+        "source": "https://porium.com.tr/"
+      },
+      {
+        "src": "https://porium.com.tr/Dosyalar/Animasyon/porium-3_17626.jpg",
+        "source": "https://porium.com.tr/"
+      },
+      {
+        "src": "https://porium.com.tr/Dosyalar/Animasyon/porium-5_17630.jpg",
+        "source": "https://porium.com.tr/"
+      }
+    ]
   }
 }

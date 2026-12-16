@@ -28356,5 +28356,136 @@
       "en": "Industrial piping, stainless steel process line fabrication, machine installation and factory relocation.",
       "sr": "Industrijski cevovodi, izrada nerđajućih procesnih linija, montaža mašina i preseljenje fabrika."
     }
+  },
+  {
+    "name": "Dora Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kayseri",
+    "location": "Gültepe Mah., Orgeneral Hulusi Akar Blv. No:18/A, Melikgazi, Kayseri",
+    "phone": "+90 555 200 38 38",
+    "email": "info@dorateknoloji.com.tr",
+    "website": "https://dorateknoloji.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dorateknoloji.com.tr/media/media/a3c94a2d-b20d-4741-a1f6-8a8d8688df5c/xlarge-2385.webp",
+    "services": {
+      "tr": "Mimari aydınlatma tasarımı ve LED armatürlerle otel, ticari mekân ve cephe uygulamaları.",
+      "en": "Architectural lighting design and LED installations for hotels, commercial interiors and façades.",
+      "sr": "Projektovanje arhitektonske rasvete i ugradnja LED rasvete za hotele, poslovne prostore i fasade."
+    }
+  },
+  {
+    "name": "HSN Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Saray Mah., Keresteciler Sanayi Sitesi, Bekir Adıbelli Blv. No:14, Kahramankazan, Ankara",
+    "phone": "+90 312 395 08 01",
+    "email": "info@hsnenerji.com",
+    "website": "https://www.hsnenerji.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hsnenerji.com/wp-content/uploads/2022/04/g1.jpeg",
+    "services": {
+      "tr": "Galvanizli çelik ve dekoratif aydınlatma direkleri üretimi.",
+      "en": "Manufacturer of galvanised steel and decorative lighting poles.",
+      "sr": "Proizvodnja pocinkovanih čeličnih i dekorativnih stubova za rasvetu."
+    }
+  },
+  {
+    "name": "Şahbaz Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Konya",
+    "location": "Müftü Mah., 40468. Sok. No:20, Beyşehir, Konya",
+    "phone": "+90 533 423 34 89",
+    "email": "",
+    "website": "https://sahbaznakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sahbaznakliyat.com/images/_opt/gallery/sahbaz-nakliyat-man-kamyon-beysehir-1920.webp",
+    "services": {
+      "tr": "Beyşehir merkezli karayolu yük taşımacılığı, parsiyel nakliye ve organize sanayi bölgelerine düzenli sevkiyat.",
+      "en": "Road freight, part-load transport and scheduled shipments to industrial zones from Beyşehir.",
+      "sr": "Drumski prevoz tereta, zbirni transport i redovne isporuke do industrijskih zona iz Bejšehira."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Fidancı Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Konya",
+    "location": "Çömlekçi Mah., 92046. Sok. No:7 İç Kapı No:2, Ereğli, Konya",
+    "phone": "+90 532 266 01 89",
+    "email": "bilgi@fidancinakliyat.com.tr",
+    "website": "https://www.fidancinakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fidancinakliyat.com.tr/images/gallery/19184206870578resize_image_3f8ebeb2ccd6d5d1c09b5f7f974ad4cb_66c8f62dec6be.jpg",
+    "services": {
+      "tr": "Konya Ereğli merkezli karayolu yük taşımacılığı.",
+      "en": "Road freight transport based in Ereğli, Konya.",
+      "sr": "Drumski prevoz tereta sa sedištem u Ereğliju, Konja."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Mudanya Taşıyıcılar Kooperatifi",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bursa",
+    "location": "Yeni Mah., Işıklı Köy Cad. No:45/1, Mudanya, Bursa",
+    "phone": "+90 224 544 11 86",
+    "email": "",
+    "website": "https://mudanyatasiyicilarkoop.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mudanyatasiyicilarkoop.com/uploads/2_1612806289.jpg",
+    "services": {
+      "tr": "Mudanya merkezli karayolu yük taşıma kooperatifi.",
+      "en": "Road freight transport cooperative based in Mudanya.",
+      "sr": "Zadruga za drumski prevoz tereta sa sedištem u Mudanji."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Mekdaş Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Ordu",
+    "location": "Akyazı Mah., Atatürk Blv. No:365/A, Altınordu, Ordu",
+    "phone": "+90 452 234 90 49",
+    "email": "info@mekdas.com",
+    "website": "https://www.mekdas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mekdas.com/assets/uploads/slider/dbd58-aaa.png",
+    "services": {
+      "tr": "Otomatik giriş kapıları, garaj ve bahçe kapıları ile kepenk sistemleri kurulumu.",
+      "en": "Installation of automatic entrances, garage and garden gates, and roller shutters.",
+      "sr": "Ugradnja automatskih ulaznih, garažnih i dvorišnih vrata i rolo sistema."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Porium Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İzmir",
+    "location": "Doğanlar Mah., 1580. Sok. No:25K, Bornova, İzmir",
+    "phone": "+90 232 479 71 16",
+    "email": "info@porium.com.tr",
+    "website": "https://porium.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://porium.com.tr/Dosyalar/Animasyon/porium-1_17622.jpg",
+    "services": {
+      "tr": "Oteller, restoranlar ve toplu yemek işletmeleri için paslanmaz mutfak ekipmanı imalatı, projelendirme ve kurulum.",
+      "en": "Stainless steel kitchen equipment fabrication, design and installation for hotels, restaurants and catering operators.",
+      "sr": "Izrada opreme od nerđajućeg čelika, projektovanje i ugradnja kuhinja za hotele, restorane i ugostiteljske firme."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
