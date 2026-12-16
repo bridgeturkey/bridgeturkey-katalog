@@ -28057,5 +28057,151 @@
       "en": "Turkish coffee roasting, grinding and packaging; sales of spices and dry foods.",
       "sr": "Prženje, mlevenje i pakovanje turske kafe, kao i prodaja začina i suve hrane."
     }
+  },
+  {
+    "name": "PROES Gömülü Sistemler",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Bursa",
+    "location": "Bursa",
+    "phone": "+90 543 795 08 91",
+    "email": "info@gomulusistemler.net",
+    "website": "https://gomulusistemler.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gomulusistemler.net/uploads/2026/09/96b1702f3b3570dc.jpg",
+    "services": {
+      "tr": "Elektronik kart tasarımı ve üretimi, gömülü yazılım ve otomasyon prototipleri.",
+      "en": "Circuit board design and production, embedded software and automation prototypes.",
+      "sr": "Projektovanje i proizvodnja elektronskih ploča, ugrađeni softver i prototipovi za automatizaciju."
+    }
+  },
+  {
+    "name": "İZEN · İzmir Engineering",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "location": "Atatürk OSB, 10001. Sok. No:21, Çiğli, İzmir",
+    "phone": "+90 532 762 07 22",
+    "email": "contact@izmirengineering.com.tr",
+    "website": "https://www.izmirengineering.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.izmirengineering.com.tr/images/termostat.jpeg",
+    "services": {
+      "tr": "Elektronik kart tasarımı, PCB üretimi, dijital termostat ve LED sürücüler.",
+      "en": "Circuit board design, PCB production, digital thermostats and LED drivers.",
+      "sr": "Projektovanje elektronskih ploča, proizvodnja štampanih ploča, digitalni termostati i LED drajveri."
+    }
+  },
+  {
+    "name": "Merve Branda · Teksan Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Mustafa Kemal Paşa Mah., Fidan Sok. No:80, Avcılar, İstanbul",
+    "phone": "+90 212 423 74 44",
+    "email": "teksanpergola@gmail.com",
+    "website": "https://www.teksantente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teksantente.com/wp-content/uploads/2019/04/Otopark-Brandasi-1.jpg",
+    "services": {
+      "tr": "Tente, pergola, çadır ve branda imalatı ve montajı.",
+      "en": "Manufacture and installation of awnings, pergolas, tents and tarpaulins.",
+      "sr": "Izrada i montaža tendi, pergola, šatora i cerada."
+    }
+  },
+  {
+    "name": "Alissa Pack",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Gaziantep",
+    "location": "Başpınar OSB Mah., 5. Bölge, 83558. Cad. No:10, Şehitkamil, Gaziantep",
+    "phone": "+90 530 415 64 04",
+    "email": "info@alissapack.com",
+    "website": "https://www.alissapack.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alissapack.com/upload/slayt/temp/-resim-383979_w1920_h800.png",
+    "services": {
+      "tr": "Gıda için plastik ambalaj, kap, tepsi ve film üretimi.",
+      "en": "Production of plastic food packaging, containers, trays and films.",
+      "sr": "Proizvodnja plastične ambalaže, posuda, tacni i folija za hranu."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "CSA Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Bağlar Mah., Koçman Cad. No:43/1B, Güneşli, Bağcılar, İstanbul",
+    "phone": "+90 212 602 03 53",
+    "email": "info@csareklam.com",
+    "website": "https://www.csareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.csareklam.com/wp-content/uploads/2021/01/13-1.jpg",
+    "services": {
+      "tr": "Tabela, dijital baskı ve mağaza içi ile vitrin reklam uygulamaları.",
+      "en": "Signage, digital printing, in-store displays and storefront advertising installations.",
+      "sr": "Reklamne table, digitalna štampa i reklamne postavke u prodavnicama i izlozima."
+    }
+  },
+  {
+    "name": "İzmir Torna",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "İzmir",
+    "location": "Mersinli Mah., 2828. Sok. No:23/A, Konak, İzmir",
+    "phone": "+90 232 457 02 62",
+    "email": "info@izmirtorna.com.tr",
+    "website": "https://izmirtorna.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://izmirtorna.com.tr/wp-content/uploads/2021/02/IMG_20210112_185351-1024x768.jpg",
+    "services": {
+      "tr": "CNC torna ve talaşlı imalatla özel metal parça üretimi.",
+      "en": "Custom metal component manufacturing through CNC turning and machining.",
+      "sr": "Proizvodnja metalnih delova po meri CNC struganjem i mašinskom obradom."
+    }
+  },
+  {
+    "name": "MKS Çelik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Eskişehir",
+    "location": "Teksan Sanayi Sitesi, G-2 Blok No:2–7, Odunpazarı, Eskişehir",
+    "phone": "+90 222 228 22 95",
+    "email": "info@mkscelik.com",
+    "website": "https://www.mkscelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mkscelik.com/img/ci/0fd5d5218ad3a70c9afe.jpg?w=600&h=450&fit=crop&s=70394fa9c8021fc967ad77ce87b089c9",
+    "services": {
+      "tr": "CNC lazer kesim, profil ve boru büküm, talaşlı ve kaynaklı imalat.",
+      "en": "CNC laser cutting, profile and tube bending, machining and welded fabrication.",
+      "sr": "CNC lasersko sečenje, savijanje profila i cevi, mašinska obrada i zavarene konstrukcije."
+    }
+  },
+  {
+    "name": "Öz Kalite İmalat Sanayi",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Malatya",
+    "location": "Çavuşoğlu Mah., Tamirhane Cad., 10. Sok. No:10, Yeşilyurt, Malatya",
+    "phone": "+90 422 336 70 70",
+    "email": "info@ozkalite.com.tr",
+    "website": "https://ozkalite.com.tr/anasayfa",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozkalite.com.tr/tema/genel/uploads/slider/oz-kalite-1-min_1.jpg",
+    "services": {
+      "tr": "Çelik profil ve boru, çatı ve cephe panelleri tedariki; metal işleme hizmetleri.",
+      "en": "Supply of steel profiles and tubes, roof and facade panels, and metal processing services.",
+      "sr": "Isporuka čeličnih profila i cevi, krovnih i fasadnih panela, kao i obrada metala."
+    },
+    "sector_sr": "Građevinarstvo"
   }
 ]
