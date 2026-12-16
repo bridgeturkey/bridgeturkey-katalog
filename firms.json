@@ -27929,5 +27929,133 @@
       "sr": "Proizvodnja pneumatskih kočionih sistema i delova kompresora za teška vozila."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Elzem Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Kemalpaşa Mah., Kemalpaşa Cad. No:316, Pınarbaşı, Bornova, İzmir",
+    "phone": "+90 553 287 33 83",
+    "email": "iletisim@elzemmedikal.com.tr",
+    "website": "https://elzemmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elzemmedikal.com/index_files/b1.jpg",
+    "services": {
+      "tr": "Ortopedik tıbbi malzeme ve cerrahi setlerin fason imalatı.",
+      "en": "Contract manufacturing of orthopedic medical components and surgical sets.",
+      "sr": "Ugovorna proizvodnja ortopedskih medicinskih komponenti i hirurških setova."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Palmiye Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Boyalık Mah., Akarca Sok. No:3/3, Arnavutköy, İstanbul",
+    "phone": "+90 212 282 82 58",
+    "email": "info@palmiyeaydinlatma.com.tr",
+    "website": "https://aydinlatmadirekleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aydinlatmadirekleri.com/wp-content/uploads/2025/12/aydinlatma-direkleri-palmiye-aydinlatma-2-768x768.jpg",
+    "services": {
+      "tr": "Park, bahçe ve yollar için dekoratif, çelik ve alüminyum aydınlatma direği imalatı.",
+      "en": "Manufacture of decorative, steel and aluminum lighting poles for parks, gardens and roads.",
+      "sr": "Proizvodnja dekorativnih, čeličnih i aluminijumskih stubova rasvete za parkove, vrtove i puteve."
+    }
+  },
+  {
+    "name": "HKN Elektronik · HKN Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Mersin",
+    "location": "Karaduvar Mah., Cumhuriyet Bulv. No:123/E, Akdeniz, Mersin",
+    "phone": "+90 324 221 33 80",
+    "email": "info@hknmakine.com.tr",
+    "website": "https://hknmakine.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hknmakine.com.tr/assets/uploads/albums/fabrikamiz-guclu-ekibimiz/7.webp",
+    "services": {
+      "tr": "Optik ürün ayıklama makineleri, hat kurulumu ve teknik servis.",
+      "en": "Optical product sorting machines, line installation and technical service.",
+      "sr": "Mašine za optičko sortiranje proizvoda, montaža linija i tehnički servis."
+    }
+  },
+  {
+    "name": "Mega Tesnim",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Konya",
+    "location": "Dağdere Köyü, Han Tepesi Mevkii, Konya–İstanbul Yolu 35. km, Bahçesaray Köyü karşısı, Selçuklu, Konya",
+    "phone": "+90 531 661 18 61",
+    "email": "uretim@megatesnim.com.tr",
+    "website": "https://megatesnim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://megatesnim.com/Upload/4242b964813233b.JPG",
+    "services": {
+      "tr": "Kültür mantarı yetiştiriciliği, paketleme ve mantar kompostu üretimi.",
+      "en": "Cultivated mushroom growing and packing, and mushroom compost production.",
+      "sr": "Uzgoj i pakovanje gajenih pečuraka i proizvodnja komposta za pečurke."
+    }
+  },
+  {
+    "name": "PROMATE Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Ankara",
+    "location": "Saray Mah., 3207. Cad. No:1, Kahramankazan, Ankara",
+    "phone": "+90 507 960 51 30",
+    "email": "promate@promatemakina.com",
+    "website": "https://www.promatemakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.promatemakina.com/uploads/sectors/sicak-soguk-sos/sicak-soguk-sos-1.jpg",
+    "services": {
+      "tr": "Gıda sanayisi için paslanmaz proses ekipmanları ve anahtar teslim üretim hatları.",
+      "en": "Stainless steel process equipment and turnkey production lines for the food industry.",
+      "sr": "Procesna oprema od nerđajućeg čelika i proizvodne linije po sistemu ključ u ruke za prehrambenu industriju."
+    }
+  },
+  {
+    "name": "Dost Metal · Akhisar",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Manisa",
+    "location": "Efendi Mah., 61. Sok. No:79, Akhisar, Manisa",
+    "phone": "+90 534 296 93 54",
+    "email": "bilgi@dostmetal.net",
+    "website": "https://dostmetal.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dostmetal.net/resimler/fotogaleri/akhisar-cam-balkon-kis-bahcesi-yapimi-dost-metal-1.webp",
+    "services": {
+      "tr": "Cam balkon, kış bahçesi, alüminyum ve PVC doğrama ile cephe kaplama imalatı ve montajı.",
+      "en": "Fabrication and installation of glazed balconies, winter gardens, aluminum and PVC joinery, and facade cladding.",
+      "sr": "Izrada i ugradnja zastakljenih balkona, zimskih bašti, aluminijumske i PVC stolarije i fasadnih obloga."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Adil Kayışoğlu Kahve",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çorum",
+    "location": "Gazi Cad. No:4, Merkez, Çorum",
+    "phone": "+90 364 213 72 94",
+    "email": "info@adilkayisoglu.com",
+    "website": "https://adilkayisoglu.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adilkayisoglu.com/wp-content/uploads/2018/02/adil-kayisoglu-uretim1.jpg",
+    "services": {
+      "tr": "Türk kahvesi kavurma, öğütme ve paketleme; baharat ve kuru gıda satışı.",
+      "en": "Turkish coffee roasting, grinding and packaging; sales of spices and dry foods.",
+      "sr": "Prženje, mlevenje i pakovanje turske kafe, kao i prodaja začina i suve hrane."
+    }
   }
 ]
