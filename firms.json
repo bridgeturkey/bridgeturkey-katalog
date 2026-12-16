@@ -27816,5 +27816,43 @@
       "sr": "Izrađuje i ugrađuje opremu od nerđajućeg čelika po meri za menze, restorane i fabričke kuhinje."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Seba Pamuk Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kahramanmaraş",
+    "location": "Eyüp Sultan Mah., Doğu Çevre Yolu No:106/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 10 41",
+    "email": "info@sebatextile.com.tr",
+    "website": "https://sebatextile.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sebatextile.com.tr/images/diger/619e97a639130.jpg",
+    "services": {
+      "tr": "Preseli pamuk ve geri kazanılmış tekstil elyafı tedariki.",
+      "en": "Supplies baled cotton and reclaimed textile fibres.",
+      "sr": "Snabdevanje baliranim pamukom i obnovljenim tekstilnim vlaknima."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Modasan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kahramanmaraş",
+    "location": "Eyüp Sultan Mah., Recep Tayyip Erdoğan Bulv. No:128/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 59 08",
+    "email": "info@modasan.com.tr",
+    "website": "https://modasan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://modasan.com.tr//uploads/resim/large/MTY1ZWMwNDBiZTI3Yzg.jpg",
+    "services": {
+      "tr": "Melanj iplik üretimi ve elyaf boyama.",
+      "en": "Produces melange yarn and dyes textile fibres.",
+      "sr": "Proizvodnja melanž prediva i bojenje tekstilnih vlakana."
+    },
+    "sector_sr": "Tekstil i odeća"
   }
 ]

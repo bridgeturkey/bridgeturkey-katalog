@@ -39365,5 +39365,57 @@
         "source": "https://www.celebimutfak.com/index.php/category/blog/projeler-referanslar/"
       }
     ]
+  },
+  "seba pamuk tekstil|sebatextile.com.tr": {
+    "kind": "project",
+    "source": "https://sebatextile.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://sebatextile.com.tr/images/diger/619e97a639130.jpg",
+        "source": "https://sebatextile.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://sebatextile.com.tr/images/diger/619e9846c9fcb.jpg",
+        "source": "https://sebatextile.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://sebatextile.com.tr/images/diger/619e97e8bbb88.jpg",
+        "source": "https://sebatextile.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://sebatextile.com.tr/images/diger/619e97d793a36.jpg",
+        "source": "https://sebatextile.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://sebatextile.com.tr/images/diger/619e970da0168.jpg",
+        "source": "https://sebatextile.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://sebatextile.com.tr/images/diger/619e970c8531f.jpg",
+        "source": "https://sebatextile.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "modasan tekstil|modasan.com.tr": {
+    "kind": "project",
+    "source": "https://modasan.com.tr/tr/galeri",
+    "photos": [
+      {
+        "src": "https://modasan.com.tr//uploads/resim/large/MTY1ZWMwNDBiZTI3Yzg.jpg",
+        "source": "https://modasan.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://modasan.com.tr//uploads/resim/large/MTY1ZWMwNDMxMGM3OTU.jpg",
+        "source": "https://modasan.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://modasan.com.tr//uploads/resim/large/MTY1ZWMwM2ZiOWVjODM.jpg",
+        "source": "https://modasan.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://modasan.com.tr//uploads/resim/large/MTY1ZWMwM2MzMzc4YjY.jpg",
+        "source": "https://modasan.com.tr/tr/galeri"
+      }
+    ]
   }
 }
