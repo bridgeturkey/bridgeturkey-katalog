@@ -39299,5 +39299,45 @@
         "source": "https://uzelplastik.com.tr/tr/hakkimizda/"
       }
     ]
+  },
+  "safir tuz|safirtuz.com.tr": {
+    "kind": "project",
+    "source": "https://safirtuz.com.tr/maden/cankiri-fabrika/",
+    "photos": [
+      {
+        "src": "https://safirtuz.com.tr/wp-content/uploads/2024/11/ana-sayfa-kurumsal.png",
+        "source": "https://safirtuz.com.tr/maden/cankiri-fabrika/"
+      },
+      {
+        "src": "https://safirtuz.com.tr/wp-content/uploads/2024/11/7.png",
+        "source": "https://safirtuz.com.tr/maden/cankiri-fabrika/"
+      },
+      {
+        "src": "https://safirtuz.com.tr/wp-content/uploads/2024/11/9.png",
+        "source": "https://safirtuz.com.tr/maden/cankiri-fabrika/"
+      }
+    ]
+  },
+  "remora mobilya|remoramobilya.com": {
+    "kind": "project",
+    "source": "https://remoramobilya.com/",
+    "photos": [
+      {
+        "src": "https://remoramobilya.com/wp-content/uploads/2024/04/asdasdsa.png",
+        "source": "https://remoramobilya.com/"
+      },
+      {
+        "src": "https://remoramobilya.com/wp-content/uploads/2024/04/dasds.png",
+        "source": "https://remoramobilya.com/"
+      },
+      {
+        "src": "https://remoramobilya.com/wp-content/uploads/2024/04/asdasdsasss.png",
+        "source": "https://remoramobilya.com/"
+      },
+      {
+        "src": "https://remoramobilya.com/wp-content/uploads/2024/04/asd.png",
+        "source": "https://remoramobilya.com/"
+      }
+    ]
   }
 }

@@ -27761,5 +27761,41 @@
       "sr": "Proizvodnja fleksibilne plastične ambalaže za prehrambene i industrijske proizvode."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Safir Tuz",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çankırı",
+    "location": "Abdulhalik Renda Mah., Ankara Cad. No:197/A, Merkez, Çankırı",
+    "phone": "+90 376 218 12 41",
+    "email": "iletisim@safirtuz.com.tr",
+    "website": "https://safirtuz.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://safirtuz.com.tr/wp-content/uploads/2024/11/ana-sayfa-kurumsal.png",
+    "services": {
+      "tr": "Kaya tuzundan gıda tipi ve endüstriyel tuz üretimi.",
+      "en": "Produces food-grade and industrial salt from rock salt.",
+      "sr": "Proizvodnja prehrambene i industrijske soli od kamene soli."
+    }
+  },
+  {
+    "name": "Remora Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Amasya",
+    "location": "Camicedit Mah., Hacı Rahat Cad. No:64/A, Merzifon, Amasya",
+    "phone": "+90 507 245 42 32",
+    "email": "info@remoramobilya.com",
+    "website": "https://remoramobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://remoramobilya.com/wp-content/uploads/2024/04/asdasdsa.png",
+    "services": {
+      "tr": "Mutfak mobilyası, gardırop, antre ve ev mobilyası üretimi.",
+      "en": "Manufactures kitchen cabinetry, wardrobes, hallway units and home furniture.",
+      "sr": "Proizvodnja kuhinjskog nameštaja, garderobera, predsoblja i nameštaja za dom."
+    }
   }
 ]
