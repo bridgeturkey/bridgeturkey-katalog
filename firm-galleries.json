@@ -40045,5 +40045,113 @@
         "source": "https://porium.com.tr/"
       }
     ]
+  },
+  "creative mimari|creativemimari.com": {
+    "kind": "references",
+    "source": "https://creativemimari.com/projeler",
+    "photos": [
+      {
+        "src": "https://creativemimari.com/assets/media/projects/yenimahalle-yda-park-anahtar-teslim-konut/yenimahalle-yda-park-anahtar-teslim-konut-kapak-1280.webp",
+        "source": "https://creativemimari.com/projeler"
+      },
+      {
+        "src": "https://creativemimari.com/assets/media/projects/eryaman-ay-yildiz-sitesi-anahtar-teslim-konut/eryaman-ay-yildiz-sitesi-anahtar-teslim-konut-kapak-1280.webp",
+        "source": "https://creativemimari.com/projeler"
+      },
+      {
+        "src": "https://creativemimari.com/assets/media/projects/eryaman-ata-dostlar-anahtar-teslim-konut/eryaman-ata-dostlar-anahtar-teslim-konut-kapak-1280.webp",
+        "source": "https://creativemimari.com/projeler"
+      },
+      {
+        "src": "https://creativemimari.com/assets/media/projects/eryaman-yesil-vadi-anahtar-teslim-konut/eryaman-yesil-vadi-anahtar-teslim-konut-kapak-1280.webp",
+        "source": "https://creativemimari.com/projeler"
+      },
+      {
+        "src": "https://creativemimari.com/assets/media/projects/eryaman-goksu-park-anahtar-teslim-konut/eryaman-goksu-park-anahtar-teslim-konut-kapak-1280.webp",
+        "source": "https://creativemimari.com/projeler"
+      }
+    ]
+  },
+  "asi peyzaj|asipeyzaj.com": {
+    "kind": "references",
+    "source": "https://asipeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://asipeyzaj.com/wp-content/uploads/2025/01/denizli-sumerpark-anasayfa.png",
+        "source": "https://asipeyzaj.com/"
+      },
+      {
+        "src": "https://asipeyzaj.com/wp-content/uploads/2025/01/flaminn-konutlari.png",
+        "source": "https://asipeyzaj.com/"
+      },
+      {
+        "src": "https://asipeyzaj.com/wp-content/uploads/2025/01/palladium-avm-anasayfa.png",
+        "source": "https://asipeyzaj.com/"
+      },
+      {
+        "src": "https://asipeyzaj.com/wp-content/uploads/2025/01/ankara-gimart1-2048x880.jpg",
+        "source": "https://asipeyzaj.com/"
+      }
+    ]
+  },
+  "opia eco medikal tekstil|opia.eco": {
+    "kind": "references",
+    "source": "https://opia.eco/about/",
+    "photos": [
+      {
+        "src": "https://opia.eco/assets/people/ismet-balaban.webp",
+        "source": "https://opia.eco/about/"
+      }
+    ]
+  },
+  "vatan baharat|vatanbaharat.com": {
+    "kind": "references",
+    "source": "https://vatanbaharat.com/",
+    "photos": [
+      {
+        "src": "https://vatanbaharat.com/img/urunler/kirmizi-biber.jpg",
+        "source": "https://vatanbaharat.com/"
+      },
+      {
+        "src": "https://vatanbaharat.com/img/about.jpg",
+        "source": "https://vatanbaharat.com/"
+      },
+      {
+        "src": "https://vatanbaharat.com/img/urunler/tarcin.jpg",
+        "source": "https://vatanbaharat.com/"
+      }
+    ]
+  },
+  "yorka tekstil|yorka.com.tr": {
+    "kind": "references",
+    "source": "https://www.yorka.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.yorka.com.tr/wp-content/uploads/2024/02/ana.jpg",
+        "source": "https://www.yorka.com.tr/galeri/"
+      }
+    ]
+  },
+  "payza tekstil|payzatextile.com": {
+    "kind": "references",
+    "source": "https://payzatextile.com/tr/galeri/uretim-tesisimiz",
+    "photos": [
+      {
+        "src": "https://payzatextile.com/uploads/gallery/20261026-669d9016bb125e44.png",
+        "source": "https://payzatextile.com/tr/galeri/uretim-tesisimiz"
+      },
+      {
+        "src": "https://payzatextile.com/uploads/gallery/20261026-f1b702797c33fe4e.jpg",
+        "source": "https://payzatextile.com/tr/galeri/uretim-tesisimiz"
+      },
+      {
+        "src": "https://payzatextile.com/uploads/gallery/20261026-e20d38d2f0a2bed3.png",
+        "source": "https://payzatextile.com/tr/galeri/uretim-tesisimiz"
+      },
+      {
+        "src": "https://payzatextile.com/uploads/gallery/20261026-8bd7075406c520a7.png",
+        "source": "https://payzatextile.com/tr/galeri/uretim-tesisimiz"
+      }
+    ]
   }
 }

@@ -28487,5 +28487,118 @@
       "sr": "Izrada opreme od nerđajućeg čelika, projektovanje i ugradnja kuhinja za hotele, restorane i ugostiteljske firme."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Creative Mimari",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Ankara",
+    "location": "Kızılay, Sümer-1 Sok. No:9/33, Çankaya, Ankara",
+    "phone": "+90 552 789 77 36",
+    "email": "info@creativemimari.com",
+    "website": "https://creativemimari.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://creativemimari.com/assets/media/projects/yenimahalle-yda-park-anahtar-teslim-konut/yenimahalle-yda-park-anahtar-teslim-konut-kapak-1280.webp",
+    "services": {
+      "tr": "Konut ve ticari mekânlar için iç mimarlık, tasarım ve anahtar teslim uygulama.",
+      "en": "Interior architecture, design and turnkey fit-out for homes and commercial spaces.",
+      "sr": "Unutrašnja arhitektura, dizajn i izvođenje po sistemu ključ u ruke za stanove i poslovne prostore."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Asi Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Hatay",
+    "location": "Akasya Mah., 170. Sok., No:1 A Plaza Kat:3 Daire:301, Antakya, Hatay",
+    "phone": "+90 532 636 72 97",
+    "email": "info@asipeyzaj.com",
+    "website": "https://asipeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asipeyzaj.com/wp-content/uploads/2025/01/denizli-sumerpark-anasayfa.png",
+    "services": {
+      "tr": "Konut, ticari ve kamusal alanlar için peyzaj proje ve uygulaması.",
+      "en": "Landscape design and installation for residential, commercial and public spaces.",
+      "sr": "Projektovanje i uređenje pejzaža za stambene, poslovne i javne prostore."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Opia Eco Medikal Tekstil",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Kilis",
+    "location": "Organize Sanayi Bölgesi Mah., 15 No’lu Cad. No:7, Merkez, Kilis",
+    "phone": "",
+    "email": "info@opia.eco",
+    "website": "https://opia.eco/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://opia.eco/assets/people/ismet-balaban.webp",
+    "services": {
+      "tr": "Sağlık, hijyen ve konaklama alanları için medikal ve teknik tekstil ürünleri geliştirir ve üretir.",
+      "en": "Develops and manufactures medical and technical textiles for healthcare, hygiene and hospitality.",
+      "sr": "Razvija i proizvodi medicinski i tehnički tekstil za zdravstvo, higijenu i ugostiteljstvo."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Vatan Baharat",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çorum",
+    "location": "Ulukavak Mah., Selçuk Cad. No:48/B, Merkez, Çorum",
+    "phone": "+90 533 938 86 19",
+    "email": "info@vatanbaharat.com",
+    "website": "https://vatanbaharat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vatanbaharat.com/img/urunler/kirmizi-biber.jpg",
+    "services": {
+      "tr": "Baharat işleme, paketleme, toptan ve perakende satışı.",
+      "en": "Spice processing, packaging, wholesale and retail sales.",
+      "sr": "Prerada, pakovanje, veleprodaja i maloprodaja začina."
+    }
+  },
+  {
+    "name": "Yorka Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Denizli OSB, Hüsnü Örnek Cad. No:11, Honaz, Denizli",
+    "phone": "+90 258 286 57 67",
+    "email": "info@yorka.com.tr",
+    "website": "https://www.yorka.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yorka.com.tr/wp-content/uploads/2024/02/ana.jpg",
+    "services": {
+      "tr": "Baskılı havlu, bornoz, battaniye ve promosyon tekstili üretimi.",
+      "en": "Manufacture of printed towels, bathrobes, blankets and promotional textiles.",
+      "sr": "Proizvodnja štampanih peškira, bade-mantila, ćebadi i promotivnog tekstila."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Payza Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "İstanbul",
+    "location": "Kazım Karabekir Mah., 827. Cad. No:66–68, Gaziosmanpaşa, İstanbul",
+    "phone": "+90 532 519 88 05",
+    "email": "",
+    "website": "https://payzatextile.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://payzatextile.com/uploads/gallery/20261026-669d9016bb125e44.png",
+    "services": {
+      "tr": "Hazır giyim için kesim, dikim, ütü, kalite kontrol ve paketleme hizmetleri.",
+      "en": "Cutting, sewing, pressing, quality control and packing for ready-to-wear garments.",
+      "sr": "Krojenje, šivenje, peglanje, kontrola kvaliteta i pakovanje gotove odeće."
+    },
+    "sector_sr": "Tekstil i odeća"
   }
 ]
