@@ -27686,5 +27686,23 @@
       "sr": "Renoviranje enterijera, dekorativne zidne obloge i ugradnja spuštenih plafona."
     },
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Arifoğlu Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Rize",
+    "location": "Aksu Mah., Rize Organize Sanayi Bölgesi, Kalkandere, Rize",
+    "phone": "+90 464 217 46 53",
+    "email": "info@arifoglu.com.tr",
+    "website": "https://www.arifoglu.com.tr/tr-tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.arifoglu.com.tr/depo/isikli-tabela/pleksiglas-tabela/vodafone2.JPG",
+    "services": {
+      "tr": "Işıklı tabela, totem, cephe giydirme, araç kaplama ve yönlendirme sistemleri üretimi.",
+      "en": "Manufactures illuminated signs, pylon signs, façade cladding, vehicle wraps and wayfinding signage.",
+      "sr": "Proizvodnja svetlećih reklama, totema, fasadnih obloga, folija za vozila i sistema za usmeravanje."
+    }
   }
 ]

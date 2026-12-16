@@ -39211,5 +39211,31 @@
         "source": "https://www.basciyapi.com/foto-galeri/tas-duvar"
       }
     ]
+  },
+  "arifoglu reklam|arifoglu.com.tr": {
+    "kind": "project",
+    "source": "https://www.arifoglu.com.tr/tr-tr",
+    "photos": [
+      {
+        "src": "https://www.arifoglu.com.tr/depo/isikli-tabela/pleksiglas-tabela/vodafone2.JPG",
+        "source": "https://www.arifoglu.com.tr/tr-tr"
+      },
+      {
+        "src": "https://www.arifoglu.com.tr/depo/urunler-depo/totem-tabela/vinil-totem-tabela/caykur-totem15.jpg",
+        "source": "https://www.arifoglu.com.tr/tr-tr"
+      },
+      {
+        "src": "https://www.arifoglu.com.tr/depo/cephe-giydirme/akkus-avm.JPG",
+        "source": "https://www.arifoglu.com.tr/tr-tr"
+      },
+      {
+        "src": "https://www.arifoglu.com.tr/depo/urunler-depo/arac-giydirme/rizespor-2017.jpg",
+        "source": "https://www.arifoglu.com.tr/tr-tr"
+      },
+      {
+        "src": "https://www.arifoglu.com.tr/depo/yonlendirme-sistemleri/img-20150116-wa0025.jpg",
+        "source": "https://www.arifoglu.com.tr/tr-tr"
+      }
+    ]
   }
 }
