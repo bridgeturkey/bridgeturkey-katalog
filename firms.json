@@ -29193,5 +29193,118 @@
       "sr": "Razvija prilagođeni ERP, aplikacije u oblaku i alate za upravljanje održavanjem."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "AE Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Burdur",
+    "location": "Konak Mah. Yahya Kemal Cad. No:16, Bucak, Burdur",
+    "phone": "+90 850 308 89 70",
+    "email": "info@aearchitecture.com.tr",
+    "website": "https://www.aearchitecture.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aearchitecture.com.tr/storage/gizem-suleyman-topalak-evi/img-3038-min.JPG",
+    "services": {
+      "tr": "Konut ve ticari mekânlar için mimari ve iç mekân tasarımı yapar.",
+      "en": "Designs architecture and interiors for residential and commercial spaces.",
+      "sr": "Projektuje stambene i poslovne objekte i njihove enterijere."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Msn Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Niğde",
+    "location": "İlhanlı Mah. Gıda Toptancılar Sitesi, Merkez, Niğde",
+    "phone": "+90 532 515 16 66",
+    "email": "info@msnreklam.com.tr",
+    "website": "https://msnreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://msnreklam.com.tr/assets/img/isler/isikli-kutu-hraf.jpg",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela, totem tabela ve araç giydirme uygulamaları yapar.",
+      "en": "Produces and installs illuminated and unlit signs, pylon signs and vehicle wraps.",
+      "sr": "Izrađuje i postavlja svetleće i nesvetleće natpise, toteme i folije za vozila."
+    }
+  },
+  {
+    "name": "Akyüzler Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Sivas",
+    "location": "Ahmet Turangazi OSB Mah. 2. Kısım, 10. Sok., Merkez, Sivas",
+    "phone": "+90 541 644 00 58",
+    "email": "hedefyapi058@gmail.com",
+    "website": "https://akyuzlerkepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akyuzlerkepenk.com/img/kepenk-cephe-768.webp",
+    "services": {
+      "tr": "Ölçüye göre otomatik kepenk, seksiyonel kapı ve fotoselli kapı üretip monte eder.",
+      "en": "Manufactures and installs made-to-measure shutters, sectional doors and automatic sliding doors.",
+      "sr": "Izrađuje i montira rolo rešetke, segmentna vrata i automatska klizna vrata po meri."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Otaç Design",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Cevizli Mah. Kırıkkale Sok. Dap Yapı Adam Kule No:9 Daire:188, Maltepe, İstanbul",
+    "phone": "+90 536 516 32 23",
+    "email": "info@otacdesign.com",
+    "website": "https://otacdesign.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://otacdesign.com/resimler/2435369-rootfield-magaza.webp",
+    "services": {
+      "tr": "Konut, mağaza, ofis ve kafe için iç mimari tasarım ve uygulama yapar.",
+      "en": "Designs and fits out interiors for homes, shops, offices and cafés.",
+      "sr": "Projektuje i izvodi enterijere stanova, prodavnica, kancelarija i kafića."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Hag Yapı",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Balıkesir",
+    "location": "Camivasat Mah. 22. Sok. No:6A, Edremit, Balıkesir",
+    "phone": "+90 533 509 65 35",
+    "email": "info@hagyapi.com",
+    "website": "https://www.hagyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/e433ca_50cfc1b6a2e747eba4a07c11a7741f37~mv2.jpg",
+    "services": {
+      "tr": "İç mimarlık, yapı uygulaması ve harita mühendisliği hizmetleri verir.",
+      "en": "Provides interior architecture, construction implementation and surveying engineering services.",
+      "sr": "Pruža usluge unutrašnje arhitekture, izvođenja radova i geodetskog inženjerstva."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Ata Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "İstiklal Mah. 5. Cad. No:12/A, Ulukent, Menemen, İzmir",
+    "phone": "+90 537 775 09 16",
+    "email": "atakepenk@gmail.com",
+    "website": "https://www.atakepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/01f839_67bbf6aac63a4219b5a032e1af59281f~mv2.jpg",
+    "services": {
+      "tr": "İş yerleri ve garajlar için otomatik kepenk üretir ve monte eder.",
+      "en": "Manufactures and installs automatic shutters for businesses and garages.",
+      "sr": "Proizvodi i montira automatske rolo rešetke za poslovne prostore i garaže."
+    },
+    "sector_sr": "Vrata"
   }
 ]

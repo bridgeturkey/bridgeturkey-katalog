@@ -40669,5 +40669,93 @@
         "source": "https://tanitek.com.tr/"
       }
     ]
+  },
+  "ae mimarlik|aearchitecture.com.tr": {
+    "kind": "project",
+    "source": "https://aearchitecture.com.tr/interior?interior=4",
+    "photos": [
+      {
+        "src": "https://aearchitecture.com.tr/storage/gizem-suleyman-topalak-evi/img-3038-min.JPG",
+        "source": "https://aearchitecture.com.tr/interior?interior=4"
+      },
+      {
+        "src": "https://aearchitecture.com.tr/storage/gizem-suleyman-topalak-evi/img-3061-min-1.JPG",
+        "source": "https://aearchitecture.com.tr/interior?interior=4"
+      },
+      {
+        "src": "https://aearchitecture.com.tr/storage/gizem-suleyman-topalak-evi/img-3064-min.JPG",
+        "source": "https://aearchitecture.com.tr/interior?interior=4"
+      }
+    ]
+  },
+  "msn reklam|msnreklam.com.tr": {
+    "kind": "project",
+    "source": "https://msnreklam.com.tr/yaptigimiz-isler",
+    "photos": [
+      {
+        "src": "https://msnreklam.com.tr/assets/img/isler/isikli-kutu-hraf.jpg",
+        "source": "https://msnreklam.com.tr/yaptigimiz-isler"
+      },
+      {
+        "src": "https://msnreklam.com.tr/assets/img/isler/kutu-harf.jpeg",
+        "source": "https://msnreklam.com.tr/yaptigimiz-isler"
+      },
+      {
+        "src": "https://msnreklam.com.tr/assets/img/isler/totem-tabela.jpeg",
+        "source": "https://msnreklam.com.tr/yaptigimiz-isler"
+      }
+    ]
+  },
+  "akyuzler kepenk|akyuzlerkepenk.com": {
+    "kind": "project",
+    "source": "https://akyuzlerkepenk.com/",
+    "photos": [
+      {
+        "src": "https://akyuzlerkepenk.com/img/kepenk-cephe-768.webp",
+        "source": "https://akyuzlerkepenk.com/"
+      }
+    ]
+  },
+  "otac design|otacdesign.com": {
+    "kind": "project",
+    "source": "https://otacdesign.com/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://otacdesign.com/resimler/2435369-rootfield-magaza.webp",
+        "source": "https://otacdesign.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://otacdesign.com/resimler/8461088-cengelkoy-cafe.webp",
+        "source": "https://otacdesign.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://otacdesign.com/resimler/6100712-kartal-dap-adam-kule-spor-salonu-projesi.webp",
+        "source": "https://otacdesign.com/tamamlanan-projeler"
+      }
+    ]
+  },
+  "hag yapi|hagyapi.com": {
+    "kind": "project",
+    "source": "https://www.hagyapi.com/projeler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/e433ca_50cfc1b6a2e747eba4a07c11a7741f37~mv2.jpg",
+        "source": "https://www.hagyapi.com/projeler"
+      }
+    ]
+  },
+  "ata kepenk|atakepenk.com": {
+    "kind": "project",
+    "source": "https://www.atakepenk.com/galeri",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/01f839_67bbf6aac63a4219b5a032e1af59281f~mv2.jpg",
+        "source": "https://www.atakepenk.com/galeri"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/01f839_3dd349b2e53f41f5b959c84aca07d56f~mv2.jpg",
+        "source": "https://www.atakepenk.com/galeri"
+      }
+    ]
   }
 }
