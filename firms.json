@@ -28933,5 +28933,135 @@
       "en": "Electronic board design and assembly, embedded software and industrial test systems.",
       "sr": "Projektuje i montira elektronske ploče, razvija ugrađeni softver i industrijske sisteme za testiranje."
     }
+  },
+  {
+    "name": "Forza Pan · Karaman Tava",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Karaman",
+    "location": "Organize Sanayi Bölgesi 5. Cad. No:17, Merkez, Karaman",
+    "phone": "+90 338 202 07 70",
+    "email": "info@forzapan.com.tr",
+    "website": "https://www.forzapan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.forzapan.com.tr/assets/images/blog-2.jpg",
+    "services": {
+      "tr": "Endüstriyel fırın tepsileri, pişirme kalıpları ve tepsi taşıma arabaları üretir.",
+      "en": "Manufactures industrial baking trays, baking pans and tray trolleys.",
+      "sr": "Proizvodi industrijske plehove, kalupe za pečenje i kolica za plehove."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Şahin Rent A Car · Çanakkale",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Çanakkale",
+    "location": "Barbaros Mah. Sarıçay Cad. No:13, Merkez, Çanakkale",
+    "phone": "+90 532 169 25 75",
+    "email": "info@sahinfilokiralama.com",
+    "website": "https://sahinfilokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sahinfilokiralama.com/images/GaleriDosyalari/1_6_13092022204113_1_B.jpg",
+    "services": {
+      "tr": "Çanakkale Merkez şubesinden bireysel ve kurumsal araç kiralama hizmeti sunar.",
+      "en": "Offers individual and corporate car rental through its Çanakkale city-centre branch.",
+      "sr": "Nudi iznajmljivanje vozila fizičkim i pravnim licima u poslovnici u centru Čanakalea."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "3A Hidrolik Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çorum",
+    "location": "Mimarsinan Mah. Çorum Sanayi Sitesi 43. Sok. No:8, Merkez, Çorum",
+    "phone": "+90 542 846 52 19",
+    "email": "info@3ahidrolikmakina.com",
+    "website": "https://3ahidrolikmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://3ahidrolikmakina.com/images/GaleriDosyalari/4037_41_27022025102950_3025_B.jpg",
+    "services": {
+      "tr": "Hidrolik sistemler ve yük asansörleri için makine imalatı ve mühendislik hizmeti sunar.",
+      "en": "Provides engineering and equipment manufacturing for hydraulic systems and goods lifts.",
+      "sr": "Pruža inženjerske usluge i proizvodi opremu za hidraulične sisteme i teretne liftove."
+    }
+  },
+  {
+    "name": "Kroom · Krom Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İzmir",
+    "location": "Pancar OSB Mah. 5. Cad. No:1, Torbalı, İzmir",
+    "phone": "+90 232 254 24 23",
+    "email": "info@krommutfak.com.tr",
+    "website": "https://krommutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://krommutfak.com.tr/media/85/pagebuilder/de.png",
+    "services": {
+      "tr": "Otel, restoran ve yemekhaneler için profesyonel mutfak tasarımı ve ekipman imalatı yapar.",
+      "en": "Designs professional kitchens and manufactures equipment for hotels, restaurants and canteens.",
+      "sr": "Projektuje profesionalne kuhinje i proizvodi opremu za hotele, restorane i menze."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Golda Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Karaman",
+    "location": "Eminettin Mah. Sanayi Bölgesi Küme Evler No:1, Kazımkarabekir, Karaman",
+    "phone": "+90 338 311 29 01",
+    "email": "info@golda.com.tr",
+    "website": "https://golda.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://beraholding.com.tr/dosyalar/_golda-gida---karaman2236472712202024659.JPG",
+    "services": {
+      "tr": "Kazımkarabekir tesisinde makarna dahil tahıl bazlı gıda ürünleri üretir.",
+      "en": "Produces grain-based foods, including pasta, at its Kazımkarabekir facility.",
+      "sr": "U pogonu u Kazımkarabekiru proizvodi hranu od žitarica, uključujući testeninu."
+    }
+  },
+  {
+    "name": "Akyürek Teknoloji",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Mersin",
+    "location": "Karaduvar Mah. 65117. Sok. No:35 İç Kapı No:1, Akdeniz, Mersin",
+    "phone": "+90 324 234 47 48",
+    "email": "info@akyurek.com",
+    "website": "https://akyurek.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akyurek.tr/aksaray1.jpeg",
+    "services": {
+      "tr": "Bakliyat, tahıl ve tohum için eleme ve temizleme makineleri ile üretim hatları kurar.",
+      "en": "Supplies screening and cleaning machines and installs processing lines for pulses, grain and seeds.",
+      "sr": "Isporučuje mašine za prosejavanje i čišćenje i ugrađuje linije za preradu mahunarki, žitarica i semena."
+    }
+  },
+  {
+    "name": "Görpe Çelik Metal Sanayi",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çorum",
+    "location": "Küçük Sanayi Sitesi 25. Cad. No:13, Merkez, Çorum",
+    "phone": "+90 364 234 85 97",
+    "email": "info@gorpecelik.com",
+    "website": "https://www.gorpecelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gorpecelik.com/images/GaleriDosyalari/1_3_262018021510_1_B.jpg",
+    "services": {
+      "tr": "Sanayi için kırıcı ve elek parçaları üretir; çelik dövme, kesim ve büküm hizmetleri sunar.",
+      "en": "Manufactures crusher and screen parts and provides steel forging, cutting and bending services.",
+      "sr": "Proizvodi delove za drobilice i sita i pruža usluge kovanja, sečenja i savijanja čelika."
+    }
   }
 ]

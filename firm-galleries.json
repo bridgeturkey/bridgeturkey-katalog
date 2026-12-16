@@ -40465,5 +40465,123 @@
         "source": "https://www.armmekatronik.com/ornek-projeler/"
       }
     ]
+  },
+  "forza pan · karaman tava|forzapan.com.tr": {
+    "kind": "factory",
+    "source": "https://www.forzapan.com.tr/kurumsal.php",
+    "photos": [
+      {
+        "src": "https://www.forzapan.com.tr/assets/images/blog-2.jpg",
+        "source": "https://www.forzapan.com.tr/kurumsal.php"
+      },
+      {
+        "src": "https://www.forzapan.com.tr/assets/images/blog-3.jpg",
+        "source": "https://www.forzapan.com.tr/kurumsal.php"
+      },
+      {
+        "src": "https://www.forzapan.com.tr/assets/images/blog-4.jpg",
+        "source": "https://www.forzapan.com.tr/kurumsal.php"
+      },
+      {
+        "src": "https://www.forzapan.com.tr/assets/images/blog-5.jpg",
+        "source": "https://www.forzapan.com.tr/kurumsal.php"
+      }
+    ]
+  },
+  "sahin rent a car · canakkale|sahinfilokiralama.com": {
+    "kind": "reference",
+    "source": "https://sahinfilokiralama.com/Galeri.aspx",
+    "photos": [
+      {
+        "src": "https://sahinfilokiralama.com/images/GaleriDosyalari/1_6_13092022204113_1_B.jpg",
+        "source": "https://sahinfilokiralama.com/Galeri.aspx"
+      },
+      {
+        "src": "https://sahinfilokiralama.com/images/GaleriDosyalari/1_4_13092022204113_1_B.jpg",
+        "source": "https://sahinfilokiralama.com/Galeri.aspx"
+      },
+      {
+        "src": "https://sahinfilokiralama.com/images/GaleriDosyalari/1_3_2332021200920_1_B.jpg",
+        "source": "https://sahinfilokiralama.com/Galeri.aspx"
+      }
+    ]
+  },
+  "3a hidrolik makina|3ahidrolikmakina.com": {
+    "kind": "factory",
+    "source": "https://3ahidrolikmakina.com/Galeri.aspx",
+    "photos": [
+      {
+        "src": "https://3ahidrolikmakina.com/images/GaleriDosyalari/4037_41_27022025102950_3025_B.jpg",
+        "source": "https://3ahidrolikmakina.com/Galeri.aspx"
+      },
+      {
+        "src": "https://3ahidrolikmakina.com/images/GaleriDosyalari/4037_15_27022025102943_3025_B.jpg",
+        "source": "https://3ahidrolikmakina.com/Galeri.aspx"
+      },
+      {
+        "src": "https://3ahidrolikmakina.com/images/GaleriDosyalari/4037_9_27022025102941_3025_B.jpg",
+        "source": "https://3ahidrolikmakina.com/Galeri.aspx"
+      },
+      {
+        "src": "https://3ahidrolikmakina.com/images/GaleriDosyalari/4037_6_27022025102940_3025_B.jpg",
+        "source": "https://3ahidrolikmakina.com/Galeri.aspx"
+      }
+    ]
+  },
+  "kroom · krom mutfak|krommutfak.com.tr": {
+    "kind": "factory",
+    "source": "https://krommutfak.com.tr/kurumsal",
+    "photos": [
+      {
+        "src": "https://krommutfak.com.tr/media/85/pagebuilder/de.png",
+        "source": "https://krommutfak.com.tr/kurumsal"
+      }
+    ]
+  },
+  "golda gida|golda.com.tr": {
+    "kind": "factory",
+    "source": "https://beraholding.com.tr/sektorler/tr/gida%2C-hayvancilik-ve-pazarlama/golda-gida---karaman",
+    "photos": [
+      {
+        "src": "https://beraholding.com.tr/dosyalar/_golda-gida---karaman2236472712202024659.JPG",
+        "source": "https://beraholding.com.tr/sektorler/tr/gida%2C-hayvancilik-ve-pazarlama/golda-gida---karaman"
+      }
+    ]
+  },
+  "akyurek teknoloji|akyurek.tr": {
+    "kind": "reference",
+    "source": "https://akyurek.tr/",
+    "photos": [
+      {
+        "src": "https://akyurek.tr/aksaray1.jpeg",
+        "source": "https://akyurek.tr/"
+      },
+      {
+        "src": "https://akyurek.tr/corum1.jpeg",
+        "source": "https://akyurek.tr/"
+      },
+      {
+        "src": "https://akyurek.tr/mardin1.jpeg",
+        "source": "https://akyurek.tr/"
+      }
+    ]
+  },
+  "gorpe celik metal sanayi|gorpecelik.com": {
+    "kind": "factory",
+    "source": "https://www.gorpecelik.com/",
+    "photos": [
+      {
+        "src": "https://www.gorpecelik.com/images/GaleriDosyalari/1_3_262018021510_1_B.jpg",
+        "source": "https://www.gorpecelik.com/"
+      },
+      {
+        "src": "https://www.gorpecelik.com/images/GaleriDosyalari/1_4_262018023421_1_B.jpg",
+        "source": "https://www.gorpecelik.com/"
+      },
+      {
+        "src": "https://www.gorpecelik.com/images/GaleriDosyalari/1_7_262018021512_1_B.jpg",
+        "source": "https://www.gorpecelik.com/"
+      }
+    ]
   }
 }
