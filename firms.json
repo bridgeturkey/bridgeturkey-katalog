@@ -28600,5 +28600,117 @@
       "sr": "Krojenje, šivenje, peglanje, kontrola kvaliteta i pakovanje gotove odeće."
     },
     "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Tacir Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Samsun",
+    "location": "Fevzi Çakmak Mah., Sanayi Sitesi 8. Sok. No:35, Bafra, Samsun",
+    "phone": "+90 535 523 21 06",
+    "email": "",
+    "website": "https://tacirplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tacirplastik.com/img/tacir-plastik-pet-sisirme-video-poster.jpg",
+    "services": {
+      "tr": "PET kavanoz ve bidon, plastik kapak, askı ve saksı imalatı.",
+      "en": "Manufactures PET jars and containers, plastic lids, hangers and plant pots.",
+      "sr": "Proizvodi PET tegle i posude, plastične poklopce, vešalice i saksije."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Karasu Çelik Kapı · Real Steeldoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Sakarya",
+    "location": "Yalı Mah., Plaj Cad. No:70/A, Karasu, Sakarya",
+    "phone": "+90 545 881 32 22",
+    "email": "info@karasucelikkapi.net",
+    "website": "https://karasucelikkapi.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karasucelikkapi.net/wp-content/uploads/2021/03/WhatsApp-Image-2020-11-19-at-17.53.41-1.jpeg",
+    "services": {
+      "tr": "Konut ve iş yerleri için çelik kapı satışı ve montajı.",
+      "en": "Supplies and installs steel doors for homes and businesses.",
+      "sr": "Prodaje i ugrađuje čelična vrata za stanove i poslovne objekte."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Baş Yapı Dekorasyon · Karasu",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sakarya",
+    "location": "Kabakoz Mah., Vatan Cad. ile Kültür Cad. birleşimi No:60/A, Karasu, Sakarya",
+    "phone": "+90 541 789 08 34",
+    "email": "",
+    "website": "https://www.basyapidekorasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.basyapidekorasyon.com/upload/galeri/karasu_panjur_sistemleri_007.jpg",
+    "services": {
+      "tr": "Cam balkon, sineklik, panjur ve yapı dekorasyonu uygulamaları.",
+      "en": "Installs balcony glazing, insect screens and roller shutters, and provides building decoration services.",
+      "sr": "Ugrađuje zastakljivanje balkona, komarnike i roletne i izvodi radove na uređenju objekata."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Ünsal Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Maltepe Mah., Yedikule Çırpıcı Yolu Sok., Akınsal Sanayi Sitesi No:7/3, Zeytinburnu, İstanbul",
+    "phone": "+90 212 441 08 67",
+    "email": "info@unsalplastik.com.tr",
+    "website": "https://www.unsalplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.unsalplastik.com.tr/wp-content/uploads/2025/12/u%CC%88nsal-32-scaled.jpeg",
+    "services": {
+      "tr": "Plastik enjeksiyonla parça ve plastik ürün imalatı.",
+      "en": "Manufactures components and plastic products by injection molding.",
+      "sr": "Proizvodi komponente i proizvode od plastike brizganjem."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Tnt Reklam · Bafra",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Samsun",
+    "location": "Emirefendi Mah., Barış Manço Cad. No:45/A, Bafra, Samsun",
+    "phone": "+90 362 543 05 00",
+    "email": "info@samsuntntreklam.com",
+    "website": "https://samsuntntreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://samsuntntreklam.com/wp-content/uploads/2021/04/isikli-tabela7.jpg",
+    "services": {
+      "tr": "Işıklı tabela, totem, cephe ve araç giydirme uygulamaları.",
+      "en": "Produces illuminated and freestanding signs and provides façade and vehicle wraps.",
+      "sr": "Izrađuje svetleće i samostojeće reklame i obloge za fasade i vozila."
+    }
+  },
+  {
+    "name": "Ümit Makine · Bafra",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Samsun",
+    "location": "Doğankaya Mah., Bafra OSB 1. Cad. No:31, Bafra, Samsun",
+    "phone": "+90 362 544 11 11",
+    "email": "info@umitmakine.com",
+    "website": "https://umitmakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://umitmakine.com/resimler/datad/Paslanmaz_elik_Tanker___Yar_Rmork_Tehlikesiz_Madde_2.jpeg",
+    "services": {
+      "tr": "Araç üstü ekipman, tanker, treyler ve endüstriyel üretim ekipmanları imalatı.",
+      "en": "Manufactures vehicle-mounted equipment, tankers, trailers and industrial production equipment.",
+      "sr": "Proizvodi nadogradnje za vozila, cisterne, prikolice i industrijsku proizvodnu opremu."
+    }
   }
 ]

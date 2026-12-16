@@ -40153,5 +40153,117 @@
         "source": "https://payzatextile.com/tr/galeri/uretim-tesisimiz"
       }
     ]
+  },
+  "tacir plastik|tacirplastik.com": {
+    "kind": "references",
+    "source": "https://tacirplastik.com/",
+    "photos": [
+      {
+        "src": "https://tacirplastik.com/img/tacir-plastik-pet-sisirme-video-poster.jpg",
+        "source": "https://tacirplastik.com/"
+      },
+      {
+        "src": "https://tacirplastik.com/img/tacir-plastik-askilik-video-poster.jpg",
+        "source": "https://tacirplastik.com/"
+      }
+    ]
+  },
+  "karasu celik kapi · real steeldoor|karasucelikkapi.net": {
+    "kind": "references",
+    "source": "https://karasucelikkapi.net/montajlarimiz",
+    "photos": [
+      {
+        "src": "https://karasucelikkapi.net/wp-content/uploads/2021/03/WhatsApp-Image-2020-11-19-at-17.53.41-1.jpeg",
+        "source": "https://karasucelikkapi.net/montajlarimiz"
+      },
+      {
+        "src": "https://karasucelikkapi.net/wp-content/uploads/2021/03/WhatsApp-Image-2021-03-24-at-22.18.04-2.jpeg",
+        "source": "https://karasucelikkapi.net/montajlarimiz"
+      },
+      {
+        "src": "https://karasucelikkapi.net/wp-content/uploads/2021/03/WhatsApp-Image-2021-03-24-at-22.18.04-1-1.jpeg",
+        "source": "https://karasucelikkapi.net/montajlarimiz"
+      },
+      {
+        "src": "https://karasucelikkapi.net/wp-content/uploads/2021/03/WhatsApp-Image-2020-11-19-at-17.53.40.jpeg",
+        "source": "https://karasucelikkapi.net/montajlarimiz"
+      }
+    ]
+  },
+  "bas yapi dekorasyon · karasu|basyapidekorasyon.com": {
+    "kind": "references",
+    "source": "https://www.basyapidekorasyon.com/galeri-1.html",
+    "photos": [
+      {
+        "src": "https://www.basyapidekorasyon.com/upload/galeri/karasu_panjur_sistemleri_007.jpg",
+        "source": "https://www.basyapidekorasyon.com/galeri-1.html"
+      },
+      {
+        "src": "https://www.basyapidekorasyon.com/upload/galeri/karasu_sineklik_sistemleri_004.jpg",
+        "source": "https://www.basyapidekorasyon.com/galeri-1.html"
+      },
+      {
+        "src": "https://www.basyapidekorasyon.com/upload/galeri/karasu_panjur_sistemleri_001.jpg",
+        "source": "https://www.basyapidekorasyon.com/galeri-1.html"
+      }
+    ]
+  },
+  "unsal plastik|unsalplastik.com.tr": {
+    "kind": "references",
+    "source": "https://www.unsalplastik.com.tr/uretim-tesisimiz/",
+    "photos": [
+      {
+        "src": "https://www.unsalplastik.com.tr/wp-content/uploads/2025/12/u%CC%88nsal-32-scaled.jpeg",
+        "source": "https://www.unsalplastik.com.tr/uretim-tesisimiz/"
+      },
+      {
+        "src": "https://www.unsalplastik.com.tr/wp-content/uploads/2025/12/u%CC%88nsal-38-scaled.jpeg",
+        "source": "https://www.unsalplastik.com.tr/uretim-tesisimiz/"
+      },
+      {
+        "src": "https://www.unsalplastik.com.tr/wp-content/uploads/2025/12/u%CC%88nsal-26-1-scaled.jpeg",
+        "source": "https://www.unsalplastik.com.tr/uretim-tesisimiz/"
+      },
+      {
+        "src": "https://www.unsalplastik.com.tr/wp-content/uploads/2025/12/u%CC%88nsal-17-1-scaled.jpeg",
+        "source": "https://www.unsalplastik.com.tr/uretim-tesisimiz/"
+      },
+      {
+        "src": "https://www.unsalplastik.com.tr/wp-content/uploads/2025/12/u%CC%88nsal-41-scaled.jpeg",
+        "source": "https://www.unsalplastik.com.tr/uretim-tesisimiz/"
+      }
+    ]
+  },
+  "tnt reklam · bafra|samsuntntreklam.com": {
+    "kind": "references",
+    "source": "https://samsuntntreklam.com/",
+    "photos": [
+      {
+        "src": "https://samsuntntreklam.com/wp-content/uploads/2021/04/isikli-tabela7.jpg",
+        "source": "https://samsuntntreklam.com/"
+      }
+    ]
+  },
+  "umit makine · bafra|umitmakine.com": {
+    "kind": "references",
+    "source": "https://umitmakine.com/galeri",
+    "photos": [
+      {
+        "src": "https://umitmakine.com/resimler/datad/Paslanmaz_elik_Tanker___Yar_Rmork_Tehlikesiz_Madde_2.jpeg",
+        "source": "https://umitmakine.com/galeri"
+      },
+      {
+        "src": "https://umitmakine.com/resimler/datad/Paslanmaz_elik_Tanker___Yar_Rmork_Tehlikesiz_Madde_1.jpeg",
+        "source": "https://umitmakine.com/galeri"
+      },
+      {
+        "src": "https://umitmakine.com/resimler/datad/BALIK_TAIMA_DORSES___DKME___KROM_PASLANMAZ_1.jpg",
+        "source": "https://umitmakine.com/galeri"
+      },
+      {
+        "src": "https://umitmakine.com/resimler/datad/Balk_Tama_Tank__Dorse_3.jpg",
+        "source": "https://umitmakine.com/galeri"
+      }
+    ]
   }
 }
