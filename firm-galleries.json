@@ -40825,5 +40825,85 @@
         "source": "https://hightek.com.tr/galeri"
       }
     ]
+  },
+  "arcora mobilya|arcora.com.tr": {
+    "kind": "project",
+    "source": "https://www.arcora.com.tr/ekosistem",
+    "photos": [
+      {
+        "src": "https://www.arcora.com.tr/uploads/ecosystem/eco_6a21339d66353.webp",
+        "source": "https://www.arcora.com.tr/ekosistem"
+      },
+      {
+        "src": "https://www.arcora.com.tr/uploads/ecosystem/eco_6a213368a220e.webp",
+        "source": "https://www.arcora.com.tr/ekosistem"
+      },
+      {
+        "src": "https://www.arcora.com.tr/uploads/ecosystem/eco_6a213576421d3.webp",
+        "source": "https://www.arcora.com.tr/ekosistem"
+      }
+    ]
+  },
+  "gureler ofis mobilya|gurelermobilya.com.tr": {
+    "kind": "project",
+    "source": "https://www.gurelermobilya.com.tr/tr/haber/yeni-uretim-tesisindeyiz-24",
+    "photos": [
+      {
+        "src": "https://www.gurelermobilya.com.tr/uploads/images/MRuq2Mh0T0by7vfhL7Pj1707471917.jpg",
+        "source": "https://www.gurelermobilya.com.tr/tr/haber/yeni-uretim-tesisindeyiz-24"
+      }
+    ]
+  },
+  "superpar otomotiv|superpar.com": {
+    "kind": "project",
+    "source": "https://www.superpar.com/",
+    "photos": [
+      {
+        "src": "https://www.superpar.com/assets/images/yuklenenler/havadan/tesis1.jpg",
+        "source": "https://www.superpar.com/"
+      },
+      {
+        "src": "https://www.superpar.com/assets/images/bolumler/dokumhane.jpg",
+        "source": "https://www.superpar.com/"
+      },
+      {
+        "src": "https://www.superpar.com/assets/images/bolumler/talasli.jpg",
+        "source": "https://www.superpar.com/"
+      }
+    ]
+  },
+  "ne-ka kalip makine|nekakalip.com.tr": {
+    "kind": "project",
+    "source": "https://nekakalip.com.tr/",
+    "photos": [
+      {
+        "src": "https://nekakalip.com.tr/assets/img/neka-kalip.png",
+        "source": "https://nekakalip.com.tr/"
+      }
+    ]
+  },
+  "mnd izolasyon|mnd.com.tr": {
+    "kind": "project",
+    "source": "https://www.mnd.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.mnd.com.tr/images/header1.png",
+        "source": "https://www.mnd.com.tr/"
+      },
+      {
+        "src": "https://www.mnd.com.tr/images/123.jpg",
+        "source": "https://www.mnd.com.tr/"
+      }
+    ]
+  },
+  "tirsan kardan|tirsankardan.com": {
+    "kind": "project",
+    "source": "https://www.tirsankardan.com.tr/",
+    "photos": [
+      {
+        "src": "https://tirsankardan.com/wp-content/uploads/2021/10/DJI_0620.jpg",
+        "source": "https://www.tirsankardan.com.tr/"
+      }
+    ]
   }
 }

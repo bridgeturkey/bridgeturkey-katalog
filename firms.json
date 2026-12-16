@@ -29418,5 +29418,116 @@
       "en": "Supplies LED lighting fixtures and electrical products.",
       "sr": "Isporučuje LED svetiljke i elektroopremu."
     }
+  },
+  {
+    "name": "Arcora Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Ankara",
+    "location": "Hasanoğlan Bahçelievler Mah. 579. Cad. No:8, Elmadağ, Ankara",
+    "phone": "+90 312 440 24 40",
+    "email": "info@arcora.com.tr",
+    "website": "https://www.arcora.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.arcora.com.tr/uploads/ecosystem/eco_6a21339d66353.webp",
+    "services": {
+      "tr": "Otel, restoran ve ticari projeler için sabit ve hareketli mobilya ile özel ahşap işleri üretir.",
+      "en": "Makes fixed and loose furniture and bespoke woodwork for hotels, restaurants and commercial projects.",
+      "sr": "Proizvodi fiksni i pokretni nameštaj i stolariju po meri za hotele, restorane i poslovne objekte."
+    }
+  },
+  {
+    "name": "Güreler Ofis Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İzmir",
+    "location": "Gazi Mustafa Kemal Mah. Taştepe Cad. No:14, Torbalı, İzmir",
+    "phone": "+90 232 433 11 93",
+    "email": "info@gurelermobilya.com.tr",
+    "website": "https://www.gurelermobilya.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gurelermobilya.com.tr/uploads/images/MRuq2Mh0T0by7vfhL7Pj1707471917.jpg",
+    "services": {
+      "tr": "Ofis mobilyası üretir ve bayileri üzerinden toptan satış yapar.",
+      "en": "Manufactures office furniture and sells wholesale through its dealer network.",
+      "sr": "Proizvodi kancelarijski nameštaj i prodaje ga na veliko preko mreže distributera."
+    }
+  },
+  {
+    "name": "Süperpar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "İzmir",
+    "location": "Kemalpaşa OSB Mah. İzmir Ankara Asfaltı Cad. Dış Kapı No:46, İç Kapı No:1, Kemalpaşa, İzmir",
+    "phone": "+90 232 877 02 12",
+    "email": "info@superpar.com",
+    "website": "https://www.superpar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.superpar.com/assets/images/yuklenenler/havadan/tesis1.jpg",
+    "services": {
+      "tr": "Otomotiv için hassas yakıt sistemi parçaları üretir; döküm, talaşlı imalat ve montaj yapar.",
+      "en": "Makes precision automotive fuel-system parts and provides casting, machining and assembly.",
+      "sr": "Proizvodi precizne delove automobilskih sistema za gorivo i obavlja livenje, mašinsku obradu i montažu."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Ne-Ka Kalıp Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Manisa",
+    "location": "Keçiliköy OSB Mah. Necip Turagankur Cad. No:1, Yunusemre, Manisa",
+    "phone": "+90 236 213 08 80",
+    "email": "info@nekakalip.com.tr",
+    "website": "https://nekakalip.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nekakalip.com.tr/assets/img/neka-kalip.png",
+    "services": {
+      "tr": "Kalıp tasarımı, pres üretimi, CNC büküm, lazer kesim ve kaynak hizmeti verir.",
+      "en": "Provides die design, press production, CNC bending, laser cutting and welding.",
+      "sr": "Pruža usluge projektovanja alata, presovanja, CNC savijanja, laserskog sečenja i zavarivanja."
+    }
+  },
+  {
+    "name": "MND İzolasyon",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Manisa",
+    "location": "Manisa Organize Sanayi Bölgesi 418. Cad. No:3, Yunusemre, Manisa",
+    "phone": "+90 236 214 02 14",
+    "email": "info@mnd.com.tr",
+    "website": "https://www.mnd.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mnd.com.tr/images/header1.png",
+    "services": {
+      "tr": "Otomotiv ve beyaz eşya için kalıplanmış darbe emici, ses ve ısı yalıtım parçaları üretir.",
+      "en": "Makes molded impact-absorbing, acoustic and thermal insulation parts for vehicles and appliances.",
+      "sr": "Proizvodi oblikovane delove za apsorpciju udara i zvučnu i toplotnu izolaciju u vozilima i kućnim aparatima."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Tirsan Kardan",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Manisa",
+    "location": "Keçiliköy OSB Mah. Ahmet Nazif Zorlu Bulv. No:31, Yunusemre, Manisa",
+    "phone": "+90 236 233 05 96",
+    "email": "info@tirsankardan.com.tr",
+    "website": "https://tirsankardan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tirsankardan.com/wp-content/uploads/2021/10/DJI_0620.jpg",
+    "services": {
+      "tr": "Otomotiv için kardan milleri ve aktarma organı parçaları geliştirir ve üretir.",
+      "en": "Develops and makes driveshafts and drivetrain components for vehicles.",
+      "sr": "Razvija i proizvodi kardanska vratila i delove pogonskog sklopa za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]
