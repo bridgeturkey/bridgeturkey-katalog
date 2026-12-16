@@ -40757,5 +40757,73 @@
         "source": "https://www.atakepenk.com/galeri"
       }
     ]
+  },
+  "hps plastik|hpsplastik.com": {
+    "kind": "project",
+    "source": "https://hpsplastik.com/hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://hpsplastik.com/arkaplan.jpg",
+        "source": "https://hpsplastik.com/hakkimizda.html"
+      }
+    ]
+  },
+  "gele tekstil|geletekstil.com": {
+    "kind": "project",
+    "source": "https://geletekstil.com/",
+    "photos": [
+      {
+        "src": "https://geletekstil.com/madmin/lib/images/hizmetler/718-kesim.jpg",
+        "source": "https://geletekstil.com/"
+      }
+    ]
+  },
+  "guneshan mensucat|guneshanmensucat.com": {
+    "kind": "project",
+    "source": "https://guneshanmensucat.com/anasayfa/",
+    "photos": [
+      {
+        "src": "https://guneshanmensucat.com/wp-content/uploads/2026/06/images.jpg",
+        "source": "https://guneshanmensucat.com/anasayfa/"
+      }
+    ]
+  },
+  "atakan aydinlatma|atakanaydinlatma.com": {
+    "kind": "project",
+    "source": "https://www.atakanaydinlatma.com/galeri/resim-galerisi",
+    "photos": [
+      {
+        "src": "https://www.atakanaydinlatma.com/images/product/7c4a3e11-3cb9-.jpg",
+        "source": "https://www.atakanaydinlatma.com/galeri/resim-galerisi"
+      },
+      {
+        "src": "https://www.atakanaydinlatma.com/images/product/526640d5-1df1-.jpg",
+        "source": "https://www.atakanaydinlatma.com/galeri/resim-galerisi"
+      }
+    ]
+  },
+  "eroplas plastik|ero-plas.com": {
+    "kind": "project",
+    "source": "https://www.ero-plas.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.ero-plas.com/images/about/eroplas-fabrika-giris.jpg",
+        "source": "https://www.ero-plas.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.ero-plas.com/images/about/eroplas-fabrika-ges-drone.jpg",
+        "source": "https://www.ero-plas.com/hakkimizda/"
+      }
+    ]
+  },
+  "hightek aydinlatma|hightek.com.tr": {
+    "kind": "project",
+    "source": "https://hightek.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://hightek.com.tr/images/galeri/galeri-284993686-img.jpg",
+        "source": "https://hightek.com.tr/galeri"
+      }
+    ]
   }
 }

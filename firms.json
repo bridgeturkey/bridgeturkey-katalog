@@ -29306,5 +29306,117 @@
       "sr": "Proizvodi i montira automatske rolo rešetke za poslovne prostore i garaže."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "HPS Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Eskişehir",
+    "location": "KOBİ Organize Sanayi Bölgesi 104. Cad. No:6, Odunpazarı, Eskişehir",
+    "phone": "+90 532 481 54 95",
+    "email": "info@hpsplastik.com",
+    "website": "https://hpsplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hpsplastik.com/arkaplan.jpg",
+    "services": {
+      "tr": "Sanayi için plastik enjeksiyon parçaları ve üretim kalıpları imal eder.",
+      "en": "Manufactures injection-moulded plastic parts and production moulds for industry.",
+      "sr": "Proizvodi brizgane plastične delove i kalupe za industriju."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Gele Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "İstanbul",
+    "location": "Uğur Mumcu Mah. 2263. Sok. No:14, Sultangazi, İstanbul",
+    "phone": "+90 543 970 34 77",
+    "email": "info@geletekstil.com",
+    "website": "https://geletekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://geletekstil.com/madmin/lib/images/hizmetler/718-kesim.jpg",
+    "services": {
+      "tr": "Hazır giyimde model hazırlama, kesim, dikim, ütü ve paketleme hizmeti verir.",
+      "en": "Develops apparel samples and provides cutting, sewing, pressing and packing.",
+      "sr": "Izrađuje uzorke odeće i pruža usluge krojenja, šivenja, peglanja i pakovanja."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Güneşhan Mensucat",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi 103. Cad. No:145, Merkez, Uşak",
+    "phone": "+90 276 266 75 90",
+    "email": "info@guneshanmensucat.com",
+    "website": "https://guneshanmensucat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guneshanmensucat.com/wp-content/uploads/2026/06/images.jpg",
+    "services": {
+      "tr": "Entegre tesisinde iplik, kilim, battaniye ve ev tekstili üretir.",
+      "en": "Produces yarn, rugs, blankets and home textiles at its integrated plant.",
+      "sr": "Proizvodi predivo, ćilime, ćebad i kućni tekstil u integrisanom pogonu."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Atakan Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Bahçeşehir 2. Kısım Mah. Tekiner Cad. 11/D A1/16, Başakşehir, İstanbul",
+    "phone": "+90 212 426 34 26",
+    "email": "info@atakanaydinlatma.com",
+    "website": "https://www.atakanaydinlatma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atakanaydinlatma.com/images/product/7c4a3e11-3cb9-.jpg",
+    "services": {
+      "tr": "Yol ve çevre aydınlatması ile endüstriyel elektrik altyapısını projelendirir ve kurar.",
+      "en": "Designs and installs road and area lighting and industrial electrical infrastructure.",
+      "sr": "Projektuje i izvodi putnu i spoljnu rasvetu i industrijsku elektroinfrastrukturu."
+    }
+  },
+  {
+    "name": "Eroplas Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Bursa",
+    "location": "Çalı Mah. Çalı Sanayi Bölgesi No:37/A-B, Nilüfer, Bursa",
+    "phone": "+90 224 411 19 87",
+    "email": "info@ero-plas.com",
+    "website": "https://www.ero-plas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ero-plas.com/images/about/eroplas-fabrika-giris.jpg",
+    "services": {
+      "tr": "Plastik enjeksiyon parçaları, kalıplar ve endüstriyel file ürünleri imal eder.",
+      "en": "Manufactures injection-moulded plastic parts, moulds and industrial netting.",
+      "sr": "Proizvodi brizgane plastične delove, kalupe i industrijske mreže."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "HighTek Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Fatih Mah. Yahya Kemal Cad. No:33, Taşoluk, Arnavutköy, İstanbul",
+    "phone": "+90 552 454 75 43",
+    "email": "info@hightek.com.tr",
+    "website": "https://hightek.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hightek.com.tr/images/galeri/galeri-284993686-img.jpg",
+    "services": {
+      "tr": "LED aydınlatma armatürleri ve elektrik ürünleri tedarik eder.",
+      "en": "Supplies LED lighting fixtures and electrical products.",
+      "sr": "Isporučuje LED svetiljke i elektroopremu."
+    }
   }
 ]
