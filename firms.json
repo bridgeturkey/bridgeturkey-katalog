@@ -27630,5 +27630,23 @@
       "sr": "Softver za osnovno knjigovodstvo, praćenje poslovnih računa, zaliha i faktura."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Me-Toz",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kırşehir",
+    "location": "Güldiken OSB Mah. OSB Ahi Evran Blv. No:27, Merkez, Kırşehir",
+    "phone": "+90 386 502 10 19",
+    "email": "info@metoz.com.tr",
+    "website": "https://www.metoz.com.tr/tr/anasayfa",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.metoz.com.tr/uploads/pages/o_1a9c38uti1qvknr0v191s28ls6b.JPG",
+    "services": {
+      "tr": "Endüstriyel makineler ve traktörler için sinter debriyaj balataları ve metal tozları üretimi.",
+      "en": "Manufactures sintered clutch friction parts for industrial machines and tractors, and produces metal powders.",
+      "sr": "Proizvodnja sinterovanih frikcionih delova kvačila za industrijske mašine i traktore, kao i metalnih prahova."
+    }
   }
 ]

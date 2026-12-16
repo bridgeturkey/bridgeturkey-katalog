@@ -39161,5 +39161,23 @@
         "source": "https://www.loftyazilim.com/loft-cari-on-muhasebe-programi.html"
       }
     ]
+  },
+  "me-toz|metoz.com.tr": {
+    "kind": "product",
+    "source": "https://www.metoz.com.tr/tr/anasayfa",
+    "photos": [
+      {
+        "src": "https://www.metoz.com.tr/uploads/pages/o_1a9c38uti1qvknr0v191s28ls6b.JPG",
+        "source": "https://www.metoz.com.tr/tr/anasayfa"
+      },
+      {
+        "src": "https://www.metoz.com.tr/uploads/pages/o_1a9buejibm2ejah1fc6rq6rl5b.JPG",
+        "source": "https://www.metoz.com.tr/tr/anasayfa"
+      },
+      {
+        "src": "https://www.metoz.com.tr/uploads/pages/o_1a9bujr1q8tmettoo952d1oilb.JPG",
+        "source": "https://www.metoz.com.tr/tr/anasayfa"
+      }
+    ]
   }
 }
