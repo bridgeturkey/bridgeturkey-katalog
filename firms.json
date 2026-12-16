@@ -27723,5 +27723,43 @@
       "sr": "Lokalne i međugradske selidbe stanova i kancelarija, prevoz uz spoljni lift i pakovanje stvari."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Pirkan Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Mardin",
+    "location": "Gölcük Mah., İskenderun Cad. No:65/A, Midyat, Mardin",
+    "phone": "+90 545 362 82 84",
+    "email": "",
+    "website": "https://pirkanotomatikkepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pirkanotomatikkepenk.com/galeri/9%20Pencere%20Kepengi.jpg",
+    "services": {
+      "tr": "Otomatik kepenk, garaj kapısı ve motorlu kayar kapı imalatı, montajı ve servisi.",
+      "en": "Manufactures, installs and services automatic shutters, garage doors and powered sliding gates.",
+      "sr": "Proizvodnja, ugradnja i servis automatskih rolo vrata, garažnih vrata i motornih kliznih kapija."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Uzel Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Kocaeli",
+    "location": "Çerkeşli OSB Mah., İMES 4. Bulvar No:12, Dilovası, Kocaeli",
+    "phone": "+90 262 674 50 00",
+    "email": "uzelplastik@uzelplastik.com.tr",
+    "website": "https://uzelplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uzelplastik.com.tr/wp-content/uploads/2022/06/DSC_3337-1-1024x683-1.jpeg",
+    "services": {
+      "tr": "Gıda ve endüstriyel ürünler için esnek plastik ambalaj üretimi.",
+      "en": "Manufactures flexible plastic packaging for food and industrial products.",
+      "sr": "Proizvodnja fleksibilne plastične ambalaže za prehrambene i industrijske proizvode."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]

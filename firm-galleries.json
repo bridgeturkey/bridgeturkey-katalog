@@ -39263,5 +39263,41 @@
         "source": "https://www.tutkunakliyat.com/Galeri"
       }
     ]
+  },
+  "pirkan kepenk|pirkanotomatikkepenk.com": {
+    "kind": "project",
+    "source": "https://pirkanotomatikkepenk.com/#galeri",
+    "photos": [
+      {
+        "src": "https://pirkanotomatikkepenk.com/galeri/9%20Pencere%20Kepengi.jpg",
+        "source": "https://pirkanotomatikkepenk.com/#galeri"
+      },
+      {
+        "src": "https://pirkanotomatikkepenk.com/galeri/6%20%C4%B0%C5%9F%20yeri%20Kepengi.jpg",
+        "source": "https://pirkanotomatikkepenk.com/#galeri"
+      },
+      {
+        "src": "https://pirkanotomatikkepenk.com/galeri/13%20Otomatik%20Yana%20Kayar%20Bah%C3%A7e%20Kap%C4%B1s%C4%B1.jpg",
+        "source": "https://pirkanotomatikkepenk.com/#galeri"
+      },
+      {
+        "src": "https://pirkanotomatikkepenk.com/galeri/14%20Otomatik%20Fotoselli%20Kap%C4%B1.jpg",
+        "source": "https://pirkanotomatikkepenk.com/#galeri"
+      }
+    ]
+  },
+  "uzel plastik|uzelplastik.com.tr": {
+    "kind": "project",
+    "source": "https://uzelplastik.com.tr/tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://uzelplastik.com.tr/wp-content/uploads/2022/06/DSC_3337-1-1024x683-1.jpeg",
+        "source": "https://uzelplastik.com.tr/tr/hakkimizda/"
+      },
+      {
+        "src": "https://uzelplastik.com.tr/wp-content/uploads/2022/06/DSC_3374.jpg",
+        "source": "https://uzelplastik.com.tr/tr/hakkimizda/"
+      }
+    ]
   }
 }
