@@ -31281,5 +31281,138 @@
       "sr": "Proizvodi štampane i neštampane kese, termoskupljajuću i streč foliju."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Medtim Grup Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Ostim, Uzay Çağı Cad. 1138 Sok. No:16, Yenimahalle, Ankara",
+    "phone": "+90 312 472 08 36",
+    "email": "info@medtim.com",
+    "website": "https://www.medtim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.medtim.com/images/montaj-alani/Montaj-Alani-5.jpg",
+    "services": {
+      "tr": "Ortopedi ve yara bakımı için medikal ekipman ve sarf ürünleri geliştirir ve üretir.",
+      "en": "Develops and makes medical equipment and consumables for orthopaedics and wound care.",
+      "sr": "Razvija i proizvodi medicinsku opremu i potrošni materijal za ortopediju i negu rana."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Ortiz Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Doğanlar Mah. 1411/1 Sok. No:28/A, Bornova, İzmir",
+    "phone": "+90 232 435 55 46",
+    "email": "info@ortizmedical.com.tr",
+    "website": "https://www.ortizmedical.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ortizmedical.com.tr/assets/images/ortiz_son_1.jpg",
+    "services": {
+      "tr": "Bornova tesisinde ortopedik tıbbi ürünler üretir ve fason üretim hizmeti sunar.",
+      "en": "Makes orthopaedic medical products at its Bornova facility and offers contract manufacturing.",
+      "sr": "U pogonu u Bornovi proizvodi ortopedske medicinske proizvode i nudi ugovornu proizvodnju."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Revotom Kauçuk Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. Ahmet Petekçi Cad. Atiker 4 Sanayi Sitesi No:12/B, Karatay, Konya",
+    "phone": "+90 545 886 76 75",
+    "email": "info@revotom.com",
+    "website": "https://revotom.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://revotom.com/tema/genel/uploads/sayfalar/revotom_3.jpg",
+    "services": {
+      "tr": "Otomotiv için kauçuk esaslı yedek parçalar üretir ve fason kauçuk imalatı yapar.",
+      "en": "Makes rubber-based automotive spare parts and provides contract rubber manufacturing.",
+      "sr": "Proizvodi gumene rezervne delove za automobile i pruža usluge ugovorne proizvodnje gume."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Efeler Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Aydın",
+    "location": "Efeler, Aydın",
+    "phone": "+90 850 308 09 10",
+    "email": "info@efelerbilisim.com.tr",
+    "website": "https://efelerbilisim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://efelerbilisim.com.tr/uploads/products/20260601_132618_8ec270eb.jpg",
+    "services": {
+      "tr": "Küçük işletmeler için satış, stok, sipariş ve kurye takibi yazılımları geliştirir. Görsel kasa demosudur.",
+      "en": "Develops sales, inventory, order and courier tracking software for small businesses. The image shows a point-of-sale demo.",
+      "sr": "Razvija softver za prodaju, zalihe, porudžbine i praćenje dostave za mala preduzeća. Slika prikazuje demo kase."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Sisord Bilişim Teknolojileri",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "location": "Sanayi Mah. Teknopark Blv. İstanbul Teknoloji Geliştirme Bölgesi No:1/2C 2201, Pendik, İstanbul",
+    "phone": "+90 216 706 41 45",
+    "email": "",
+    "website": "https://www.tekmer360.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tekmer360.com/varliklar/ekran-goruntuleri/merkez-analitigi.webp",
+    "services": {
+      "tr": "Teknoloji geliştirme merkezleri için başvuru, firma, sözleşme ve rapor takibi yapan Tekmer360 yazılımını geliştirir. Görsel örnek paneldir.",
+      "en": "Develops Tekmer360, software for technology centres to manage applications, companies, contracts and reporting. The image shows an example dashboard.",
+      "sr": "Razvija Tekmer360, softver za tehnološke centre za upravljanje prijavama, kompanijama, ugovorima i izveštavanjem. Slika prikazuje primer kontrolne table."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "En Grup Rent A Car · Menteşe",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Muğla",
+    "location": "Kötekli Mah. 263 Sok. Acar İş Merkezi No:21/8, Menteşe, Muğla",
+    "phone": "+90 538 506 79 66",
+    "email": "",
+    "website": "https://www.engruprentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.engruprentacar.com/images/filo-otopark.webp",
+    "services": {
+      "tr": "Menteşe’nin Kötekli Mahallesi’ndeki ofisinden binek araç kiralama hizmeti verir.",
+      "en": "Provides passenger car rentals from its office in Kötekli, Menteşe.",
+      "sr": "Iznajmljuje putnička vozila iz poslovnice u naselju Kötekli, Menteşe."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Menteşe"
+  },
+  {
+    "name": "Anot Mekatronik ve Otomasyon",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Eskişehir",
+    "location": "Organize Sanayi Bölgesi 20. Cad. No:29, Odunpazarı, Eskişehir",
+    "phone": "+90 222 236 16 16",
+    "email": "info@anot.com.tr",
+    "website": "https://www.anot.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.anot.com.tr/photos/605ade4d6d1fa.jpg",
+    "services": {
+      "tr": "Fabrika hatları için endüstriyel otomasyon, robotlu taşıma ve montaj sistemleri geliştirir.",
+      "en": "Develops industrial automation, robotic handling and assembly systems for factory production lines.",
+      "sr": "Razvija industrijsku automatizaciju, robotsko rukovanje i sisteme za montažu na fabričkim linijama."
+    }
   }
 ]

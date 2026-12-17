@@ -42317,5 +42317,91 @@
         "source": "https://mikroplas.com/hakkimizda/"
       }
     ]
+  },
+  "medtim grup medikal|medtim.com": {
+    "kind": "project",
+    "source": "https://www.medtim.com/kurumsal/montaj-alani/",
+    "photos": [
+      {
+        "src": "https://www.medtim.com/images/montaj-alani/Montaj-Alani-5.jpg",
+        "source": "https://www.medtim.com/kurumsal/montaj-alani/"
+      },
+      {
+        "src": "https://www.medtim.com/images/montaj-alani/Montaj-Alani-4.jpg",
+        "source": "https://www.medtim.com/kurumsal/montaj-alani/"
+      },
+      {
+        "src": "https://www.medtim.com/images/montaj-alani/Montaj-Alani-8.jpg",
+        "source": "https://www.medtim.com/kurumsal/montaj-alani/"
+      }
+    ]
+  },
+  "ortiz medikal|ortizmedical.com.tr": {
+    "kind": "project",
+    "source": "https://www.ortizmedical.com.tr/kurumsal",
+    "photos": [
+      {
+        "src": "https://www.ortizmedical.com.tr/assets/images/ortiz_son_1.jpg",
+        "source": "https://www.ortizmedical.com.tr/kurumsal"
+      },
+      {
+        "src": "https://www.ortizmedical.com.tr/assets/images/kurumsal_son.jpg",
+        "source": "https://www.ortizmedical.com.tr/kurumsal"
+      }
+    ]
+  },
+  "revotom kaucuk otomotiv|revotom.com": {
+    "kind": "project",
+    "source": "https://revotom.com/",
+    "photos": [
+      {
+        "src": "https://revotom.com/tema/genel/uploads/sayfalar/revotom_3.jpg",
+        "source": "https://revotom.com/"
+      }
+    ]
+  },
+  "efeler bilisim|efelerbilisim.com.tr": {
+    "kind": "product",
+    "source": "https://efelerbilisim.com.tr/product-manav-takip-yazilimi",
+    "photos": [
+      {
+        "src": "https://efelerbilisim.com.tr/uploads/products/20260601_132618_8ec270eb.jpg",
+        "source": "https://efelerbilisim.com.tr/product-manav-takip-yazilimi"
+      }
+    ]
+  },
+  "sisord bilisim teknolojileri|tekmer360.com": {
+    "kind": "product",
+    "source": "https://www.tekmer360.com/",
+    "photos": [
+      {
+        "src": "https://www.tekmer360.com/varliklar/ekran-goruntuleri/merkez-analitigi.webp",
+        "source": "https://www.tekmer360.com/"
+      }
+    ]
+  },
+  "en grup rent a car · mentese|engruprentacar.com": {
+    "kind": "product",
+    "source": "https://www.engruprentacar.com/",
+    "photos": [
+      {
+        "src": "https://www.engruprentacar.com/images/filo-otopark.webp",
+        "source": "https://www.engruprentacar.com/"
+      }
+    ]
+  },
+  "anot mekatronik ve otomasyon|anot.com.tr": {
+    "kind": "project",
+    "source": "https://www.anot.com.tr/tr/anot-mekatronik-26",
+    "photos": [
+      {
+        "src": "https://www.anot.com.tr/photos/605ade4d6d1fa.jpg",
+        "source": "https://www.anot.com.tr/tr/anot-mekatronik-26"
+      },
+      {
+        "src": "https://www.anot.com.tr/photos/605ade59d9b8a.jpg",
+        "source": "https://www.anot.com.tr/tr/anot-mekatronik-26"
+      }
+    ]
   }
 }
