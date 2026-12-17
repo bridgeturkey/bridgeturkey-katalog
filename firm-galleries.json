@@ -41859,5 +41859,83 @@
         "source": "https://www.isinaydinlatma.com.tr/"
       }
     ]
+  },
+  "ceyhun rent a car · ordu|ceyhunrentacar.com": {
+    "kind": "project",
+    "source": "https://ceyhunrentacar.com/Hizmet-Noktalarimiz",
+    "photos": [
+      {
+        "src": "https://ftp.betoyazilim.com//Assets/images/istasyon/bb6bbc4d-c59f-4751-a3cb-9a28a1cc4a1e.webp",
+        "source": "https://ceyhunrentacar.com/Hizmet-Noktalarimiz"
+      }
+    ]
+  },
+  "ceylan systems|ceylansystems.com": {
+    "kind": "project",
+    "source": "https://ceylansystems.com/",
+    "photos": [
+      {
+        "src": "https://ceylansystems.com/wp-content/uploads/2025/11/image00004-scaled-e1762157414688.jpeg",
+        "source": "https://ceylansystems.com/"
+      },
+      {
+        "src": "https://ceylansystems.com/wp-content/uploads/2025/11/IMG_3860-scaled.jpg",
+        "source": "https://ceylansystems.com/"
+      },
+      {
+        "src": "https://ceylansystems.com/wp-content/uploads/2025/11/4-e1762158167706.jpg",
+        "source": "https://ceylansystems.com/"
+      }
+    ]
+  },
+  "elektral|elektral.com.tr": {
+    "kind": "product",
+    "source": "https://elektral.com.tr/",
+    "photos": [
+      {
+        "src": "https://elektral.com.tr/wp-content/uploads/Elektral.Hirdavat-ve-Is-Guvenligi-Fuari.-Otomatlar.jpg",
+        "source": "https://elektral.com.tr/"
+      },
+      {
+        "src": "https://elektral.com.tr/wp-content/uploads/IMG_20231023_160653-scaled.jpg",
+        "source": "https://elektral.com.tr/"
+      },
+      {
+        "src": "https://elektral.com.tr/wp-content/uploads/2022/05/elektral-faabrika-2-scaled-e1661165769692.jpg",
+        "source": "https://elektral.com.tr/"
+      }
+    ]
+  },
+  "duroglu celik insaat|duroglucelikinsaat.com": {
+    "kind": "project",
+    "source": "https://www.duroglucelikinsaat.com/icerik/ankara-altindag-belediyesi-7-adet-sporcu-fabrikasi",
+    "photos": [
+      {
+        "src": "https://www.duroglucelikinsaat.com/kullanici/icerik/icerik_resimleri/051e7496-d01c-49bf-8d1f-0ccc514a6fd4-74aeb.jpg",
+        "source": "https://www.duroglucelikinsaat.com/icerik/ankara-altindag-belediyesi-7-adet-sporcu-fabrikasi"
+      },
+      {
+        "src": "https://www.duroglucelikinsaat.com/kullanici/icerik/icerik_resimleri/584703a9-1f07-45c6-9b91-31fb047a5b9e-ad92a.jpg",
+        "source": "https://www.duroglucelikinsaat.com/icerik/ankara-altindag-belediyesi-7-adet-sporcu-fabrikasi"
+      },
+      {
+        "src": "https://www.duroglucelikinsaat.com/kullanici/icerik/icerik_resimleri/c3457807-119a-4b85-9a68-ada934cf15b7-ede73.jpg",
+        "source": "https://www.duroglucelikinsaat.com/icerik/ankara-altindag-belediyesi-7-adet-sporcu-fabrikasi"
+      }
+    ]
+  },
+  "serkon demir celik|serkoncelik.com": {
+    "kind": "project",
+    "source": "https://www.serkoncelik.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.serkoncelik.com/uploads/projeler/serkon-demir-celik-sistemleri-10.jpg",
+        "source": "https://www.serkoncelik.com/projeler"
+      },
+      {
+        "src": "https://www.serkoncelik.com/uploads/projeler/serkon-demir-celik-sistemleri-11.jpg",
+        "source": "https://www.serkoncelik.com/projeler"
+      }
+    ]
   }
 }

@@ -30702,5 +30702,99 @@
       "en": "Manufactures poles for road lighting, stadium floodlights and traffic signals.",
       "sr": "Proizvodnja stubova za uličnu rasvetu, stadionske reflektore i saobraćajnu signalizaciju."
     }
+  },
+  {
+    "name": "Ceyhun Rent A Car · Ordu",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Ordu",
+    "location": "Yeni Mah. Bülbülderesi Cad. No:5/C, Altınordu, Ordu",
+    "phone": "+90 532 176 30 34",
+    "email": "info@ceyhunrentacar.com",
+    "website": "https://ceyhunrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ftp.betoyazilim.com//Assets/images/istasyon/bb6bbc4d-c59f-4751-a3cb-9a28a1cc4a1e.webp",
+    "services": {
+      "tr": "Altınordu şehir ofisinden binek araç kiralama.",
+      "en": "Passenger car rental from the Altınordu city office.",
+      "sr": "Iznajmljivanje putničkih vozila iz poslovnice u Altınorduu."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Altınordu"
+  },
+  {
+    "name": "Ceylan Systems",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Eskişehir",
+    "location": "75. Yıl KOBİ OSB Mah. 103. Cad. No:23, Odunpazarı, Eskişehir",
+    "phone": "+90 222 228 17 37",
+    "email": "",
+    "website": "https://ceylansystems.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ceylansystems.com/wp-content/uploads/2025/11/image00004-scaled-e1762157414688.jpeg",
+    "services": {
+      "tr": "Biyoklimatik pergola ve tente sistemleri imalatı; dış mekân kapama uygulamaları.",
+      "en": "Manufacture of bioclimatic pergolas and awnings, plus outdoor enclosure installations.",
+      "sr": "Proizvodnja bioklimatskih pergola i tendi, kao i ugradnja sistema za zatvaranje otvorenih prostora."
+    }
+  },
+  {
+    "name": "Elektral",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "location": "İzmir Atatürk OSB, M. Kemal Atatürk Blv. No:23, Çiğli, İzmir",
+    "phone": "+90 232 376 73 00",
+    "email": "elektral@elektral.com.tr",
+    "website": "https://elektral.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elektral.com.tr/wp-content/uploads/Elektral.Hirdavat-ve-Is-Guvenligi-Fuari.-Otomatlar.jpg",
+    "services": {
+      "tr": "Elektronik satış otomatları ve otomatik dağıtım sistemleri üretimi.",
+      "en": "Manufacture of electronic vending machines and automatic dispensing systems.",
+      "sr": "Proizvodnja elektronskih prodajnih automata i sistema za automatsko izdavanje proizvoda."
+    }
+  },
+  {
+    "name": "Duroğlu Çelik İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Samsun",
+    "location": "Kerimbey Mah. Göksu Cad. No:9, Tekkeköy, Samsun",
+    "phone": "",
+    "email": "",
+    "website": "https://www.duroglucelikinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.duroglucelikinsaat.com/kullanici/icerik/icerik_resimleri/051e7496-d01c-49bf-8d1f-0ccc514a6fd4-74aeb.jpg",
+    "services": {
+      "tr": "Çelik konstrüksiyon imalatı, cephe sistemleri ve yapı taahhüdü.",
+      "en": "Steel structure fabrication, façade systems and building contracting.",
+      "sr": "Izrada čeličnih konstrukcija, fasadni sistemi i izvođenje građevinskih radova."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Serkon Demir Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi 8. Cad. No:18, Melikgazi, Kayseri",
+    "phone": "+90 352 326 41 82",
+    "email": "info@serkoncelik.com",
+    "website": "https://www.serkoncelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.serkoncelik.com/uploads/projeler/serkon-demir-celik-sistemleri-10.jpg",
+    "services": {
+      "tr": "Fabrika ve depo projeleri için çelik konstrüksiyon imalatı ve montajı.",
+      "en": "Steel structure fabrication and installation for factories and warehouses.",
+      "sr": "Izrada i montaža čeličnih konstrukcija za fabrike i skladišta."
+    },
+    "sector_sr": "Građevinarstvo"
   }
 ]
