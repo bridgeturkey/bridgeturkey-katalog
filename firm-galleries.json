@@ -42239,5 +42239,83 @@
         "source": "https://basotkop.com.tr/"
       }
     ]
+  },
+  "veloriasoft|veloriasoft.com": {
+    "kind": "product",
+    "source": "https://www.veloriasoft.com/",
+    "photos": [
+      {
+        "src": "https://www.veloriasoft.com/assets/img/panel/panel-surukle-birak-1200.webp?v=1790665322",
+        "source": "https://www.veloriasoft.com/"
+      },
+      {
+        "src": "https://www.veloriasoft.com/assets/img/panel/panel-eklentiler-1200.webp?v=1790665322",
+        "source": "https://www.veloriasoft.com/"
+      }
+    ]
+  },
+  "lider plastik|liderplastik.com.tr": {
+    "kind": "project",
+    "source": "https://www.liderplastik.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.liderplastik.com.tr/images/hakkimizda/lider-plastik-hakkimizda-galeri-00024.jpg",
+        "source": "https://www.liderplastik.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.liderplastik.com.tr/images/hakkimizda/lider-plastik-hakkimizda-galeri-00028.jpg",
+        "source": "https://www.liderplastik.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.liderplastik.com.tr/images/hakkimizda/lider-plastik-hakkimizda-galeri-00005.jpg",
+        "source": "https://www.liderplastik.com.tr/galeri/"
+      }
+    ]
+  },
+  "abay tente branda|abaybranda.com": {
+    "kind": "project",
+    "source": "https://abaybranda.com/",
+    "photos": [
+      {
+        "src": "https://abaybranda.com/images/anasayfa/2.jpg",
+        "source": "https://abaybranda.com/"
+      }
+    ]
+  },
+  "trinoks endustriyel mutfak|trinoksmutfak.com": {
+    "kind": "project",
+    "source": "https://www.trinoksmutfak.com/",
+    "photos": [
+      {
+        "src": "https://www.trinoksmutfak.com//Images/slides/003.jpg",
+        "source": "https://www.trinoksmutfak.com/"
+      },
+      {
+        "src": "https://www.trinoksmutfak.com//Images/slides/001.jpg",
+        "source": "https://www.trinoksmutfak.com/"
+      },
+      {
+        "src": "https://www.trinoksmutfak.com//Images/slides/004.jpg",
+        "source": "https://www.trinoksmutfak.com/"
+      }
+    ]
+  },
+  "mikroplas plastik ambalaj|mikroplas.com": {
+    "kind": "project",
+    "source": "https://mikroplas.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://mikroplas.com/wp-content/uploads/2023/08/DJI_0382-1024x575.png",
+        "source": "https://mikroplas.com/hakkimizda/"
+      },
+      {
+        "src": "https://mikroplas.com/wp-content/uploads/2023/08/strec-film-makinasi-yeni-3.jpg",
+        "source": "https://mikroplas.com/hakkimizda/"
+      },
+      {
+        "src": "https://mikroplas.com/wp-content/uploads/2023/08/20161219_122926-1.jpg",
+        "source": "https://mikroplas.com/hakkimizda/"
+      }
+    ]
   }
 }

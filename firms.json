@@ -31187,5 +31187,99 @@
       "sr": "Organizuje domaći drumski prevoz i raspoređivanje vozila za industrijski i komercijalni teret."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Veloriasoft",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Düzce",
+    "location": "Orhangazi Mah. Teknopark Cad. No:1/305 Kat:3, Merkez, Düzce",
+    "phone": "+90 850 304 97 68",
+    "email": "info@veloriasoft.com",
+    "website": "https://www.veloriasoft.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.veloriasoft.com/assets/img/panel/panel-surukle-birak-1200.webp?v=1790665322",
+    "services": {
+      "tr": "Düzce Teknopark’ta e-ticaret altyapısı, mağaza yönetim paneli ve kargo entegrasyonları geliştirir. Galeri demo ekranlarını gösterir.",
+      "en": "Develops e-commerce software, store management tools and shipping integrations at Düzce Technopark. The gallery shows demo screens.",
+      "sr": "U tehnoparku u Düzceu razvija softver za e-trgovinu, upravljanje prodavnicom i integraciju dostave. Galerija prikazuje demo ekrane."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Lider Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Denizli",
+    "location": "Bozburun Yolu A. Nuri Erikoğlu Cad. 7101 Sok. No:5, Merkezefendi, Denizli",
+    "phone": "+90 258 372 26 86",
+    "email": "info@liderplastik.com.tr",
+    "website": "https://www.liderplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.liderplastik.com.tr/images/hakkimizda/lider-plastik-hakkimizda-galeri-00024.jpg",
+    "services": {
+      "tr": "Alçak yoğunluklu polietilenden shrink film, taşıma poşeti ve endüstriyel palet ambalajı üretir.",
+      "en": "Makes low-density polyethylene shrink film, carrier bags and industrial pallet packaging.",
+      "sr": "Proizvodi termoskupljajuću foliju, kese za nošenje i industrijsku ambalažu za palete od polietilena niske gustine."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Abay Tente Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Düzce",
+    "location": "Akınlar Mah. 2584 Cad. No:10–12, Merkez, Düzce",
+    "phone": "+90 380 537 52 28",
+    "email": "info@abaybranda.com",
+    "website": "https://abaybranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://abaybranda.com/images/anasayfa/2.jpg",
+    "services": {
+      "tr": "Mafsallı ve otomatik tente, çadır, şemsiye ve branda üretimi ve uygulaması yapar.",
+      "en": "Makes and installs retractable and motorized awnings, tents, sunshades and tarpaulins.",
+      "sr": "Izrađuje i ugrađuje zglobne i motorizovane tende, šatore, suncobrane i cerade."
+    }
+  },
+  {
+    "name": "Trinoks Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Eskişehir",
+    "location": "Hoşnudiye Mah. 746 Sok. Novacity No:2/C, Tepebaşı, Eskişehir",
+    "phone": "+90 222 230 06 86",
+    "email": "info@trinoksmutfak.com",
+    "website": "https://www.trinoksmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.trinoksmutfak.com//Images/slides/003.jpg",
+    "services": {
+      "tr": "Profesyonel mutfaklar için pişirme, hazırlık, havalandırma ve servis ekipmanları üretir.",
+      "en": "Makes cooking, preparation, ventilation and serving equipment for professional kitchens.",
+      "sr": "Proizvodi opremu za kuvanje, pripremu hrane, ventilaciju i posluživanje u profesionalnim kuhinjama."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Mikroplas Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Denizli",
+    "location": "Pınarkent Mah. 213 Sok. No:7/2, Pamukkale, Denizli",
+    "phone": "+90 258 269 22 99",
+    "email": "info@mikroplas.com",
+    "website": "https://mikroplas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mikroplas.com/wp-content/uploads/2023/08/DJI_0382-1024x575.png",
+    "services": {
+      "tr": "Baskılı ve baskısız poşet, shrink film ve streç film üretir.",
+      "en": "Makes printed and unprinted bags, shrink film and stretch film.",
+      "sr": "Proizvodi štampane i neštampane kese, termoskupljajuću i streč foliju."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
