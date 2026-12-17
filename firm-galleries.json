@@ -41369,5 +41369,123 @@
         "source": "https://www.kilickuruyemis.com/"
       }
     ]
+  },
+  "utre celik|utrecelik.com": {
+    "kind": "project",
+    "source": "https://utrecelik.com/projeler",
+    "photos": [
+      {
+        "src": "https://utrecelik.com/_next/static/media/endustriyel-tesis-genel.30z0lk5uz0_t9.jpg",
+        "source": "https://utrecelik.com/projeler"
+      },
+      {
+        "src": "https://utrecelik.com/_next/static/media/galvaniz-hangar-iskeleti.38m47y8hda2sp.jpg",
+        "source": "https://utrecelik.com/projeler"
+      },
+      {
+        "src": "https://utrecelik.com/_next/static/media/atolye-imalat-hatti.3l6lmo-bzrleq.jpg",
+        "source": "https://utrecelik.com/projeler"
+      }
+    ]
+  },
+  "tag lojistik|taglojistik.com.tr": {
+    "kind": "project",
+    "source": "https://taglojistik.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://taglojistik.com.tr/images/resimler/1674759b5cd457.png",
+        "source": "https://taglojistik.com.tr/galeri/"
+      },
+      {
+        "src": "https://taglojistik.com.tr/images/resimler/1674759b6548a4.png",
+        "source": "https://taglojistik.com.tr/galeri/"
+      },
+      {
+        "src": "https://taglojistik.com.tr/images/resimler/1674759b72c9cf.png",
+        "source": "https://taglojistik.com.tr/galeri/"
+      }
+    ]
+  },
+  "alker mobilya|alkermobilya.com": {
+    "kind": "project",
+    "source": "https://alkermobilya.com/galeri",
+    "photos": [
+      {
+        "src": "https://alkermobilya.com/images/services/ozel-olcu-tv-unitesi-01.webp",
+        "source": "https://alkermobilya.com/galeri"
+      },
+      {
+        "src": "https://alkermobilya.com/images/services/gardrop-giyinme-odasi-uygulamasi-01.webp",
+        "source": "https://alkermobilya.com/galeri"
+      },
+      {
+        "src": "https://alkermobilya.com/images/services/incoming/yatak-odasi/alker-mobilya-yatak-odasi-gardrop-montaj.webp",
+        "source": "https://alkermobilya.com/galeri"
+      }
+    ]
+  },
+  "olmez celik|olmezcelik.com": {
+    "kind": "project",
+    "source": "https://www.olmezcelik.com/tr/galeri/fabrikamiz",
+    "photos": [
+      {
+        "src": "https://www.olmezcelik.com/assets/img/g/fabrikamiz/03.webp",
+        "source": "https://www.olmezcelik.com/tr/galeri/fabrikamiz"
+      }
+    ]
+  },
+  "mima tarim|mimatarim.com.tr": {
+    "kind": "project",
+    "source": "https://mimatarim.com.tr/tr/galeri",
+    "photos": [
+      {
+        "src": "https://media.mimatarim.com.tr/cdn-cgi/image/width%3D1200%2Cquality%3D75%2Cformat%3Dauto%2Cfit%3Dscale-down/media/slides/7AUYIPhEctDevNQTjfLs/1772702315523_9_.webp",
+        "source": "https://mimatarim.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://media.mimatarim.com.tr/cdn-cgi/image/width%3D1920%2Cquality%3D75%2Cformat%3Dauto%2Cfit%3Dscale-down/media/branches/images/KEwj3f7Kr0kOdUHZPh19/branch_image-1772793097052.webp",
+        "source": "https://mimatarim.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://media.mimatarim.com.tr/cdn-cgi/image/width%3D1920%2Cquality%3D75%2Cformat%3Dauto%2Cfit%3Dscale-down/media/branches/images/u77jQfggnk97P4CKe4kn/branch_image-1772793075567.webp",
+        "source": "https://mimatarim.com.tr/tr/galeri"
+      }
+    ]
+  },
+  "as branda|asbranda.com.tr": {
+    "kind": "project",
+    "source": "https://www.asbranda.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.asbranda.com.tr/media/seffaf-branda.webp",
+        "source": "https://www.asbranda.com.tr/galeri"
+      },
+      {
+        "src": "https://www.asbranda.com.tr/media/hayvan-barinagi.webp",
+        "source": "https://www.asbranda.com.tr/galeri"
+      },
+      {
+        "src": "https://www.asbranda.com.tr/media/koruklu-tente.webp",
+        "source": "https://www.asbranda.com.tr/galeri"
+      }
+    ]
+  },
+  "adana can tente|adanacantente.com": {
+    "kind": "project",
+    "source": "https://www.adanacantente.com/",
+    "photos": [
+      {
+        "src": "https://www.adanacantente.com/uploads/projects/2022/06/pergola-tente-adana-otomatik-tente-elektrikli-tente-adana-7af52397.jpg",
+        "source": "https://www.adanacantente.com/"
+      },
+      {
+        "src": "https://www.adanacantente.com/uploads/projects/2022/04/adana-otomatik-tente-kasetli-tente-adana-tente-adana-can-t-130c8547.jpg",
+        "source": "https://www.adanacantente.com/"
+      },
+      {
+        "src": "https://www.adanacantente.com/uploads/projects/2022/03/adana-tente-adana-mafsalli-tente-adana-can-tente-3ce85cf3.jpg",
+        "source": "https://www.adanacantente.com/"
+      }
+    ]
   }
 }

@@ -30086,5 +30086,134 @@
       "en": "Produces roasted chickpeas and assorted coated nuts and snacks.",
       "sr": "Proizvodi pečene leblebije i razne koštunjave plodove i grickalice sa prelivom."
     }
+  },
+  {
+    "name": "Ütre Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sakarya",
+    "location": "Pirahmetler Mah., 40 No’lu Sok. No:3, Erenler, Sakarya",
+    "phone": "+90 531 455 73 72",
+    "email": "info@utrecelik.com",
+    "website": "https://utrecelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://utrecelik.com/_next/static/media/endustriyel-tesis-genel.30z0lk5uz0_t9.jpg",
+    "services": {
+      "tr": "Fabrika, depo ve hangarlar için çelik taşıyıcı sistem imalatı ve montajı; çatı ve cephe kaplaması.",
+      "en": "Fabricates and installs steel structures for factories, warehouses and hangars, with roof and façade cladding.",
+      "sr": "Izrađuje i montira čelične konstrukcije za fabrike, skladišta i hangare, kao i krovne i fasadne obloge."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "TAG Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kocaeli",
+    "location": "Şirinyalı Mah., Gündüz Cad. No:34/A, Körfez, Kocaeli",
+    "phone": "+90 531 026 55 59",
+    "email": "info@taglojistik.com.tr",
+    "website": "https://taglojistik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://taglojistik.com.tr/images/resimler/1674759b5cd457.png",
+    "services": {
+      "tr": "Liman ve sanayi bölgeleri arasında konteyner taşımacılığı, depolama ve antrepo hizmetleri.",
+      "en": "Container transport between ports and industrial zones, warehousing and bonded storage.",
+      "sr": "Prevoz kontejnera između luka i industrijskih zona, skladištenje i carinsko skladištenje."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Alker Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "İstanbul",
+    "location": "Karayolları Mah., 619. Sok. No:8/A, Gaziosmanpaşa, İstanbul",
+    "phone": "+90 532 775 91 28",
+    "email": "alkermobilya@gmail.com",
+    "website": "https://alkermobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alkermobilya.com/images/services/ozel-olcu-tv-unitesi-01.webp",
+    "services": {
+      "tr": "Konut ve konaklama projeleri için özel ölçü mobilya, dolap ve TV ünitesi üretimi ve montajı.",
+      "en": "Makes and installs made-to-measure furniture, wardrobes and TV units for residential and hospitality projects.",
+      "sr": "Izrađuje i montira nameštaj po meri, ormare i TV elemente za stambene i ugostiteljske projekte."
+    }
+  },
+  {
+    "name": "Ölmez Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sakarya",
+    "location": "Karaçam Köyü, Kestanelik Mevkii, Adapazarı, Sakarya",
+    "phone": "+90 264 319 33 73",
+    "email": "olmez@olmezcelik.com.tr",
+    "website": "https://www.olmezcelik.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.olmezcelik.com/assets/img/g/fabrikamiz/03.webp",
+    "services": {
+      "tr": "Fabrika, depo ve ticari binalar için çelik konstrüksiyon tasarımı, imalatı ve montajı.",
+      "en": "Designs, fabricates and installs steel structures for industrial, warehouse and commercial buildings.",
+      "sr": "Projektuje, izrađuje i montira čelične konstrukcije za industrijske objekte, skladišta i poslovne zgrade."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Mima Tarım",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Gaziantep",
+    "location": "Nizip OSB, Doğrular, 3. Cad. No:9, Nizip, Gaziantep",
+    "phone": "+90 342 554 21 11",
+    "email": "info@mimatarim.com.tr",
+    "website": "https://mimatarim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://media.mimatarim.com.tr/cdn-cgi/image/width%3D1200%2Cquality%3D75%2Cformat%3Dauto%2Cfit%3Dscale-down/media/slides/7AUYIPhEctDevNQTjfLs/1772702315523_9_.webp",
+    "services": {
+      "tr": "Antep fıstığı işleme ve paketleme, mısır cipsi ve protein bar üretimi.",
+      "en": "Processes and packages pistachios and makes corn chips and protein bars.",
+      "sr": "Prerađuje i pakuje pistaće i proizvodi kukuruzni čips i proteinske pločice."
+    }
+  },
+  {
+    "name": "AS Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Malatya",
+    "location": "Çavuşoğlu Mah., Buhara Bulv. No:200/A, Yeşilyurt, Malatya",
+    "phone": "+90 422 322 21 19",
+    "email": "asbranda@outlook.com.tr",
+    "website": "https://www.asbranda.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.asbranda.com.tr/media/seffaf-branda.webp",
+    "services": {
+      "tr": "Çadır, branda, körüklü tente ve şeffaf dış mekân kapamalarının imalatı ve kurulumu.",
+      "en": "Makes and installs tents, tarpaulins, retractable hood awnings and clear outdoor enclosures.",
+      "sr": "Izrađuje i montira šatore, cerade, sklopive kupolaste tende i providne spoljne pregrade."
+    }
+  },
+  {
+    "name": "Adana Can Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Adana",
+    "location": "Mıdık Mah., Murat Gülten Petrol karşısı, Seyhan, Adana",
+    "phone": "+90 545 518 18 44",
+    "email": "",
+    "website": "https://www.adanacantente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adanacantente.com/uploads/projects/2022/06/pergola-tente-adana-otomatik-tente-elektrikli-tente-adana-7af52397.jpg",
+    "services": {
+      "tr": "Pergola, mafsallı ve körüklü tente sistemlerinin imalatı ve montajı.",
+      "en": "Manufactures and installs pergolas, folding-arm awnings and hood awnings.",
+      "sr": "Izrađuje i montira pergole, tende sa zglobnim rukama i kupolaste tende."
+    }
   }
 ]
