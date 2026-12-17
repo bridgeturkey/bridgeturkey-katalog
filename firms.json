@@ -31001,5 +31001,80 @@
       "en": "Manufacture of sofas and seating sets, including wooden frames and upholstery.",
       "sr": "Proizvodnja sofa i garnitura za sedenje, uključujući drvene ramove i tapaciranje."
     }
+  },
+  {
+    "name": "Orçay Ortaköy Çay",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Rize",
+    "location": "Hazar Mah. İkizdere Cad. No:30/A, İyidere, Rize",
+    "phone": "+90 464 325 10 55",
+    "email": "info@orcay.com.tr",
+    "website": "https://orcay.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://orcay.com.tr/themes/vitrin/img/iyidere.jpg",
+    "services": {
+      "tr": "Rize’de yaş çayı işleyerek siyah, yeşil ve beyaz çay üretir.",
+      "en": "Processes fresh tea leaves in Rize and produces black, green and white tea.",
+      "sr": "U Rizeu prerađuje sveže listove i proizvodi crni, zeleni i beli čaj."
+    }
+  },
+  {
+    "name": "Aslı Fidancılık Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Denizli",
+    "location": "Ankara Yolu 10. km, Akkale, Pamukkale, Denizli",
+    "phone": "+90 258 267 17 43",
+    "email": "info@aslifidancilik.com",
+    "website": "https://www.aslifidancilik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aslifidancilik.com.tr/uploads/images/Gallery/foto-galeri/g%C3%BCne%C5%9F%20enerjili%20park%20%28Tavas%29.JPG",
+    "services": {
+      "tr": "Park ve bahçeler için peyzaj tasarımı, uygulama, bitkilendirme ve sulama projeleri yürütür.",
+      "en": "Designs and installs landscaping, planting and irrigation for parks and gardens.",
+      "sr": "Projektuje i izvodi uređenje, sadnju i navodnjavanje parkova i vrtova."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Platin Bahçe ve Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Denizli",
+    "location": "Saraylar Mah. Cumhuriyet/2 Cad. No:21/C, Merkezefendi, Denizli",
+    "phone": "+90 258 241 27 72",
+    "email": "",
+    "website": "https://www.platinilac.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.platinilac.com/img/portfolio/peyzaj%20%284%29.jpg",
+    "services": {
+      "tr": "Konut, site ve işletmeler için bahçe düzenleme, bitkilendirme ve peyzaj uygulamaları yapar.",
+      "en": "Provides garden landscaping and planting for homes, residential developments and businesses.",
+      "sr": "Uređuje vrtove i izvodi sadnju za kuće, stambene komplekse i poslovne objekte."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "AHD Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Denizli",
+    "location": "Denizli",
+    "phone": "+90 533 745 74 51",
+    "email": "",
+    "website": "https://ahdpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ahdpeyzaj.com/images/home/Ahd-peyzaj-havuz-ve-cim.jpg",
+    "services": {
+      "tr": "Bahçe düzenleme, rulo çim uygulaması, otomatik sulama ve bahçe bakımı hizmetleri sunar.",
+      "en": "Provides landscaping, turf installation, automatic irrigation and garden maintenance.",
+      "sr": "Pruža uređenje vrtova, postavljanje travnog busena, automatsko navodnjavanje i održavanje."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

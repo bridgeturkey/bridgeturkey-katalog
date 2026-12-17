@@ -42079,5 +42079,65 @@
         "source": "https://larsamobilya.com/fabrikamiz/"
       }
     ]
+  },
+  "orcay ortakoy cay|orcay.com.tr": {
+    "kind": "project",
+    "source": "https://orcay.com.tr/uretim/u-tes",
+    "photos": [
+      {
+        "src": "https://orcay.com.tr/themes/vitrin/img/iyidere.jpg",
+        "source": "https://orcay.com.tr/uretim/u-tes"
+      }
+    ]
+  },
+  "asli fidancilik peyzaj|aslifidancilik.com.tr": {
+    "kind": "project",
+    "source": "https://www.aslifidancilik.com.tr/index.php?page=foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.aslifidancilik.com.tr/uploads/images/Gallery/foto-galeri/g%C3%BCne%C5%9F%20enerjili%20park%20%28Tavas%29.JPG",
+        "source": "https://www.aslifidancilik.com.tr/index.php?page=foto-galeri"
+      },
+      {
+        "src": "https://www.aslifidancilik.com.tr/uploads/images/Gallery/foto-galeri/denizli%20garaj%202.JPG",
+        "source": "https://www.aslifidancilik.com.tr/index.php?page=foto-galeri"
+      },
+      {
+        "src": "https://www.aslifidancilik.com.tr/uploads/images/Gallery/foto-galeri/IMG_0379.JPG",
+        "source": "https://www.aslifidancilik.com.tr/index.php?page=foto-galeri"
+      }
+    ]
+  },
+  "platin bahce ve peyzaj|platinilac.com": {
+    "kind": "project",
+    "source": "https://www.platinilac.com/galeri.asp",
+    "photos": [
+      {
+        "src": "https://www.platinilac.com/img/portfolio/peyzaj%20%284%29.jpg",
+        "source": "https://www.platinilac.com/galeri.asp"
+      },
+      {
+        "src": "https://www.platinilac.com/img/portfolio/peyzaj%20%287%29.jpg",
+        "source": "https://www.platinilac.com/galeri.asp"
+      },
+      {
+        "src": "https://www.platinilac.com/img/portfolio/peyzaj%20%289%29.jpg",
+        "source": "https://www.platinilac.com/galeri.asp"
+      }
+    ]
+  },
+  "ahd peyzaj|ahdpeyzaj.com": {
+    "kind": "project",
+    "source": "https://ahdpeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://ahdpeyzaj.com/images/home/Ahd-peyzaj-havuz-ve-cim.jpg",
+        "source": "https://ahdpeyzaj.com/"
+      },
+      {
+        "src": "https://ahdpeyzaj.com/images/home/Ahd-peyzaj-yuruyus-yolu.jpg",
+        "source": "https://ahdpeyzaj.com/"
+      }
+    ]
   }
 }
