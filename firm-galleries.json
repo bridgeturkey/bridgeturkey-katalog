@@ -41543,5 +41543,67 @@
         "source": "https://www.comerttarim.com/galeri"
       }
     ]
+  },
+  "aka rent a car · erzincan|akarentacar.com.tr": {
+    "kind": "project",
+    "source": "https://akarentacar.com.tr/ofisler/",
+    "photos": [
+      {
+        "src": "https://trcoma-pangodeah.savviihq.com/wp-content/uploads/2026/09/aka-erzincan-ofis.jpg",
+        "source": "https://akarentacar.com.tr/ofisler/"
+      }
+    ]
+  },
+  "alemdar sogutma|alemdarcooling.com": {
+    "kind": "project",
+    "source": "https://alemdarcooling.com/projects/",
+    "photos": [
+      {
+        "src": "https://alemdarcooling.com/wp-content/uploads/2023/04/aachen-project-2.webp",
+        "source": "https://alemdarcooling.com/projects/"
+      },
+      {
+        "src": "https://alemdarcooling.com/wp-content/uploads/2023/04/aachen-project-4.webp",
+        "source": "https://alemdarcooling.com/projects/"
+      },
+      {
+        "src": "https://alemdarcooling.com/wp-content/uploads/2023/04/aachen-project-5.webp",
+        "source": "https://alemdarcooling.com/projects/"
+      }
+    ]
+  },
+  "sakarya fidan|sbbfidan.com.tr": {
+    "kind": "project",
+    "source": "https://sbbfidan.com.tr/#projelerimiz",
+    "photos": [
+      {
+        "src": "https://sbbfidan.com.tr/resim/proje1.jpg",
+        "source": "https://sbbfidan.com.tr/#projelerimiz"
+      }
+    ]
+  },
+  "balikesir kepenk|balikesirkepenk.com": {
+    "kind": "product",
+    "source": "https://www.balikesirkepenk.com/",
+    "photos": [
+      {
+        "src": "https://www.balikesirkepenk.com/wp-content/uploads/2026/06/balikesir-galvanizkepenk-1.jpg",
+        "source": "https://www.balikesirkepenk.com/"
+      }
+    ]
+  },
+  "zenthra bilisim|zenthrabilisim.com": {
+    "kind": "product",
+    "source": "https://www.zenthrabilisim.com/#projects",
+    "photos": [
+      {
+        "src": "https://www.zenthrabilisim.com/erp.png",
+        "source": "https://www.zenthrabilisim.com/#projects"
+      },
+      {
+        "src": "https://www.zenthrabilisim.com/depo-live.png",
+        "source": "https://www.zenthrabilisim.com/#projects"
+      }
+    ]
   }
 }

@@ -30287,5 +30287,101 @@
       "en": "Supplies agricultural machinery and equipment for soil preparation, harvesting and livestock farming.",
       "sr": "Isporučuje poljoprivredne mašine i opremu za obradu zemljišta, žetvu i stočarstvo."
     }
+  },
+  {
+    "name": "AKA Rent a Car · Erzincan",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Erzincan",
+    "location": "Atatürk Mah. Fevzipaşa Cad. No:51/A, Merkez, Erzincan",
+    "phone": "+90 532 062 98 24",
+    "email": "",
+    "website": "https://akarentacar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://trcoma-pangodeah.savviihq.com/wp-content/uploads/2026/09/aka-erzincan-ofis.jpg",
+    "services": {
+      "tr": "Erzincan merkez ofisinden araç kiralama ve havalimanında teslim hizmeti verir.",
+      "en": "Offers vehicle rentals from its Erzincan city office and airport delivery.",
+      "sr": "Nudi iznajmljivanje vozila iz kancelarije u centru Erzindžana i isporuku na aerodromu."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Alemdar Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Samsun",
+    "location": "Vali Erdoğan Cebeci Bulv. No:37, Tekkeköy, Samsun",
+    "phone": "+90 362 266 74 30",
+    "email": "info@alemdarcooling.com",
+    "website": "https://alemdarcooling.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alemdarcooling.com/wp-content/uploads/2023/04/aachen-project-2.webp",
+    "services": {
+      "tr": "Soğuk oda, soğutma sistemleri ve endüstriyel mutfak ekipmanları üretir.",
+      "en": "Manufactures cold rooms, refrigeration systems and commercial kitchen equipment.",
+      "sr": "Proizvodi rashladne komore, rashladne sisteme i opremu za profesionalne kuhinje."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Sakarya Fidan",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Sakarya",
+    "location": "Yanık Mah. Meşelik Sok. No:1, Sapanca, Sakarya",
+    "phone": "+90 533 028 70 54",
+    "email": "bilgi@sbbfidan.com.tr",
+    "website": "https://sbbfidan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sbbfidan.com.tr/resim/proje1.jpg",
+    "services": {
+      "tr": "Peyzaj uygulamaları, otomatik sulama ve süs bitkisi üretimi yapar.",
+      "en": "Delivers landscaping and irrigation projects and grows ornamental plants.",
+      "sr": "Izvodi radove na uređenju zelenih površina i navodnjavanju i uzgaja ukrasno bilje."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Balıkesir Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Balıkesir",
+    "location": "Paşaalanı Mah. 417. Sok. No:6–8, Karesi, Balıkesir",
+    "phone": "+90 266 239 87 87",
+    "email": "info@balikesirkepenk.com",
+    "website": "https://www.balikesirkepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.balikesirkepenk.com/wp-content/uploads/2026/06/balikesir-galvanizkepenk-1.jpg",
+    "services": {
+      "tr": "Otomatik çelik kepenk, garaj kapısı ve panjur sistemleri için montaj ve servis sunar.",
+      "en": "Installs and services automatic steel shutters, garage doors and roller shutters.",
+      "sr": "Ugrađuje i servisira automatske čelične roletne, garažna vrata i rolo sisteme."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Zenthra Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Samsun",
+    "location": "Atakent Mah. Atakent Bulv., Atakum, Samsun",
+    "phone": "+90 531 580 07 53",
+    "email": "info@zenthrabilisim.com",
+    "website": "https://www.zenthrabilisim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zenthrabilisim.com/erp.png",
+    "services": {
+      "tr": "ERP, depo ve stok yönetimi yazılımları geliştirir; kurumsal BT desteği sunar.",
+      "en": "Develops ERP, warehouse and inventory software and provides business IT support.",
+      "sr": "Razvija ERP i softver za skladište i zalihe i pruža poslovnu IT podršku."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]
