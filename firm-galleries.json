@@ -41669,5 +41669,97 @@
         "source": "https://www.onurdoor.com/hakkimizda/"
       }
     ]
+  },
+  "ozler lojistik|ozlerlojistik.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozlerlojistik.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.ozlerlojistik.com.tr/wp-content/uploads/2020/09/ozler-lojistik-drone-2-min-min-scaled.jpg",
+        "source": "https://www.ozlerlojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.ozlerlojistik.com.tr/wp-content/uploads/2020/09/ozler-karayolu-tasimaciligi-2-min.jpg",
+        "source": "https://www.ozlerlojistik.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.ozlerlojistik.com.tr/wp-content/uploads/2020/09/ozler-slider-depo.jpg",
+        "source": "https://www.ozlerlojistik.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "dogus nakliyat|dogusnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://dogusnakliyat.com.tr/gallery.html",
+    "photos": [
+      {
+        "src": "https://dogusnakliyat.com.tr/img/galeri/dogus-nakliyat-mercedes-actros-ozmal-filosu.webp",
+        "source": "https://dogusnakliyat.com.tr/gallery.html"
+      },
+      {
+        "src": "https://dogusnakliyat.com.tr/img/galeri/dogus-nakliyat-tirsan-konteyner-tasima-sasisi.webp",
+        "source": "https://dogusnakliyat.com.tr/gallery.html"
+      },
+      {
+        "src": "https://dogusnakliyat.com.tr/img/galeri/dogus-nakliyat-lowbed-silo-tank-tasimaciligi.webp",
+        "source": "https://dogusnakliyat.com.tr/gallery.html"
+      }
+    ]
+  },
+  "sppauto · agir ticari fren sistemleri|sppautomotive.com": {
+    "kind": "project",
+    "source": "https://sppautomotive.com/gallery",
+    "photos": [
+      {
+        "src": "https://sppautomotive.com/uploads/gallery/gallery-20260829-235759-c230612b.webp",
+        "source": "https://sppautomotive.com/gallery"
+      },
+      {
+        "src": "https://sppautomotive.com/uploads/gallery/gallery-20260829-235820-2c109314.webp",
+        "source": "https://sppautomotive.com/gallery"
+      },
+      {
+        "src": "https://sppautomotive.com/uploads/gallery/gallery-20260829-235324-aa4f2f8a.webp",
+        "source": "https://sppautomotive.com/gallery"
+      }
+    ]
+  },
+  "sah group|sahgroup.net": {
+    "kind": "project",
+    "source": "https://www.sahgroup.net/",
+    "photos": [
+      {
+        "src": "https://www.sahgroup.net/wp-content/uploads/2024/09/sah-duzce-universitesi-stadyumu-1.jpg",
+        "source": "https://www.sahgroup.net/"
+      },
+      {
+        "src": "https://www.sahgroup.net/wp-content/uploads/2024/09/sah-edirne-tunca-koprusu-2.jpg",
+        "source": "https://www.sahgroup.net/"
+      },
+      {
+        "src": "https://www.sahgroup.net/wp-content/uploads/2024/08/Sah_Group_Muze_Gazhane-28.jpeg",
+        "source": "https://www.sahgroup.net/"
+      }
+    ]
+  },
+  "enver reklam|enverreklam.com": {
+    "kind": "project",
+    "source": "https://enverreklam.com/",
+    "photos": [
+      {
+        "src": "https://enverreklam.com/img/1440/images/anasayfa/montaj.webp",
+        "source": "https://enverreklam.com/"
+      }
+    ]
+  },
+  "ptm project|ptmproje.com": {
+    "kind": "project",
+    "source": "https://www.ptmproje.com/tr/",
+    "photos": [
+      {
+        "src": "https://www.ptmproje.com/wp-content/uploads/2026/10/PHOTO-2025-11-18-12-28-38-3-1024x682.jpg",
+        "source": "https://www.ptmproje.com/tr/"
+      }
+    ]
   }
 }

@@ -30459,5 +30459,117 @@
       "sr": "Proizvodi lakirana, melaminska, PVC, drvena i čelična vrata."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Özler Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Hatay",
+    "location": "Güzelçay Mah. Ş. Pilot Teğmen Cahit Tütüncü Cad. No:3, İskenderun, Hatay",
+    "phone": "+90 326 613 48 59",
+    "email": "ozler@ozlerlojistik.com.tr",
+    "website": "https://www.ozlerlojistik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozlerlojistik.com.tr/wp-content/uploads/2020/09/ozler-lojistik-drone-2-min-min-scaled.jpg",
+    "services": {
+      "tr": "Gümrüklü antrepo, liman hizmetleri ve kara yolu taşımacılığı.",
+      "en": "Bonded warehousing, port services and road freight.",
+      "sr": "Carinsko skladištenje, lučke usluge i drumski prevoz tereta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Doğuş Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kocaeli",
+    "location": "Kayapınar Mah. No:32, Dilovası, Kocaeli",
+    "phone": "+90 533 379 04 41",
+    "email": "info@dogusnakliyat.com.tr",
+    "website": "https://dogusnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dogusnakliyat.com.tr/img/galeri/dogus-nakliyat-mercedes-actros-ozmal-filosu.webp",
+    "services": {
+      "tr": "Konteyner ve izotank taşımacılığı ile lowbed araçlarla ağır proje taşımacılığı.",
+      "en": "Container and isotank transport, plus heavy project cargo on low-bed trailers.",
+      "sr": "Prevoz kontejnera i izotankova i transport teškog projektnog tereta niskopodnim prikolicama."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Sppauto · Ağır Ticari Fren Sistemleri",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. 10607. Sk. No:25, Karatay, Konya",
+    "phone": "+90 332 342 38 76",
+    "email": "export@sppautomotive.com",
+    "website": "https://sppautomotive.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sppautomotive.com/uploads/gallery/gallery-20260829-235759-c230612b.webp",
+    "services": {
+      "tr": "Ağır ticari araçlar için fren kaliperleri ve kaliper tamir takımları üretimi.",
+      "en": "Manufactures brake calipers and caliper repair kits for heavy commercial vehicles.",
+      "sr": "Proizvodnja kočionih čeljusti i kompleta za popravku čeljusti za teška komercijalna vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Şah Group",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Malıköy Başkent OSB Mah. 19. Cad. No:8, Sincan, Ankara",
+    "phone": "+90 216 459 86 26",
+    "email": "info@sahgroup.net",
+    "website": "https://www.sahgroup.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sahgroup.net/wp-content/uploads/2024/09/sah-duzce-universitesi-stadyumu-1.jpg",
+    "services": {
+      "tr": "Spor tesisleri, tarihî yapılar ve açık alanlar için aydınlatma projeleri.",
+      "en": "Lighting projects for sports facilities, historic structures and outdoor spaces.",
+      "sr": "Projekti osvetljenja za sportske objekte, istorijske građevine i otvorene prostore."
+    }
+  },
+  {
+    "name": "Enver Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bartın",
+    "location": "Orta Mah. Hendekyanı Cad. No:438, Merkez, Bartın",
+    "phone": "+90 530 933 16 74",
+    "email": "info@enverreklam.com",
+    "website": "https://enverreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://enverreklam.com/img/1440/images/anasayfa/montaj.webp",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela üretimi ve montajı, dijital baskı ve lazer kesim.",
+      "en": "Illuminated and non-illuminated sign production and installation, digital printing and laser cutting.",
+      "sr": "Izrada i montaža svetlećih i nesvetlećih natpisa, digitalna štampa i lasersko sečenje."
+    }
+  },
+  {
+    "name": "Ptm Project",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Trabzon",
+    "location": "Devlet Sahilyolu Cad. No:401/A, Ortahisar, Trabzon",
+    "phone": "",
+    "email": "ptm@ptmproje.com",
+    "website": "https://www.ptmproje.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ptmproje.com/wp-content/uploads/2026/10/PHOTO-2025-11-18-12-28-38-3-1024x682.jpg",
+    "services": {
+      "tr": "Peyzaj mimarlığı, kamusal park ve bahçe tasarımı.",
+      "en": "Landscape architecture, public park and garden design.",
+      "sr": "Pejzažna arhitektura i projektovanje javnih parkova i vrtova."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]
