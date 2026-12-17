@@ -41023,5 +41023,115 @@
         "source": "https://technicalsign.com.tr/"
       }
     ]
+  },
+  "caglayan plastik ambalaj|caglayanambalaj.com.tr": {
+    "kind": "product",
+    "source": "https://caglayanambalaj.com.tr/",
+    "photos": [
+      {
+        "src": "https://caglayanambalaj.com.tr/assets/images/shop/bal_kabi_1.jpg",
+        "source": "https://caglayanambalaj.com.tr/"
+      },
+      {
+        "src": "https://caglayanambalaj.com.tr/assets/images/shop/sutlac_kasesi_1.jpg",
+        "source": "https://caglayanambalaj.com.tr/"
+      },
+      {
+        "src": "https://caglayanambalaj.com.tr/assets/images/shop/23022023-163f72ee7e6950.jpeg",
+        "source": "https://caglayanambalaj.com.tr/"
+      }
+    ]
+  },
+  "global aydinlatma|globalaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://globalaydinlatma.com.tr/",
+    "photos": [
+      {
+        "src": "https://globalaydinlatma.com.tr/depo/projeler/untitled-2_0002_kayakapi_yOSw.jpg",
+        "source": "https://globalaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://globalaydinlatma.com.tr/depo/projeler/untitled-2_0001_ottoman_2MTE.jpg",
+        "source": "https://globalaydinlatma.com.tr/"
+      }
+    ]
+  },
+  "guler nakliyat ve lojistik|gulernakliyat.com": {
+    "kind": "project",
+    "source": "https://gulernakliyat.com/galeri/",
+    "photos": [
+      {
+        "src": "https://gulernakliyat.com/wp-content/uploads/2026/04/filo2.jpeg",
+        "source": "https://gulernakliyat.com/galeri/"
+      },
+      {
+        "src": "https://gulernakliyat.com/wp-content/uploads/2026/04/filo.1.jpeg",
+        "source": "https://gulernakliyat.com/galeri/"
+      },
+      {
+        "src": "https://gulernakliyat.com/wp-content/uploads/2026/04/image3.jpeg",
+        "source": "https://gulernakliyat.com/galeri/"
+      }
+    ]
+  },
+  "yetkin reklam|yetkinreklam.com": {
+    "kind": "project",
+    "source": "https://www.yetkinreklam.com/5-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.yetkinreklam.com/resimler/rx9dsj5gv8wh.jpg",
+        "source": "https://www.yetkinreklam.com/5-galeri.html"
+      },
+      {
+        "src": "https://www.yetkinreklam.com/resimler/1ez3mlb20ptx.jpg",
+        "source": "https://www.yetkinreklam.com/5-galeri.html"
+      },
+      {
+        "src": "https://www.yetkinreklam.com/resimler/3afbj6ts5v8c.jpg",
+        "source": "https://www.yetkinreklam.com/5-galeri.html"
+      }
+    ]
+  },
+  "ayd aydinlatma|aydinlatmadiregiimalati.com": {
+    "kind": "project",
+    "source": "https://aydinlatmadiregiimalati.com/referanslar.html",
+    "photos": [
+      {
+        "src": "https://aydinlatmadiregiimalati.com/assets/img/agac-aydinlatma-projesi.webp",
+        "source": "https://aydinlatmadiregiimalati.com/referanslar.html"
+      },
+      {
+        "src": "https://aydinlatmadiregiimalati.com/assets/img/modern-yuruyus-yolu-diregi.webp",
+        "source": "https://aydinlatmadiregiimalati.com/referanslar.html"
+      }
+    ]
+  },
+  "usta mimarlik|ustamimarlik.com": {
+    "kind": "project",
+    "source": "https://www.ustamimarlik.com/projelerimiz.html",
+    "photos": [
+      {
+        "src": "https://www.ustamimarlik.com/storage/themes/HZT3T/assets/images/projects/samsun-cerrahi-aletler-muzesi-1.webp",
+        "source": "https://www.ustamimarlik.com/projelerimiz.html"
+      },
+      {
+        "src": "https://www.ustamimarlik.com/storage/themes/HZT3T/assets/images/projects/samsun-ladik-koy-enstitusu-1.webp",
+        "source": "https://www.ustamimarlik.com/projelerimiz.html"
+      },
+      {
+        "src": "https://www.ustamimarlik.com/storage/themes/HZT3T/assets/images/projects/canakkale-buyuk-anafartalar-camii-1.webp",
+        "source": "https://www.ustamimarlik.com/projelerimiz.html"
+      }
+    ]
+  },
+  "kariyer mutfak|kariyermutfak.com": {
+    "kind": "project",
+    "source": "https://www.kariyermutfak.com/blog/icerik/kajja-cafe-kayseri-projesi",
+    "photos": [
+      {
+        "src": "https://static.ticimax.cloud/3562/uploads/dosyalar/blog/kajja2.jpeg",
+        "source": "https://www.kariyermutfak.com/blog/icerik/kajja-cafe-kayseri-projesi"
+      }
+    ]
   }
 }

@@ -29659,5 +29659,135 @@
       "en": "Makes and installs facade signs, illuminated signs and indoor branding.",
       "sr": "Izrađuje i montira fasadne natpise, svetleće reklame i unutrašnje oznake brendova."
     }
+  },
+  {
+    "name": "Çağlayan Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Afyonkarahisar",
+    "location": "OSB 1. Cad. 3. Sok. No:8, Merkez, Afyonkarahisar",
+    "phone": "+90 272 222 25 25",
+    "email": "info@caglayanambalaj.com.tr",
+    "website": "https://caglayanambalaj.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://caglayanambalaj.com.tr/assets/images/shop/bal_kabi_1.jpg",
+    "services": {
+      "tr": "Gıda servisi için plastik kap, tabak ve çatal-kaşık gibi ambalaj ve servis ürünleri üretir.",
+      "en": "Makes plastic containers, plates and cutlery for food packaging and service.",
+      "sr": "Proizvodi plastične posude, tanjire i pribor za pakovanje i posluživanje hrane."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Global Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kayseri",
+    "location": "Mimarsinan Organize Sanayi Bölgesi 10. Cad. No:13/B, Melikgazi, Kayseri",
+    "phone": "+90 352 231 11 31",
+    "email": "info@globalaydinlatma.com",
+    "website": "https://globalaydinlatma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://globalaydinlatma.com.tr/depo/projeler/untitled-2_0002_kayakapi_yOSw.jpg",
+    "services": {
+      "tr": "Otel, fabrika ve diğer ticari projeler için iç ve dış mekân aydınlatma ürünleri tedarik eder.",
+      "en": "Supplies indoor and outdoor lighting for hotels, factories and other commercial projects.",
+      "sr": "Snabdeva hotele, fabrike i druge poslovne projekte unutrašnjom i spoljašnjom rasvetom."
+    }
+  },
+  {
+    "name": "Güler Nakliyat ve Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İstanbul",
+    "location": "Barbaros Mah. Akzambak Sok., Uphill Court Sitesi B1 Blok No:79, Ataşehir, İstanbul",
+    "phone": "+90 216 342 33 85",
+    "email": "info@gulernakliyat.com",
+    "website": "https://gulernakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulernakliyat.com/wp-content/uploads/2026/04/filo2.jpeg",
+    "services": {
+      "tr": "Yurt içi yük taşımacılığı, depolama ve planlı toplama-dağıtım hizmeti verir.",
+      "en": "Provides domestic freight transport, warehousing and scheduled collection and distribution.",
+      "sr": "Pruža usluge domaćeg teretnog prevoza, skladištenja i planirane distribucije."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Yetkin Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Fevzi Çakmak Mah. 2005 Sok. No:62/A, Bağcılar, İstanbul",
+    "phone": "+90 535 680 69 88",
+    "email": "yetkinreklam61@gmail.com",
+    "website": "https://www.yetkinreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yetkinreklam.com/resimler/rx9dsj5gv8wh.jpg",
+    "services": {
+      "tr": "Işıklı tabela, krom ve pleksi kutu harf üretimi ile dijital baskı hizmeti sunar.",
+      "en": "Makes illuminated signs and chrome or acrylic channel letters, and offers digital printing.",
+      "sr": "Izrađuje svetleće reklame i reljefna slova od hroma i akrila i nudi digitalnu štampu."
+    }
+  },
+  {
+    "name": "AYD Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Bursa",
+    "location": "Alemdar Mah. Dr. Sadık Ahmet Cad. No:321/B, Osmangazi, Bursa",
+    "phone": "+90 532 760 11 29",
+    "email": "",
+    "website": "https://aydinlatmadiregiimalati.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aydinlatmadiregiimalati.com/assets/img/agac-aydinlatma-projesi.webp",
+    "services": {
+      "tr": "Park, bahçe ve meydanlar için dekoratif aydınlatma direkleri üretir.",
+      "en": "Makes decorative lighting poles for parks, gardens and public squares.",
+      "sr": "Proizvodi dekorativne stubove javne rasvete za parkove, vrtove i trgove."
+    }
+  },
+  {
+    "name": "Usta Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Selimiye Mah. Harem İskele Cad. No:13/2, Üsküdar, İstanbul",
+    "phone": "+90 532 545 18 26",
+    "email": "info@ustamimarlik.com",
+    "website": "https://www.ustamimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ustamimarlik.com/storage/themes/HZT3T/assets/images/projects/samsun-cerrahi-aletler-muzesi-1.webp",
+    "services": {
+      "tr": "Tarihi yapılar için rölöve, restitüsyon ve restorasyon projeleri hazırlar.",
+      "en": "Prepares measured surveys, architectural restitution and restoration projects for historic buildings.",
+      "sr": "Priprema arhitektonske snimke, restituciju i projekte restauracije istorijskih objekata."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Kariyer Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Denizli",
+    "location": "Bozburun Mah. 7134 Sok. No:5, Merkezefendi, Denizli",
+    "phone": "+90 539 968 99 47",
+    "email": "musterihizmetleri@kariyermutfak.com",
+    "website": "https://www.kariyermutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.ticimax.cloud/3562/uploads/dosyalar/blog/kajja2.jpeg",
+    "services": {
+      "tr": "Kafe ve restoranlar için endüstriyel mutfak ekipmanları tedarik eder ve mutfak projeleri yürütür.",
+      "en": "Supplies commercial kitchen equipment and delivers kitchen projects for cafés and restaurants.",
+      "sr": "Isporučuje profesionalnu kuhinjsku opremu i realizuje kuhinjske projekte za kafiće i restorane."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
