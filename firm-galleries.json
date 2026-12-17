@@ -41133,5 +41133,89 @@
         "source": "https://www.kariyermutfak.com/blog/icerik/kajja-cafe-kayseri-projesi"
       }
     ]
+  },
+  "ramteks pamuk|ramtekspamuk.com": {
+    "kind": "project",
+    "source": "https://www.ramtekspamuk.com/",
+    "photos": [
+      {
+        "src": "https://ramtekspamuk.com/wp-content/uploads/2026/04/slidee.webp",
+        "source": "https://www.ramtekspamuk.com/"
+      }
+    ]
+  },
+  "altindas tekstil|altindas.com": {
+    "kind": "project",
+    "source": "https://www.altindas.com/tesis/iplik-uretim-tesisimiz",
+    "photos": [
+      {
+        "src": "https://www.altindas.com/upload/img//2018/10/04/d1d59ca2-7d6f-4156-87ff-3704db568f3e.jpg",
+        "source": "https://www.altindas.com/tesis/iplik-uretim-tesisimiz"
+      },
+      {
+        "src": "https://www.altindas.com/upload/img//2018/09/12/6d2eb279-cab5-41dd-a1c8-05b3af779cac.jpg",
+        "source": "https://www.altindas.com/tesis/iplik-uretim-tesisimiz"
+      },
+      {
+        "src": "https://www.altindas.com/upload/img//2018/09/11/fcb6a8b0-b98c-4187-9c79-0c9dc62a1dcc.jpg",
+        "source": "https://www.altindas.com/tesis/iplik-uretim-tesisimiz"
+      }
+    ]
+  },
+  "suthum|suthum.com": {
+    "kind": "product",
+    "source": "https://www.suthum.com/",
+    "photos": [
+      {
+        "src": "https://8gcgjdc5rxl3zxs8.public.blob.vercel-storage.com/uploads/f6f72e71-6632-4ca3-a72e-b89ca5ed678b.png",
+        "source": "https://www.suthum.com/"
+      }
+    ]
+  },
+  "eren mutfak ve banyo|erenmutfakbanyo.com": {
+    "kind": "project",
+    "source": "https://erenmutfakbanyo.com/index.php?route=gallery%2Falbum_photo",
+    "photos": [
+      {
+        "src": "https://erenmutfakbanyo.com/uploads/galeri-3.jpg",
+        "source": "https://erenmutfakbanyo.com/index.php?route=gallery%2Falbum_photo"
+      },
+      {
+        "src": "https://erenmutfakbanyo.com/uploads/galeri-2.jpg",
+        "source": "https://erenmutfakbanyo.com/index.php?route=gallery%2Falbum_photo"
+      },
+      {
+        "src": "https://erenmutfakbanyo.com/uploads/proje-yasin-eren.jpg",
+        "source": "https://erenmutfakbanyo.com/index.php?route=gallery%2Falbum_photo"
+      }
+    ]
+  },
+  "resa dekor|resadekor.com": {
+    "kind": "project",
+    "source": "https://www.resadekor.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.resadekor.com/wp-content/uploads/2021/09/mobilya-dolap-imalat-19.jpg?v=1632416675",
+        "source": "https://www.resadekor.com/galeri/"
+      },
+      {
+        "src": "https://www.resadekor.com/wp-content/uploads/2021/09/mobilya-dolap-imalat-32.jpg?v=1632416698",
+        "source": "https://www.resadekor.com/galeri/"
+      },
+      {
+        "src": "https://www.resadekor.com/wp-content/uploads/2021/09/mobilya-dolap-imalat-41.jpg?v=1632416716",
+        "source": "https://www.resadekor.com/galeri/"
+      }
+    ]
+  },
+  "tekirdag tente|tekirdagtente.com.tr": {
+    "kind": "product",
+    "source": "https://tekirdagtente.com.tr/tr/otomatik-pergola",
+    "photos": [
+      {
+        "src": "https://tekirdagtente.com.tr/img/resimler/pergola_ve_tente_67.jpeg",
+        "source": "https://tekirdagtente.com.tr/tr/otomatik-pergola"
+      }
+    ]
   }
 }

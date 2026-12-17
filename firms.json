@@ -29789,5 +29789,115 @@
       "sr": "Isporučuje profesionalnu kuhinjsku opremu i realizuje kuhinjske projekte za kafiće i restorane."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Ramteks Pamuk",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kilis",
+    "location": "Organize Sanayi Bölgesi Mah. 26. Cad. No:2, İç Kapı No:1, Merkez, Kilis",
+    "phone": "+90 532 203 22 83",
+    "email": "info@ramtekspamuk.com",
+    "website": "https://www.ramtekspamuk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ramtekspamuk.com/wp-content/uploads/2026/04/slidee.webp",
+    "services": {
+      "tr": "Kilis tesislerinde tekstil artıklarını elyafa dönüştürür ve geri dönüştürülmüş iplik üretir.",
+      "en": "Processes textile waste into fibre and manufactures recycled yarn at its Kilis facilities.",
+      "sr": "U pogonima u Kilisu prerađuje tekstilni otpad u vlakna i proizvodi reciklirano predivo."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Altındaş Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Bursa",
+    "location": "Barakfakih Mah. Vatan Cad. No:39/1–2, Kestel, Bursa",
+    "phone": "+90 224 376 15 57",
+    "email": "orme@altindas.com",
+    "website": "https://www.altindas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.altindas.com/upload/img//2018/10/04/d1d59ca2-7d6f-4156-87ff-3704db568f3e.jpg",
+    "services": {
+      "tr": "Brode ve kapitone mekik iplikleri, ayrıca raşel örme kumaş üretir.",
+      "en": "Manufactures bobbin threads for embroidery and quilting, as well as Raschel knit fabrics.",
+      "sr": "Proizvodi konac za vez i prošivanje, kao i rašel pletenine."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Süthüm",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Ardahan",
+    "location": "Kubilay Bey Mah. Oltu Cad. No:7/A, Göle, Ardahan",
+    "phone": "+90 536 564 13 75",
+    "email": "suthumdogalurunler@gmail.com",
+    "website": "https://www.suthum.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://8gcgjdc5rxl3zxs8.public.blob.vercel-storage.com/uploads/f6f72e71-6632-4ca3-a72e-b89ca5ed678b.png",
+    "services": {
+      "tr": "Göle’de kaşar peyniri, tereyağı ve diğer yöresel gıda ürünlerini satar.",
+      "en": "Sells kaşar cheese, butter and other regional foods in Göle.",
+      "sr": "U mestu Göle prodaje kašar sir, maslac i druge regionalne prehrambene proizvode."
+    }
+  },
+  {
+    "name": "Eren Mutfak ve Banyo",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kocaeli",
+    "location": "Orhangazi Mah. Necip Fazıl Cad. No:76/A, Dilovası, Kocaeli",
+    "phone": "+90 551 947 26 26",
+    "email": "info@erenmutfakbanyo.com",
+    "website": "https://erenmutfakbanyo.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erenmutfakbanyo.com/uploads/galeri-3.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak ve banyo dolapları, giyinme odaları ve iç mekân mobilyaları üretir.",
+      "en": "Makes custom kitchen and bathroom cabinets, walk-in wardrobes and interior furniture.",
+      "sr": "Izrađuje kuhinjske i kupatilske elemente, garderobere i nameštaj po meri."
+    }
+  },
+  {
+    "name": "Resa Dekor",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Ankara",
+    "location": "Ereğli Cad. Şenyüz Sok. No:10/6, Siteler, Altındağ, Ankara",
+    "phone": "+90 536 211 52 34",
+    "email": "resadekor@hotmail.com",
+    "website": "https://www.resadekor.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.resadekor.com/wp-content/uploads/2021/09/mobilya-dolap-imalat-19.jpg?v=1632416675",
+    "services": {
+      "tr": "Özel ölçü mutfak dolabı, gardırop ve ev mobilyası imalatı yapar.",
+      "en": "Makes fitted kitchens, wardrobes and household furniture to measure.",
+      "sr": "Izrađuje kuhinjske elemente, plakare i kućni nameštaj po meri."
+    }
+  },
+  {
+    "name": "Tekirdağ Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Tekirdağ",
+    "location": "Şeyhsinan Mah. Arpalık 2. Sok. No:50, Çorlu, Tekirdağ",
+    "phone": "+90 282 651 41 40",
+    "email": "",
+    "website": "https://tekirdagtente.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tekirdagtente.com.tr/img/resimler/pergola_ve_tente_67.jpeg",
+    "services": {
+      "tr": "Otomatik pergola, mafsallı tente ve dış mekân gölgelendirme sistemleri üretir.",
+      "en": "Makes motorised pergolas, retractable awnings and outdoor shading systems.",
+      "sr": "Proizvodi motorizovane pergole, zglobne tende i sisteme za zasenjivanje na otvorenom."
+    }
   }
 ]
