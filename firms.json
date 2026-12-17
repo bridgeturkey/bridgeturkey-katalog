@@ -31619,5 +31619,137 @@
       "sr": "Proizvodnja i montaža čeličnih, sobnih i ulaznih vrata za zgrade."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Hondor Oto Paspas",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Balıkesir",
+    "location": "Bandırma Yolu Üzeri Tuzakçı Girişi No:1, Gönen, Balıkesir",
+    "phone": "+90 212 538 20 38",
+    "email": "info@hondor.com.tr",
+    "website": "https://hondor.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hondor.com.tr/wp-content/uploads/2023/03/Hondor-Fabrika-1.png",
+    "services": {
+      "tr": "Gönen tesisinde araçlara özel kauçuk paspas üretimi.",
+      "en": "Vehicle-specific rubber floor mats manufactured at the Gönen facility.",
+      "sr": "Proizvodnja gumenih patosnica po modelu vozila u pogonu u Gönen-u."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Şahin Otomotiv · Balıkesir",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Balıkesir",
+    "location": "Gaziosmanpaşa Mah. Balıkesir OSB 7. Cad. No:22/1, Altıeylül, Balıkesir",
+    "phone": "+90 266 246 22 11",
+    "email": "",
+    "website": "https://www.sahinotomotiv.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sahinotomotiv.com/images/facility/balikesir-aerial.jpg",
+    "services": {
+      "tr": "Binek ve hafif ticari araç yedek parçalarının toptan tedariki ve dağıtımı.",
+      "en": "Wholesale sourcing and distribution of passenger and light commercial vehicle parts.",
+      "sr": "Veleprodajna nabavka i distribucija rezervnih delova za putnička i laka komercijalna vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Esas Oto Kiralama · Yalova",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Yalova",
+    "location": "Fevzi Çakmak Mah. Cumhuriyet Cad. Yıldız Sok. No:8/B, Merkez, Yalova",
+    "phone": "+90 226 811 32 33",
+    "email": "esasgroup@outlook.com",
+    "website": "https://www.esasotokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.esasotokiralama.com/wp-content/uploads/2023/01/HONDA-CITY-2022-KAHVERENGi-620x334.jpg",
+    "services": {
+      "tr": "Yalova Merkez ofisinden binek araç kiralama.",
+      "en": "Passenger car rental from the Yalova city centre office.",
+      "sr": "Iznajmljivanje putničkih automobila u poslovnici u centru Jalove."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Kavi Oto Servis Ekipmanları",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "İstanbul",
+    "location": "İkitelli OSB Mah. Heskop Sanayi Sitesi M6 Blok No:109, Başakşehir, İstanbul",
+    "phone": "+90 212 549 06 53",
+    "email": "info@kavioto.com.tr",
+    "website": "https://www.kavioto.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kavioto.com.tr/wp-content/uploads/2022/10/1-4.jpeg",
+    "services": {
+      "tr": "Oto servisleri için iki ve dört sütunlu araç liftleri ile makaslı liftler.",
+      "en": "Two-post, four-post and scissor vehicle lifts for automotive workshops.",
+      "sr": "Dvostubne, četvorostubne i makazaste dizalice za auto-servise."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Bilecik Demir Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Bilecik",
+    "location": "Bozüyük OSB 13. Cad. No:1, Bozüyük, Bilecik",
+    "phone": "+90 228 325 44 04",
+    "email": "info@bilecikdemircelik.com.tr",
+    "website": "https://www.bilecikdemircelik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bilecikdemircelik.com.tr/wp-content/uploads/2021/02/Ga3.jpg",
+    "services": {
+      "tr": "Bozüyük tesisinde nervürlü yapı çeliği üretimi ve metal hurda geri dönüşümü.",
+      "en": "Reinforcing steel production and scrap metal recycling at the Bozüyük facility.",
+      "sr": "Proizvodnja rebrastog čelika za armiranje i reciklaža metalnog otpada u pogonu u Bozüyüku."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Işık Makina · Kütahya",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kütahya",
+    "location": "Osmangazi Mah. 53. Sok. No:2 D:N, Merkez, Kütahya",
+    "phone": "",
+    "email": "isikmakina43@gmail.com",
+    "website": "https://kutahyaisikmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kutahyaisikmakina.com/images/uploads/product-kamyon-pikap-kasalari-3e8da96b.jpeg",
+    "services": {
+      "tr": "İşletmeler için yükleme rampaları, kamyon kasaları ve özel metal imalatı.",
+      "en": "Loading ramps, truck bodies and custom metal fabrication for businesses.",
+      "sr": "Utovarne rampe, nadogradnje kamiona i izrada metalnih proizvoda po meri za preduzeća."
+    }
+  },
+  {
+    "name": "Vmg Group · Örengül Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kütahya",
+    "location": "2. Organize Sanayi Bölgesi 4. Cad. No:3, Merkez, Kütahya",
+    "phone": "+90 274 225 18 88",
+    "email": "info@vmg.com.tr",
+    "website": "https://vmg.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vmg.com.tr/wp-content/uploads/2021/11/ksa-01.jpg",
+    "services": {
+      "tr": "Endüstriyel silo, stok tankı ve hammadde taşıma sistemleri imalatı.",
+      "en": "Manufacture of industrial silos, storage tanks and bulk material handling systems.",
+      "sr": "Proizvodnja industrijskih silosa, skladišnih rezervoara i sistema za transport rasutog materijala."
+    }
   }
 ]

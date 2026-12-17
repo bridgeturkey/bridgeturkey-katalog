@@ -42549,5 +42549,103 @@
         "source": "https://artargrup.com/kapi-sistemleri"
       }
     ]
+  },
+  "hondor oto paspas|hondor.com.tr": {
+    "kind": "project",
+    "source": "https://hondor.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://hondor.com.tr/wp-content/uploads/2023/03/Hondor-Fabrika-1.png",
+        "source": "https://hondor.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "sahin otomotiv · balikesir|sahinotomotiv.com": {
+    "kind": "project",
+    "source": "https://www.sahinotomotiv.com/tr/haberler/balikesir-osb-12000-m2-ana-depo-ve-dagitim-merkezimiz-faaliyette",
+    "photos": [
+      {
+        "src": "https://www.sahinotomotiv.com/images/facility/balikesir-aerial.jpg",
+        "source": "https://www.sahinotomotiv.com/tr/haberler/balikesir-osb-12000-m2-ana-depo-ve-dagitim-merkezimiz-faaliyette"
+      },
+      {
+        "src": "https://www.sahinotomotiv.com/images/banners/warehouse-racks.jpg",
+        "source": "https://www.sahinotomotiv.com/tr/haberler/balikesir-osb-12000-m2-ana-depo-ve-dagitim-merkezimiz-faaliyette"
+      }
+    ]
+  },
+  "esas oto kiralama · yalova|esasotokiralama.com": {
+    "kind": "product",
+    "source": "https://www.esasotokiralama.com/listing/honda-city/",
+    "photos": [
+      {
+        "src": "https://www.esasotokiralama.com/wp-content/uploads/2023/01/HONDA-CITY-2022-KAHVERENGi-620x334.jpg",
+        "source": "https://www.esasotokiralama.com/listing/honda-city/"
+      }
+    ]
+  },
+  "kavi oto servis ekipmanlari|kavioto.com.tr": {
+    "kind": "project",
+    "source": "https://www.kavioto.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.kavioto.com.tr/wp-content/uploads/2022/10/1-4.jpeg",
+        "source": "https://www.kavioto.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.kavioto.com.tr/wp-content/uploads/2022/02/galeri-3.jpeg",
+        "source": "https://www.kavioto.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.kavioto.com.tr/wp-content/uploads/2022/10/1-5.jpeg",
+        "source": "https://www.kavioto.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "bilecik demir celik|bilecikdemircelik.com.tr": {
+    "kind": "project",
+    "source": "https://www.bilecikdemircelik.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.bilecikdemircelik.com.tr/wp-content/uploads/2021/02/Ga3.jpg",
+        "source": "https://www.bilecikdemircelik.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.bilecikdemircelik.com.tr/wp-content/uploads/2021/02/foto21.jpg",
+        "source": "https://www.bilecikdemircelik.com.tr/galeri/"
+      }
+    ]
+  },
+  "isik makina · kutahya|kutahyaisikmakina.com": {
+    "kind": "product",
+    "source": "https://kutahyaisikmakina.com/",
+    "photos": [
+      {
+        "src": "https://kutahyaisikmakina.com/images/uploads/product-kamyon-pikap-kasalari-3e8da96b.jpeg",
+        "source": "https://kutahyaisikmakina.com/"
+      },
+      {
+        "src": "https://kutahyaisikmakina.com/images/uploads/product-yukleme-transpalet-rampalari-ee6670b5.jpeg",
+        "source": "https://kutahyaisikmakina.com/"
+      }
+    ]
+  },
+  "vmg group · orengul makina|vmg.com.tr": {
+    "kind": "product",
+    "source": "https://vmg.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://vmg.com.tr/wp-content/uploads/2021/11/ksa-01.jpg",
+        "source": "https://vmg.com.tr/galeri"
+      },
+      {
+        "src": "https://vmg.com.tr/wp-content/uploads/2021/11/csa-03.jpg",
+        "source": "https://vmg.com.tr/galeri"
+      },
+      {
+        "src": "https://vmg.com.tr/wp-content/uploads/2021/11/b5.jpg",
+        "source": "https://vmg.com.tr/galeri"
+      }
+    ]
   }
 }
