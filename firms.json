@@ -30571,5 +30571,136 @@
       "sr": "Pejzažna arhitektura i projektovanje javnih parkova i vrtova."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Gediz Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Kütahya",
+    "location": "Gediz Organize Sanayi Bölgesi, Erguvan Sok. No:2, Gediz, Kütahya",
+    "phone": "+90 274 457 51 91",
+    "email": "bilgi@gedizplastik.com.tr",
+    "website": "https://www.gedizplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gedizplastik.com.tr/uploads/DJI-0781-12-11-06.jpg",
+    "services": {
+      "tr": "Polipropilen oluklu levha ve plastik ambalaj üretimi.",
+      "en": "Manufactures corrugated polypropylene sheets and plastic packaging.",
+      "sr": "Proizvodnja valovitih polipropilenskih ploča i plastične ambalaže."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Sicim Plastik · Mispak",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Kütahya",
+    "location": "Organize Sanayi Mah. 11. Cad. No:12/1, Merkez, Kütahya",
+    "phone": "+90 274 231 80 95",
+    "email": "siparis@sicimplastik.com.tr",
+    "website": "https://www.sicimplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sicimplastik.com.tr/yuklemeler/urun-gorselleri/sicim_extra_rulo_cop_torbasi_mavi_65x80cm-mor.jpg",
+    "services": {
+      "tr": "Rulo çöp torbası ve endüstriyel atık torbası üretimi; plastik granül geri dönüşümü.",
+      "en": "Manufactures roll-format refuse sacks and industrial waste bags; recycles plastics into granules.",
+      "sr": "Proizvodnja vreća za otpad u rolnama i industrijskih vreća; reciklaža plastike u granulat."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Altınkaya Elektronik Cihaz Kutuları",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "Ahi Evran OSB Mah., ASO 1. OSB, Avar Cad. No:7, Sincan, Ankara",
+    "phone": "+90 312 267 20 40",
+    "email": "satis@altinkaya.com",
+    "website": "https://www.altinkaya.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.altinkaya.com/images/pages/about/gallery-ankara-2022-factory.jpg",
+    "services": {
+      "tr": "Elektronik cihazlar için kutu ve muhafaza üretimi; CNC işleme ve UV baskı.",
+      "en": "Manufactures electronic enclosures and offers CNC machining and UV printing.",
+      "sr": "Proizvodnja kućišta za elektronske uređaje, CNC obrada i UV štampa."
+    }
+  },
+  {
+    "name": "Vesta Tıbbi Cihazlar",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "Batı Sitesi Mah., 2310. Sok., GER-SAN Sanayi Sitesi No:1, Yenimahalle, Ankara",
+    "phone": "+90 312 424 04 58",
+    "email": "info@vestatibbi.com.tr",
+    "website": "https://www.vestatibbi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vestatibbi.com.tr/dosyalar/images/urunler/AjanveKateter-1.jpg",
+    "services": {
+      "tr": "Cerrahi yüz maskesi, PRP tüpü ve damar içi girişimlerde kullanılan medikal sarf malzemeleri üretimi.",
+      "en": "Manufactures surgical masks, PRP tubes and medical consumables for vascular procedures.",
+      "sr": "Proizvodnja hirurških maski, PRP epruveta i medicinskog potrošnog materijala za vaskularne procedure."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Fora Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Eskişehir",
+    "location": "Kırmızıtoprak Mah. Basın Şehitleri Cad. No:6/13, Odunpazarı, Eskişehir",
+    "phone": "+90 850 308 69 69",
+    "email": "bilgi@forayazilim.com",
+    "website": "https://www.forayazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.forayazilim.com/public/medya/2026/08/tablet-ana-ekran-fc869860.webp",
+    "services": {
+      "tr": "Mikro ERP ile çalışan işletmeler için saha satış, depo yönetimi ve raporlama yazılımı.",
+      "en": "Field sales, warehouse management and reporting software for businesses using Mikro ERP.",
+      "sr": "Softver za terensku prodaju, upravljanje skladištem i izveštavanje za firme koje koriste Mikro ERP."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Yelkenciler Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Rize",
+    "location": "Güneysu Yolu Üzeri, Akarsu Köyü No:4/A-B-C, Merkez, Rize",
+    "phone": "+90 464 226 00 04",
+    "email": "info@yelkenciler.com.tr",
+    "website": "https://www.yelkenciler.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yelkenciler.com.tr/img/carousel-1.webp",
+    "services": {
+      "tr": "Otel ve restoran mutfakları için hazırlık, pişirme ve servis ekipmanları; mutfak projelendirme ve kurulum.",
+      "en": "Preparation, cooking and serving equipment for hotel and restaurant kitchens, with kitchen planning and installation.",
+      "sr": "Oprema za pripremu, kuvanje i posluživanje za hotelske i restoranske kuhinje, uz projektovanje i montažu."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Işın Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "Saray Mah. Fatih Sultan Mehmet Bulv. No:377/1, Kahramankazan, Ankara",
+    "phone": "+90 312 815 46 67",
+    "email": "info@isinaydinlatma.com.tr",
+    "website": "https://www.isinaydinlatma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.isinaydinlatma.com.tr/wp-content/uploads/2024/02/01-aydinlatma-direkleri-carousel.jpg",
+    "services": {
+      "tr": "Yol aydınlatması, stadyum projektörleri ve trafik sinyalizasyonu için direk imalatı.",
+      "en": "Manufactures poles for road lighting, stadium floodlights and traffic signals.",
+      "sr": "Proizvodnja stubova za uličnu rasvetu, stadionske reflektore i saobraćajnu signalizaciju."
+    }
   }
 ]

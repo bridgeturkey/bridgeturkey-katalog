@@ -41761,5 +41761,103 @@
         "source": "https://www.ptmproje.com/tr/"
       }
     ]
+  },
+  "gediz plastik|gedizplastik.com.tr": {
+    "kind": "project",
+    "source": "https://www.gedizplastik.com.tr/uretim-tesislerimiz/gediz-plastik-uretim-tesisleri",
+    "photos": [
+      {
+        "src": "https://www.gedizplastik.com.tr/uploads/DJI-0781-12-11-06.jpg",
+        "source": "https://www.gedizplastik.com.tr/uretim-tesislerimiz/gediz-plastik-uretim-tesisleri"
+      },
+      {
+        "src": "https://www.gedizplastik.com.tr/uploads/DJI-0771-12-11-06.jpg",
+        "source": "https://www.gedizplastik.com.tr/uretim-tesislerimiz/gediz-plastik-uretim-tesisleri"
+      }
+    ]
+  },
+  "sicim plastik · mispak|sicimplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.sicimplastik.com.tr/mispak-rulo-cop-torbasi-65x80-mavi",
+    "photos": [
+      {
+        "src": "https://www.sicimplastik.com.tr/yuklemeler/urun-gorselleri/sicim_extra_rulo_cop_torbasi_mavi_65x80cm-mor.jpg",
+        "source": "https://www.sicimplastik.com.tr/mispak-rulo-cop-torbasi-65x80-mavi"
+      }
+    ]
+  },
+  "altinkaya elektronik cihaz kutulari|altinkaya.com": {
+    "kind": "project",
+    "source": "https://www.altinkaya.com/tr/about",
+    "photos": [
+      {
+        "src": "https://www.altinkaya.com/images/pages/about/gallery-ankara-2022-factory.jpg",
+        "source": "https://www.altinkaya.com/tr/about"
+      },
+      {
+        "src": "https://www.altinkaya.com/images/pages/about/gallery-building.jpg",
+        "source": "https://www.altinkaya.com/tr/about"
+      },
+      {
+        "src": "https://www.altinkaya.com/images/pages/about/gallery-injection.jpg",
+        "source": "https://www.altinkaya.com/tr/about"
+      }
+    ]
+  },
+  "vesta tibbi cihazlar|vestatibbi.com.tr": {
+    "kind": "product",
+    "source": "https://www.vestatibbi.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.vestatibbi.com.tr/dosyalar/images/urunler/AjanveKateter-1.jpg",
+        "source": "https://www.vestatibbi.com.tr/"
+      },
+      {
+        "src": "https://www.vestatibbi.com.tr/dosyalar/images/urunler/Venex-Maske3.jpg",
+        "source": "https://www.vestatibbi.com.tr/"
+      }
+    ]
+  },
+  "fora yazilim|forayazilim.com": {
+    "kind": "product",
+    "source": "https://www.forayazilim.com/",
+    "photos": [
+      {
+        "src": "https://www.forayazilim.com/public/medya/2026/08/tablet-ana-ekran-fc869860.webp",
+        "source": "https://www.forayazilim.com/"
+      },
+      {
+        "src": "https://www.forayazilim.com/public/assets/images/screens/ekran-12.webp",
+        "source": "https://www.forayazilim.com/"
+      }
+    ]
+  },
+  "yelkenciler endustriyel mutfak|yelkenciler.com.tr": {
+    "kind": "project",
+    "source": "https://www.yelkenciler.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.yelkenciler.com.tr/img/carousel-1.webp",
+        "source": "https://www.yelkenciler.com.tr/"
+      }
+    ]
+  },
+  "isin aydinlatma|isinaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://www.isinaydinlatma.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.isinaydinlatma.com.tr/wp-content/uploads/2024/02/01-aydinlatma-direkleri-carousel.jpg",
+        "source": "https://www.isinaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.isinaydinlatma.com.tr/wp-content/uploads/2024/02/02-projektor-direkleri-carousel.jpg",
+        "source": "https://www.isinaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.isinaydinlatma.com.tr/wp-content/uploads/2024/02/07-trafik-direkleri-carousel.jpg",
+        "source": "https://www.isinaydinlatma.com.tr/"
+      }
+    ]
   }
 }
