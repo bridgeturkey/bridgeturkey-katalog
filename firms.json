@@ -29899,5 +29899,117 @@
       "en": "Makes motorised pergolas, retractable awnings and outdoor shading systems.",
       "sr": "Proizvodi motorizovane pergole, zglobne tende i sisteme za zasenjivanje na otvorenom."
     }
+  },
+  {
+    "name": "Enez Demir Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Ordu",
+    "location": "Fatsa OSB Mah. 109. Sok. No:26, Fatsa, Ordu",
+    "phone": "+90 452 433 62 20",
+    "email": "info@enezdemircelik.com.tr",
+    "website": "https://enezdemircelik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.enezdemircelik.com.tr/assets/uploads/projects/206b432e9ab9df351e96_1787841589.jpg",
+    "services": {
+      "tr": "Fabrika, depo ve diğer sanayi yapıları için çelik konstrüksiyon imalatı ve montajı yapar.",
+      "en": "Fabricates and installs structural steel for factories, warehouses and other industrial buildings.",
+      "sr": "Proizvodi i montira čelične konstrukcije za fabrike, skladišta i druge industrijske objekte."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Aykom Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Ankara",
+    "location": "Ankara",
+    "phone": "+90 532 378 45 69",
+    "email": "info@aykomotomasyon.com",
+    "website": "https://ankaraotomatikkapisistemleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ankaraotomatikkapisistemleri.com/gorsel/kecioren-kuscagiz-kepenk.webp",
+    "services": {
+      "tr": "Otomatik giriş kapısı, garaj kapısı ve motorlu kepenk montajı ile servis hizmeti verir.",
+      "en": "Installs and services automatic entrance doors, garage doors and motorised shutters.",
+      "sr": "Ugrađuje i servisira automatska ulazna i garažna vrata i motorizovane roletne."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Namak Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Kocaeli",
+    "location": "İstasyon Mah. Kahraman Sok. No:4, Kartepe, Kocaeli",
+    "phone": "+90 506 683 22 61",
+    "email": "info@namak.com.tr",
+    "website": "https://www.namak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.namak.com.tr/img/15.jpeg",
+    "services": {
+      "tr": "CNC talaşlı imalat, sanayi yedek parçaları ve özel makine imalatı yapar.",
+      "en": "Provides CNC machining and makes industrial spare parts and custom machinery.",
+      "sr": "Nudi CNC obradu i proizvodi industrijske rezervne delove i mašine po meri."
+    }
+  },
+  {
+    "name": "Er-Med Tıbbi Cihazlar",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İstanbul",
+    "location": "Tepeören Mah. Demokrasi Cad. 5K Plaza No:135/9, Tuzla, İstanbul",
+    "phone": "+90 216 550 34 77",
+    "email": "info@er-med.net",
+    "website": "https://er-med.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://er-med.net/Upload/Galeri/Buyuk/plaza.jpg",
+    "services": {
+      "tr": "Sağlık kuruluşları için tıbbi cihaz ve sarf malzemeleri üretir.",
+      "en": "Manufactures medical devices and consumables for healthcare facilities.",
+      "sr": "Proizvodi medicinske uređaje i potrošni materijal za zdravstvene ustanove."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Tules Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "Fatih Mah. 1213. Sok. No:8/A, Gaziemir, İzmir",
+    "phone": "+90 232 332 11 51",
+    "email": "info@tulesmedikal.com.tr",
+    "website": "https://tulesmedikal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tulesmedikal.com.tr/assets/images/site/company/company-1.jpeg",
+    "services": {
+      "tr": "Kompres, spanç ve pamuklu ped gibi tek kullanımlık medikal tekstil ürünleri üretir.",
+      "en": "Makes disposable medical textile products including compresses, gauze swabs and cotton pads.",
+      "sr": "Proizvodi jednokratni medicinski tekstil, uključujući komprese, gaze i pamučne podloge."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Barko Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "İvedik OSB Mah. 2224. Cad. Teknopark Ankara D Blok No:1/71, Yenimahalle, Ankara",
+    "phone": "+90 312 442 92 57",
+    "email": "bilgi@barkoelektronik.com",
+    "website": "https://barkoelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://barkoelektronik.com/wp-content/uploads/2023/05/urun.jpg",
+    "services": {
+      "tr": "Elektronik kart tasarımı, montajı ve seri üretim hizmeti sunar.",
+      "en": "Designs, assembles and provides series production of electronic boards.",
+      "sr": "Projektuje, montira i serijski proizvodi elektronske ploče."
+    }
   }
 ]

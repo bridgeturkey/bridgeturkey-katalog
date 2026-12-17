@@ -41217,5 +41217,97 @@
         "source": "https://tekirdagtente.com.tr/tr/otomatik-pergola"
       }
     ]
+  },
+  "enez demir celik|enezdemircelik.com.tr": {
+    "kind": "project",
+    "source": "https://enezdemircelik.com.tr/projeler.php?category=tamamlanan",
+    "photos": [
+      {
+        "src": "https://www.enezdemircelik.com.tr/assets/uploads/projects/206b432e9ab9df351e96_1787841589.jpg",
+        "source": "https://enezdemircelik.com.tr/projeler.php?category=tamamlanan"
+      },
+      {
+        "src": "https://www.enezdemircelik.com.tr/assets/uploads/projects/196c0eb313c48fd7930e_1774525565.jpg",
+        "source": "https://enezdemircelik.com.tr/projeler.php?category=tamamlanan"
+      },
+      {
+        "src": "https://www.enezdemircelik.com.tr/assets/uploads/projects/2a97afa36349c81d7ba7_1774964975.png",
+        "source": "https://enezdemircelik.com.tr/projeler.php?category=tamamlanan"
+      }
+    ]
+  },
+  "aykom otomasyon|ankaraotomatikkapisistemleri.com": {
+    "kind": "project",
+    "source": "https://ankaraotomatikkapisistemleri.com/projects/",
+    "photos": [
+      {
+        "src": "https://ankaraotomatikkapisistemleri.com/gorsel/kecioren-kuscagiz-kepenk.webp",
+        "source": "https://ankaraotomatikkapisistemleri.com/projects/"
+      },
+      {
+        "src": "https://ankaraotomatikkapisistemleri.com/gorsel/mamak-site-girisi-fotoselli-kapi.webp",
+        "source": "https://ankaraotomatikkapisistemleri.com/projects/"
+      },
+      {
+        "src": "https://ankaraotomatikkapisistemleri.com/gorsel/kecioren-pardon-giyim.webp",
+        "source": "https://ankaraotomatikkapisistemleri.com/projects/"
+      }
+    ]
+  },
+  "namak makine|namak.com.tr": {
+    "kind": "project",
+    "source": "https://www.namak.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.namak.com.tr/img/15.jpeg",
+        "source": "https://www.namak.com.tr/"
+      },
+      {
+        "src": "https://www.namak.com.tr/img/16.jpeg",
+        "source": "https://www.namak.com.tr/"
+      },
+      {
+        "src": "https://www.namak.com.tr/img/17.jpeg",
+        "source": "https://www.namak.com.tr/"
+      }
+    ]
+  },
+  "er-med tibbi cihazlar|er-med.net": {
+    "kind": "project",
+    "source": "https://er-med.net/tesisimiz",
+    "photos": [
+      {
+        "src": "https://er-med.net/Upload/Galeri/Buyuk/plaza.jpg",
+        "source": "https://er-med.net/tesisimiz"
+      },
+      {
+        "src": "https://er-med.net/Upload/Galeri/Buyuk/tesis-5.jpg",
+        "source": "https://er-med.net/tesisimiz"
+      },
+      {
+        "src": "https://er-med.net/Upload/Galeri/Buyuk/tesis-3.jpg",
+        "source": "https://er-med.net/tesisimiz"
+      }
+    ]
+  },
+  "tules medikal|tulesmedikal.com.tr": {
+    "kind": "project",
+    "source": "https://tulesmedikal.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://tulesmedikal.com.tr/assets/images/site/company/company-1.jpeg",
+        "source": "https://tulesmedikal.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "barko elektronik|barkoelektronik.com": {
+    "kind": "product",
+    "source": "https://barkoelektronik.com/",
+    "photos": [
+      {
+        "src": "https://barkoelektronik.com/wp-content/uploads/2023/05/urun.jpg",
+        "source": "https://barkoelektronik.com/"
+      }
+    ]
   }
 }
