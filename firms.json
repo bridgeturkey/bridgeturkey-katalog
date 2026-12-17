@@ -31827,5 +31827,131 @@
       "sr": "Proizvodnja i servis ručnih hirurških instrumenata."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Ercontec",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Erzincan",
+    "location": "Aydoğdu Köyü, OSB Mevkii, 9. Cad. No:21, Merkez, Erzincan",
+    "phone": "+90 446 251 14 44",
+    "email": "bilgi@ercontec.com",
+    "website": "https://www.ercontec.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ercontec.com/wp-content/uploads/2024/09/Ercontec-uretim3-1024x768.jpeg",
+    "services": {
+      "tr": "Endüstriyel konnektör ve kablo grupları üretimi.",
+      "en": "Manufactures industrial connectors and cable assemblies.",
+      "sr": "Proizvodnja industrijskih konektora i kablovskih sklopova."
+    }
+  },
+  {
+    "name": "Iceled Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Merve Mah. Atatürk Cad. No:314/1, Sancaktepe, İstanbul",
+    "phone": "+90 216 427 94 94",
+    "email": "info@iceledelektronik.com",
+    "website": "https://iceledelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://iceledelektronik.com/wp-content/uploads/2023/06/ICELED-DIZGI.jpg",
+    "services": {
+      "tr": "Elektronik kart dizgisi ve LED aydınlatma armatürü üretimi.",
+      "en": "Electronic board assembly and LED luminaire manufacturing.",
+      "sr": "Montaža elektronskih ploča i proizvodnja LED svetiljki."
+    }
+  },
+  {
+    "name": "White Reklam · Nazilli",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Aydın",
+    "location": "Yeni Mah. 152. Sok. No:28, Nazilli, Aydın",
+    "phone": "+90 256 313 46 40",
+    "email": "info@whitereklam.com.tr",
+    "website": "https://www.whitereklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.whitereklam.com.tr/tema/genel/uploads/projeler/278280042_456354266300127_5215713045441914475_n.jpg",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela üretimi, dijital baskı ve matbaa hizmetleri.",
+      "en": "Manufactures illuminated and non-illuminated signs and provides digital and commercial printing.",
+      "sr": "Izrada svetlećih i nesvetlećih reklama, digitalna i komercijalna štampa."
+    }
+  },
+  {
+    "name": "Plexilogo",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "Akçaburgaz Mah. 153. Sok. No:17, Esenyurt, İstanbul",
+    "phone": "",
+    "email": "info@plexilogo.com",
+    "website": "https://www.plexilogo.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.plexilogo.com/images/elips-isikli/4.jpg",
+    "services": {
+      "tr": "Işıklı, kabartmalı ve özel biçimli pleksi tabela üretimi.",
+      "en": "Manufactures illuminated, embossed and custom-shaped acrylic signs.",
+      "sr": "Proizvodnja svetlećih i reljefnih reklama od pleksiglasa po meri."
+    }
+  },
+  {
+    "name": "Çamcıoğlu Flake",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Uşak",
+    "location": "Fevzi Çakmak Mah. 6. Zirve Sok. No:7, Merkez, Uşak",
+    "phone": "",
+    "email": "",
+    "website": "https://camciogluflake.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://camciogluflake.com.tr/resim/3.jpg",
+    "services": {
+      "tr": "Arpa ve mısır başta olmak üzere tahıl işleme ve flake üretimi.",
+      "en": "Grain processing and flake production, primarily from barley and maize.",
+      "sr": "Prerada žitarica i proizvodnja pahuljica, prvenstveno od ječma i kukuruza."
+    }
+  },
+  {
+    "name": "Goldland Food",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Malatya",
+    "location": "2. Organize Sanayi Bölgesi, 7. Cad. No:15, Yeşilyurt, Malatya",
+    "phone": "",
+    "email": "info@goldlandfood.com",
+    "website": "https://goldlandfood.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://goldlandfood.com/assets/img/s/line-1400.webp",
+    "services": {
+      "tr": "Kuru kayısı ve diğer kuru meyvelerin işlenmesi, paketlenmesi ve ihracatı.",
+      "en": "Processes, packs and exports dried apricots and other dried fruit.",
+      "sr": "Prerada, pakovanje i izvoz suvih kajsija i drugog suvog voća."
+    }
+  },
+  {
+    "name": "Birtat Şekerleme",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "İzmir",
+    "location": "Akıncılar Mah. 561. Sok. No:13–17/A, Buca, İzmir",
+    "phone": "+90 232 276 33 00",
+    "email": "info@birtatseker.com",
+    "website": "https://birtatseker.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://birtatseker.com/assets/img/pictures3.png",
+    "services": {
+      "tr": "Gofret, kâğıt helva, krokan ve lokum üretimi.",
+      "en": "Manufactures wafers, wafer halva, brittles and Turkish delight.",
+      "sr": "Proizvodnja vafla, oblande halve, krokanta i ratluka."
+    }
   }
 ]

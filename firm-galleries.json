@@ -42695,5 +42695,115 @@
         "source": "https://www.mefacerrahialetler.com.tr/index.php/kurumsal/hakkimizda"
       }
     ]
+  },
+  "ercontec|ercontec.com": {
+    "kind": "product",
+    "source": "https://www.ercontec.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.ercontec.com/wp-content/uploads/2024/09/Ercontec-uretim3-1024x768.jpeg",
+        "source": "https://www.ercontec.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.ercontec.com/wp-content/uploads/2024/09/Ercontec-uretim-1024x768.jpeg",
+        "source": "https://www.ercontec.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.ercontec.com/wp-content/uploads/2024/09/ercontec-uretim4-1024x768.jpeg",
+        "source": "https://www.ercontec.com/hakkimizda/"
+      }
+    ]
+  },
+  "iceled elektronik|iceledelektronik.com": {
+    "kind": "product",
+    "source": "https://iceledelektronik.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://iceledelektronik.com/wp-content/uploads/2023/06/ICELED-DIZGI.jpg",
+        "source": "https://iceledelektronik.com/kurumsal/"
+      }
+    ]
+  },
+  "white reklam · nazilli|whitereklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.whitereklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.whitereklam.com.tr/tema/genel/uploads/projeler/278280042_456354266300127_5215713045441914475_n.jpg",
+        "source": "https://www.whitereklam.com.tr/"
+      },
+      {
+        "src": "https://www.whitereklam.com.tr/tema/genel/uploads/projeler/274485803_418873470048207_1741675580440454940_n.jpg",
+        "source": "https://www.whitereklam.com.tr/"
+      }
+    ]
+  },
+  "plexilogo|plexilogo.com": {
+    "kind": "product",
+    "source": "https://www.plexilogo.com/",
+    "photos": [
+      {
+        "src": "https://www.plexilogo.com/images/elips-isikli/4.jpg",
+        "source": "https://www.plexilogo.com/"
+      },
+      {
+        "src": "https://www.plexilogo.com/images/yuvarlak/1.jpg",
+        "source": "https://www.plexilogo.com/"
+      },
+      {
+        "src": "https://www.plexilogo.com/images/elips-isikli/1.jpg",
+        "source": "https://www.plexilogo.com/"
+      }
+    ]
+  },
+  "camcioglu flake|camciogluflake.com.tr": {
+    "kind": "product",
+    "source": "https://camciogluflake.com.tr/",
+    "photos": [
+      {
+        "src": "https://camciogluflake.com.tr/resim/3.jpg",
+        "source": "https://camciogluflake.com.tr/"
+      },
+      {
+        "src": "https://camciogluflake.com.tr/resim/5.jpg",
+        "source": "https://camciogluflake.com.tr/"
+      }
+    ]
+  },
+  "goldland food|goldlandfood.com": {
+    "kind": "product",
+    "source": "https://goldlandfood.com/galeri/",
+    "photos": [
+      {
+        "src": "https://goldlandfood.com/assets/img/s/line-1400.webp",
+        "source": "https://goldlandfood.com/galeri/"
+      },
+      {
+        "src": "https://goldlandfood.com/assets/img/s/factory-floor-1400.webp",
+        "source": "https://goldlandfood.com/galeri/"
+      },
+      {
+        "src": "https://goldlandfood.com/assets/img/s/orchard-1400.webp",
+        "source": "https://goldlandfood.com/galeri/"
+      }
+    ]
+  },
+  "birtat sekerleme|birtatseker.com": {
+    "kind": "product",
+    "source": "https://birtatseker.com/index.php?lang=tr",
+    "photos": [
+      {
+        "src": "https://birtatseker.com/assets/img/pictures3.png",
+        "source": "https://birtatseker.com/index.php?lang=tr"
+      },
+      {
+        "src": "https://birtatseker.com/assets/img/pictures1.png",
+        "source": "https://birtatseker.com/index.php?lang=tr"
+      },
+      {
+        "src": "https://birtatseker.com/assets/img/pictures2.png",
+        "source": "https://birtatseker.com/index.php?lang=tr"
+      }
+    ]
   }
 }
