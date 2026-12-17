@@ -30295,7 +30295,7 @@
     "province": "Erzincan",
     "location": "Atatürk Mah. Fevzipaşa Cad. No:51/A, Merkez, Erzincan",
     "phone": "+90 532 062 98 24",
-    "email": "",
+    "email": "info@akarentacar.com.tr",
     "website": "https://akarentacar.com.tr/",
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
@@ -30383,5 +30383,81 @@
       "sr": "Razvija ERP i softver za skladište i zalihe i pruža poslovnu IT podršku."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Farika Giyim",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Çankırı",
+    "location": "Büyük Mah. Korgun OSB, Dilaver Balbay Bulv., Ongan Sitesi No:1/1, Korgun, Çankırı",
+    "phone": "+90 376 343 11 66",
+    "email": "",
+    "website": "https://farikagiyim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://farikagiyim.com/galeri/21.jpg",
+    "services": {
+      "tr": "Korgun'daki tesisinde örme hazır giyim ürünleri imal eder.",
+      "en": "Manufactures knitted apparel at its facility in Korgun.",
+      "sr": "U pogonu u Korgunu proizvodi pletenu odeću."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Canan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Gaziantep",
+    "location": "4. OSB, 83413 No’lu Cad. No:4, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 26 65",
+    "email": "info@canantekstil.com.tr",
+    "website": "https://canantekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canantekstil.com.tr/assets/images/galeri/05.jpg",
+    "services": {
+      "tr": "El örgü ve halı iplikleri üretir.",
+      "en": "Manufactures hand-knitting yarns and carpet yarns.",
+      "sr": "Proizvodi predivo za ručno pletenje i za tepihe."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Akrilana Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Gaziantep",
+    "location": "3. OSB, 83326 No’lu Cad. No:12, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 84 00",
+    "email": "info@akrilana.com",
+    "website": "https://www.akrilana.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akrilana.com/assets/dis_goruntu.JPG",
+    "services": {
+      "tr": "Gaziantep tesisinde farklı dokularda fantezi iplikler üretir.",
+      "en": "Produces fancy yarns in different textures at its Gaziantep facility.",
+      "sr": "U pogonu u Gazijantepu proizvodi dekorativna prediva različitih tekstura."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Onur Door",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kastamonu",
+    "location": "Yavuz Selim Mah. Niyet Sok. No:8, Tosya, Kastamonu",
+    "phone": "+90 532 655 32 63",
+    "email": "onurdoor37@gmail.com",
+    "website": "https://www.onurdoor.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.onurdoor.com/wp-content/uploads/2025/08/onurdoor-odul-scaled-e1756125428812.webp",
+    "services": {
+      "tr": "Lake, melamin, PVC, ahşap ve çelik kapı üretir.",
+      "en": "Manufactures lacquered, melamine, PVC, wooden and steel doors.",
+      "sr": "Proizvodi lakirana, melaminska, PVC, drvena i čelična vrata."
+    },
+    "sector_sr": "Vrata"
   }
 ]

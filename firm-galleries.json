@@ -41605,5 +41605,69 @@
         "source": "https://www.zenthrabilisim.com/#projects"
       }
     ]
+  },
+  "farika giyim|farikagiyim.com": {
+    "kind": "project",
+    "source": "https://farikagiyim.com/galeri.php",
+    "photos": [
+      {
+        "src": "https://farikagiyim.com/galeri/21.jpg",
+        "source": "https://farikagiyim.com/galeri.php"
+      },
+      {
+        "src": "https://farikagiyim.com/galeri/8.jpg",
+        "source": "https://farikagiyim.com/galeri.php"
+      },
+      {
+        "src": "https://farikagiyim.com/galeri/18.jpg",
+        "source": "https://farikagiyim.com/galeri.php"
+      }
+    ]
+  },
+  "canan tekstil|canantekstil.com.tr": {
+    "kind": "product",
+    "source": "https://canantekstil.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://canantekstil.com.tr/assets/images/galeri/05.jpg",
+        "source": "https://canantekstil.com.tr/galeri.html"
+      },
+      {
+        "src": "https://canantekstil.com.tr/assets/images/galeri/08.jpg",
+        "source": "https://canantekstil.com.tr/galeri.html"
+      },
+      {
+        "src": "https://canantekstil.com.tr/assets/images/galeri/11.jpg",
+        "source": "https://canantekstil.com.tr/galeri.html"
+      }
+    ]
+  },
+  "akrilana tekstil|akrilana.com": {
+    "kind": "project",
+    "source": "https://www.akrilana.com/uretim.html",
+    "photos": [
+      {
+        "src": "https://www.akrilana.com/assets/dis_goruntu.JPG",
+        "source": "https://www.akrilana.com/uretim.html"
+      },
+      {
+        "src": "https://www.akrilana.com/assets/machine.jpg",
+        "source": "https://www.akrilana.com/uretim.html"
+      },
+      {
+        "src": "https://www.akrilana.com/assets/idari-bina-bahcesi.jpg",
+        "source": "https://www.akrilana.com/uretim.html"
+      }
+    ]
+  },
+  "onur door|onurdoor.com": {
+    "kind": "project",
+    "source": "https://www.onurdoor.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.onurdoor.com/wp-content/uploads/2025/08/onurdoor-odul-scaled-e1756125428812.webp",
+        "source": "https://www.onurdoor.com/hakkimizda/"
+      }
+    ]
   }
 }
