@@ -42805,5 +42805,91 @@
         "source": "https://birtatseker.com/index.php?lang=tr"
       }
     ]
+  },
+  "ege sanat celik kapi|egesanatcelikkapi.com": {
+    "kind": "project",
+    "source": "https://egesanatcelikkapi.com/",
+    "photos": [
+      {
+        "src": "https://egesanatcelikkapi.com/wp-content/uploads/2025/03/bahce-kapisi-ureten-firma-izmir.jpg",
+        "source": "https://egesanatcelikkapi.com/"
+      }
+    ]
+  },
+  "has bilecik nakliyat|hasnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.hasnakliyat.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://www.hasnakliyat.com.tr/nakliyat-6.jpeg",
+        "source": "https://www.hasnakliyat.com.tr/#galeri"
+      },
+      {
+        "src": "https://www.hasnakliyat.com.tr/nakliyat-7.jpeg",
+        "source": "https://www.hasnakliyat.com.tr/#galeri"
+      },
+      {
+        "src": "https://www.hasnakliyat.com.tr/nakliyat-10.jpeg",
+        "source": "https://www.hasnakliyat.com.tr/#galeri"
+      }
+    ]
+  },
+  "calik nakliyat|bilecikevdeneve.com.tr": {
+    "kind": "project",
+    "source": "https://www.bilecikevdeneve.com.tr/sehir-ici-nakliyat",
+    "photos": [
+      {
+        "src": "https://www.bilecikevdeneve.com.tr/upload/sehir-ici-nakliyat.jpg",
+        "source": "https://www.bilecikevdeneve.com.tr/sehir-ici-nakliyat"
+      }
+    ]
+  },
+  "atug nakliyat|kirsehirevdenevenakliye.com": {
+    "kind": "project",
+    "source": "https://www.kirsehirevdenevenakliye.com/sayfalar.php?km=1",
+    "photos": [
+      {
+        "src": "https://www.kirsehirevdenevenakliye.com/upload/dosyalar/49.jpg",
+        "source": "https://www.kirsehirevdenevenakliye.com/sayfalar.php?km=1"
+      },
+      {
+        "src": "https://www.kirsehirevdenevenakliye.com/upload/dosyalar/50.jpg",
+        "source": "https://www.kirsehirevdenevenakliye.com/sayfalar.php?km=1"
+      }
+    ]
+  },
+  "makselin nakliyat|makselinevdenevenakliyat.com": {
+    "kind": "project",
+    "source": "https://www.makselinevdenevenakliyat.com/galerimiz/",
+    "photos": [
+      {
+        "src": "https://www.makselinevdenevenakliyat.com/wp-content/uploads/2026/06/Tabelaa.webp",
+        "source": "https://www.makselinevdenevenakliyat.com/galerimiz/"
+      }
+    ]
+  },
+  "ebs yazilim|ebsyazilim.com": {
+    "kind": "product",
+    "source": "https://www.ebsyazilim.com/T%C4%B0CAR%C4%B0_VE_HIZLI__SATI%C5%9E_PROGRAMI.html",
+    "photos": [
+      {
+        "src": "https://www.ebsyazilim.com/e/yonetim/modules/stok/urunler/uploads/urunresim/ticarihizlisatis_3.jpg",
+        "source": "https://www.ebsyazilim.com/T%C4%B0CAR%C4%B0_VE_HIZLI__SATI%C5%9E_PROGRAMI.html"
+      },
+      {
+        "src": "https://www.ebsyazilim.com/e/yonetim/modules/stok/urunler/uploads/urunresim/ticarihizlisatis_4.jpg",
+        "source": "https://www.ebsyazilim.com/T%C4%B0CAR%C4%B0_VE_HIZLI__SATI%C5%9E_PROGRAMI.html"
+      }
+    ]
+  },
+  "boa yazilim|boayazilim.com": {
+    "kind": "product",
+    "source": "https://www.boayazilim.com/projects/stock-tracking",
+    "photos": [
+      {
+        "src": "https://www.boayazilim.com/projects/stock/screen-1.jpg",
+        "source": "https://www.boayazilim.com/projects/stock-tracking"
+      }
+    ]
   }
 }

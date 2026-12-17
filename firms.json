@@ -31953,5 +31953,138 @@
       "en": "Manufactures wafers, wafer halva, brittles and Turkish delight.",
       "sr": "Proizvodnja vafla, oblande halve, krokanta i ratluka."
     }
+  },
+  {
+    "name": "Ege Sanat Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "İzmir",
+    "phone": "",
+    "email": "info@egesanatcelikkapi.com.tr",
+    "website": "https://egesanatcelikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egesanatcelikkapi.com/wp-content/uploads/2025/03/bahce-kapisi-ureten-firma-izmir.jpg",
+    "services": {
+      "tr": "Buca’da çelik giriş kapısı, bahçe kapısı ve yangın kapısı üretimi.",
+      "en": "Manufactures steel entrance doors, gates and fire doors in Buca.",
+      "sr": "Proizvodnja čeličnih ulaznih vrata, kapija i protivpožarnih vrata u Buci."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Has Bilecik Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bilecik",
+    "location": "Hürriyet Mah. Selvi 2. Sok. No:28, Merkez, Bilecik",
+    "phone": "+90 546 242 73 01",
+    "email": "",
+    "website": "https://www.hasnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hasnakliyat.com.tr/nakliyat-6.jpeg",
+    "services": {
+      "tr": "Evden eve nakliyat, eşya paketleme ve asansörlü taşıma.",
+      "en": "Household removals, packing and furniture-lift services.",
+      "sr": "Selidbe domaćinstava, pakovanje i prevoz nameštaja pomoću spoljnog lifta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Çalık Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Bilecik",
+    "location": "Cumhuriyet Mah. Cumhuriyet Cad. No:5/1, Merkez, Bilecik",
+    "phone": "",
+    "email": "info@bilecikevdeneve.com.tr",
+    "website": "https://www.bilecikevdeneve.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bilecikevdeneve.com.tr/upload/sehir-ici-nakliyat.jpg",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve nakliyat ve asansörlü taşıma.",
+      "en": "Local and intercity household removals with furniture-lift services.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava uz korišćenje spoljnog lifta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Atuğ Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kırşehir",
+    "location": "Ahi Evran Mah. 737. Sok., Merkez, Kırşehir",
+    "phone": "+90 538 221 05 91",
+    "email": "",
+    "website": "https://www.kirsehirevdenevenakliye.com/sayfalar.php?km=1",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kirsehirevdenevenakliye.com/upload/dosyalar/49.jpg",
+    "services": {
+      "tr": "Evden eve nakliyat, paketleme ve dış cephe asansörüyle eşya taşıma.",
+      "en": "Household removals, packing and external furniture-lift services.",
+      "sr": "Selidbe domaćinstava, pakovanje i prenos stvari spoljnim liftom."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Makselin Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Uşak",
+    "location": "Kemalöz Mah. 15. Site Sok. No:9, Merkez, Uşak",
+    "phone": "",
+    "email": "info@makselinevdenevenakliyat.com",
+    "website": "https://www.makselinevdenevenakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.makselinevdenevenakliyat.com/wp-content/uploads/2026/06/Tabelaa.webp",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası ev taşıma ile iş yeri ve ofis taşıma.",
+      "en": "Local and intercity household removals and office relocation.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava i preseljenje kancelarija."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Ebs Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Antalya",
+    "location": "Çağlayan Mah. 7513. Sok. No:4, Manavgat, Antalya",
+    "phone": "+90 242 742 38 21",
+    "email": "info@ebsyazilim.com",
+    "website": "https://www.ebsyazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ebsyazilim.com/e/yonetim/modules/stok/urunler/uploads/urunresim/ticarihizlisatis_3.jpg",
+    "services": {
+      "tr": "Stok ve cari hesap takibi, hızlı satış ve e-belge yazılımları.",
+      "en": "Software for inventory and account tracking, point of sale and electronic documents.",
+      "sr": "Softver za praćenje zaliha i poslovnih računa, prodaju i elektronske dokumente."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Boa Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Tekirdağ",
+    "location": "Şeyh Sinan Mah. Koca Ağa Sok. Haşim Sürel İş Merkezi No:9, Çorlu, Tekirdağ",
+    "phone": "",
+    "email": "info@boayazilim.com",
+    "website": "https://www.boayazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.boayazilim.com/projects/stock/screen-1.jpg",
+    "services": {
+      "tr": "Özel yazılım geliştirme ve Stokmatik stok/depo yönetim yazılımı.",
+      "en": "Custom software development and Stokmatik inventory and warehouse management software.",
+      "sr": "Razvoj softvera po meri i Stokmatik softver za upravljanje zalihama i skladištem."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]
