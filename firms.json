@@ -31751,5 +31751,81 @@
       "en": "Manufacture of industrial silos, storage tanks and bulk material handling systems.",
       "sr": "Proizvodnja industrijskih silosa, skladišnih rezervoara i sistema za transport rasutog materijala."
     }
+  },
+  {
+    "name": "Uludağ Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Bursa",
+    "location": "Küçükbalıklı Mah. Kabakçı Sok. No:22, Osmangazi, Bursa",
+    "phone": "+90 224 256 62 32",
+    "email": "",
+    "website": "https://uludagmutfak.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uludagmutfak.com.tr/wp-content/uploads/2026/12/paslanmaz-kose-tezgah-ve-acik-alt-raf.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak projelendirme, özel ölçü paslanmaz tezgâh ve davlumbaz imalatı, ekipman tedariki.",
+      "en": "Commercial kitchen planning, custom stainless-steel worktops and extraction hoods, and equipment supply.",
+      "sr": "Projektovanje profesionalnih kuhinja, izrada radnih stolova i napa od nerđajućeg čelika po meri i isporuka opreme."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Öztepe Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Ankara",
+    "location": "Ahi Evran Mah. 1. OSB, Kırım Hanlığı Cad. No:26, Sincan, Ankara",
+    "phone": "+90 312 395 31 61",
+    "email": "info@oztepeplastik.com.tr",
+    "website": "https://oztepeplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oztepeplastik.com.tr/wp-content/uploads/2022/05/Fabrika.webp",
+    "services": {
+      "tr": "Plastik enjeksiyon, kalıp imalatı ve modüler konveyör bileşenleri.",
+      "en": "Plastic injection moulding, mould manufacturing and modular conveyor components.",
+      "sr": "Brizganje plastike, izrada kalupa i komponente modularnih transportera."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Savis Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Sivas",
+    "location": "1. Organize Sanayi Bölgesi, 2. Kısım, 7. Cad. No:10, Merkez, Sivas",
+    "phone": "+90 346 218 18 02",
+    "email": "info@savisplastik.com",
+    "website": "https://www.savisplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.savisplastik.com/App_Themes/Savis/img/kurumsal-1.jpg",
+    "services": {
+      "tr": "Sivas tesisinde plastik saksı, fidan saksısı ve fide yetiştirme kapları üretimi.",
+      "en": "Manufactures plastic planters, nursery pots and seedling containers at its Sivas plant.",
+      "sr": "U pogonu u Sivasu proizvodi plastične saksije, posude za sadnice i rasad."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Mefa Cerrahi Aletler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Samsun",
+    "location": "Toybelen Mah. 1294. Sok. No:12 TİC-6, İlkadım, Samsun",
+    "phone": "+90 362 275 14 40",
+    "email": "mefacerrahialetler@hotmail.com",
+    "website": "https://www.mefacerrahialetler.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mefacerrahialetler.com.tr/images/stories/imalat-9.jpg",
+    "services": {
+      "tr": "Cerrahi el aletleri üretimi ve teknik servis.",
+      "en": "Manufacture and servicing of surgical hand instruments.",
+      "sr": "Proizvodnja i servis ručnih hirurških instrumenata."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

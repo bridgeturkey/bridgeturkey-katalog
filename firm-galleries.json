@@ -42647,5 +42647,53 @@
         "source": "https://vmg.com.tr/galeri"
       }
     ]
+  },
+  "uludag mutfak|uludagmutfak.com.tr": {
+    "kind": "project",
+    "source": "https://uludagmutfak.com.tr/uretim-ve-projelendirme/",
+    "photos": [
+      {
+        "src": "https://uludagmutfak.com.tr/wp-content/uploads/2026/12/paslanmaz-kose-tezgah-ve-acik-alt-raf.jpg",
+        "source": "https://uludagmutfak.com.tr/uretim-ve-projelendirme/"
+      }
+    ]
+  },
+  "oztepe plastik|oztepeplastik.com.tr": {
+    "kind": "project",
+    "source": "https://oztepeplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://oztepeplastik.com.tr/wp-content/uploads/2022/05/Fabrika.webp",
+        "source": "https://oztepeplastik.com.tr/"
+      }
+    ]
+  },
+  "savis plastik|savisplastik.com": {
+    "kind": "project",
+    "source": "https://www.savisplastik.com/",
+    "photos": [
+      {
+        "src": "https://www.savisplastik.com/App_Themes/Savis/img/kurumsal-1.jpg",
+        "source": "https://www.savisplastik.com/"
+      }
+    ]
+  },
+  "mefa cerrahi aletler|mefacerrahialetler.com.tr": {
+    "kind": "project",
+    "source": "https://www.mefacerrahialetler.com.tr/index.php/kurumsal/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.mefacerrahialetler.com.tr/images/stories/imalat-9.jpg",
+        "source": "https://www.mefacerrahialetler.com.tr/index.php/kurumsal/hakkimizda"
+      },
+      {
+        "src": "https://www.mefacerrahialetler.com.tr/images/stories/imalat-1.jpg",
+        "source": "https://www.mefacerrahialetler.com.tr/index.php/kurumsal/hakkimizda"
+      },
+      {
+        "src": "https://www.mefacerrahialetler.com.tr/images/stories/imalat-7.jpg",
+        "source": "https://www.mefacerrahialetler.com.tr/index.php/kurumsal/hakkimizda"
+      }
+    ]
   }
 }
