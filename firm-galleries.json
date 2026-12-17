@@ -42009,5 +42009,75 @@
         "source": "https://kuvarsicmimarlik.com/proje/sekerci-osman-tamamlanan-projeler"
       }
     ]
+  },
+  "kartallar kapi|kartallarkapi.com": {
+    "kind": "project",
+    "source": "https://kartallarkapi.com/fabrika/",
+    "photos": [
+      {
+        "src": "https://kartallarkapi.com/wp-content/uploads/kartallar-kapi-fabrika-tosya-kastamonu-3.webp",
+        "source": "https://kartallarkapi.com/fabrika/"
+      },
+      {
+        "src": "https://kartallarkapi.com/wp-content/uploads/uretim-tesisi-kapi-fabrikasi-4.webp",
+        "source": "https://kartallarkapi.com/fabrika/"
+      },
+      {
+        "src": "https://kartallarkapi.com/wp-content/uploads/uretim-tesisi-kapi-fabrikasi-1.webp",
+        "source": "https://kartallarkapi.com/fabrika/"
+      }
+    ]
+  },
+  "teksoz orman urunleri|teksoz.com.tr": {
+    "kind": "project",
+    "source": "https://www.teksoz.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.teksoz.com.tr/gorsel/fabrika-51.webp",
+        "source": "https://www.teksoz.com.tr/"
+      }
+    ]
+  },
+  "ucel mobilya|ucelmobilya.com": {
+    "kind": "project",
+    "source": "https://www.ucelmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.ucelmobilya.com/images/resource/story-1.jpg",
+        "source": "https://www.ucelmobilya.com/"
+      },
+      {
+        "src": "https://www.ucelmobilya.com/images/resource/story-2.jpg",
+        "source": "https://www.ucelmobilya.com/"
+      }
+    ]
+  },
+  "konfull ofis mobilyalari|konfull.com.tr": {
+    "kind": "project",
+    "source": "https://www.konfull.com.tr/tr/kurumsal-tr/fabrika-ve-showroom-tr",
+    "photos": [
+      {
+        "src": "https://www.konfull.com.tr/images/konfull/KonfullFabrika_SayfaAlt.jpg",
+        "source": "https://www.konfull.com.tr/tr/kurumsal-tr/fabrika-ve-showroom-tr"
+      }
+    ]
+  },
+  "larsa mobilya|larsamobilya.com": {
+    "kind": "project",
+    "source": "https://larsamobilya.com/fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://larsamobilya.com/wp-content/uploads/2022/08/DSC_1332.jpg",
+        "source": "https://larsamobilya.com/fabrikamiz/"
+      },
+      {
+        "src": "https://larsamobilya.com/wp-content/uploads/2022/08/DSC_1319.jpg",
+        "source": "https://larsamobilya.com/fabrikamiz/"
+      },
+      {
+        "src": "https://larsamobilya.com/wp-content/uploads/2022/08/DSC_1276.jpg",
+        "source": "https://larsamobilya.com/fabrikamiz/"
+      }
+    ]
   }
 }

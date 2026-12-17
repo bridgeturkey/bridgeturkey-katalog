@@ -30909,5 +30909,97 @@
       "sr": "Dizajn enterijera, uređenje i upravljanje radovima u stambenim i poslovnim prostorima."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Kartallar Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Kastamonu",
+    "location": "Prof. Dr. Ali Bardakoğlu Cad., D100 Karayolu, Samsun Yolu 3. km, Tosya, Kastamonu",
+    "phone": "",
+    "email": "info@kartallarkapi.com",
+    "website": "https://kartallarkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kartallarkapi.com/wp-content/uploads/kartallar-kapi-fabrika-tosya-kastamonu-3.webp",
+    "services": {
+      "tr": "Tosya tesisinde lake ve ahşap kaplamalı iç mekân kapıları üretimi.",
+      "en": "Production of lacquered and wood-veneered interior doors at the Tosya factory.",
+      "sr": "Proizvodnja lakiranih i furniranih unutrašnjih vrata u fabrici u Tosyi."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Teksöz Orman Ürünleri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Hatay",
+    "location": "Güzelburç Mah. Teksöz Cad. Kardeşler 1 Sok. No:3–7, Antakya, Hatay",
+    "phone": "+90 533 704 25 23",
+    "email": "iletisim@teksoz.com.tr",
+    "website": "https://www.teksoz.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teksoz.com.tr/gorsel/fabrika-51.webp",
+    "services": {
+      "tr": "Ahşap kompozit, laminat ve lake iç mekân kapıları üretimi.",
+      "en": "Manufacture of wood-composite, laminate and lacquered interior doors.",
+      "sr": "Proizvodnja unutrašnjih vrata od drvnog kompozita, laminata i lakiranih materijala."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Üçel Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "İnegöl–Bursa Karayolu 5. km, İnegöl, Bursa",
+    "phone": "+90 224 714 19 00",
+    "email": "info@ucelmobilya.com",
+    "website": "https://www.ucelmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ucelmobilya.com/images/resource/story-1.jpg",
+    "services": {
+      "tr": "Yatak odası, yemek odası ve oturma grupları üretimi.",
+      "en": "Manufacture of bedroom, dining-room and living-room furniture sets.",
+      "sr": "Proizvodnja nameštaja za spavaće sobe, trpezarije i dnevne boravke."
+    }
+  },
+  {
+    "name": "Konfull Ofis Mobilyaları",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Konya",
+    "location": "Büyükkayacık OSB Mah. 3. Kısım, T. Ziyaeddin Akbulut Cad. No:29/1, Selçuklu, Konya",
+    "phone": "+90 332 346 39 73",
+    "email": "fabrika@konfull.com.tr",
+    "website": "https://www.konfull.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.konfull.com.tr/images/konfull/KonfullFabrika_SayfaAlt.jpg",
+    "services": {
+      "tr": "Ofis masaları ve profesyonel çalışma alanları için ofis mobilyaları üretimi.",
+      "en": "Manufacture of office desks and furniture for professional workspaces.",
+      "sr": "Proizvodnja kancelarijskih stolova i nameštaja za poslovne prostore."
+    }
+  },
+  {
+    "name": "Larsa Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kayseri",
+    "location": "Kayseri OSB 8. Sok. No:56, Melikgazi, Kayseri",
+    "phone": "+90 352 502 00 36",
+    "email": "info@larsamobilya.com",
+    "website": "https://larsamobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://larsamobilya.com/wp-content/uploads/2022/08/DSC_1332.jpg",
+    "services": {
+      "tr": "Koltuk ve oturma grupları üretimi; ahşap iskelet ve döşeme işçiliği.",
+      "en": "Manufacture of sofas and seating sets, including wooden frames and upholstery.",
+      "sr": "Proizvodnja sofa i garnitura za sedenje, uključujući drvene ramove i tapaciranje."
+    }
   }
 ]
