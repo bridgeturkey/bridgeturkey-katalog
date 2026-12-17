@@ -30796,5 +30796,118 @@
       "sr": "Izrada i montaža čeličnih konstrukcija za fabrike i skladišta."
     },
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Saygın Rent A Car · Ayancık",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Sinop",
+    "location": "Yalı Mah. Cahit Övet Cad. No:10, Ayancık, Sinop",
+    "phone": "+90 368 613 30 57",
+    "email": "saygininsaat_57@hotmail.com",
+    "website": "https://www.ayancikrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ayancikrentacar.com/wp-content/uploads/2022/03/sube.jpeg",
+    "services": {
+      "tr": "Ayancık’taki ofisinden günlük, haftalık ve aylık binek araç kiralama.",
+      "en": "Daily, weekly and monthly passenger car rental from the Ayancık office.",
+      "sr": "Dnevno, nedeljno i mesečno iznajmljivanje putničkih vozila iz poslovnice u Ayancıku."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Ayancık"
+  },
+  {
+    "name": "Yağmaksan",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çorum",
+    "location": "Organize Sanayi Bölgesi 12. Cad. No:6, Merkez, Çorum",
+    "phone": "+90 364 254 91 02",
+    "email": "info@yagmaksan.com",
+    "website": "https://yagmaksan.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yagmaksan.com/assets/shop-floor.8uRD-Evl_Z2h1mwg.webp",
+    "services": {
+      "tr": "Endüstriyel makine parçaları için CNC talaşlı imalat ve dişli üretimi.",
+      "en": "CNC machining and gear manufacturing for industrial machinery components.",
+      "sr": "CNC obrada i izrada zupčanika za industrijske mašinske komponente."
+    }
+  },
+  {
+    "name": "Ortolog Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "İvedikköy Mah. 1521. Cad. No:39 İç Kapı No:1, Yenimahalle, Ankara",
+    "phone": "+90 312 472 52 42",
+    "email": "info@ortolog.com",
+    "website": "https://www.ortolog.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ortolog.com/uploads/content/about-us-1701688077.webp",
+    "services": {
+      "tr": "Ortopedik implantlar ve artroskopi ürünleri geliştirme ve üretimi.",
+      "en": "Development and manufacture of orthopedic implants and arthroscopy products.",
+      "sr": "Razvoj i proizvodnja ortopedskih implantata i proizvoda za artroskopiju."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Tekkalıp Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Kazımkarabekir Mah. İleri Cad. No:7, Yıldırım, Bursa",
+    "phone": "+90 224 361 51 97",
+    "email": "tekkalip@tekkalip.com.tr",
+    "website": "https://tekkalip.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tekkalip.com.tr/wp-content/uploads/photo-gallery/imported_from_media_libray/IMG_2628-1%20%283%29.jpg?bwg=1549271056",
+    "services": {
+      "tr": "Otomotiv yan sanayisine presli, kaynaklı ve montajlı sac parçalar; kalıp imalatı.",
+      "en": "Stamped, welded and assembled sheet-metal parts and tooling for the automotive supply industry.",
+      "sr": "Presovani, zavareni i montirani limeni delovi i alati za automobilsku industriju."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Çağrı Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "İstanbul",
+    "location": "Beykent Sanayi Sitesi No:132 Daire:203, Büyükçekmece, İstanbul",
+    "phone": "+90 212 873 76 56",
+    "email": "",
+    "website": "https://www.cagrimakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cagrimakina.com.tr/images/gallery/talasli-1.jpg",
+    "services": {
+      "tr": "CNC talaşlı imalat, kalıp tasarımı ve özel makine üretimi.",
+      "en": "CNC machining, tool design and custom machinery production.",
+      "sr": "CNC obrada, projektovanje alata i proizvodnja mašina po meri."
+    }
+  },
+  {
+    "name": "Kuvars İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Erzurum",
+    "location": "Saray Bosna Cad. Yekeler Ofis Plaza Kat:3 No:15, Yakutiye, Erzurum",
+    "phone": "+90 541 716 03 25",
+    "email": "info@kuvarsicmimarlik.com",
+    "website": "https://www.kuvarsicmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kuvarsicmimarlik.com/tema/genel/uploads/projeler/IMG_0033.jpg",
+    "services": {
+      "tr": "Konut ve ticari mekânlar için iç mimari tasarım, uygulama ve şantiye yönetimi.",
+      "en": "Interior design, fit-out and site management for homes and commercial spaces.",
+      "sr": "Dizajn enterijera, uređenje i upravljanje radovima u stambenim i poslovnim prostorima."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

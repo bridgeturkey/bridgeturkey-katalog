@@ -41937,5 +41937,77 @@
         "source": "https://www.serkoncelik.com/projeler"
       }
     ]
+  },
+  "saygin rent a car · ayancik|ayancikrentacar.com": {
+    "kind": "project",
+    "source": "https://www.ayancikrentacar.com/",
+    "photos": [
+      {
+        "src": "https://www.ayancikrentacar.com/wp-content/uploads/2022/03/sube.jpeg",
+        "source": "https://www.ayancikrentacar.com/"
+      }
+    ]
+  },
+  "yagmaksan|yagmaksan.com": {
+    "kind": "project",
+    "source": "https://yagmaksan.com/tr/",
+    "photos": [
+      {
+        "src": "https://yagmaksan.com/assets/shop-floor.8uRD-Evl_Z2h1mwg.webp",
+        "source": "https://yagmaksan.com/tr/"
+      },
+      {
+        "src": "https://yagmaksan.com/assets/aerial-campus.Ch5jycmL_oY44K.jpg",
+        "source": "https://yagmaksan.com/tr/"
+      },
+      {
+        "src": "https://yagmaksan.com/assets/turning-aisle.D6wXfo0O_Z11IeWk.jpg",
+        "source": "https://yagmaksan.com/tr/"
+      }
+    ]
+  },
+  "ortolog medikal|ortolog.com": {
+    "kind": "project",
+    "source": "https://www.ortolog.com/corporate/about-us",
+    "photos": [
+      {
+        "src": "https://www.ortolog.com/uploads/content/about-us-1701688077.webp",
+        "source": "https://www.ortolog.com/corporate/about-us"
+      }
+    ]
+  },
+  "tekkalip otomotiv|tekkalip.com.tr": {
+    "kind": "product",
+    "source": "https://tekkalip.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://tekkalip.com.tr/wp-content/uploads/photo-gallery/imported_from_media_libray/IMG_2628-1%20%283%29.jpg?bwg=1549271056",
+        "source": "https://tekkalip.com.tr/uretim/"
+      },
+      {
+        "src": "https://tekkalip.com.tr/wp-content/uploads/photo-gallery/imported_from_media_libray/IMG_2638%20%283%29.jpg?bwg=1549271056",
+        "source": "https://tekkalip.com.tr/uretim/"
+      }
+    ]
+  },
+  "cagri makina|cagrimakina.com.tr": {
+    "kind": "project",
+    "source": "https://www.cagrimakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.cagrimakina.com.tr/images/gallery/talasli-1.jpg",
+        "source": "https://www.cagrimakina.com.tr/"
+      }
+    ]
+  },
+  "kuvars ic mimarlik|kuvarsicmimarlik.com": {
+    "kind": "project",
+    "source": "https://kuvarsicmimarlik.com/proje/sekerci-osman-tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://kuvarsicmimarlik.com/tema/genel/uploads/projeler/IMG_0033.jpg",
+        "source": "https://kuvarsicmimarlik.com/proje/sekerci-osman-tamamlanan-projeler"
+      }
+    ]
   }
 }
