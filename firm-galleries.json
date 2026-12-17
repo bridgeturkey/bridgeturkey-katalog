@@ -42139,5 +42139,109 @@
         "source": "https://ahdpeyzaj.com/"
       }
     ]
+  },
+  "pamir aydinlatma|pamir.com.tr": {
+    "kind": "project",
+    "source": "https://www.pamir.com.tr/tr/referanslar/endustri-yel-tesi-sler",
+    "photos": [
+      {
+        "src": "https://www.pamir.com.tr/storage/projects/webp-2026-12/A2YKw57zUYJKkfarG5ZL.webp",
+        "source": "https://www.pamir.com.tr/tr/referanslar/endustri-yel-tesi-sler"
+      },
+      {
+        "src": "https://www.pamir.com.tr/storage/projects/October2025/SAcK2V5bvcWZn5309UiB.webp",
+        "source": "https://www.pamir.com.tr/tr/referanslar/endustri-yel-tesi-sler"
+      }
+    ]
+  },
+  "arc led aydinlatma|arcled.com.tr": {
+    "kind": "project",
+    "source": "https://arcled.com.tr/tr/projects/",
+    "photos": [
+      {
+        "src": "https://arcled.com.tr/wp-content/uploads/2015/11/holidayinn-02-800x600.jpg",
+        "source": "https://arcled.com.tr/tr/projects/"
+      },
+      {
+        "src": "https://arcled.com.tr/wp-content/uploads/2015/11/grandpark-01-800x600.jpg",
+        "source": "https://arcled.com.tr/tr/projects/"
+      },
+      {
+        "src": "https://arcled.com.tr/wp-content/uploads/2015/11/markamix-01-800x600.jpg",
+        "source": "https://arcled.com.tr/tr/projects/"
+      }
+    ]
+  },
+  "elcoled aydinlatma|elcoled.com": {
+    "kind": "project",
+    "source": "https://elcoled.com/projeler",
+    "photos": [
+      {
+        "src": "https://elcoled.com/wp-content/uploads/elcoled/assets/elco-4e839b0b603653fe2c68.webp",
+        "source": "https://elcoled.com/projeler"
+      },
+      {
+        "src": "https://elcoled.com/wp-content/uploads/2026/11/Elco_citysnisantasi-7.webp",
+        "source": "https://elcoled.com/projeler"
+      },
+      {
+        "src": "https://elcoled.com/wp-content/uploads/2026/11/Elcoled_Mard_inn_Hotel4.webp",
+        "source": "https://elcoled.com/projeler"
+      }
+    ]
+  },
+  "derman tasimacilik|dermantasimacilik.com": {
+    "kind": "project",
+    "source": "https://www.dermantasimacilik.com/",
+    "photos": [
+      {
+        "src": "https://www.dermantasimacilik.com/trex/assets/img/galeri/2426422749.jpg",
+        "source": "https://www.dermantasimacilik.com/"
+      },
+      {
+        "src": "https://www.dermantasimacilik.com/trex/assets/img/galeri/2830425508.jpg",
+        "source": "https://www.dermantasimacilik.com/"
+      },
+      {
+        "src": "https://www.dermantasimacilik.com/trex/assets/img/galeri/2959423302.jpg",
+        "source": "https://www.dermantasimacilik.com/"
+      }
+    ]
+  },
+  "kocer lojistik|kocerlogistics.com": {
+    "kind": "project",
+    "source": "https://kocerlogistics.com/galeri/",
+    "photos": [
+      {
+        "src": "https://kocerlogistics.com/wp-content/uploads/2020/11/00.jpg",
+        "source": "https://kocerlogistics.com/galeri/"
+      },
+      {
+        "src": "https://kocerlogistics.com/wp-content/uploads/2020/11/lojistik.jpg",
+        "source": "https://kocerlogistics.com/galeri/"
+      },
+      {
+        "src": "https://kocerlogistics.com/wp-content/uploads/2020/11/003.jpg",
+        "source": "https://kocerlogistics.com/galeri/"
+      }
+    ]
+  },
+  "basotkop yuk tasima kooperatifi|basotkop.com.tr": {
+    "kind": "project",
+    "source": "https://basotkop.com.tr/",
+    "photos": [
+      {
+        "src": "https://basotkop.com.tr/media/kurumsal/basotkop-ofis.jpeg",
+        "source": "https://basotkop.com.tr/"
+      },
+      {
+        "src": "https://basotkop.com.tr/media/hizmet/basotkop-dorse.jpeg",
+        "source": "https://basotkop.com.tr/"
+      },
+      {
+        "src": "https://basotkop.com.tr/media/hizmet/tasimacilik-filo.jpeg",
+        "source": "https://basotkop.com.tr/"
+      }
+    ]
   }
 }

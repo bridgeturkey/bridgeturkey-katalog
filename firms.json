@@ -31076,5 +31076,116 @@
       "sr": "Pruža uređenje vrtova, postavljanje travnog busena, automatsko navodnjavanje i održavanje."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Pamir Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Fetih Mah. Şeyhulema Recepağa Cad. No:262, Karatay, Konya",
+    "phone": "+90 332 355 86 16",
+    "email": "pamir@pamir.com.tr",
+    "website": "https://www.pamir.com.tr/tr/pamir",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pamir.com.tr/storage/projects/webp-2026-12/A2YKw57zUYJKkfarG5ZL.webp",
+    "services": {
+      "tr": "Mimari ve endüstriyel alanlar için aydınlatma armatürleri tasarlar ve üretir.",
+      "en": "Designs and manufactures lighting fixtures for architectural and industrial spaces.",
+      "sr": "Projektuje i proizvodi rasvetna tela za arhitektonske i industrijske objekte."
+    }
+  },
+  {
+    "name": "Arc Led Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Antalya",
+    "location": "Küçükhasbahçe Mah. 610. Cad. No:7D/A, Alanya, Antalya",
+    "phone": "+90 242 522 40 14",
+    "email": "",
+    "website": "https://arcled.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arcled.com.tr/wp-content/uploads/2015/11/holidayinn-02-800x600.jpg",
+    "services": {
+      "tr": "Otel, konut ve ticari binalar için mimari dış cephe LED aydınlatması tasarlar ve uygular.",
+      "en": "Designs and installs architectural LED facade lighting for hotels, residential and commercial buildings.",
+      "sr": "Projektuje i izvodi arhitektonsko LED osvetljenje fasada hotela, stambenih i poslovnih objekata."
+    }
+  },
+  {
+    "name": "Elcoled Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İstanbul",
+    "location": "Şahintepe Mah. Eski İstanbul Cad. No:206, Kat:2, Başakşehir, İstanbul",
+    "phone": "+90 540 210 00 11",
+    "email": "info@elcoled.com",
+    "website": "https://elcoled.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elcoled.com/wp-content/uploads/elcoled/assets/elco-4e839b0b603653fe2c68.webp",
+    "services": {
+      "tr": "Ticari ve endüstriyel alanlar için lineer LED, ray spot ve dış cephe aydınlatmaları üretir.",
+      "en": "Manufactures linear LEDs, track spotlights and facade lighting for commercial and industrial spaces.",
+      "sr": "Proizvodi linearnu LED rasvetu, šinske reflektore i fasadnu rasvetu za poslovne i industrijske objekte."
+    }
+  },
+  {
+    "name": "Derman Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Balıkesir",
+    "location": "Bahçelievler Mah. Ali Kemal Deveciler Blv. No:57, Burhaniye, Balıkesir",
+    "phone": "+90 266 412 80 43",
+    "email": "derman@dermantasimacilik.com",
+    "website": "https://www.dermantasimacilik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dermantasimacilik.com/trex/assets/img/galeri/2426422749.jpg",
+    "services": {
+      "tr": "Burhaniye merkezli yurt içi karayolu yük taşımacılığı yapar.",
+      "en": "Provides domestic road freight services from Burhaniye.",
+      "sr": "Pruža usluge domaćeg drumskog prevoza tereta iz Burhanije."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Kocer Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Mersin",
+    "location": "Camişerif Mah. Çakmak Cad. Kadri Bey Apt. No:19, Kat:4, Daire:22, Akdeniz, Mersin",
+    "phone": "+90 324 232 00 89",
+    "email": "info@kocerlogistics.com",
+    "website": "https://kocerlogistics.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kocerlogistics.com/wp-content/uploads/2020/11/00.jpg",
+    "services": {
+      "tr": "Yurt içi ve uluslararası karayolu yük taşımacılığı yapar.",
+      "en": "Provides domestic and international road freight transport.",
+      "sr": "Pruža domaći i međunarodni drumski prevoz tereta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Başötkop Yük Taşıma Kooperatifi",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Balıkesir",
+    "location": "Gaziosmanpaşa OSB Mah. 12. Cad. No:2A, Altıeylül, Balıkesir",
+    "phone": "+90 266 281 12 65",
+    "email": "info@basotkop.com.tr",
+    "website": "https://basotkop.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://basotkop.com.tr/media/kurumsal/basotkop-ofis.jpeg",
+    "services": {
+      "tr": "Sanayi ve ticari yükler için yurt içi karayolu taşımacılığı ve araç planlaması yapar.",
+      "en": "Coordinates domestic road transport and vehicle scheduling for industrial and commercial freight.",
+      "sr": "Organizuje domaći drumski prevoz i raspoređivanje vozila za industrijski i komercijalni teret."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]
