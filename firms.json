@@ -30235,25 +30235,6 @@
     }
   },
   {
-    "name": "Çelik Yapı Tasarım",
-    "sector": "İnşaat ve Yapı",
-    "sector_en": "Construction & Building",
-    "province": "İstanbul",
-    "location": "Taşdelen, Çekmeköy, İstanbul",
-    "phone": "",
-    "email": "bilgi@celikyapitasarim.com.tr",
-    "website": "https://celikyapitasarim.com.tr/",
-    "profile": "",
-    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
-    "image": "https://celikyapitasarim.com.tr/uploads/gorseller/osb-kaplamali-celik-kutu-profil-kirma-cati-makasi.webp",
-    "services": {
-      "tr": "Çelik çatı, demir doğrama, dış merdiven ve korkuluk imalatı ve montajı yapar.",
-      "en": "Fabricates and installs steel roofs, metalwork, exterior stairs and railings.",
-      "sr": "Izrađuje i montira čelične krovove, metalnu bravariju, spoljne stepenice i ograde."
-    },
-    "sector_sr": "Građevinarstvo"
-  },
-  {
     "name": "Arastatek",
     "sector": "Elektronik ve Ev Aletleri",
     "sector_en": "Electronics & Home Appliances",
