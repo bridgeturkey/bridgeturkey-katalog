@@ -41309,5 +41309,65 @@
         "source": "https://barkoelektronik.com/"
       }
     ]
+  },
+  "grupas · oplan|oplan.com.tr": {
+    "kind": "project",
+    "source": "https://oplan.com.tr/ekranlar",
+    "photos": [
+      {
+        "src": "https://oplan.com.tr/static/img/ekran/cizelge-gantt.webp",
+        "source": "https://oplan.com.tr/ekranlar"
+      },
+      {
+        "src": "https://oplan.com.tr/static/img/ekran/kapasite-yukleme.webp",
+        "source": "https://oplan.com.tr/ekranlar"
+      }
+    ]
+  },
+  "buxton parts|buxtonparts.com": {
+    "kind": "project",
+    "source": "https://www.buxtonparts.com/multimedya/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.buxtonparts.com/uploads/galeri/uretim-galerisi-1-902e075421.png",
+        "source": "https://www.buxtonparts.com/multimedya/foto-galeri"
+      },
+      {
+        "src": "https://www.buxtonparts.com/uploads/galeri/uretim-galerisi-2-b77dff9799.jpg",
+        "source": "https://www.buxtonparts.com/multimedya/foto-galeri"
+      },
+      {
+        "src": "https://www.buxtonparts.com/uploads/galeri/uretim-galerisi-4-d1b8c2c6fc.jpg",
+        "source": "https://www.buxtonparts.com/multimedya/foto-galeri"
+      }
+    ]
+  },
+  "hisar grup plastik|hisargrup.com.tr": {
+    "kind": "project",
+    "source": "https://www.hisargrup.com.tr/ar/hakk-m-zda",
+    "photos": [
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1024%2Ch%3D699%2Cfit%3Dcrop/XAegADiUIUDH9Lyl/dddd_1-tr1Owtc5GPYFKeen.png",
+        "source": "https://www.hisargrup.com.tr/ar/hakk-m-zda"
+      }
+    ]
+  },
+  "kilic kuruyemis|kilickuruyemis.com": {
+    "kind": "product",
+    "source": "https://www.kilickuruyemis.com/",
+    "photos": [
+      {
+        "src": "https://www.kilickuruyemis.com/icerikResimler/68_349550306_25144.jpg",
+        "source": "https://www.kilickuruyemis.com/"
+      },
+      {
+        "src": "https://www.kilickuruyemis.com/icerikResimler/71_349550306_70108.jpg",
+        "source": "https://www.kilickuruyemis.com/"
+      },
+      {
+        "src": "https://www.kilickuruyemis.com/icerikResimler/82_349550306_70686.jpg",
+        "source": "https://www.kilickuruyemis.com/"
+      }
+    ]
   }
 }

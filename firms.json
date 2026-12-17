@@ -30011,5 +30011,80 @@
       "en": "Designs, assembles and provides series production of electronic boards.",
       "sr": "Projektuje, montira i serijski proizvodi elektronske ploče."
     }
+  },
+  {
+    "name": "Grupas · Oplan",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "location": "İstanbul",
+    "phone": "+90 538 390 29 78",
+    "email": "info@grupas.com.tr",
+    "website": "https://oplan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oplan.com.tr/static/img/ekran/cizelge-gantt.webp",
+    "services": {
+      "tr": "Üretim işletmeleri için talep ve kapasite planlama, üretim çizelgeleme ve stok planlama yazılımı.",
+      "en": "Demand and capacity planning, production scheduling and inventory planning software for manufacturers.",
+      "sr": "Softver za planiranje potražnje i kapaciteta, izradu rasporeda proizvodnje i planiranje zaliha za proizvođače."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Buxton Parts",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah., Gülistan Cad., Atiker-3 Sanayi Sitesi No:29/O, Karatay, Konya",
+    "phone": "+90 534 896 64 11",
+    "email": "info@buxtonparts.com",
+    "website": "https://www.buxtonparts.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.buxtonparts.com/uploads/galeri/uretim-galerisi-1-902e075421.png",
+    "services": {
+      "tr": "Ağır vasıtalar için fren kaliper sistemleri ve yedek parçalar üretir ve tedarik eder.",
+      "en": "Manufactures and supplies brake caliper systems and spare parts for heavy vehicles.",
+      "sr": "Proizvodi i isporučuje sisteme kočionih čeljusti i rezervne delove za teška vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Hisar Grup Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Manisa",
+    "location": "Muradiye Mah., 13. OSB Sok. No:17, Yunusemre, Manisa",
+    "phone": "+90 531 466 51 61",
+    "email": "",
+    "website": "https://www.hisargrup.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1024%2Ch%3D699%2Cfit%3Dcrop/XAegADiUIUDH9Lyl/dddd_1-tr1Owtc5GPYFKeen.png",
+    "services": {
+      "tr": "Plastik enjeksiyonla parça üretimi ve üretime özel kalıp tasarımı hizmeti sunar.",
+      "en": "Provides injection-molded plastic parts and custom mold design for production.",
+      "sr": "Nudi izradu plastičnih delova brizganjem i projektovanje kalupa po meri."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Kılıç Kuruyemiş",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Denizli",
+    "location": "Şair Eşref Mah., Gazan Yolu Mevkii, 1004. Sok., E-4 Blok No:18, Serinhisar, Denizli",
+    "phone": "+90 532 620 18 25",
+    "email": "",
+    "website": "https://www.kilickuruyemis.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kilickuruyemis.com/icerikResimler/68_349550306_25144.jpg",
+    "services": {
+      "tr": "Leblebi ve kaplamalı kuruyemiş çeşitleri üretir.",
+      "en": "Produces roasted chickpeas and assorted coated nuts and snacks.",
+      "sr": "Proizvodi pečene leblebije i razne koštunjave plodove i grickalice sa prelivom."
+    }
   }
 ]
