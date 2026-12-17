@@ -42403,5 +42403,93 @@
         "source": "https://www.anot.com.tr/tr/anot-mekatronik-26"
       }
     ]
+  },
+  "kd tec elektronik|kdtec.com.tr": {
+    "kind": "project",
+    "source": "https://www.taxan.co.jp/en/business/ems_map.html",
+    "photos": [
+      {
+        "src": "https://www.taxan.co.jp/en/business/images/ems-map-img20.jpg",
+        "source": "https://www.taxan.co.jp/en/business/ems_map.html"
+      }
+    ]
+  },
+  "dogu sekerleme|dogusekerleme.com.tr": {
+    "kind": "project",
+    "source": "https://dogusekerleme.com.tr/#hakkimizda",
+    "photos": [
+      {
+        "src": "https://dogusekerleme.com.tr/wp-content/uploads/2026/03/Photo-8-1024x677.jpeg",
+        "source": "https://dogusekerleme.com.tr/#hakkimizda"
+      }
+    ]
+  },
+  "ozakteks tekstil|ozakteks.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozakteks.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ozakteks.com.tr/wp-content/uploads/2016/11/11.jpg",
+        "source": "https://www.ozakteks.com.tr/"
+      },
+      {
+        "src": "https://www.ozakteks.com.tr/wp-content/uploads/2016/11/IMG_4184.jpg",
+        "source": "https://www.ozakteks.com.tr/"
+      },
+      {
+        "src": "https://www.ozakteks.com.tr/wp-content/uploads/2016/11/1.jpg",
+        "source": "https://www.ozakteks.com.tr/"
+      },
+      {
+        "src": "https://www.ozakteks.com.tr/wp-content/uploads/2016/11/IMG_4284.jpg",
+        "source": "https://www.ozakteks.com.tr/"
+      }
+    ]
+  },
+  "fersan tekstil|fersantekstil.com": {
+    "kind": "project",
+    "source": "https://www.fersantekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.fersantekstil.com/assets/media/kartela-iplik/standart-dty/scene.jpg?v=7af57650",
+        "source": "https://www.fersantekstil.com/"
+      },
+      {
+        "src": "https://www.fersantekstil.com/assets/media/kartela-iplik/elastanli-gipe/scene.jpg?v=332da613",
+        "source": "https://www.fersantekstil.com/"
+      },
+      {
+        "src": "https://www.fersantekstil.com/assets/media/kartela-iplik/katli-bukumlu/scene.jpg?v=13ada261",
+        "source": "https://www.fersantekstil.com/"
+      }
+    ]
+  },
+  "zeynar tekstil|zeynartekstil.com.tr": {
+    "kind": "project",
+    "source": "https://zeynartekstil.com.tr/tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://zeynartekstil.com.tr/storage/images/pages/about-bg-01jpgz00.webp",
+        "source": "https://zeynartekstil.com.tr/tr/hakkimizda"
+      },
+      {
+        "src": "https://zeynartekstil.com.tr/storage/images/pages/about-bg-02jpgMpu.webp",
+        "source": "https://zeynartekstil.com.tr/tr/hakkimizda"
+      },
+      {
+        "src": "https://zeynartekstil.com.tr/storage/images/about/about.jpg",
+        "source": "https://zeynartekstil.com.tr/tr/hakkimizda"
+      }
+    ]
+  },
+  "tekboy tekstil ve boyama|tekboy.com.tr": {
+    "kind": "project",
+    "source": "https://www.tekboy.com.tr/about-us.html",
+    "photos": [
+      {
+        "src": "https://www.tekboy.com.tr/resimler/blog/13-dji_004.JPG",
+        "source": "https://www.tekboy.com.tr/about-us.html"
+      }
+    ]
   }
 }

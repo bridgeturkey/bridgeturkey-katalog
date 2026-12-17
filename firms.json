@@ -31414,5 +31414,117 @@
       "en": "Develops industrial automation, robotic handling and assembly systems for factory production lines.",
       "sr": "Razvija industrijsku automatizaciju, robotsko rukovanje i sisteme za montažu na fabričkim linijama."
     }
+  },
+  {
+    "name": "Kd Tec Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Düzce",
+    "location": "Merkez Mah. Şifalı Su Cad. No:35, Gümüşova, Düzce",
+    "phone": "+90 380 731 41 11",
+    "email": "info@kdtec.com.tr",
+    "website": "https://www.kdtec.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.taxan.co.jp/en/business/images/ems-map-img20.jpg",
+    "services": {
+      "tr": "Elektronik kart dizgisi ve endüstriyel elektronik modül montajı.",
+      "en": "Printed circuit board assembly and industrial electronics module assembly.",
+      "sr": "Montaža štampanih ploča i modula industrijske elektronike."
+    }
+  },
+  {
+    "name": "Doğu Şekerleme",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Sivas",
+    "location": "Ahmetturangazi Mah. OSB 18. Sok. No:10, Merkez, Sivas",
+    "phone": "+90 346 221 20 86",
+    "email": "info@dogusekerleme.com",
+    "website": "https://dogusekerleme.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dogusekerleme.com.tr/wp-content/uploads/2026/03/Photo-8-1024x677.jpeg",
+    "services": {
+      "tr": "Tahin, helva, lokum ve çikolata üretimi.",
+      "en": "Produces tahini, halva, Turkish delight and chocolate.",
+      "sr": "Proizvodi tahini, alvu, ratluk i čokoladu."
+    }
+  },
+  {
+    "name": "Özakteks Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tekirdağ",
+    "location": "Velimeşe OSB Mah. 242. Sok. No:3/1, Ergene, Tekirdağ",
+    "phone": "+90 282 684 44 44",
+    "email": "info@ozakteks.com.tr",
+    "website": "https://www.ozakteks.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozakteks.com.tr/wp-content/uploads/2016/11/11.jpg",
+    "services": {
+      "tr": "Örgü ve dokuma kumaş boyama, baskı ve terbiye.",
+      "en": "Dyeing, printing and finishing for knitted and woven fabrics.",
+      "sr": "Bojenje, štampa i dorada pletenih i tkanih materijala."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Fersan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tekirdağ",
+    "location": "Hacışeramet Mevkii, Velimeşe Organize Sanayi Bölgesi, Çorlu, Tekirdağ",
+    "phone": "+90 282 674 47 70",
+    "email": "info@fersantekstil.com",
+    "website": "https://www.fersantekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fersantekstil.com/assets/media/kartela-iplik/standart-dty/scene.jpg?v=7af57650",
+    "services": {
+      "tr": "Tekstüre iplik, örme kumaş, boyama ve terbiye.",
+      "en": "Textured yarn, knitted fabrics, dyeing and finishing.",
+      "sr": "Teksturirano predivo, pletene tkanine, bojenje i dorada."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Zeynar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tekirdağ",
+    "location": "Velimeşe OSB Mah. 220. Sok. No:10/1, Ergene, Tekirdağ",
+    "phone": "",
+    "email": "info@zeynartekstil.com.tr",
+    "website": "https://zeynartekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zeynartekstil.com.tr/storage/images/pages/about-bg-01jpgz00.webp",
+    "services": {
+      "tr": "Kumaş boyama, baskı ve terbiye hizmetleri.",
+      "en": "Fabric dyeing, printing and finishing services.",
+      "sr": "Usluge bojenja, štampe i dorade tkanina."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Tekboy Tekstil ve Boyama",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "İstanbul",
+    "location": "Köyaltı Mevkii Kavak Sok. No:21, Yenibosna, Bahçelievler, İstanbul",
+    "phone": "+90 212 652 81 33",
+    "email": "info@tekboy.com.tr",
+    "website": "https://www.tekboy.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tekboy.com.tr/resimler/blog/13-dji_004.JPG",
+    "services": {
+      "tr": "Tekstil kumaşı üretimi, boyama ve terbiye.",
+      "en": "Fabric production, dyeing and finishing.",
+      "sr": "Proizvodnja, bojenje i dorada tkanina."
+    },
+    "sector_sr": "Tekstil i odeća"
   }
 ]
