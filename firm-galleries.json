@@ -41487,5 +41487,79 @@
         "source": "https://www.adanacantente.com/"
       }
     ]
+  },
+  "yavuz findik|yavuzhazelnut.com": {
+    "kind": "project",
+    "source": "https://www.yavuzhazelnut.com/tr/fabrika-resimleri/gallery/534",
+    "photos": [
+      {
+        "src": "https://www.yavuzhazelnut.com/upload/Resimler/buyuk/1jpg_b273718_39.jpg",
+        "source": "https://www.yavuzhazelnut.com/tr/fabrika-resimleri/gallery/534"
+      },
+      {
+        "src": "https://www.yavuzhazelnut.com/upload/Resimler/buyuk/2jpg_b273719_51.jpg",
+        "source": "https://www.yavuzhazelnut.com/tr/fabrika-resimleri/gallery/534"
+      },
+      {
+        "src": "https://www.yavuzhazelnut.com/upload/Resimler/buyuk/6jpg_b273726_50.jpg",
+        "source": "https://www.yavuzhazelnut.com/tr/fabrika-resimleri/gallery/534"
+      }
+    ]
+  },
+  "celik yapi tasarim|celikyapitasarim.com.tr": {
+    "kind": "project",
+    "source": "https://celikyapitasarim.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://celikyapitasarim.com.tr/uploads/gorseller/osb-kaplamali-celik-kutu-profil-kirma-cati-makasi.webp",
+        "source": "https://celikyapitasarim.com.tr/projeler/"
+      },
+      {
+        "src": "https://celikyapitasarim.com.tr/uploads/gorseller/villa-bahce-duvar-ustu-antrasit-celik-panjur-cit-ve-kapisi.webp",
+        "source": "https://celikyapitasarim.com.tr/projeler/"
+      },
+      {
+        "src": "https://celikyapitasarim.com.tr/uploads/gorseller/veranda-demir-korkuluk-ve-dis-mekan-celik-merdiven-uygulamasi.webp",
+        "source": "https://celikyapitasarim.com.tr/projeler/"
+      }
+    ]
+  },
+  "arastatek|arastatek.com": {
+    "kind": "project",
+    "source": "https://www.arastatek.com/",
+    "photos": [
+      {
+        "src": "https://www.arastatek.com/assets/video/home-line.jpg?v=2",
+        "source": "https://www.arastatek.com/"
+      }
+    ]
+  },
+  "agromachs|agromachs.com": {
+    "kind": "project",
+    "source": "https://www.agromachs.com/kurumsal.php?lang=tr",
+    "photos": [
+      {
+        "src": "https://www.agromachs.com/fotograflar/f1.webp",
+        "source": "https://www.agromachs.com/kurumsal.php?lang=tr"
+      },
+      {
+        "src": "https://www.agromachs.com/fotograflar/f2.webp",
+        "source": "https://www.agromachs.com/kurumsal.php?lang=tr"
+      }
+    ]
+  },
+  "comert tarim makinalari|comerttarim.com": {
+    "kind": "project",
+    "source": "https://www.comerttarim.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.comerttarim.com/upload/resimler/299379921_791597022185620_4198915294545120125_n.jpg",
+        "source": "https://www.comerttarim.com/galeri"
+      },
+      {
+        "src": "https://www.comerttarim.com/upload/resimler/resim-8.jpg",
+        "source": "https://www.comerttarim.com/galeri"
+      }
+    ]
   }
 }

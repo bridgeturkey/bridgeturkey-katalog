@@ -30215,5 +30215,96 @@
       "en": "Manufactures and installs pergolas, folding-arm awnings and hood awnings.",
       "sr": "Izrađuje i montira pergole, tende sa zglobnim rukama i kupolaste tende."
     }
+  },
+  {
+    "name": "Yavuz Fındık",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Giresun",
+    "location": "Pazarsuyu Köyü OSB Mevkii, 5. Cad. No:7, Bulancak, Giresun",
+    "phone": "+90 454 225 61 86",
+    "email": "yavuz@yavuz.com.tr",
+    "website": "https://www.yavuzhazelnut.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yavuzhazelnut.com/upload/Resimler/buyuk/1jpg_b273718_39.jpg",
+    "services": {
+      "tr": "İç fındık, kavrulmuş fındık, fındık unu ve püresi tedarik eder.",
+      "en": "Supplies hazelnut kernels, roasted hazelnuts, hazelnut flour and paste.",
+      "sr": "Isporučuje jezgra lešnika, pečene lešnike, brašno i pastu od lešnika."
+    }
+  },
+  {
+    "name": "Çelik Yapı Tasarım",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "İstanbul",
+    "location": "Taşdelen, Çekmeköy, İstanbul",
+    "phone": "",
+    "email": "bilgi@celikyapitasarim.com.tr",
+    "website": "https://celikyapitasarim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://celikyapitasarim.com.tr/uploads/gorseller/osb-kaplamali-celik-kutu-profil-kirma-cati-makasi.webp",
+    "services": {
+      "tr": "Çelik çatı, demir doğrama, dış merdiven ve korkuluk imalatı ve montajı yapar.",
+      "en": "Fabricates and installs steel roofs, metalwork, exterior stairs and railings.",
+      "sr": "Izrađuje i montira čelične krovove, metalnu bravariju, spoljne stepenice i ograde."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Arastatek",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Oruçreis Mah. Tekstilkent Cad. B14 Blok No:74, Esenler, İstanbul",
+    "phone": "+90 212 302 31 25",
+    "email": "info@arastatek.com",
+    "website": "https://www.arastatek.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.arastatek.com/assets/video/home-line.jpg?v=2",
+    "services": {
+      "tr": "Elektronik kart tasarımı, gömülü yazılım ve SMD/THT dizgi hizmetleri sunar.",
+      "en": "Provides electronic board design, embedded software and SMD/THT assembly.",
+      "sr": "Nudi projektovanje elektronskih ploča, ugrađeni softver i SMD/THT montažu."
+    }
+  },
+  {
+    "name": "AgroMachs",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Konya",
+    "phone": "+90 530 247 33 74",
+    "email": "info@agromachs.com",
+    "website": "https://www.agromachs.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.agromachs.com/fotograflar/f1.webp",
+    "services": {
+      "tr": "Tarım makineleri ve noktasal ilaçlamaya yönelik sistemler geliştirir.",
+      "en": "Develops agricultural machinery and spot-spraying systems.",
+      "sr": "Razvija poljoprivredne mašine i sisteme za ciljano prskanje."
+    }
+  },
+  {
+    "name": "Cömert Tarım Makinaları",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Amasya",
+    "location": "Yeni Sanayi Sitesi C-3 Blok No:13, Merkez, Amasya",
+    "phone": "+90 358 232 45 00",
+    "email": "info@comerttarim.com",
+    "website": "https://www.comerttarim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.comerttarim.com/upload/resimler/299379921_791597022185620_4198915294545120125_n.jpg",
+    "services": {
+      "tr": "Toprak işleme, hasat ve hayvancılık için tarım makineleri ve ekipmanları tedarik eder.",
+      "en": "Supplies agricultural machinery and equipment for soil preparation, harvesting and livestock farming.",
+      "sr": "Isporučuje poljoprivredne mašine i opremu za obradu zemljišta, žetvu i stočarstvo."
+    }
   }
 ]
