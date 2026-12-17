@@ -31526,5 +31526,98 @@
       "sr": "Proizvodnja, bojenje i dorada tkanina."
     },
     "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Kaplan Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Eskişehir",
+    "location": "Emek Mah. Cumhuriyet Blv. No:212, Odunpazarı, Eskişehir",
+    "phone": "+90 222 237 20 57",
+    "email": "",
+    "website": "https://kaplantente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaplantente.com/wp-content/uploads/2025/04/Kaplan-Tente-1-1002x720.jpeg",
+    "services": {
+      "tr": "Mafsallı ve körüklü tenteler, pergola sistemleri, araç tenteleri ve branda kaplama uygulamaları.",
+      "en": "Retractable and canopy awnings, pergola systems, vehicle covers and tarpaulin applications.",
+      "sr": "Zglobne i kupolaste tende, pergole, pokrivke za vozila i radovi sa ceradama."
+    }
+  },
+  {
+    "name": "Savtekinler Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Eskişehir",
+    "location": "Gündoğdu Mah. Sanayi Çarşısı No:211, Odunpazarı, Eskişehir",
+    "phone": "+90 222 237 26 99",
+    "email": "",
+    "website": "https://savtekinlercadir.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://savtekinlercadir.com/wp-content/uploads/2016/05/havuz.jpg",
+    "services": {
+      "tr": "Çadır, branda, katlanır tente ve havuz örtüsü uygulamaları.",
+      "en": "Tent, tarpaulin, folding awning and pool cover installations.",
+      "sr": "Izrada i montaža šatora, cerada, sklopivih tendi i prekrivača za bazene."
+    }
+  },
+  {
+    "name": "Ravolli Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Konya",
+    "location": "Horozluhan Mah. İstikamet Cad. No:19, Selçuklu, Konya",
+    "phone": "+90 332 345 22 11",
+    "email": "info@ravolli.com",
+    "website": "https://www.ravolli.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ravolli.com/assets/img/indexHakkimizda.jpg",
+    "services": {
+      "tr": "Profesyonel mutfaklar için pişirme, hazırlık, soğutma ve bulaşık yıkama ekipmanları.",
+      "en": "Cooking, preparation, refrigeration and dishwashing equipment for professional kitchens.",
+      "sr": "Oprema za kuvanje, pripremu hrane, hlađenje i pranje posuđa za profesionalne kuhinje."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Tatar Pen",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Artvin",
+    "location": "Cumhuriyet Mah. İnönü Cad. No:11, Kemalpaşa, Artvin",
+    "phone": "+90 466 361 39 66",
+    "email": "tatarpen.tp@gmail.com",
+    "website": "https://tatarpen.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tatarpen.com/gorsel/dukkan/tatar-pen-dukkan-cephesi.webp",
+    "services": {
+      "tr": "PVC ve alüminyum doğrama, cam balkon, panjur ve kepenk uygulamaları.",
+      "en": "PVC and aluminium joinery, balcony glazing, roller shutters and security shutters.",
+      "sr": "PVC i aluminijumska stolarija, zastakljivanje balkona, roletne i zaštitne roletne."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Artar Grup",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Rize",
+    "location": "Ekrem Orhon Mah. 2 No’lu Laleli Cad. No:24, Merkez, Rize",
+    "phone": "+90 464 214 04 04",
+    "email": "bilgi@artargrup.com",
+    "website": "https://artargrup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://artargrup.com/image/cache/catalog/hizmetler/h8-1000x600w.jpg",
+    "services": {
+      "tr": "Çelik kapı, oda kapısı ve bina giriş kapısı üretimi ve montajı.",
+      "en": "Manufacture and installation of steel doors, interior doors and building entrance doors.",
+      "sr": "Proizvodnja i montaža čeličnih, sobnih i ulaznih vrata za zgrade."
+    },
+    "sector_sr": "Vrata"
   }
 ]

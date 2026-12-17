@@ -42491,5 +42491,63 @@
         "source": "https://www.tekboy.com.tr/about-us.html"
       }
     ]
+  },
+  "kaplan tente|kaplantente.com": {
+    "kind": "project",
+    "source": "https://kaplantente.com/galeri/",
+    "photos": [
+      {
+        "src": "https://kaplantente.com/wp-content/uploads/2025/04/Kaplan-Tente-1-1002x720.jpeg",
+        "source": "https://kaplantente.com/galeri/"
+      },
+      {
+        "src": "https://kaplantente.com/wp-content/uploads/2025/04/Kaplan-Tente-8-962x720.jpeg",
+        "source": "https://kaplantente.com/galeri/"
+      },
+      {
+        "src": "https://kaplantente.com/wp-content/uploads/2025/04/Kaplan-Tente-5-1280x578.jpeg",
+        "source": "https://kaplantente.com/galeri/"
+      }
+    ]
+  },
+  "savtekinler cadir|savtekinlercadir.com": {
+    "kind": "project",
+    "source": "https://savtekinlercadir.com/index.php/lens_galleries/havuz-brandasi/",
+    "photos": [
+      {
+        "src": "https://savtekinlercadir.com/wp-content/uploads/2016/05/havuz.jpg",
+        "source": "https://savtekinlercadir.com/index.php/lens_galleries/havuz-brandasi/"
+      }
+    ]
+  },
+  "ravolli endustriyel mutfak|ravolli.com": {
+    "kind": "project",
+    "source": "https://www.ravolli.com/tr",
+    "photos": [
+      {
+        "src": "https://www.ravolli.com/assets/img/indexHakkimizda.jpg",
+        "source": "https://www.ravolli.com/tr"
+      }
+    ]
+  },
+  "tatar pen|tatarpen.com": {
+    "kind": "project",
+    "source": "https://tatarpen.com/",
+    "photos": [
+      {
+        "src": "https://tatarpen.com/gorsel/dukkan/tatar-pen-dukkan-cephesi.webp",
+        "source": "https://tatarpen.com/"
+      }
+    ]
+  },
+  "artar grup|artargrup.com": {
+    "kind": "product",
+    "source": "https://artargrup.com/kapi-sistemleri",
+    "photos": [
+      {
+        "src": "https://artargrup.com/image/cache/catalog/hizmetler/h8-1000x600w.jpg",
+        "source": "https://artargrup.com/kapi-sistemleri"
+      }
+    ]
   }
 }
