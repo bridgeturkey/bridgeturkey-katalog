@@ -43247,5 +43247,127 @@
         "source": "https://www.saly.com.tr/"
       }
     ]
+  },
+  "ysn reklam|ysnreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.ysnreklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ysnreklam.com.tr/assets/images/sliders/1.jpg",
+        "source": "https://www.ysnreklam.com.tr/"
+      },
+      {
+        "src": "https://www.ysnreklam.com.tr/assets/images/sliders/2.jpg",
+        "source": "https://www.ysnreklam.com.tr/"
+      },
+      {
+        "src": "https://www.ysnreklam.com.tr/assets/images/sliders/4.jpg",
+        "source": "https://www.ysnreklam.com.tr/"
+      },
+      {
+        "src": "https://www.ysnreklam.com.tr/assets/images/sliders/5.jpg",
+        "source": "https://www.ysnreklam.com.tr/"
+      }
+    ]
+  },
+  "essel reklam|esselreklam.com": {
+    "kind": "project",
+    "source": "https://esselreklam.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://esselreklam.com/uploads/content/34-1780645574.JPG",
+        "source": "https://esselreklam.com/projelerimiz"
+      },
+      {
+        "src": "https://esselreklam.com/uploads/content/31-1774258785.jpg",
+        "source": "https://esselreklam.com/projelerimiz"
+      },
+      {
+        "src": "https://esselreklam.com/uploads/content/25-1774257754.jpg",
+        "source": "https://esselreklam.com/projelerimiz"
+      }
+    ]
+  },
+  "veka reklam|vekareklam.com": {
+    "kind": "project",
+    "source": "https://vekareklam.com/galeri",
+    "photos": [
+      {
+        "src": "https://img1.wsimg.com/isteam/ip/fee15789-f333-4cdc-8022-122786cc6925/caephe%20kaplama%20kutu%20harf.jpg",
+        "source": "https://vekareklam.com/galeri"
+      },
+      {
+        "src": "https://img1.wsimg.com/isteam/ip/fee15789-f333-4cdc-8022-122786cc6925/bf1c7497-e7c5-46ef-b016-1d56a1260126.jpg",
+        "source": "https://vekareklam.com/galeri"
+      },
+      {
+        "src": "https://img1.wsimg.com/isteam/ip/fee15789-f333-4cdc-8022-122786cc6925/b2e1bd07-eedc-445c-8164-5c6a11c856c9.jpg",
+        "source": "https://vekareklam.com/galeri"
+      }
+    ]
+  },
+  "byk reklam|bykreklam.com": {
+    "kind": "project",
+    "source": "https://bykreklam.com/isler",
+    "photos": [
+      {
+        "src": "https://bykreklam.com/progela/assets/img/referanslar/2014222299.jpg",
+        "source": "https://bykreklam.com/isler"
+      },
+      {
+        "src": "https://bykreklam.com/progela/assets/img/referanslar/2081726737.jpg",
+        "source": "https://bykreklam.com/isler"
+      },
+      {
+        "src": "https://bykreklam.com/progela/assets/img/referanslar/2487328542.jpg",
+        "source": "https://bykreklam.com/isler"
+      }
+    ]
+  },
+  "poniard sound system|poniardsoundsystem.com": {
+    "kind": "project",
+    "source": "https://www.poniardsoundsystem.com/referans/lulu-tersane-tersane-istanbul-restoran-ses-sistemi",
+    "photos": [
+      {
+        "src": "https://www.poniardsoundsystem.com/wp-content/uploads/2026/02/Lulu-Tersane-Tersane-Istanbul-Restoran-Ses-Sistemi-11.jpeg",
+        "source": "https://www.poniardsoundsystem.com/referans/lulu-tersane-tersane-istanbul-restoran-ses-sistemi"
+      },
+      {
+        "src": "https://www.poniardsoundsystem.com/wp-content/uploads/2026/02/Lulu-Tersane-Tersane-Istanbul-Restoran-Ses-Sistemi-8.jpeg",
+        "source": "https://www.poniardsoundsystem.com/referans/lulu-tersane-tersane-istanbul-restoran-ses-sistemi"
+      },
+      {
+        "src": "https://www.poniardsoundsystem.com/wp-content/uploads/2026/02/Lulu-Tersane-Tersane-Istanbul-Restoran-Ses-Sistemi-1.jpeg",
+        "source": "https://www.poniardsoundsystem.com/referans/lulu-tersane-tersane-istanbul-restoran-ses-sistemi"
+      }
+    ]
+  },
+  "fenomen ses|fenomenses.com.tr": {
+    "kind": "project",
+    "source": "https://fenomenses.com.tr/referanslar",
+    "photos": [
+      {
+        "src": "https://fenomenses.com.tr/uploads/proje/uludag-universitesi-oditoryumu.webp",
+        "source": "https://fenomenses.com.tr/referanslar"
+      },
+      {
+        "src": "https://fenomenses.com.tr/uploads/proje/crowne-plaza-umraniye-720.webp",
+        "source": "https://fenomenses.com.tr/referanslar"
+      },
+      {
+        "src": "https://fenomenses.com.tr/uploads/proje/park-inn-kavacik-720.webp",
+        "source": "https://fenomenses.com.tr/referanslar"
+      }
+    ]
+  },
+  "lineer tarti|lineertarti.com": {
+    "kind": "product",
+    "source": "https://www.lineertarti.com/",
+    "photos": [
+      {
+        "src": "https://www.lineertarti.com/images/main/slider/23030c80-a7d0-48e8-a480-38916bb8f4a8.jpg",
+        "source": "https://www.lineertarti.com/"
+      }
+    ]
   }
 }

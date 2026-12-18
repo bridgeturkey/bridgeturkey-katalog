@@ -32491,5 +32491,131 @@
       "sr": "Proizvodnja kamp prikolica, kampera i kamp kombija."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Ysn Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Eskişehir",
+    "location": "Baksan Sanayi Sitesi, 82. Blok No:3, Tepebaşı, Eskişehir",
+    "phone": "+90 532 286 82 16",
+    "email": "info@ysnreklam.com.tr",
+    "website": "https://www.ysnreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ysnreklam.com.tr/assets/images/sliders/1.jpg",
+    "services": {
+      "tr": "Cephe ve totem tabelaları, dijital baskı ve araç giydirme uygulamaları.",
+      "en": "Façade and pylon signs, digital printing and vehicle wraps.",
+      "sr": "Fasadne i totem reklame, digitalna štampa i oblepljivanje vozila."
+    }
+  },
+  {
+    "name": "Essel Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Eskişehir",
+    "location": "Uluönder Mah. Baksan Sanayi Sitesi, Küme Evler, 22. Blok No:4, Tepebaşı, Eskişehir",
+    "phone": "+90 542 482 22 48",
+    "email": "esselreklam26@gmail.com",
+    "website": "https://esselreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://esselreklam.com/uploads/content/34-1780645574.JPG",
+    "services": {
+      "tr": "Tabela üretimi, araç giydirme ve iç mekân yönlendirme uygulamaları.",
+      "en": "Sign fabrication, vehicle wraps and indoor wayfinding.",
+      "sr": "Izrada reklama, oblepljivanje vozila i unutrašnja signalizacija."
+    }
+  },
+  {
+    "name": "Veka Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Eskişehir",
+    "location": "Kurtuluş Mah. Taşdelenler Sok. No:31, Odunpazarı, Eskişehir",
+    "phone": "+90 533 599 12 64",
+    "email": "",
+    "website": "https://vekareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://img1.wsimg.com/isteam/ip/fee15789-f333-4cdc-8022-122786cc6925/caephe%20kaplama%20kutu%20harf.jpg",
+    "services": {
+      "tr": "Cephe tabelası, kutu harf, araç kaplama ve CNC kesim uygulamaları.",
+      "en": "Storefront signs, channel lettering, vehicle wraps and CNC cutting.",
+      "sr": "Fasadne reklame, prostorna slova, oblepljivanje vozila i CNC sečenje."
+    }
+  },
+  {
+    "name": "Byk Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "İnönü Mah. Mandıra Cad. No:42/A, Esenyurt, İstanbul",
+    "phone": "+90 542 441 75 73",
+    "email": "info@bykreklam.com",
+    "website": "https://bykreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bykreklam.com/progela/assets/img/referanslar/2014222299.jpg",
+    "services": {
+      "tr": "Araç giydirme, vitrin folyosu ve dijital baskı uygulamaları.",
+      "en": "Vehicle wraps, window graphics and digital printing.",
+      "sr": "Oblepljivanje vozila i izloga i digitalna štampa."
+    }
+  },
+  {
+    "name": "Poniard Sound System",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "Oruçreis Mah. Giyimkent 3. Sok. No:40/A, Esenler, İstanbul",
+    "phone": "+90 542 146 72 92",
+    "email": "info@poniardsoundsystem.com",
+    "website": "https://www.poniardsoundsystem.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.poniardsoundsystem.com/wp-content/uploads/2026/02/Lulu-Tersane-Tersane-Istanbul-Restoran-Ses-Sistemi-11.jpeg",
+    "services": {
+      "tr": "Restoran ve mağazalar için profesyonel ses sistemi tasarımı ve kurulumu.",
+      "en": "Design and installation of professional audio systems for restaurants and shops.",
+      "sr": "Projektovanje i ugradnja profesionalnih audio sistema za restorane i prodavnice."
+    }
+  },
+  {
+    "name": "Fenomen Ses",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "19 Mayıs Mah. Turaboğlu Sok. Hamdiye Yazgan İş Merkezi No:4 D:2, Kadıköy, İstanbul",
+    "phone": "+90 216 481 81 68",
+    "email": "info@fenomenses.net",
+    "website": "https://fenomenses.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fenomenses.com.tr/uploads/proje/uludag-universitesi-oditoryumu.webp",
+    "services": {
+      "tr": "Konferans, otel ve eğitim mekânları için profesyonel ses ve görüntü sistemleri kurulumu.",
+      "en": "Installation of professional audio and video systems for conference, hotel and educational spaces.",
+      "sr": "Ugradnja profesionalnih audio i video sistema za konferencijske, hotelske i obrazovne prostore."
+    }
+  },
+  {
+    "name": "Lineer Tartı",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "İzmir",
+    "location": "Küçükçiğli Mah. 8784. Sok. No:4/C, Çiğli, İzmir",
+    "phone": "+90 232 329 11 55",
+    "email": "info@lineertarti.com.tr",
+    "website": "https://www.lineertarti.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lineertarti.com/images/main/slider/23030c80-a7d0-48e8-a480-38916bb8f4a8.jpg",
+    "services": {
+      "tr": "Vasıta kantarları ve endüstriyel tartım sistemleri.",
+      "en": "Weighbridges and industrial weighing systems.",
+      "sr": "Kolske vage i industrijski sistemi za merenje težine."
+    }
   }
 ]
