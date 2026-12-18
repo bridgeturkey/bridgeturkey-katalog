@@ -43471,5 +43471,99 @@
         "source": "https://denizpacking.com/tr/hakkimizda/fabrikamiz/"
       }
     ]
+  },
+  "ataksan otomatik kapi|atakotomatikkapi.com": {
+    "kind": "project",
+    "source": "https://atakotomatikkapi.com/galeri",
+    "photos": [
+      {
+        "src": "https://atakotomatikkapi.com/uploads/galeri/galeri-1776683079554-75995691.webp",
+        "source": "https://atakotomatikkapi.com/galeri"
+      },
+      {
+        "src": "https://atakotomatikkapi.com/uploads/galeri/galeri-1776683089700-642776214.webp",
+        "source": "https://atakotomatikkapi.com/galeri"
+      },
+      {
+        "src": "https://atakotomatikkapi.com/uploads/galeri/galeri-1776684722198-64339457.webp",
+        "source": "https://atakotomatikkapi.com/galeri"
+      },
+      {
+        "src": "https://atakotomatikkapi.com/uploads/galeri/galeri-1776685020107-849757470.webp",
+        "source": "https://atakotomatikkapi.com/galeri"
+      }
+    ]
+  },
+  "damla panjur|damlapanjur.com": {
+    "kind": "project",
+    "source": "https://damlapanjur.com/",
+    "photos": [
+      {
+        "src": "https://damlapanjur.com/assets/img/portfolio/102.jpeg",
+        "source": "https://damlapanjur.com/"
+      },
+      {
+        "src": "https://damlapanjur.com/assets/img/portfolio/101.jpeg",
+        "source": "https://damlapanjur.com/"
+      },
+      {
+        "src": "https://damlapanjur.com/assets/img/portfolio/1.jpeg",
+        "source": "https://damlapanjur.com/"
+      }
+    ]
+  },
+  "fadoorya otomatik kapi|fadoorya.com": {
+    "kind": "project",
+    "source": "https://fadoorya.com/galeri",
+    "photos": [
+      {
+        "src": "https://fadoorya.com/resim/galeri/celik4.jpg",
+        "source": "https://fadoorya.com/galeri"
+      },
+      {
+        "src": "https://fadoorya.com/resim/galeri/celik1.jpg",
+        "source": "https://fadoorya.com/galeri"
+      }
+    ]
+  },
+  "fkk · corum fabrikasi|fkk.com.tr": {
+    "kind": "project",
+    "source": "https://fkk.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://fkk.com.tr/storage/media/media_item/default/2448/2451/conversions/c%CC%A7orum-webp.webp",
+        "source": "https://fkk.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "yildirim insaat ve muhendislik|yildiriminsa.com": {
+    "kind": "project",
+    "source": "https://yildiriminsa.com/iletisim",
+    "photos": [
+      {
+        "src": "https://yildiriminsa.com/media/0d54b154-4256-427f-a81d-ac9d44370080/full.webp",
+        "source": "https://yildiriminsa.com/iletisim"
+      }
+    ]
+  },
+  "estas medikal|estasmedikal.com": {
+    "kind": "project",
+    "source": "https://www.estasmedikal.com/en/kurumsal-uretim",
+    "photos": [
+      {
+        "src": "https://www.estasmedikal.com/resimler/HBT0054/buyuk/sayfa-20200408-31eNrlk-uretim.png",
+        "source": "https://www.estasmedikal.com/en/kurumsal-uretim"
+      }
+    ]
+  },
+  "mediflex medikal|mediflex.com.tr": {
+    "kind": "project",
+    "source": "https://www.mediflex.com.tr/pg_7_hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.mediflex.com.tr/image/genel/big/res22025132410.JPG",
+        "source": "https://www.mediflex.com.tr/pg_7_hakkimizda"
+      }
+    ]
   }
 }

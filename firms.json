@@ -32712,5 +32712,138 @@
       "sr": "Proizvodi industrijske velike vreće (FIBC) i polietilenske unutrašnje obloge."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Ataksan Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Konya",
+    "location": "Horozluhan Mah. Üzümlü Sok. No:51, Selçuklu, Konya",
+    "phone": "+90 332 236 46 36",
+    "email": "info@atakotomatikkapi.com",
+    "website": "https://atakotomatikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atakotomatikkapi.com/uploads/galeri/galeri-1776683079554-75995691.webp",
+    "services": {
+      "tr": "Otomatik kapı, kepenk ve bariyer sistemleri için satış, montaj ve teknik servis.",
+      "en": "Sales, installation and technical service for automatic doors, shutters and barriers.",
+      "sr": "Prodaja, montaža i tehnički servis automatskih vrata, roletni i rampi."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Damla Panjur",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. Ehlibeyt Sok. No:1, Karatay, Konya",
+    "phone": "+90 544 525 85 46",
+    "email": "damlapanjur94@gmail.com",
+    "website": "https://damlapanjur.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://damlapanjur.com/assets/img/portfolio/102.jpeg",
+    "services": {
+      "tr": "Karatay’da otomatik panjur, kepenk ve garaj kapısı imalatı ve montajı.",
+      "en": "Manufacturing and installation of shutters, roller shutters and garage doors in Karatay.",
+      "sr": "Izrada i ugradnja roletni, rolo vrata i garažnih vrata u Karataju."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Fadoorya Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. Aslım Cad. Delta 2 Sanayi Sitesi, 10804 / 16-C, Karatay, Konya",
+    "phone": "+90 507 725 77 64",
+    "email": "",
+    "website": "https://fadoorya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fadoorya.com/resim/galeri/celik4.jpg",
+    "services": {
+      "tr": "Endüstriyel ve otomatik kapı, kepenk, yükleme rampası ve yapısal çelik uygulamaları.",
+      "en": "Industrial and automatic doors, roller shutters, loading ramps and structural steel work.",
+      "sr": "Industrijska i automatska vrata, roletne, utovarne rampe i čelične konstrukcije."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "FKK · Çorum Fabrikası",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Çorum",
+    "location": "Organize Sanayi Sitesi Salih Aydın Blv. No:1, Merkez, Çorum",
+    "phone": "+90 364 250 10 30",
+    "email": "info@fkk.com.tr",
+    "website": "https://fkk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fkk.com.tr/storage/media/media_item/default/2448/2451/conversions/c%CC%A7orum-webp.webp",
+    "services": {
+      "tr": "FKK’nın Çorum’daki otomotiv yedek parça ve kauçuk üretim tesisi. Grup, otomotiv sektörü için süspansiyon takozları üretir.",
+      "en": "FKK’s automotive parts and rubber manufacturing facility in Çorum. The group manufactures suspension mounts for automotive applications.",
+      "sr": "FKK fabrika automobilskih delova i proizvoda od gume u Čorumu. Grupa proizvodi nosače ogibljenja za automobilsku industriju."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Yıldırım İnşaat ve Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Çorum",
+    "location": "Ulukavak Mah. Osmancık Cad. No:185/C, Merkez, Çorum",
+    "phone": "+90 507 717 62 77",
+    "email": "",
+    "website": "https://yildiriminsa.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yildiriminsa.com/media/0d54b154-4256-427f-a81d-ac9d44370080/full.webp",
+    "services": {
+      "tr": "Çorum’da konut ve ticari mekânlar için mühendislik, tasarım ve yapım hizmetleri.",
+      "en": "Engineering, design and construction services for residential and commercial spaces in Çorum.",
+      "sr": "Inženjering, projektovanje i izgradnja stambenih i poslovnih prostora u Čorumu."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Estaş Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Sivas",
+    "location": "Şeyh Şamil OSB Mah. Halis Vermezoğlu Cad. No:57, Merkez, Sivas",
+    "phone": "+90 346 218 17 24",
+    "email": "info@estasmedikal.com",
+    "website": "https://www.estasmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.estasmedikal.com/resimler/HBT0054/buyuk/sayfa-20200408-31eNrlk-uretim.png",
+    "services": {
+      "tr": "Sivas OSB’de travmatoloji, omurga ve çene-yüz cerrahisi için medikal implant ve cerrahi el aletleri üretir.",
+      "en": "Manufactures medical implants and surgical instruments for trauma, spine and maxillofacial surgery in the Sivas industrial zone.",
+      "sr": "Proizvodi medicinske implantate i hirurške instrumente za traumatologiju, spinalnu i maksilofacijalnu hirurgiju u industrijskoj zoni Sivasa."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Mediflex Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "İvedik OSB 1329. Cad. No:37, Yenimahalle, Ankara",
+    "phone": "+90 312 395 72 27",
+    "email": "info@mediflex.com.tr",
+    "website": "https://www.mediflex.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mediflex.com.tr/image/genel/big/res22025132410.JPG",
+    "services": {
+      "tr": "Ankara İvedik OSB’de sağlık kuruluşları için tek kullanımlık solunum devreleri üretir.",
+      "en": "Manufactures disposable breathing circuits for healthcare institutions in Ankara’s İvedik industrial zone.",
+      "sr": "Proizvodi jednokratna disajna kola za zdravstvene ustanove u industrijskoj zoni İvedik u Ankari."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
