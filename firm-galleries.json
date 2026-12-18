@@ -42891,5 +42891,119 @@
         "source": "https://www.boayazilim.com/projects/stock-tracking"
       }
     ]
+  },
+  "canplast ambalaj|canplastic.net": {
+    "kind": "project",
+    "source": "https://canplastic.net/tr/makine-parkuru/galeri-37",
+    "photos": [
+      {
+        "src": "https://canplastic.net/Upload/canplast0000IMG9264.jpg",
+        "source": "https://canplastic.net/tr/makine-parkuru/galeri-37"
+      },
+      {
+        "src": "https://canplastic.net/Upload/canplast0001IMG9265.jpg",
+        "source": "https://canplastic.net/tr/makine-parkuru/galeri-37"
+      },
+      {
+        "src": "https://canplastic.net/Upload/canplast0003111.jpg",
+        "source": "https://canplastic.net/tr/makine-parkuru/galeri-37"
+      },
+      {
+        "src": "https://canplastic.net/Upload/canplast0006IMG9275.jpg",
+        "source": "https://canplastic.net/tr/makine-parkuru/galeri-37"
+      }
+    ]
+  },
+  "fuda reklam|fudareklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.fudareklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.fudareklam.com.tr/images/fuda/p1.png",
+        "source": "https://www.fudareklam.com.tr/"
+      },
+      {
+        "src": "https://www.fudareklam.com.tr/images/p4.jpg",
+        "source": "https://www.fudareklam.com.tr/"
+      },
+      {
+        "src": "https://www.fudareklam.com.tr/images/p3.jpg",
+        "source": "https://www.fudareklam.com.tr/"
+      }
+    ]
+  },
+  "elif reklam|elifreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.elifreklam.com.tr/#projelerimiz",
+    "photos": [
+      {
+        "src": "https://www.elifreklam.com.tr/images/projeler/tabela/tabela%20%286%29.jpg",
+        "source": "https://www.elifreklam.com.tr/#projelerimiz"
+      },
+      {
+        "src": "https://www.elifreklam.com.tr/images/projeler/tabela/tabela%20%282%29.jpg",
+        "source": "https://www.elifreklam.com.tr/#projelerimiz"
+      },
+      {
+        "src": "https://www.elifreklam.com.tr/images/projeler/cephe/cephe%20%281%29.jpg",
+        "source": "https://www.elifreklam.com.tr/#projelerimiz"
+      }
+    ]
+  },
+  "kozakli · kozoliv|kozakli.com.tr": {
+    "kind": "project",
+    "source": "https://www.kozakli.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.kozakli.com.tr/wp-content/uploads/2024/10/Kozakli-Fabrika-.jpg",
+        "source": "https://www.kozakli.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.kozakli.com.tr/wp-content/uploads/2024/10/Dolum-Hatlarimiz-cover2-1024x576.jpeg",
+        "source": "https://www.kozakli.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.kozakli.com.tr/wp-content/uploads/2024/10/Dolum-Hatlarimiz-cover1-1024x576.jpeg",
+        "source": "https://www.kozakli.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.kozakli.com.tr/wp-content/uploads/2024/10/Depolama-cover-2-1-1024x575.jpg",
+        "source": "https://www.kozakli.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "afz tekstil|afztekstil.com.tr": {
+    "kind": "project",
+    "source": "https://afztekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://afztekstil.com.tr/wp-content/themes/afz-tema/assets/hero-fabrika.jpg",
+        "source": "https://afztekstil.com.tr/"
+      }
+    ]
+  },
+  "pastel tekstil boya|pastelboya.com.tr": {
+    "kind": "project",
+    "source": "https://www.pastelboya.com.tr/index.html",
+    "photos": [
+      {
+        "src": "https://www.pastelboya.com.tr/assets/images/untitled-2-1274x659.jpg",
+        "source": "https://www.pastelboya.com.tr/index.html"
+      }
+    ]
+  },
+  "orfion zeytinyagi|orfion.com.tr": {
+    "kind": "project",
+    "source": "https://www.orfion.com.tr/pages/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.orfion.com.tr/cdn/shop/files/UTK_4378.jpg?v=1797496533&width=1200",
+        "source": "https://www.orfion.com.tr/pages/hakkimizda"
+      },
+      {
+        "src": "https://www.orfion.com.tr/cdn/shop/files/polat.webp?v=1797494226&width=1200",
+        "source": "https://www.orfion.com.tr/pages/hakkimizda"
+      }
+    ]
   }
 }

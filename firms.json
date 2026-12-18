@@ -32086,5 +32086,134 @@
       "sr": "Razvoj softvera po meri i Stokmatik softver za upravljanje zalihama i skladištem."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Canplast Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Fevziçakmak Mah. Milenyum Cad. Aspak 2. Sanayi Sitesi B Blok No:53/1, Karatay, Konya",
+    "phone": "+90 332 502 09 01",
+    "email": "bilgi@canplast.net",
+    "website": "https://canplastic.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canplastic.net/Upload/canplast0000IMG9264.jpg",
+    "services": {
+      "tr": "Enjeksiyon yöntemiyle plastik kova ve ambalaj üretimi.",
+      "en": "Injection-moulded plastic buckets and packaging.",
+      "sr": "Proizvodnja plastičnih kanti i ambalaže brizganjem."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Fuda Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Samsun",
+    "location": "Kuzey Yıldızı Mah. Şehit Mesut Birinci Cad. No:35, Canik, Samsun",
+    "phone": "+90 546 656 96 55",
+    "email": "fudareklam@gmail.com",
+    "website": "https://www.fudareklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fudareklam.com.tr/images/fuda/p1.png",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf ve cephe giydirme imalatı ve montajı.",
+      "en": "Fabrication and installation of illuminated signs, channel letters and façade signage.",
+      "sr": "Izrada i montaža svetlećih reklama, 3D slova i fasadnih obloga."
+    }
+  },
+  {
+    "name": "Elif Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Samsun",
+    "location": "Emirefendi Mah. Süleyman Türk Cad. No:33/A, Bafra, Samsun",
+    "phone": "+90 362 544 15 16",
+    "email": "elifreklambafra@gmail.com",
+    "website": "https://www.elifreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elifreklam.com.tr/images/projeler/tabela/tabela%20%286%29.jpg",
+    "services": {
+      "tr": "Tabela, totem, araç kaplama ve yönlendirme sistemleri imalatı.",
+      "en": "Manufacture of signs, pylon signs, vehicle wraps and wayfinding systems.",
+      "sr": "Izrada reklama, totema, folija za vozila i sistema za usmeravanje."
+    }
+  },
+  {
+    "name": "Kozaklı · Kozoliv",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Balıkesir",
+    "location": "Hacıosman Mah. Postacı Sok. No:1, Gömeç, Balıkesir",
+    "phone": "+90 266 357 13 72",
+    "email": "info@kozakli.com.tr",
+    "website": "https://www.kozakli.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kozakli.com.tr/wp-content/uploads/2024/10/Kozakli-Fabrika-.jpg",
+    "services": {
+      "tr": "Sofralık zeytin üretimi, zeytinyağı işleme ve dolum.",
+      "en": "Table olive production, olive oil processing and bottling.",
+      "sr": "Proizvodnja stonih maslina, prerada i punjenje maslinovog ulja."
+    }
+  },
+  {
+    "name": "Afz Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Pınarkent Mah. 207. Sok. No:5, Pamukkale, Denizli",
+    "phone": "+90 258 286 55 23",
+    "email": "afz@afztekstil.com.tr",
+    "website": "https://afztekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://afztekstil.com.tr/wp-content/themes/afz-tema/assets/hero-fabrika.jpg",
+    "services": {
+      "tr": "Dokuma ve örme kumaşlarda boya, apre, dokuma ve dijital baskı hizmetleri.",
+      "en": "Dyeing, finishing, weaving and digital printing for textile fabrics.",
+      "sr": "Usluge bojenja, dorade, tkanja i digitalne štampe tekstila."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Pastel Tekstil Boya",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Kaklık Mah. OSB 3. Sok. No:6, Honaz, Denizli",
+    "phone": "+90 258 816 21 20",
+    "email": "bilgi@pastelboya.com.tr",
+    "website": "https://www.pastelboya.com.tr/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pastelboya.com.tr/assets/images/untitled-2-1274x659.jpg",
+    "services": {
+      "tr": "Dokuma ve örme kumaş boyama ve bitim işlemleri.",
+      "en": "Dyeing and finishing of woven and knitted fabrics.",
+      "sr": "Bojenje i završna obrada tkanih i pletenih materijala."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Orfion Zeytinyağı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Balıkesir",
+    "location": "Altınova Mah. 729. Sok. No:54, Ayvalık, Balıkesir",
+    "phone": "+90 850 840 58 83",
+    "email": "iletisim@orfion.com.tr",
+    "website": "https://www.orfion.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.orfion.com.tr/cdn/shop/files/UTK_4378.jpg?v=1797496533&width=1200",
+    "services": {
+      "tr": "Zeytinyağı üretimi ve dolumu; farklı zeytin çeşitlerinden natürel sızma yağlar.",
+      "en": "Olive oil production and bottling, including extra virgin oils from different olive varieties.",
+      "sr": "Proizvodnja i punjenje maslinovog ulja, uključujući ekstra devičanska ulja od različitih sorti maslina."
+    }
   }
 ]
