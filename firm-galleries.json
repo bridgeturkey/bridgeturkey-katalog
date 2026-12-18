@@ -44373,5 +44373,119 @@
         "source": "https://camoglunakliyat.com.tr/galeri/"
       }
     ]
+  },
+  "kanat mobilya|kanatmobilya.com": {
+    "kind": "project",
+    "source": "https://kanatmobilya.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/IMG-20200417-WA0084.jpg",
+        "source": "https://kanatmobilya.com/foto-galeri/"
+      },
+      {
+        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/20200729_134605-1-scaled.jpg",
+        "source": "https://kanatmobilya.com/foto-galeri/"
+      },
+      {
+        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/20220402_122330-1-scaled.jpg",
+        "source": "https://kanatmobilya.com/foto-galeri/"
+      },
+      {
+        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/IMG-20200417-WA0025.jpg",
+        "source": "https://kanatmobilya.com/foto-galeri/"
+      }
+    ]
+  },
+  "darin ahsap|darinahsap.com": {
+    "kind": "project",
+    "source": "https://darinahsap.com/",
+    "photos": [
+      {
+        "src": "https://darinahsap.com/public/uploads/media/mutfak_darinahsap_konya10_1778766901.jpeg",
+        "source": "https://darinahsap.com/"
+      },
+      {
+        "src": "https://darinahsap.com/public/uploads/media/darinahsap_mobilya_dekorasyon170_1778767297.jpeg",
+        "source": "https://darinahsap.com/"
+      },
+      {
+        "src": "https://darinahsap.com/public/uploads/media/darinahsap_mobilya_dekorasyon34_1778767305.jpeg",
+        "source": "https://darinahsap.com/"
+      }
+    ]
+  },
+  "sahin elektrik avize|sahinelektrikavize.com": {
+    "kind": "project",
+    "source": "https://www.sahinelektrikavize.com/galeri",
+    "photos": [
+      {
+        "src": "https://sahinelektrikavize.com/storage/gallery/8a691b4c-79e2-44fe-8a21-3fbf4197d5b3.webp",
+        "source": "https://www.sahinelektrikavize.com/galeri"
+      },
+      {
+        "src": "https://sahinelektrikavize.com/storage/gallery/3c9e6cd4-a53f-454b-9ec2-c0a8ed2a08e8.webp",
+        "source": "https://www.sahinelektrikavize.com/galeri"
+      },
+      {
+        "src": "https://sahinelektrikavize.com/storage/gallery/12c5262c-9ddb-4ab3-a7c3-119bf8fe812e.webp",
+        "source": "https://www.sahinelektrikavize.com/galeri"
+      },
+      {
+        "src": "https://sahinelektrikavize.com/storage/gallery/95ff5585-79bd-4275-821d-f5bd1dfbe2d6.webp",
+        "source": "https://www.sahinelektrikavize.com/galeri"
+      }
+    ]
+  },
+  "sar ambalaj|sarambalajplast.com.tr": {
+    "kind": "project",
+    "source": "https://www.sarambalajplast.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.sarambalajplast.com.tr/img/ci/6f1469b626691d8b574f.jpeg?fit=crop&dpr=1&s=0e226a3269279d34740d92a0dcb81d5b",
+        "source": "https://www.sarambalajplast.com.tr/uretim"
+      },
+      {
+        "src": "https://www.sarambalajplast.com.tr/img/ci/cbf701f706e18e9c11da.png?fit=crop&dpr=1&s=f4a65fc4d637d5687107540453089817",
+        "source": "https://www.sarambalajplast.com.tr/uretim"
+      }
+    ]
+  },
+  "nurpak tekstil|nurpaktekstil.com.tr": {
+    "kind": "product",
+    "source": "https://nurpaktekstil.com.tr/urunler/banyo-takimlari",
+    "photos": [
+      {
+        "src": "https://nurpaktekstil.com.tr/upload/product/c2ac609e4274e6d26face6aaeb72c6ba.jpg",
+        "source": "https://nurpaktekstil.com.tr/urunler/banyo-takimlari"
+      },
+      {
+        "src": "https://nurpaktekstil.com.tr/upload/product/b4211d565372570f7a50a36291a64130.jpg",
+        "source": "https://nurpaktekstil.com.tr/urunler/banyo-takimlari"
+      },
+      {
+        "src": "https://nurpaktekstil.com.tr/upload/product/6ce3e589a7fd6d1ae79d32bcf9fc6560.jpg",
+        "source": "https://nurpaktekstil.com.tr/urunler/banyo-takimlari"
+      }
+    ]
+  },
+  "meditera tibbi malzeme|meditera.com.tr": {
+    "kind": "project",
+    "source": "https://www.meditera.com.tr/p/uretim-1",
+    "photos": [
+      {
+        "src": "https://www.meditera.com.tr/uploads/pages/qsGNgAfcZus4wu7yxiD5b7pBwuo32zwPCPSdb8s9.png",
+        "source": "https://www.meditera.com.tr/p/uretim-1"
+      }
+    ]
+  },
+  "doka plastik ve kalip|dokaplast.com": {
+    "kind": "project",
+    "source": "https://dokaplast.com/institutional/about",
+    "photos": [
+      {
+        "src": "https://dokaplast.com/Uploads/AboutUsPhotoFiles/hy_file_260525_fc1c6fc7-6971-4d9e-8352-050053236914.jpg",
+        "source": "https://dokaplast.com/institutional/about"
+      }
+    ]
   }
 }

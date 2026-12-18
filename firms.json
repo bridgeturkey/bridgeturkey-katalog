@@ -33740,5 +33740,135 @@
       "sr": "Selidbe domaćinstava i preduzeća, pakovanje i međugradski prevoz."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Kanat Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Konya",
+    "location": "Yeniceoba Mah. Sanayi Sitesi No:7, Cihanbeyli, Konya",
+    "phone": "+90 332 676 20 05",
+    "email": "kanatmob@hotmail.com",
+    "website": "https://kanatmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kanatmobilya.com/wp-content/uploads/2024/02/IMG-20200417-WA0084.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak, vestiyer, gardırop ve banyo dolabı imalatı.",
+      "en": "Made-to-measure kitchen cabinets, hall storage, wardrobes and bathroom units.",
+      "sr": "Izrada kuhinjskih elemenata, predsoblja, garderobera i kupatilskih ormarića po meri."
+    }
+  },
+  {
+    "name": "Darin Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Konya",
+    "location": "Horozluhan Mah. Ağaç İşleri Sanayii, Hotamış Sok. No:14, Selçuklu, Konya",
+    "phone": "+90 532 485 46 33",
+    "email": "darinahsap.21@gmail.com",
+    "website": "https://darinahsap.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://darinahsap.com/public/uploads/media/mutfak_darinahsap_konya10_1778766901.jpeg",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, gardırop ve ev mobilyası imalatı.",
+      "en": "Made-to-measure kitchen cabinets, wardrobes and home furniture.",
+      "sr": "Izrada kuhinjskih elemenata, garderobera i kućnog nameštaja po meri."
+    }
+  },
+  {
+    "name": "Şahin Elektrik Avize",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Akademi Mah. Oyalı Sok. No:14/B, Selçuklu, Konya",
+    "phone": "+90 538 398 61 17",
+    "email": "sahinelektrik00@gmail.com",
+    "website": "https://www.sahinelektrikavize.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sahinelektrikavize.com/storage/gallery/8a691b4c-79e2-44fe-8a21-3fbf4197d5b3.webp",
+    "services": {
+      "tr": "Dekoratif aydınlatma, elektrik tesisatı, bakım ve pano uygulamaları.",
+      "en": "Decorative lighting, electrical installations, maintenance and panel work.",
+      "sr": "Dekorativna rasveta, elektroinstalacije, održavanje i radovi na razvodnim ormanima."
+    }
+  },
+  {
+    "name": "Sar Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Eskişehir",
+    "location": "75. Yıl OSB Mah. 10. Cad. No:1, Odunpazarı, Eskişehir",
+    "phone": "+90 537 307 00 04",
+    "email": "ozersan@ozer.com",
+    "website": "https://www.sarambalajplast.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sarambalajplast.com.tr/img/ci/6f1469b626691d8b574f.jpeg?fit=crop&dpr=1&s=0e226a3269279d34740d92a0dcb81d5b",
+    "services": {
+      "tr": "Koruyucu plastik ambalaj, polietilen köpük ve yalıtım ürünleri imalatı.",
+      "en": "Manufactures protective plastic packaging, polyethylene foam and insulation products.",
+      "sr": "Proizvodnja zaštitne plastične ambalaže, polietilenske pene i izolacionih proizvoda."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Nurpak Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Hacıeyüplü Mah. Salihağa Yolu, 3168. Sok. No:2, Merkezefendi, Denizli",
+    "phone": "+90 258 371 13 32",
+    "email": "info@nurpaktekstil.com",
+    "website": "https://nurpaktekstil.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nurpaktekstil.com.tr/upload/product/c2ac609e4274e6d26face6aaeb72c6ba.jpg",
+    "services": {
+      "tr": "Havlu, bornoz, banyo takımı ve otel tekstili üretimi.",
+      "en": "Manufactures towels, bathrobes, bath sets and hotel textiles.",
+      "sr": "Proizvodnja peškira, bade-mantila, kompleta za kupatilo i hotelskog tekstila."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Meditera Tıbbi Malzeme",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "İzmir",
+    "location": "İbni Melek OSB Mah. TOSBİ Yol 4 Sok. No:29, Tire, İzmir",
+    "phone": "+90 232 513 51 10",
+    "email": "info@meditera.com.tr",
+    "website": "https://www.meditera.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.meditera.com.tr/uploads/pages/qsGNgAfcZus4wu7yxiD5b7pBwuo32zwPCPSdb8s9.png",
+    "services": {
+      "tr": "Solunum devreleri ve infüzyon sistemleri dahil tıbbi sarf malzemeleri üretimi.",
+      "en": "Manufactures medical consumables including respiratory circuits and infusion systems.",
+      "sr": "Proizvodnja medicinskog potrošnog materijala, uključujući respiratorne sisteme i setove za infuziju."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Doka Plastik ve Kalıp",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Antalya",
+    "location": "Antalya OSB 3. Kısım Mah. 30. Cad. No:2, Döşemealtı, Antalya",
+    "phone": "+90 242 290 33 99",
+    "email": "info@dokaplast.com",
+    "website": "https://dokaplast.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dokaplast.com/Uploads/AboutUsPhotoFiles/hy_file_260525_fc1c6fc7-6971-4d9e-8352-050053236914.jpg",
+    "services": {
+      "tr": "Plastik enjeksiyon parça üretimi ve kalıp tasarımı ile imalatı.",
+      "en": "Plastic injection-moulded parts, mould design and manufacture.",
+      "sr": "Proizvodnja brizganih plastičnih delova, projektovanje i izrada kalupa."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
