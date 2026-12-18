@@ -43565,5 +43565,97 @@
         "source": "https://www.mediflex.com.tr/pg_7_hakkimizda"
       }
     ]
+  },
+  "mel design studio|meldesign.tr": {
+    "kind": "project",
+    "source": "https://meldesign.tr/projeler/lins-concept",
+    "photos": [
+      {
+        "src": "https://meldesign.tr/projeler/LINSSCONCEPT/f5950b0bf0ab4a07b2063a63f69b6ceb.webp",
+        "source": "https://meldesign.tr/projeler/lins-concept"
+      },
+      {
+        "src": "https://meldesign.tr/projeler/LINSSCONCEPT/62ee7dc7d4ee426aa9d65cfe7da7413e.webp",
+        "source": "https://meldesign.tr/projeler/lins-concept"
+      },
+      {
+        "src": "https://meldesign.tr/projeler/LINSSCONCEPT/35a88d95996c4adf833fd718686fe925.webp",
+        "source": "https://meldesign.tr/projeler/lins-concept"
+      }
+    ]
+  },
+  "bayer plastik|bayerplastik.com.tr": {
+    "kind": "project",
+    "source": "https://www.bayerplastik.com.tr/galeri/3/tesisimiz.html",
+    "photos": [
+      {
+        "src": "https://www.bayerplastik.com.tr/assets/images/photos/big/MTVlNGQwYmQ0NDlhZjk.jpg",
+        "source": "https://www.bayerplastik.com.tr/galeri/3/tesisimiz.html"
+      },
+      {
+        "src": "https://www.bayerplastik.com.tr/assets/images/photos/big/MTVlNGQwZTliZTQxODU.jpg",
+        "source": "https://www.bayerplastik.com.tr/galeri/3/tesisimiz.html"
+      },
+      {
+        "src": "https://www.bayerplastik.com.tr/assets/images/photos/big/MTVlNGQwZjg1NmI1MDM.jpg",
+        "source": "https://www.bayerplastik.com.tr/galeri/3/tesisimiz.html"
+      }
+    ]
+  },
+  "hat mera sut urunleri|merasuturunleri.com": {
+    "kind": "project",
+    "source": "https://www.merasuturunleri.com/tesisgaleri.html",
+    "photos": [
+      {
+        "src": "https://www.merasuturunleri.com/images/tesis/galeri/8.jpg",
+        "source": "https://www.merasuturunleri.com/tesisgaleri.html"
+      },
+      {
+        "src": "https://www.merasuturunleri.com/images/tesis/galeri/12.jpg",
+        "source": "https://www.merasuturunleri.com/tesisgaleri.html"
+      },
+      {
+        "src": "https://www.merasuturunleri.com/images/tesis/galeri/15.jpg",
+        "source": "https://www.merasuturunleri.com/tesisgaleri.html"
+      },
+      {
+        "src": "https://www.merasuturunleri.com/images/tesis/galeri/3.jpg",
+        "source": "https://www.merasuturunleri.com/tesisgaleri.html"
+      }
+    ]
+  },
+  "doboglu tarhana|doboglutarhana.com": {
+    "kind": "product",
+    "source": "https://dobooglu.com/",
+    "photos": [
+      {
+        "src": "https://dobooglu.com/img/urun-cerezlik-720.webp",
+        "source": "https://dobooglu.com/"
+      },
+      {
+        "src": "https://dobooglu.com/img/urun-corbalik-720.webp",
+        "source": "https://dobooglu.com/"
+      }
+    ]
+  },
+  "durmus endustriyel mutfak|durmusendustriyel.com": {
+    "kind": "project",
+    "source": "https://www.durmusendustriyel.com/projects/bavette-steakhouse/",
+    "photos": [
+      {
+        "src": "https://www.durmusendustriyel.com/wp-content/uploads/2021/06/yurt-disi-anahtar-teslim-projeler-ic-mekan-dolap-tasarimlari-03.jpg",
+        "source": "https://www.durmusendustriyel.com/projects/bavette-steakhouse/"
+      }
+    ]
+  },
+  "yaman endustriyel|yamanendustriyel.com": {
+    "kind": "project",
+    "source": "https://yamanendustriyel.com/",
+    "photos": [
+      {
+        "src": "https://yamanendustriyel.com/dacegug/2023/01/f0ef70a6b5609ac0dcabe8327cc01ec8-1.jpg",
+        "source": "https://yamanendustriyel.com/"
+      }
+    ]
   }
 }

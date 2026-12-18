@@ -32845,5 +32845,116 @@
       "sr": "Proizvodi jednokratna disajna kola za zdravstvene ustanove u industrijskoj zoni İvedik u Ankari."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Mel Design Studio",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Düzce",
+    "location": "Kültür Mah. Rasim Betir Paşa Blv. Saraçoğlu İş Merkezi No:35, Kat:2, İç Kapı No:6, Merkez, Düzce",
+    "phone": "+90 541 635 88 81",
+    "email": "info@meldesign.tr",
+    "website": "https://meldesign.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://meldesign.tr/projeler/LINSSCONCEPT/f5950b0bf0ab4a07b2063a63f69b6ceb.webp",
+    "services": {
+      "tr": "Düzce merkezli iç mimarlık ofisi. Konut, mağaza ve restoran projeleri tasarlar.",
+      "en": "Düzce-based interior design studio working on homes, shops and restaurants.",
+      "sr": "Studio za dizajn enterijera iz Düzcea, sa projektima za stanovanje, prodavnice i restorane."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Bayer Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Düzce",
+    "location": "Şehit Bayram Gökmen Mah. Konuralp Şantiye Sok. No:1, Merkez, Düzce",
+    "phone": "+90 380 541 47 80",
+    "email": "info@bayerplastik.com.tr",
+    "website": "https://www.bayerplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bayerplastik.com.tr/assets/images/photos/big/MTVlNGQwYmQ0NDlhZjk.jpg",
+    "services": {
+      "tr": "Düzce’de plastik tüp ambalaj ve farklı kapak seçenekleri üretir; tüp dolumu da yapar.",
+      "en": "Manufactures plastic tube packaging and closures and offers tube filling at its Düzce facility.",
+      "sr": "U pogonu u Düzceu proizvodi plastičnu ambalažu u tubama i zatvarače i nudi punjenje tuba."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Hat Mera Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Hatay",
+    "location": "Fatih Cad. Özlem Apt. No:11/F, Antakya, Hatay",
+    "phone": "+90 326 215 56 86",
+    "email": "info@merasuturunleri.com",
+    "website": "https://www.merasuturunleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.merasuturunleri.com/images/tesis/galeri/8.jpg",
+    "services": {
+      "tr": "Antakya’da dil ve örgü peyniri gibi yöresel süt ürünleri üretir; toptan ve perakende satış yapar.",
+      "en": "Produces regional dairy products, including dil and braided cheeses, for wholesale and retail in Antakya.",
+      "sr": "U Antakiji proizvodi regionalne mlečne proizvode, uključujući dil i pleteni sir, za veleprodaju i maloprodaju."
+    }
+  },
+  {
+    "name": "Doboğlu Tarhana",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kahramanmaraş",
+    "location": "Ayaklıcaoluk Mah. Gedik Obası Sok. No:31, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 215 27 34",
+    "email": "info@doboglutarhana.com",
+    "website": "https://www.doboglutarhana.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dobooglu.com/img/urun-cerezlik-720.webp",
+    "services": {
+      "tr": "Kahramanmaraş’ta çorbalık ve atıştırmalık Maraş tarhanası üretir.",
+      "en": "Produces Maraş tarhana in Kahramanmaraş for soups and as a snack.",
+      "sr": "U Kahramanmarašu proizvodi marašku tarhanu za supe i kao grickalicu."
+    }
+  },
+  {
+    "name": "Durmuş Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İzmir",
+    "location": "4311. Sok. No:17, Karabağlar, İzmir",
+    "phone": "+90 232 237 05 25",
+    "email": "info@durmusendustriyel.com",
+    "website": "https://www.durmusendustriyel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.durmusendustriyel.com/wp-content/uploads/2021/06/yurt-disi-anahtar-teslim-projeler-ic-mekan-dolap-tasarimlari-03.jpg",
+    "services": {
+      "tr": "İzmir’de restoran, pastane ve şarküteriler için mutfak ekipmanı ve teşhir dolapları tasarlar, üretir ve kurar.",
+      "en": "Designs, manufactures and installs kitchen equipment and display cabinets for restaurants, bakeries and delicatessens in İzmir.",
+      "sr": "U Izmiru projektuje, proizvodi i montira kuhinjsku opremu i vitrine za restorane, pekare i delikatesne prodavnice."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Yaman Endüstriyel",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bolu",
+    "location": "Karacaağaç Mah. D-100 Karayolu Cad. No:40/A, Merkez, Bolu",
+    "phone": "+90 374 220 32 20",
+    "email": "info@yamanas.com.tr",
+    "website": "https://yamanendustriyel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yamanendustriyel.com/dacegug/2023/01/f0ef70a6b5609ac0dcabe8327cc01ec8-1.jpg",
+    "services": {
+      "tr": "Bolu’da endüstriyel rulman, sızdırmazlık elemanı ve güç aktarım bileşenleri tedarik eder.",
+      "en": "Supplies industrial bearings, seals and power transmission components in Bolu.",
+      "sr": "U Boluu snabdeva industriju ležajevima, zaptivnim elementima i komponentama za prenos snage."
+    }
   }
 ]
