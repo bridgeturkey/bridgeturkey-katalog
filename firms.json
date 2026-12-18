@@ -33963,5 +33963,79 @@
       "sr": "Projektovanje i uređenje vrtova za kuće i vile."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Şirin Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Konya",
+    "location": "Horozluhan Mah. Şirinyer Sok. No:1, Selçuklu, Konya",
+    "phone": "+90 332 251 62 22",
+    "email": "info@sirinnakliyat.com.tr",
+    "website": "https://www.sirinnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sirinnakliyat.com/panel/upload_foto/server/php/galeri/20161004150041_7.jpg",
+    "services": {
+      "tr": "Yurt içi ve uluslararası kara yolu yük taşımacılığı.",
+      "en": "Domestic and international road freight services.",
+      "sr": "Domaći i međunarodni drumski prevoz tereta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Enko Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "location": "Atatürk OSB, Mustafa Kemal Atatürk Blv. No:64, Çiğli, İzmir",
+    "phone": "+90 232 376 78 06",
+    "email": "info@enkoelektronik.com",
+    "website": "https://enkoelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://enkoelektronik.com/wp-content/uploads/2026/04/Uretim.png",
+    "services": {
+      "tr": "Elektronik kontrol ve izleme cihazları geliştirir ve üretir.",
+      "en": "Develops and manufactures electronic control and monitoring devices.",
+      "sr": "Razvija i proizvodi elektronske uređaje za upravljanje i nadzor."
+    }
+  },
+  {
+    "name": "Proman Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "location": "İnönü Mah. Narçiçeği Sok. No:20, Ataşehir, İstanbul",
+    "phone": "",
+    "email": "",
+    "website": "https://promanelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://promanelektronik.com/images/smd-line.webp",
+    "services": {
+      "tr": "Elektronik kartlar için SMD ve delikli montaj, test ve paketleme hizmetleri.",
+      "en": "SMD and through-hole assembly, testing and packaging for electronic boards.",
+      "sr": "SMD i montaža kroz otvore, ispitivanje i pakovanje elektronskih ploča."
+    }
+  },
+  {
+    "name": "Acc Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Kayseri",
+    "location": "Barbaros Mah. 3304. Sok. No:13 Daire:9 Kat:4, Kocasinan, Kayseri",
+    "phone": "+90 534 810 41 16",
+    "email": "info@accyazilimerp.com",
+    "website": "https://accyazilimerp.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://accyazilimerp.com/assets/img/demo/rp-ozet-800.webp",
+    "services": {
+      "tr": "Üretim, stok ve satış sonrası işlemler için ERP yazılımı geliştirir. Galeri görseli test verili ürün demosudur.",
+      "en": "Develops ERP software for manufacturing, inventory and after-sales workflows. The gallery shows a product demo with test data.",
+      "sr": "Razvija ERP softver za proizvodnju, zalihe i postprodajne procese. Galerija prikazuje demo proizvoda sa testnim podacima."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]

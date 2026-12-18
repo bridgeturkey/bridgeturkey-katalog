@@ -44581,5 +44581,57 @@
         "source": "https://miraselpeyzaj.com/index.php"
       }
     ]
+  },
+  "sirin nakliyat|sirinnakliyat.com": {
+    "kind": "project",
+    "source": "https://www.sirinnakliyat.com/galeri.php?dil=tr",
+    "photos": [
+      {
+        "src": "https://www.sirinnakliyat.com/panel/upload_foto/server/php/galeri/20161004150041_7.jpg",
+        "source": "https://www.sirinnakliyat.com/galeri.php?dil=tr"
+      },
+      {
+        "src": "https://www.sirinnakliyat.com/panel/upload_foto/server/php/galeri/20161004150041_2.jpg",
+        "source": "https://www.sirinnakliyat.com/galeri.php?dil=tr"
+      },
+      {
+        "src": "https://www.sirinnakliyat.com/panel/upload_foto/server/php/galeri/20161004150041_3.jpg",
+        "source": "https://www.sirinnakliyat.com/galeri.php?dil=tr"
+      }
+    ]
+  },
+  "enko elektronik|enkoelektronik.com": {
+    "kind": "project",
+    "source": "https://enkoelektronik.com/en/about/",
+    "photos": [
+      {
+        "src": "https://enkoelektronik.com/wp-content/uploads/2026/04/Uretim.png",
+        "source": "https://enkoelektronik.com/en/about/"
+      }
+    ]
+  },
+  "proman elektronik|promanelektronik.com": {
+    "kind": "project",
+    "source": "https://promanelektronik.com/hizmetler/dizgi-montaj/",
+    "photos": [
+      {
+        "src": "https://promanelektronik.com/images/smd-line.webp",
+        "source": "https://promanelektronik.com/hizmetler/dizgi-montaj/"
+      },
+      {
+        "src": "https://promanelektronik.com/images/smd-printing.webp",
+        "source": "https://promanelektronik.com/hizmetler/dizgi-montaj/"
+      }
+    ]
+  },
+  "acc teknoloji|accyazilimerp.com": {
+    "kind": "product",
+    "source": "https://accyazilimerp.com/",
+    "photos": [
+      {
+        "src": "https://accyazilimerp.com/assets/img/demo/rp-ozet-800.webp",
+        "source": "https://accyazilimerp.com/"
+      }
+    ]
   }
 }
