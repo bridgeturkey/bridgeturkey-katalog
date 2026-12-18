@@ -43369,5 +43369,107 @@
         "source": "https://www.lineertarti.com/"
       }
     ]
+  },
+  "bck yapi|bckyapi.com": {
+    "kind": "project",
+    "source": "https://www.bckyapi.com/tamamlananprojeler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/ef069b_9225ccab49ac43a5ae1c818ba5cece34~mv2.jpg",
+        "source": "https://www.bckyapi.com/tamamlananprojeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/ef069b_bcaa5c718bbd4b3bae148df4092ecdb1~mv2.jpg",
+        "source": "https://www.bckyapi.com/tamamlananprojeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/ef069b_820929dd22e243d7b69a4857e6d5fc22~mv2.jpg",
+        "source": "https://www.bckyapi.com/tamamlananprojeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/ef069b_b7cb4d2205b4481fafdc505ba67bf1e0~mv2.jpg",
+        "source": "https://www.bckyapi.com/tamamlananprojeler"
+      }
+    ]
+  },
+  "dortler havalandirma|sivashavalandirma.com": {
+    "kind": "project",
+    "source": "https://sivashavalandirma.com/galeri",
+    "photos": [
+      {
+        "src": "https://sivashavalandirma.com/uploads/b/havalandirmasistemleri-261105-6c17a43277.webp",
+        "source": "https://sivashavalandirma.com/galeri"
+      },
+      {
+        "src": "https://sivashavalandirma.com/uploads/b/dogalgazbacalari-261105-9daec2cc4c.webp",
+        "source": "https://sivashavalandirma.com/galeri"
+      },
+      {
+        "src": "https://sivashavalandirma.com/uploads/b/gidatanklari-261105-4f55146de9.webp",
+        "source": "https://sivashavalandirma.com/galeri"
+      }
+    ]
+  },
+  "parlak mobilya ve dekorasyon|parlakmobilyadekorasyon.com": {
+    "kind": "project",
+    "source": "https://parlakmobilyadekorasyon.com/galeri",
+    "photos": [
+      {
+        "src": "https://cdn.parlakmobilyadekorasyon.com/2026/07/DSCF4477-2.webp",
+        "source": "https://parlakmobilyadekorasyon.com/galeri"
+      },
+      {
+        "src": "https://cdn.parlakmobilyadekorasyon.com/2026/07/DSCF4522-2-2048x1153.webp",
+        "source": "https://parlakmobilyadekorasyon.com/galeri"
+      },
+      {
+        "src": "https://cdn.parlakmobilyadekorasyon.com/2026/07/DSCF4496-2-1024x576.webp",
+        "source": "https://parlakmobilyadekorasyon.com/galeri"
+      },
+      {
+        "src": "https://cdn.parlakmobilyadekorasyon.com/2026/07/DSCF4498-2-2048x1153.webp",
+        "source": "https://parlakmobilyadekorasyon.com/galeri"
+      }
+    ]
+  },
+  "ozlem rent a car · siverek|siverekotokiralama.com": {
+    "kind": "project",
+    "source": "https://www.siverekotokiralama.com/#galeri",
+    "photos": [
+      {
+        "src": "https://www.siverekotokiralama.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-01.28.10.jpeg",
+        "source": "https://www.siverekotokiralama.com/#galeri"
+      },
+      {
+        "src": "https://www.siverekotokiralama.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-01.28.10-1.jpeg",
+        "source": "https://www.siverekotokiralama.com/#galeri"
+      },
+      {
+        "src": "https://www.siverekotokiralama.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-01.28.11-2.jpeg",
+        "source": "https://www.siverekotokiralama.com/#galeri"
+      },
+      {
+        "src": "https://www.siverekotokiralama.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-02.16.18-768x576.jpeg",
+        "source": "https://www.siverekotokiralama.com/#galeri"
+      }
+    ]
+  },
+  "deniz packing|denizpacking.com": {
+    "kind": "product",
+    "source": "https://denizpacking.com/tr/hakkimizda/fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://denizpacking.com/tr/wp-content/uploads/sites/2/2024/01/deniz-packing-our-factory-1024x576.jpg",
+        "source": "https://denizpacking.com/tr/hakkimizda/fabrikamiz/"
+      },
+      {
+        "src": "https://denizpacking.com/tr/wp-content/uploads/sites/2/2024/01/deniz-packing-factory-image-07.png",
+        "source": "https://denizpacking.com/tr/hakkimizda/fabrikamiz/"
+      },
+      {
+        "src": "https://denizpacking.com/tr/wp-content/uploads/sites/2/2024/01/deniz-packing-factory-image-13.png",
+        "source": "https://denizpacking.com/tr/hakkimizda/fabrikamiz/"
+      }
+    ]
   }
 }

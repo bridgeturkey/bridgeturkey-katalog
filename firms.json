@@ -32617,5 +32617,100 @@
       "en": "Weighbridges and industrial weighing systems.",
       "sr": "Kolske vage i industrijski sistemi za merenje težine."
     }
+  },
+  {
+    "name": "Bck Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Karabük",
+    "location": "Bayır Mah. Yükselen Sok. Yıldız Plaza A Blok No:3, Merkez, Karabük",
+    "phone": "+90 533 655 06 37",
+    "email": "bckyapi@gmail.com",
+    "website": "https://www.bckyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/ef069b_9225ccab49ac43a5ae1c818ba5cece34~mv2.jpg",
+    "services": {
+      "tr": "Karabük’te konut ve ticari yapı inşaatı, taahhüt ve mimari proje çizimi.",
+      "en": "Building contractor in Karabük for residential and commercial construction and architectural drafting.",
+      "sr": "Izvođač stambenih i poslovnih objekata u Karabüku; izrađuje i arhitektonske projekte."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Dörtler Havalandırma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Sivas",
+    "location": "4 Eylül Sanayi Sitesi 32/A Blok No:24, Merkez, Sivas",
+    "phone": "+90 533 716 50 69",
+    "email": "dortlermetal@hotmail.com",
+    "website": "https://sivashavalandirma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sivashavalandirma.com/uploads/b/havalandirmasistemleri-261105-6c17a43277.webp",
+    "services": {
+      "tr": "Endüstriyel mutfak, havalandırma ve paslanmaz çelik tank imalatı.",
+      "en": "Fabricates commercial kitchen equipment, ventilation systems and stainless-steel tanks.",
+      "sr": "Izrađuje opremu za profesionalne kuhinje, ventilacione sisteme i rezervoare od nerđajućeg čelika."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Parlak Mobilya ve Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Konya",
+    "location": "Horozluhan Mah. Saraycık Sok. No:50, Selçuklu, Konya",
+    "phone": "+90 507 172 11 96",
+    "email": "info@parlakmobilyadekorasyon.com",
+    "website": "https://parlakmobilyadekorasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.parlakmobilyadekorasyon.com/2026/07/DSCF4477-2.webp",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, gardırop, vestiyer ve ahşap dekorasyon imalatı ve montajı.",
+      "en": "Makes and installs made-to-measure kitchen cabinets, wardrobes, hallway units and wood interiors.",
+      "sr": "Izrađuje i ugrađuje po meri kuhinjske elemente, garderobere, predsoblje i drvene obloge."
+    }
+  },
+  {
+    "name": "Özlem Rent a Car · Siverek",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Şanlıurfa",
+    "location": "Hamdiye Mah. 27. Sok. No:2, Siverek, Şanlıurfa",
+    "phone": "+90 541 977 63 64",
+    "email": "info@siverekotokiralama.com",
+    "website": "https://www.siverekotokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.siverekotokiralama.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-01.28.10.jpeg",
+    "services": {
+      "tr": "Siverek ofisinden günlük, haftalık ve aylık binek araç kiralama.",
+      "en": "Daily, weekly and monthly passenger-car rental from its Siverek office.",
+      "sr": "Dnevni, nedeljni i mesečni najam putničkih vozila iz poslovnice u Sivereku."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Siverek"
+  },
+  {
+    "name": "Deniz Packing",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Eyüp Sultan Mah. Yüzbaşı Sok. No:14/3, Sancaktepe, İstanbul",
+    "phone": "+90 216 561 42 24",
+    "email": "info@denizpacking.com",
+    "website": "https://denizpacking.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://denizpacking.com/tr/wp-content/uploads/sites/2/2024/01/deniz-packing-our-factory-1024x576.jpg",
+    "services": {
+      "tr": "Big bag (FIBC) endüstriyel ambalaj ve polietilen iç astar üretimi.",
+      "en": "Manufactures industrial bulk bags (FIBCs) and polyethylene liners.",
+      "sr": "Proizvodi industrijske velike vreće (FIBC) i polietilenske unutrašnje obloge."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
