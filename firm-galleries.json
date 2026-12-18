@@ -43123,5 +43123,129 @@
         "source": "https://torsanendustriyel.com.tr/projelerimiz/"
       }
     ]
+  },
+  "erdem tarim makinalari|erdemtarim.com": {
+    "kind": "product",
+    "source": "https://www.erdemtarim.com/",
+    "photos": [
+      {
+        "src": "https://erdemtarim.tsoft.biz/Data/meta-uploads/8.webp?v=1797515705",
+        "source": "https://www.erdemtarim.com/"
+      },
+      {
+        "src": "https://erdemtarim.tsoft.biz/Data/meta-uploads/spm-tarla-3-1920x700.webp?v=1797515705",
+        "source": "https://www.erdemtarim.com/"
+      }
+    ]
+  },
+  "celginoglu ziraat tarim makina|celginogluziraat.com.tr": {
+    "kind": "product",
+    "source": "https://www.celginogluziraat.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.celginogluziraat.com.tr/assets/images/facebook-celginoglu/kula-kirmizi-tesviye-kuregi.jpg",
+        "source": "https://www.celginogluziraat.com.tr/galeri"
+      },
+      {
+        "src": "https://www.celginogluziraat.com.tr/assets/images/facebook-celginoglu/yesil-sari-tarla-ekipmani-yan.jpg",
+        "source": "https://www.celginogluziraat.com.tr/galeri"
+      }
+    ]
+  },
+  "simay tarim|simaytarim.com": {
+    "kind": "product",
+    "source": "https://simaytarim.com/",
+    "photos": [
+      {
+        "src": "https://simaytarim.com/resimler/fotogaleri/foto-galeri-19.webp",
+        "source": "https://simaytarim.com/"
+      },
+      {
+        "src": "https://simaytarim.com/resimler/fotogaleri/foto-galeri-16.webp",
+        "source": "https://simaytarim.com/"
+      },
+      {
+        "src": "https://simaytarim.com/resimler/fotogaleri/foto-galeri-2.webp",
+        "source": "https://simaytarim.com/"
+      }
+    ]
+  },
+  "elbe medikal makina|elbemedikalmakina.com.tr": {
+    "kind": "product",
+    "source": "https://www.elbemedikalmakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.elbemedikalmakina.com.tr/images/632063457_18383465344080696_475409134091113760_n.jpg",
+        "source": "https://www.elbemedikalmakina.com.tr/"
+      }
+    ]
+  },
+  "dost branda|dostbranda.com": {
+    "kind": "project",
+    "source": "https://www.dostbranda.com/Urunler/pergole-sistemleri",
+    "photos": [
+      {
+        "src": "https://www.dostbranda.com/Resimler/buyuk/pergole-sistemleri-23010.jpg",
+        "source": "https://www.dostbranda.com/Urunler/pergole-sistemleri"
+      },
+      {
+        "src": "https://www.dostbranda.com/Resimler/kucuk/pergole-sistemleri-12894.jpg",
+        "source": "https://www.dostbranda.com/Urunler/pergole-sistemleri"
+      },
+      {
+        "src": "https://www.dostbranda.com/Resimler/kucuk/pergole-sistemleri-41833.jpg",
+        "source": "https://www.dostbranda.com/Urunler/pergole-sistemleri"
+      }
+    ]
+  },
+  "hur branda ve tente|hurbranda.tr": {
+    "kind": "project",
+    "source": "https://hurbranda.tr/",
+    "photos": [
+      {
+        "src": "https://hurbranda.tr/images/image_1080_b5e8018d-1a44-43f6-97cb-e6568885cf0e_edc406a8-1a0f-458c-8197-5583a479a3d7.webp",
+        "source": "https://hurbranda.tr/"
+      },
+      {
+        "src": "https://hurbranda.tr/images/6a85269c-0494-4499-a658-8172b6ac5d83_e849cd70-a686-499f-a4cf-4d6626fb7fa6_830d1546-d2ba-43f5-a6cd-3d4a5cbb9bc7.jpg",
+        "source": "https://hurbranda.tr/"
+      },
+      {
+        "src": "https://hurbranda.tr/images/62c6a975-4a8c-425f-9519-609d1132afc3_bf7a549e-fada-4cce-9359-58c255b8b124.jpg",
+        "source": "https://hurbranda.tr/"
+      }
+    ]
+  },
+  "antik atolye|antikatolye.com": {
+    "kind": "project",
+    "source": "https://antikatolye.com/galeri/",
+    "photos": [
+      {
+        "src": "https://antikatolye.com/wp-content/uploads/2026/09/kmu-restoran-aksaray-1-1-1.webp",
+        "source": "https://antikatolye.com/galeri/"
+      },
+      {
+        "src": "https://antikatolye.com/wp-content/uploads/2026/09/BI-ABANT-MASALI-1.webp",
+        "source": "https://antikatolye.com/galeri/"
+      },
+      {
+        "src": "https://antikatolye.com/wp-content/uploads/2026/09/MIR-KONAK-9.jpg",
+        "source": "https://antikatolye.com/galeri/"
+      }
+    ]
+  },
+  "saly karavan|saly.com.tr": {
+    "kind": "product",
+    "source": "https://www.saly.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.saly.com.tr/wp-content/uploads/2026/11/mageya-reference-1-scaled.jpg",
+        "source": "https://www.saly.com.tr/"
+      },
+      {
+        "src": "https://www.saly.com.tr/wp-content/uploads/2026/11/SALY-Caravan-Carabinata-Series-2023-5-scaled.jpeg",
+        "source": "https://www.saly.com.tr/"
+      }
+    ]
   }
 }

@@ -32345,5 +32345,151 @@
       "sr": "Projektovanje i ugradnja profesionalnih kuhinja za restorane, hotele i menze."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Erdem Tarım Makinaları",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Adana",
+    "location": "Koruklu Mah. D-400 Karayolu Blv. No:25/Z1, Ceyhan, Adana",
+    "phone": "+90 322 612 14 14",
+    "email": "info@erdemlazer.com",
+    "website": "https://www.erdemtarim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erdemtarim.tsoft.biz/Data/meta-uploads/8.webp?v=1797515705",
+    "services": {
+      "tr": "Ekim ve toprak işleme makineleri imalatı.",
+      "en": "Manufacture of seeding and soil cultivation machinery.",
+      "sr": "Proizvodnja mašina za setvu i obradu zemljišta."
+    }
+  },
+  {
+    "name": "Çelginoğlu Ziraat Tarım Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Manisa",
+    "location": "Kula Küçük Sanayi Sitesi B Blok No:2, Kula, Manisa",
+    "phone": "+90 537 232 92 02",
+    "email": "info@celginogluziraat.com.tr",
+    "website": "https://www.celginogluziraat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.celginogluziraat.com.tr/assets/images/facebook-celginoglu/kula-kirmizi-tesviye-kuregi.jpg",
+    "services": {
+      "tr": "Traktör kepçesi, tesviye küreği ve tarla ekipmanı imalatı.",
+      "en": "Manufacture of tractor buckets, grading blades and field implements.",
+      "sr": "Proizvodnja traktorskih kašika, ravnjača i priključaka za rad u polju."
+    }
+  },
+  {
+    "name": "Simay Tarım",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Manisa",
+    "location": "Hacı İshak Mah. Nuri Giyik Sanayi Sitesi, 13. Blok No:4, Akhisar, Manisa",
+    "phone": "+90 507 213 36 23",
+    "email": "simaytarim45@gmail.com",
+    "website": "https://simaytarim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://simaytarim.com/resimler/fotogaleri/foto-galeri-19.webp",
+    "services": {
+      "tr": "Traktör sepeti, su tankeri ve tarımsal taşıma ekipmanı imalatı.",
+      "en": "Manufacture of tractor baskets, water tank trailers and agricultural transport equipment.",
+      "sr": "Proizvodnja traktorskih korpi, cisterni za vodu i opreme za poljoprivredni transport."
+    }
+  },
+  {
+    "name": "Elbe Medikal Makina",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Sakarya",
+    "location": "Bağlarbaşı Mah. 1864. Sok. No:49, Geyve, Sakarya",
+    "phone": "+90 555 998 37 99",
+    "email": "",
+    "website": "https://www.elbemedikalmakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elbemedikalmakina.com.tr/images/632063457_18383465344080696_475409134091113760_n.jpg",
+    "services": {
+      "tr": "Ahşap dil basacağı ve spatula üretimi.",
+      "en": "Manufacture of wooden tongue depressors and spatulas.",
+      "sr": "Proizvodnja drvenih špatula i depresora za jezik."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Dost Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Sakarya",
+    "location": "Şeker Mah. Çevreyolu No:245, Adapazarı, Sakarya",
+    "phone": "+90 264 278 09 15",
+    "email": "dostbranda@hotmail.com",
+    "website": "https://www.dostbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dostbranda.com/Resimler/buyuk/pergole-sistemleri-23010.jpg",
+    "services": {
+      "tr": "Pergola, tente ve kış bahçesi sistemleri uygulamaları.",
+      "en": "Installation of pergolas, awnings and winter-garden systems.",
+      "sr": "Ugradnja pergola, tendi i sistema za zimske bašte."
+    }
+  },
+  {
+    "name": "Hür Branda ve Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Konya",
+    "location": "Horozluhan Mah. Gazihan Sok. No:10, Selçuklu, Konya",
+    "phone": "+90 507 657 79 06",
+    "email": "info@hurbranda.tr",
+    "website": "https://hurbranda.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hurbranda.tr/images/image_1080_b5e8018d-1a44-43f6-97cb-e6568885cf0e_edc406a8-1a0f-458c-8197-5583a479a3d7.webp",
+    "services": {
+      "tr": "Tente, araç brandası ve dış mekân kapama çözümleri.",
+      "en": "Awnings, vehicle tarpaulins and outdoor enclosure solutions.",
+      "sr": "Tende, cerade za vozila i rešenja za zatvaranje otvorenih prostora."
+    }
+  },
+  {
+    "name": "Antik Atölye",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Düzce",
+    "location": "Şehit Hüseyin Kıl Mah. Şantiye Sok. No:20, Merkez, Düzce",
+    "phone": "+90 380 526 16 12",
+    "email": "contact@antikatolye.com",
+    "website": "https://antikatolye.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://antikatolye.com/wp-content/uploads/2026/09/kmu-restoran-aksaray-1-1-1.webp",
+    "services": {
+      "tr": "Özel üretim ahşap mobilya ve otel ile restoranlara yönelik ahşap uygulamalar.",
+      "en": "Custom wooden furniture and woodwork for hotels and restaurants.",
+      "sr": "Nameštaj od drveta po meri i opremanje hotela i restorana."
+    }
+  },
+  {
+    "name": "Saly Karavan",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sakarya",
+    "location": "Yukarıkirazca Mah. Eskişehir Cad. No:273, Arifiye, Sakarya",
+    "phone": "+90 264 319 30 50",
+    "email": "info@saly.com.tr",
+    "website": "https://www.saly.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.saly.com.tr/wp-content/uploads/2026/11/mageya-reference-1-scaled.jpg",
+    "services": {
+      "tr": "Çekme karavan, motokaravan ve camper van üretimi.",
+      "en": "Manufacture of towable caravans, motorhomes and camper vans.",
+      "sr": "Proizvodnja kamp prikolica, kampera i kamp kombija."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]
