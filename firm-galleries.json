@@ -45278,28 +45278,6 @@
       }
     ]
   },
-  "life reklam|lifereklam.com.tr": {
-    "kind": "project",
-    "source": "https://lifereklam.com.tr/referanslar",
-    "photos": [
-      {
-        "src": "https://lifereklam.com.tr/images/ref/thumb/kutu/07.jpg",
-        "source": "https://lifereklam.com.tr/referanslar"
-      },
-      {
-        "src": "https://lifereklam.com.tr/images/ref/thumb/kutu/11.jpg",
-        "source": "https://lifereklam.com.tr/referanslar"
-      },
-      {
-        "src": "https://lifereklam.com.tr/images/ref/thumb/arac/55.jpg",
-        "source": "https://lifereklam.com.tr/referanslar"
-      },
-      {
-        "src": "https://lifereklam.com.tr/images/ref/thumb/kutu/10.jpg",
-        "source": "https://lifereklam.com.tr/referanslar"
-      }
-    ]
-  },
   "mirza reklam|mirzareklam.com": {
     "kind": "project",
     "source": "https://www.mirzareklam.com/projelerimiz/",
