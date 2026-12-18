@@ -91,6 +91,7 @@ function firmList(guide){
  return firms.sort((a,b)=>collator.compare(a.province,b.province)||collator.compare(a.name,b.name));
 }
 function make(guide,others){
+ const searchLocation=guide.key==="carRental";
  const url=origin+'/sektorler/'+guide.slug+'/';
  const firms=firmList(guide);
  if(firms.length<(guide.key==='carRental'?1:guide.key==='informationTechnology'?10:25))throw Error('Review source coverage for '+guide.slug);
@@ -145,14 +146,14 @@ ${cards?`<section class="guide-examples" aria-labelledby="ornekler">
  <div class="examples-grid">${cards}</div>
 </section>`:''}
 <section id="firmalar" class="firm-section" aria-labelledby="firmalar-baslik">
- <div class="section-head"><h2 id="firmalar-baslik">Firmaları illere göre bulun</h2><p>Liste il ve firma adına göre alfabetik. Firmanın kendi sitesinden ürünleri ve iletişim bilgilerini doğrulayabilirsiniz.</p></div>
+ <div class="section-head"><h2 id="firmalar-baslik">${searchLocation ? "Firmaları il ve ilçeye göre bulun" : "Firmaları illere göre bulun"}</h2><p>Liste il ve firma adına göre alfabetik. Firmanın kendi sitesinden ürünleri ve iletişim bilgilerini doğrulayabilirsiniz.</p></div>
  <div id="guide-controls" class="guide-controls" hidden>
-  <label>Firma veya il ara<input id="guide-search" type="search" placeholder="Firma adı ya da il…" autocomplete="off"></label>
+  <label>${searchLocation ? "Firma, il veya ilçe ara" : "Firma veya il ara"}<input id="guide-search" type="search" placeholder="${searchLocation ? "Firma adı, il ya da ilçe…" : "Firma adı ya da il…"}" autocomplete="off"></label>
   <label>İl<select id="guide-province"><option value="">Tüm iller</option>${provinces.map(p=>`<option>${e(p)}</option>`).join('')}</select></label>
  </div>
  <p id="guide-status" class="result-count" role="status">${firms.length} firma</p>
  <p id="guide-empty" hidden>Eşleşen firma bulunamadı. İl veya arama sözcüğünü değiştirin.</p>
- <ul id="guide-companies" class="company-list" aria-label="${e(guide.name)} firmaları">${list}</ul>
+ <ul id="guide-companies" class="company-list" aria-label="${e(guide.name)} firmaları"${searchLocation ? " data-search-location" : ""}>${list}</ul>
 </section>
 <section class="checklist" aria-labelledby="teklif">
  <div class="section-head"><h2 id="teklif">Teklif almadan önce</h2><p>Firmalardan karşılaştırılabilir teklifler almak için üç adım.</p></div>
@@ -160,7 +161,7 @@ ${cards?`<section class="guide-examples" aria-labelledby="ornekler">
 </section>
 </main>
 <footer><div class="wrap footer-inner"><p>RotaFirma, Türkiye’deki firmaları alıcılarla buluşturan bir firma rehberidir. Satış ya da teklif koşullarını doğrudan ilgili firmayla görüşün.</p><nav aria-label="Diğer bağlantılar"><a href="../../">Tüm firma kataloğu</a><a href="../">Tüm sektör rehberleri</a>${others.map(g=>`<a href="../${e(g.slug)}/">${e(g.name)} rehberi</a>`).join('')}</nav></div></footer>
-<script defer src="../rehber.js"></script>
+<script defer src="../rehber.js${searchLocation ? "?v=ilce-1" : ""}"></script>
 </body>
 </html>
 `

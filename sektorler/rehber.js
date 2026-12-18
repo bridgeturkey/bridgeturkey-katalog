@@ -6,7 +6,11 @@ if(roster){
  const empty=document.getElementById('guide-empty');
  const status=document.getElementById('guide-status');
  const tidy=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu,'').replace(/ı/g,'i').trim();
- const rows=Array.from(roster.children, row=>({row,p:row.dataset.province,text:tidy(row.querySelector('.company-name').textContent+' '+row.dataset.province)}));
+ const searchLocation=roster.hasAttribute('data-search-location');
+ const rows=Array.from(roster.children, row=>{
+  const location=searchLocation ? row.querySelector('.company-province')?.textContent || '' : '';
+  return {row,p:row.dataset.province,text:tidy(row.querySelector('.company-name').textContent+' '+row.dataset.province+' '+location)};
+ });
  function apply(){
   const terms=tidy(q.value).split(/\s+/).filter(Boolean);
   const selection=province.value;
