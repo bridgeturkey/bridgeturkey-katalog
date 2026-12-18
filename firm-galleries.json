@@ -44835,5 +44835,125 @@
         "source": "https://beyamed.com/gallery/"
       }
     ]
+  },
+  "karahan tekstil|karahantekstil.com": {
+    "kind": "product",
+    "source": "https://www.karahantekstil.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.karahantekstil.com/site/sized/100870/2020/12/79ee98a2073bd6aefeeb6054361e5d7f-800x9000.jpg",
+        "source": "https://www.karahantekstil.com/galeri"
+      },
+      {
+        "src": "https://www.karahantekstil.com/site/sized/100870/2020/12/dd94ca22922c96f4bbb85d805e0d0f30-800x9000.jpg",
+        "source": "https://www.karahantekstil.com/galeri"
+      },
+      {
+        "src": "https://www.karahantekstil.com/site/sized/100870/2020/12/bdb35eddb65002cd107e500054295de8-800x9000.jpg",
+        "source": "https://www.karahantekstil.com/galeri"
+      }
+    ]
+  },
+  "eraslan tekstil|eraslantekstil.com.tr": {
+    "kind": "project",
+    "source": "https://eraslantekstil.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://eraslantekstil.com.tr/wp-content/uploads/2022/08/eraslan_tekstil_15-1.jpg",
+        "source": "https://eraslantekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://eraslantekstil.com.tr/wp-content/uploads/2022/08/eraslan_tekstil_13-1.jpg",
+        "source": "https://eraslantekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://eraslantekstil.com.tr/wp-content/uploads/2022/08/eraslan_tekstil_20.jpg",
+        "source": "https://eraslantekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://eraslantekstil.com.tr/wp-content/uploads/2022/08/eraslan_tekstil_21.jpg",
+        "source": "https://eraslantekstil.com.tr/galeri/"
+      }
+    ]
+  },
+  "ozduman tarim makineleri|ozduman.com": {
+    "kind": "product",
+    "source": "https://www.ozduman.com/tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.ozduman.com/uploads/documents/ibp7-tarla-236.webp",
+        "source": "https://www.ozduman.com/tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ozduman.com/uploads/documents/ibp7-tarla-098-2.webp",
+        "source": "https://www.ozduman.com/tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ozduman.com/uploads/documents/ibp7-tarla-016-edit.webp",
+        "source": "https://www.ozduman.com/tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ozduman.com/uploads/documents/hydroibp-tarla-085.webp",
+        "source": "https://www.ozduman.com/tr/foto-galeri"
+      }
+    ]
+  },
+  "surmak tarim makineleri|surmak.com.tr": {
+    "kind": "product",
+    "source": "https://www.surmak.com.tr/g/galeriler/medya/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.surmak.com.tr/uploads/gallery/foto-galerry/07.JPG",
+        "source": "https://www.surmak.com.tr/g/galeriler/medya/foto-galeri.html"
+      },
+      {
+        "src": "https://www.surmak.com.tr/uploads/gallery/foto-galerry/06.JPG",
+        "source": "https://www.surmak.com.tr/g/galeriler/medya/foto-galeri.html"
+      },
+      {
+        "src": "https://www.surmak.com.tr/uploads/gallery/foto-galerry/09.JPG",
+        "source": "https://www.surmak.com.tr/g/galeriler/medya/foto-galeri.html"
+      },
+      {
+        "src": "https://www.surmak.com.tr/uploads/gallery/foto-galerry/10.JPG",
+        "source": "https://www.surmak.com.tr/g/galeriler/medya/foto-galeri.html"
+      }
+    ]
+  },
+  "surum tarim makineleri|surum.com.tr": {
+    "kind": "product",
+    "source": "https://www.surum.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.surum.com.tr/images/media/MTViZTk0MmZlNTBmOWY.png",
+        "source": "https://www.surum.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.surum.com.tr/images/media/MTViZTk0MmZkZGMyZWI.png",
+        "source": "https://www.surum.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "oztas kalip|oztaskalip.com": {
+    "kind": "product",
+    "source": "https://oztaskalip.com/galeri.php",
+    "photos": [
+      {
+        "src": "https://oztaskalip.com/uploads/gallery/kalip_08.jpeg",
+        "source": "https://oztaskalip.com/galeri.php"
+      },
+      {
+        "src": "https://oztaskalip.com/uploads/gallery/kalip_02.jpeg",
+        "source": "https://oztaskalip.com/galeri.php"
+      },
+      {
+        "src": "https://oztaskalip.com/uploads/gallery/kalip_05.jpeg",
+        "source": "https://oztaskalip.com/galeri.php"
+      },
+      {
+        "src": "https://oztaskalip.com/uploads/gallery/kalip_06.jpeg",
+        "source": "https://oztaskalip.com/galeri.php"
+      }
+    ]
   }
 }
