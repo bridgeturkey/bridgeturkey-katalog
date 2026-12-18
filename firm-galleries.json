@@ -44269,5 +44269,109 @@
         "source": "https://cetsaniplik.com/"
       }
     ]
+  },
+  "greensoft|greensoft.ai": {
+    "kind": "product",
+    "source": "https://greensoft.ai/tr/urunler/proveris-oee/",
+    "photos": [
+      {
+        "src": "https://assets.greensoft.ai/storage/media/media_item/default/414/462/conversions/machines-webp.webp",
+        "source": "https://greensoft.ai/tr/urunler/proveris-oee/"
+      }
+    ]
+  },
+  "omikron elektronik|omikron.com.tr": {
+    "kind": "project",
+    "source": "https://omikron.com.tr/urunler/uygulama-ornekleri/",
+    "photos": [
+      {
+        "src": "https://omikron.com.tr/wp-content/uploads/2020/03/20180329_153741-1024x768.jpg",
+        "source": "https://omikron.com.tr/urunler/uygulama-ornekleri/"
+      },
+      {
+        "src": "https://omikron.com.tr/wp-content/uploads/2020/03/20171121_125050.jpg",
+        "source": "https://omikron.com.tr/urunler/uygulama-ornekleri/"
+      },
+      {
+        "src": "https://omikron.com.tr/wp-content/uploads/2020/03/20180329_151907-1024x768.jpg",
+        "source": "https://omikron.com.tr/urunler/uygulama-ornekleri/"
+      },
+      {
+        "src": "https://omikron.com.tr/wp-content/uploads/2020/03/20180329_152352-1024x768.jpg",
+        "source": "https://omikron.com.tr/urunler/uygulama-ornekleri/"
+      }
+    ]
+  },
+  "turan aluminyum|turanaluminyum.com": {
+    "kind": "project",
+    "source": "https://www.turanaluminyum.com/#projeler",
+    "photos": [
+      {
+        "src": "https://www.turanaluminyum.com/images/projects/square/mustakil2.jpg",
+        "source": "https://www.turanaluminyum.com/#projeler"
+      },
+      {
+        "src": "https://www.turanaluminyum.com/images/projects/square/koftecieyup.jpg",
+        "source": "https://www.turanaluminyum.com/#projeler"
+      },
+      {
+        "src": "https://www.turanaluminyum.com/images/projects/square/mustakil4.jpg",
+        "source": "https://www.turanaluminyum.com/#projeler"
+      },
+      {
+        "src": "https://www.turanaluminyum.com/images/projects/square/kupeste1.jpg",
+        "source": "https://www.turanaluminyum.com/#projeler"
+      }
+    ]
+  },
+  "vegadoor|vegadoor.com.tr": {
+    "kind": "project",
+    "source": "https://vegadoor.com.tr/",
+    "photos": [
+      {
+        "src": "https://vegadoor.com.tr/images/1024/25723434/IMG_20260102_142046-a3YMQSMyA6iuYVSLMUITMQ.jpg",
+        "source": "https://vegadoor.com.tr/"
+      },
+      {
+        "src": "https://vegadoor.com.tr/images/1024/23215913/IMG_20260123_143442-4kBxHzctMGgp8TahMjCbeg.jpg",
+        "source": "https://vegadoor.com.tr/"
+      },
+      {
+        "src": "https://vegadoor.com.tr/images/1024/23226906/IMG20221123094222-5Ar8NLz4ZJNsA-mJYdByuQ.jpg",
+        "source": "https://vegadoor.com.tr/"
+      },
+      {
+        "src": "https://vegadoor.com.tr/images/1024/23225095/IMG20231208152849-UByWO_xg7fyRAVuFguNWeA.jpg",
+        "source": "https://vegadoor.com.tr/"
+      }
+    ]
+  },
+  "eryapi metal · ers system|eryapimetal.com.tr": {
+    "kind": "product",
+    "source": "https://www.eryapimetal.com.tr/ers-guncel/2018-tuyap-istanbul-kapi-fuarindaydik",
+    "photos": [
+      {
+        "src": "https://www.eryapimetal.com.tr/uploads/news/big/222.jpg",
+        "source": "https://www.eryapimetal.com.tr/ers-guncel/2018-tuyap-istanbul-kapi-fuarindaydik"
+      }
+    ]
+  },
+  "camoglu nakliyat|camoglunakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://camoglunakliyat.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://camoglunakliyat.com.tr/img/hwt-opt/ef21580191f1097cf982f83d.webp",
+        "source": "https://camoglunakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://camoglunakliyat.com.tr/img/hwt-opt/1f1cf97f85f00b573d7553dd.webp",
+        "source": "https://camoglunakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://camoglunakliyat.com.tr/img/hwt-opt/acdeda0cdc263bdfb1740deb.webp",
+        "source": "https://camoglunakliyat.com.tr/galeri/"
+      }
+    ]
   }
 }

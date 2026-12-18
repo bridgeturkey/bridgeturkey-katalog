@@ -33627,5 +33627,118 @@
       "sr": "Pamučna i poliesterska prediva za tkanje i pletenje."
     },
     "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "GreenSoft",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Trabzon",
+    "location": "Üniversite Mah. Hastane Cad. Trabzon Teknokent No:19/B İç Kapı No:3303, Ortahisar, Trabzon",
+    "phone": "",
+    "email": "sales@greensoft.ai",
+    "website": "https://greensoft.ai/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.greensoft.ai/storage/media/media_item/default/414/462/conversions/machines-webp.webp",
+    "services": {
+      "tr": "Üretim verimliliği izleme, endüstriyel SCADA ve enerji yönetimi yazılımları.",
+      "en": "Software for production efficiency monitoring, industrial SCADA and energy management.",
+      "sr": "Softver za praćenje efikasnosti proizvodnje, industrijski SCADA i upravljanje energijom."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Omikron Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Bursa",
+    "location": "Nilüfer Ticaret Merkezi, 636. Sok. No:17, Nilüfer, Bursa",
+    "phone": "+90 224 443 46 47",
+    "email": "info@omikronelektronik.com",
+    "website": "https://omikron.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://omikron.com.tr/wp-content/uploads/2020/03/20180329_153741-1024x768.jpg",
+    "services": {
+      "tr": "İç ve dış mekân LED armatürleri, endüstriyel aydınlatma ve aydınlatma kontrolü.",
+      "en": "Indoor and outdoor LED fixtures, industrial lighting and lighting controls.",
+      "sr": "Unutrašnja i spoljašnja LED rasveta, industrijska rasveta i upravljanje osvetljenjem."
+    }
+  },
+  {
+    "name": "Turan Alüminyum",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Rize",
+    "location": "Müftü Mah. Atatürk Cad. No:574/A, Merkez, Rize",
+    "phone": "+90 464 217 99 62",
+    "email": "iletisim@turanaluminyum.com",
+    "website": "https://www.turanaluminyum.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.turanaluminyum.com/images/projects/square/mustakil2.jpg",
+    "services": {
+      "tr": "Alüminyum doğrama, cam balkon, giyotin cam, kış bahçesi ve korkuluk uygulamaları.",
+      "en": "Aluminium joinery, glazed balconies, vertical sliding glazing, conservatories and railings.",
+      "sr": "Aluminijumska stolarija, zastakljivanje balkona, vertikalno klizno staklo, zimske bašte i ograde."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Vegadoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Akdeniz Mah. Şehit Fethi Bey Cad. Heris Tower No:55 Kat:9 Daire:091, Konak, İzmir",
+    "phone": "+90 530 858 81 81",
+    "email": "",
+    "website": "https://vegadoor.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vegadoor.com.tr/images/1024/25723434/IMG_20260102_142046-a3YMQSMyA6iuYVSLMUITMQ.jpg",
+    "services": {
+      "tr": "Seksiyonel ve hızlı PVC kapılar, sarmal kapılar ve yükleme sistemleri.",
+      "en": "Sectional and high-speed PVC doors, rolling doors and loading systems.",
+      "sr": "Segmentna i brza PVC vrata, rolo vrata i sistemi za utovar."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Eryapı Metal · Ers System",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "İzmir",
+    "location": "Yunus Emre Mah. 7402/3 Sok. No:32/B, Bornova, İzmir",
+    "phone": "+90 232 486 16 97",
+    "email": "info@eryapimetal.com.tr",
+    "website": "https://www.eryapimetal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eryapimetal.com.tr/uploads/news/big/222.jpg",
+    "services": {
+      "tr": "Otomatik fotoselli kayar kapı ve hermetik kapı sistemleri imalatı.",
+      "en": "Manufactures automatic sensor-operated sliding doors and hermetic door systems.",
+      "sr": "Proizvodnja automatskih kliznih vrata sa senzorima i hermetičkih sistema vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Çamoğlu Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Ankara",
+    "location": "Mürsel Uluç Mah. 962. Cad. No:13/1, Çankaya, Ankara",
+    "phone": "+90 312 482 38 00",
+    "email": "info@camoglunakliyat.com.tr",
+    "website": "https://camoglunakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://camoglunakliyat.com.tr/img/hwt-opt/ef21580191f1097cf982f83d.webp",
+    "services": {
+      "tr": "Evden eve ve kurumsal taşınma, ambalajlama ve şehirler arası nakliyat.",
+      "en": "Household and corporate moves, packing and intercity transport.",
+      "sr": "Selidbe domaćinstava i preduzeća, pakovanje i međugradski prevoz."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]
