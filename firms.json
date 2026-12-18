@@ -34355,5 +34355,114 @@
       "en": "Thermoforming mold design, mold manufacturing and CNC machining.",
       "sr": "Projektovanje i izrada kalupa za termoformiranje i CNC obrada."
     }
+  },
+  {
+    "name": "Başar Elektrik · Konya",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Kosova Mah. Ortaköy Sk. 2. Blok No:1/A, Selçuklu, Konya",
+    "phone": "",
+    "email": "",
+    "website": "https://konyabasarelektrik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konyabasarelektrik.com.tr/images/galeri-05.webp",
+    "services": {
+      "tr": "Konut ve iş yerlerinde elektrik tesisatı, LED ve dekoratif aydınlatma montajı.",
+      "en": "Electrical installation, LED lighting and decorative lighting for homes and businesses.",
+      "sr": "Električne instalacije, LED i dekorativna rasveta za stanove i poslovne prostore."
+    }
+  },
+  {
+    "name": "Bi-Kar Avize",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. Basın Cad. Matbaacılar Sitesi No:11, Karatay, Konya",
+    "phone": "+90 501 212 42 22",
+    "email": "info@bikaravize.com",
+    "website": "https://www.bikaravize.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bikaravize.com/images/urunler/katalog/s-ayetli/04.webp",
+    "services": {
+      "tr": "Cami ve ticari mekânlar için avize tasarımı, üretimi ve montajı.",
+      "en": "Chandelier design, manufacture and installation for mosques and commercial interiors.",
+      "sr": "Projektovanje, proizvodnja i montaža lustera za džamije i poslovne enterijere."
+    }
+  },
+  {
+    "name": "Neoncu · Güney Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Antalya",
+    "location": "Meydankavağı Mah. Aspendos Blv. No:8/B, Muratpaşa, Antalya",
+    "phone": "+90 532 267 77 11",
+    "email": "guneyltd@hotmail.com",
+    "website": "https://neoncu.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://neoncu.net/uploads/galeri_6a70908dcea1f_1.webp",
+    "services": {
+      "tr": "İş yeri cepheleri ve girişleri için dekoratif LED aydınlatma uygulamaları.",
+      "en": "Decorative LED lighting installations for commercial façades and entrances.",
+      "sr": "Ugradnja dekorativne LED rasvete na fasadama i ulazima poslovnih objekata."
+    }
+  },
+  {
+    "name": "Ataç Branda Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Mehmet Akif Ersoy Mah. Gül Cad. No:83, Sultanbeyli, İstanbul",
+    "phone": "+90 216 496 70 00",
+    "email": "",
+    "website": "https://atacbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atacbranda.com/wp-content/uploads/2025/04/14-copy.jpg",
+    "services": {
+      "tr": "Sabit ve açılır tente ile branda uygulamaları.",
+      "en": "Fixed and retractable awning and tarpaulin installations.",
+      "sr": "Montaža fiksnih i sklopivih tendi i cerada."
+    }
+  },
+  {
+    "name": "Açıkgül Branda Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Malatya",
+    "location": "Çavuşoğlu Mah. Şehit Orhan Kaya Sok. No:16, Yeşilyurt, Malatya",
+    "phone": "+90 422 843 43 43",
+    "email": "info@acikgultekstil.com",
+    "website": "https://acikgultekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn-ilajcbp.nitrocdn.com/yjwVUcWNSMaaKPcnqVsSOLGLoxcexJLE/assets/images/optimized/rev-8f32561/acikgultekstil.com/wp-content/uploads/2024/09/1713970746174.png",
+    "services": {
+      "tr": "Branda, çadır, tente ve pergola sistemleri.",
+      "en": "Tarpaulins, tents, awnings and pergola systems.",
+      "sr": "Cerade, šatori, tende i pergole."
+    }
+  },
+  {
+    "name": "Yılmaz Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "location": "Sanayi Mah. 60240 No’lu Cad. No:114, Şehitkamil, Gaziantep",
+    "phone": "+90 342 321 74 77",
+    "email": "info@yilmazmedikal.com",
+    "website": "https://www.yilmazmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yilmazmedikal.com/uploads/pages/jrzfJuKJvQMC7uGGN2I_.jpg",
+    "services": {
+      "tr": "Göz cerrahisi için intraoküler lens kartuşları, enjektör sistemleri ve diğer sarf malzemeleri.",
+      "en": "Intraocular lens cartridges, injector systems and other ophthalmic surgical consumables.",
+      "sr": "Kartridži za intraokularna sočiva, sistemi za injektovanje i drugi potrošni materijal za očnu hirurgiju."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

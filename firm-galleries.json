@@ -44955,5 +44955,113 @@
         "source": "https://oztaskalip.com/galeri.php"
       }
     ]
+  },
+  "basar elektrik · konya|konyabasarelektrik.com.tr": {
+    "kind": "project",
+    "source": "https://konyabasarelektrik.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://konyabasarelektrik.com.tr/images/galeri-05.webp",
+        "source": "https://konyabasarelektrik.com.tr/galeri"
+      },
+      {
+        "src": "https://konyabasarelektrik.com.tr/images/galeri-01.webp",
+        "source": "https://konyabasarelektrik.com.tr/galeri"
+      },
+      {
+        "src": "https://konyabasarelektrik.com.tr/images/galeri-06.webp",
+        "source": "https://konyabasarelektrik.com.tr/galeri"
+      },
+      {
+        "src": "https://konyabasarelektrik.com.tr/images/galeri-12.webp",
+        "source": "https://konyabasarelektrik.com.tr/galeri"
+      }
+    ]
+  },
+  "bi-kar avize|bikaravize.com": {
+    "kind": "project",
+    "source": "https://www.bikaravize.com/",
+    "photos": [
+      {
+        "src": "https://www.bikaravize.com/images/urunler/katalog/s-ayetli/04.webp",
+        "source": "https://www.bikaravize.com/"
+      },
+      {
+        "src": "https://www.bikaravize.com/images/urunler/katalog/aysima/02.webp",
+        "source": "https://www.bikaravize.com/"
+      },
+      {
+        "src": "https://www.bikaravize.com/images/urunler/katalog/aysima/03.webp",
+        "source": "https://www.bikaravize.com/"
+      }
+    ]
+  },
+  "neoncu · guney elektrik|neoncu.net": {
+    "kind": "project",
+    "source": "https://neoncu.net/referanslar.php",
+    "photos": [
+      {
+        "src": "https://neoncu.net/uploads/galeri_6a70908dcea1f_1.webp",
+        "source": "https://neoncu.net/referanslar.php"
+      },
+      {
+        "src": "https://neoncu.net/uploads/galeri_6a7091cfb6013_0.webp",
+        "source": "https://neoncu.net/referanslar.php"
+      }
+    ]
+  },
+  "atac branda tente|atacbranda.com": {
+    "kind": "project",
+    "source": "https://atacbranda.com/galeri/",
+    "photos": [
+      {
+        "src": "https://atacbranda.com/wp-content/uploads/2025/04/14-copy.jpg",
+        "source": "https://atacbranda.com/galeri/"
+      },
+      {
+        "src": "https://atacbranda.com/wp-content/uploads/2025/04/42-scaled.jpg",
+        "source": "https://atacbranda.com/galeri/"
+      },
+      {
+        "src": "https://atacbranda.com/wp-content/uploads/2025/04/233.jpg",
+        "source": "https://atacbranda.com/galeri/"
+      }
+    ]
+  },
+  "acikgul branda tente|acikgultekstil.com": {
+    "kind": "project",
+    "source": "https://acikgultekstil.com/",
+    "photos": [
+      {
+        "src": "https://cdn-ilajcbp.nitrocdn.com/yjwVUcWNSMaaKPcnqVsSOLGLoxcexJLE/assets/images/optimized/rev-8f32561/acikgultekstil.com/wp-content/uploads/2024/09/1713970746174.png",
+        "source": "https://acikgultekstil.com/"
+      },
+      {
+        "src": "https://cdn-ilajcbp.nitrocdn.com/yjwVUcWNSMaaKPcnqVsSOLGLoxcexJLE/assets/images/optimized/rev-8f32561/acikgultekstil.com/wp-content/uploads/2025/01/islim-cadiri.jpg",
+        "source": "https://acikgultekstil.com/"
+      }
+    ]
+  },
+  "yilmaz medikal|yilmazmedikal.com": {
+    "kind": "product",
+    "source": "https://www.yilmazmedikal.com/",
+    "photos": [
+      {
+        "src": "https://www.yilmazmedikal.com/uploads/pages/jrzfJuKJvQMC7uGGN2I_.jpg",
+        "source": "https://www.yilmazmedikal.com/"
+      },
+      {
+        "src": "https://www.yilmazmedikal.com/uploads/pages/fJrrFhDoofiQP0mY0v_1.jpg",
+        "source": "https://www.yilmazmedikal.com/"
+      },
+      {
+        "src": "https://www.yilmazmedikal.com/uploads/pages/c5GJUhskb9YUKZlr3yec.jpg",
+        "source": "https://www.yilmazmedikal.com/"
+      },
+      {
+        "src": "https://www.yilmazmedikal.com/uploads/pages/MqqNpvnJvHJubUDklJzH.jpg",
+        "source": "https://www.yilmazmedikal.com/"
+      }
+    ]
   }
 }
