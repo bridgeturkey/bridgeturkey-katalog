@@ -33402,5 +33402,117 @@
       "sr": "Proizvodi brizgane plastične delove i profile za staklene police."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Ömer Çoban Mimarlık Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Konya",
+    "location": "Camiatik Mah. 114920 Sok. Günaylar Plaza No:1–5 Kat:3, Ilgın, Konya",
+    "phone": "+90 507 824 27 62",
+    "email": "",
+    "website": "https://omercobaninsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://omercobaninsaat.com/img/101.jpg",
+    "services": {
+      "tr": "Mimari proje, mühendislik ve anahtar teslim konut uygulamaları.",
+      "en": "Architectural design, engineering and turnkey residential construction.",
+      "sr": "Arhitektonsko projektovanje, inženjering i izgradnja stambenih objekata po sistemu ključ u ruke."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Mayer Yapı Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Konya",
+    "location": "Namık Kemal Mah. Bulvar Cad. No:177/A, Ereğli, Konya",
+    "phone": "+90 532 351 41 36",
+    "email": "bilgi@mayermimarlik.com.tr",
+    "website": "https://www.mayermimarlik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mayermimarlik.com.tr/images/projects/project_395254168_17981436725582610_1173769439276246897_n60727346.jpg",
+    "services": {
+      "tr": "Mimari tasarım, proje çizimi ve konut uygulamaları.",
+      "en": "Architectural design, project drawings and residential construction.",
+      "sr": "Arhitektonsko projektovanje, izrada nacrta i izvođenje stambenih objekata."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Sismak Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "İzmir",
+    "location": "İzmir Atatürk OSB 10007 Sok. No:13, Çiğli, İzmir",
+    "phone": "+90 232 328 02 55",
+    "email": "info@sismak.com",
+    "website": "https://sismak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sismak.com/assets/upload/media/image/media5702823260348.jpg",
+    "services": {
+      "tr": "Otomotiv için direksiyon kutusu ve direksiyon sistemi parçaları üretimi.",
+      "en": "Manufactures steering racks and steering system components for vehicles.",
+      "sr": "Proizvodi letve volana i delove upravljačkih sistema za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Burçak Metal",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Nilüfer OSB 111. Sok. No:3, Nilüfer, Bursa",
+    "phone": "+90 224 411 06 10",
+    "email": "info@burcakmetal.com",
+    "website": "https://www.burcakmetal.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.burcakmetal.com/images/makineParki/3/ust.jpg",
+    "services": {
+      "tr": "Otomotiv yan sanayi için tornalanmış, talaşlı işlenmiş ve montajlı parçalar.",
+      "en": "Turned, machined and assembled components for automotive suppliers.",
+      "sr": "Strugani, mašinski obrađeni i montirani delovi za dobavljače automobilske industrije."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Kral Pestil · Büyükbayraktar Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Gümüşhane",
+    "location": "Organize Sanayi Bölgesi, Merkez, Gümüşhane",
+    "phone": "+90 456 242 23 78",
+    "email": "export@kralpestil.com",
+    "website": "https://kralpestil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kralpestil.com/images/product-kome.jpg",
+    "services": {
+      "tr": "Pestil, köme, pekmez, marmelat ve yöresel tatlı üretimi.",
+      "en": "Produces pestil fruit leather, köme walnut confections, fruit molasses, preserves and regional sweets.",
+      "sr": "Proizvodi pestil, köme sa orasima, voćne melase, marmelade i regionalne poslastice."
+    }
+  },
+  {
+    "name": "Tatbil Pestil · Emirhan Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Gümüşhane",
+    "location": "OSB 1. Sok. No:17, Merkez, Gümüşhane",
+    "phone": "+90 456 213 43 13",
+    "email": "info@tatbil.com.tr",
+    "website": "https://tatbilpestil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tatbilpestil.com/wp-content/uploads/2026/03/pestil-cevizli-1-1024x683.webp",
+    "services": {
+      "tr": "Gümüşhane pestili, köme ve pekmez çeşitleri üretimi.",
+      "en": "Produces Gümüşhane-style pestil fruit leather, köme and fruit molasses.",
+      "sr": "Proizvodi gümüšhanski pestil, köme i razne vrste voćne melase."
+    }
   }
 ]

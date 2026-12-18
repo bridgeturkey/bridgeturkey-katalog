@@ -44061,5 +44061,117 @@
         "source": "https://www.akplastikas.com.tr/foto-galeri-7/uretim"
       }
     ]
+  },
+  "omer coban mimarlik muhendislik|omercobaninsaat.com": {
+    "kind": "project",
+    "source": "https://omercobaninsaat.com/",
+    "photos": [
+      {
+        "src": "https://omercobaninsaat.com/img/101.jpg",
+        "source": "https://omercobaninsaat.com/"
+      },
+      {
+        "src": "https://omercobaninsaat.com/img/098.jpg",
+        "source": "https://omercobaninsaat.com/"
+      },
+      {
+        "src": "https://omercobaninsaat.com/img/100.jpg",
+        "source": "https://omercobaninsaat.com/"
+      },
+      {
+        "src": "https://omercobaninsaat.com/img/102.jpg",
+        "source": "https://omercobaninsaat.com/"
+      }
+    ]
+  },
+  "mayer yapi mimarlik|mayermimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://www.mayermimarlik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.mayermimarlik.com.tr/images/projects/project_395254168_17981436725582610_1173769439276246897_n60727346.jpg",
+        "source": "https://www.mayermimarlik.com.tr/"
+      }
+    ]
+  },
+  "sismak otomotiv|sismak.com": {
+    "kind": "project",
+    "source": "https://sismak.com/kurumsal/uretim",
+    "photos": [
+      {
+        "src": "https://sismak.com/assets/upload/media/image/media5702823260348.jpg",
+        "source": "https://sismak.com/kurumsal/uretim"
+      },
+      {
+        "src": "https://sismak.com/assets/upload/media/image/media57028232960c0.jpg",
+        "source": "https://sismak.com/kurumsal/uretim"
+      },
+      {
+        "src": "https://sismak.com/assets/upload/media/image/media57028232c908c.jpg",
+        "source": "https://sismak.com/kurumsal/uretim"
+      },
+      {
+        "src": "https://sismak.com/assets/upload/media/image/media570282458ef43.jpg",
+        "source": "https://sismak.com/kurumsal/uretim"
+      }
+    ]
+  },
+  "burcak metal|burcakmetal.com": {
+    "kind": "project",
+    "source": "https://www.burcakmetal.com/tr/makine-parki",
+    "photos": [
+      {
+        "src": "https://www.burcakmetal.com/images/makineParki/3/ust.jpg",
+        "source": "https://www.burcakmetal.com/tr/makine-parki"
+      },
+      {
+        "src": "https://www.burcakmetal.com/images/makineParki/4/ust.jpg",
+        "source": "https://www.burcakmetal.com/tr/makine-parki"
+      },
+      {
+        "src": "https://www.burcakmetal.com/images/makineParki/5/ust.jpg",
+        "source": "https://www.burcakmetal.com/tr/makine-parki"
+      }
+    ]
+  },
+  "kral pestil · buyukbayraktar gida|kralpestil.com": {
+    "kind": "product",
+    "source": "https://kralpestil.com/",
+    "photos": [
+      {
+        "src": "https://kralpestil.com/images/product-kome.jpg",
+        "source": "https://kralpestil.com/"
+      },
+      {
+        "src": "https://kralpestil.com/images/product-rulo-pestil.jpg",
+        "source": "https://kralpestil.com/"
+      },
+      {
+        "src": "https://kralpestil.com/images/product-pekmez-marmelat.jpg",
+        "source": "https://kralpestil.com/"
+      },
+      {
+        "src": "https://kralpestil.com/images/product-icecek.jpg",
+        "source": "https://kralpestil.com/"
+      }
+    ]
+  },
+  "tatbil pestil · emirhan gida|tatbilpestil.com": {
+    "kind": "product",
+    "source": "https://tatbilpestil.com/",
+    "photos": [
+      {
+        "src": "https://tatbilpestil.com/wp-content/uploads/2026/03/pestil-cevizli-1-1024x683.webp",
+        "source": "https://tatbilpestil.com/"
+      },
+      {
+        "src": "https://tatbilpestil.com/wp-content/uploads/2026/03/kelebek-kome-2-2-copy-1024x576.webp",
+        "source": "https://tatbilpestil.com/"
+      },
+      {
+        "src": "https://tatbilpestil.com/wp-content/uploads/2026/03/findikli-cokopestil-1-scaled.webp",
+        "source": "https://tatbilpestil.com/"
+      }
+    ]
   }
 }
