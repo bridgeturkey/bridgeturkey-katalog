@@ -44633,5 +44633,107 @@
         "source": "https://accyazilimerp.com/"
       }
     ]
+  },
+  "bulut nakliyat|bulutnakliyat.com": {
+    "kind": "project",
+    "source": "https://bulutnakliyat.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://bulutnakliyat.com/img/samsun-kapali-celik-kasa-nakliye-araci.webp",
+        "source": "https://bulutnakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://bulutnakliyat.com/img/atakum-asansorlu-nakliye-araci.webp",
+        "source": "https://bulutnakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://bulutnakliyat.com/img/samsun-ofis-tasimaciligi-dosya-paketleme.webp",
+        "source": "https://bulutnakliyat.com/foto-galeri"
+      }
+    ]
+  },
+  "hayrat nakliyat|hayratnakliyat.com": {
+    "kind": "project",
+    "source": "https://hayratnakliyat.com/Home/Galeri",
+    "photos": [
+      {
+        "src": "https://hayratnakliyat.com/uploads/fdc057d3-5ca8-46aa-b119-b47ea05a46df.webp",
+        "source": "https://hayratnakliyat.com/Home/Galeri"
+      },
+      {
+        "src": "https://hayratnakliyat.com/uploads/ace36952-71bf-45b6-a976-896547d588f7.webp",
+        "source": "https://hayratnakliyat.com/Home/Galeri"
+      },
+      {
+        "src": "https://hayratnakliyat.com/uploads/896569a5-ed18-4031-aa26-87420b0f8ab1.webp",
+        "source": "https://hayratnakliyat.com/Home/Galeri"
+      },
+      {
+        "src": "https://hayratnakliyat.com/uploads/7cd84566-2d2d-4203-82a5-9fa0b978a97f.webp",
+        "source": "https://hayratnakliyat.com/Home/Galeri"
+      }
+    ]
+  },
+  "sila peyzaj ve cicekcilik|silapeyzaj.com": {
+    "kind": "project",
+    "source": "https://silapeyzaj.com/#galeri",
+    "photos": [
+      {
+        "src": "https://silapeyzaj.com/wp-content/uploads/2025/08/04f07c13acb3b598ec3fa17db8a43e4e-1-1067x800.jpg",
+        "source": "https://silapeyzaj.com/#galeri"
+      },
+      {
+        "src": "https://silapeyzaj.com/wp-content/uploads/2025/08/0cd9e56f58a60b6a5f6b19cd219a3f7e-1.jpg",
+        "source": "https://silapeyzaj.com/#galeri"
+      },
+      {
+        "src": "https://silapeyzaj.com/wp-content/uploads/2025/08/dc98f2a6eb58361c88c83f79ce13e8cb-scaled-1-600x800.jpg",
+        "source": "https://silapeyzaj.com/#galeri"
+      }
+    ]
+  },
+  "yosunlife|yosunlife.com": {
+    "kind": "project",
+    "source": "https://yosunlife.com/galeri/",
+    "photos": [
+      {
+        "src": "https://yosunlife.com/media/sinnada-resort-afyon-yosun-duvarli-gecit-d241cd56b4-q74-960.webp",
+        "source": "https://yosunlife.com/galeri/"
+      },
+      {
+        "src": "https://yosunlife.com/media/dayn-roastery-natural-trio-yosun-duvar-2480c91d61-960.webp",
+        "source": "https://yosunlife.com/galeri/"
+      },
+      {
+        "src": "https://yosunlife.com/media/ozcete-karsilama-alani-yosun-duvar-03f7e0ef48-q74-960.webp",
+        "source": "https://yosunlife.com/galeri/"
+      },
+      {
+        "src": "https://yosunlife.com/media/white-burger-oturma-alaninda-bitkilendirme-f81ede8837-q74-960.webp",
+        "source": "https://yosunlife.com/galeri/"
+      }
+    ]
+  },
+  "art reklam · tekirdag|reklam-art.com": {
+    "kind": "project",
+    "source": "https://www.reklam-art.com/urunler/kompozit-tabela.html",
+    "photos": [
+      {
+        "src": "https://www.reklam-art.com/assets/img/uploads/kompozit-tabela/12221.jpeg",
+        "source": "https://www.reklam-art.com/urunler/kompozit-tabela.html"
+      },
+      {
+        "src": "https://www.reklam-art.com/assets/img/uploads/kompozit-tabela/55.jpeg",
+        "source": "https://www.reklam-art.com/urunler/kompozit-tabela.html"
+      },
+      {
+        "src": "https://www.reklam-art.com/assets/img/uploads/kompozit-tabela/666.jpeg",
+        "source": "https://www.reklam-art.com/urunler/kompozit-tabela.html"
+      },
+      {
+        "src": "https://www.reklam-art.com/assets/img/uploads/kompozit-tabela/888.jpeg",
+        "source": "https://www.reklam-art.com/urunler/kompozit-tabela.html"
+      }
+    ]
   }
 }

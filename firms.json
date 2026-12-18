@@ -34037,5 +34037,99 @@
       "sr": "Razvija ERP softver za proizvodnju, zalihe i postprodajne procese. Galerija prikazuje demo proizvoda sa testnim podacima."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Bulut Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Samsun",
+    "location": "Toybelen Mah. 1172. Cad. No:10 İç Kapı No:40, İlkadım, Samsun",
+    "phone": "+90 536 573 10 05",
+    "email": "info@bulutnakliyat.com",
+    "website": "https://bulutnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bulutnakliyat.com/img/samsun-kapali-celik-kasa-nakliye-araci.webp",
+    "services": {
+      "tr": "Evden eve nakliye, eşya paketleme ve asansörlü taşıma.",
+      "en": "Household removals, packing and furniture-lift services.",
+      "sr": "Selidbe domaćinstava, pakovanje i prevoz uz spoljni lift za nameštaj."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Hayrat Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "İstanbul",
+    "location": "Tevfikbey Mah. Saray Sok. No:29/1, Küçükçekmece, İstanbul",
+    "phone": "+90 212 592 53 94",
+    "email": "bilgi@hayratnakliyat.com",
+    "website": "https://hayratnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hayratnakliyat.com/uploads/fdc057d3-5ca8-46aa-b119-b47ea05a46df.webp",
+    "services": {
+      "tr": "Kara yolu yük taşımacılığı ve parsiyel nakliye.",
+      "en": "Road freight and part-load transport.",
+      "sr": "Drumski prevoz tereta i prevoz delimičnih pošiljaka."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Sıla Peyzaj ve Çiçekçilik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Bolu",
+    "location": "Kılıçarslan Mah. D100 Karayolu Üzeri, Kanal Yolu Sonu No:30, Merkez, Bolu",
+    "phone": "+90 544 591 00 14",
+    "email": "info@silapeyzaj.com",
+    "website": "https://silapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://silapeyzaj.com/wp-content/uploads/2025/08/04f07c13acb3b598ec3fa17db8a43e4e-1-1067x800.jpg",
+    "services": {
+      "tr": "Peyzaj tasarımı, bahçe uygulaması, bitki temini ve bakım.",
+      "en": "Landscape design, garden installation, plant supply and maintenance.",
+      "sr": "Pejzažno projektovanje, uređenje vrtova, nabavka biljaka i održavanje."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Yosunlife",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "location": "Çamçeşme Mah. Kadim Sok. No:12/B, Pendik, İstanbul",
+    "phone": "+90 543 182 44 64",
+    "email": "info@yosunlife.com",
+    "website": "https://yosunlife.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yosunlife.com/media/sinnada-resort-afyon-yosun-duvarli-gecit-d241cd56b4-q74-960.webp",
+    "services": {
+      "tr": "Yosun duvar, dikey bahçe ve iç mekân bitkilendirme tasarımı ve uygulaması.",
+      "en": "Design and installation of moss walls, vertical gardens and indoor planting.",
+      "sr": "Projektovanje i ugradnja zidova od mahovine, vertikalnih vrtova i unutrašnjeg zelenila."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Art Reklam · Tekirdağ",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Tekirdağ",
+    "location": "Çınarlı Mah. Hayrabolu Cad. No:78, Süleymanpaşa, Tekirdağ",
+    "phone": "+90 282 262 23 33",
+    "email": "info@reklam-art.com",
+    "website": "https://www.reklam-art.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.reklam-art.com/assets/img/uploads/kompozit-tabela/12221.jpeg",
+    "services": {
+      "tr": "Kompozit tabela, cephe uygulaması ve dijital baskı.",
+      "en": "Composite signs, facade installations and digital printing.",
+      "sr": "Kompozitne reklame, montaža na fasadama i digitalna štampa."
+    }
   }
 ]
