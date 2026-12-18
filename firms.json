@@ -33870,5 +33870,98 @@
       "sr": "Proizvodnja brizganih plastičnih delova, projektovanje i izrada kalupa."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "4 Mevsim Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Muğla",
+    "location": "Yeni Mah. Adnan Menderes Blv. No:284/B, Fethiye, Muğla",
+    "phone": "+90 551 421 87 05",
+    "email": "info@4mevsimbranda.com",
+    "website": "https://4mevsimbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://4mevsimbranda.com/static/branda/branda3_min.jpeg",
+    "services": {
+      "tr": "Tente, pergola ve dış mekân şemsiyesi uygulamaları.",
+      "en": "Awning, pergola and outdoor umbrella installations.",
+      "sr": "Ugradnja tendi, pergola i suncobrana za otvorene prostore."
+    }
+  },
+  {
+    "name": "Uğur Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Muğla",
+    "location": "Fethiye, Muğla",
+    "phone": "+90 538 607 50 60",
+    "email": "",
+    "website": "https://www.ugurbranda.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/b8fcbb_c87c7d7cc64344ccbe6f7d281c535432~mv2.jpeg",
+    "services": {
+      "tr": "Dış mekân tente, branda ve pergola sistemleri üretimi ve montajı.",
+      "en": "Manufactures and installs outdoor awnings, fabric covers and pergolas.",
+      "sr": "Izrada i montaža spoljnih tendi, cerada i pergola."
+    }
+  },
+  {
+    "name": "Elyapı İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kocaeli",
+    "location": "Emekevler Mah. Fuzuli Sok. Konak Evleri Sitesi A Blok No:5A/2, Kartepe, Kocaeli",
+    "phone": "+90 541 371 19 41",
+    "email": "info@elyapigroup.com",
+    "website": "https://elyapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elyapi.com.tr/wp-content/uploads/2026/05/mebaha-9_JPG-640x564.jpg",
+    "services": {
+      "tr": "Konut, ticari ve sanayi yapıları için inşaat ve proje hizmetleri.",
+      "en": "Construction and project services for residential, commercial and industrial buildings.",
+      "sr": "Građevinske i projektne usluge za stambene, poslovne i industrijske objekte."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Gaysan Otomotiv · GSK",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. 10642. Sok. No:36, Karatay, Konya",
+    "phone": "+90 332 239 06 81",
+    "email": "info@gskotomotiv.com",
+    "website": "https://www.gaysanotomotiv.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gaysanotomotiv.com/uploads/file/5.webp",
+    "services": {
+      "tr": "Motor supap kılavuzları, supap yuvaları ve otomotiv yedek parçaları.",
+      "en": "Engine valve guides, valve seats and automotive spare parts.",
+      "sr": "Vođice i sedišta ventila motora i rezervni delovi za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Mirasel Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İzmir",
+    "location": "Narlıdere, İzmir",
+    "phone": "+90 534 258 16 46",
+    "email": "",
+    "website": "https://miraselpeyzaj.com/index.php",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://miraselpeyzaj.com/assets/uploads/mirasel-20260612-093629-1a957452.jpg",
+    "services": {
+      "tr": "Konut ve villa bahçeleri için peyzaj tasarımı ve uygulaması.",
+      "en": "Landscape design and installation for residential and villa gardens.",
+      "sr": "Projektovanje i uređenje vrtova za kuće i vile."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

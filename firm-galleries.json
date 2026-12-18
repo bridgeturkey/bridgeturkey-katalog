@@ -44487,5 +44487,99 @@
         "source": "https://dokaplast.com/institutional/about"
       }
     ]
+  },
+  "4 mevsim branda|4mevsimbranda.com": {
+    "kind": "project",
+    "source": "https://4mevsimbranda.com/albumler/galeri/index.html",
+    "photos": [
+      {
+        "src": "https://4mevsimbranda.com/static/branda/branda3_min.jpeg",
+        "source": "https://4mevsimbranda.com/albumler/galeri/index.html"
+      },
+      {
+        "src": "https://4mevsimbranda.com/static/branda/branda2_min.jpeg",
+        "source": "https://4mevsimbranda.com/albumler/galeri/index.html"
+      },
+      {
+        "src": "https://4mevsimbranda.com/static/semsiye/semsiye2_min.jpeg",
+        "source": "https://4mevsimbranda.com/albumler/galeri/index.html"
+      },
+      {
+        "src": "https://4mevsimbranda.com/static/semsiye/semsiye9_min.jpeg",
+        "source": "https://4mevsimbranda.com/albumler/galeri/index.html"
+      }
+    ]
+  },
+  "ugur branda|ugurbranda.net": {
+    "kind": "project",
+    "source": "https://www.ugurbranda.net/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/b8fcbb_c87c7d7cc64344ccbe6f7d281c535432~mv2.jpeg",
+        "source": "https://www.ugurbranda.net/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/b8fcbb_d494eb8c508a42618e77b1b323c9e908~mv2.jpeg",
+        "source": "https://www.ugurbranda.net/"
+      }
+    ]
+  },
+  "elyapi insaat|elyapi.com.tr": {
+    "kind": "project",
+    "source": "https://elyapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://elyapi.com.tr/wp-content/uploads/2026/05/mebaha-9_JPG-640x564.jpg",
+        "source": "https://elyapi.com.tr/"
+      },
+      {
+        "src": "https://elyapi.com.tr/wp-content/uploads/2026/05/isu-4_JPG-1-640x566.jpg",
+        "source": "https://elyapi.com.tr/"
+      },
+      {
+        "src": "https://elyapi.com.tr/wp-content/uploads/2026/05/1-640x566.png",
+        "source": "https://elyapi.com.tr/"
+      }
+    ]
+  },
+  "gaysan otomotiv · gsk|gaysanotomotiv.com": {
+    "kind": "product",
+    "source": "https://www.gaysanotomotiv.com/tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.gaysanotomotiv.com/uploads/file/5.webp",
+        "source": "https://www.gaysanotomotiv.com/tr/foto-galeri"
+      },
+      {
+        "src": "https://www.gaysanotomotiv.com/uploads/file/3.webp",
+        "source": "https://www.gaysanotomotiv.com/tr/foto-galeri"
+      },
+      {
+        "src": "https://www.gaysanotomotiv.com/uploads/file/6.webp",
+        "source": "https://www.gaysanotomotiv.com/tr/foto-galeri"
+      }
+    ]
+  },
+  "mirasel peyzaj|miraselpeyzaj.com": {
+    "kind": "project",
+    "source": "https://miraselpeyzaj.com/index.php",
+    "photos": [
+      {
+        "src": "https://miraselpeyzaj.com/assets/uploads/mirasel-20260612-093629-1a957452.jpg",
+        "source": "https://miraselpeyzaj.com/index.php"
+      },
+      {
+        "src": "https://miraselpeyzaj.com/assets/uploads/mirasel-20260612-093147-a5c85bf5.jpg",
+        "source": "https://miraselpeyzaj.com/index.php"
+      },
+      {
+        "src": "https://miraselpeyzaj.com/assets/uploads/mirasel-20260612-093328-a5631996.jpg",
+        "source": "https://miraselpeyzaj.com/index.php"
+      },
+      {
+        "src": "https://miraselpeyzaj.com/assets/uploads/mirasel-20260612-093557-9e7aa39d.jpg",
+        "source": "https://miraselpeyzaj.com/index.php"
+      }
+    ]
   }
 }
