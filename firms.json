@@ -33514,5 +33514,118 @@
       "en": "Produces Gümüşhane-style pestil fruit leather, köme and fruit molasses.",
       "sr": "Proizvodi gümüšhanski pestil, köme i razne vrste voćne melase."
     }
+  },
+  {
+    "name": "Engin Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Kırıkkale",
+    "location": "Güzeltepe Mah. Hürriyet Cad. No:97/B, Merkez, Kırıkkale",
+    "phone": "+90 318 500 11 79",
+    "email": "",
+    "website": "https://www.enginotokiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://enginotokiralama.com/assets/front/img/arac/ebdb80263471032bb8491f97e07147be.jpeg",
+    "services": {
+      "tr": "Kırıkkale Merkez ofisinden binek araç kiralama.",
+      "en": "Passenger car rental from its Kırıkkale city office.",
+      "sr": "Iznajmljivanje putničkih vozila iz poslovnice u centru Kirikalea."
+    },
+    "sector_sr": "Iznajmljivanje vozila",
+    "district": "Merkez"
+  },
+  {
+    "name": "Medur Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "Hamitler Mah. 3. Burcu Sok. No:12/A, Osmangazi, Bursa",
+    "phone": "+90 543 763 44 19",
+    "email": "info@medurahsap.com.tr",
+    "website": "https://www.medurahsap.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.medurahsap.com.tr/resimler/3155553-mutfak-dolabi-7.webp",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı ve ev mobilyası imalatı.",
+      "en": "Made-to-measure kitchen cabinetry and home furniture.",
+      "sr": "Izrada kuhinjskih elemenata i kućnog nameštaja po meri."
+    }
+  },
+  {
+    "name": "DNT Uluslararası Nakliye",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Denizli",
+    "location": "Güzelköy Mah. 249. Sok. No:3, Pamukkale, Denizli",
+    "phone": "+90 258 274 71 00",
+    "email": "info@dnt.com.tr",
+    "website": "https://dnt.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dnt.com.tr/media/2025/08/Bu-yu-k-slider4.jpeg",
+    "services": {
+      "tr": "Uluslararası yük taşımacılığı, parsiyel ve komple yük, depolama ve yurtiçi dağıtım.",
+      "en": "International freight, groupage and full loads, warehousing and domestic distribution.",
+      "sr": "Međunarodni prevoz robe, zbirni i puni utovar, skladištenje i domaća distribucija."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Nilüfer Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Bursa",
+    "location": "Beşevler Küçük Sanayi Sitesi 6. Blok No:19, Nilüfer, Bursa",
+    "phone": "+90 224 441 80 58",
+    "email": "info@niluferbranda.com",
+    "website": "https://niluferbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://niluferbranda.com/wp-content/uploads/2020/11/76.jpg",
+    "services": {
+      "tr": "Mafsallı tente, sundurma brandası ve fabrika bölme brandası uygulamaları.",
+      "en": "Retractable awnings, canopy covers and industrial partition curtains.",
+      "sr": "Ugradnja zglobnih tendi, cerada za nadstrešnice i industrijskih pregradnih zavesa."
+    }
+  },
+  {
+    "name": "Sistem Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Gaziantep",
+    "location": "Körkün Mah. Havaalanı OSB Hidayet Cad. No:7, Oğuzeli, Gaziantep",
+    "phone": "+90 342 371 00 71",
+    "email": "info@sistemcelikkapi.com",
+    "website": "https://www.sistemcelikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sistemcelikkapi.com/upload/slayt/temp/resim-618332_w1920_h665.jpg",
+    "services": {
+      "tr": "Çelik giriş kapıları ve panjur kapı imalatı.",
+      "en": "Manufactures steel entrance doors and roller shutter doors.",
+      "sr": "Proizvodnja čeličnih ulaznih i rolo vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Çetsan İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi 103. Cad. No:103, Karahallı, Uşak",
+    "phone": "+90 276 517 33 33",
+    "email": "info@cetsaniplik.com",
+    "website": "https://cetsaniplik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cetsaniplik.com/wp-content/themes/cetsan/img/1.jpg",
+    "services": {
+      "tr": "Dokuma ve örme için pamuk ve polyester iplik çeşitleri.",
+      "en": "Cotton and polyester yarns for weaving and knitting.",
+      "sr": "Pamučna i poliesterska prediva za tkanje i pletenje."
+    },
+    "sector_sr": "Tekstil i odeća"
   }
 ]

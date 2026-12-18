@@ -44173,5 +44173,101 @@
         "source": "https://tatbilpestil.com/"
       }
     ]
+  },
+  "engin oto kiralama|enginotokiralama.com": {
+    "kind": "product",
+    "source": "https://www.enginotokiralama.com/",
+    "photos": [
+      {
+        "src": "https://enginotokiralama.com/assets/front/img/arac/ebdb80263471032bb8491f97e07147be.jpeg",
+        "source": "https://www.enginotokiralama.com/"
+      }
+    ]
+  },
+  "medur ahsap|medurahsap.com.tr": {
+    "kind": "project",
+    "source": "https://www.medurahsap.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.medurahsap.com.tr/resimler/3155553-mutfak-dolabi-7.webp",
+        "source": "https://www.medurahsap.com.tr/"
+      },
+      {
+        "src": "https://www.medurahsap.com.tr/resimler/3589024-mutfak-dolabi-1.webp",
+        "source": "https://www.medurahsap.com.tr/"
+      }
+    ]
+  },
+  "dnt uluslararasi nakliye|dnt.com.tr": {
+    "kind": "project",
+    "source": "https://dnt.com.tr/",
+    "photos": [
+      {
+        "src": "https://dnt.com.tr/media/2025/08/Bu-yu-k-slider4.jpeg",
+        "source": "https://dnt.com.tr/"
+      },
+      {
+        "src": "https://dnt.com.tr/media/2025/08/Bu-yu-k-slider3.jpeg",
+        "source": "https://dnt.com.tr/"
+      },
+      {
+        "src": "https://dnt.com.tr/media/2024/08/gunes-enerjisi.jpg",
+        "source": "https://dnt.com.tr/"
+      },
+      {
+        "src": "https://dnt.com.tr/media/2023/03/minivantasimacilik-foto.jpg",
+        "source": "https://dnt.com.tr/"
+      }
+    ]
+  },
+  "nilufer branda|niluferbranda.com": {
+    "kind": "project",
+    "source": "https://niluferbranda.com/mafsalli-tente/",
+    "photos": [
+      {
+        "src": "https://niluferbranda.com/wp-content/uploads/2020/11/76.jpg",
+        "source": "https://niluferbranda.com/mafsalli-tente/"
+      },
+      {
+        "src": "https://niluferbranda.com/wp-content/uploads/2020/11/69.jpg",
+        "source": "https://niluferbranda.com/mafsalli-tente/"
+      },
+      {
+        "src": "https://niluferbranda.com/wp-content/uploads/2020/11/103.jpg",
+        "source": "https://niluferbranda.com/mafsalli-tente/"
+      },
+      {
+        "src": "https://niluferbranda.com/wp-content/uploads/2020/11/125.jpg",
+        "source": "https://niluferbranda.com/mafsalli-tente/"
+      }
+    ]
+  },
+  "sistem celik kapi|sistemcelikkapi.com": {
+    "kind": "product",
+    "source": "https://www.sistemcelikkapi.com/",
+    "photos": [
+      {
+        "src": "https://www.sistemcelikkapi.com/upload/slayt/temp/resim-618332_w1920_h665.jpg",
+        "source": "https://www.sistemcelikkapi.com/"
+      }
+    ]
+  },
+  "cetsan iplik|cetsaniplik.com": {
+    "kind": "product",
+    "source": "https://cetsaniplik.com/",
+    "photos": [
+      {
+        "src": "https://cetsaniplik.com/wp-content/themes/cetsan/img/1.jpg",
+        "source": "https://cetsaniplik.com/"
+      },
+      {
+        "src": "https://cetsaniplik.com/wp-content/uploads/2017/04/4617be71c6a7e4af6c1b017970294f51-800x9000-1.jpg",
+        "source": "https://cetsaniplik.com/"
+      },
+      {
+        "src": "https://cetsaniplik.com/wp-content/uploads/2017/04/ca5b8120452fb8084bed2796e5ba8acb-800x9000.jpg",
+        "source": "https://cetsaniplik.com/"
+      }
+    ]
   }
 }
