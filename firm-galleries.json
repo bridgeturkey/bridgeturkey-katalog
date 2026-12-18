@@ -43005,5 +43005,123 @@
         "source": "https://www.orfion.com.tr/pages/hakkimizda"
       }
     ]
+  },
+  "mercan otomasyon|mercanotomasyon.tr": {
+    "kind": "project",
+    "source": "https://www.mercanotomasyon.tr/elektrikpano",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/a61e45_4f2ad84b50614434828c2c2cf26f9f87~mv2.jpg/v1/fill/w_820%2Ch_566%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/a61e45_4f2ad84b50614434828c2c2cf26f9f87~mv2.jpg",
+        "source": "https://www.mercanotomasyon.tr/elektrikpano"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a61e45_e6e04b0b7cea4dfab42587f0f4f6d7f3~mv2.jpg/v1/fill/w_568%2Ch_738%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/IMG_0330_edited.jpg",
+        "source": "https://www.mercanotomasyon.tr/elektrikpano"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a61e45_eeceaae994bb4c06abf7cf823559d3a0~mv2.jpg/v1/fill/w_674%2Ch_524%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/IMG_7792~photo_JPG.jpg",
+        "source": "https://www.mercanotomasyon.tr/elektrikpano"
+      }
+    ]
+  },
+  "yesil otomasyon|yesilotomasyon.com": {
+    "kind": "project",
+    "source": "https://yesilotomasyon.com/hizmetler/pano-imalati/",
+    "photos": [
+      {
+        "src": "https://yesilotomasyon.com/wp-content/uploads/2021/03/3-2-Pano-Imalat-Hizmetleri-scaled.jpg",
+        "source": "https://yesilotomasyon.com/hizmetler/pano-imalati/"
+      },
+      {
+        "src": "https://yesilotomasyon.com/wp-content/uploads/2021/03/pano-imalat-1-524x650.jpeg",
+        "source": "https://yesilotomasyon.com/hizmetler/pano-imalati/"
+      },
+      {
+        "src": "https://yesilotomasyon.com/wp-content/uploads/2021/03/pano-imalat-2-524x650.jpeg",
+        "source": "https://yesilotomasyon.com/hizmetler/pano-imalati/"
+      }
+    ]
+  },
+  "bertek elektrik|bertekelektrik.com.tr": {
+    "kind": "project",
+    "source": "https://www.bertekelektrik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bertekelektrik.com.tr/assets/img/uygulama/jenerator-01.webp",
+        "source": "https://www.bertekelektrik.com.tr/"
+      },
+      {
+        "src": "https://www.bertekelektrik.com.tr/assets/img/uygulama/jenerator-05.webp",
+        "source": "https://www.bertekelektrik.com.tr/"
+      }
+    ]
+  },
+  "element proje|elementproje.com.tr": {
+    "kind": "project",
+    "source": "https://elementproje.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://elementproje.com.tr/wp-content/uploads/2021/01/20200815_130625-scaled.jpg",
+        "source": "https://elementproje.com.tr/projeler/"
+      },
+      {
+        "src": "https://elementproje.com.tr/wp-content/uploads/2021/01/20180816_114457-scaled.jpg",
+        "source": "https://elementproje.com.tr/projeler/"
+      },
+      {
+        "src": "https://elementproje.com.tr/wp-content/uploads/2021/01/20190528_142202-1-scaled.jpg",
+        "source": "https://elementproje.com.tr/projeler/"
+      }
+    ]
+  },
+  "erdugan celik|erdugancelik.com": {
+    "kind": "project",
+    "source": "https://www.erdugancelik.com/",
+    "photos": [
+      {
+        "src": "https://www.erdugancelik.com/images/about.jpg",
+        "source": "https://www.erdugancelik.com/"
+      }
+    ]
+  },
+  "erbey yalitim ve celik yapi|erbeycati.com": {
+    "kind": "project",
+    "source": "https://erbeycati.com/projeler/",
+    "photos": [
+      {
+        "src": "https://erbeycati.com/wp-content/uploads/2026/09/DJI_0474.fw_-1100x800.png",
+        "source": "https://erbeycati.com/projeler/"
+      },
+      {
+        "src": "https://erbeycati.com/wp-content/uploads/2026/09/DJI_0574-1-1100x800.jpg",
+        "source": "https://erbeycati.com/projeler/"
+      },
+      {
+        "src": "https://erbeycati.com/wp-content/uploads/2026/09/aygunler-kereste.fw_-1100x800.png",
+        "source": "https://erbeycati.com/projeler/"
+      },
+      {
+        "src": "https://erbeycati.com/wp-content/uploads/2026/10/DJI_0789-1100x800.jpg",
+        "source": "https://erbeycati.com/projeler/"
+      }
+    ]
+  },
+  "torsan endustriyel|torsanendustriyel.com.tr": {
+    "kind": "project",
+    "source": "https://torsanendustriyel.com.tr/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://torsanendustriyel.com.tr/wp-content/uploads/2026/04/651871712_17967845508037542_6229772741283799091_n.webp",
+        "source": "https://torsanendustriyel.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://torsanendustriyel.com.tr/wp-content/uploads/2026/04/626473312_18035677250775329_5899791610093463573_n.webp",
+        "source": "https://torsanendustriyel.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://torsanendustriyel.com.tr/wp-content/uploads/2026/04/652714178_17903589297219599_1774418885945791163_n.webp",
+        "source": "https://torsanendustriyel.com.tr/projelerimiz/"
+      }
+    ]
   }
 }

@@ -32215,5 +32215,135 @@
       "en": "Olive oil production and bottling, including extra virgin oils from different olive varieties.",
       "sr": "Proizvodnja i punjenje maslinovog ulja, uključujući ekstra devičanska ulja od različitih sorti maslina."
     }
+  },
+  {
+    "name": "Mercan Otomasyon",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Sakarya",
+    "location": "Hanlı Sakarya Mah. Göç Sok. No:20, D/7 Blok, ATSO Sanayi Sitesi, Arifiye, Sakarya",
+    "phone": "+90 264 276 12 22",
+    "email": "info@mercanotomasyon.tr",
+    "website": "https://www.mercanotomasyon.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/a61e45_4f2ad84b50614434828c2c2cf26f9f87~mv2.jpg/v1/fill/w_820%2Ch_566%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/a61e45_4f2ad84b50614434828c2c2cf26f9f87~mv2.jpg",
+    "services": {
+      "tr": "Elektrik dağıtım, kompanzasyon ve makine kontrol panoları imalatı.",
+      "en": "Fabrication of distribution, power-factor correction and machine control panels.",
+      "sr": "Izrada razvodnih ormara, ormara za kompenzaciju reaktivne energije i upravljanje mašinama."
+    }
+  },
+  {
+    "name": "Yeşil Otomasyon",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Sakarya",
+    "location": "Güney Mobilyacılar Sanayi Sitesi, 1282. Sok. No:32, Erenler, Sakarya",
+    "phone": "+90 264 277 55 55",
+    "email": "info@yesilotomasyon.com",
+    "website": "https://yesilotomasyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yesilotomasyon.com/wp-content/uploads/2021/03/3-2-Pano-Imalat-Hizmetleri-scaled.jpg",
+    "services": {
+      "tr": "Elektrik panosu tasarımı ve imalatı, endüstriyel otomasyon uygulamaları.",
+      "en": "Electrical panel design and fabrication, and industrial automation services.",
+      "sr": "Projektovanje i izrada električnih ormara i usluge industrijske automatizacije."
+    }
+  },
+  {
+    "name": "Bertek Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Sakarya",
+    "location": "Güney Mobilyacılar Sanayi Sitesi, 1294. Yol No:36, Erenler, Sakarya",
+    "phone": "+90 264 275 70 81",
+    "email": "info@bertekelektrik.com.tr",
+    "website": "https://www.bertekelektrik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bertekelektrik.com.tr/assets/img/uygulama/jenerator-01.webp",
+    "services": {
+      "tr": "Endüstriyel elektrik tesisatı, pano imalatı ve jeneratör kurulumu.",
+      "en": "Industrial electrical installations, panel fabrication and generator installation.",
+      "sr": "Industrijske elektroinstalacije, izrada razvodnih ormara i montaža generatora."
+    }
+  },
+  {
+    "name": "Element Proje",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Kahramanmaraş",
+    "location": "Türkoğlu Organize Sanayi Bölgesi, 3. Cad. No:12/1, Türkoğlu, Kahramanmaraş",
+    "phone": "+90 344 236 34 40",
+    "email": "info@elementproje.com.tr",
+    "website": "https://elementproje.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elementproje.com.tr/wp-content/uploads/2021/01/20200815_130625-scaled.jpg",
+    "services": {
+      "tr": "Endüstriyel tesisler için mekanik projelendirme, tesisat ve enerji sistemi uygulamaları.",
+      "en": "Mechanical engineering, installations and energy system projects for industrial facilities.",
+      "sr": "Mašinsko projektovanje, instalacije i projekti energetskih sistema za industrijska postrojenja."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Erduğan Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Kahramanmaraş",
+    "location": "Efsusturan Mah. Atlas Cad., Se-Ra Apt., Afşin, Kahramanmaraş",
+    "phone": "+90 537 665 44 17",
+    "email": "erdugancelik@gmail.com",
+    "website": "https://www.erdugancelik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erdugancelik.com/images/about.jpg",
+    "services": {
+      "tr": "Çelik konstrüksiyon imalatı ve montajı, hangar ve sanayi çatısı uygulamaları.",
+      "en": "Steel fabrication and erection for hangars and industrial roofs.",
+      "sr": "Izrada i montaža čeličnih konstrukcija za hangare i industrijske krovove."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Erbey Yalıtım ve Çelik Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Afyonkarahisar",
+    "location": "Organize Sanayi Bölgesi, 1. Cad. 6. Sok. No:3, Merkez, Afyonkarahisar",
+    "phone": "+90 537 605 89 03",
+    "email": "info@erbeycati.com",
+    "website": "https://erbeycati.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erbeycati.com/wp-content/uploads/2026/09/DJI_0474.fw_-1100x800.png",
+    "services": {
+      "tr": "Çelik konstrüksiyon, sandviç panel çatı ve cephe kaplama uygulamaları.",
+      "en": "Steel construction and sandwich-panel roof and façade installation.",
+      "sr": "Izrada čeličnih konstrukcija i ugradnja sendvič panela za krovove i fasade."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Torsan Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Rize",
+    "location": "Yaylacılar, İyidere, Rize",
+    "phone": "+90 464 234 38 89",
+    "email": "torsanendustriyel@gmail.com",
+    "website": "https://torsanendustriyel.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://torsanendustriyel.com.tr/wp-content/uploads/2026/04/651871712_17967845508037542_6229772741283799091_n.webp",
+    "services": {
+      "tr": "Restoran, otel ve yemekhaneler için endüstriyel mutfak projelendirme ve kurulumu.",
+      "en": "Commercial kitchen design and installation for restaurants, hotels and canteens.",
+      "sr": "Projektovanje i ugradnja profesionalnih kuhinja za restorane, hotele i menze."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]
