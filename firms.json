@@ -34689,5 +34689,113 @@
       "sr": "Projekti, proizvodnja i montaža kuća od lakog čelika i montažnih kuća."
     },
     "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Malatya Birlik Organik",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Malatya",
+    "location": "Çığlık Köyü, Yel Ağacı Mevkii, Doğanşehir, Malatya",
+    "phone": "+90 535 627 79 10",
+    "email": "info@malatyabirlikorganik.com",
+    "website": "https://www.malatyabirlikorganik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.malatyabirlikorganik.com/wp-content/uploads/2021/04/13-1.jpg",
+    "services": {
+      "tr": "Kuru kayısı, dut, erik ve incir işleme ve paketleme.",
+      "en": "Processing and packaging of dried apricots, mulberries, plums and figs.",
+      "sr": "Prerada i pakovanje suvih kajsija, duda, šljiva i smokava."
+    }
+  },
+  {
+    "name": "Life Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Gaziantep",
+    "location": "Mücahitler Mah. Ali Fuat Cebesoy Blv., Basmacı Vakıflar İş Merkezi No:8/E, Şehitkamil, Gaziantep",
+    "phone": "+90 342 325 35 57",
+    "email": "gazianteplife@hotmail.com",
+    "website": "https://lifereklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lifereklam.com.tr/images/ref/thumb/kutu/07.jpg",
+    "services": {
+      "tr": "Açık hava tabelası, kutu harf ve araç giydirme uygulamaları.",
+      "en": "Outdoor signage, channel letters and vehicle wraps.",
+      "sr": "Spoljna signalizacija, reljefna slova i brendiranje vozila."
+    }
+  },
+  {
+    "name": "Mirza Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Gaziantep",
+    "location": "79064. Sok. No:75/A, Şehitkamil, Gaziantep",
+    "phone": "+90 543 471 19 87",
+    "email": "iletisim@mirzareklam.com",
+    "website": "https://www.mirzareklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mirzareklam.com/wp-content/uploads/2025/09/Gazisehir-Gayrimenkul.webp",
+    "services": {
+      "tr": "Işıklı tabela, cephe tabelası ve iç mekân markalama uygulamaları.",
+      "en": "Illuminated signs, façade signage and indoor branding installations.",
+      "sr": "Svetleće reklame, fasadne oznake i brendiranje enterijera."
+    }
+  },
+  {
+    "name": "Gezgin Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "Soğanlı Mah. Soner Sok. No:31, Osmangazi, Bursa",
+    "phone": "+90 551 987 11 66",
+    "email": "info@gezginmobilya.com",
+    "website": "https://gezginmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gezginmobilya.com/wp-content/uploads/2026/11/bursa-modern-ada-mutfak-dolabi-1-1024x461.webp",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, gömme dolap ve TV ünitesi imalatı ve montajı.",
+      "en": "Manufacture and installation of custom kitchen cabinets, built-in wardrobes and TV units.",
+      "sr": "Izrada i montaža kuhinjskih elemenata, ugradnih ormara i TV komoda po meri."
+    }
+  },
+  {
+    "name": "Eyce Concept",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "Üçevler Mah. Beşevler Sanayi Sitesi No:47, Nilüfer, Bursa",
+    "phone": "+90 549 359 16 08",
+    "email": "info@eycemobilya.com",
+    "website": "https://www.eycemobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eycemobilya.com/assets/projeler/proje-07.jpg",
+    "services": {
+      "tr": "Ölçüye özel mobilya, gardırop ve oda mobilyası üretimi.",
+      "en": "Custom furniture, wardrobe and room furniture production.",
+      "sr": "Izrada nameštaja, garderobera i sobnog nameštaja po meri."
+    }
+  },
+  {
+    "name": "Tek-1 Branda ve Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "location": "Ostim, 1174. Sok. No:17, Yenimahalle, Ankara",
+    "phone": "+90 312 385 55 84",
+    "email": "tek1branda@gmail.com",
+    "website": "https://tek1branda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://i0.wp.com/tek1branda.com/wp-content/uploads/2023/05/20230515_163140.jpg?w=1200&ssl=1",
+    "services": {
+      "tr": "Özel ölçü branda, çadır ve tente imalatı ve montajı.",
+      "en": "Made-to-measure tarpaulins, tents and awnings, manufactured and installed.",
+      "sr": "Izrada i montaža cerada, šatora i tendi po meri."
+    }
   }
 ]

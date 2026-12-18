@@ -45259,5 +45259,117 @@
         "source": "https://haneprefabrik.com/projeler/"
       }
     ]
+  },
+  "malatya birlik organik|malatyabirlikorganik.com": {
+    "kind": "product",
+    "source": "https://www.malatyabirlikorganik.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.malatyabirlikorganik.com/wp-content/uploads/2021/04/13-1.jpg",
+        "source": "https://www.malatyabirlikorganik.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.malatyabirlikorganik.com/wp-content/uploads/2021/04/11-1.jpg",
+        "source": "https://www.malatyabirlikorganik.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.malatyabirlikorganik.com/wp-content/uploads/2021/04/10-1.jpg",
+        "source": "https://www.malatyabirlikorganik.com/foto-galeri/"
+      }
+    ]
+  },
+  "life reklam|lifereklam.com.tr": {
+    "kind": "project",
+    "source": "https://lifereklam.com.tr/referanslar",
+    "photos": [
+      {
+        "src": "https://lifereklam.com.tr/images/ref/thumb/kutu/07.jpg",
+        "source": "https://lifereklam.com.tr/referanslar"
+      },
+      {
+        "src": "https://lifereklam.com.tr/images/ref/thumb/kutu/11.jpg",
+        "source": "https://lifereklam.com.tr/referanslar"
+      },
+      {
+        "src": "https://lifereklam.com.tr/images/ref/thumb/arac/55.jpg",
+        "source": "https://lifereklam.com.tr/referanslar"
+      },
+      {
+        "src": "https://lifereklam.com.tr/images/ref/thumb/kutu/10.jpg",
+        "source": "https://lifereklam.com.tr/referanslar"
+      }
+    ]
+  },
+  "mirza reklam|mirzareklam.com": {
+    "kind": "project",
+    "source": "https://www.mirzareklam.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.mirzareklam.com/wp-content/uploads/2025/09/Gazisehir-Gayrimenkul.webp",
+        "source": "https://www.mirzareklam.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.mirzareklam.com/wp-content/uploads/2025/09/Toki2025.webp",
+        "source": "https://www.mirzareklam.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.mirzareklam.com/wp-content/uploads/2025/09/Yesivadi-Kapali-Pazaryeri-1-scaled.webp",
+        "source": "https://www.mirzareklam.com/projelerimiz/"
+      }
+    ]
+  },
+  "gezgin mobilya|gezginmobilya.com": {
+    "kind": "project",
+    "source": "https://gezginmobilya.com/tamamlanan-projelerimiz/",
+    "photos": [
+      {
+        "src": "https://gezginmobilya.com/wp-content/uploads/2026/11/bursa-modern-ada-mutfak-dolabi-1-1024x461.webp",
+        "source": "https://gezginmobilya.com/tamamlanan-projelerimiz/"
+      },
+      {
+        "src": "https://gezginmobilya.com/wp-content/uploads/2026/11/bursa-kemerli-dekoratif-mutfak-dolabi-1-1024x460.webp",
+        "source": "https://gezginmobilya.com/tamamlanan-projelerimiz/"
+      },
+      {
+        "src": "https://gezginmobilya.com/wp-content/uploads/2026/11/bursa-beyaz-mutfak-dolabi-1-1024x461.webp",
+        "source": "https://gezginmobilya.com/tamamlanan-projelerimiz/"
+      }
+    ]
+  },
+  "eyce concept|eycemobilya.com": {
+    "kind": "project",
+    "source": "https://www.eycemobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.eycemobilya.com/assets/projeler/proje-07.jpg",
+        "source": "https://www.eycemobilya.com/"
+      },
+      {
+        "src": "https://www.eycemobilya.com/assets/projeler/proje-09.jpg",
+        "source": "https://www.eycemobilya.com/"
+      },
+      {
+        "src": "https://www.eycemobilya.com/assets/projeler/proje-02.jpg",
+        "source": "https://www.eycemobilya.com/"
+      }
+    ]
+  },
+  "tek-1 branda ve cadir|tek1branda.com": {
+    "kind": "project",
+    "source": "https://tek1branda.com/#galeri",
+    "photos": [
+      {
+        "src": "https://i0.wp.com/tek1branda.com/wp-content/uploads/2023/05/20230515_163140.jpg?w=1200&ssl=1",
+        "source": "https://tek1branda.com/#galeri"
+      },
+      {
+        "src": "https://i0.wp.com/tek1branda.com/wp-content/uploads/2025/07/20241119_123509.webp?w=1200&ssl=1",
+        "source": "https://tek1branda.com/#galeri"
+      },
+      {
+        "src": "https://i0.wp.com/tek1branda.com/wp-content/uploads/2025/07/20250306_151757.webp?w=1200&ssl=1",
+        "source": "https://tek1branda.com/#galeri"
+      }
+    ]
   }
 }
