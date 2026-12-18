@@ -33067,5 +33067,113 @@
       "sr": "Proizvodi rezervne delove karoserije i obavlja sečenje, savijanje i oblikovanje lima."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "OSSAM Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "location": "İvedik OSB Mah. 1459. Sok. No:38, Yenimahalle, Ankara",
+    "phone": "+90 543 972 75 40",
+    "email": "",
+    "website": "https://www.ossamaydinlatma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ossamaydinlatma.com/view/uploads/64e9da3d4e8be169304735751.webp",
+    "services": {
+      "tr": "Parklar, meydanlar ve diğer açık alanlar için dekoratif aydınlatma ve bollard armatür uygulamaları.",
+      "en": "Decorative lighting and bollard installations for parks, squares and other outdoor spaces.",
+      "sr": "Dekorativno osvetljenje i niski rasvetni stubići za parkove, trgove i druge otvorene prostore."
+    }
+  },
+  {
+    "name": "EMM Elektromekanik Montaj",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "Ostim OSB Mah. 1211. Cad. No:14, Yenimahalle, Ankara",
+    "phone": "+90 312 354 66 06",
+    "email": "info@emm.com.tr",
+    "website": "https://www.emm.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emm.com.tr/uploads/images/galeriimages/05_2024/thumb/900X600-60thumbd_32d11e16ef0aabe0801c03c005fcf389b08481a4.webp",
+    "services": {
+      "tr": "Elektronik kart tasarımı ve SMD dizgi; pano tipi ölçü aletleri ve elektronik bağlantı elemanları üretimi.",
+      "en": "Circuit-board design and surface-mount assembly, plus manufacture of panel meters and electronic connectors.",
+      "sr": "Dizajn elektronskih ploča i SMD montaža, uz proizvodnju panelnih merila i elektronskih konektora."
+    }
+  },
+  {
+    "name": "Enelsan Endüstriyel Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Kocaeli",
+    "location": "Çerkeşli OSB Mah. İMES 4. Blv. No:11, Dilovası, Kocaeli",
+    "phone": "+90 262 754 63 13",
+    "email": "satis@enelsan.com",
+    "website": "https://www.enelsan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.enelsan.com/Upload/Dosyalar/resim-png/enelsan-hakkimizda-1-977e40e8-8f7c-4a9b-940b-5b7ad853a563.png",
+    "services": {
+      "tr": "Endüstriyel debimetre ve proses ölçüm cihazları; kalibrasyon ve teknik servis hizmetleri.",
+      "en": "Industrial flowmeters and process measurement instruments, with calibration and technical service.",
+      "sr": "Industrijski merači protoka i instrumenti za procesna merenja, uz kalibraciju i tehnički servis."
+    }
+  },
+  {
+    "name": "Tuna Tartı ve Elektronik Sistemler",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "location": "Yenişehir, 1202/2 Sok. No:31 Kat:1 Daire:112, Gıda Çarşısı İş Hanı, Konak, İzmir",
+    "phone": "+90 850 777 88 62",
+    "email": "info@tunasistem.com.tr",
+    "website": "https://www.tunasistem.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tunasistem.com.tr/image/cache/catalog/tuna-uretim/0916-810x1080.jpg",
+    "services": {
+      "tr": "Yük hücreleri, dijital tartı göstergeleri, baskül ve endüstriyel tartım sistemleri üretir.",
+      "en": "Manufactures load cells, digital weighing indicators, platform scales and industrial weighing systems.",
+      "sr": "Proizvodi merne ćelije, digitalne indikatore težine, platformske vage i industrijske merne sisteme."
+    }
+  },
+  {
+    "name": "Levent Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Bursa",
+    "location": "Ulu Mah. Ulubatlı Hasan Blv. No:68/B, Osmangazi, Bursa",
+    "phone": "+90 224 250 35 06",
+    "email": "info@leventbranda.com",
+    "website": "https://leventbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D583%2Cfit%3Dcrop/Yg29JwyLy7c9MzbB/orig-mjE9XwBO0QflLJ9a.jpg",
+    "services": {
+      "tr": "Tente, pergola, kış bahçesi ve dış mekân gölgelendirme sistemleri.",
+      "en": "Awnings, pergolas, winter gardens and outdoor shading systems.",
+      "sr": "Tende, pergole, zimske bašte i sistemi za spoljašnje zasenjivanje."
+    }
+  },
+  {
+    "name": "Göktaş Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "location": "Zeyrek Mah. İtfaiye Cad. Kovacılar Sok. No:3/5, Fatih, İstanbul",
+    "phone": "+90 212 520 87 11",
+    "email": "info@goktasbranda.com",
+    "website": "https://www.goktasbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.goktasbranda.com/wp-content/uploads/2017/10/IMG_6071.jpg",
+    "services": {
+      "tr": "Pergola ve tente sistemleri, çadır ve branda imalatı ile dış mekân uygulamaları.",
+      "en": "Manufactures pergolas, awnings, tents and tarpaulins and carries out outdoor installations.",
+      "sr": "Izrada pergola, tendi, šatora i cerada, kao i montaža na otvorenom."
+    }
   }
 ]

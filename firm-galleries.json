@@ -43761,5 +43761,121 @@
         "source": "https://sevgilimetal.com.tr/tr/galeri"
       }
     ]
+  },
+  "ossam aydinlatma|ossamaydinlatma.com": {
+    "kind": "project",
+    "source": "https://www.ossamaydinlatma.com/projeler/bursa-botanik-park",
+    "photos": [
+      {
+        "src": "https://www.ossamaydinlatma.com/view/uploads/64e9da3d4e8be169304735751.webp",
+        "source": "https://www.ossamaydinlatma.com/projeler/bursa-botanik-park"
+      },
+      {
+        "src": "https://www.ossamaydinlatma.com/view/uploads/64e9d884e4260169304691622.jpg",
+        "source": "https://www.ossamaydinlatma.com/projeler/bursa-botanik-park"
+      },
+      {
+        "src": "https://www.ossamaydinlatma.com/view/uploads/64e9d899ca13d169304693724.jpg",
+        "source": "https://www.ossamaydinlatma.com/projeler/bursa-botanik-park"
+      }
+    ]
+  },
+  "emm elektromekanik montaj|emm.com.tr": {
+    "kind": "project",
+    "source": "https://www.emm.com.tr/tr/fotogaleri/album/211463",
+    "photos": [
+      {
+        "src": "https://www.emm.com.tr/uploads/images/galeriimages/05_2024/thumb/900X600-60thumbd_32d11e16ef0aabe0801c03c005fcf389b08481a4.webp",
+        "source": "https://www.emm.com.tr/tr/fotogaleri/album/211463"
+      },
+      {
+        "src": "https://www.emm.com.tr/uploads/images/galeriimages/05_2024/thumb/900X600-60thumbd_46fd8b751ca9b3753b4e1711772c4cf8773aaef3.webp",
+        "source": "https://www.emm.com.tr/tr/fotogaleri/album/211463"
+      },
+      {
+        "src": "https://www.emm.com.tr/uploads/images/galeriimages/05_2024/thumb/900X600-60thumbd_24f7cffa3b72de78c815adb641b7f0ea81660529.webp",
+        "source": "https://www.emm.com.tr/tr/fotogaleri/album/211463"
+      }
+    ]
+  },
+  "enelsan endustriyel elektronik|enelsan.com": {
+    "kind": "project",
+    "source": "https://www.enelsan.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.enelsan.com/Upload/Dosyalar/resim-png/enelsan-hakkimizda-1-977e40e8-8f7c-4a9b-940b-5b7ad853a563.png",
+        "source": "https://www.enelsan.com/galeri"
+      },
+      {
+        "src": "https://www.enelsan.com/Upload/Dosyalar/resim-png/enelsan-hakkimizda-4-a44a1293-78d6-4ad6-a16e-3ad4b0a623ef.png",
+        "source": "https://www.enelsan.com/galeri"
+      },
+      {
+        "src": "https://www.enelsan.com/Upload/Dosyalar/resim-png/enelsan-hakkimizda-5-5c2f05ee-6d5e-4ad5-ae5f-9ccc3c241d3a.png",
+        "source": "https://www.enelsan.com/galeri"
+      }
+    ]
+  },
+  "tuna tarti ve elektronik sistemler|tunasistem.com.tr": {
+    "kind": "product",
+    "source": "https://www.tunasistem.com.tr/galeri/uretim-galerisi",
+    "photos": [
+      {
+        "src": "https://www.tunasistem.com.tr/image/cache/catalog/tuna-uretim/0916-810x1080.jpg",
+        "source": "https://www.tunasistem.com.tr/galeri/uretim-galerisi"
+      },
+      {
+        "src": "https://www.tunasistem.com.tr/image/cache/catalog/G%C3%96RSELYEN%C4%B0/tuna%20loadcell-810x1080.jpg",
+        "source": "https://www.tunasistem.com.tr/galeri/uretim-galerisi"
+      },
+      {
+        "src": "https://www.tunasistem.com.tr/image/cache/catalog/tuna-uretim/1411-2-810x1080.jpg",
+        "source": "https://www.tunasistem.com.tr/galeri/uretim-galerisi"
+      }
+    ]
+  },
+  "levent branda|leventbranda.com": {
+    "kind": "project",
+    "source": "https://leventbranda.com/",
+    "photos": [
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D583%2Cfit%3Dcrop/Yg29JwyLy7c9MzbB/orig-mjE9XwBO0QflLJ9a.jpg",
+        "source": "https://leventbranda.com/"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D584%2Cfit%3Dcrop/Yg29JwyLy7c9MzbB/mafsalla---tente-Yley9gjglLfWXnqV.jpg",
+        "source": "https://leventbranda.com/"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D584%2Cfit%3Dcrop/Yg29JwyLy7c9MzbB/12923361_1720621124821458_8699798666117389429_n-A3QJD6yV1GiBLKJg.jpg",
+        "source": "https://leventbranda.com/"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D584%2Cfit%3Dcrop/Yg29JwyLy7c9MzbB/13131155_1730576510492586_8422739194797248817_o-YZ9bOBDl1Xi5WRl0.jpg",
+        "source": "https://leventbranda.com/"
+      }
+    ]
+  },
+  "goktas branda|goktasbranda.com": {
+    "kind": "project",
+    "source": "https://www.goktasbranda.com/urun-galeri/",
+    "photos": [
+      {
+        "src": "https://www.goktasbranda.com/wp-content/uploads/2017/10/IMG_6071.jpg",
+        "source": "https://www.goktasbranda.com/urun-galeri/"
+      },
+      {
+        "src": "https://www.goktasbranda.com/wp-content/uploads/2017/10/IMG_9559.jpg",
+        "source": "https://www.goktasbranda.com/urun-galeri/"
+      },
+      {
+        "src": "https://www.goktasbranda.com/wp-content/uploads/2017/10/IMG_8616.jpg",
+        "source": "https://www.goktasbranda.com/urun-galeri/"
+      },
+      {
+        "src": "https://www.goktasbranda.com/wp-content/uploads/2017/10/IMG_0079.jpg",
+        "source": "https://www.goktasbranda.com/urun-galeri/"
+      }
+    ]
   }
 }
