@@ -32956,5 +32956,116 @@
       "en": "Supplies industrial bearings, seals and power transmission components in Bolu.",
       "sr": "U Boluu snabdeva industriju ležajevima, zaptivnim elementima i komponentama za prenos snage."
     }
+  },
+  {
+    "name": "Hascevher Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kahramanmaraş",
+    "location": "Organize Sanayi Bölgesi 17. Cad. No:2, Onikişubat, Kahramanmaraş",
+    "phone": "+90 344 257 95 70",
+    "email": "textile@hascevher.com.tr",
+    "website": "https://www.hascevhertextile.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hascevhertextile.com/images/gallery/1/1-3-l.jpg?ver=2",
+    "services": {
+      "tr": "Tekstil üreticilerine yönelik iplik imalatı ve laboratuvar kalite kontrolü.",
+      "en": "Yarn manufacturing for textile producers, with laboratory quality control.",
+      "sr": "Proizvodnja prediva za tekstilnu industriju uz laboratorijsku kontrolu kvaliteta."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Karboy & Nevres Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Kahramanmaraş",
+    "location": "Genç Osman Mah. Recep Tayyip Erdoğan Blv. No:107/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 42 01",
+    "email": "karboy@karboy.com",
+    "website": "https://karboy.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karboy.com/assets/img/gallery/001.jpg",
+    "services": {
+      "tr": "Ham ve boyalı örme kumaş üretimi, örme ve kumaş boyama işlemleri.",
+      "en": "Greige and dyed knitted fabric production, with knitting and fabric dyeing.",
+      "sr": "Proizvodnja sirovih i obojenih pletenih tkanina, pletenje i bojenje tkanina."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Aziz Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kayseri",
+    "location": "Doğu Sanayi Sitesi 76. Sok. No:44, Kocasinan, Kayseri",
+    "phone": "+90 538 924 36 66",
+    "email": "",
+    "website": "https://azizmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://azizmobilya.com/images/mutfak/kayseri-mutfak-dolabi-01.webp",
+    "services": {
+      "tr": "Ölçüye göre mutfak dolabı, gardırop, vestiyer ve banyo mobilyası imalatı ve montajı.",
+      "en": "Made-to-measure kitchen cabinets, wardrobes, hallway storage and bathroom furniture, including installation.",
+      "sr": "Izrada i montaža kuhinjskih elemenata, plakara, nameštaja za predsoblje i kupatilo po meri."
+    }
+  },
+  {
+    "name": "Sağıroğlu Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi 8. Cad. No:28, Melikgazi, Kayseri",
+    "phone": "+90 352 336 54 24",
+    "email": "info@sagirogluahsap.com",
+    "website": "https://www.sagirogluahsap.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/8e12c5_d82d26e3572c44d5b0ea3a0498a4e27a~mv2.jpg/v1/fit/w_960%2Ch_960%2Cq_90%2Cenc_avif%2Cquality_auto/8e12c5_d82d26e3572c44d5b0ea3a0498a4e27a~mv2.jpg",
+    "services": {
+      "tr": "Ahşap mobilya, masa ve yatak karyolası üretimi; projeye göre özel ölçü seçenekleri.",
+      "en": "Wooden furniture, tables and bed frames, with custom sizing for projects.",
+      "sr": "Izrada drvenog nameštaja, stolova i okvira za krevete, uz dimenzije po meri projekta."
+    }
+  },
+  {
+    "name": "Bozka Kauçuk",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. Büsan Sanayi Sitesi 10659. Sok. No:6, Karatay, Konya",
+    "phone": "+90 332 342 12 15",
+    "email": "bilgi@bozkakaucuk.com",
+    "website": "https://bozkakaucuk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bozkakaucuk.com/storage/uploads/gallery/XSnniX8puL4pYWLNO0asTA1Zy4BKHgljr7H3nCyF.jpg",
+    "services": {
+      "tr": "Asansör, tarım makineleri ve diğer endüstriyel uygulamalar için kauçuk ve plastik parçalar üretir.",
+      "en": "Manufactures rubber and plastic components for elevators, agricultural machinery and other industrial applications.",
+      "sr": "Proizvodi gumene i plastične delove za liftove, poljoprivredne mašine i druge industrijske primene."
+    }
+  },
+  {
+    "name": "Sevgili Metal Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Konya",
+    "location": "Büyükkayacık Mah. Konya 5. OSB 516. Sok. No:10, Selçuklu, Konya",
+    "phone": "+90 332 237 60 60",
+    "email": "bilgi@sevgilimetal.com.tr",
+    "website": "https://sevgilimetal.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sevgilimetal.com.tr/images/Uploaded/9842af97-b02d-4c20-bcc2-7487070cacfa.jpg",
+    "services": {
+      "tr": "Otomotiv kaporta yedek parçaları üretimi; sac kesim, büküm ve şekillendirme.",
+      "en": "Manufactures automotive body replacement parts and performs sheet-metal cutting, bending and forming.",
+      "sr": "Proizvodi rezervne delove karoserije i obavlja sečenje, savijanje i oblikovanje lima."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]

@@ -43657,5 +43657,109 @@
         "source": "https://yamanendustriyel.com/"
       }
     ]
+  },
+  "hascevher tekstil|hascevhertextile.com": {
+    "kind": "project",
+    "source": "https://www.hascevhertextile.com/gallery.php?i=1",
+    "photos": [
+      {
+        "src": "https://www.hascevhertextile.com/images/gallery/1/1-3-l.jpg?ver=2",
+        "source": "https://www.hascevhertextile.com/gallery.php?i=1"
+      },
+      {
+        "src": "https://www.hascevhertextile.com/images/gallery/1/1-4-l.jpg?ver=2",
+        "source": "https://www.hascevhertextile.com/gallery.php?i=1"
+      },
+      {
+        "src": "https://www.hascevhertextile.com/images/gallery/1/1-7-l.jpg?ver=2",
+        "source": "https://www.hascevhertextile.com/gallery.php?i=1"
+      },
+      {
+        "src": "https://www.hascevhertextile.com/images/gallery/1/1-12-l.jpg?ver=2",
+        "source": "https://www.hascevhertextile.com/gallery.php?i=1"
+      }
+    ]
+  },
+  "karboy & nevres tekstil|karboy.com": {
+    "kind": "project",
+    "source": "https://karboy.com/tr",
+    "photos": [
+      {
+        "src": "https://karboy.com/assets/img/gallery/001.jpg",
+        "source": "https://karboy.com/tr"
+      },
+      {
+        "src": "https://karboy.com/assets/img/gallery/002.jpg",
+        "source": "https://karboy.com/tr"
+      }
+    ]
+  },
+  "aziz mobilya|azizmobilya.com": {
+    "kind": "project",
+    "source": "https://azizmobilya.com/galeri",
+    "photos": [
+      {
+        "src": "https://azizmobilya.com/images/mutfak/kayseri-mutfak-dolabi-01.webp",
+        "source": "https://azizmobilya.com/galeri"
+      },
+      {
+        "src": "https://azizmobilya.com/images/mutfak/kayseri-mutfak-dolabi-02.webp",
+        "source": "https://azizmobilya.com/galeri"
+      },
+      {
+        "src": "https://azizmobilya.com/images/mutfak/kayseri-mutfak-dolabi-05.webp",
+        "source": "https://azizmobilya.com/galeri"
+      },
+      {
+        "src": "https://azizmobilya.com/images/mutfak/kayseri-mutfak-dolabi-07.webp",
+        "source": "https://azizmobilya.com/galeri"
+      }
+    ]
+  },
+  "sagiroglu ahsap|sagirogluahsap.com": {
+    "kind": "product",
+    "source": "https://www.sagirogluahsap.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/8e12c5_d82d26e3572c44d5b0ea3a0498a4e27a~mv2.jpg/v1/fit/w_960%2Ch_960%2Cq_90%2Cenc_avif%2Cquality_auto/8e12c5_d82d26e3572c44d5b0ea3a0498a4e27a~mv2.jpg",
+        "source": "https://www.sagirogluahsap.com/"
+      }
+    ]
+  },
+  "bozka kaucuk|bozkakaucuk.com": {
+    "kind": "project",
+    "source": "https://bozkakaucuk.com/galeri",
+    "photos": [
+      {
+        "src": "https://bozkakaucuk.com/storage/uploads/gallery/XSnniX8puL4pYWLNO0asTA1Zy4BKHgljr7H3nCyF.jpg",
+        "source": "https://bozkakaucuk.com/galeri"
+      },
+      {
+        "src": "https://bozkakaucuk.com/storage/uploads/gallery/DjqbtHsmOiHwb85iAd0q9ep2vLaQ8bEEBRFc59MZ.jpg",
+        "source": "https://bozkakaucuk.com/galeri"
+      },
+      {
+        "src": "https://bozkakaucuk.com/storage/uploads/gallery/Y4wk1fCGFPgxsn764GYu5Feo1HaKa1LVRRvP87FD.jpg",
+        "source": "https://bozkakaucuk.com/galeri"
+      }
+    ]
+  },
+  "sevgili metal otomotiv|sevgilimetal.com.tr": {
+    "kind": "project",
+    "source": "https://sevgilimetal.com.tr/tr/galeri",
+    "photos": [
+      {
+        "src": "https://sevgilimetal.com.tr/images/Uploaded/9842af97-b02d-4c20-bcc2-7487070cacfa.jpg",
+        "source": "https://sevgilimetal.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://sevgilimetal.com.tr/images/Uploaded/1c0d3a10-aedc-4532-bbe3-5c6e1f923500.jpg",
+        "source": "https://sevgilimetal.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://sevgilimetal.com.tr/images/Uploaded/be9bdf5d-a0ce-4669-9483-af309f22ec33.jpg",
+        "source": "https://sevgilimetal.com.tr/tr/galeri"
+      }
+    ]
   }
 }
