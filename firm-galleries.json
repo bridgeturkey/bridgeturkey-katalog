@@ -45175,5 +45175,89 @@
         "source": "https://www.vizyonotomatikkapi.com/"
       }
     ]
+  },
+  "aden fruit|adenfruit.com": {
+    "kind": "product",
+    "source": "https://adenfruit.com/#galeri",
+    "photos": [
+      {
+        "src": "https://adenfruit.com/wp-content/uploads/2026/03/DSCF9795-1.jpg",
+        "source": "https://adenfruit.com/#galeri"
+      },
+      {
+        "src": "https://adenfruit.com/wp-content/uploads/2026/06/aden-urunler.jpg",
+        "source": "https://adenfruit.com/#galeri"
+      }
+    ]
+  },
+  "mustafa yuksel sucuklari|mustafayukselsucuklari.com": {
+    "kind": "product",
+    "source": "https://mustafayukselsucuklari.com/hakkimizda/fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://mustafayukselsucuklari.com/wp-content/uploads/2021/06/yuksel-sucuklari-fabrika-scaled.jpg",
+        "source": "https://mustafayukselsucuklari.com/hakkimizda/fabrikamiz/"
+      },
+      {
+        "src": "https://mustafayukselsucuklari.com/wp-content/uploads/2021/06/IMG-20210603-WA0009.png",
+        "source": "https://mustafayukselsucuklari.com/hakkimizda/fabrikamiz/"
+      },
+      {
+        "src": "https://mustafayukselsucuklari.com/wp-content/uploads/2021/06/mustafa_yuksel_sucuklari_afyon_03.png",
+        "source": "https://mustafayukselsucuklari.com/hakkimizda/fabrikamiz/"
+      }
+    ]
+  },
+  "mesmak mutfak|mesmakmutfak.com": {
+    "kind": "product",
+    "source": "https://mesmakmutfak.com/",
+    "photos": [
+      {
+        "src": "https://mesmakmutfak.com/image/s1.png",
+        "source": "https://mesmakmutfak.com/"
+      }
+    ]
+  },
+  "uysallar grup|uysallargrup.com": {
+    "kind": "project",
+    "source": "https://uysallargrup.com/projeler/tekirdag-95-m2-tek-katli-hafif-celik-ev/",
+    "photos": [
+      {
+        "src": "https://uysallargrup.com/uploads/_c/w700/projects/tekirdag-projemiz-tek-kat-hafif-celik/tek-kat-hafif-celik-1-1536x1069-1.jpeg.webp",
+        "source": "https://uysallargrup.com/projeler/tekirdag-95-m2-tek-katli-hafif-celik-ev/"
+      }
+    ]
+  },
+  "ikranur prefabrik|ikranurprefabrik.com": {
+    "kind": "project",
+    "source": "https://ikranurprefabrik.com/proje-tekirdag-170-m-luks-tek-katli-celik-ev-projesi",
+    "photos": [
+      {
+        "src": "https://ikranurprefabrik.com/cache/thumbs/4053bd0417baa425dbe38cd280c34ead.webp",
+        "source": "https://ikranurprefabrik.com/proje-tekirdag-170-m-luks-tek-katli-celik-ev-projesi"
+      },
+      {
+        "src": "https://ikranurprefabrik.com/cache/thumbs/293dc2dfb125cee233b6b25d2becd206.webp",
+        "source": "https://ikranurprefabrik.com/proje-tekirdag-170-m-luks-tek-katli-celik-ev-projesi"
+      }
+    ]
+  },
+  "hane prefabrik|haneprefabrik.com": {
+    "kind": "project",
+    "source": "https://haneprefabrik.com/projeler/",
+    "photos": [
+      {
+        "src": "https://haneprefabrik.com/wp-content/uploads/2025/02/hane-prefabrik-celik-villa-1.jpg",
+        "source": "https://haneprefabrik.com/projeler/"
+      },
+      {
+        "src": "https://haneprefabrik.com/wp-content/uploads/2025/02/hane-prefabrik-celik-villa-catalca-1.jpg",
+        "source": "https://haneprefabrik.com/projeler/"
+      },
+      {
+        "src": "https://haneprefabrik.com/wp-content/uploads/2025/02/hane-prefabrik-ev-konut-gorseli-1-2.jpg",
+        "source": "https://haneprefabrik.com/projeler/"
+      }
+    ]
   }
 }

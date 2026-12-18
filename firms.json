@@ -34577,5 +34577,117 @@
       "sr": "Automatska vrata, roletne, garažna vrata i parking rampe."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Aden Fruit",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Malatya",
+    "location": "1. OSB Fatih Mah. 10. Cad. No:9, Yeşilyurt, Malatya",
+    "phone": "+90 422 502 05 44",
+    "email": "",
+    "website": "https://adenfruit.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adenfruit.com/wp-content/uploads/2026/03/DSCF9795-1.jpg",
+    "services": {
+      "tr": "Kuru kayısı, kuru incir ve diğer kurutulmuş meyvelerin işlenmesi ve ihracatı.",
+      "en": "Processing and export of dried apricots, dried figs and other dried fruit.",
+      "sr": "Prerada i izvoz suvih kajsija, smokava i drugog suvog voća."
+    }
+  },
+  {
+    "name": "Mustafa Yüksel Sucukları",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Afyonkarahisar",
+    "location": "Organize Sanayi Bölgesi 1. Cad. No:26, Şuhut, Afyonkarahisar",
+    "phone": "+90 535 323 69 39",
+    "email": "",
+    "website": "https://mustafayukselsucuklari.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mustafayukselsucuklari.com/wp-content/uploads/2021/06/yuksel-sucuklari-fabrika-scaled.jpg",
+    "services": {
+      "tr": "Şuhut tesisinde sucuk ve et ürünleri üretimi.",
+      "en": "Production of sucuk and meat products at the Şuhut facility.",
+      "sr": "Proizvodnja sudžuka i mesnih proizvoda u pogonu u Šuhutu."
+    }
+  },
+  {
+    "name": "Mesmak Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Eskişehir",
+    "location": "Eskişehir Organize Sanayi Bölgesi, 9/A Cad. No:10, Odunpazarı, Eskişehir",
+    "phone": "+90 222 236 24 41",
+    "email": "",
+    "website": "https://mesmakmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mesmakmutfak.com/image/s1.png",
+    "services": {
+      "tr": "Endüstriyel mutfak donanımı tasarımı, imalatı ve mutfak projelendirme.",
+      "en": "Design and manufacture of commercial kitchen equipment and kitchen planning.",
+      "sr": "Projektovanje i proizvodnja opreme za profesionalne kuhinje i izrada kuhinjskih projekata."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Uysallar Grup",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "İstanbul",
+    "location": "Gümüşpala Mah. E-5 Yanyol (Londra Asfaltı) Cad. No:154/A, Avcılar, İstanbul",
+    "phone": "+90 552 502 54 52",
+    "email": "iletisim@uysallargrup.com",
+    "website": "https://uysallargrup.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uysallargrup.com/uploads/_c/w700/projects/tekirdag-projemiz-tek-kat-hafif-celik/tek-kat-hafif-celik-1-1536x1069-1.jpeg.webp",
+    "services": {
+      "tr": "Hafif çelik ev ve prefabrik yapı projeleri.",
+      "en": "Light-steel house and prefabricated building projects.",
+      "sr": "Projekti kuća od lakog čelika i montažnih objekata."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "İkranur Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "İstanbul",
+    "location": "Kabakça Mah. Hanice Cad. No:215/1, Çatalca, İstanbul",
+    "phone": "",
+    "email": "info@ikranurprefabrik.com",
+    "website": "https://ikranurprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ikranurprefabrik.com/cache/thumbs/4053bd0417baa425dbe38cd280c34ead.webp",
+    "services": {
+      "tr": "Prefabrik ev ve hafif çelik konut üretimi ve kurulumu.",
+      "en": "Manufacture and installation of prefabricated homes and light-steel housing.",
+      "sr": "Proizvodnja i montaža montažnih kuća i kuća od lakog čelika."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Hane Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "İstanbul",
+    "location": "Çanakça Mah. Karacaköy Cad. No:225 B, Çatalca, İstanbul",
+    "phone": "+90 555 182 48 84",
+    "email": "info@haneprefabrik.com",
+    "website": "https://haneprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://haneprefabrik.com/wp-content/uploads/2025/02/hane-prefabrik-celik-villa-1.jpg",
+    "services": {
+      "tr": "Prefabrik ve hafif çelik konut projeleri, üretim ve montaj.",
+      "en": "Prefabricated and light-steel housing projects, manufacturing and assembly.",
+      "sr": "Projekti, proizvodnja i montaža kuća od lakog čelika i montažnih kuća."
+    },
+    "sector_sr": "Građevinarstvo"
   }
 ]
