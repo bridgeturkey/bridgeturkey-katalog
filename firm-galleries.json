@@ -45063,5 +45063,117 @@
         "source": "https://www.yilmazmedikal.com/"
       }
     ]
+  },
+  "tan otomatik kapi|tanotomatikkapi.com": {
+    "kind": "project",
+    "source": "https://www.tanotomatikkapi.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.tanotomatikkapi.com/_dir/tema/resimler/galeri-2020-06-15_15-57-11.jpg",
+        "source": "https://www.tanotomatikkapi.com/galeri"
+      },
+      {
+        "src": "https://www.tanotomatikkapi.com/_dir/tema/resimler/galeri-2020-06-15_15-56-53.jpg",
+        "source": "https://www.tanotomatikkapi.com/galeri"
+      },
+      {
+        "src": "https://www.tanotomatikkapi.com/_dir/tema/resimler/galeri-2020-06-15_15-56-47.jpg",
+        "source": "https://www.tanotomatikkapi.com/galeri"
+      },
+      {
+        "src": "https://www.tanotomatikkapi.com/_dir/tema/resimler/galeri-2020-06-15_15-57-06.jpg",
+        "source": "https://www.tanotomatikkapi.com/galeri"
+      },
+      {
+        "src": "https://www.tanotomatikkapi.com/_dir/tema/resimler/galeri-2020-06-15_15-56-36.jpg",
+        "source": "https://www.tanotomatikkapi.com/galeri"
+      }
+    ]
+  },
+  "serdar plastik · susurluk|serdar-plastik.com": {
+    "kind": "project",
+    "source": "https://serdar-plastik.com/balikesir-fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://serdar-plastik.com/wp-content/uploads/2025/02/susurluk2.jpg",
+        "source": "https://serdar-plastik.com/balikesir-fabrikamiz/"
+      },
+      {
+        "src": "https://serdar-plastik.com/wp-content/uploads/2025/02/susurluk1.jpg",
+        "source": "https://serdar-plastik.com/balikesir-fabrikamiz/"
+      }
+    ]
+  },
+  "eramold|eramold.com.tr": {
+    "kind": "project",
+    "source": "https://www.eramold.com.tr/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.eramold.com.tr/assets/images/fotograflar/24.jpg",
+        "source": "https://www.eramold.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.eramold.com.tr/assets/images/fotograflar/22.jpg",
+        "source": "https://www.eramold.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.eramold.com.tr/assets/images/fotograflar/25.jpg",
+        "source": "https://www.eramold.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.eramold.com.tr/assets/images/fotograflar/27.jpg",
+        "source": "https://www.eramold.com.tr/tr/galeri"
+      }
+    ]
+  },
+  "abm ozkan plastik ve kalip|abmozkan.com.tr": {
+    "kind": "project",
+    "source": "https://www.abmozkan.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.abmozkan.com.tr/img/kalip4.png",
+        "source": "https://www.abmozkan.com.tr/"
+      }
+    ]
+  },
+  "ars reklam|arsreklam.com": {
+    "kind": "project",
+    "source": "https://arsreklam.com/",
+    "photos": [
+      {
+        "src": "https://arsreklam.com/wp-content/uploads/2026/08/cephe-tabela.webp",
+        "source": "https://arsreklam.com/"
+      },
+      {
+        "src": "https://arsreklam.com/wp-content/uploads/2026/08/totem-tabela-nedir.webp",
+        "source": "https://arsreklam.com/"
+      },
+      {
+        "src": "https://arsreklam.com/wp-content/uploads/2026/08/totem-tabela-fiyatlari.webp",
+        "source": "https://arsreklam.com/"
+      },
+      {
+        "src": "https://arsreklam.com/wp-content/uploads/2026/08/totem-tabela-nasil-yapilir.webp",
+        "source": "https://arsreklam.com/"
+      }
+    ]
+  },
+  "vizyon otomatik kapi|vizyonotomatikkapi.com": {
+    "kind": "product",
+    "source": "https://www.vizyonotomatikkapi.com/",
+    "photos": [
+      {
+        "src": "https://www.vizyonotomatikkapi.com/icerikResimler/1_cf10011ada77eabe8537270a2751c570202292212321.jpg",
+        "source": "https://www.vizyonotomatikkapi.com/"
+      },
+      {
+        "src": "https://www.vizyonotomatikkapi.com/icerikResimler/1_075560c27867563f6a30e1adbf8995f6202292212321.jpg",
+        "source": "https://www.vizyonotomatikkapi.com/"
+      },
+      {
+        "src": "https://www.vizyonotomatikkapi.com/icerikResimler/41_fa6436b845ac749478fcc4cd868174912022922122557.jpg",
+        "source": "https://www.vizyonotomatikkapi.com/"
+      }
+    ]
   }
 }

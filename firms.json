@@ -34464,5 +34464,118 @@
       "sr": "Kartridži za intraokularna sočiva, sistemi za injektovanje i drugi potrošni materijal za očnu hirurgiju."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Tan Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Bolu",
+    "location": "Borazanlar Mah. Hattat Emin Barın Cad. Ösenek Apt. No:48, Merkez, Bolu",
+    "phone": "+90 555 393 17 04",
+    "email": "",
+    "website": "https://www.tanotomatikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tanotomatikkapi.com/_dir/tema/resimler/galeri-2020-06-15_15-57-11.jpg",
+    "services": {
+      "tr": "Fotoselli kapı, garaj kapısı ve endüstriyel kapı uygulamaları.",
+      "en": "Automatic sliding doors, garage doors and industrial door installations.",
+      "sr": "Ugradnja automatskih kliznih, garažnih i industrijskih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Serdar Plastik · Susurluk",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Balıkesir",
+    "location": "Göbel Mah. Katrancı Mehmet Pehlivan Cad. No:115/1, Susurluk, Balıkesir",
+    "phone": "+90 266 873 11 71",
+    "email": "info@serdar-plastik.com",
+    "website": "https://serdar-plastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://serdar-plastik.com/wp-content/uploads/2025/02/susurluk2.jpg",
+    "services": {
+      "tr": "Plastik ambalaj üreticisinin Balıkesir, Susurluk tesisi.",
+      "en": "Susurluk, Balıkesir facility of a plastic packaging manufacturer.",
+      "sr": "Pogon proizvođača plastične ambalaže u Susurluku, Balıkesir."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Eramold",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. 10756 Sok. No:2D, Karatay, Konya",
+    "phone": "+90 332 248 14 40",
+    "email": "info@eramold.com.tr",
+    "website": "https://www.eramold.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eramold.com.tr/assets/images/fotograflar/24.jpg",
+    "services": {
+      "tr": "IML plastik ambalaj için enjeksiyon kalıbı tasarımı ve üretimi.",
+      "en": "Design and manufacture of injection molds for in-mold labeled plastic packaging.",
+      "sr": "Projektovanje i proizvodnja kalupa za brizganje plastične ambalaže sa IML etiketama."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "ABM Özkan Plastik ve Kalıp",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. Ayyıldız Cad. Elit Sanayi Sitesi No:103 D:G, Karatay, Konya",
+    "phone": "+90 332 248 40 43",
+    "email": "",
+    "website": "https://www.abmozkan.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.abmozkan.com.tr/img/kalip4.png",
+    "services": {
+      "tr": "Plastik enjeksiyon parçaları ve kalıp imalatı; otomotiv, tarım ve ambalaj uygulamaları.",
+      "en": "Plastic injection parts and mold making for automotive, agricultural and packaging applications.",
+      "sr": "Brizgani plastični delovi i izrada kalupa za automobilsku industriju, poljoprivredu i ambalažu."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "ARS Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "location": "İstanbul",
+    "phone": "+90 547 552 53 52",
+    "email": "",
+    "website": "https://arsreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arsreklam.com/wp-content/uploads/2026/08/cephe-tabela.webp",
+    "services": {
+      "tr": "İstanbul’da cephe tabelası, totem tabela ve reklam uygulamaları.",
+      "en": "Façade signs, freestanding signs and advertising installations in İstanbul.",
+      "sr": "Fasadne i samostojeće reklame i montaža reklamnih elemenata u Istanbulu."
+    }
+  },
+  {
+    "name": "Vizyon Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Denizli",
+    "location": "Sümer Mah. 22. Sok. No:11, Merkezefendi, Denizli",
+    "phone": "+90 258 251 38 34",
+    "email": "vizyonotomatikkapi@gmail.com",
+    "website": "https://www.vizyonotomatikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vizyonotomatikkapi.com/icerikResimler/1_cf10011ada77eabe8537270a2751c570202292212321.jpg",
+    "services": {
+      "tr": "Otomatik kapı, panjur, garaj kapısı ve otopark bariyer sistemleri.",
+      "en": "Automatic doors, roller shutters, garage doors and parking barriers.",
+      "sr": "Automatska vrata, roletne, garažna vrata i parking rampe."
+    },
+    "sector_sr": "Vrata"
   }
 ]
