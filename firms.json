@@ -33288,5 +33288,119 @@
       "en": "Produces tomato paste, pepper paste and canned vegetables in Karacabey.",
       "sr": "Proizvodi paradajz-pastu, pastu od paprike i konzervisano povrće u Karacabeju."
     }
+  },
+  {
+    "name": "EA Cerrahi Aletler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Samsun",
+    "location": "Kirazlık Mah. 1035. Sok. No:4, Tekkeköy, Samsun",
+    "phone": "+90 507 905 15 79",
+    "email": "",
+    "website": "https://eacerrahi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eacerrahi.com/uploads/uretim/anasayfa-el-isciligi.jpg",
+    "services": {
+      "tr": "Yeniden kullanılabilir cerrahi ve dental el aletleri üretimi.",
+      "en": "Manufactures reusable surgical and dental hand instruments.",
+      "sr": "Proizvodi višekratne hirurške i stomatološke ručne instrumente."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Atlantis Tıbbi Malzemeler · BeyMask",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Konya",
+    "location": "Hamidiye Mah. 40882. Sok. C Blok No:14/T, Beyşehir, Konya",
+    "phone": "+90 332 512 16 17",
+    "email": "info@atlantistibbi.com",
+    "website": "https://atlantistibbi.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atlantistibbi.com/images/products/beymask-spunbond-kutu.jpg",
+    "services": {
+      "tr": "BeyMask cerrahi maske üretimi ve tıbbi sarf malzemesi tedariki.",
+      "en": "Manufactures BeyMask surgical masks and supplies medical consumables.",
+      "sr": "Proizvodi hirurške maske BeyMask i isporučuje medicinski potrošni materijal."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "BR Yapı Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sivas",
+    "location": "Mehmet Akif Ersoy Mah. Karaağaç Cad. No:24, Merkez, Sivas",
+    "phone": "+90 541 401 00 58",
+    "email": "info@bryapiprefabrik.com",
+    "website": "https://bryapiprefabrik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bryapiprefabrik.com/wp-content/uploads/2026/10/r62-1536x772.webp",
+    "services": {
+      "tr": "Prefabrik konut, ofis ve kabinler ile hafif çelik yapı çözümleri.",
+      "en": "Prefabricated homes, offices and cabins, plus light steel building solutions.",
+      "sr": "Montažne kuće, kancelarije i kabine, kao i objekti od lakih čeličnih konstrukcija."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Erzincan Lider Çelik Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Erzincan",
+    "location": "Atatürk Mah. Fevzipaşa Cad. Büyük Çarşı Kat:1 No:122, Merkez, Erzincan",
+    "phone": "+90 535 227 74 11",
+    "email": "iletisim@erzincanlidercelikyapi.com",
+    "website": "https://erzincanlidercelikyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erzincanlidercelikyapi.com/wp-content/uploads/2015/10/image2-1030x579.jpeg",
+    "services": {
+      "tr": "Prefabrik konut ve çelik yapı uygulamaları.",
+      "en": "Prefabricated housing and steel construction services.",
+      "sr": "Montažne kuće i izvođenje čeličnih konstrukcija."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Bircan Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Bursa",
+    "location": "Mustafakemalpaşa OSB 3. Cad. No:22, Mustafakemalpaşa, Bursa",
+    "phone": "+90 224 362 53 63",
+    "email": "info@bircanplastik.com",
+    "website": "https://bircanplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bircanplastik.com/assets/img/lids.webp",
+    "services": {
+      "tr": "Plastik kapak, yoğurt ve ayran bidonu, gıda kovası ve tekstil plastiği üretimi.",
+      "en": "Manufactures plastic lids, yoghurt and ayran containers, food pails and plastic components for textiles.",
+      "sr": "Proizvodi plastične poklopce, posude za jogurt i ajran, kante za hranu i plastične delove za tekstilnu industriju."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Eskişehir Ak Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Eskişehir",
+    "location": "Organize Sanayi Bölgesi 50. Yıl Cad. No:9, Odunpazarı, Eskişehir",
+    "phone": "+90 222 236 19 10",
+    "email": "info@akplastikltd.com.tr",
+    "website": "https://www.akplastikas.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akplastikas.com.tr/uploads/abd11b46aa1d4dcea5ba85bfad6482d7.jpg",
+    "services": {
+      "tr": "Enjeksiyon yöntemiyle plastik parçalar ve cam raf profilleri üretimi.",
+      "en": "Manufactures injection-moulded plastic parts and profiles for glass shelves.",
+      "sr": "Proizvodi brizgane plastične delove i profile za staklene police."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]

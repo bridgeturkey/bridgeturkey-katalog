@@ -43985,5 +43985,81 @@
         "source": "https://www.secsalca.com.tr/foto-galeri/"
       }
     ]
+  },
+  "ea cerrahi aletler|eacerrahi.com": {
+    "kind": "product",
+    "source": "https://eacerrahi.com/",
+    "photos": [
+      {
+        "src": "https://eacerrahi.com/uploads/uretim/anasayfa-el-isciligi.jpg",
+        "source": "https://eacerrahi.com/"
+      },
+      {
+        "src": "https://eacerrahi.com/uploads/kategori/kategori_6ae0d2d49d2cf.jpg",
+        "source": "https://eacerrahi.com/"
+      }
+    ]
+  },
+  "atlantis tibbi malzemeler · beymask|atlantistibbi.com": {
+    "kind": "product",
+    "source": "https://atlantistibbi.com/tr/",
+    "photos": [
+      {
+        "src": "https://atlantistibbi.com/images/products/beymask-spunbond-kutu.jpg",
+        "source": "https://atlantistibbi.com/tr/"
+      }
+    ]
+  },
+  "br yapi prefabrik|bryapiprefabrik.com": {
+    "kind": "project",
+    "source": "https://bryapiprefabrik.com/",
+    "photos": [
+      {
+        "src": "https://bryapiprefabrik.com/wp-content/uploads/2026/10/r62-1536x772.webp",
+        "source": "https://bryapiprefabrik.com/"
+      }
+    ]
+  },
+  "erzincan lider celik yapi|erzincanlidercelikyapi.com": {
+    "kind": "project",
+    "source": "https://erzincanlidercelikyapi.com/",
+    "photos": [
+      {
+        "src": "https://erzincanlidercelikyapi.com/wp-content/uploads/2015/10/image2-1030x579.jpeg",
+        "source": "https://erzincanlidercelikyapi.com/"
+      },
+      {
+        "src": "https://erzincanlidercelikyapi.com/wp-content/uploads/2015/10/thumbnail_image6.jpg",
+        "source": "https://erzincanlidercelikyapi.com/"
+      }
+    ]
+  },
+  "bircan plastik|bircanplastik.com": {
+    "kind": "product",
+    "source": "https://bircanplastik.com/kurumsal.html",
+    "photos": [
+      {
+        "src": "https://bircanplastik.com/assets/img/lids.webp",
+        "source": "https://bircanplastik.com/kurumsal.html"
+      }
+    ]
+  },
+  "eskisehir ak plastik|akplastikas.com.tr": {
+    "kind": "project",
+    "source": "https://www.akplastikas.com.tr/foto-galeri-7/uretim",
+    "photos": [
+      {
+        "src": "https://www.akplastikas.com.tr/uploads/abd11b46aa1d4dcea5ba85bfad6482d7.jpg",
+        "source": "https://www.akplastikas.com.tr/foto-galeri-7/uretim"
+      },
+      {
+        "src": "https://www.akplastikas.com.tr/uploads/bc74c3aa9c07f3d6ff505475c333fc25.jpg",
+        "source": "https://www.akplastikas.com.tr/foto-galeri-7/uretim"
+      },
+      {
+        "src": "https://www.akplastikas.com.tr/uploads/c8d610870ed936f4ccfc8a2a9a8b2895.jpg",
+        "source": "https://www.akplastikas.com.tr/foto-galeri-7/uretim"
+      }
+    ]
   }
 }
