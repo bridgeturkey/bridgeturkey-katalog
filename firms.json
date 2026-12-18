@@ -34131,5 +34131,119 @@
       "en": "Composite signs, facade installations and digital printing.",
       "sr": "Kompozitne reklame, montaža na fasadama i digitalna štampa."
     }
+  },
+  {
+    "name": "Ms Nakliyat · Kayseri",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kayseri",
+    "location": "Gülük Mah. Bağlar Cad. Yücel Apt. No:10/A, Melikgazi, Kayseri",
+    "phone": "+90 352 330 04 24",
+    "email": "",
+    "website": "https://www.msnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.msnakliyat.com/resim/m3.jpeg",
+    "services": {
+      "tr": "Şehir içi ve şehirlerarası evden eve nakliyat, eşya paketleme ve asansörlü taşıma.",
+      "en": "Local and long-distance household moves, packing and furniture lift services.",
+      "sr": "Lokalne i međugradske selidbe, pakovanje stvari i prevoz liftom za nameštaj."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Msb Automotive",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Sakarya",
+    "location": "1. Organize Sanayi Bölgesi 10. Cad. No:3/1, Arifiye, Sakarya",
+    "phone": "+90 212 441 02 08",
+    "email": "",
+    "website": "https://msbautomotive.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://msbautomotive.com/uploads/2026-10/y8-50f031.png",
+    "services": {
+      "tr": "Ağır vasıta yedek parçaları ve satış sonrası tedarik.",
+      "en": "Heavy commercial vehicle spare parts and aftermarket supply.",
+      "sr": "Rezervni delovi za teška komercijalna vozila i snabdevanje tržišta rezervnih delova."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Demsar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Başköy Mah. 19. Sok. No:21, Nilüfer, Bursa",
+    "phone": "+90 224 449 00 40",
+    "email": "demsar@demsarotomotiv.net",
+    "website": "https://demsarotomotiv.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demsarotomotiv.net/uploads/general/42bdf8f595565da9_1789736355.png",
+    "services": {
+      "tr": "Otomotiv iç trim parçaları ve araç koltukları üretimi.",
+      "en": "Manufacture of automotive interior trim parts and vehicle seats.",
+      "sr": "Proizvodnja unutrašnjih obloga i sedišta za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Ske Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Nilüfer Organize Sanayi Bölgesi Çınar Cad. No:3, Nilüfer, Bursa",
+    "phone": "+90 224 270 32 50",
+    "email": "info@skegroup.com.tr",
+    "website": "https://skegrup.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://skegrup.com.tr/assets/images/galeri/suspansiyon-grubu/big/1.jpg",
+    "services": {
+      "tr": "Hava süspansiyon körükleri ve ticari araç koltukları için metal bileşenler üretir.",
+      "en": "Manufactures metal components for air suspension bellows and commercial vehicle seats.",
+      "sr": "Proizvodi metalne komponente za vazdušne opruge i sedišta komercijalnih vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Salkın Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Anadolu Mah. 2. Bakır Sok. No:3, Yıldırım, Bursa",
+    "phone": "+90 553 443 57 53",
+    "email": "salkinotomotiv@salkinotomotiv.com",
+    "website": "https://salkinotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://salkinotomotiv.com/salkin-assets/kaynak.jpg",
+    "services": {
+      "tr": "Otomotiv yan sanayisi için metal karkas ve parça imalatı, fason kaynak ve montaj.",
+      "en": "Metal frames, components, contract welding and assembly for automotive suppliers.",
+      "sr": "Izrada metalnih ramova i delova, uslužno zavarivanje i montaža za automobilsku industriju."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Beya Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Adana",
+    "location": "Döşeme Mah. Turhan Cemal Beriker Blv. No:92/E, Seyhan, Adana",
+    "phone": "",
+    "email": "export@beyamed.com",
+    "website": "https://beyamed.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://beyamed.com/wp-content/uploads/2024/02/IMG_11FDAE-9BA2E6-38C6A4-674475-545A32-1217BD.jpg",
+    "services": {
+      "tr": "Medikal sterilizasyon süreçleri için kontrol indikatörleri ve test paketleri.",
+      "en": "Control indicators and test packs for medical sterilization processes.",
+      "sr": "Kontrolni indikatori i test kompleti za postupke medicinske sterilizacije."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

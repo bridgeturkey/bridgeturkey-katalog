@@ -44735,5 +44735,105 @@
         "source": "https://www.reklam-art.com/urunler/kompozit-tabela.html"
       }
     ]
+  },
+  "ms nakliyat · kayseri|msnakliyat.com": {
+    "kind": "project",
+    "source": "https://www.msnakliyat.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.msnakliyat.com/resim/m3.jpeg",
+        "source": "https://www.msnakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.msnakliyat.com/resim/m10.jpeg",
+        "source": "https://www.msnakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.msnakliyat.com/resim/m1.jpeg",
+        "source": "https://www.msnakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.msnakliyat.com/resim/19.jpg",
+        "source": "https://www.msnakliyat.com/galeri"
+      }
+    ]
+  },
+  "msb automotive|msbautomotive.com": {
+    "kind": "project",
+    "source": "https://msbautomotive.com/medya/galeri",
+    "photos": [
+      {
+        "src": "https://msbautomotive.com/uploads/2026-10/y8-50f031.png",
+        "source": "https://msbautomotive.com/medya/galeri"
+      },
+      {
+        "src": "https://msbautomotive.com/uploads/2026-10/y3-4d6fb9.png",
+        "source": "https://msbautomotive.com/medya/galeri"
+      },
+      {
+        "src": "https://msbautomotive.com/uploads/2026-10/y2-4c0fd9.png",
+        "source": "https://msbautomotive.com/medya/galeri"
+      },
+      {
+        "src": "https://msbautomotive.com/uploads/2026-10/d3-5a529f.png",
+        "source": "https://msbautomotive.com/medya/galeri"
+      }
+    ]
+  },
+  "demsar otomotiv|demsarotomotiv.net": {
+    "kind": "project",
+    "source": "https://demsarotomotiv.net/",
+    "photos": [
+      {
+        "src": "https://demsarotomotiv.net/uploads/general/42bdf8f595565da9_1789736355.png",
+        "source": "https://demsarotomotiv.net/"
+      }
+    ]
+  },
+  "ske otomotiv|skegrup.com.tr": {
+    "kind": "product",
+    "source": "https://skegrup.com.tr/uretim-galeri.php?lang=tr",
+    "photos": [
+      {
+        "src": "https://skegrup.com.tr/assets/images/galeri/suspansiyon-grubu/big/1.jpg",
+        "source": "https://skegrup.com.tr/uretim-galeri.php?lang=tr"
+      },
+      {
+        "src": "https://skegrup.com.tr/assets/images/galeri/koltuk-grubu/big/5.jpg",
+        "source": "https://skegrup.com.tr/uretim-galeri.php?lang=tr"
+      },
+      {
+        "src": "https://skegrup.com.tr/assets/images/galeri/suspansiyon-grubu/big/2.jpg",
+        "source": "https://skegrup.com.tr/uretim-galeri.php?lang=tr"
+      }
+    ]
+  },
+  "salkin otomotiv|salkinotomotiv.com": {
+    "kind": "project",
+    "source": "https://salkinotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://salkinotomotiv.com/salkin-assets/kaynak.jpg",
+        "source": "https://salkinotomotiv.com/"
+      }
+    ]
+  },
+  "beya medikal|beyamed.com": {
+    "kind": "product",
+    "source": "https://beyamed.com/gallery/",
+    "photos": [
+      {
+        "src": "https://beyamed.com/wp-content/uploads/2024/02/IMG_11FDAE-9BA2E6-38C6A4-674475-545A32-1217BD.jpg",
+        "source": "https://beyamed.com/gallery/"
+      },
+      {
+        "src": "https://beyamed.com/wp-content/uploads/2024/02/IMG_C85047-6A78BE-D0CFBF-ECB609-782C48-6AC371.jpg",
+        "source": "https://beyamed.com/gallery/"
+      },
+      {
+        "src": "https://beyamed.com/wp-content/uploads/2024/02/IMG_EDA6B0-B05781-3ADF3E-9547B6-2A1DB9-0419D0.jpg",
+        "source": "https://beyamed.com/gallery/"
+      }
+    ]
   }
 }
