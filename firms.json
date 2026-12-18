@@ -33175,5 +33175,118 @@
       "en": "Manufactures pergolas, awnings, tents and tarpaulins and carries out outdoor installations.",
       "sr": "Izrada pergola, tendi, šatora i cerada, kao i montaža na otvorenom."
     }
+  },
+  {
+    "name": "Zen Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Samsun",
+    "location": "Şabanoğlu Mah. OSB Vali M. Erdoğan Cebeci Blv. No:23, Tekkeköy, Samsun",
+    "phone": "",
+    "email": "",
+    "website": "https://zenendustriyel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zenendustriyel.com/assets/uploads/6338ee2db874c625b2e39c9b60ca8fe6.jpg",
+    "services": {
+      "tr": "Pastane, kafe ve restoranlar için endüstriyel mutfak ekipmanı, teşhir reyonları ve proje uygulaması.",
+      "en": "Commercial kitchen equipment, display counters and installations for bakeries, cafés and restaurants.",
+      "sr": "Profesionalna kuhinjska oprema, vitrine i ugradnja za poslastičarnice, kafiće i restorane."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Yakgaz Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "İstanbul",
+    "location": "Birlik OSB 2. Sok. No:6, Tuzla, İstanbul",
+    "phone": "+90 216 593 45 43",
+    "email": "yakgaz@yakgaz.com",
+    "website": "https://yakgaz.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yakgaz.com/wp-content/uploads/2017/08/002-1.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanı ve sıcak-soğuk teşhir dolapları tasarımı, üretimi ve servisi.",
+      "en": "Design, manufacture and service of commercial kitchen equipment and hot and cold display cabinets.",
+      "sr": "Dizajn, proizvodnja i servis profesionalne kuhinjske opreme i toplih i rashladnih vitrina."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Daşlı Krom Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Adana",
+    "location": "Fevzipaşa Mah. Turhan Cemal Beriker Blv. No:288/A, Seyhan, Adana",
+    "phone": "+90 322 421 48 48",
+    "email": "info@daslikrom.com.tr",
+    "website": "https://daslikrom.com.tr/islerimiz",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://daslikrom.com.tr/assets/uploads/galeri/09dfa-21.jpg",
+    "services": {
+      "tr": "Restoran ve gıda işletmeleri için paslanmaz mutfak tezgâhı, servis ünitesi ve teşhir ekipmanı üretimi.",
+      "en": "Manufactures stainless steel counters, serving units and display equipment for restaurants and food businesses.",
+      "sr": "Proizvodi radne stolove od nerđajućeg čelika, servisne jedinice i vitrine za restorane i prehrambene objekte."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "LEXT · LCN Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Düzce",
+    "location": "Şerefiye Mah. Sinem Sok. The Office İş Merkezi Kat:3 Daire:24, Merkez, Düzce",
+    "phone": "+90 380 514 81 55",
+    "email": "info@lcnyazilim.com",
+    "website": "https://lextyazilim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lextyazilim.com/product-screens/explore/custom/8716/01-siparis-kontrol-kulesi.png",
+    "services": {
+      "tr": "Sipariş, stok, finans ve üretim takibi için iş yazılımı ve Mikro ERP entegrasyonu. Görsel, firmanın anonimleştirilmiş ürün ekranıdır.",
+      "en": "Business software for order, stock, finance and production tracking, with Mikro ERP integration. The image is an anonymized product screen.",
+      "sr": "Poslovni softver za praćenje porudžbina, zaliha, finansija i proizvodnje uz Mikro ERP integraciju. Slika prikazuje anonimizovani ekran proizvoda."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Eksen Grup Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Trabzon",
+    "location": "Yıldızlı Mah. Sera Gölü Cad. Hatipoğlu Sitesi A Blok No:2/A, Akçaabat, Trabzon",
+    "phone": "+90 462 322 57 61",
+    "email": "",
+    "website": "https://www.eksengrup.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eksengrup.com.tr/assets/media/imported/images/projeler/favorit-market-baku/02.png",
+    "services": {
+      "tr": "Market, şarküteri ve ticari mutfaklar için soğutma, teşhir ve raf sistemleri; mağaza projelendirme ve uygulama.",
+      "en": "Refrigeration, display and shelving systems for markets, delicatessens and commercial kitchens, with shop planning and installation.",
+      "sr": "Rashladni sistemi, vitrine i police za markete, delikatesne radnje i profesionalne kuhinje, uz projektovanje i ugradnju."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Seç Salça Konserve",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Bursa",
+    "location": "Ova Hamidiye Mah. Karakumlar Mevkii, Karacabey, Bursa",
+    "phone": "+90 224 693 20 48",
+    "email": "info@secsalca.com.tr",
+    "website": "https://www.secsalca.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.secsalca.com.tr/wp-content/uploads/2022/02/Fabrika-1-1.png",
+    "services": {
+      "tr": "Karacabey’de domates ve biber salçası ile sebze konserveleri üretir.",
+      "en": "Produces tomato paste, pepper paste and canned vegetables in Karacabey.",
+      "sr": "Proizvodi paradajz-pastu, pastu od paprike i konzervisano povrće u Karacabeju."
+    }
   }
 ]

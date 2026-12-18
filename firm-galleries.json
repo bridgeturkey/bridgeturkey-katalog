@@ -43877,5 +43877,113 @@
         "source": "https://www.goktasbranda.com/urun-galeri/"
       }
     ]
+  },
+  "zen endustriyel mutfak|zenendustriyel.com": {
+    "kind": "project",
+    "source": "https://zenendustriyel.com/projeler",
+    "photos": [
+      {
+        "src": "https://zenendustriyel.com/assets/uploads/6338ee2db874c625b2e39c9b60ca8fe6.jpg",
+        "source": "https://zenendustriyel.com/projeler"
+      },
+      {
+        "src": "https://zenendustriyel.com/assets/uploads/a71c2b6374466177f49aaf197c3ae2d2.jpg",
+        "source": "https://zenendustriyel.com/projeler"
+      },
+      {
+        "src": "https://zenendustriyel.com/assets/uploads/fc568734560f67ad5a680a6f3cfcd6b7.jpg",
+        "source": "https://zenendustriyel.com/projeler"
+      },
+      {
+        "src": "https://zenendustriyel.com/assets/uploads/f6e49f73984a9a4bf821084b70f122b9.jpg",
+        "source": "https://zenendustriyel.com/projeler"
+      }
+    ]
+  },
+  "yakgaz endustriyel mutfak|yakgaz.com": {
+    "kind": "project",
+    "source": "https://yakgaz.com/",
+    "photos": [
+      {
+        "src": "https://yakgaz.com/wp-content/uploads/2017/08/002-1.jpg",
+        "source": "https://yakgaz.com/"
+      },
+      {
+        "src": "https://yakgaz.com/wp-content/uploads/2017/08/003.jpg",
+        "source": "https://yakgaz.com/"
+      },
+      {
+        "src": "https://yakgaz.com/wp-content/uploads/2017/08/006.jpg",
+        "source": "https://yakgaz.com/"
+      }
+    ]
+  },
+  "dasli krom endustriyel mutfak|daslikrom.com.tr": {
+    "kind": "project",
+    "source": "https://daslikrom.com.tr/islerimiz",
+    "photos": [
+      {
+        "src": "https://daslikrom.com.tr/assets/uploads/galeri/09dfa-21.jpg",
+        "source": "https://daslikrom.com.tr/islerimiz"
+      },
+      {
+        "src": "https://daslikrom.com.tr/assets/uploads/galeri/9c1c3-G-148.jpg",
+        "source": "https://daslikrom.com.tr/islerimiz"
+      },
+      {
+        "src": "https://daslikrom.com.tr/assets/uploads/galeri/1027f-G-1516.jpg",
+        "source": "https://daslikrom.com.tr/islerimiz"
+      },
+      {
+        "src": "https://daslikrom.com.tr/assets/uploads/galeri/add7a-23.JPG",
+        "source": "https://daslikrom.com.tr/islerimiz"
+      }
+    ]
+  },
+  "lext · lcn yazilim|lextyazilim.com": {
+    "kind": "product",
+    "source": "https://lextyazilim.com/",
+    "photos": [
+      {
+        "src": "https://lextyazilim.com/product-screens/explore/custom/8716/01-siparis-kontrol-kulesi.png",
+        "source": "https://lextyazilim.com/"
+      }
+    ]
+  },
+  "eksen grup sogutma|eksengrup.com.tr": {
+    "kind": "project",
+    "source": "https://www.eksengrup.com.tr/tr/projects/favorit-market-baku",
+    "photos": [
+      {
+        "src": "https://www.eksengrup.com.tr/assets/media/imported/images/projeler/favorit-market-baku/02.png",
+        "source": "https://www.eksengrup.com.tr/tr/projects/favorit-market-baku"
+      },
+      {
+        "src": "https://www.eksengrup.com.tr/assets/media/imported/images/projeler/favorit-market-baku/24.png",
+        "source": "https://www.eksengrup.com.tr/tr/projects/favorit-market-baku"
+      }
+    ]
+  },
+  "sec salca konserve|secsalca.com.tr": {
+    "kind": "project",
+    "source": "https://www.secsalca.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.secsalca.com.tr/wp-content/uploads/2022/02/Fabrika-1-1.png",
+        "source": "https://www.secsalca.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.secsalca.com.tr/wp-content/uploads/2022/02/Fabrika-5.png",
+        "source": "https://www.secsalca.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.secsalca.com.tr/wp-content/uploads/2022/02/Fabrika-9.png",
+        "source": "https://www.secsalca.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.secsalca.com.tr/wp-content/uploads/2022/02/Fabrika-13.png",
+        "source": "https://www.secsalca.com.tr/foto-galeri/"
+      }
+    ]
   }
 }
