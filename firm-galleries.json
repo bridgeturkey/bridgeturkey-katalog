@@ -45565,5 +45565,115 @@
         "source": "https://www.sivaspanjur.com/referanslar/"
       }
     ]
+  },
+  "depan enerji · reel pano|depanenerji.com.tr": {
+    "kind": "project",
+    "source": "https://depanenerji.com.tr/",
+    "photos": [
+      {
+        "src": "https://depanenerji.com.tr/wp-content/uploads/2021/06/PLC-PAN.-2048x1664.jpg",
+        "source": "https://depanenerji.com.tr/"
+      },
+      {
+        "src": "https://depanenerji.com.tr/wp-content/uploads/2021/06/IMG_9869-1536x2048.jpg",
+        "source": "https://depanenerji.com.tr/"
+      }
+    ]
+  },
+  "metakon endustriyel otomasyon|metakon.net": {
+    "kind": "project",
+    "source": "https://metakon.net/",
+    "photos": [
+      {
+        "src": "https://metakon.net/services/kablolama.jpg",
+        "source": "https://metakon.net/"
+      },
+      {
+        "src": "https://metakon.net/magaza.jpg",
+        "source": "https://metakon.net/"
+      },
+      {
+        "src": "https://metakon.net/services/pano.jpg",
+        "source": "https://metakon.net/"
+      }
+    ]
+  },
+  "bulbul medikal|bulbulmedikal.com": {
+    "kind": "product",
+    "source": "https://www.bulbulmedikal.com/",
+    "photos": [
+      {
+        "src": "https://www.bulbulmedikal.com/images/sk1.jpg?crc=4283748403",
+        "source": "https://www.bulbulmedikal.com/"
+      },
+      {
+        "src": "https://www.bulbulmedikal.com/images/sk2.jpg?crc=508055615",
+        "source": "https://www.bulbulmedikal.com/"
+      },
+      {
+        "src": "https://www.bulbulmedikal.com/images/sk3.jpg?crc=3960265835",
+        "source": "https://www.bulbulmedikal.com/"
+      }
+    ]
+  },
+  "pulcuoglu medikal|pulcuoglu.com": {
+    "kind": "project",
+    "source": "https://pulcuoglu.com/",
+    "photos": [
+      {
+        "src": "https://pulcuoglu.com/uploads/cat_1785485042.webp",
+        "source": "https://pulcuoglu.com/"
+      }
+    ]
+  },
+  "hoca elektrik|hoca.com.tr": {
+    "kind": "project",
+    "source": "https://hoca.com.tr/",
+    "photos": [
+      {
+        "src": "https://hoca.com.tr/api/media/file/fabrika-1.png",
+        "source": "https://hoca.com.tr/"
+      },
+      {
+        "src": "https://hoca.com.tr/api/media/file/eskisehir-1.png",
+        "source": "https://hoca.com.tr/"
+      }
+    ]
+  },
+  "kirkgoz pano · elektrik|kirkgoz.com.tr": {
+    "kind": "project",
+    "source": "https://kirkgoz.com.tr/elektrik-pano-projelerimizin-fotograflari/",
+    "photos": [
+      {
+        "src": "https://kirkgoz.com.tr/wp-content/uploads/2024/03/elektrtik-pano-fotograflari-6.webp",
+        "source": "https://kirkgoz.com.tr/elektrik-pano-projelerimizin-fotograflari/"
+      },
+      {
+        "src": "https://kirkgoz.com.tr/wp-content/uploads/2024/03/elektrtik-pano-fotograflari-1.webp",
+        "source": "https://kirkgoz.com.tr/elektrik-pano-projelerimizin-fotograflari/"
+      },
+      {
+        "src": "https://kirkgoz.com.tr/wp-content/uploads/2024/03/elektrtik-pano-fotograflari-4.webp",
+        "source": "https://kirkgoz.com.tr/elektrik-pano-projelerimizin-fotograflari/"
+      }
+    ]
+  },
+  "saydam nakliyat · burdur|saydamnakliyat.com": {
+    "kind": "project",
+    "source": "https://www.saydamnakliyat.com/",
+    "photos": [
+      {
+        "src": "https://www.saydamnakliyat.com/images/10.jpg",
+        "source": "https://www.saydamnakliyat.com/"
+      },
+      {
+        "src": "https://www.saydamnakliyat.com/images/slider10.jpg",
+        "source": "https://www.saydamnakliyat.com/"
+      },
+      {
+        "src": "https://www.saydamnakliyat.com/images/slider20.jpg",
+        "source": "https://www.saydamnakliyat.com/"
+      }
+    ]
   }
 }

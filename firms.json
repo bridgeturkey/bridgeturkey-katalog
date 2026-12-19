@@ -35004,5 +35004,135 @@
       "sr": "Izrada i ugradnja automatskih roletni, žaluzina i sistema vrata."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Depan Enerji · Reel Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Denizli",
+    "location": "Bozburun Mah. Ahmet Nazif Zorlu Sanayi Sitesi, 7156. Sok. No:2/1, Merkezefendi, Denizli",
+    "phone": "",
+    "email": "info@depanenerji.com.tr",
+    "website": "https://depanenerji.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://depanenerji.com.tr/wp-content/uploads/2021/06/PLC-PAN.-2048x1664.jpg",
+    "services": {
+      "tr": "Elektrik panosu üretimi, enerji sistemi projelendirme ve elektrik taahhüt hizmetleri.",
+      "en": "Electrical panel manufacturing, power system design and electrical contracting.",
+      "sr": "Proizvodnja električnih ormara, projektovanje energetskih sistema i izvođenje elektro radova."
+    }
+  },
+  {
+    "name": "Metakon Endüstriyel Otomasyon",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Konya",
+    "location": "Fevzi Çakmak Mah. Ahmet Petekçi Cad. Atiker 3 Sanayi Sitesi No:10GZ, Karatay, Konya",
+    "phone": "+90 541 827 21 22",
+    "email": "information@metakon.net",
+    "website": "https://metakon.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://metakon.net/services/kablolama.jpg",
+    "services": {
+      "tr": "Makine üreticileri için PLC yazılımı, SCADA entegrasyonu ve endüstriyel otomasyon panoları.",
+      "en": "PLC software, SCADA integration and industrial automation panels for machine manufacturers.",
+      "sr": "PLC softver, SCADA integracija i ormari industrijske automatizacije za proizvođače mašina."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Bülbül Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "İvedik OSB Ağaçişleri Sanayi Sitesi, 1354. Cad., 1358. Sok. No:2/1, Yenimahalle, Ankara",
+    "phone": "+90 312 394 72 57",
+    "email": "info@bulbulmedikal.com",
+    "website": "https://www.bulbulmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bulbulmedikal.com/images/sk1.jpg?crc=4283748403",
+    "services": {
+      "tr": "Elektrocerrahi cihazlarına yönelik medikal aksesuarların tasarımı ve üretimi.",
+      "en": "Design and manufacture of medical accessories for electrosurgical equipment.",
+      "sr": "Projektovanje i proizvodnja medicinskog pribora za elektrohiruršku opremu."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Pulcuoğlu Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "location": "İvedikköy Mah. İvedik Küme Evler No:158/8, Yenimahalle, Ankara",
+    "phone": "+90 312 338 00 35",
+    "email": "info@pulcuoglu.com.tr",
+    "website": "https://pulcuoglu.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pulcuoglu.com/uploads/cat_1785485042.webp",
+    "services": {
+      "tr": "Ameliyat masası, ameliyathane aydınlatması ve muayene ekipmanı üretimi.",
+      "en": "Manufacture of operating tables, surgical lighting and examination equipment.",
+      "sr": "Proizvodnja operacionih stolova, hirurškog osvetljenja i opreme za preglede."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Hoca Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Afyonkarahisar",
+    "location": "Organize Sanayi Bölgesi 2. Cad. No:20, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 17 52",
+    "email": "info@hoca.com.tr",
+    "website": "https://hoca.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hoca.com.tr/api/media/file/fabrika-1.png",
+    "services": {
+      "tr": "Elektrik panoları ve yem, un ile silo tesislerine yönelik otomasyon çözümleri.",
+      "en": "Electrical panels and automation solutions for feed mills, flour mills and silo facilities.",
+      "sr": "Električni ormari i rešenja automatizacije za fabrike stočne hrane, mlinove i silose."
+    }
+  },
+  {
+    "name": "Kırkgöz Pano · Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Eskişehir",
+    "location": "Sultandere 75. Yıl Mah. 11257. Sok. No:8, Odunpazarı, Eskişehir",
+    "phone": "+90 222 320 03 08",
+    "email": "bilgi@kirkgoz.com.tr",
+    "website": "https://kirkgoz.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kirkgoz.com.tr/wp-content/uploads/2024/03/elektrtik-pano-fotograflari-6.webp",
+    "services": {
+      "tr": "Elektrik panoları, endüstriyel elektrik tesisatı ve aydınlatma projeleri.",
+      "en": "Electrical panels, industrial electrical installation and lighting projects.",
+      "sr": "Električni ormari, industrijske elektroinstalacije i projekti osvetljenja."
+    }
+  },
+  {
+    "name": "Saydam Nakliyat · Burdur",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Burdur",
+    "location": "Aydınlıkevler Mah. Mahrukatçılar Sitesi, Milli Egemenlik Cad. No:86, Merkez, Burdur",
+    "phone": "+90 248 252 86 72",
+    "email": "info@saydamnakliyat.com",
+    "website": "https://www.saydamnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.saydamnakliyat.com/images/10.jpg",
+    "services": {
+      "tr": "Yurt içi komple ve parsiyel yük taşımacılığı ile frigorifik nakliye.",
+      "en": "Domestic full and partial truckload freight and refrigerated haulage.",
+      "sr": "Domaći prevoz punih i zbirnih tereta i transport hladnjačama."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]
