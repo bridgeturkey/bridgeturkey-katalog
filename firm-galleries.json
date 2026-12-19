@@ -46471,5 +46471,109 @@
         "source": "https://kandemirinsaat.com/projelerimiz/"
       }
     ]
+  },
+  "eksen cadircilik|eksencadircilik.com.tr": {
+    "kind": "project",
+    "source": "https://www.eksencadircilik.com.tr/kamyon-ve-tir-sistemleri/",
+    "photos": [
+      {
+        "src": "https://www.eksencadircilik.com.tr/wp-content/uploads/2026/03/branda-4-Kopya-Kopya.png",
+        "source": "https://www.eksencadircilik.com.tr/kamyon-ve-tir-sistemleri/"
+      },
+      {
+        "src": "https://www.eksencadircilik.com.tr/wp-content/uploads/2026/03/31-Kopya-Kopya-1-960x600.png",
+        "source": "https://www.eksencadircilik.com.tr/kamyon-ve-tir-sistemleri/"
+      },
+      {
+        "src": "https://www.eksencadircilik.com.tr/wp-content/uploads/2026/03/agri-cover_009_94784-Kopya-Kopya-960x600.png",
+        "source": "https://www.eksencadircilik.com.tr/kamyon-ve-tir-sistemleri/"
+      }
+    ]
+  },
+  "aras tente ve cadir|arastentecadir.com": {
+    "kind": "project",
+    "source": "https://arastentecadir.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://arastentecadir.com/assets/images/index2_gallery/index2_project_large2.jpg",
+        "source": "https://arastentecadir.com/galeri.html"
+      },
+      {
+        "src": "https://arastentecadir.com/assets/images/index2_gallery/index2_project_large4.jpg",
+        "source": "https://arastentecadir.com/galeri.html"
+      },
+      {
+        "src": "https://arastentecadir.com/assets/images/index2_gallery/index2_project_large5.jpg",
+        "source": "https://arastentecadir.com/galeri.html"
+      }
+    ]
+  },
+  "zirve 16 tente branda|zirvetentebranda.com.tr": {
+    "kind": "project",
+    "source": "https://zirvetentebranda.com.tr/",
+    "photos": [
+      {
+        "src": "https://zirvetentebranda.com.tr/uploads/service_1781865231_6a351b0f9e1ac.jpeg",
+        "source": "https://zirvetentebranda.com.tr/"
+      },
+      {
+        "src": "https://zirvetentebranda.com.tr/uploads/service_1781865495_6a351c1760b12.jpeg",
+        "source": "https://zirvetentebranda.com.tr/"
+      }
+    ]
+  },
+  "taya medical|tayamedical.com": {
+    "kind": "product",
+    "source": "https://tayamedical.com/",
+    "photos": [
+      {
+        "src": "https://tayamedical.com/cdn/shop/files/taya-surec-01-fabrika.jpg?v=1796234557&width=1024",
+        "source": "https://tayamedical.com/"
+      },
+      {
+        "src": "https://tayamedical.com/cdn/shop/files/taya-vitrin-hellium-siyah.jpg?v=1796318056&width=1600",
+        "source": "https://tayamedical.com/"
+      },
+      {
+        "src": "https://tayamedical.com/cdn/shop/files/taya-vitrin-mini-air-siyah.jpg?v=1796236690&width=1600",
+        "source": "https://tayamedical.com/"
+      }
+    ]
+  },
+  "tumer paslanmaz mutfak|tumerpaslanmazmutfak.com": {
+    "kind": "project",
+    "source": "https://tumerpaslanmazmutfak.com/",
+    "photos": [
+      {
+        "src": "https://tumerpaslanmazmutfak.com/wp-content/uploads/3d1afcc0-b129-44ff-9ab1-eec11ec45266.jpg",
+        "source": "https://tumerpaslanmazmutfak.com/"
+      },
+      {
+        "src": "https://tumerpaslanmazmutfak.com/wp-content/uploads/0ef359ec-aec5-4ec0-9c29-2fa3829ef529.jpg",
+        "source": "https://tumerpaslanmazmutfak.com/"
+      },
+      {
+        "src": "https://tumerpaslanmazmutfak.com/wp-content/uploads/3a755953-b06c-4403-9d7d-c450dc13cfb1.jpg",
+        "source": "https://tumerpaslanmazmutfak.com/"
+      }
+    ]
+  },
+  "lotus medikal|lotusmedikal.com": {
+    "kind": "product",
+    "source": "https://lotusmedikal.com/fotograf-galerisi/",
+    "photos": [
+      {
+        "src": "https://lotusmedikal.com/img/lotusmedikal_13.jpg",
+        "source": "https://lotusmedikal.com/fotograf-galerisi/"
+      },
+      {
+        "src": "https://lotusmedikal.com/img/lotusmedikal_11.jpg",
+        "source": "https://lotusmedikal.com/fotograf-galerisi/"
+      },
+      {
+        "src": "https://lotusmedikal.com/img/lotusmedikal_13_22.jpg",
+        "source": "https://lotusmedikal.com/fotograf-galerisi/"
+      }
+    ]
   }
 }

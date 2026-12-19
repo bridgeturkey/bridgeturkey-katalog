@@ -36070,5 +36070,121 @@
       "sr": "Projektovanje javnih zelenih površina, izvođenje tvrdih podloga i održavanje zelenila."
     },
     "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Eksen Çadırcılık",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar 5. OSB, 83561 Sok. No:24, Şehitkamil, Gaziantep",
+    "phone": "+90 534 370 51 84",
+    "email": "",
+    "website": "https://www.eksencadircilik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.eksencadircilik.com.tr/wp-content/uploads/2026/03/branda-4-Kopya-Kopya.png",
+    "services": {
+      "tr": "Kamyon ve tır kasaları için özel ölçülü sabit ve açılır branda sistemleri imalatı.",
+      "en": "Makes custom fixed and retractable tarpaulin systems for truck bodies and trailers.",
+      "sr": "Izrađuje fiksne i pomične cerade po meri za kamione i prikolice."
+    }
+  },
+  {
+    "name": "Aras Tente ve Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Adana",
+    "district": "Yüreğir",
+    "location": "Sinanpaşa Mah. Kozan Cad. Yüreğir Otogarı No:97 İç Kapı No:9, Yüreğir, Adana",
+    "phone": "+90 322 324 33 33",
+    "email": "info@arastente.net",
+    "website": "https://arastentecadir.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://arastentecadir.com/assets/images/index2_gallery/index2_project_large2.jpg",
+    "services": {
+      "tr": "Mafsallı tente, pergola, kamyonet tentesi ve yaşam çadırı uygulamaları.",
+      "en": "Installs retractable awnings, pergolas, light truck covers and temporary shelters.",
+      "sr": "Ugrađuje zglobne tende, pergole, cerade za laka teretna vozila i šatore za privremeni boravak."
+    }
+  },
+  {
+    "name": "Zirve 16 Tente Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Panayır Mah., 7. Okul Sok. No:34/3 3-B, Osmangazi, Bursa",
+    "phone": "+90 530 471 21 16",
+    "email": "",
+    "website": "https://zirvetentebranda.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://zirvetentebranda.com.tr/uploads/service_1781865231_6a351b0f9e1ac.jpeg",
+    "services": {
+      "tr": "Pergola, tente ve özel ölçülü branda imalatı ve montajı.",
+      "en": "Makes and installs pergolas, awnings and custom tarpaulins.",
+      "sr": "Izrada i montaža pergola, tendi i cerada po meri."
+    }
+  },
+  {
+    "name": "Taya Medical",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Kütahya",
+    "location": "Çalca OSB Mah. 3. Cad. No:14, Kütahya",
+    "phone": "+90 274 333 12 22",
+    "email": "info@tayamedical.com",
+    "website": "https://tayamedical.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://tayamedical.com/cdn/shop/files/taya-surec-01-fabrika.jpg?v=1796234557&width=1024",
+    "services": {
+      "tr": "Tekerlekli sandalye, yürüteç, tekerlek ve yedek parça üretimi.",
+      "en": "Manufactures wheelchairs, walkers, wheels and spare parts.",
+      "sr": "Proizvodi invalidska kolica, hodalice, točkove i rezervne delove."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Tümer Paslanmaz Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Ulubey Mah. Taşdelen Cad. 875/3 Sok. No:29, Siteler, Altındağ, Ankara",
+    "phone": "+90 532 318 30 02",
+    "email": "info@tumerpaslanmazmutfak.com",
+    "website": "https://tumerpaslanmazmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://tumerpaslanmazmutfak.com/wp-content/uploads/3d1afcc0-b129-44ff-9ab1-eec11ec45266.jpg",
+    "services": {
+      "tr": "Paslanmaz mutfak tezgâhları, endüstriyel soğutucular ve teşhir dolapları imalatı.",
+      "en": "Makes stainless-steel kitchen worktops, commercial refrigeration units and display cases.",
+      "sr": "Proizvodi radne površine od nerđajućeg čelika, profesionalne rashladne uređaje i vitrine."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Lotus Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Batı Sitesi Mah. 2306. Sok. No:52, Gersan, Yenimahalle, Ankara",
+    "phone": "+90 312 394 02 40",
+    "email": "info@lotusmedikal.com",
+    "website": "https://lotusmedikal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://lotusmedikal.com/img/lotusmedikal_13.jpg",
+    "services": {
+      "tr": "Sporcu, aktif ve yarı aktif tekerlekli sandalye imalatı.",
+      "en": "Manufactures sports, active and semi-active wheelchairs.",
+      "sr": "Proizvodi sportska, aktivna i poluaktivna invalidska kolica."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]
