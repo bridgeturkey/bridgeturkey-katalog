@@ -36634,5 +36634,142 @@
       "sr": "Međugradski transport, prevoz odeće na vešalicama i sajamska logistika."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Rıfat Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Kırıkkale",
+    "district": "Merkez",
+    "location": "Ovacık Mah. Zafer Cad. No:85/B, Merkez, Kırıkkale",
+    "phone": "+90 318 357 22 59",
+    "email": "",
+    "website": "https://www.rifatmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.rifatmobilya.com/wp-content/uploads/2025/04/304853027_572404654539896_6898674840370300722_n-1.jpg",
+    "services": {
+      "tr": "Mutfak ve banyo dolabı, vestiyer ve özel mobilya üretimi ve uygulaması.",
+      "en": "Manufactures and installs kitchen and bathroom cabinets, entryway storage and custom furniture.",
+      "sr": "Proizvodi i ugrađuje kuhinjske i kupatilske elemente, plakare za predsoblje i nameštaj po meri."
+    }
+  },
+  {
+    "name": "5S Otomotiv · Voller",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Malıköy Başkent OSB Mah. 55. Cad. No:4, Sincan, Ankara",
+    "phone": "444 52 89",
+    "email": "info@5sotomotiv.com",
+    "website": "https://www.5sotomotiv.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://5sotomotiv.com/theme/images/sectoral/production/1.jpg",
+    "services": {
+      "tr": "Araçlar için yağ, yakıt, hava ve polen filtresi üretimi.",
+      "en": "Manufactures oil, fuel, air and cabin filters for vehicles.",
+      "sr": "Proizvodi filtere za ulje, gorivo, vazduh i kabinu vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Sirion Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Çalı Mah. 7. (410) Sok. No:17/1, Nilüfer, Bursa",
+    "phone": "+90 224 482 42 32",
+    "email": "info@sirionmakina.com",
+    "website": "https://sirionmakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://sirionmakina.com/wp-content/uploads/revslider/video-media/WhatsApp-Video-2025-03-04-at-14_7.jpeg",
+    "services": {
+      "tr": "Talaşlı imalat, kalıp tasarımı ve otomotiv yan sanayisine yönelik parça üretimi.",
+      "en": "Provides machining, mold design and automotive component manufacturing.",
+      "sr": "Pruža usluge mašinske obrade, projektuje kalupe i proizvodi delove za automobilsku industriju."
+    }
+  },
+  {
+    "name": "Has Uzman Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Hatay",
+    "district": "Antakya",
+    "location": "General Şükrü Kanatlı Mah. Hakkı Dede Beyoğlu Sok. No:38, Antakya, Hatay",
+    "phone": "+90 326 213 87 90",
+    "email": "info@hasuzmannakliyat.com",
+    "website": "https://www.hasuzmannakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.hasuzmannakliyat.com/userdata/urunResimleri/foto-galeri-FBAY6.jpeg",
+    "services": {
+      "tr": "Evden eve ve ofis taşımacılığı, asansörlü ve şehirler arası nakliye.",
+      "en": "Household and office moves, including external lift and intercity moving services.",
+      "sr": "Selidbe domaćinstava i kancelarija, uključujući selidbe spoljnim liftom i međugradski prevoz."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Ades Uluslararası Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Hatay",
+    "district": "Reyhanlı",
+    "location": "Yeni Mah. Ahmet Uyan Cad. No:7/A, Reyhanlı, Hatay",
+    "phone": "+90 326 413 46 80",
+    "email": "info@adesnakliyat.com.tr",
+    "website": "https://www.adesnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.adesnakliyat.com.tr/assets/images/portfolio/8.jpg",
+    "services": {
+      "tr": "Reyhanlı merkezli uluslararası karayolu yük taşımacılığı.",
+      "en": "International road freight transport based in Reyhanlı.",
+      "sr": "Međunarodni drumski prevoz tereta sa sedištem u Rejhanliju."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Vellinge Electronics",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Ümraniye, İstanbul",
+    "phone": "+90 533 400 83 78",
+    "email": "sales@vellingeelectronics.com",
+    "website": "https://www.vellingeelectronics.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/2ffef8_816b84044768460580c87fb0b83358f4~mv2.jpg",
+    "services": {
+      "tr": "Endüstriyel otoklavlar için elektronik kart tasarımı, üretimi ve SMD/THT dizgi.",
+      "en": "Designs and manufactures electronic boards for industrial autoclaves, with SMD and THT assembly.",
+      "sr": "Projektuje i proizvodi elektronske ploče za industrijske autoklave, uz SMD i THT montažu."
+    }
+  },
+  {
+    "name": "UR-Ge Yazılım · UR-Ge Erp",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Mesudiye Mah. Yıldırım Cad. Pazarcık Sok. 1/2, Tokdemir İş Merkezi, İnegöl, Bursa",
+    "phone": "+90 850 441 34 16",
+    "email": "info@urgeyazilim.com",
+    "website": "https://urgeerp.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://urgeerp.com/assets/img/ekran/26-giderler-1024.webp",
+    "services": {
+      "tr": "Mobilya üretim planlama, sipariş, stok ve ön muhasebe için ERP yazılımı.",
+      "en": "ERP software for furniture production planning, orders, inventory and bookkeeping.",
+      "sr": "ERP softver za planiranje proizvodnje nameštaja, porudžbine, zalihe i osnovno knjigovodstvo."
+    },
+    "sector_sr": "IT i tehnologija"
   }
 ]

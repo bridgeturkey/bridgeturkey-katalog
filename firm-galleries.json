@@ -46921,5 +46921,107 @@
         "source": "https://alplojistik.com.tr/galeri/1/foto-galeri-1"
       }
     ]
+  },
+  "rifat mobilya|rifatmobilya.com": {
+    "kind": "project",
+    "source": "https://www.rifatmobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.rifatmobilya.com/wp-content/uploads/2025/04/304853027_572404654539896_6898674840370300722_n-1.jpg",
+        "source": "https://www.rifatmobilya.com/"
+      },
+      {
+        "src": "https://www.rifatmobilya.com/wp-content/uploads/2025/04/banyo-2.jpg",
+        "source": "https://www.rifatmobilya.com/"
+      }
+    ]
+  },
+  "5s otomotiv · voller|5sotomotiv.com": {
+    "kind": "project",
+    "source": "https://5sotomotiv.com/faaliyet-alanlarimiz/uretim",
+    "photos": [
+      {
+        "src": "https://5sotomotiv.com/theme/images/sectoral/production/1.jpg",
+        "source": "https://5sotomotiv.com/faaliyet-alanlarimiz/uretim"
+      },
+      {
+        "src": "https://5sotomotiv.com/theme/images/sectoral/production/5.jpg",
+        "source": "https://5sotomotiv.com/faaliyet-alanlarimiz/uretim"
+      },
+      {
+        "src": "https://5sotomotiv.com/theme/images/sectoral/production/Fabrika2-2.jpg",
+        "source": "https://5sotomotiv.com/faaliyet-alanlarimiz/uretim"
+      }
+    ]
+  },
+  "sirion makina|sirionmakina.com": {
+    "kind": "product",
+    "source": "https://sirionmakina.com/",
+    "photos": [
+      {
+        "src": "https://sirionmakina.com/wp-content/uploads/revslider/video-media/WhatsApp-Video-2025-03-04-at-14_7.jpeg",
+        "source": "https://sirionmakina.com/"
+      }
+    ]
+  },
+  "has uzman nakliyat|hasuzmannakliyat.com": {
+    "kind": "project",
+    "source": "https://www.hasuzmannakliyat.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.hasuzmannakliyat.com/userdata/urunResimleri/foto-galeri-FBAY6.jpeg",
+        "source": "https://www.hasuzmannakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://www.hasuzmannakliyat.com/userdata/urunResimleri/2/has-uzman-nakliyat-H8FBP.jpg",
+        "source": "https://www.hasuzmannakliyat.com/foto-galeri"
+      },
+      {
+        "src": "https://www.hasuzmannakliyat.com/userdata/urunResimleri/2/has-uzman-nakliyat-BAFDW.jpeg",
+        "source": "https://www.hasuzmannakliyat.com/foto-galeri"
+      }
+    ]
+  },
+  "ades uluslararasi nakliyat|adesnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://www.adesnakliyat.com.tr/galeri.php",
+    "photos": [
+      {
+        "src": "https://www.adesnakliyat.com.tr/assets/images/portfolio/8.jpg",
+        "source": "https://www.adesnakliyat.com.tr/galeri.php"
+      },
+      {
+        "src": "https://www.adesnakliyat.com.tr/assets/images/portfolio/1.jpg",
+        "source": "https://www.adesnakliyat.com.tr/galeri.php"
+      },
+      {
+        "src": "https://www.adesnakliyat.com.tr/assets/images/portfolio/15.jpg",
+        "source": "https://www.adesnakliyat.com.tr/galeri.php"
+      }
+    ]
+  },
+  "vellinge electronics|vellingeelectronics.com": {
+    "kind": "product",
+    "source": "https://www.vellingeelectronics.com/galeri",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/2ffef8_816b84044768460580c87fb0b83358f4~mv2.jpg",
+        "source": "https://www.vellingeelectronics.com/galeri"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/2ffef8_064a94d824454e7aa4c2f71ed2514f28~mv2.jpg",
+        "source": "https://www.vellingeelectronics.com/galeri"
+      }
+    ]
+  },
+  "ur-ge yazilim · ur-ge erp|urgeerp.com": {
+    "kind": "product",
+    "source": "https://urgeerp.com/ekran-goruntuleri.html",
+    "photos": [
+      {
+        "src": "https://urgeerp.com/assets/img/ekran/26-giderler-1024.webp",
+        "source": "https://urgeerp.com/ekran-goruntuleri.html"
+      }
+    ]
   }
 }
