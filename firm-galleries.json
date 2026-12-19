@@ -47095,5 +47095,41 @@
         "source": "https://www.technocare.com.tr/hastane-yataklari/"
       }
     ]
+  },
+  "konya arac kiralama|konyaarackiralama.com": {
+    "kind": "project",
+    "source": "https://konyaarackiralama.com/resim-galerisi/",
+    "photos": [
+      {
+        "src": "https://konyaarackiralama.com/wp-content/uploads/2026/02/Konya-Arac-Kiralama-2.jpg",
+        "source": "https://konyaarackiralama.com/resim-galerisi/"
+      },
+      {
+        "src": "https://konyaarackiralama.com/wp-content/uploads/2026/02/Konya-Arac-Kiralama-9.jpg",
+        "source": "https://konyaarackiralama.com/resim-galerisi/"
+      },
+      {
+        "src": "https://konyaarackiralama.com/wp-content/uploads/2026/02/Konya-Arac-Kiralama-10.jpg",
+        "source": "https://konyaarackiralama.com/resim-galerisi/"
+      },
+      {
+        "src": "https://konyaarackiralama.com/wp-content/uploads/2026/02/Konya-Arac-Kiralama-5.jpg",
+        "source": "https://konyaarackiralama.com/resim-galerisi/"
+      },
+      {
+        "src": "https://konyaarackiralama.com/wp-content/uploads/2026/02/Konya-Arac-Kiralama-11.jpg",
+        "source": "https://konyaarackiralama.com/resim-galerisi/"
+      }
+    ]
+  },
+  "boyut celik kapi|boyutcompany.com": {
+    "kind": "product",
+    "source": "https://boyutcompany.com/boyut-hakkinda/",
+    "photos": [
+      {
+        "src": "https://boyutcompany.com/wp-content/uploads/revslider/decor/banner-3.jpg",
+        "source": "https://boyutcompany.com/boyut-hakkinda/"
+      }
+    ]
   }
 }

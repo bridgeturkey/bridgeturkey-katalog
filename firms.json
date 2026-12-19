@@ -36849,5 +36849,44 @@
       "sr": "Proizvodi bolničke krevete, krevete za intenzivnu negu, nosila i opremu za bolesničke sobe."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Konya Araç Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Feritpaşa Mah. Kerkük Cad. No:17B, Selçuklu, Konya",
+    "phone": "+90 544 332 43 32",
+    "email": "info@konyaarackiralama.com",
+    "website": "https://konyaarackiralama.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://konyaarackiralama.com/wp-content/uploads/2026/02/Konya-Arac-Kiralama-2.jpg",
+    "services": {
+      "tr": "Konya Selçuklu ofisinden binek araç kiralama; ekonomik ve üst segment araç seçenekleri.",
+      "en": "Passenger car rental from the Selçuklu office in Konya, with economy and higher-segment options.",
+      "sr": "Iznajmljivanje putničkih vozila iz poslovnice Selčuklu u Konji, uz ekonomične i više klase vozila."
+    }
+  },
+  {
+    "name": "Boyut Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "location": "Organize Sanayi Bölgesi 23. Cadde No:43, Kayseri",
+    "phone": "+90 352 321 39 68",
+    "email": "",
+    "website": "https://boyutcompany.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://boyutcompany.com/wp-content/uploads/revslider/decor/banner-3.jpg",
+    "services": {
+      "tr": "Kayseri’de çelik giriş kapıları ve kapı sistemleri üretimi.",
+      "en": "Manufactures steel entrance doors and door systems in Kayseri.",
+      "sr": "Proizvodnja čeličnih ulaznih vrata i sistema vrata u Kajseriju."
+    }
   }
 ]
