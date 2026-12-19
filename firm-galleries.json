@@ -46269,5 +46269,107 @@
         "source": "https://www.cevrukler.com.tr/tr/foto-galeri-5437"
       }
     ]
+  },
+  "projesis uretim yazilimlari|projesis.com": {
+    "kind": "product",
+    "source": "https://www.projesis.com/projesismi-uretim-iyilestirme/",
+    "photos": [
+      {
+        "src": "https://projesis.com/wp-content/uploads/2025/08/projesis-mi-cloude.png",
+        "source": "https://www.projesis.com/projesismi-uretim-iyilestirme/"
+      }
+    ]
+  },
+  "tekfors elektronik|tekfors.com": {
+    "kind": "product",
+    "source": "https://tekfors.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://tekfors.com/wp-content/uploads/2020/12/smt_1.jpg",
+        "source": "https://tekfors.com/kurumsal/"
+      }
+    ]
+  },
+  "birlik group tasimacilik|birlikgrouptasima.com.tr": {
+    "kind": "project",
+    "source": "https://birlikgrouptasima.com.tr/index.php/arac-filosu",
+    "photos": [
+      {
+        "src": "https://birlikgrouptasima.com.tr/images/foto-galeri/birlik-group-tasima-03.jpg",
+        "source": "https://birlikgrouptasima.com.tr/index.php/arac-filosu"
+      },
+      {
+        "src": "https://birlikgrouptasima.com.tr/images/foto-galeri/birlik-group-tasima-06.jpg",
+        "source": "https://birlikgrouptasima.com.tr/index.php/arac-filosu"
+      }
+    ]
+  },
+  "yurtseven nakliyat|yurtsevennakliyat.com": {
+    "kind": "project",
+    "source": "https://yurtsevennakliyat.com/araclarimiz",
+    "photos": [
+      {
+        "src": "https://yurtsevennakliyat.com/images/car/whatsapp-gorsel-2025-08-28-saat-17-22-39-dbd1ec79-68b15e3660091.webp",
+        "source": "https://yurtsevennakliyat.com/araclarimiz"
+      },
+      {
+        "src": "https://yurtsevennakliyat.com/images/referance/referans5-68e4ea77087c7.webp",
+        "source": "https://yurtsevennakliyat.com/"
+      }
+    ]
+  },
+  "seckin nakliyat · denizli|denizliseckinnakliyat.com": {
+    "kind": "project",
+    "source": "https://denizliseckinnakliyat.com/",
+    "photos": [
+      {
+        "src": "https://denizliseckinnakliyat.com/images/8.jpg",
+        "source": "https://denizliseckinnakliyat.com/"
+      },
+      {
+        "src": "https://denizliseckinnakliyat.com/images/7.jpg",
+        "source": "https://denizliseckinnakliyat.com/"
+      },
+      {
+        "src": "https://denizliseckinnakliyat.com/images/11.jpg",
+        "source": "https://denizliseckinnakliyat.com/"
+      }
+    ]
+  },
+  "alke pano metal|alkepano.com": {
+    "kind": "product",
+    "source": "https://www.alkepano.com/makina_parki.php",
+    "photos": [
+      {
+        "src": "https://www.alkepano.com/img/parkur/MTU2YTI1ZGE3ZDhjOWI.jpg",
+        "source": "https://www.alkepano.com/makina_parki.php"
+      },
+      {
+        "src": "https://www.alkepano.com/img/parkur/MTU2YTI1ZGMwNGYxMzE.jpg",
+        "source": "https://www.alkepano.com/makina_parki.php"
+      },
+      {
+        "src": "https://www.alkepano.com/img/parkur/MTU2YTI1ZGRiN2U4OTQ.jpg",
+        "source": "https://www.alkepano.com/makina_parki.php"
+      }
+    ]
+  },
+  "corbaciogullari mobilya|corbaciogullari.com": {
+    "kind": "project",
+    "source": "https://corbaciogullari.com/tamamlanan-projeler/",
+    "photos": [
+      {
+        "src": "https://corbaciogullari.com/wp-content/uploads/2025/01/projeler-corbaciogullari-mobilya-16.jpg",
+        "source": "https://corbaciogullari.com/tamamlanan-projeler/"
+      },
+      {
+        "src": "https://corbaciogullari.com/wp-content/uploads/2025/01/projeler-corbaciogullari-mobilya-8.jpg",
+        "source": "https://corbaciogullari.com/tamamlanan-projeler/"
+      },
+      {
+        "src": "https://corbaciogullari.com/wp-content/uploads/2025/01/projeler-corbaciogullari-mobilya-1.jpg",
+        "source": "https://corbaciogullari.com/tamamlanan-projeler/"
+      }
+    ]
   }
 }

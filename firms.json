@@ -35815,5 +35815,141 @@
       "en": "Makes pumice block, briquette and paving-block production machines, moulds and equipment.",
       "sr": "Proizvodi mašine, kalupe i opremu za blokove od plovućca, brikete i behaton."
     }
+  },
+  {
+    "name": "Projesis Üretim Yazılımları",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İzmir",
+    "location": "İzmir",
+    "phone": "+90 232 700 07 75",
+    "email": "info@projesis.com",
+    "website": "https://www.projesis.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://projesis.com/wp-content/uploads/2025/08/projesis-mi-cloude.png",
+    "services": {
+      "tr": "Üretim takibi, izlenebilirlik ve ekipman verimliliği raporlaması için MES yazılımları.",
+      "en": "MES software for production tracking, traceability and equipment effectiveness reporting.",
+      "sr": "MES softver za praćenje proizvodnje, sledljivost i izveštavanje o efikasnosti opreme."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Tekfors Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "location": "Ankara 1. Organize Sanayi Bölgesi, Sinova İş Merkezi No:65, Ankara",
+    "phone": "+90 312 911 14 01",
+    "email": "info@tekfors.com",
+    "website": "https://tekfors.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://tekfors.com/wp-content/uploads/2020/12/smt_1.jpg",
+    "services": {
+      "tr": "Elektronik kart tasarımı, yüzey montaj ve delikli bileşen dizgisi.",
+      "en": "Electronic board design, surface-mount and through-hole assembly.",
+      "sr": "Projektovanje elektronskih ploča i površinska montaža i montaža kroz otvore."
+    }
+  },
+  {
+    "name": "Birlik Group Taşımacılık",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Manisa",
+    "district": "Turgutlu",
+    "location": "Acarlar Mah., Murat Dağı Sok. No:73/A, Turgutlu, Manisa",
+    "phone": "+90 531 939 10 40",
+    "email": "",
+    "website": "https://birlikgrouptasima.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://birlikgrouptasima.com.tr/images/foto-galeri/birlik-group-tasima-03.jpg",
+    "services": {
+      "tr": "Personel ve öğrenci servisi, gezi ve turizm taşımacılığı.",
+      "en": "Employee and school shuttles, tour and passenger transport.",
+      "sr": "Prevoz zaposlenih i učenika, kao i prevoz putnika za izlete i turističke ture."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Yurtseven Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Sümer Mah., Ankara Blv. No:43/1, Merkezefendi, Denizli",
+    "phone": "+90 258 268 23 27",
+    "email": "bilgi@yurtsevennakliyat.com",
+    "website": "https://yurtsevennakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://yurtsevennakliyat.com/images/car/whatsapp-gorsel-2025-08-28-saat-17-22-39-dbd1ec79-68b15e3660091.webp",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası evden eve nakliyat, ambalajlama ve dış cephe asansörlü taşıma.",
+      "en": "Local and long-distance household removals, packing and external lift service.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava, pakovanje i prevoz pomoću spoljnog lifta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Seçkin Nakliyat · Denizli",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Servergazi Mah., 411 Sok. No:22/16, Merkezefendi, Denizli",
+    "phone": "+90 552 682 40 30",
+    "email": "iletisim@denizliseckinnakliyat.com",
+    "website": "https://denizliseckinnakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://denizliseckinnakliyat.com/images/8.jpg",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası ev taşıma, ambalajlama, iş yeri taşıma ve asansörlü nakliyat.",
+      "en": "Local and long-distance home moves, packing, office removals and lift-assisted moving.",
+      "sr": "Lokalne i međugradske selidbe domaćinstava, pakovanje, selidbe poslovnih prostora i selidbe uz pomoć lifta."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Alke Pano Metal",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Mimarsinan Organize Sanayi Bölgesi, 16. Cad. No:16, Melikgazi, Kayseri",
+    "phone": "+90 352 502 05 55",
+    "email": "info@alkepano.com",
+    "website": "https://www.alkepano.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.alkepano.com/img/parkur/MTU2YTI1ZGE3ZDhjOWI.jpg",
+    "services": {
+      "tr": "Sayaç, kompanzasyon ve saha dağıtım panoları ile metal pano kabinleri imalatı.",
+      "en": "Manufactures meter, compensation and field distribution panels and metal enclosures.",
+      "sr": "Proizvodi ormare za brojila, kompenzaciju i terensku distribuciju, kao i metalna kućišta."
+    },
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Çorbacıoğulları Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Antalya",
+    "district": "Alanya",
+    "location": "Kestel, Baraj Cd. No:55, Alanya, Antalya",
+    "phone": "+90 242 538 72 62",
+    "email": "info@corbaciogullari.com",
+    "website": "https://corbaciogullari.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://corbaciogullari.com/wp-content/uploads/2025/01/projeler-corbaciogullari-mobilya-16.jpg",
+    "services": {
+      "tr": "Ölçüye özel konut ve ticari mobilya, fason imalat ve lake boyama.",
+      "en": "Bespoke home and commercial furniture, contract manufacturing and lacquer finishing.",
+      "sr": "Nameštaj po meri za stambene i poslovne prostore, uslužna proizvodnja i lakiranje."
+    }
   }
 ]
