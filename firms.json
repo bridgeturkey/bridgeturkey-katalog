@@ -34779,5 +34779,117 @@
       "en": "Made-to-measure tarpaulins, tents and awnings, manufactured and installed.",
       "sr": "Izrada i montaža cerada, šatora i tendi po meri."
     }
+  },
+  {
+    "name": "Vesta Fruits · Malatya",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Malatya",
+    "location": "Onatlı Mevkii, Cumhuriyet Örnekköy, Yeşilyurt, Malatya",
+    "phone": "+90 422 426 25 20",
+    "email": "info@vestafruits.com",
+    "website": "https://www.vestafruits.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vestafruits.com/wp-content/uploads/2021/02/vesta-malatya-gallery-02.jpg",
+    "services": {
+      "tr": "Bütün ve endüstriyel kullanım için doğranmış kuru kayısı işleme ve paketleme.",
+      "en": "Processing and packing of whole and diced dried apricots for industrial use.",
+      "sr": "Prerada i pakovanje celih i seckanih suvih kajsija za industrijsku upotrebu."
+    }
+  },
+  {
+    "name": "İlksel Yapı Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Bursa",
+    "location": "Hamidiye Mah. Yalıntaş Cad. No:57, Mustafakemalpaşa, Bursa",
+    "phone": "+90 533 191 19 16",
+    "email": "",
+    "website": "https://ilksel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ilksel.com/_next/static/media/salon.0ohd39t1wznh9.jpg",
+    "services": {
+      "tr": "Ölçüye özel mutfak, gardırop ve banyo mobilyaları ile TV ünitesi imalatı.",
+      "en": "Made-to-measure kitchen and bathroom furniture, wardrobes and TV units.",
+      "sr": "Izrada kuhinjskog i kupatilskog nameštaja, garderobera i TV komoda po meri."
+    }
+  },
+  {
+    "name": "Biat Kalıp Plastik Makina",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Manisa",
+    "location": "Muradiye Mah. 18. Sok. No:27, Yunusemre, Manisa",
+    "phone": "+90 236 233 09 80",
+    "email": "tasarim@biatkalip.com.tr",
+    "website": "https://biatkalip.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://biatkalip.com.tr/uploads/services/62bdecac36495.jpg",
+    "services": {
+      "tr": "Plastik enjeksiyon kalıbı imalatı ve plastik parça üretimi.",
+      "en": "Manufacture of plastic injection moulds and moulded parts.",
+      "sr": "Izrada kalupa za brizganje plastike i proizvodnja brizganih delova."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Atlas Boya Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "location": "Organize Sanayi Bölgesi 2. Kısım, 606. Cad. No:16, Honaz, Denizli",
+    "phone": "+90 258 269 10 25",
+    "email": "info@atlasboyatekstil.com",
+    "website": "https://www.atlasboyatekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atlasboyatekstil.com/resimler/baslik/1-6-1653890736.253831.jpg",
+    "services": {
+      "tr": "Kumaş boyama, tekstil baskısı ve terbiye işlemleri.",
+      "en": "Fabric dyeing, textile printing and finishing.",
+      "sr": "Bojenje tkanina, štampa na tekstilu i završna obrada."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Omka Wool",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Uşak OSB, 102. Cad. No:135, Merkez, Uşak",
+    "phone": "+90 276 266 84 34",
+    "email": "info@omkawool.com",
+    "website": "https://www.omkawool.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.omkawool.com/upload/102/photo-gallery/images/677cf024c7c11.png",
+    "services": {
+      "tr": "Yün battaniye ve ev tekstili ürünleri üretimi.",
+      "en": "Manufacture of wool blankets and home textiles.",
+      "sr": "Proizvodnja vunenih ćebadi i kućnog tekstila."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Akepak Big Bag Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "location": "Akpınar Mah. Bilim Cad. No:11, Sancaktepe, İstanbul",
+    "phone": "+90 216 561 35 80",
+    "email": "info@akepak.com",
+    "website": "https://www.akepak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akepak.com/wp-content/plugins/akepak-site-adapter/assets/images/uretim-1-1100.webp",
+    "services": {
+      "tr": "Endüstriyel kullanım için standart ve özel ölçü polipropilen Big Bag (FIBC) torba üretimi.",
+      "en": "Manufacture of standard and custom polypropylene bulk bags (FIBCs) for industry.",
+      "sr": "Proizvodnja standardnih i prilagođenih polipropilenskih džambo vreća (FIBC) za industriju."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]

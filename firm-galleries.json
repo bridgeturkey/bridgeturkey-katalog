@@ -45349,5 +45349,113 @@
         "source": "https://tek1branda.com/#galeri"
       }
     ]
+  },
+  "vesta fruits · malatya|vestafruits.com": {
+    "kind": "product",
+    "source": "https://www.vestafruits.com/tr/vesta-malatya-2/",
+    "photos": [
+      {
+        "src": "https://www.vestafruits.com/wp-content/uploads/2021/02/vesta-malatya-gallery-02.jpg",
+        "source": "https://www.vestafruits.com/tr/vesta-malatya-2/"
+      },
+      {
+        "src": "https://www.vestafruits.com/wp-content/uploads/2021/02/vesta-malatya-gallery-01.jpg",
+        "source": "https://www.vestafruits.com/tr/vesta-malatya-2/"
+      },
+      {
+        "src": "https://www.vestafruits.com/wp-content/uploads/2021/02/vesta-malatya-gallery-03.jpg",
+        "source": "https://www.vestafruits.com/tr/vesta-malatya-2/"
+      },
+      {
+        "src": "https://www.vestafruits.com/wp-content/uploads/2021/02/vesta-malatya-gallery-05.jpg",
+        "source": "https://www.vestafruits.com/tr/vesta-malatya-2/"
+      }
+    ]
+  },
+  "ilksel yapi mobilya|ilksel.com": {
+    "kind": "project",
+    "source": "https://ilksel.com/",
+    "photos": [
+      {
+        "src": "https://ilksel.com/_next/static/media/salon.0ohd39t1wznh9.jpg",
+        "source": "https://ilksel.com/"
+      },
+      {
+        "src": "https://ilksel.com/_next/static/media/yatak-odasi.0tw99rm3axsc-.jpg",
+        "source": "https://ilksel.com/"
+      },
+      {
+        "src": "https://ilksel.com/_next/static/media/mutfak.1ihsgd1ylqkhe.jpg",
+        "source": "https://ilksel.com/"
+      },
+      {
+        "src": "https://ilksel.com/_next/static/media/banyo.0po6xhd2ziytb.jpg",
+        "source": "https://ilksel.com/"
+      }
+    ]
+  },
+  "biat kalip plastik makina|biatkalip.com.tr": {
+    "kind": "product",
+    "source": "https://biatkalip.com.tr/hizmet/plastik-enjeksiyon",
+    "photos": [
+      {
+        "src": "https://biatkalip.com.tr/uploads/services/62bdecac36495.jpg",
+        "source": "https://biatkalip.com.tr/hizmet/plastik-enjeksiyon"
+      },
+      {
+        "src": "https://biatkalip.com.tr/uploads/services/62bdecee1658c.jpg",
+        "source": "https://biatkalip.com.tr/hizmet/plastik-enjeksiyon"
+      },
+      {
+        "src": "https://biatkalip.com.tr/uploads/services/62bdee4dbcb8f.jpg",
+        "source": "https://biatkalip.com.tr/hizmet/plastik-enjeksiyon"
+      }
+    ]
+  },
+  "atlas boya tekstil|atlasboyatekstil.com": {
+    "kind": "product",
+    "source": "https://www.atlasboyatekstil.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.atlasboyatekstil.com/resimler/baslik/1-6-1653890736.253831.jpg",
+        "source": "https://www.atlasboyatekstil.com/galeri"
+      },
+      {
+        "src": "https://www.atlasboyatekstil.com/resimler/baslik/1-12-1653890722.986001.jpg",
+        "source": "https://www.atlasboyatekstil.com/galeri"
+      }
+    ]
+  },
+  "omka wool|omkawool.com": {
+    "kind": "product",
+    "source": "https://www.omkawool.com/foto-galeri/omka-wool",
+    "photos": [
+      {
+        "src": "https://www.omkawool.com/upload/102/photo-gallery/images/677cf024c7c11.png",
+        "source": "https://www.omkawool.com/foto-galeri/omka-wool"
+      },
+      {
+        "src": "https://www.omkawool.com/upload/102/photo-gallery/images/677cf0250ea1a.png",
+        "source": "https://www.omkawool.com/foto-galeri/omka-wool"
+      }
+    ]
+  },
+  "akepak big bag ambalaj|akepak.com": {
+    "kind": "product",
+    "source": "https://www.akepak.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.akepak.com/wp-content/plugins/akepak-site-adapter/assets/images/uretim-1-1100.webp",
+        "source": "https://www.akepak.com/galeri/"
+      },
+      {
+        "src": "https://www.akepak.com/wp-content/plugins/akepak-site-adapter/assets/images/uretim-3-1100.webp",
+        "source": "https://www.akepak.com/galeri/"
+      },
+      {
+        "src": "https://www.akepak.com/wp-content/plugins/akepak-site-adapter/assets/images/uretim-4-1100.webp",
+        "source": "https://www.akepak.com/galeri/"
+      }
+    ]
   }
 }
