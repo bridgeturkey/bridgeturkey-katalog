@@ -36556,5 +36556,83 @@
       "sr": "Proizvodi obloge vrata, unutrašnje krovne obloge i štitnike od sunca za vozila."
     },
     "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Uzmanlar Mutfak ve Banyo",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Mehmet Akif Ersoy Mah. 49-36. Sok. No:38, Merkez, Sivas",
+    "phone": "+90 554 752 41 80",
+    "email": "info@uzmanlarmutfak.com",
+    "website": "https://uzmanlarmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://uzmanlarmutfak.com/uploads/b/sivas-parlak-beyaz-mutfak-dolabi-uygulama.webp",
+    "services": {
+      "tr": "Ölçüye özel mutfak ve banyo dolabı, gardırop ve iç mekân mobilyası tasarımı ve uygulaması.",
+      "en": "Designs and installs made-to-measure kitchen and bathroom cabinetry, wardrobes and interior furniture.",
+      "sr": "Projektuje i ugrađuje kuhinjske i kupatilske elemente, garderobere i nameštaj po meri."
+    }
+  },
+  {
+    "name": "Teknoline",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Ömerli, Askoop Özel Endüstri Bölgesi, Doğanyurt Cad. No:9/10, Arnavutköy, İstanbul",
+    "phone": "+90 212 620 41 11",
+    "email": "teknoline@teknoline.com",
+    "website": "https://www.teknoline.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.teknoline.com/aile/uydu-tv/multiswitch-tps-9-24-k-1175.webp",
+    "services": {
+      "tr": "Bina teknolojileri için uydu ve TV dağıtım ekipmanı, interkom ve elektronik sistemler üretimi.",
+      "en": "Manufactures satellite and TV distribution equipment, intercoms and building electronics.",
+      "sr": "Proizvodi opremu za distribuciju satelitskog i TV signala, interfonske i elektronske sisteme za zgrade."
+    }
+  },
+  {
+    "name": "Sürmeli Yük Taşıma Kooperatifi",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Yozgat",
+    "district": "Merkez",
+    "location": "Köseoğlu Mah. Şehir Serdar Duruduygu Cad., Kamyon Garajı No:7, Merkez, Yozgat",
+    "phone": "+90 354 212 11 43",
+    "email": "",
+    "website": "https://www.yozgatkoop.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.yozgatkoop.com/wp-content/uploads/2025/06/04-1024x768.jpeg",
+    "services": {
+      "tr": "Yozgat merkezli karayolu yük taşıma kooperatifi.",
+      "en": "Road freight cooperative based in central Yozgat.",
+      "sr": "Zadruga za drumski prevoz tereta sa sedištem u gradu Jozgatu."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Alp Lojistik · Sorgun",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Yozgat",
+    "district": "Sorgun",
+    "location": "Agahefendi Mah. Sanayi Cad. Agah Sitesi No:2 A, Sorgun, Yozgat",
+    "phone": "+90 354 414 04 24",
+    "email": "bilgi@alplojistik.com.tr",
+    "website": "https://alplojistik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://alplojistik.com.tr/images/gallery/57769090767351a40a9c8ea408301698f34ea21bf4c4f7-410x9000.jpg",
+    "services": {
+      "tr": "Şehirler arası nakliye, askılı tekstil taşımacılığı ve fuar lojistiği.",
+      "en": "Intercity transport, hanging garment transport and trade fair logistics.",
+      "sr": "Međugradski transport, prevoz odeće na vešalicama i sajamska logistika."
+    },
+    "sector_sr": "Logistika i carinjenje"
   }
 ]

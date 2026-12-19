@@ -46861,5 +46861,65 @@
         "source": "https://ototrim.com/"
       }
     ]
+  },
+  "uzmanlar mutfak ve banyo|uzmanlarmutfak.com": {
+    "kind": "project",
+    "source": "https://uzmanlarmutfak.com/resimgalerisi/neler-yaptik/1",
+    "photos": [
+      {
+        "src": "https://uzmanlarmutfak.com/uploads/b/sivas-parlak-beyaz-mutfak-dolabi-uygulama.webp",
+        "source": "https://uzmanlarmutfak.com/resimgalerisi/neler-yaptik/1"
+      },
+      {
+        "src": "https://uzmanlarmutfak.com/uploads/b/sivas-beyaz-mutfak-dolabi-uygulama.webp",
+        "source": "https://uzmanlarmutfak.com/resimgalerisi/neler-yaptik/1"
+      },
+      {
+        "src": "https://uzmanlarmutfak.com/uploads/b/sivas-beton-gorunumlu-mutfak-dolabi.webp",
+        "source": "https://uzmanlarmutfak.com/resimgalerisi/neler-yaptik/1"
+      },
+      {
+        "src": "https://uzmanlarmutfak.com/uploads/b/sivas-aynali-gardirop-uygulama.webp",
+        "source": "https://uzmanlarmutfak.com/resimgalerisi/neler-yaptik/1"
+      }
+    ]
+  },
+  "teknoline|teknoline.com": {
+    "kind": "product",
+    "source": "https://www.teknoline.com/uretim/fabrika",
+    "photos": [
+      {
+        "src": "https://www.teknoline.com/aile/uydu-tv/multiswitch-tps-9-24-k-1175.webp",
+        "source": "https://www.teknoline.com/urunler/uydu-ve-tv/multiswitchler/tps-9-24-k-9-serisi-zamak-multiswitch"
+      },
+      {
+        "src": "https://www.teknoline.com/anasayfa/kurum-tradeport-411.webp",
+        "source": "https://www.teknoline.com/uretim/fabrika"
+      }
+    ]
+  },
+  "surmeli yuk tasima kooperatifi|yozgatkoop.com": {
+    "kind": "project",
+    "source": "https://www.yozgatkoop.com/",
+    "photos": [
+      {
+        "src": "https://www.yozgatkoop.com/wp-content/uploads/2025/06/04-1024x768.jpeg",
+        "source": "https://www.yozgatkoop.com/"
+      }
+    ]
+  },
+  "alp lojistik · sorgun|alplojistik.com.tr": {
+    "kind": "project",
+    "source": "https://alplojistik.com.tr/galeri/1/foto-galeri-1",
+    "photos": [
+      {
+        "src": "https://alplojistik.com.tr/images/gallery/57769090767351a40a9c8ea408301698f34ea21bf4c4f7-410x9000.jpg",
+        "source": "https://alplojistik.com.tr/galeri/1/foto-galeri-1"
+      },
+      {
+        "src": "https://alplojistik.com.tr/images/gallery/056924195472469f4fabf606fe8f9ef48323256a5fda2f-410x9000.jpg",
+        "source": "https://alplojistik.com.tr/galeri/1/foto-galeri-1"
+      }
+    ]
   }
 }
