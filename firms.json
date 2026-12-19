@@ -36771,5 +36771,83 @@
       "sr": "ERP softver za planiranje proizvodnje nameštaja, porudžbine, zalihe i osnovno knjigovodstvo."
     },
     "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Mart Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Şerifali Mah. Şehit Sok. No:15, Ümraniye, İstanbul",
+    "phone": "+90 216 661 41 45",
+    "email": "info@martelektronik.com",
+    "website": "https://www.martelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.martelektronik.com/wp-content/uploads/2024/11/SMD-Dizgi-2.webp",
+    "services": {
+      "tr": "Elektronik kart tasarımı, SMD dizgi ve seri üretim.",
+      "en": "Electronic board design, SMD assembly and series production.",
+      "sr": "Projektovanje elektronskih ploča, SMD montaža i serijska proizvodnja."
+    }
+  },
+  {
+    "name": "Teknika Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Manisa OSB 3. Kısım, Ahmet Tütüncüoğlu Cad. No:3, Yunusemre, Manisa",
+    "phone": "+90 236 213 04 94",
+    "email": "info@teknikaplast.com.tr",
+    "website": "https://ambalaj.teknikaplast.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://ambalaj.teknikaplast.com.tr/uploads/tours/64bba660c6e3a.jpg",
+    "services": {
+      "tr": "Gıda ve diğer sektörler için kalıp içi etiketli plastik ambalaj üretimi.",
+      "en": "Makes in-mould-labelled plastic packaging for food and other industries.",
+      "sr": "Proizvodi plastičnu ambalažu sa etiketom u kalupu za prehrambenu i druge industrije."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Kromsam Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Samsun",
+    "location": "19 Mayıs Sanayi Sitesi, Şabanoğlu Mah. Krom Cad. 73. Sok. No:73, Kutlukent, Samsun",
+    "phone": "+90 362 266 70 55",
+    "email": "yardim@kromsam.com",
+    "website": "https://www.kromsam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.kromsam.com/theme/assets/images/main-slider/slider1/slide1.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak, açık büfe, bulaşıkhane ve paslanmaz ekipman çözümleri.",
+      "en": "Industrial kitchens, buffet and dishwashing systems, and stainless-steel equipment.",
+      "sr": "Industrijske kuhinje, otvoreni bifei, oprema za pranje posuđa i oprema od nerđajućeg čelika."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Technocare Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "district": "Oğuzeli",
+    "location": "Körkün Mah. Osman Bey Cad. No:9, Oğuzeli, Gaziantep",
+    "phone": "+90 533 549 25 12",
+    "email": "info@technocare.com.tr",
+    "website": "https://www.technocare.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.technocare.com.tr/wp-content/uploads/2019/05/WhatsApp-Image-2025-12-10-at-15.14.25.jpeg",
+    "services": {
+      "tr": "Hasta yatakları, yoğun bakım karyolaları, sedyeler ve hasta odası ekipmanları üretimi.",
+      "en": "Manufactures hospital and intensive care beds, stretchers and patient room equipment.",
+      "sr": "Proizvodi bolničke krevete, krevete za intenzivnu negu, nosila i opremu za bolesničke sobe."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
   }
 ]

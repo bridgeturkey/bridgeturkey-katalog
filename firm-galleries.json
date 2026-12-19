@@ -47023,5 +47023,77 @@
         "source": "https://urgeerp.com/ekran-goruntuleri.html"
       }
     ]
+  },
+  "mart elektronik|martelektronik.com": {
+    "kind": "product",
+    "source": "https://www.martelektronik.com/",
+    "photos": [
+      {
+        "src": "https://www.martelektronik.com/wp-content/uploads/2024/11/SMD-Dizgi-2.webp",
+        "source": "https://www.martelektronik.com/"
+      },
+      {
+        "src": "https://www.martelektronik.com/wp-content/uploads/2024/11/arge.webp",
+        "source": "https://www.martelektronik.com/"
+      },
+      {
+        "src": "https://www.martelektronik.com/wp-content/uploads/2024/11/P1181693.webp",
+        "source": "https://www.martelektronik.com/"
+      }
+    ]
+  },
+  "teknika ambalaj|ambalaj.teknikaplast.com.tr": {
+    "kind": "product",
+    "source": "https://ambalaj.teknikaplast.com.tr/tur",
+    "photos": [
+      {
+        "src": "https://ambalaj.teknikaplast.com.tr/uploads/tours/64bba660c6e3a.jpg",
+        "source": "https://ambalaj.teknikaplast.com.tr/tur"
+      },
+      {
+        "src": "https://ambalaj.teknikaplast.com.tr/uploads/tours/64bbb0c0d27b1.jpg",
+        "source": "https://ambalaj.teknikaplast.com.tr/tur"
+      },
+      {
+        "src": "https://ambalaj.teknikaplast.com.tr/uploads/tours/64bba6a509388.jpg",
+        "source": "https://ambalaj.teknikaplast.com.tr/tur"
+      },
+      {
+        "src": "https://ambalaj.teknikaplast.com.tr/uploads/tours/64bbb17012ec6.jpg",
+        "source": "https://ambalaj.teknikaplast.com.tr/tur"
+      }
+    ]
+  },
+  "kromsam endustriyel mutfak|kromsam.com": {
+    "kind": "project",
+    "source": "https://www.kromsam.com/",
+    "photos": [
+      {
+        "src": "https://www.kromsam.com/theme/assets/images/main-slider/slider1/slide1.jpg",
+        "source": "https://www.kromsam.com/"
+      },
+      {
+        "src": "https://www.kromsam.com/theme/assets/images/main-slider/slider1/slide2.jpg",
+        "source": "https://www.kromsam.com/"
+      }
+    ]
+  },
+  "technocare medikal|technocare.com.tr": {
+    "kind": "product",
+    "source": "https://www.technocare.com.tr/hastane-yataklari/",
+    "photos": [
+      {
+        "src": "https://www.technocare.com.tr/wp-content/uploads/2019/05/WhatsApp-Image-2025-12-10-at-15.14.25.jpeg",
+        "source": "https://www.technocare.com.tr/hastane-yataklari/"
+      },
+      {
+        "src": "https://www.technocare.com.tr/wp-content/uploads/2019/05/WhatsApp-Image-2025-12-10-at-15.14.27.jpeg",
+        "source": "https://www.technocare.com.tr/hastane-yataklari/"
+      },
+      {
+        "src": "https://www.technocare.com.tr/wp-content/uploads/2019/05/WhatsApp-Image-2025-12-10-at-15.14.259.jpeg",
+        "source": "https://www.technocare.com.tr/hastane-yataklari/"
+      }
+    ]
   }
 }
