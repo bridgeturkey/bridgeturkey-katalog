@@ -45765,5 +45765,121 @@
         "source": "https://balamakina.com.tr/"
       }
     ]
+  },
+  "bozkurt rent a car · artuklu|bozkurtrentacar.com": {
+    "kind": "project",
+    "source": "https://bozkurtrentacar.com/galeri",
+    "photos": [
+      {
+        "src": "https://bozkurtrentacar.com/images/onbellek/1200/gallery/bozkurt-rent-a-car-ofis-cephesi.webp",
+        "source": "https://bozkurtrentacar.com/galeri"
+      },
+      {
+        "src": "https://bozkurtrentacar.com/images/onbellek/1600/gallery/bozkurt-rent-a-car-ofis-ici-masa.webp",
+        "source": "https://bozkurtrentacar.com/galeri"
+      },
+      {
+        "src": "https://bozkurtrentacar.com/images/onbellek/1200/gallery/bozkurt-rent-a-car-misafir-koltuklari.webp",
+        "source": "https://bozkurtrentacar.com/galeri"
+      }
+    ]
+  },
+  "noxi elektronik|noxielectronics.com": {
+    "kind": "product",
+    "source": "https://noxielectronics.com/",
+    "photos": [
+      {
+        "src": "https://framerusercontent.com/images/6FPHryPB8CWao5Mfm1Xx8nDaci0.jpg?width=1282&height=626",
+        "source": "https://noxielectronics.com/"
+      },
+      {
+        "src": "https://framerusercontent.com/images/85qSuga4HA9rGDb2uTnv3akn5jU.jpg?width=1284&height=960",
+        "source": "https://noxielectronics.com/"
+      },
+      {
+        "src": "https://framerusercontent.com/images/k2RCZUFUh4DNnwulDWAlXA5rrQ.jpg?width=1284&height=1704",
+        "source": "https://noxielectronics.com/"
+      },
+      {
+        "src": "https://framerusercontent.com/images/wmcKA1bCRIFbJAgHec6l2XL1o24.jpg?width=1284&height=1357",
+        "source": "https://noxielectronics.com/"
+      }
+    ]
+  },
+  "ostim havalandirma|ostimhavalandirma.com.tr": {
+    "kind": "project",
+    "source": "https://ostimhavalandirma.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://ostimhavalandirma.com.tr/assets/g-mutfak-kanal-BYXp0KTK.webp",
+        "source": "https://ostimhavalandirma.com.tr/galeri"
+      },
+      {
+        "src": "https://ostimhavalandirma.com.tr/assets/g-filtre-unitesi-BjSpsEMo.webp",
+        "source": "https://ostimhavalandirma.com.tr/galeri"
+      },
+      {
+        "src": "https://ostimhavalandirma.com.tr/assets/g-ic-kanal-DJvrAslT.webp",
+        "source": "https://ostimhavalandirma.com.tr/galeri"
+      }
+    ]
+  },
+  "celik hortum|celikhortum.com.tr": {
+    "kind": "product",
+    "source": "https://www.celikhortum.com.tr/tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.celikhortum.com.tr/Projects/Frontend/Resources/Uploads/dosyalar/uretim/6-min.jpg",
+        "source": "https://www.celikhortum.com.tr/tr/uretim"
+      },
+      {
+        "src": "https://www.celikhortum.com.tr/Projects/Frontend/Resources/Uploads/dosyalar/uretim/1-min.jpg",
+        "source": "https://www.celikhortum.com.tr/tr/uretim"
+      },
+      {
+        "src": "https://www.celikhortum.com.tr/Projects/Frontend/Resources/Uploads/dosyalar/uretim/4-min.jpg",
+        "source": "https://www.celikhortum.com.tr/tr/uretim"
+      }
+    ]
+  },
+  "coskun kaucuk|coskunkaucuk.com.tr": {
+    "kind": "project",
+    "source": "https://www.coskunkaucuk.com.tr/tesisler",
+    "photos": [
+      {
+        "src": "https://www.coskunkaucuk.com.tr/uploads/images/resim_ekstruzyon.jpg",
+        "source": "https://www.coskunkaucuk.com.tr/tesisler"
+      },
+      {
+        "src": "https://www.coskunkaucuk.com.tr/uploads/images/resim_hamurhane.jpg",
+        "source": "https://www.coskunkaucuk.com.tr/tesisler"
+      },
+      {
+        "src": "https://www.coskunkaucuk.com.tr/uploads/images/resim_preshane.jpg",
+        "source": "https://www.coskunkaucuk.com.tr/tesisler"
+      },
+      {
+        "src": "https://www.coskunkaucuk.com.tr/uploads/images/resim_sevkiyat.jpg",
+        "source": "https://www.coskunkaucuk.com.tr/tesisler"
+      }
+    ]
+  },
+  "aktas krom|aktaskrom.com": {
+    "kind": "project",
+    "source": "https://aktaskrom.com/tr/",
+    "photos": [
+      {
+        "src": "https://aktaskrom.com/_img/images/tesis-paslanmaz-1600.webp",
+        "source": "https://aktaskrom.com/tr/"
+      },
+      {
+        "src": "https://aktaskrom.com/_img/images/products/milk-cooling-tanks-1600.webp",
+        "source": "https://aktaskrom.com/tr/"
+      },
+      {
+        "src": "https://aktaskrom.com/_img/images/products/pasteurizer-1600.webp",
+        "source": "https://aktaskrom.com/tr/"
+      }
+    ]
   }
 }

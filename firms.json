@@ -35228,5 +35228,122 @@
       "en": "Vertical panel saws, CNC drilling and machining equipment for furniture production.",
       "sr": "Vertikalne testere za ploče, CNC bušilice i mašine za obradu u proizvodnji nameštaja."
     }
+  },
+  {
+    "name": "Bozkurt Rent a Car · Artuklu",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "province": "Mardin",
+    "district": "Artuklu",
+    "location": "Yalım Mah. 736. Sok. No:3/D, Artuklu, Mardin",
+    "phone": "+90 539 325 59 75",
+    "email": "info@bozkurtrentacar.com",
+    "website": "https://bozkurtrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://bozkurtrentacar.com/images/onbellek/1200/gallery/bozkurt-rent-a-car-ofis-cephesi.webp",
+    "services": {
+      "tr": "Artuklu’daki ofisten araç kiralama; ofis, otel veya havalimanı teslim seçenekleri.",
+      "en": "Car rental from the Artuklu office with office, hotel and airport handover options.",
+      "sr": "Iznajmljivanje vozila iz poslovnice u Artukluu, sa opcijama preuzimanja u poslovnici, hotelu ili na aerodromu."
+    },
+    "sector_sr": "Iznajmljivanje vozila"
+  },
+  {
+    "name": "Noxi Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Hakan Sok. No:12B, Pendik, İstanbul",
+    "phone": "+90 544 958 33 70",
+    "email": "info@noxielectronics.com",
+    "website": "https://noxielectronics.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://framerusercontent.com/images/6FPHryPB8CWao5Mfm1Xx8nDaci0.jpg?width=1282&height=626",
+    "services": {
+      "tr": "Elektronik kart dizgisi, PCB ve komponent tedariği, prototip ve seri üretim.",
+      "en": "PCB assembly, board and component sourcing, prototyping and series production.",
+      "sr": "Montaža elektronskih ploča, nabavka štampanih ploča i komponenti, izrada prototipa i serijska proizvodnja."
+    }
+  },
+  {
+    "name": "Ostim Havalandırma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ostim Cad., Ostim, Yenimahalle, Ankara",
+    "phone": "+90 535 551 86 31",
+    "email": "info@ostimhavalandirma.com.tr",
+    "website": "https://ostimhavalandirma.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://ostimhavalandirma.com.tr/assets/g-mutfak-kanal-BYXp0KTK.webp",
+    "services": {
+      "tr": "Endüstriyel mutfak davlumbazları, havalandırma kanalları, baca ve filtre sistemleri kurulumu.",
+      "en": "Installation of commercial kitchen hoods, ventilation ducts, exhaust stacks and filtration systems.",
+      "sr": "Ugradnja napa za profesionalne kuhinje, ventilacionih kanala, dimovoda i sistema za filtraciju."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Çelik Hortum",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "2. OSB Reisköy Cad. No:6, Konya",
+    "phone": "+90 332 239 00 68",
+    "email": "info@celikhortum.com.tr",
+    "website": "https://www.celikhortum.com.tr/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.celikhortum.com.tr/Projects/Frontend/Resources/Uploads/dosyalar/uretim/6-min.jpg",
+    "services": {
+      "tr": "Endüstriyel hortumlar ve damla sulama hortumları üretimi.",
+      "en": "Manufacture of industrial hoses and drip irrigation tubing.",
+      "sr": "Proizvodnja industrijskih creva i cevi za navodnjavanje kap po kap."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Coşkun Kauçuk",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Mutfakçılar Sitesi 8. Blok No:43–45, Başakşehir, İstanbul",
+    "phone": "+90 212 671 64 90",
+    "email": "info@coskunkaucuk.com.tr",
+    "website": "https://www.coskunkaucuk.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.coskunkaucuk.com.tr/uploads/images/resim_ekstruzyon.jpg",
+    "services": {
+      "tr": "Kauçuk profil, enjeksiyon contası ve mandrel hortum üretimi.",
+      "en": "Manufacture of rubber profiles, injection-molded seals and mandrel hoses.",
+      "sr": "Proizvodnja gumenih profila, brizganih zaptivki i creva izrađenih na trnu."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Aktaş Krom",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Hanlıköy Mah. Can Sok. No:12/2, Arifiye, Sakarya",
+    "phone": "",
+    "email": "aktaskrom1@gmail.com",
+    "website": "https://aktaskrom.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://aktaskrom.com/_img/images/tesis-paslanmaz-1600.webp",
+    "services": {
+      "tr": "Paslanmaz süt tankı ve peynir ekipmanı imalatı; süt işleme hatlarının kurulumu.",
+      "en": "Stainless steel milk tanks and cheese-making equipment; installation of dairy processing lines.",
+      "sr": "Proizvodnja inox tankova za mleko i opreme za sir; ugradnja linija za preradu mleka."
+    }
   }
 ]
