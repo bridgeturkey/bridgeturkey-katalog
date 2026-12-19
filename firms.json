@@ -37006,4 +37006,63 @@
       "sr": "Proizvodnja tehničkih plastičnih delova brizganjem za auto-industriju, ambalažu i kućne aparate."
     }
   }
+,
+{
+  "name": "Bezirhan Group",
+  "province": "Kayseri",
+  "location": "Organize Sanayi Genişleme Bölgesi, 15. Cad. No:10, Kayseri",
+  "phone": "+90 352 321 34 98",
+  "email": "info@bezirhangroup.com",
+  "website": "https://www.bezirhangroup.com/",
+  "services": {
+    "tr": "Çelik kapı ve iç kapı üretimi. Ayrıca mutfak dolabı ve mobilya çözümleri sunar.",
+    "en": "Manufactures steel entrance and interior doors, with kitchen cabinetry and furniture also available.",
+    "sr": "Proizvodi čelična ulazna i unutrašnja vrata, a nudi i kuhinjske elemente i nameštaj."
+  },
+  "sector": "Kapı",
+  "sector_en": "Doors",
+  "sector_sr": "Vrata",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://www.bezirhangroup.com/uploads/post_banner_2931228569-500x333.jpeg"
+},
+{
+  "name": "Houzen Decor",
+  "province": "Kayseri",
+  "district": "Melikgazi",
+  "location": "Mimarsinan OSB, 7. Cad. No:6, Melikgazi, Kayseri",
+  "phone": "+90 530 963 18 93",
+  "email": "info@houzen.com.tr",
+  "website": "https://houzen.com.tr/",
+  "services": {
+    "tr": "Özel ölçü mutfak ve banyo dolabı ile iç oda kapısı üretimi. Tasarım ve proje danışmanlığı da sunar.",
+    "en": "Custom kitchen and bathroom cabinetry and interior doors, with design and project consulting.",
+    "sr": "Izrađuje kuhinjske i kupatilske elemente po meri i unutrašnja vrata, uz usluge dizajna i savetovanja."
+  },
+  "sector": "Mobilya ve Dekorasyon",
+  "sector_en": "Furniture & Decoration",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://houzen.com.tr/wp-content/uploads/2025/05/Hauzen-Fabrika.webp"
+},
+{
+  "name": "Maxev Endüstriyel Mutfak",
+  "province": "Konya",
+  "district": "Karatay",
+  "location": "Fevzi Çakmak Mah. Çelik Cad. No:2/G, Karatay, Konya",
+  "phone": "+90 850 305 80 52",
+  "email": "bilgi@maxev.com.tr",
+  "website": "https://www.maxev.com.tr/",
+  "services": {
+    "tr": "Profesyonel mutfak ekipmanı üretimi ve tedariki; mutfak projelendirme ve kurulum hizmeti.",
+    "en": "Manufactures and supplies professional kitchen equipment and offers kitchen design and installation.",
+    "sr": "Proizvodi i dobavlja opremu za profesionalne kuhinje, uz projektovanje i montažu."
+  },
+  "sector": "Endüstriyel Mutfak Ekipmanları",
+  "sector_en": "Industrial Kitchen Equipment",
+  "sector_sr": "Oprema za industrijske kuhinje",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://maxev.com.tr/assets/images/maxev/K-12.jpg"
+}
 ]

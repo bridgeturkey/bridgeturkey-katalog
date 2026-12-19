@@ -47224,4 +47224,51 @@
       }
     ]
   }
+,
+"bezirhan group|bezirhangroup.com": {
+  "kind": "project",
+  "source": "https://www.bezirhangroup.com/",
+  "photos": [
+    {
+      "src": "https://www.bezirhangroup.com/uploads/post_banner_2931228569-500x333.jpeg",
+      "source": "https://www.bezirhangroup.com/"
+    },
+    {
+      "src": "https://www.bezirhangroup.com/uploads/post_banner_2678321018-500x333.jpeg",
+      "source": "https://www.bezirhangroup.com/"
+    }
+  ]
+},
+"houzen decor|houzen.com.tr": {
+  "kind": "project",
+  "source": "https://houzen.com.tr/",
+  "photos": [
+    {
+      "src": "https://houzen.com.tr/wp-content/uploads/2025/05/Hauzen-Fabrika.webp",
+      "source": "https://houzen.com.tr/"
+    },
+    {
+      "src": "https://houzen.com.tr/wp-content/uploads/2024/12/Houzen-Ic-Oda-Kapisi.webp",
+      "source": "https://houzen.com.tr/"
+    },
+    {
+      "src": "https://houzen.com.tr/wp-content/uploads/2021/10/Houzen-Banyo-Dolabi-2.webp",
+      "source": "https://houzen.com.tr/"
+    }
+  ]
+},
+"maxev endustriyel mutfak|maxev.com.tr": {
+  "kind": "project",
+  "source": "https://www.maxev.com.tr/",
+  "photos": [
+    {
+      "src": "https://maxev.com.tr/assets/images/maxev/K-12.jpg",
+      "source": "https://www.maxev.com.tr/"
+    },
+    {
+      "src": "https://maxev.com.tr/assets/images/maxev/K-11.jpg",
+      "source": "https://www.maxev.com.tr/"
+    }
+  ]
+}
 }
