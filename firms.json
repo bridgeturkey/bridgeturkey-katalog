@@ -35345,5 +35345,143 @@
       "en": "Stainless steel milk tanks and cheese-making equipment; installation of dairy processing lines.",
       "sr": "Proizvodnja inox tankova za mleko i opreme za sir; ugradnja linija za preradu mleka."
     }
+  },
+  {
+    "name": "Ay Yıldız Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Kırıkkale",
+    "district": "Yahşihan",
+    "location": "Yenişehir Mah. Fevzi Çakmak Cad. No:14/B, Yahşihan, Kırıkkale",
+    "phone": "+90 318 220 08 33",
+    "email": "info@ayyildiznakliyat.net",
+    "website": "https://www.ayyildiznakliyat.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.ayyildiznakliyat.net/wp-content/uploads/2023/08/278026798-642293256871412-8483138568974944751-n.jpg",
+    "services": {
+      "tr": "Evden eve ve ofis taşımacılığı, parça eşya taşıma ve eşya depolama.",
+      "en": "Home and office removals, small-load transport and storage.",
+      "sr": "Selidbe stanova i kancelarija, prevoz manjih pošiljaka i skladištenje."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Haliloğlu Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "4. OSB, 83418. Cad. No:19, Şehitkamil, Gaziantep",
+    "phone": "+90 342 357 04 40",
+    "email": "info@haliloglugroup.com",
+    "website": "https://www.haliloglugroup.com/marka/haliloglu-lojistik.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.haliloglugroup.com/images/marka/haliloglu-lojistik/galeri/lojistik-2.jpg?v=20260922135112",
+    "services": {
+      "tr": "Özmal filoyla Türkiye içi ve Irak hattında karayolu yük taşımacılığı.",
+      "en": "Domestic and Türkiye–Iraq road freight using the company’s own fleet.",
+      "sr": "Drumski prevoz tereta sopstvenim voznim parkom u Turskoj i na liniji Turska–Irak."
+    },
+    "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "İzmir Tabelacı",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İzmir",
+    "district": "Karşıyaka",
+    "location": "Şemikler Mah. 6313. Sok. No:12/B, Karşıyaka, İzmir",
+    "phone": "+90 532 484 28 93",
+    "email": "info@izmirtabelaci.com",
+    "website": "https://izmirtabelaci.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://izmirtabelaci.com/storage/urunler/paslanmaz-harf-6-800w.webp",
+    "services": {
+      "tr": "Paslanmaz kutu harf, ışıklı tabela, lightbox ve totem tabela üretimi ve montajı.",
+      "en": "Production and installation of stainless steel channel letters, illuminated signs, lightboxes and pylons.",
+      "sr": "Izrada i montaža inox slova, svetlećih reklama, svetlećih kutija i reklamnih pilona."
+    },
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Ankara Yönlendirme Sistemleri",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ostim OSB Mah., Ay Yıldız Sanayi Sitesi, 1126. Sok. No:26, Yenimahalle, Ankara",
+    "phone": "+90 532 663 55 96",
+    "email": "bilgi@ankarayonlendirme.com",
+    "website": "https://ankarayonlendirme.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://ankarayonlendirme.com/wp-content/uploads/2026/09/mimari-yonlendirme-01-1024x741.jpg",
+    "services": {
+      "tr": "Mimari yönlendirme levhaları, kurumsal tabelalar ve totemlerin tasarımı, üretimi ve montajı.",
+      "en": "Design, manufacture and installation of wayfinding signs, corporate signage and advertising pylons.",
+      "sr": "Projektovanje, izrada i montaža putokaza, poslovnih natpisa i reklamnih pilona."
+    },
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Cmc Reklam Ve Mimarlık",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Kemal Türkler Mah. Uysal Cad. No:13/A, Sancaktepe, İstanbul",
+    "phone": "+90 216 622 23 66",
+    "email": "info@cmcreklam.com.tr",
+    "website": "https://www.cmcreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.cmcreklam.com.tr/images/services/1840500014337-251-tabela-hizmet.jpg",
+    "services": {
+      "tr": "Işıklı kutu harf ve cephe tabelası tasarımı, üretimi ve montajı.",
+      "en": "Design, production and installation of illuminated channel letters and façade signage.",
+      "sr": "Projektovanje, izrada i montaža svetlećih slova i natpisa za fasade."
+    },
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Ilgın Çadır ve Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Törekent Mah. 262. Cad. No:38, Sincan, Ankara",
+    "phone": "+90 312 271 03 50",
+    "email": "ilgincadir@gmail.com",
+    "website": "https://www.ilgincadir.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://hqqxoeckxjmarxiovhxd.supabase.co/storage/v1/object/public/media/gallery/1787394307261-5.jpg",
+    "services": {
+      "tr": "Mafsallı ve körüklü tenteler, pergola ve açık alan gölgeleme sistemleri.",
+      "en": "Retractable and folding awnings, pergolas and outdoor shading systems.",
+      "sr": "Zglobne i sklopive tende, pergole i sistemi za zasenu na otvorenom."
+    }
+  },
+  {
+    "name": "ByRoyal Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Serhat Mah. 1145. Cad. No:25, Yenimahalle, Ankara",
+    "phone": "+90 536 028 91 44",
+    "email": "",
+    "website": "https://www.byroyaltentesistemleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.byroyaltentesistemleri.com/images/cifit-pergola2.jpg",
+    "services": {
+      "tr": "Pergola, mafsallı tente, teras perdesi ve dikey gölgeleme sistemleri.",
+      "en": "Pergolas, retractable awnings, terrace blinds and vertical shading systems.",
+      "sr": "Pergole, zglobne tende, terasne zavese i vertikalni sistemi za zasenu."
+    }
   }
 ]

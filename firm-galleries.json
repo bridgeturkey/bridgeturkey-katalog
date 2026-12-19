@@ -45881,5 +45881,103 @@
         "source": "https://aktaskrom.com/tr/"
       }
     ]
+  },
+  "ay yildiz nakliyat|ayyildiznakliyat.net": {
+    "kind": "project",
+    "source": "https://www.ayyildiznakliyat.net/kurumsal/gorseller/arac-gorselleri/",
+    "photos": [
+      {
+        "src": "https://www.ayyildiznakliyat.net/wp-content/uploads/2023/08/278026798-642293256871412-8483138568974944751-n.jpg",
+        "source": "https://www.ayyildiznakliyat.net/kurumsal/gorseller/arac-gorselleri/"
+      }
+    ]
+  },
+  "haliloglu lojistik|haliloglugroup.com": {
+    "kind": "project",
+    "source": "https://www.haliloglugroup.com/marka/haliloglu-lojistik.html",
+    "photos": [
+      {
+        "src": "https://www.haliloglugroup.com/images/marka/haliloglu-lojistik/galeri/lojistik-2.jpg?v=20260922135112",
+        "source": "https://www.haliloglugroup.com/marka/haliloglu-lojistik.html"
+      },
+      {
+        "src": "https://www.haliloglugroup.com/images/marka/haliloglu-lojistik/lojistik-tir.jpg?v=20260924175136",
+        "source": "https://www.haliloglugroup.com/marka/haliloglu-lojistik.html"
+      }
+    ]
+  },
+  "izmir tabelaci|izmirtabelaci.com": {
+    "kind": "project",
+    "source": "https://izmirtabelaci.com/projeler",
+    "photos": [
+      {
+        "src": "https://izmirtabelaci.com/storage/urunler/paslanmaz-harf-6-800w.webp",
+        "source": "https://izmirtabelaci.com/projeler"
+      },
+      {
+        "src": "https://izmirtabelaci.com/storage/urunler/isikli-kutu-harf-1-800w.webp",
+        "source": "https://izmirtabelaci.com/projeler"
+      },
+      {
+        "src": "https://izmirtabelaci.com/storage/urunler/pleksi-tabela-1-800w.webp",
+        "source": "https://izmirtabelaci.com/projeler"
+      }
+    ]
+  },
+  "ankara yonlendirme sistemleri|ankarayonlendirme.com": {
+    "kind": "project",
+    "source": "https://ankarayonlendirme.com/",
+    "photos": [
+      {
+        "src": "https://ankarayonlendirme.com/wp-content/uploads/2026/09/mimari-yonlendirme-01-1024x741.jpg",
+        "source": "https://ankarayonlendirme.com/"
+      },
+      {
+        "src": "https://ankarayonlendirme.com/wp-content/uploads/2026/09/totem-yeni-uygulama-1024x725.jpg",
+        "source": "https://ankarayonlendirme.com/"
+      }
+    ]
+  },
+  "cmc reklam ve mimarlik|cmcreklam.com.tr": {
+    "kind": "product",
+    "source": "https://www.cmcreklam.com.tr/hizmet/1/projeler",
+    "photos": [
+      {
+        "src": "https://www.cmcreklam.com.tr/images/services/1840500014337-251-tabela-hizmet.jpg",
+        "source": "https://www.cmcreklam.com.tr/hizmet/1/projeler"
+      }
+    ]
+  },
+  "ilgin cadir ve tente|ilgincadir.com": {
+    "kind": "project",
+    "source": "https://www.ilgincadir.com/galeri",
+    "photos": [
+      {
+        "src": "https://hqqxoeckxjmarxiovhxd.supabase.co/storage/v1/object/public/media/gallery/1787394307261-5.jpg",
+        "source": "https://www.ilgincadir.com/galeri"
+      },
+      {
+        "src": "https://hqqxoeckxjmarxiovhxd.supabase.co/storage/v1/object/public/media/gallery/1787394292135-1.jpg",
+        "source": "https://www.ilgincadir.com/galeri"
+      },
+      {
+        "src": "https://hqqxoeckxjmarxiovhxd.supabase.co/storage/v1/object/public/media/gallery/1787394298230-3.jpg",
+        "source": "https://www.ilgincadir.com/galeri"
+      }
+    ]
+  },
+  "byroyal tente|byroyaltentesistemleri.com": {
+    "kind": "project",
+    "source": "https://www.byroyaltentesistemleri.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.byroyaltentesistemleri.com/images/cifit-pergola2.jpg",
+        "source": "https://www.byroyaltentesistemleri.com/galeri"
+      },
+      {
+        "src": "https://www.byroyaltentesistemleri.com/images/pergola-tente.jpg",
+        "source": "https://www.byroyaltentesistemleri.com/galeri"
+      }
+    ]
   }
 }
