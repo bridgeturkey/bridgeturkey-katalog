@@ -35134,5 +35134,99 @@
       "sr": "Domaći prevoz punih i zbirnih tereta i transport hladnjačama."
     },
     "sector_sr": "Logistika i carinjenje"
+  },
+  {
+    "name": "Erdem İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Samsun",
+    "location": "Çiftlik Mah. Lise Cad. No:50, İlkadım, Samsun",
+    "phone": "+90 362 234 34 06",
+    "email": "bilgi@erdemicmimar.com",
+    "website": "https://www.erdemicmimar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erdemicmimar.com/uploaded/sayfalar/erdem-ic-mimar-ev-yenileme-samsun-dekorasyon-9_20221020202249693.jpeg",
+    "services": {
+      "tr": "Konut ve iş yerleri için iç mekân tasarımı, tadilat ve dekorasyon uygulaması.",
+      "en": "Interior design, renovation and fit-out for homes and commercial premises.",
+      "sr": "Dizajn enterijera, renoviranje i opremanje stambenih i poslovnih prostora."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "MTJ Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Yiğitler Mah. C320 Sok. No:1, Yıldırım, Bursa",
+    "phone": "+90 224 341 73 73",
+    "email": "",
+    "website": "https://mtjauto.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.mtjauto.com/products/9667.png",
+    "services": {
+      "tr": "Ticari araçlara yönelik plastik yedek parça üretimi ve toptan tedarik.",
+      "en": "Manufacture and wholesale supply of plastic spare parts for commercial vehicles.",
+      "sr": "Proizvodnja i veleprodaja plastičnih rezervnih delova za komercijalna vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Mayed Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Yunus Emre Mah. Tuğral Sok. No:8–10, Yıldırım, Bursa",
+    "phone": "+90 224 341 30 18",
+    "email": "info@mayedotomotiv.com",
+    "website": "https://www.mayedotomotiv.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mayedotomotiv.com/pics/photos/sahne%202.00_01_37_02.Still039.jpg",
+    "services": {
+      "tr": "Otomotiv yan sanayisi için talaşlı imalat, sıcak dövme ve sac metal parçalar.",
+      "en": "Machined, hot-forged and sheet-metal components for automotive suppliers.",
+      "sr": "Mašinski obrađeni, toplo kovani i limeni delovi za automobilsku industriju."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Krea Metal",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "location": "Çalı Sanayi Bölgesi, Sarıyerler Cad. No:27/2, Nilüfer, Bursa",
+    "phone": "+90 224 215 55 45",
+    "email": "info@kreametal.com",
+    "website": "https://www.kreametal.com/tr/urunler/otomotiv-yedek-parca",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kreametal.com/uploads/content/default-slugimage_1tr_1750352027.webp",
+    "services": {
+      "tr": "Otomotiv yedek parçaları ve sanayi için metal parça işleme.",
+      "en": "Metal component processing for automotive spare parts and industrial applications.",
+      "sr": "Obrada metalnih delova za automobilske rezervne delove i industrijsku primenu."
+    },
+    "sector_sr": "Automobilska industrija i transport"
+  },
+  {
+    "name": "Bala Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bursa",
+    "location": "Süleymaniye Mah. 6 Eylül Cad. No:44, İnegöl, Bursa",
+    "phone": "+90 224 715 46 57",
+    "email": "bala@balamakina.com.tr",
+    "website": "https://balamakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://balamakina.com.tr/wp-content/uploads/2023/02/vesta-png.png",
+    "services": {
+      "tr": "Mobilya üretimi için dikey panel kesim, CNC delik delme ve işleme makineleri.",
+      "en": "Vertical panel saws, CNC drilling and machining equipment for furniture production.",
+      "sr": "Vertikalne testere za ploče, CNC bušilice i mašine za obradu u proizvodnji nameštaja."
+    }
   }
 ]

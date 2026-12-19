@@ -45675,5 +45675,95 @@
         "source": "https://www.saydamnakliyat.com/"
       }
     ]
+  },
+  "erdem ic mimarlik|erdemicmimar.com": {
+    "kind": "project",
+    "source": "https://www.erdemicmimar.com/",
+    "photos": [
+      {
+        "src": "https://www.erdemicmimar.com/uploaded/sayfalar/erdem-ic-mimar-ev-yenileme-samsun-dekorasyon-9_20221020202249693.jpeg",
+        "source": "https://www.erdemicmimar.com/"
+      },
+      {
+        "src": "https://www.erdemicmimar.com/uploaded/sayfalar/erdem-ic-mimarlik-murat-yavuz-samsun-ev-yenileme-tadilat-14_20221025202928499.jpeg",
+        "source": "https://www.erdemicmimar.com/"
+      },
+      {
+        "src": "https://www.erdemicmimar.com/uploaded/sayfalar/erdem-ic-mimar-dekorasyon-tadilat-proje-mutfak-uygulama-27_20220223222448753.jpeg",
+        "source": "https://www.erdemicmimar.com/"
+      }
+    ]
+  },
+  "mtj otomotiv|mtjauto.com": {
+    "kind": "product",
+    "source": "https://mtjauto.com/",
+    "photos": [
+      {
+        "src": "https://cdn.mtjauto.com/products/9667.png",
+        "source": "https://mtjauto.com/"
+      },
+      {
+        "src": "https://cdn.mtjauto.com/products/9668.jpeg",
+        "source": "https://mtjauto.com/"
+      },
+      {
+        "src": "https://cdn.mtjauto.com/products/7297.jpg",
+        "source": "https://mtjauto.com/"
+      }
+    ]
+  },
+  "mayed otomotiv|mayedotomotiv.com": {
+    "kind": "product",
+    "source": "https://www.mayedotomotiv.com/tr/",
+    "photos": [
+      {
+        "src": "https://www.mayedotomotiv.com/pics/photos/sahne%202.00_01_37_02.Still039.jpg",
+        "source": "https://www.mayedotomotiv.com/tr/"
+      },
+      {
+        "src": "https://www.mayedotomotiv.com/sahne%202.00_01_43_14.Still036.jpg",
+        "source": "https://www.mayedotomotiv.com/tr/"
+      },
+      {
+        "src": "https://www.mayedotomotiv.com/pics/production/102_talasli-imalat-parcalari.png",
+        "source": "https://www.mayedotomotiv.com/tr/"
+      }
+    ]
+  },
+  "krea metal|kreametal.com": {
+    "kind": "product",
+    "source": "https://www.kreametal.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.kreametal.com/uploads/content/default-slugimage_1tr_1750352027.webp",
+        "source": "https://www.kreametal.com/tr/galeri"
+      },
+      {
+        "src": "https://www.kreametal.com/uploads/content/default-slugimage_1tr_1750352015.webp",
+        "source": "https://www.kreametal.com/tr/galeri"
+      },
+      {
+        "src": "https://www.kreametal.com/uploads/content/default-slugimage_1tr_1750352087.webp",
+        "source": "https://www.kreametal.com/tr/galeri"
+      }
+    ]
+  },
+  "bala makina|balamakina.com.tr": {
+    "kind": "product",
+    "source": "https://balamakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://balamakina.com.tr/wp-content/uploads/2023/02/vesta-png.png",
+        "source": "https://balamakina.com.tr/"
+      },
+      {
+        "src": "https://balamakina.com.tr/wp-content/uploads/2022/07/slide-img-1-2.png",
+        "source": "https://balamakina.com.tr/"
+      },
+      {
+        "src": "https://balamakina.com.tr/wp-content/uploads/2023/02/felix.png",
+        "source": "https://balamakina.com.tr/"
+      }
+    ]
   }
 }
