@@ -37006,4 +37006,25 @@
       "sr": "Proizvodnja tehničkih plastičnih delova brizganjem za auto-industriju, ambalažu i kućne aparate."
     }
   }
+,
+{
+  "name": "BNA Rent A Car",
+  "sector": "Araç Kiralama",
+  "sector_en": "Car Rental",
+  "sector_sr": "Iznajmljivanje vozila",
+  "province": "Elazığ",
+  "district": "Merkez",
+  "location": "Kültür Mah. Valifahribey Cad. No:111, Merkez, Elazığ",
+  "phone": "+90 424 212 24 44",
+  "email": "bnaturizm@hotmail.com",
+  "website": "https://www.bnarentacar.com/",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://www.bnarentacar.com/cars/07AYN738.webp",
+  "services": {
+    "tr": "Elazığ Merkez’de sürücüsüz binek araç kiralama. Elazığ Havalimanı’na araç teslimi de sunar.",
+    "en": "Self-drive passenger car rental from the Elazığ city office. Vehicle delivery to Elazığ Airport is also available.",
+    "sr": "Iznajmljivanje putničkih vozila bez vozača iz poslovnice u centru Elazığa. Dostupna je i isporuka vozila na aerodrom Elazığ."
+  }
+}
 ]

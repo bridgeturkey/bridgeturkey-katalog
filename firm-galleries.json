@@ -47224,4 +47224,19 @@
       }
     ]
   }
+,
+"bna rent a car|bnarentacar.com": {
+  "kind": "product",
+  "source": "https://www.bnarentacar.com/",
+  "photos": [
+    {
+      "src": "https://www.bnarentacar.com/cars/07AYN738.webp",
+      "source": "https://www.bnarentacar.com/"
+    },
+    {
+      "src": "https://www.bnarentacar.com/cars/34SK7182.webp",
+      "source": "https://www.bnarentacar.com/"
+    }
+  ]
+}
 }
