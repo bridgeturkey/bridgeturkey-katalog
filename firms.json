@@ -37065,4 +37065,65 @@
   "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
   "image": "https://maxev.com.tr/assets/images/maxev/K-12.jpg"
 }
+,
+{
+  "name": "Yavuz Rent A Car",
+  "sector": "Araç Kiralama",
+  "sector_en": "Car Rental",
+  "sector_sr": "Iznajmljivanje vozila",
+  "province": "Kırklareli",
+  "district": "Merkez",
+  "location": "Kocahıdır Mah. Kurtuluş Cad. İnkişaf Sok. No:31/A, Merkez, Kırklareli",
+  "phone": "+90 288 606 05 39",
+  "email": "info@kirklarelirentacar.com",
+  "website": "https://www.kirklarelirentacar.com/",
+  "services": {
+    "tr": "Kırklareli Merkez ofisinden sürücüsüz binek araç kiralama. Günlük ve uzun dönem seçenekleri sunar.",
+    "en": "Self-drive passenger car rental from its office in central Kırklareli, with daily and longer-term options.",
+    "sr": "Iznajmljivanje putničkih vozila bez vozača iz poslovnice u centru Kırklarelija, na dan ili duži period."
+  },
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://www.kirklarelirentacar.com/kobipanel/assets/img/urunler/3127830410.jpg"
+},
+{
+  "name": "Hüma Lojistik",
+  "sector": "Lojistik ve Gümrükleme",
+  "sector_en": "Logistics & Customs",
+  "sector_sr": "Logistika i carinjenje",
+  "province": "Eskişehir",
+  "district": "Tepebaşı",
+  "location": "Hoşnudiye Mah. 732 Sok. Başak Künkçü Plaza No:38/5, Tepebaşı, Eskişehir",
+  "phone": "+90 222 320 06 69",
+  "email": "huma@humalojistik.com",
+  "website": "https://humalojistik.com/",
+  "services": {
+    "tr": "Yurt içi lojistik ve depolama. Şirket merkezi Eskişehir’de; galeride Sivas deposu ve araç filosu yer alır.",
+    "en": "Domestic logistics and warehousing. Headquartered in Eskişehir; the gallery shows the Sivas warehouse and fleet.",
+    "sr": "Domaća logistika i skladištenje. Sedište je u Eskišehiru, a galerija prikazuje skladište i vozni park u Sivasu."
+  },
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://humalojistik.com/uploads/galeriler/large/res1.jpeg"
+},
+{
+  "name": "Fiytina Nakliyat",
+  "sector": "Lojistik ve Gümrükleme",
+  "sector_en": "Logistics & Customs",
+  "sector_sr": "Logistika i carinjenje",
+  "province": "Sivas",
+  "district": "Merkez",
+  "location": "Camii Kebir Mah. Ahmet Akyol Sok. Huzur Apt. No:3/A, Merkez, Sivas",
+  "phone": "+90 542 407 08 58",
+  "email": "info@fiytinanakliyat.com",
+  "website": "https://fiytinanakliyat.com/",
+  "services": {
+    "tr": "Sivas merkezli ev, ofis ve şehirlerarası eşya taşıma. Dış cephe asansörlü taşıma hizmeti de sunar.",
+    "en": "Home and office removals and intercity household-goods transport based in Sivas, including exterior-lift moves.",
+    "sr": "Selidbe stanova i kancelarija i međugradski prevoz pokućstva iz Sivasa, uključujući selidbe spoljnim liftom."
+  },
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144838.jpeg"
+}
 ]

@@ -47271,4 +47271,49 @@
     }
   ]
 }
+,
+"yavuz rent a car|kirklarelirentacar.com": {
+  "kind": "product",
+  "source": "https://www.kirklarelirentacar.com/",
+  "photos": [
+    {
+      "src": "https://www.kirklarelirentacar.com/kobipanel/assets/img/urunler/3127830410.jpg",
+      "source": "https://www.kirklarelirentacar.com/"
+    },
+    {
+      "src": "https://www.kirklarelirentacar.com/kobipanel/assets/img/urunler/2246731622.jpg",
+      "source": "https://www.kirklarelirentacar.com/"
+    }
+  ]
+},
+"huma lojistik|humalojistik.com": {
+  "kind": "project",
+  "source": "https://humalojistik.com/foto-galeri.html",
+  "photos": [
+    {
+      "src": "https://humalojistik.com/uploads/galeriler/large/res1.jpeg",
+      "source": "https://humalojistik.com/foto-galeri.html",
+      "name": "Sivas depo ve araç filosu"
+    },
+    {
+      "src": "https://humalojistik.com/uploads/galeriler/large/res3.jpeg",
+      "source": "https://humalojistik.com/foto-galeri.html",
+      "name": "Sivas depo ve araç filosu"
+    }
+  ]
+},
+"fiytina nakliyat|fiytinanakliyat.com": {
+  "kind": "project",
+  "source": "https://fiytinanakliyat.com/foto-galeri.html",
+  "photos": [
+    {
+      "src": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144838.jpeg",
+      "source": "https://fiytinanakliyat.com/foto-galeri.html"
+    },
+    {
+      "src": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144839.jpeg",
+      "source": "https://fiytinanakliyat.com/foto-galeri.html"
+    }
+  ]
+}
 }
