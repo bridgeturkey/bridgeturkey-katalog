@@ -36888,5 +36888,42 @@
       "en": "Manufactures steel entrance doors and door systems in Kayseri.",
       "sr": "Proizvodnja čeličnih ulaznih vrata i sistema vrata u Kajseriju."
     }
+  },
+  {
+    "name": "Çınar Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Afyonkarahisar",
+    "location": "Veysel Karani Mah. 22. Ada, 1173. Sok. No:77/A, Afyonkarahisar",
+    "phone": "+90 538 652 25 35",
+    "email": "info@cinarbranda.com",
+    "website": "https://www.cinarbranda.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.cinarbranda.com/wp-content/uploads/2021/02/Afyon-Cinar-Branda-Tente-Cadir-Kamelya-Kapana-Golgelik-8.jpg",
+    "services": {
+      "tr": "Tente, branda, çadır ve dış mekân gölgelendirme uygulamaları.",
+      "en": "Supply and installation of awnings, tarpaulins, tents and outdoor shade structures.",
+      "sr": "Izrada i montaža tendi, cerada, šatora i sistema za zasenjivanje na otvorenom."
+    }
+  },
+  {
+    "name": "Entronom Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "OSB Ağaçişleri Sanayi Sitesi 1371. Sok. No:29 Kat:2/3, İvedik, Yenimahalle, Ankara",
+    "phone": "+90 312 385 81 78",
+    "email": "info@entronom.com",
+    "website": "https://entronom.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://entronom.com/upload/158b5111864cf8.jpg",
+    "services": {
+      "tr": "Elektronik kart tasarımı, PCB üretimi ve yüzey montajlı kart dizgisi.",
+      "en": "Electronic board design, PCB production and surface-mount assembly.",
+      "sr": "Projektovanje elektronskih ploča, izrada štampanih ploča i površinska montaža."
+    }
   }
 ]

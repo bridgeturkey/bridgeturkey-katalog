@@ -47131,5 +47131,49 @@
         "source": "https://boyutcompany.com/boyut-hakkinda/"
       }
     ]
+  },
+  "cinar branda|cinarbranda.com": {
+    "kind": "project",
+    "source": "https://www.cinarbranda.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.cinarbranda.com/wp-content/uploads/2021/02/Afyon-Cinar-Branda-Tente-Cadir-Kamelya-Kapana-Golgelik-8.jpg",
+        "source": "https://www.cinarbranda.com/galeri/"
+      },
+      {
+        "src": "https://www.cinarbranda.com/wp-content/uploads/2021/02/Afyon-Cinar-Branda-Tente-Cadir-Kamelya-Kapana-Golgelik-6.jpg",
+        "source": "https://www.cinarbranda.com/galeri/"
+      },
+      {
+        "src": "https://www.cinarbranda.com/wp-content/uploads/2021/02/Afyon-Cinar-Branda-Tente-Cadir-Kamelya-Kapana-Golgelik-5.jpg",
+        "source": "https://www.cinarbranda.com/galeri/"
+      },
+      {
+        "src": "https://www.cinarbranda.com/wp-content/uploads/2021/02/Afyon-Cinar-Branda-Tente-Cadir-Kamelya-Kapana-Golgelik-13.jpg",
+        "source": "https://www.cinarbranda.com/galeri/"
+      },
+      {
+        "src": "https://www.cinarbranda.com/wp-content/uploads/2021/02/Afyon-Cinar-Branda-Tente-Cadir-Kamelya-Kapana-Golgelik-14.jpg",
+        "source": "https://www.cinarbranda.com/galeri/"
+      }
+    ]
+  },
+  "entronom elektronik|entronom.com": {
+    "kind": "product",
+    "source": "https://entronom.com/tr/urun-galerisi",
+    "photos": [
+      {
+        "src": "https://entronom.com/upload/158b5111864cf8.jpg",
+        "source": "https://entronom.com/tr/urun-galerisi"
+      },
+      {
+        "src": "https://entronom.com/upload/158af643b39c4d.jpg",
+        "source": "https://entronom.com/tr/urun-galerisi"
+      },
+      {
+        "src": "https://entronom.com/upload/158d1ceb5a7034.jpg",
+        "source": "https://entronom.com/tr/urun-galerisi"
+      }
+    ]
   }
 }
