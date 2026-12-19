@@ -36925,5 +36925,85 @@
       "en": "Electronic board design, PCB production and surface-mount assembly.",
       "sr": "Projektovanje elektronskih ploča, izrada štampanih ploča i površinska montaža."
     }
+  },
+  {
+    "name": "Şekeroğlu Plastik Ambalaj · Masterplast",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "OSB Büyük Kayacık Mah. Evrenköy Cad. No:21, Selçuklu, Konya",
+    "phone": "+90 332 239 16 16",
+    "email": "bilgi@sekeroglu.com.tr",
+    "website": "https://sekeroglu.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://sekeroglu.com.tr/writable/uploads/medias/images/enjeksiyon.png",
+    "services": {
+      "tr": "Enjeksiyonla plastik ambalaj, kapak ve kalıp üretimi.",
+      "en": "Injection-moulded plastic packaging, closures and mould manufacturing.",
+      "sr": "Proizvodnja plastične ambalaže brizganjem, zatvarača i kalupa."
+    }
+  },
+  {
+    "name": "MBT Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 13. Cad. No:6, Melikgazi, Kayseri",
+    "phone": "+90 530 138 77 09",
+    "email": "info@mbtplastik.com",
+    "website": "https://www.mbtplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.mbtplastik.com/yuklemeler/urun-gorselleri/hakkimizda-gorsel-800x448_1.jpeg",
+    "services": {
+      "tr": "Koruge boru bağlantı parçaları ve plastik muayene bacası bileşenleri üretimi.",
+      "en": "Manufactures corrugated pipe fittings and plastic inspection-chamber components.",
+      "sr": "Proizvodnja spojnica za korugovane cevi i plastičnih delova revizionih okana."
+    }
+  },
+  {
+    "name": "İnci İnox",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Hanlı Merkez Mah. 54. Sok. No:50, Arifiye, Sakarya",
+    "phone": "+90 264 270 18 87",
+    "email": "info@inciinox.com",
+    "website": "https://inciinox.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://inciinox.com/assets/img/about/172431047864597.jpeg",
+    "services": {
+      "tr": "Otel, restoran ve işletmeler için endüstriyel mutfak projelendirme ve paslanmaz ekipman imalatı.",
+      "en": "Commercial kitchen planning and stainless-steel equipment manufacturing for hotels, restaurants and businesses.",
+      "sr": "Projektovanje profesionalnih kuhinja i proizvodnja opreme od nerđajućeg čelika za hotele, restorane i firme."
+    }
+  },
+  {
+    "name": "Tera Form",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi",
+    "province": "Kayseri",
+    "district": "Hacılar",
+    "location": "Kayseri OSB, Karpuzsekisi Mah. 49. Cad. No:9/1, Hacılar, Kayseri",
+    "phone": "",
+    "email": "info@tera-form.com",
+    "website": "https://www.tera-form.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.tera-form.com/tema/img/slider/1.jpg",
+    "services": {
+      "tr": "Otomotiv, ambalaj ve beyaz eşya için enjeksiyonla teknik plastik parça üretimi.",
+      "en": "Manufactures injection-moulded technical plastic parts for automotive, packaging and appliances.",
+      "sr": "Proizvodnja tehničkih plastičnih delova brizganjem za auto-industriju, ambalažu i kućne aparate."
+    }
   }
 ]

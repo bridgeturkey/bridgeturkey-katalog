@@ -47175,5 +47175,53 @@
         "source": "https://entronom.com/tr/urun-galerisi"
       }
     ]
+  },
+  "sekeroglu plastik ambalaj · masterplast|sekeroglu.com.tr": {
+    "kind": "project",
+    "source": "https://sekeroglu.com.tr/tr/sayfalar/enjeksiyon",
+    "photos": [
+      {
+        "src": "https://sekeroglu.com.tr/writable/uploads/medias/images/enjeksiyon.png",
+        "source": "https://sekeroglu.com.tr/tr/sayfalar/enjeksiyon"
+      },
+      {
+        "src": "https://sekeroglu.com.tr/writable/uploads/medias/images/sptech_performans.png",
+        "source": "https://sekeroglu.com.tr/tr/sayfalar/enjeksiyon"
+      },
+      {
+        "src": "https://sekeroglu.com.tr/writable/uploads/medias/images/sptech_kontrol_sistemleri.png",
+        "source": "https://sekeroglu.com.tr/tr/sayfalar/enjeksiyon"
+      }
+    ]
+  },
+  "mbt plastik|mbtplastik.com": {
+    "kind": "project",
+    "source": "https://www.mbtplastik.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.mbtplastik.com/yuklemeler/urun-gorselleri/hakkimizda-gorsel-800x448_1.jpeg",
+        "source": "https://www.mbtplastik.com/hakkimizda"
+      }
+    ]
+  },
+  "inci inox|inciinox.com": {
+    "kind": "project",
+    "source": "https://inciinox.com/",
+    "photos": [
+      {
+        "src": "https://inciinox.com/assets/img/about/172431047864597.jpeg",
+        "source": "https://inciinox.com/"
+      }
+    ]
+  },
+  "tera form|tera-form.com": {
+    "kind": "project",
+    "source": "https://www.tera-form.com/",
+    "photos": [
+      {
+        "src": "https://www.tera-form.com/tema/img/slider/1.jpg",
+        "source": "https://www.tera-form.com/"
+      }
+    ]
   }
 }
