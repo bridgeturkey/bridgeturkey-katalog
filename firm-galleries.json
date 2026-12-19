@@ -46693,5 +46693,81 @@
         "source": "https://kreatifreklam.com.tr/isler"
       }
     ]
+  },
+  "ozgenler tekstil|ozgenlertekstil.com": {
+    "kind": "product",
+    "source": "https://www.ozgenlertekstil.com/",
+    "photos": [
+      {
+        "src": "https://510feeb7f2.clvaw-cdnwnd.com/8c0cb47c90987e79c042395448f3c32a/200000094-daafadaafc/WhatsApp%20Image%202026-04-03%20at%2016.30.31-0.webp?ph=510feeb7f2",
+        "source": "https://www.ozgenlertekstil.com/"
+      }
+    ]
+  },
+  "sever konfeksiyon|severkonfeksiyon.com.tr": {
+    "kind": "product",
+    "source": "https://severkonfeksiyon.com.tr/",
+    "photos": [
+      {
+        "src": "https://severkonfeksiyon.com.tr/sever2.jpg",
+        "source": "https://severkonfeksiyon.com.tr/"
+      },
+      {
+        "src": "https://severkonfeksiyon.com.tr/se2.jpg",
+        "source": "https://severkonfeksiyon.com.tr/"
+      }
+    ]
+  },
+  "modsoft bilisim|modsoftbilisim.com": {
+    "kind": "product",
+    "source": "https://www.modsoftbilisim.com/urunler/endustriyel-cozumler/uretim-yonetim-sistemi",
+    "photos": [
+      {
+        "src": "https://www.modsoftbilisim.com/img/services/ui/modsoft-uretim_yonetim_yazilimi-surec-yonetimi.webp",
+        "source": "https://www.modsoftbilisim.com/urunler/endustriyel-cozumler/uretim-yonetim-sistemi"
+      }
+    ]
+  },
+  "artware yazilim|artware.com.tr": {
+    "kind": "product",
+    "source": "https://artware.com.tr/projeler/artconnect-mrp-ii-mikro-entegre-uretim-takip-sistemi",
+    "photos": [
+      {
+        "src": "https://artware.com.tr/Uploads/artware-products/proj-mrp-02-uretim-cizelgesi-gantt.webp",
+        "source": "https://artware.com.tr/projeler/artconnect-mrp-ii-mikro-entegre-uretim-takip-sistemi"
+      }
+    ]
+  },
+  "torkdoor otomatik kapi|torkdoor.com.tr": {
+    "kind": "product",
+    "source": "https://www.torkdoor.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.torkdoor.com.tr/images/services/7618637803793-900-torkdoor-yana-kayar-bahce-kapi-motoru.jpg",
+        "source": "https://www.torkdoor.com.tr/"
+      },
+      {
+        "src": "https://www.torkdoor.com.tr/images/blog/7229611998611-541-fotoselli-cam-kapi.jpg",
+        "source": "https://www.torkdoor.com.tr/"
+      }
+    ]
+  },
+  "akbulut celik kapi|antalyacelikkapici.com.tr": {
+    "kind": "product",
+    "source": "https://antalyacelikkapici.com.tr/",
+    "photos": [
+      {
+        "src": "https://antalyacelikkapici.com.tr/wp-content/uploads/2025/08/515439906_122099778962932523_8099936713685094017_n.jpg",
+        "source": "https://antalyacelikkapici.com.tr/"
+      },
+      {
+        "src": "https://antalyacelikkapici.com.tr/wp-content/uploads/2025/08/Cift-acilir-kompozit-yuzey-kapilarimiz-12-891x1024.jpeg",
+        "source": "https://antalyacelikkapici.com.tr/"
+      },
+      {
+        "src": "https://antalyacelikkapici.com.tr/wp-content/uploads/2025/08/Kompozit-yuzey-yangina-yagmura-gunese-dayanikli-9.jpeg",
+        "source": "https://antalyacelikkapici.com.tr/"
+      }
+    ]
   }
 }

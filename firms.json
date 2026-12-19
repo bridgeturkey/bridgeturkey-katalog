@@ -36322,5 +36322,124 @@
       "sr": "Reljefna slova, reklamni piloni, oblaganje izloga i brendiranje vozila."
     },
     "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Özgenler Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Tokat",
+    "district": "Merkez",
+    "location": "Bedestenlioğlu OSB Mah. 2. Kısım 5. Cad. No:7/2, Merkez, Tokat",
+    "phone": "+90 540 060 28 60",
+    "email": "info@ozgenlertekstil.com",
+    "website": "https://www.ozgenlertekstil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://510feeb7f2.clvaw-cdnwnd.com/8c0cb47c90987e79c042395448f3c32a/200000094-daafadaafc/WhatsApp%20Image%202026-04-03%20at%2016.30.31-0.webp?ph=510feeb7f2",
+    "services": {
+      "tr": "Tekstil ve hazır giyim imalatı.",
+      "en": "Textile and ready-to-wear manufacturing.",
+      "sr": "Proizvodnja tekstila i konfekcije."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Sever Konfeksiyon",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Uşak–Sivaslı Yolu 8. km, Merkez, Uşak",
+    "phone": "+90 276 234 01 20",
+    "email": "info@severkonfeksiyon.com.tr",
+    "website": "https://severkonfeksiyon.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://severkonfeksiyon.com.tr/sever2.jpg",
+    "services": {
+      "tr": "Tekstil boyama, baskı, konfeksiyon ve ev tekstili üretimi.",
+      "en": "Textile dyeing and printing, garment making and home textile manufacturing.",
+      "sr": "Bojenje i štampa tekstila, konfekcija i proizvodnja kućnog tekstila."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Modsoft Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "Balıkesir",
+    "location": "Balıkesir Üniversitesi Teknoloji Geliştirme Bölgesi, Kat:2 No:15, Balıkesir",
+    "phone": "+90 266 241 95 87",
+    "email": "",
+    "website": "https://www.modsoftbilisim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.modsoftbilisim.com/img/services/ui/modsoft-uretim_yonetim_yazilimi-surec-yonetimi.webp",
+    "services": {
+      "tr": "İş emri, üretim süreci ve kalite kontrol takibi için yazılım.",
+      "en": "Software for work orders, shop-floor processes and quality control tracking.",
+      "sr": "Softver za radne naloge, proizvodne procese i praćenje kontrole kvaliteta."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Artware Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Esas Aeropark İş Merkezi, Osmanlı Blv. No:11/A-28, Pendik, İstanbul",
+    "phone": "+90 216 251 67 57",
+    "email": "info@artware.com.tr",
+    "website": "https://artware.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://artware.com.tr/Uploads/artware-products/proj-mrp-02-uretim-cizelgesi-gantt.webp",
+    "services": {
+      "tr": "Üretim çizelgeleme, iş emri ve kapasite takibi için ArtConnect MRP II yazılımı.",
+      "en": "ArtConnect MRP II software for production scheduling, work orders and capacity tracking.",
+      "sr": "ArtConnect MRP II softver za planiranje proizvodnje, radne naloge i praćenje kapaciteta."
+    },
+    "sector_sr": "IT i tehnologija"
+  },
+  {
+    "name": "Torkdoor Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Fevziçakmak Mah. Gülistan Cad. No:120N, Selçuklu, Konya",
+    "phone": "+90 332 346 01 41",
+    "email": "torkdoor@gmail.com",
+    "website": "https://www.torkdoor.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.torkdoor.com.tr/images/services/7618637803793-900-torkdoor-yana-kayar-bahce-kapi-motoru.jpg",
+    "services": {
+      "tr": "Yana kayar bahçe kapısı motorları ve fotoselli kapı sistemleri.",
+      "en": "Sliding gate motors and automatic doors with photocell sensors.",
+      "sr": "Motori za klizne kapije i automatska vrata sa fotoćelijama."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Akbulut Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Habipler Mah. 5608 Sok. No:6A1 (26.), Sütçüler, Kepez, Antalya",
+    "phone": "+90 539 692 00 51",
+    "email": "info@antalyacelikkapici.com.tr",
+    "website": "https://antalyacelikkapici.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://antalyacelikkapici.com.tr/wp-content/uploads/2025/08/515439906_122099778962932523_8099936713685094017_n.jpg",
+    "services": {
+      "tr": "Çelik kapı, bina giriş kapısı ve kompozit yüzeyli kapı çeşitleri.",
+      "en": "Steel doors, building entrance doors and composite-faced door models.",
+      "sr": "Čelična vrata, ulazna vrata za zgrade i modeli vrata sa kompozitnom oblogom."
+    },
+    "sector_sr": "Vrata"
   }
 ]
