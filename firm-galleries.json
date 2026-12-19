@@ -46769,5 +46769,97 @@
         "source": "https://antalyacelikkapici.com.tr/"
       }
     ]
+  },
+  "kozlu un ve gida|kozlu.com.tr": {
+    "kind": "product",
+    "source": "https://www.kozlu.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kozlu.com.tr/media/kozlu/corporate-film-facade-dec03.webp",
+        "source": "https://www.kozlu.com.tr/"
+      },
+      {
+        "src": "https://www.kozlu.com.tr/media/kozlu/kozlu-home-hero-1202-poster-v2.webp",
+        "source": "https://www.kozlu.com.tr/"
+      }
+    ]
+  },
+  "yelmenler un ve yem|yelmenler.com": {
+    "kind": "product",
+    "source": "https://yelmenler.com/index.html",
+    "photos": [
+      {
+        "src": "https://yelmenler.com/img/fabrika-1.jpg",
+        "source": "https://yelmenler.com/index.html"
+      },
+      {
+        "src": "https://yelmenler.com/img/fabrika-3.jpg",
+        "source": "https://yelmenler.com/index.html"
+      },
+      {
+        "src": "https://yelmenler.com/img/fabrika-5.png",
+        "source": "https://yelmenler.com/index.html"
+      }
+    ]
+  },
+  "nevpolimer geri donusum|nevpolimer.com": {
+    "kind": "product",
+    "source": "https://nevpolimer.com/tesislerimiz/",
+    "photos": [
+      {
+        "src": "https://nevpolimer.com/wp-content/uploads/2024/11/IMG-20241128-WA0020.jpg",
+        "source": "https://nevpolimer.com/tesislerimiz/"
+      },
+      {
+        "src": "https://nevpolimer.com/wp-content/uploads/2024/11/IMG-20241128-WA0005.jpg",
+        "source": "https://nevpolimer.com/tesislerimiz/"
+      },
+      {
+        "src": "https://nevpolimer.com/wp-content/uploads/2024/11/IMG-20241128-WA0006.jpg",
+        "source": "https://nevpolimer.com/tesislerimiz/"
+      }
+    ]
+  },
+  "sevsan un|sevsanun.com.tr": {
+    "kind": "product",
+    "source": "https://sevsanun.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://sevsanun.com.tr/assets/img/galeri/37.jpg",
+        "source": "https://sevsanun.com.tr/galeri"
+      },
+      {
+        "src": "https://sevsanun.com.tr/assets/img/galeri/02.jpg",
+        "source": "https://sevsanun.com.tr/galeri"
+      },
+      {
+        "src": "https://sevsanun.com.tr/assets/img/galeri/03.jpg",
+        "source": "https://sevsanun.com.tr/galeri"
+      }
+    ]
+  },
+  "simav un|simavun.com": {
+    "kind": "product",
+    "source": "https://www.simavun.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/e94e82_deea369e488b4e128393e60e7f87e6dc~mv2.jpeg/v1/fill/w_488,h_640,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202025-05-17%20at%2021_04_20.jpeg",
+        "source": "https://www.simavun.com/"
+      }
+    ]
+  },
+  "ototrim panel|ototrim.com": {
+    "kind": "product",
+    "source": "https://ototrim.com/",
+    "photos": [
+      {
+        "src": "https://ototrim.com/Content/Gorsel/86d3ac51ee3846dba2bf5c0e971d6e80.jpg",
+        "source": "https://ototrim.com/"
+      },
+      {
+        "src": "https://ototrim.com/Content/Gorsel/39e4c9f1139b44b0a4b95a79279d36e5.jpg",
+        "source": "https://ototrim.com/"
+      }
+    ]
   }
 }

@@ -36441,5 +36441,120 @@
       "sr": "Čelična vrata, ulazna vrata za zgrade i modeli vrata sa kompozitnom oblogom."
     },
     "sector_sr": "Vrata"
+  },
+  {
+    "name": "Kozlu Un ve Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Amasya",
+    "district": "Suluova",
+    "location": "Hacı Hayta Mah. İstiklal Cad. No:611, Suluova, Amasya",
+    "phone": "+90 358 218 55 95",
+    "email": "info@kozlu.com.tr",
+    "website": "https://www.kozlu.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.kozlu.com.tr/media/kozlu/corporate-film-facade-dec03.webp",
+    "services": {
+      "tr": "Buğday unu, yem ve yumurta üretimi.",
+      "en": "Production of wheat flour, animal feed and eggs.",
+      "sr": "Proizvodnja pšeničnog brašna, stočne hrane i jaja."
+    }
+  },
+  {
+    "name": "Yelmenler Un ve Yem",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Çorum",
+    "district": "Sungurlu",
+    "location": "Sunguroğlu, Ankara Asfaltı 4. km, Sungurlu, Çorum",
+    "phone": "+90 534 426 83 75",
+    "email": "info@yelmenler.com",
+    "website": "https://yelmenler.com/index.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://yelmenler.com/img/fabrika-1.jpg",
+    "services": {
+      "tr": "Buğday unu ve yem üretimi.",
+      "en": "Production of wheat flour and animal feed.",
+      "sr": "Proizvodnja pšeničnog brašna i stočne hrane."
+    }
+  },
+  {
+    "name": "Nevpolimer Geri Dönüşüm",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. Hüdai Cad. Geri Dönüşüm Tesisi No:167, Karatay, Konya",
+    "phone": "+90 332 342 06 46",
+    "email": "info@nevpolimer.com",
+    "website": "https://nevpolimer.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://nevpolimer.com/wp-content/uploads/2024/11/IMG-20241128-WA0020.jpg",
+    "services": {
+      "tr": "Polietilen atıkların geri dönüşümü ve plastik granül hammadde üretimi.",
+      "en": "Polyethylene waste recycling and production of plastic granules.",
+      "sr": "Reciklaža polietilenskog otpada i proizvodnja plastičnih granula."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Şevsan Un",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Ankara",
+    "location": "1. Organize Sanayi Bölgesi, Avrupa Hun Cad. No:2, Ankara",
+    "phone": "+90 312 267 13 27",
+    "email": "",
+    "website": "https://sevsanun.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://sevsanun.com.tr/assets/img/galeri/37.jpg",
+    "services": {
+      "tr": "Fırıncılık ve diğer kullanım alanları için özel amaçlı buğday unu üretimi.",
+      "en": "Manufactures specialty wheat flour for baking and other uses.",
+      "sr": "Proizvodi namensko pšenično brašno za pekarstvo i druge namene."
+    }
+  },
+  {
+    "name": "Simav Un",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Kütahya",
+    "district": "Simav",
+    "location": "Yemişli Köyü, Simav–Harmancık Yolu, Simav, Kütahya",
+    "phone": "+90 533 463 48 88",
+    "email": "",
+    "website": "https://www.simavun.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/e94e82_deea369e488b4e128393e60e7f87e6dc~mv2.jpeg/v1/fill/w_488,h_640,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202025-05-17%20at%2021_04_20.jpeg",
+    "services": {
+      "tr": "Fırınlar, pastaneler ve ev kullanımı için buğday unu üretimi.",
+      "en": "Produces wheat flour for bakeries, pastry shops and home use.",
+      "sr": "Proizvodi pšenično brašno za pekare, poslastičarnice i domaćinstva."
+    }
+  },
+  {
+    "name": "Ototrim Panel",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Fethiye OSB Mah. Turkuaz Cad. No:28, Nilüfer, Bursa",
+    "phone": "+90 224 243 81 40",
+    "email": "info@ototrim.com",
+    "website": "https://ototrim.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://ototrim.com/Content/Gorsel/86d3ac51ee3846dba2bf5c0e971d6e80.jpg",
+    "services": {
+      "tr": "Araç içi kapı panosu, tavan döşemesi ve güneş siperliği üretimi.",
+      "en": "Manufactures vehicle door trim panels, headliners and sun visors.",
+      "sr": "Proizvodi obloge vrata, unutrašnje krovne obloge i štitnike od sunca za vozila."
+    },
+    "sector_sr": "Automobilska industrija i transport"
   }
 ]
