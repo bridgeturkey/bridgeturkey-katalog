@@ -35603,5 +35603,120 @@
       "sr": "Proizvodnja kuhinjske opreme od nerđajućeg čelika, rashladnih vitrina i servisnih elemenata."
     },
     "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Yılmaz Un · Niksar",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Tokat",
+    "district": "Niksar",
+    "location": "Tokat Yolu, Haydarbey Köyü Mevkii, Niksar, Tokat",
+    "phone": "+90 356 533 73 91",
+    "email": "",
+    "website": "https://www.yilmazkardesler.com.tr/markalar/yilmaz-un/105/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.yilmazkardesler.com.tr/Upload/GenelResim/b_15201715345627.jpg",
+    "services": {
+      "tr": "Buğday unu üretimi ve un fabrikası.",
+      "en": "Wheat flour milling and production.",
+      "sr": "Mlevenje pšenice i proizvodnja brašna."
+    }
+  },
+  {
+    "name": "Çamoğlu Un",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Nevşehir",
+    "district": "Avanos",
+    "location": "Çalış-Aşağı Mah., Ankara Yolu, Avanos, Nevşehir",
+    "phone": "+90 384 571 25 15",
+    "email": "info@camogluun.com.tr",
+    "website": "https://camogluun.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://camogluun.com.tr/depo/bazig%C3%B6rseller/1_4MTI.jpg",
+    "services": {
+      "tr": "Ekmeklik ve bisküvilik buğday unu ile kepek üretimi.",
+      "en": "Produces wheat flour for bread and biscuits, as well as bran.",
+      "sr": "Proizvodnja pšeničnog brašna za hleb i keks, kao i mekinja."
+    }
+  },
+  {
+    "name": "Salur Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Esenler Cad. No:42, Büsan OSB, Karatay, Konya",
+    "phone": "+90 552 408 32 22",
+    "email": "info@salurmakine.com",
+    "website": "https://salurmakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://salurmakine.com/images/fotogaleri/bdf1f91618.webp",
+    "services": {
+      "tr": "Geri dönüşüm için balya presleri ve konveyör bantları üretimi.",
+      "en": "Manufactures baling presses and belt conveyors for recycling.",
+      "sr": "Proizvodnja presa za baliranje i trakastih transportera za reciklažu."
+    }
+  },
+  {
+    "name": "TE Teknik Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Meriç Mah. 5747 Sok. No:47/1, M.T.K. Sitesi, Bornova, İzmir",
+    "phone": "+90 232 431 01 38",
+    "email": "info@teknikelectronics.com",
+    "website": "https://www.teknikelectronics.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.teknikelectronics.com/wp-content/uploads/2018/10/pcb-baski-devre-smd-dizgi-ve-montaj-izmir-istanbul-ankara-2019-01.jpg",
+    "services": {
+      "tr": "Elektronik kart prototipleme, SMD ve THT dizgi hizmetleri.",
+      "en": "Electronic board prototyping and SMD and THT assembly services.",
+      "sr": "Izrada prototipova elektronskih ploča i usluge SMD i THT montaže."
+    }
+  },
+  {
+    "name": "SGR Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Büsan Özel Organize Sanayi, 10645. Sok. No:9, Karatay, Konya",
+    "phone": "+90 332 345 25 87",
+    "email": "info@sgrendustriyel.com.tr",
+    "website": "https://www.sgrendustriyel.com.tr/main.php?lang=tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.sgrendustriyel.com.tr/admin/pages/upload/s-9173-2060-12-05-2025.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları için yedek parça; brülör ve fritöz sepeti üretimi.",
+      "en": "Makes spare parts for commercial kitchen equipment, including burners and fryer baskets.",
+      "sr": "Proizvodi rezervne delove za profesionalne kuhinje, uključujući gorionike i korpe za friteze."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Konya Saksı İmalatı",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Konya",
+    "location": "Konya",
+    "phone": "+90 532 570 28 43",
+    "email": "musteriteklifi@gmail.com",
+    "website": "https://www.konyasaksi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRKdkCxZeMnMOLBxbI52QqkDdKUf_jDtMqR6meUt9X36g5UJs5RxgBd1Wkb2tk4R0yyM-i1-S_AInESUjVKCh2WlDmr5C0pyi4cZWts58z4wDXH_VZTCsWsuAtONouIeBua-UwRY_jdLYdeGPC6mG4IVbqBQPca_AsGmXji-BrQJ8qfNo5SLlKcT0hfg/s1600/saksi-imalat-fabrikasi-uretim-gorselleri-ctp-fiber-kompozit-buyuk-ebatli-saksi-calismalari%20%2813%29.jpg",
+    "services": {
+      "tr": "İç ve dış mekân için cam elyaf takviyeli polyester saksı üretimi.",
+      "en": "Makes glass-fibre-reinforced polyester planters for indoor and outdoor use.",
+      "sr": "Proizvodnja unutrašnjih i spoljašnjih saksija od poliestera ojačanog staklenim vlaknima."
+    },
+    "sector_sr": "Plastika i kućni proizvodi"
   }
 ]
