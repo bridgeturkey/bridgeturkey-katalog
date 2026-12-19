@@ -35483,5 +35483,125 @@
       "en": "Pergolas, retractable awnings, terrace blinds and vertical shading systems.",
       "sr": "Pergole, zglobne tende, terasne zavese i vertikalni sistemi za zasenu."
     }
+  },
+  {
+    "name": "Afes Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Isparta",
+    "district": "Gönen",
+    "location": "Baladız Mah. Süleyman Demirel OSB, 101. Cad. No:8, Gönen, Isparta",
+    "phone": "+90 246 502 19 74",
+    "email": "info@afesmarble.com",
+    "website": "https://www.afesmarble.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.afesmarble.com/themes/remakes/img/slider/slider2.jpg?v=1649445027",
+    "services": {
+      "tr": "Mermer ocağı ve doğal taş işleme tesisi.",
+      "en": "Marble quarrying and natural stone processing.",
+      "sr": "Vađenje mermera i obrada prirodnog kamena."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Şenaydın Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Burdur",
+    "district": "Çeltikçi",
+    "location": "Konak Mah. 14. Sok. No:11, Çeltikçi, Burdur",
+    "phone": "+90 248 711 28 08",
+    "email": "info@senaydinmarble.com",
+    "website": "https://senaydinmarble.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://senaydinmarble.com/upload/kurumsal/factory_783d19fc3f.jpg",
+    "services": {
+      "tr": "Mermer, traverten ve Limra doğal taş üretimi.",
+      "en": "Production of marble, travertine and Limra natural stone.",
+      "sr": "Proizvodnja mermera, travertina i prirodnog kamena Limra."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Yeşilova Mermer Grubu",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Burdur",
+    "district": "Merkez",
+    "location": "Burç Mah. Namık Kemal Cad. Küçükkaya Apt. No:15/17, Merkez, Burdur",
+    "phone": "+90 248 678 68 80",
+    "email": "info@yesilovamermer.com.tr",
+    "website": "https://yesilovamarble.com/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://yesilovamarble.com/upload/kurumsal/_0a07f6a2a4.jpg.webp",
+    "services": {
+      "tr": "Mermer, traverten ve kireç taşı ocağı işletmeciliği.",
+      "en": "Quarrying of marble, travertine and limestone.",
+      "sr": "Eksploatacija mermera, travertina i krečnjaka."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Epronx Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Kenitra Cad. A Blok No:6/C, Karatay, Konya",
+    "phone": "+90 332 345 26 17",
+    "email": "info@epronx.com.tr",
+    "website": "https://www.epronx.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.epronx.com.tr/dosya/urun/buyuk/13360a08d03adaa7beb077508a709ac2.jpg",
+    "services": {
+      "tr": "Alçak gerilim dağıtım, kompanzasyon ve motor kontrol panoları üretimi.",
+      "en": "Manufactures low-voltage distribution, power-factor correction and motor control panels.",
+      "sr": "Proizvodnja niskonaponskih razvodnih ormara, ormara za kompenzaciju i upravljanje motorima."
+    },
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Optima Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Sıla Cad. No:49/D, Karatay, Konya",
+    "phone": "+90 332 323 28 95",
+    "email": "info@optimaelectrical.com.tr",
+    "website": "https://optimaelectrical.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://optimaelectrical.com.tr/media/1280/450/1/media/2026/01/optimaelectrical-0-2-1768316711.jpeg",
+    "services": {
+      "tr": "Elektrik panosu imalatı, endüstriyel otomasyon ve elektrik projeleri.",
+      "en": "Electrical panel manufacturing, industrial automation and electrical installation projects.",
+      "sr": "Proizvodnja elektroormara, industrijska automatizacija i projekti elektroinstalacija."
+    },
+    "sector_sr": "Rasveta i elektrika"
+  },
+  {
+    "name": "Nurs Krom",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Fevzipaşa Mah. Turhan Cemal Beriker Blv. No:442/A, Seyhan, Adana",
+    "phone": "+90 322 428 18 09",
+    "email": "nurs@nurskrom.com.tr",
+    "website": "https://nurskrom.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://nurskrom.com.tr/images/phocagallery/duzgun/thumbs/phoca_thumb_l_q8.jpg",
+    "services": {
+      "tr": "Paslanmaz çelik mutfak ekipmanları, soğutmalı teşhir ve servis üniteleri üretimi.",
+      "en": "Manufactures stainless-steel kitchen equipment, refrigerated display cases and serving units.",
+      "sr": "Proizvodnja kuhinjske opreme od nerđajućeg čelika, rashladnih vitrina i servisnih elemenata."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
   }
 ]

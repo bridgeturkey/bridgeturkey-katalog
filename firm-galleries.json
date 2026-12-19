@@ -45979,5 +45979,105 @@
         "source": "https://www.byroyaltentesistemleri.com/galeri"
       }
     ]
+  },
+  "afes mermer|afesmarble.com": {
+    "kind": "project",
+    "source": "https://www.afesmarble.com/",
+    "photos": [
+      {
+        "src": "https://www.afesmarble.com/themes/remakes/img/slider/slider2.jpg?v=1649445027",
+        "source": "https://www.afesmarble.com/"
+      },
+      {
+        "src": "https://www.afesmarble.com/themes/remakes/img/slider/slider3.jpg?v=1649445027",
+        "source": "https://www.afesmarble.com/"
+      },
+      {
+        "src": "https://www.afesmarble.com/themes/remakes/img/slider/slider5.jpg?v=1649445027",
+        "source": "https://www.afesmarble.com/"
+      }
+    ]
+  },
+  "senaydin mermer|senaydinmarble.com": {
+    "kind": "project",
+    "source": "https://senaydinmarble.com/tr/factory",
+    "photos": [
+      {
+        "src": "https://senaydinmarble.com/upload/kurumsal/factory_783d19fc3f.jpg",
+        "source": "https://senaydinmarble.com/tr/factory"
+      },
+      {
+        "src": "https://senaydinmarble.com/upload/kurumsal/factory_d6a10f3767.jpg",
+        "source": "https://senaydinmarble.com/tr/factory"
+      },
+      {
+        "src": "https://senaydinmarble.com/upload/kurumsal/factory_2773e41442.jpg",
+        "source": "https://senaydinmarble.com/tr/factory"
+      },
+      {
+        "src": "https://senaydinmarble.com/upload/kurumsal/factory_0ad236f0cb.jpg",
+        "source": "https://senaydinmarble.com/tr/factory"
+      }
+    ]
+  },
+  "yesilova mermer grubu|yesilovamarble.com": {
+    "kind": "project",
+    "source": "https://yesilovamarble.com/tr/corporate/hakkimizda",
+    "photos": [
+      {
+        "src": "https://yesilovamarble.com/upload/kurumsal/_0a07f6a2a4.jpg.webp",
+        "source": "https://yesilovamarble.com/tr/corporate/hakkimizda"
+      },
+      {
+        "src": "https://yesilovamarble.com/upload/kurumsal/_aee0b1e55c.jpg.webp",
+        "source": "https://yesilovamarble.com/tr/corporate/hakkimizda"
+      }
+    ]
+  },
+  "epronx elektrik|epronx.com.tr": {
+    "kind": "product",
+    "source": "https://www.epronx.com.tr/tr/urunler/Urunler",
+    "photos": [
+      {
+        "src": "https://www.epronx.com.tr/dosya/urun/buyuk/13360a08d03adaa7beb077508a709ac2.jpg",
+        "source": "https://www.epronx.com.tr/tr/urunler/Urunler"
+      },
+      {
+        "src": "https://www.epronx.com.tr/dosya/urun/buyuk/6f3bec64c539c0c95b3611637bb07dec.jpg",
+        "source": "https://www.epronx.com.tr/tr/urunler/Urunler"
+      },
+      {
+        "src": "https://www.epronx.com.tr/dosya/urun/buyuk/6bb3cd7e162ac3047d28355320ecba08.jpg",
+        "source": "https://www.epronx.com.tr/tr/urunler/Urunler"
+      }
+    ]
+  },
+  "optima elektrik|optimaelectrical.com.tr": {
+    "kind": "project",
+    "source": "https://optimaelectrical.com.tr/projeler/proje-3",
+    "photos": [
+      {
+        "src": "https://optimaelectrical.com.tr/media/1280/450/1/media/2026/01/optimaelectrical-0-2-1768316711.jpeg",
+        "source": "https://optimaelectrical.com.tr/projeler/proje-3"
+      }
+    ]
+  },
+  "nurs krom|nurskrom.com.tr": {
+    "kind": "product",
+    "source": "https://nurskrom.com.tr/index.php/imalat",
+    "photos": [
+      {
+        "src": "https://nurskrom.com.tr/images/phocagallery/duzgun/thumbs/phoca_thumb_l_q8.jpg",
+        "source": "https://nurskrom.com.tr/index.php/imalat"
+      },
+      {
+        "src": "https://nurskrom.com.tr/images/phocagallery/duzgun/thumbs/phoca_thumb_l_q6.jpg",
+        "source": "https://nurskrom.com.tr/index.php/imalat"
+      },
+      {
+        "src": "https://nurskrom.com.tr/images/phocagallery/duzgun/thumbs/phoca_thumb_l_q11.jpg",
+        "source": "https://nurskrom.com.tr/index.php/imalat"
+      }
+    ]
   }
 }
