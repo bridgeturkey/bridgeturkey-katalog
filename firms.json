@@ -34891,5 +34891,118 @@
       "sr": "Proizvodnja standardnih i prilagođenih polipropilenskih džambo vreća (FIBC) za industriju."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Hayranoğlu CNC",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Çorum",
+    "location": "Pınarçay Organize Sanayi Bölgesi, Merkez, Çorum",
+    "phone": "+90 364 224 23 06",
+    "email": "iletisim@hayranoglucnc.com",
+    "website": "https://www.hayranoglucnc.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hayranoglucnc.com/images/latest-projects/b.png",
+    "services": {
+      "tr": "CNC tornalama, frezeleme ve talaşlı parça imalatı.",
+      "en": "CNC turning, milling and machined part production.",
+      "sr": "CNC struganje, glodanje i izrada mašinski obrađenih delova."
+    }
+  },
+  {
+    "name": "Emek Tuğla",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Sinop",
+    "location": "Boyabat–Kastamonu Yolu 5. km, Osman Köyü Mevkii, Boyabat, Sinop",
+    "phone": "+90 368 335 64 20",
+    "email": "emektugla@gmail.com",
+    "website": "https://emektugla.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emektugla.com.tr/upload/2/20180508-102608.jpg",
+    "services": {
+      "tr": "Boyabat tesisinde yapı tuğlası üretimi.",
+      "en": "Building brick production at the Boyabat plant.",
+      "sr": "Proizvodnja građevinske opeke u pogonu u Boyabatu."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Eymir Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Sivas",
+    "location": "Çarşıbaşı Mah. Bed. Doğruyol Sok. No:2, Merkez, Sivas",
+    "phone": "+90 346 225 43 48",
+    "email": "info@eymircelikkapi.com.tr",
+    "website": "https://www.eymircelikkapi.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eymircelikkapi.com.tr/wp-content/uploads/2021/02/26.jpeg",
+    "services": {
+      "tr": "Çelik kapı showroomu, satış ve montaj hizmeti.",
+      "en": "Steel door showroom, sales and installation.",
+      "sr": "Salon, prodaja i ugradnja čeličnih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "SFT Alüminyum Ve Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Sivas",
+    "location": "4 Eylül Küçük Sanayi Sitesi 43/A Blok No:15, Merkez, Sivas",
+    "phone": "+90 346 226 17 14",
+    "email": "",
+    "website": "https://sftyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sftyapi.com/uploads/b/kapiotomatik-261105-4128758d22.webp",
+    "services": {
+      "tr": "Fotoselli, seksiyonel ve endüstriyel otomatik kapıların satışı, montajı ve servisi.",
+      "en": "Sales, installation and servicing of sensor-operated, sectional and industrial automatic doors.",
+      "sr": "Prodaja, ugradnja i servis senzorskih, sekcionih i industrijskih automatskih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "Özlem 3 Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Sivas",
+    "location": "Gültepe Mah. 19. Sanayi Sok. Özdemir Sitesi A Blok No:15, Merkez, Sivas",
+    "phone": "+90 543 232 30 62",
+    "email": "",
+    "website": "https://ozlem3otomatikkapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozlem3otomatikkapi.com/uploads/b/sonreferans-261102-a5a2a16232.webp",
+    "services": {
+      "tr": "Otomatik kepenk, garaj kapısı, bariyer ve fotoselli kapı montajı ile servis hizmeti.",
+      "en": "Installation and servicing of automatic shutters, garage doors, barriers and sensor-operated doors.",
+      "sr": "Ugradnja i servis automatskih roletni, garažnih vrata, rampi i senzorskih vrata."
+    },
+    "sector_sr": "Vrata"
+  },
+  {
+    "name": "CB Yapı Otomasyon · Sivas Panjur",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "province": "Sivas",
+    "location": "Gültepe Mah. 4 Eylül Sanayi Sitesi 11. Sanayi Sok. No:29, Merkez, Sivas",
+    "phone": "+90 346 226 28 98",
+    "email": "info@sivaspanjur.com",
+    "website": "https://www.sivaspanjur.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sivaspanjur.com/icerik/uploads/2021/01/sivas-garaj-kapisi.jpg",
+    "services": {
+      "tr": "Otomatik kepenk, panjur ve kapı sistemlerinin imalatı ve montajı.",
+      "en": "Manufacture and installation of automatic shutters, blinds and door systems.",
+      "sr": "Izrada i ugradnja automatskih roletni, žaluzina i sistema vrata."
+    },
+    "sector_sr": "Vrata"
   }
 ]

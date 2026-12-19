@@ -45457,5 +45457,113 @@
         "source": "https://www.akepak.com/galeri/"
       }
     ]
+  },
+  "hayranoglu cnc|hayranoglucnc.com": {
+    "kind": "project",
+    "source": "https://www.hayranoglucnc.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.hayranoglucnc.com/images/latest-projects/b.png",
+        "source": "https://www.hayranoglucnc.com/galeri.html"
+      },
+      {
+        "src": "https://www.hayranoglucnc.com/images/latest-projects/a.png",
+        "source": "https://www.hayranoglucnc.com/galeri.html"
+      },
+      {
+        "src": "https://www.hayranoglucnc.com/images/latest-projects/a8.png",
+        "source": "https://www.hayranoglucnc.com/galeri.html"
+      }
+    ]
+  },
+  "emek tugla|emektugla.com.tr": {
+    "kind": "project",
+    "source": "https://emektugla.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://emektugla.com.tr/upload/2/20180508-102608.jpg",
+        "source": "https://emektugla.com.tr/galeri"
+      },
+      {
+        "src": "https://emektugla.com.tr/upload/2/kapali-ve-acik-kasa-uzun-tir.jpg",
+        "source": "https://emektugla.com.tr/galeri"
+      },
+      {
+        "src": "https://emektugla.com.tr/upload/3/20180322-180712-2.jpg",
+        "source": "https://emektugla.com.tr/galeri"
+      }
+    ]
+  },
+  "eymir celik kapi|eymircelikkapi.com.tr": {
+    "kind": "product",
+    "source": "https://www.eymircelikkapi.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.eymircelikkapi.com.tr/wp-content/uploads/2021/02/26.jpeg",
+        "source": "https://www.eymircelikkapi.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.eymircelikkapi.com.tr/wp-content/uploads/2021/02/21.jpeg",
+        "source": "https://www.eymircelikkapi.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.eymircelikkapi.com.tr/wp-content/uploads/2021/02/16.jpeg",
+        "source": "https://www.eymircelikkapi.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "sft aluminyum ve otomasyon|sftyapi.com": {
+    "kind": "project",
+    "source": "https://sftyapi.com/galeri",
+    "photos": [
+      {
+        "src": "https://sftyapi.com/uploads/b/kapiotomatik-261105-4128758d22.webp",
+        "source": "https://sftyapi.com/galeri"
+      },
+      {
+        "src": "https://sftyapi.com/uploads/b/sivastaotokapi-261105-bb4cabf1e0.webp",
+        "source": "https://sftyapi.com/galeri"
+      },
+      {
+        "src": "https://sftyapi.com/uploads/b/acilirkapi-261105-e92185cd82.webp",
+        "source": "https://sftyapi.com/galeri"
+      }
+    ]
+  },
+  "ozlem 3 otomatik kapi|ozlem3otomatikkapi.com": {
+    "kind": "project",
+    "source": "https://ozlem3otomatikkapi.com/galeri/calismalarimizdan-goruntuler",
+    "photos": [
+      {
+        "src": "https://ozlem3otomatikkapi.com/uploads/b/sonreferans-261102-a5a2a16232.webp",
+        "source": "https://ozlem3otomatikkapi.com/galeri/calismalarimizdan-goruntuler"
+      },
+      {
+        "src": "https://ozlem3otomatikkapi.com/uploads/b/sonreferans-261102-73fa648c11.webp",
+        "source": "https://ozlem3otomatikkapi.com/galeri/calismalarimizdan-goruntuler"
+      },
+      {
+        "src": "https://ozlem3otomatikkapi.com/uploads/b/sonreferans-261102-46acb1e2b7.webp",
+        "source": "https://ozlem3otomatikkapi.com/galeri/calismalarimizdan-goruntuler"
+      }
+    ]
+  },
+  "cb yapi otomasyon · sivas panjur|sivaspanjur.com": {
+    "kind": "project",
+    "source": "https://www.sivaspanjur.com/referanslar/",
+    "photos": [
+      {
+        "src": "https://www.sivaspanjur.com/icerik/uploads/2021/01/sivas-garaj-kapisi.jpg",
+        "source": "https://www.sivaspanjur.com/referanslar/"
+      },
+      {
+        "src": "https://www.sivaspanjur.com/icerik/uploads/2021/01/sivas-kepenk-kapi.jpg",
+        "source": "https://www.sivaspanjur.com/referanslar/"
+      },
+      {
+        "src": "https://www.sivaspanjur.com/icerik/uploads/2021/01/sivas-panjur-pencere.jpg",
+        "source": "https://www.sivaspanjur.com/referanslar/"
+      }
+    ]
   }
 }
