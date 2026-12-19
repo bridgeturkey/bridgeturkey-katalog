@@ -1348,7 +1348,12 @@ rfCatalogJson('firms.json',d=>Array.isArray(d)&&typeof d[0]?.name==='string').th
  if(selectedSector&&guideSector&&location.hash==='#firms-section'){
   requestAnimationFrame(()=>$('firms-section').scrollIntoView({block:'start',behavior:'instant'}));
  }}).catch(()=>{rfLoadState='failed';rfLoadNotice();});
-$('q').addEventListener('input',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards();drawSuggestions()});$('sector').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{lang=order[(order.indexOf(lang)+1)%3];selectedSector='';applyLanguage()});
+$('q').addEventListener('input',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector='';$('sector').value='';renderCategories();renderCards();drawSuggestions()});$('sector').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedSector=$('sector').value;renderCategories();renderCards();if(selectedSector&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:'smooth',block:'start'}),50)});$('province').addEventListener('change',()=>{selectedSearchFirm=null;showAllFirms=false;selectedProvince=$('province').value;renderCards();if(selectedProvince&&!rotaPicking())setTimeout(()=>$('firms-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),50)});$('lang').addEventListener('click',()=>{
+ const key=Object.keys(SECTOR_LABELS[lang]).find(key=>SECTOR_LABELS[lang][key]===selectedSector);
+ lang=order[(order.indexOf(lang)+1)%3];
+ selectedSector=key?SECTOR_LABELS[lang][key]:'';
+ applyLanguage();
+});
 rfPackageInit();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js?v=72',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
 </script>
