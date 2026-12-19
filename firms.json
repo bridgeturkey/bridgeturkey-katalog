@@ -35951,5 +35951,124 @@
       "en": "Bespoke home and commercial furniture, contract manufacturing and lacquer finishing.",
       "sr": "Nameštaj po meri za stambene i poslovne prostore, uslužna proizvodnja i lakiranje."
     }
+  },
+  {
+    "name": "Kvc Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Kale Mah. 290 Sok. No:21, Pamukkale, Denizli",
+    "phone": "+90 536 390 50 24",
+    "email": "info@kvctextile.com",
+    "website": "https://www.kvctextile.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.kvctextile.com/dosyalar/menu/5/menu_15589582341328.jpg",
+    "services": {
+      "tr": "Havlu, bornoz, peştemal ve otel tekstili üretimi.",
+      "en": "Manufactures towels, bathrobes, peshtemals and hotel textiles.",
+      "sr": "Proizvodi peškire, bade-mantile, peštemale i hotelski tekstil."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Koray Mete Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Akçeşme Mah. Gümüşler Blv. No:69 Kat:5, Merkezefendi, Denizli",
+    "phone": "+90 505 692 90 07",
+    "email": "",
+    "website": "https://www.koraymete.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.koraymete.com/images/phocagallery/2-9745/thumbs/phoca_thumb_l_uretim-1.jpg",
+    "services": {
+      "tr": "Otel ve spa için havlu, bornoz, nevresim ve diğer tekstil ürünleri üretimi.",
+      "en": "Manufactures towels, bathrobes, bed linen and other hotel and spa textiles.",
+      "sr": "Proizvodi peškire, bade-mantile, posteljinu i drugi tekstil za hotele i spa centre."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "Aa Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Denizli",
+    "location": "Altıntop Mah. Meseret Sk., T. Köseer İş Merkezi No:3/17, Denizli",
+    "phone": "+90 258 265 40 20",
+    "email": "info@aapeyzaj.com",
+    "website": "https://www.aapeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.aapeyzaj.com/icerikResimler/9_362213668_80719.jpg",
+    "services": {
+      "tr": "Bitkisel ve yapısal peyzaj tasarımı, planlama ve uygulama.",
+      "en": "Planting design, hardscape design, landscape planning and installation.",
+      "sr": "Projektovanje zelenila i tvrdih površina, planiranje i izvođenje pejzažnih radova."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Mimart Peyzaj Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Yazır Mah. Ayçeken Sok. No:16, Selçuklu, Konya",
+    "phone": "+90 332 350 83 49",
+    "email": "mimart@mimartpeyzaj.com",
+    "website": "https://mimartpeyzaj.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://mimartpeyzaj.com/assets/projects/aia-villa-bahcesi/aia-villa-bahcesi-3.webp?v=1782116718",
+    "services": {
+      "tr": "Konut ve kamusal alanlar için peyzaj projelendirme, bitkilendirme ve otomatik sulama.",
+      "en": "Landscape design, planting and automatic irrigation for homes and public spaces.",
+      "sr": "Projektovanje pejzaža, sadnja i automatsko navodnjavanje za stambene i javne prostore."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Landmarc Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Esenler Mah. Horasan Sok. Görgülü Center A Blok No:4/16, Selçuklu, Konya",
+    "phone": "+90 537 293 42 14",
+    "email": "",
+    "website": "https://landmarc.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://landmarc.com.tr/wp-content/uploads/2021/06/AC-konya-peyzaj-01-min-900x506.jpg",
+    "services": {
+      "tr": "Bahçe ve çevre düzenleme tasarımı, peyzaj uygulaması, bakım ve otomatik sulama.",
+      "en": "Garden and landscape design, installation, maintenance and automatic irrigation.",
+      "sr": "Projektovanje i uređenje vrtova, održavanje i automatsko navodnjavanje."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Kandemir İnşaat ve Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "İçerenköy Mah. Çayır Cad. Bay Plaza No:5 Kat:8 Daire:17–18, Ataşehir, İstanbul",
+    "phone": "+90 216 484 05 03",
+    "email": "info@kandemirinsaat.com",
+    "website": "https://kandemirinsaat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://kandemirinsaat.com/upload/resimler/proje/PHOTO-2021-12-01-11-55-54%20(1).jpg",
+    "services": {
+      "tr": "Kamusal alanlar için peyzaj projelendirme, sert zemin uygulaması ve peyzaj bakımı.",
+      "en": "Public-space landscape planning, hardscape installation and landscape maintenance.",
+      "sr": "Projektovanje javnih zelenih površina, izvođenje tvrdih podloga i održavanje zelenila."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
   }
 ]

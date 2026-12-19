@@ -46371,5 +46371,105 @@
         "source": "https://corbaciogullari.com/tamamlanan-projeler/"
       }
     ]
+  },
+  "kvc tekstil|kvctextile.com": {
+    "kind": "product",
+    "source": "https://www.kvctextile.com/",
+    "photos": [
+      {
+        "src": "https://www.kvctextile.com/dosyalar/menu/5/menu_15589582341328.jpg",
+        "source": "https://www.kvctextile.com/"
+      },
+      {
+        "src": "https://www.kvctextile.com/dosyalar/menu/9/menu_15574076284366.jpg",
+        "source": "https://www.kvctextile.com/"
+      },
+      {
+        "src": "https://www.kvctextile.com/dosyalar/menu/10/menu_15574078302607.jpg",
+        "source": "https://www.kvctextile.com/"
+      }
+    ]
+  },
+  "koray mete tekstil|koraymete.com": {
+    "kind": "product",
+    "source": "https://www.koraymete.com/uretim-parkuru.html",
+    "photos": [
+      {
+        "src": "https://www.koraymete.com/images/phocagallery/2-9745/thumbs/phoca_thumb_l_uretim-1.jpg",
+        "source": "https://www.koraymete.com/uretim-parkuru.html"
+      },
+      {
+        "src": "https://www.koraymete.com/images/phocagallery/2-9745/thumbs/phoca_thumb_l_uretim-2.jpg",
+        "source": "https://www.koraymete.com/uretim-parkuru.html"
+      },
+      {
+        "src": "https://www.koraymete.com/images/phocagallery/2-9745/thumbs/phoca_thumb_l_uretim-7.jpg",
+        "source": "https://www.koraymete.com/uretim-parkuru.html"
+      }
+    ]
+  },
+  "aa peyzaj|aapeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.aapeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://www.aapeyzaj.com/icerikResimler/9_362213668_80719.jpg",
+        "source": "https://www.aapeyzaj.com/"
+      },
+      {
+        "src": "https://www.aapeyzaj.com/icerikResimler/27_210262225_7468.jpg",
+        "source": "https://www.aapeyzaj.com/"
+      },
+      {
+        "src": "https://www.aapeyzaj.com/icerikResimler/19_362213668_60832.jpg",
+        "source": "https://www.aapeyzaj.com/"
+      }
+    ]
+  },
+  "mimart peyzaj mimarlik|mimartpeyzaj.com": {
+    "kind": "project",
+    "source": "https://mimartpeyzaj.com/proje/aia-villa-bahcesi",
+    "photos": [
+      {
+        "src": "https://mimartpeyzaj.com/assets/projects/aia-villa-bahcesi/aia-villa-bahcesi-3.webp?v=1782116718",
+        "source": "https://mimartpeyzaj.com/proje/aia-villa-bahcesi"
+      },
+      {
+        "src": "https://mimartpeyzaj.com/assets/projects/aia-villa-bahcesi/aia-villa-bahcesi-9.webp?v=1782116718",
+        "source": "https://mimartpeyzaj.com/proje/aia-villa-bahcesi"
+      },
+      {
+        "src": "https://mimartpeyzaj.com/assets/projects/destanbul-park-konutlari/destanbul-park-konutlari-2.jpeg?v=1782116720",
+        "source": "https://mimartpeyzaj.com/proje/destanbul-park-konutlari"
+      }
+    ]
+  },
+  "landmarc peyzaj|landmarc.com.tr": {
+    "kind": "project",
+    "source": "https://landmarc.com.tr/",
+    "photos": [
+      {
+        "src": "https://landmarc.com.tr/wp-content/uploads/2021/06/AC-konya-peyzaj-01-min-900x506.jpg",
+        "source": "https://landmarc.com.tr/"
+      }
+    ]
+  },
+  "kandemir insaat ve peyzaj|kandemirinsaat.com": {
+    "kind": "project",
+    "source": "https://kandemirinsaat.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://kandemirinsaat.com/upload/resimler/proje/PHOTO-2021-12-01-11-55-54%20(1).jpg",
+        "source": "https://kandemirinsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://kandemirinsaat.com/upload/resimler/proje/DSC_0066.JPG",
+        "source": "https://kandemirinsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://kandemirinsaat.com/upload/resimler/proje/b5771a03-f36b-4368-8aa8-086e719fb864.jpg",
+        "source": "https://kandemirinsaat.com/projelerimiz/"
+      }
+    ]
   }
 }
