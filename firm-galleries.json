@@ -46575,5 +46575,123 @@
         "source": "https://lotusmedikal.com/fotograf-galerisi/"
       }
     ]
+  },
+  "say reklam ve baski|saybaski.com": {
+    "kind": "project",
+    "source": "https://saybaski.com/",
+    "photos": [
+      {
+        "src": "https://saybaski.com/assets/img/slider/yatay-2-1920.webp",
+        "source": "https://saybaski.com/"
+      },
+      {
+        "src": "https://saybaski.com/assets/img/gallery/galeri-01-1000.webp",
+        "source": "https://saybaski.com/"
+      },
+      {
+        "src": "https://saybaski.com/assets/img/gallery/galeri-02-1000.webp",
+        "source": "https://saybaski.com/"
+      }
+    ]
+  },
+  "bir tik reklam|birtikreklam.com": {
+    "kind": "project",
+    "source": "https://www.birtikreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.birtikreklam.com/wp-content/uploads/2023/02/WhatsApp-Image-2023-01-13-at-17.29.48-750x480.jpeg",
+        "source": "https://www.birtikreklam.com/"
+      },
+      {
+        "src": "https://www.birtikreklam.com/wp-content/uploads/2023/02/kompozit-750x480.jpeg",
+        "source": "https://www.birtikreklam.com/"
+      },
+      {
+        "src": "https://www.birtikreklam.com/wp-content/uploads/2023/02/WhatsApp-Image-2023-01-13-at-17.29.48-1.jpeg",
+        "source": "https://www.birtikreklam.com/"
+      }
+    ]
+  },
+  "kat yalitim|katyalitim.com.tr": {
+    "kind": "project",
+    "source": "https://katyalitim.com.tr/",
+    "photos": [
+      {
+        "src": "https://katyalitim.com.tr/uploads/medya_1763680176_74310.jpeg",
+        "source": "https://katyalitim.com.tr/"
+      },
+      {
+        "src": "https://katyalitim.com.tr/uploads/medya_1763679868_69160.jpeg",
+        "source": "https://katyalitim.com.tr/"
+      },
+      {
+        "src": "https://katyalitim.com.tr/uploads/medya_1763680448_97960.jpeg",
+        "source": "https://katyalitim.com.tr/"
+      }
+    ]
+  },
+  "denizli cephe kaplama|denizlicephe.com": {
+    "kind": "project",
+    "source": "https://denizlicephe.com/",
+    "photos": [
+      {
+        "src": "https://denizlicephe.com/img/ref/6.jpg",
+        "source": "https://denizlicephe.com/"
+      },
+      {
+        "src": "https://denizlicephe.com/img/ref/13.jpg",
+        "source": "https://denizlicephe.com/"
+      },
+      {
+        "src": "https://denizlicephe.com/img/ref/22.jpg",
+        "source": "https://denizlicephe.com/"
+      }
+    ]
+  },
+  "yapici krom|yapicikrom.com.tr": {
+    "kind": "project",
+    "source": "https://yapicikrom.com.tr/",
+    "photos": [
+      {
+        "src": "https://yapicikrom.com.tr/uploads/categories/6a43ee309f2e1.webp",
+        "source": "https://yapicikrom.com.tr/"
+      },
+      {
+        "src": "https://yapicikrom.com.tr/uploads/categories/6a3ae70ba2aac.jpg",
+        "source": "https://yapicikrom.com.tr/"
+      }
+    ]
+  },
+  "yazici makina|yazicimakina.com.tr": {
+    "kind": "product",
+    "source": "https://www.yazicimakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.yazicimakina.com.tr/uploads/hero/slayt-sdr-5525.webp",
+        "source": "https://www.yazicimakina.com.tr/"
+      },
+      {
+        "src": "https://www.yazicimakina.com.tr/uploads/products/ssy-5555.webp",
+        "source": "https://www.yazicimakina.com.tr/"
+      }
+    ]
+  },
+  "kreatif reklam|kreatifreklam.com.tr": {
+    "kind": "project",
+    "source": "https://kreatifreklam.com.tr/isler",
+    "photos": [
+      {
+        "src": "https://kreatifreklam.com.tr/uploads/projects/tavaci-lutfu-usta-cephe-ve-kutu-harf-uygulamasi.jpg?v=1787978999",
+        "source": "https://kreatifreklam.com.tr/isler"
+      },
+      {
+        "src": "https://kreatifreklam.com.tr/uploads/projects/terapi-hobi-magaza-cephe-uygulamasi-700.jpg?v=1787979018",
+        "source": "https://kreatifreklam.com.tr/isler"
+      },
+      {
+        "src": "https://kreatifreklam.com.tr/uploads/projects/dogal-firin-cephe-tabelasi-700.jpg?v=1787979017",
+        "source": "https://kreatifreklam.com.tr/isler"
+      }
+    ]
   }
 }

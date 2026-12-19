@@ -36186,5 +36186,141 @@
       "sr": "Proizvodi sportska, aktivna i poluaktivna invalidska kolica."
     },
     "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Say Reklam ve Baskı",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Küçükbalıklı Mah. 1. Heybe Sok., Otimer San. Sit. B Blok No:6/G, Osmangazi, Bursa",
+    "phone": "+90 516 167 94 16",
+    "email": "info@saybaski.com",
+    "website": "https://saybaski.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://saybaski.com/assets/img/slider/yatay-2-1920.webp",
+    "services": {
+      "tr": "Tabela, dijital ve UV baskı, araç giydirme ve açık hava reklam uygulamaları.",
+      "en": "Signage, digital and UV printing, vehicle wraps and outdoor advertising installations.",
+      "sr": "Reklamne table, digitalna i UV štampa, brendiranje vozila i spoljašnje oglašavanje."
+    },
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Bir Tık Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Üçevler Mah. Dikilitaş Sok. No:23, Nilüfer, Bursa",
+    "phone": "+90 539 447 69 95",
+    "email": "info@birtikreklam.com",
+    "website": "https://www.birtikreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.birtikreklam.com/wp-content/uploads/2023/02/WhatsApp-Image-2023-01-13-at-17.29.48-750x480.jpeg",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela, kutu harf, dijital baskı ve araç giydirme.",
+      "en": "Illuminated and non-illuminated signs, channel letters, digital printing and vehicle wraps.",
+      "sr": "Svetleće i nesvetleće table, reljefna slova, digitalna štampa i brendiranje vozila."
+    },
+    "sector_sr": "Reklame i natpisi"
+  },
+  {
+    "name": "Kat Yalıtım",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Atatürk Mah. Halil Kaya Gedik Blv. No:138, Merkez, Uşak",
+    "phone": "+90 555 095 03 64",
+    "email": "info@katyalitim.com.tr",
+    "website": "https://katyalitim.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://katyalitim.com.tr/uploads/medya_1763680176_74310.jpeg",
+    "services": {
+      "tr": "Endüstriyel çatı, cephe kaplama, çelik yapı ve su yalıtımı uygulamaları.",
+      "en": "Industrial roofing, facade cladding, steel structures and waterproofing installations.",
+      "sr": "Industrijski krovovi, oblaganje fasada, čelične konstrukcije i hidroizolacija."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Denizli Cephe Kaplama",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Denizli",
+    "location": "Akçeşme Mah. Menderes Blv. No:101, Gümüşler, Denizli",
+    "phone": "+90 258 371 00 12",
+    "email": "denizlicephe@hotmail.com",
+    "website": "https://denizlicephe.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://denizlicephe.com/img/ref/6.jpg",
+    "services": {
+      "tr": "Alüminyum cephe, kompozit kaplama ve doğrama uygulamaları.",
+      "en": "Aluminium facades, composite cladding and joinery installations.",
+      "sr": "Aluminijumske fasade, kompozitne obloge i ugradnja stolarije."
+    },
+    "sector_sr": "Građevinarstvo"
+  },
+  {
+    "name": "Yapıcı Krom",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "province": "Erzurum",
+    "district": "Yakutiye",
+    "location": "Gülahmet Cad. Medine Sok. No:24, Yakutiye, Erzurum",
+    "phone": "+90 541 831 00 97",
+    "email": "info@yapicikrom.com.tr",
+    "website": "https://yapicikrom.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://yapicikrom.com.tr/uploads/categories/6a43ee309f2e1.webp",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları ve paslanmaz çelik mutfak uygulamaları.",
+      "en": "Professional kitchen equipment and stainless-steel kitchen installations.",
+      "sr": "Profesionalna kuhinjska oprema i kuhinjske instalacije od nerđajućeg čelika."
+    },
+    "sector_sr": "Oprema za industrijske kuhinje"
+  },
+  {
+    "name": "Yazıcı Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "İstanbul",
+    "location": "Yeşilce Mah. Donanma Sok. No:12 (Otosanayi), 4. Levent, İstanbul",
+    "phone": "+90 212 325 31 38",
+    "email": "info@yazicimakina.com.tr",
+    "website": "https://www.yazicimakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.yazicimakina.com.tr/uploads/hero/slayt-sdr-5525.webp",
+    "services": {
+      "tr": "Tam ve yarı otomatik shrink ambalaj makineleri üretimi ve paketleme hattı kurulumu.",
+      "en": "Manufactures automatic and semi-automatic shrink packaging machines and installs packaging lines.",
+      "sr": "Proizvodi automatske i poluautomatske mašine za pakovanje termo-skupljajućom folijom i montira linije za pakovanje."
+    }
+  },
+  {
+    "name": "Kreatif Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Bursa",
+    "location": "Bursa",
+    "phone": "+90 542 588 29 30",
+    "email": "info@kreatifreklam.com.tr",
+    "website": "https://kreatifreklam.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://kreatifreklam.com.tr/uploads/projects/tavaci-lutfu-usta-cephe-ve-kutu-harf-uygulamasi.jpg?v=1787978999",
+    "services": {
+      "tr": "Kutu harf tabela, totem tabela, mağaza cephesi ve araç giydirme uygulamaları.",
+      "en": "Channel-letter signs, pylon signs, storefront cladding and vehicle wraps.",
+      "sr": "Reljefna slova, reklamni piloni, oblaganje izloga i brendiranje vozila."
+    },
+    "sector_sr": "Reklame i natpisi"
   }
 ]
