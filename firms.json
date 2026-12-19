@@ -35718,5 +35718,102 @@
       "sr": "Proizvodnja unutrašnjih i spoljašnjih saksija od poliestera ojačanog staklenim vlaknima."
     },
     "sector_sr": "Plastika i kućni proizvodi"
+  },
+  {
+    "name": "Kandemiroğlu Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "province": "Uşak",
+    "location": "Organize Sanayi Bölgesi, 113. Cad. No:387, Uşak",
+    "phone": "+90 533 446 54 62",
+    "email": "",
+    "website": "https://www.kandemiroglu.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.kandemiroglu.net/upload/125/photo-gallery/images/6a5a2ae8539c1.JPG",
+    "services": {
+      "tr": "Tekstil atıklarından rejenere elyaf ve polyester karışımlı iplik üretimi.",
+      "en": "Produces recycled fibre from textile waste and polyester-blend yarn.",
+      "sr": "Proizvodi reciklirana vlakna od tekstilnog otpada i predivo od mešavina poliestera."
+    },
+    "sector_sr": "Tekstil i odeća"
+  },
+  {
+    "name": "DML Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "İzmir",
+    "district": "Güzelbahçe",
+    "location": "Atatürk Mah., 537 Sk. No:4, Güzelbahçe, İzmir",
+    "phone": "+90 554 551 04 56",
+    "email": "info@dmlmimarlik.com",
+    "website": "https://dmlmimarlik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://dmlmimarlik.com/img/bademler-urla-projesi/sonrasi/01.webp?v=1d79dd38",
+    "services": {
+      "tr": "Mimari proje, iç mekân tasarımı, konut renovasyonu ve anahtar teslim uygulama.",
+      "en": "Architectural design, interiors, home renovation and turnkey project delivery.",
+      "sr": "Arhitektonsko projektovanje, dizajn enterijera, renoviranje stanova i izvođenje po principu ključ u ruke."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Mitamo İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Şabanoğlu Mah., 81. Sk. No:34, Tekkeköy, Samsun",
+    "phone": "+90 530 018 40 18",
+    "email": "info@mitamo.com.tr",
+    "website": "https://mitamo.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://mitamo.com.tr/legacy-images/icerik_resimleri/samsun-ic-mimarlik-almanya-munih-donerci.jpg",
+    "services": {
+      "tr": "Ticari mekânlar için iç mimari tasarım, özel imalat ve anahtar teslim uygulama.",
+      "en": "Interior design, custom fabrication and turnkey fit-outs for commercial spaces.",
+      "sr": "Dizajn enterijera, izrada po meri i opremanje poslovnih prostora po principu ključ u ruke."
+    },
+    "sector_sr": "Arhitektura i inženjerstvo"
+  },
+  {
+    "name": "Leocare",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Sanayi Mah., 60266 Cad. No:6A, Şehitkamil, Gaziantep",
+    "phone": "+90 533 128 43 23",
+    "email": "satis@leocare.com.tr",
+    "website": "https://www.leocare.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.leocare.com.tr/wp-content/uploads/2026/05/DORT-MOTORLU-GORSEL-1-1024x683.jpg",
+    "services": {
+      "tr": "Hastane yatakları, sedyeler, ilaç arabaları ve muayene masaları üretimi.",
+      "en": "Manufactures hospital beds, stretchers, medication carts and examination tables.",
+      "sr": "Proizvodi bolničke krevete, nosila, kolica za lekove i stolove za pregled."
+    },
+    "sector_sr": "Zdravstvo i medicinska oprema"
+  },
+  {
+    "name": "Çevrükler Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Nevşehir",
+    "location": "Özel Organize Sanayi Bölgesi, Aksaray Yolu 7. km, Nevşehir",
+    "phone": "+90 384 242 92 03",
+    "email": "info@cevrukler.com.tr",
+    "website": "https://www.cevrukler.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.cevrukler.com.tr/uploads/18-lik-bims-makina-gruplari.jpg",
+    "services": {
+      "tr": "Bims blok, briket ve parke taşı üretim makineleri ile kalıp ve ekipman imalatı.",
+      "en": "Makes pumice block, briquette and paving-block production machines, moulds and equipment.",
+      "sr": "Proizvodi mašine, kalupe i opremu za blokove od plovućca, brikete i behaton."
+    }
   }
 ]

@@ -46179,5 +46179,95 @@
         "source": "https://www.konyasaksi.com.tr/p/fabrika-imalat-galeri.html"
       }
     ]
+  },
+  "kandemiroglu tekstil|kandemiroglu.net": {
+    "kind": "product",
+    "source": "https://www.kandemiroglu.net/foto-galeri/tesisimizden-gorseller",
+    "photos": [
+      {
+        "src": "https://www.kandemiroglu.net/upload/125/photo-gallery/images/6a5a2ae8539c1.JPG",
+        "source": "https://www.kandemiroglu.net/foto-galeri/tesisimizden-gorseller"
+      },
+      {
+        "src": "https://www.kandemiroglu.net/upload/125/photo-gallery/images/6a5a2ae9287fc.JPG",
+        "source": "https://www.kandemiroglu.net/foto-galeri/tesisimizden-gorseller"
+      },
+      {
+        "src": "https://www.kandemiroglu.net/upload/125/photo-gallery/images/6a5a2aec17c1e.JPG",
+        "source": "https://www.kandemiroglu.net/foto-galeri/tesisimizden-gorseller"
+      }
+    ]
+  },
+  "dml mimarlik|dmlmimarlik.com": {
+    "kind": "project",
+    "source": "https://dmlmimarlik.com/projeler/bademler-urla-projesi/",
+    "photos": [
+      {
+        "src": "https://dmlmimarlik.com/img/bademler-urla-projesi/sonrasi/01.webp?v=1d79dd38",
+        "source": "https://dmlmimarlik.com/projeler/bademler-urla-projesi/"
+      },
+      {
+        "src": "https://dmlmimarlik.com/img/bademler-urla-projesi/sonrasi/03.webp?v=8ca7eb63",
+        "source": "https://dmlmimarlik.com/projeler/bademler-urla-projesi/"
+      },
+      {
+        "src": "https://dmlmimarlik.com/img/bademler-urla-projesi/sonrasi/05.webp?v=9ef5cb36",
+        "source": "https://dmlmimarlik.com/projeler/bademler-urla-projesi/"
+      }
+    ]
+  },
+  "mitamo ic mimarlik|mitamo.com.tr": {
+    "kind": "project",
+    "source": "https://mitamo.com.tr/proje/almanya-munih-donerci",
+    "photos": [
+      {
+        "src": "https://mitamo.com.tr/legacy-images/icerik_resimleri/samsun-ic-mimarlik-almanya-munih-donerci.jpg",
+        "source": "https://mitamo.com.tr/proje/almanya-munih-donerci"
+      },
+      {
+        "src": "https://mitamo.com.tr/legacy-images/icerik_resimleri/samsun-ic-mimarlik-almanya-munih-donerci-2.jpg",
+        "source": "https://mitamo.com.tr/proje/almanya-munih-donerci"
+      },
+      {
+        "src": "https://mitamo.com.tr/legacy-images/icerik_resimleri/samsun-ic-mimarlik-almanya-munih-donerci-3.jpg",
+        "source": "https://mitamo.com.tr/proje/almanya-munih-donerci"
+      }
+    ]
+  },
+  "leocare|leocare.com.tr": {
+    "kind": "product",
+    "source": "https://www.leocare.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.leocare.com.tr/wp-content/uploads/2026/05/DORT-MOTORLU-GORSEL-1-1024x683.jpg",
+        "source": "https://www.leocare.com.tr/"
+      },
+      {
+        "src": "https://www.leocare.com.tr/wp-content/uploads/2026/05/SEDYE1-1024x683.jpg",
+        "source": "https://www.leocare.com.tr/"
+      },
+      {
+        "src": "https://www.leocare.com.tr/wp-content/uploads/2026/11/Siyah-dosemeli-cekmeceli-muayene-masasi-sirt-bolumu-yukseltilmis-768x512.jpg",
+        "source": "https://www.leocare.com.tr/"
+      }
+    ]
+  },
+  "cevrukler makina|cevrukler.com.tr": {
+    "kind": "product",
+    "source": "https://www.cevrukler.com.tr/tr/foto-galeri-5437",
+    "photos": [
+      {
+        "src": "https://www.cevrukler.com.tr/uploads/18-lik-bims-makina-gruplari.jpg",
+        "source": "https://www.cevrukler.com.tr/tr/foto-galeri-5437"
+      },
+      {
+        "src": "https://www.cevrukler.com.tr/uploads/12-lik-bims-makina-gruplari.jpg",
+        "source": "https://www.cevrukler.com.tr/tr/foto-galeri-5437"
+      },
+      {
+        "src": "https://www.cevrukler.com.tr/uploads/cevrukler-kalip-cesitleri.png",
+        "source": "https://www.cevrukler.com.tr/tr/foto-galeri-5437"
+      }
+    ]
   }
 }
