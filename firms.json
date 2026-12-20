@@ -37864,5 +37864,62 @@
       "en": "Manufactures plastic injection moulds, sheet metal dies and plastic furniture accessories.",
       "sr": "Proizvodi kalupe za brizganje plastike, alate za presovanje lima i plastičnu galanteriju za nameštaj."
     }
+  },
+  {
+    "name": "Ataman Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Uçak Mah. Uçak Sok. No:128/F, Seyhan, Adana",
+    "phone": "+90 322 428 01 56",
+    "email": "info@atamanplastik.com.tr",
+    "website": "https://www.atamanplastik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atamanplastik.com.tr/upload/2026/09/whatsapp-image-2021-04-01-at-10-08-27.jpg",
+    "services": {
+      "tr": "Plastik poşet ve ambalaj ürünleri üretir.",
+      "en": "Manufactures plastic bags and packaging products.",
+      "sr": "Proizvodi plastične kese i ambalažu."
+    }
+  },
+  {
+    "name": "Tunmaksan",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Organize Sanayi Bölgesi, Yeşil Cad. No:3, Nilüfer, Bursa",
+    "phone": "+90 224 241 21 91",
+    "email": "info@tunmaksan.com",
+    "website": "https://tunmaksan.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tunmaksan.com/assets/images/gallery/factory/IMG_0092.jpg",
+    "services": {
+      "tr": "Sac parçaların soğuk şekillendirilmesi ve endüstriyel kalıp tasarımı ve üretimi.",
+      "en": "Provides sheet metal cold forming and industrial die design and manufacturing.",
+      "sr": "Nudi hladno oblikovanje lima i projektovanje i proizvodnju industrijskih alata."
+    }
+  },
+  {
+    "name": "Gimat Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Macun Mah. Gimat Toptancılar Sitesi, 189. Cad. 9. Blok No:232, Yenimahalle, Ankara",
+    "phone": "+90 312 387 45 50",
+    "email": "info@gimatplastik.com",
+    "website": "https://www.gimatplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gimatplastik.com/userfiles/galeri/73a28b73543c4fe7c22ef24532315015.jpg",
+    "services": {
+      "tr": "Köpük tabak ve şeffaf kap gibi gıda ambalajları sunar.",
+      "en": "Supplies food packaging such as foam trays and transparent containers.",
+      "sr": "Nudi ambalažu za hranu, kao što su posude od pene i providne posude."
+    }
   }
 ]

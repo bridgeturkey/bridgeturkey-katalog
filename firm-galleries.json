@@ -47953,5 +47953,59 @@
         "source": "https://kalmatekmakina.com/"
       }
     ]
+  },
+  "ataman plastik|atamanplastik.com.tr": {
+    "kind": "project",
+    "source": "https://www.atamanplastik.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.atamanplastik.com.tr/upload/2026/09/whatsapp-image-2021-04-01-at-10-08-27.jpg",
+        "source": "https://www.atamanplastik.com.tr/galeri"
+      },
+      {
+        "src": "https://www.atamanplastik.com.tr/upload/2026/09/whatsapp-image-2021-04-01-at-10-08-26-1.jpg",
+        "source": "https://www.atamanplastik.com.tr/galeri"
+      },
+      {
+        "src": "https://www.atamanplastik.com.tr/upload/2026/09/whatsapp-image-2021-04-01-at-10-08-25.jpg",
+        "source": "https://www.atamanplastik.com.tr/galeri"
+      }
+    ]
+  },
+  "tunmaksan|tunmaksan.com": {
+    "kind": "project",
+    "source": "https://tunmaksan.com/galeri",
+    "photos": [
+      {
+        "src": "https://tunmaksan.com/assets/images/gallery/factory/IMG_0092.jpg",
+        "source": "https://tunmaksan.com/galeri"
+      },
+      {
+        "src": "https://tunmaksan.com/assets/images/gallery/factory/IMG_0229.jpg",
+        "source": "https://tunmaksan.com/galeri"
+      },
+      {
+        "src": "https://tunmaksan.com/assets/images/gallery/factory/IMG_0249.jpg",
+        "source": "https://tunmaksan.com/galeri"
+      }
+    ]
+  },
+  "gimat plastik|gimatplastik.com": {
+    "kind": "product",
+    "source": "https://www.gimatplastik.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.gimatplastik.com/userfiles/galeri/73a28b73543c4fe7c22ef24532315015.jpg",
+        "source": "https://www.gimatplastik.com/foto-galeri"
+      },
+      {
+        "src": "https://www.gimatplastik.com/userfiles/galeri/efa956f89cbdafb880044133930bb9d9.jpg",
+        "source": "https://www.gimatplastik.com/foto-galeri"
+      },
+      {
+        "src": "https://www.gimatplastik.com/userfiles/galeri/5c9b9b8ec3f8b6b72b40e35c82c725fa.jpg",
+        "source": "https://www.gimatplastik.com/foto-galeri"
+      }
+    ]
   }
 }
