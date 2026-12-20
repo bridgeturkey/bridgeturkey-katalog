@@ -47223,100 +47223,98 @@
         "source": "https://www.tera-form.com/"
       }
     ]
-  }
-,
-"bezirhan group|bezirhangroup.com": {
-  "kind": "project",
-  "source": "https://www.bezirhangroup.com/",
-  "photos": [
-    {
-      "src": "https://www.bezirhangroup.com/uploads/post_banner_2931228569-500x333.jpeg",
-      "source": "https://www.bezirhangroup.com/"
-    },
-    {
-      "src": "https://www.bezirhangroup.com/uploads/post_banner_2678321018-500x333.jpeg",
-      "source": "https://www.bezirhangroup.com/"
-    }
-  ]
-},
-"houzen decor|houzen.com.tr": {
-  "kind": "project",
-  "source": "https://houzen.com.tr/",
-  "photos": [
-    {
-      "src": "https://houzen.com.tr/wp-content/uploads/2025/05/Hauzen-Fabrika.webp",
-      "source": "https://houzen.com.tr/"
-    },
-    {
-      "src": "https://houzen.com.tr/wp-content/uploads/2024/12/Houzen-Ic-Oda-Kapisi.webp",
-      "source": "https://houzen.com.tr/"
-    },
-    {
-      "src": "https://houzen.com.tr/wp-content/uploads/2021/10/Houzen-Banyo-Dolabi-2.webp",
-      "source": "https://houzen.com.tr/"
-    }
-  ]
-},
-"maxev endustriyel mutfak|maxev.com.tr": {
-  "kind": "project",
-  "source": "https://www.maxev.com.tr/",
-  "photos": [
-    {
-      "src": "https://maxev.com.tr/assets/images/maxev/K-12.jpg",
-      "source": "https://www.maxev.com.tr/"
-    },
-    {
-      "src": "https://maxev.com.tr/assets/images/maxev/K-11.jpg",
-      "source": "https://www.maxev.com.tr/"
-    }
-  ]
-}
-,
-"yavuz rent a car|kirklarelirentacar.com": {
-  "kind": "product",
-  "source": "https://www.kirklarelirentacar.com/",
-  "photos": [
-    {
-      "src": "https://www.kirklarelirentacar.com/kobipanel/assets/img/urunler/3127830410.jpg",
-      "source": "https://www.kirklarelirentacar.com/"
-    },
-    {
-      "src": "https://www.kirklarelirentacar.com/kobipanel/assets/img/urunler/2246731622.jpg",
-      "source": "https://www.kirklarelirentacar.com/"
-    }
-  ]
-},
-"huma lojistik|humalojistik.com": {
-  "kind": "project",
-  "source": "https://humalojistik.com/foto-galeri.html",
-  "photos": [
-    {
-      "src": "https://humalojistik.com/uploads/galeriler/large/res1.jpeg",
-      "source": "https://humalojistik.com/foto-galeri.html",
-      "name": "Sivas depo ve araç filosu"
-    },
-    {
-      "src": "https://humalojistik.com/uploads/galeriler/large/res3.jpeg",
-      "source": "https://humalojistik.com/foto-galeri.html",
-      "name": "Sivas depo ve araç filosu"
-    }
-  ]
-},
-"fiytina nakliyat|fiytinanakliyat.com": {
-  "kind": "project",
-  "source": "https://fiytinanakliyat.com/foto-galeri.html",
-  "photos": [
-    {
-      "src": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144838.jpeg",
-      "source": "https://fiytinanakliyat.com/foto-galeri.html"
-    },
-    {
-      "src": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144839.jpeg",
-      "source": "https://fiytinanakliyat.com/foto-galeri.html"
-    }
-  ]
-},
-"kavalan zeytincilik|kavalanzeytin.com": {
+  },
+  "bezirhan group|bezirhangroup.com": {
+    "kind": "project",
+    "source": "https://www.bezirhangroup.com/",
+    "photos": [
+      {
+        "src": "https://www.bezirhangroup.com/uploads/post_banner_2931228569-500x333.jpeg",
+        "source": "https://www.bezirhangroup.com/"
+      },
+      {
+        "src": "https://www.bezirhangroup.com/uploads/post_banner_2678321018-500x333.jpeg",
+        "source": "https://www.bezirhangroup.com/"
+      }
+    ]
+  },
+  "houzen decor|houzen.com.tr": {
+    "kind": "project",
+    "source": "https://houzen.com.tr/",
+    "photos": [
+      {
+        "src": "https://houzen.com.tr/wp-content/uploads/2025/05/Hauzen-Fabrika.webp",
+        "source": "https://houzen.com.tr/"
+      },
+      {
+        "src": "https://houzen.com.tr/wp-content/uploads/2024/12/Houzen-Ic-Oda-Kapisi.webp",
+        "source": "https://houzen.com.tr/"
+      },
+      {
+        "src": "https://houzen.com.tr/wp-content/uploads/2021/10/Houzen-Banyo-Dolabi-2.webp",
+        "source": "https://houzen.com.tr/"
+      }
+    ]
+  },
+  "maxev endustriyel mutfak|maxev.com.tr": {
+    "kind": "project",
+    "source": "https://www.maxev.com.tr/",
+    "photos": [
+      {
+        "src": "https://maxev.com.tr/assets/images/maxev/K-12.jpg",
+        "source": "https://www.maxev.com.tr/"
+      },
+      {
+        "src": "https://maxev.com.tr/assets/images/maxev/K-11.jpg",
+        "source": "https://www.maxev.com.tr/"
+      }
+    ]
+  },
+  "yavuz rent a car|kirklarelirentacar.com": {
+    "kind": "product",
+    "source": "https://www.kirklarelirentacar.com/",
+    "photos": [
+      {
+        "src": "https://www.kirklarelirentacar.com/kobipanel/assets/img/urunler/3127830410.jpg",
+        "source": "https://www.kirklarelirentacar.com/"
+      },
+      {
+        "src": "https://www.kirklarelirentacar.com/kobipanel/assets/img/urunler/2246731622.jpg",
+        "source": "https://www.kirklarelirentacar.com/"
+      }
+    ]
+  },
+  "huma lojistik|humalojistik.com": {
+    "kind": "project",
+    "source": "https://humalojistik.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://humalojistik.com/uploads/galeriler/large/res1.jpeg",
+        "source": "https://humalojistik.com/foto-galeri.html",
+        "name": "Sivas depo ve araç filosu"
+      },
+      {
+        "src": "https://humalojistik.com/uploads/galeriler/large/res3.jpeg",
+        "source": "https://humalojistik.com/foto-galeri.html",
+        "name": "Sivas depo ve araç filosu"
+      }
+    ]
+  },
+  "fiytina nakliyat|fiytinanakliyat.com": {
+    "kind": "project",
+    "source": "https://fiytinanakliyat.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144838.jpeg",
+        "source": "https://fiytinanakliyat.com/foto-galeri.html"
+      },
+      {
+        "src": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144839.jpeg",
+        "source": "https://fiytinanakliyat.com/foto-galeri.html"
+      }
+    ]
+  },
+  "kavalan zeytincilik|kavalanzeytin.com": {
     "kind": "product",
     "source": "https://www.kavalanzeytin.com/",
     "photos": [
@@ -47348,7 +47346,7 @@
       }
     ]
   },
-"evs mimarlik|xn--evsmimarlk-5ub.com": {
+  "evs mimarlik|xn--evsmimarlk-5ub.com": {
     "kind": "project",
     "source": "https://www.xn--evsmimarlk-5ub.com/#projeler",
     "photos": [
@@ -47376,7 +47374,7 @@
       }
     ]
   },
-"rasyonel turizm|rasyonelturizm.com": {
+  "rasyonel turizm|rasyonelturizm.com": {
     "kind": "project",
     "source": "https://rasyonelturizm.com/arac-filomuz/",
     "photos": [
@@ -47412,7 +47410,7 @@
       }
     ]
   },
-"kopuzlar reklam|kopuzlarreklam.com": {
+  "kopuzlar reklam|kopuzlarreklam.com": {
     "kind": "project",
     "source": "https://www.kopuzlarreklam.com/foto-galeri/",
     "photos": [
@@ -47937,6 +47935,23 @@
         "source": "https://www.eday.com.tr/"
       }
     ]
+  },
+  "kalmatek kalip makina|kalmatekmakina.com": {
+    "kind": "product",
+    "source": "https://kalmatekmakina.com/",
+    "photos": [
+      {
+        "src": "https://kalmatekmakina.com/wp-content/uploads/2024/01/1000017183.jpg",
+        "source": "https://kalmatekmakina.com/"
+      },
+      {
+        "src": "https://kalmatekmakina.com/wp-content/uploads/2024/01/1000017189.jpg",
+        "source": "https://kalmatekmakina.com/"
+      },
+      {
+        "src": "https://kalmatekmakina.com/wp-content/uploads/2024/01/1000017195.jpg",
+        "source": "https://kalmatekmakina.com/"
+      }
+    ]
   }
 }
-
