@@ -37633,6 +37633,46 @@
       "en": "Manufacture, sale and installation of steel doors for apartment buildings, villas and homes.",
       "sr": "Proizvodnja, prodaja i montaža čeličnih vrata za zgrade, vile i kuće."
     }
+  },
+  {
+    "name": "Lider Çini ve Seramik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Servi Mah. Zerrin Sok. No:20/A, Merkez, Kütahya",
+    "phone": "+90 532 320 23 79",
+    "email": "info@lidercini.com",
+    "website": "https://www.lidercini.com/iletisim.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.lidercini.com/tema/genel/uploads/fotogaleri/kapak/cesmeler-lider-cini-1.jpg",
+    "services": {
+      "tr": "Projeye özel çini, dekoratif seramik karo ve mimari çini uygulamaları.",
+      "en": "Custom ceramic tiles, decorative tiles and architectural tile installations.",
+      "sr": "Izrada ukrasnih keramičkih pločica po meri i postavljanje arhitektonske keramike."
+    }
+  },
+  {
+    "name": "ASSA Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Uşak OSB 102. Cad. No:103/3, Merkez, Uşak",
+    "phone": "+90 276 254 20 64",
+    "email": "assa@assaelektrik.com",
+    "website": "https://www.assaelektrik.com/tr/iletisim",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.assaelektrik.com/uploads/content/71/tn/-11c4757282f380d1af4ed11dbb6eb361bb45959e.jpg",
+    "services": {
+      "tr": "Endüstriyel elektrik taahhüt işleri, güç ve kumanda panoları imalatı ve montajı.",
+      "en": "Industrial electrical contracting, manufacturing and installation of power and control panels.",
+      "sr": "Izvođenje industrijskih elektroinstalacija, izrada i montaža energetskih i upravljačkih ormara."
+    }
   }
 ]
 

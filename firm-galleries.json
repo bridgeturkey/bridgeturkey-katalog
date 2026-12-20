@@ -47739,6 +47739,42 @@
         "source": "https://uzmancelikkapi.com.tr/montajlarimiz/"
       }
     ]
+  },
+  "lider cini ve seramik|lidercini.com": {
+    "kind": "project",
+    "source": "https://www.lidercini.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.lidercini.com/tema/genel/uploads/fotogaleri/kapak/cesmeler-lider-cini-1.jpg",
+        "source": "https://www.lidercini.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.lidercini.com/tema/genel/uploads/fotogaleri/kapak/sadirvanlar-lider-cini-2.jpg",
+        "source": "https://www.lidercini.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.lidercini.com/tema/genel/uploads/fotogaleri/kapak/FB_IMG_1645336066559.jpg",
+        "source": "https://www.lidercini.com/foto-galeri.html"
+      }
+    ]
+  },
+  "assa elektrik|assaelektrik.com": {
+    "kind": "project",
+    "source": "https://www.assaelektrik.com/tr/fotograf-galerisi",
+    "photos": [
+      {
+        "src": "https://www.assaelektrik.com/uploads/content/71/tn/-11c4757282f380d1af4ed11dbb6eb361bb45959e.jpg",
+        "source": "https://www.assaelektrik.com/tr/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.assaelektrik.com/uploads/content/71/tn/-e1c1d8b2455025b5e3d6f6247b728632435d8949.jpg",
+        "source": "https://www.assaelektrik.com/tr/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.assaelektrik.com/uploads/content/71/tn/-a8548a395066c88f1b1df47aa5e7a0db216701cc.jpg",
+        "source": "https://www.assaelektrik.com/tr/fotograf-galerisi"
+      }
+    ]
   }
 }
 
