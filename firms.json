@@ -37554,5 +37554,26 @@
       "en": "Structural steel, ironwork and aluminium installations.",
       "sr": "Čelične konstrukcije, bravarski radovi i montaža aluminijumskih elemenata."
     }
+  },
+  {
+    "name": "Kargisan Giyim",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Karabük",
+    "district": "Merkez",
+    "location": "Kale Köyü OSB Mevkii, Manolya Cad. No:28, Merkez, Karabük",
+    "phone": "+90 370 447 64 00",
+    "email": "info@kargisan.com.tr",
+    "website": "https://www.kargisan.com.tr/iletisim",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.kargisan.com.tr/storage/slider/3.jpg",
+    "services": {
+      "tr": "Kadın dokuma giyim üretimi, numune geliştirme, kesim ve dikim.",
+      "en": "Women’s woven garment manufacturing, sample development, cutting and sewing.",
+      "sr": "Proizvodnja ženske odeće od tkanih materijala, izrada uzoraka, krojenje i šivenje."
+    }
   }
 ]
+

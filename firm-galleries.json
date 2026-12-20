@@ -47671,5 +47671,20 @@
         "source": "https://kupyapimetal.com.tr/proje-icerik/yozgat-sorgun-hukumet-konagi-17"
       }
     ]
+  },
+  "kargisan giyim|kargisan.com.tr": {
+    "kind": "project",
+    "source": "https://www.kargisan.com.tr/departmanlar/kesim-ve-uretim-sureci",
+    "photos": [
+      {
+        "src": "https://www.kargisan.com.tr/storage/slider/3.jpg",
+        "source": "https://www.kargisan.com.tr/anasayfa"
+      },
+      {
+        "src": "https://www.kargisan.com.tr/storage/content_images/kesin-ve-uretim-sureci.png",
+        "source": "https://www.kargisan.com.tr/departmanlar/kesim-ve-uretim-sureci"
+      }
+    ]
   }
 }
+
