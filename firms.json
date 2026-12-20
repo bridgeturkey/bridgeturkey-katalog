@@ -37202,5 +37202,43 @@
   "profile": "",
   "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
   "image": "https://oznigdeticaret.com/assets/images/gallery/1609858604_WhatsApp%20Image%202021-01-05%20at%2013.41.04%20%281%29.jpeg"
+},
+{
+  "name": "Rasyonel Turizm",
+  "province": "Bilecik",
+  "district": "Bozüyük",
+  "location": "4 Eylül Mah. İsmet İnönü Cad. No:251/A, Bozüyük, Bilecik",
+  "email": "info@rasyonelturizm.com",
+  "phone": "+90 850 303 50 26",
+  "website": "https://rasyonelturizm.com/",
+  "services": {
+    "tr": "Bozüyük merkezli personel ve öğrenci servisi, grup taşımacılığı ve transfer hizmetleri.",
+    "en": "Staff and school shuttle services, group passenger transport and transfers based in Bozüyük.",
+    "sr": "Prevoz zaposlenih i učenika, grupni prevoz putnika i transferi iz Bozujuka."
+  },
+  "sector": "Otomotiv ve Ulaşım",
+  "sector_en": "Automotive & Transport",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://rasyonelturizm.com/wp-content/uploads/2026/02/arac18.webp"
+},
+{
+  "name": "Hisar Plastik",
+  "province": "Manisa",
+  "district": "Akhisar",
+  "location": "Sanayi Sitesi 35. Blok No:11, Akhisar, Manisa",
+  "email": "",
+  "phone": "+90 236 414 29 43",
+  "website": "https://hisarplastik.net/",
+  "services": {
+    "tr": "Akhisar’da plastik süt ve yağ güğümleri, variller, bidonlar, kasalar ve sepetler üretir.",
+    "en": "Makes plastic milk and oil containers, drums, jerrycans, crates and baskets in Akhisar.",
+    "sr": "U Akhisaru proizvodi plastične posude za mleko i ulje, burad, kanistere, gajbe i korpe."
+  },
+  "sector": "Plastik ve Ev Gereçleri",
+  "sector_en": "Plastic & Household Goods",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://hisarplastik.net/files/uploads/images/galeri/hisar-plastik-manisa%20%287%29.jpeg"
 }
 ]

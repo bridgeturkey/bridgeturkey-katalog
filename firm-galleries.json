@@ -47375,5 +47375,41 @@
         "source": "https://oznigdeticaret.com/"
       }
     ]
+  },
+"rasyonel turizm|rasyonelturizm.com": {
+    "kind": "project",
+    "source": "https://rasyonelturizm.com/arac-filomuz/",
+    "photos": [
+      {
+        "src": "https://rasyonelturizm.com/wp-content/uploads/2026/02/arac18.webp",
+        "source": "https://rasyonelturizm.com/arac-filomuz/"
+      },
+      {
+        "src": "https://rasyonelturizm.com/wp-content/uploads/2026/02/arac12.webp",
+        "source": "https://rasyonelturizm.com/arac-filomuz/"
+      },
+      {
+        "src": "https://rasyonelturizm.com/wp-content/uploads/2026/02/arac4.webp",
+        "source": "https://rasyonelturizm.com/arac-filomuz/"
+      }
+    ]
+  },
+  "hisar plastik|hisarplastik.net": {
+    "kind": "product",
+    "source": "https://hisarplastik.net/galeri.html",
+    "photos": [
+      {
+        "src": "https://hisarplastik.net/files/uploads/images/galeri/hisar-plastik-manisa%20%287%29.jpeg",
+        "source": "https://hisarplastik.net/galeri.html"
+      },
+      {
+        "src": "https://hisarplastik.net/files/uploads/images/galeri/hisar-plastik-manisa%20%2825%29.jpeg",
+        "source": "https://hisarplastik.net/galeri.html"
+      },
+      {
+        "src": "https://hisarplastik.net/files/uploads/images/galeri/hisar-plastik-manisa%20%289%29.jpeg",
+        "source": "https://hisarplastik.net/galeri.html"
+      }
+    ]
   }
 }
