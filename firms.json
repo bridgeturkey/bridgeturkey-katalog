@@ -37436,5 +37436,43 @@
       "en": "Industrial electrical projects, MCC and PLC panel manufacturing, automation and commissioning.",
       "sr": "Industrijski elektroprojekti, izrada MCC i PLC ormara, automatizacija i puštanje u rad."
     }
+  },
+  {
+    "name": "Yonca Kontrol Sistemleri",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Bilecik",
+    "district": "Merkez",
+    "location": "Bahçelievler Mah. Abdülhamit Han Bul. No:31/A, Merkez, Bilecik",
+    "phone": "+90 216 706 17 67",
+    "email": "info@yoncakontrol.com",
+    "website": "https://www.yoncakontrol.com/iletisim.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.yoncakontrol.com/img/projeler/enerji/enerji-1.jpg",
+    "services": {
+      "tr": "Endüstriyel otomasyon, pano ve PLC sistemleri. Bilecik satış ofisi.",
+      "en": "Industrial automation, control panels and PLC systems. Bilecik sales office.",
+      "sr": "Industrijska automatizacija, upravljački ormari i PLC sistemi. Prodajna kancelarija u Biledžiku."
+    }
+  },
+  {
+    "name": "Karaman Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Şeker Mah. Yeni Sanayi 6176. Sok. No:5, Kocasinan, Kayseri",
+    "phone": "+90 352 331 21 34",
+    "email": "info@karamancadir.com",
+    "website": "https://karamancadir.com/iletisim",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://karamancadir.com/productcategory/image/25f305a0-beb5-459e-9100-2bf9c89a67b3?optimize=True&title=iftar-yemekhane-cadiri-jpg",
+    "services": {
+      "tr": "Şantiye, yemekhane ve hayvan barınağı çadırları.",
+      "en": "Site shelters, canteen tents and livestock shelters.",
+      "sr": "Gradilišni šatori, šatori za trpezarije i skloništa za stoku."
+    }
   }
 ]

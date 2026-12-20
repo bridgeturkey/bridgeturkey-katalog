@@ -47575,5 +47575,37 @@
         "source": "https://fabeltek.com/tr/"
       }
     ]
+  },
+  "yonca kontrol sistemleri|yoncakontrol.com": {
+    "kind": "project",
+    "source": "https://www.yoncakontrol.com/projeler/enerji.html",
+    "photos": [
+      {
+        "src": "https://www.yoncakontrol.com/img/projeler/enerji/enerji-1.jpg",
+        "source": "https://www.yoncakontrol.com/projeler/enerji.html"
+      },
+      {
+        "src": "https://www.yoncakontrol.com/img/projeler/eloksal/eloksal-2.jpg",
+        "source": "https://www.yoncakontrol.com/projeler/eloksal.html"
+      }
+    ]
+  },
+  "karaman cadir|karamancadir.com": {
+    "kind": "product",
+    "source": "https://karamancadir.com/urun-kategori/25f305a0-beb5-459e-9100-2bf9c89a67b3/iftar-yemekhane-cadiri",
+    "photos": [
+      {
+        "src": "https://karamancadir.com/productcategory/image/25f305a0-beb5-459e-9100-2bf9c89a67b3?optimize=True&title=iftar-yemekhane-cadiri-jpg",
+        "source": "https://karamancadir.com/urun-kategori/25f305a0-beb5-459e-9100-2bf9c89a67b3/iftar-yemekhane-cadiri"
+      },
+      {
+        "src": "https://karamancadir.com/productcategory/image/306431cb-ff1f-426d-8aa2-0fca92eaa921?optimize=True&title=santiye-cadiri-jpg",
+        "source": "https://karamancadir.com/urun-kategori/306431cb-ff1f-426d-8aa2-0fca92eaa921/santiye-cadiri"
+      },
+      {
+        "src": "https://karamancadir.com/productcategory/image/75243aed-1778-435a-a6ef-cce5332e1da4?optimize=True&title=hayvan-cadirlari-01-scaled-jpeg",
+        "source": "https://karamancadir.com/urun-kategori/75243aed-1778-435a-a6ef-cce5332e1da4/hayvan-cadiri-barinagi"
+      }
+    ]
   }
 }
