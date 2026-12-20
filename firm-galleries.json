@@ -47457,5 +47457,21 @@
         "source": "https://www.atamobilya.com/en/"
       }
     ]
+  },
+"ucpinar elektrik muhendislik|ucpinarmuhendislik.com.tr": {
+    "kind": "project",
+    "source": "https://www.ucpinarmuhendislik.com.tr/tr",
+    "photos": [
+      {
+        "src": "https://www.ucpinarmuhendislik.com.tr/storage/referanslars/pq7QDz4C1D_karaman%20parak%20avm.jpeg",
+        "source": "https://www.ucpinarmuhendislik.com.tr/tr",
+        "name": "Karaman Park AVM"
+      },
+      {
+        "src": "https://www.ucpinarmuhendislik.com.tr/storage/referanslars/KX7cT5mMfT_kentplaza-avm.webp",
+        "source": "https://www.ucpinarmuhendislik.com.tr/tr",
+        "name": "Kentplaza AVM · Konya"
+      }
+    ]
   }
 }
