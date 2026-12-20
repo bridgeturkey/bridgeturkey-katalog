@@ -47607,5 +47607,51 @@
         "source": "https://karamancadir.com/urun-kategori/75243aed-1778-435a-a6ef-cce5332e1da4/hayvan-cadiri-barinagi"
       }
     ]
+  },
+  "efesan dokuma|efesandokuma.com": {
+    "kind": "product",
+    "source": "https://www.efesandokuma.com/",
+    "photos": [
+      {
+        "src": "https://www.efesandokuma.com/resimler/slayt/bg-y1-jpg1653982516.76232.jpg",
+        "source": "https://www.efesandokuma.com/"
+      },
+      {
+        "src": "https://www.efesandokuma.com/resimler/slayt/bg-y2-jpg1653982455.60677.jpg",
+        "source": "https://www.efesandokuma.com/"
+      },
+      {
+        "src": "https://www.efesandokuma.com/resimler/slayt/bg-y4-jpg1653982468.28358.jpg",
+        "source": "https://www.efesandokuma.com/"
+      }
+    ]
+  },
+  "tosia kapi|tosiadoor.com": {
+    "kind": "project",
+    "source": "https://www.tosiadoor.com/#referanslar",
+    "photos": [
+      {
+        "src": "https://www.tosiadoor.com/assets/images/referanslar/5.jpg",
+        "source": "https://www.tosiadoor.com/#referanslar"
+      },
+      {
+        "src": "https://www.tosiadoor.com/assets/images/referanslar/6.jpg",
+        "source": "https://www.tosiadoor.com/#referanslar"
+      }
+    ]
+  },
+  "buldan gokce tekstil|buldangokcetekstil.com": {
+    "kind": "product",
+    "source": "https://www.buldangokcetekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.buldangokcetekstil.com/image/catalog/pe%C5%9Fkir/552d5cd6-00a5-4e0c-8f93-9eaff64ae775.jpg",
+        "source": "https://www.buldangokcetekstil.com/"
+      },
+      {
+        "src": "https://www.buldangokcetekstil.com/image/catalog/pe%C5%9Ftemal/CDCCCKKKK.jpg",
+        "source": "https://www.buldangokcetekstil.com/"
+      }
+    ]
   }
 }

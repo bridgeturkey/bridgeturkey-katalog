@@ -37474,5 +37474,65 @@
       "en": "Site shelters, canteen tents and livestock shelters.",
       "sr": "Gradilišni šatori, šatori za trpezarije i skloništa za stoku."
     }
+  },
+  {
+    "name": "Efesan Dokuma",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Denizli",
+    "district": "Buldan",
+    "location": "Çarşı Mah. Çarşı Cad. No:9, Buldan, Denizli",
+    "phone": "+90 258 431 91 91",
+    "email": "info@efesandokuma.com",
+    "website": "https://www.efesandokuma.com/iletisim",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.efesandokuma.com/resimler/slayt/bg-y1-jpg1653982516.76232.jpg",
+    "services": {
+      "tr": "Buldan bezi, peştamal ve ev tekstili üretimi.",
+      "en": "Manufacturing of Buldan fabrics, peshtemals and home textiles.",
+      "sr": "Proizvodnja tkanina iz Buldana, peštemala i kućnog tekstila."
+    }
+  },
+  {
+    "name": "Tosia Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kastamonu",
+    "district": "Tosya",
+    "location": "Harsat Mah. 9. Sok. No:30/A, Tosya, Kastamonu",
+    "phone": "+90 541 409 09 54",
+    "email": "",
+    "website": "https://www.tosiadoor.com/#iletisim",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.tosiadoor.com/assets/images/referanslar/5.jpg",
+    "services": {
+      "tr": "Ahşap, lake ve laminat iç kapı üretimi ve uygulaması.",
+      "en": "Manufacture and installation of wooden, lacquered and laminate interior doors.",
+      "sr": "Proizvodnja i ugradnja drvenih, lakiranih i laminatnih unutrašnjih vrata."
+    }
+  },
+  {
+    "name": "Buldan Gökçe Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Denizli",
+    "district": "Buldan",
+    "location": "Kurtuluş Mah. No:3, Buldan, Denizli",
+    "phone": "+90 536 556 39 21",
+    "email": "",
+    "website": "https://www.buldangokcetekstil.com/index.php?route=information/contact",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.buldangokcetekstil.com/image/catalog/pe%C5%9Fkir/552d5cd6-00a5-4e0c-8f93-9eaff64ae775.jpg",
+    "services": {
+      "tr": "Buldan dokuması, peştamal ve peşkir üretimi.",
+      "en": "Buldan weaving, peshtemal and hand towel production.",
+      "sr": "Tkanje iz Buldana, proizvodnja peštemala i peškira."
+    }
   }
 ]
