@@ -76,6 +76,16 @@ const guides=[
 ];
 guides.push(...require('./sector-guide-topics.cjs'));
 if(guides.length!==18||new Set(guides.map(x=>x.slug)).size!==guides.length||new Set(guides.map(x=>x.key)).size!==guides.length)throw Error('Unexpected sector count');
+function guideDistrict(guide,f,province){
+ if(guide.key==="carRental")return f.district;
+ if(guide.key!=="furniture"||province!=="Bursa")return null;
+ // Only use explicit districts or an exact district/province address ending.
+ // A road, neighbourhood or industrial estate name alone is not conclusive.
+ const explicit=String(f.district??'').trim().toLocaleLowerCase('tr-TR');
+ if(explicit)return explicit==='inegöl'?'İnegöl':null;
+ const address=String(f.location??'').trim().toLocaleLowerCase('tr-TR');
+ return /(?:^|[^\p{L}\p{N}])inegöl\s*[,/]\s*bursa(?:\s*[,/]\s*türkiye)?$/u.test(address)?'İnegöl':null;
+}
 function firmList(guide){
  const seen=new Set(), firms=[];
  for(const f of records){
@@ -86,12 +96,12 @@ function firmList(guide){
   const key=site.hostname.toLowerCase().replace(/^www\./,'')+'|'+rules.foldSearch(name);
   if(seen.has(key))continue;
   seen.add(key);
-  firms.push({name,province,site,phone,district:guide.key==="carRental"?f.district:null});
+  firms.push({name,province,site,phone,district:guideDistrict(guide,f,province)});
  }
  return firms.sort((a,b)=>collator.compare(a.province,b.province)||collator.compare(a.name,b.name));
 }
 function make(guide,others){
- const searchLocation=guide.key==="carRental";
+ const searchLocation=guide.key==="carRental"||guide.key==="furniture";
  const url=origin+'/sektorler/'+guide.slug+'/';
  const firms=firmList(guide);
  if(firms.length<(guide.key==='carRental'?1:guide.key==='informationTechnology'?10:25))throw Error('Review source coverage for '+guide.slug);
