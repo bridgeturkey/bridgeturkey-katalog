@@ -37713,6 +37713,45 @@
       "en": "Commercial refrigeration and refrigerated display case manufacturing for bakeries, cafés and shops.",
       "sr": "Proizvodnja komercijalnih rashladnih uređaja i vitrina za pekare, kafiće i prodavnice."
     }
+  },
+  {
+    "name": "Çimtaş Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Çamlıca Mah. Bucak OSB, 1754. Sok. No:12, Bucak, Burdur",
+    "phone": "+90 532 012 68 07",
+    "email": "info@tr.cimtasmarble.com",
+    "website": "https://www.tr.cimtasmarble.com/iletisim/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.tr.cimtasmarble.com/wp-content/uploads/2024/10/fabrika-galeri-2.webp",
+    "services": {
+      "tr": "Doğal taş ve mermer plaka üretimi ve işleme.",
+      "en": "Natural stone and marble slab production and processing.",
+      "sr": "Proizvodnja i obrada ploča od prirodnog kamena i mermera."
+    }
+  },
+  {
+    "name": "RosesBorn Gül Üretim Çiftliği",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Isparta",
+    "district": "Gönen",
+    "location": "Güneykent, Tekke Mah. Erenler Cad. No:83/2, Gönen, Isparta",
+    "phone": "",
+    "email": "",
+    "website": "https://rosesborn.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://rosesborn.com/wp-content/uploads/2023/03/WhatsApp-Gorsel-2023-03-14-saat-23.57.24-1024x682.jpg",
+    "services": {
+      "tr": "Gül yetiştiriciliği; gül reçeli, gül sirkesi ve gül suyu üretimi.",
+      "en": "Rose growing and production of rose jam, vinegar and rose water.",
+      "sr": "Uzgoj ruža i proizvodnja džema od ruže, sirćeta od ruže i ružine vode."
+    }
   }
 ]
 

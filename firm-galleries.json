@@ -47815,6 +47815,42 @@
         "source": "https://www.verasogutma.com/kurumsal"
       }
     ]
+  },
+  "cimtas mermer|tr.cimtasmarble.com": {
+    "kind": "project",
+    "source": "https://www.tr.cimtasmarble.com/burdur-fabrika/",
+    "photos": [
+      {
+        "src": "https://www.tr.cimtasmarble.com/wp-content/uploads/2024/10/fabrika-galeri-2.webp",
+        "source": "https://www.tr.cimtasmarble.com/burdur-fabrika/"
+      },
+      {
+        "src": "https://www.tr.cimtasmarble.com/wp-content/uploads/2024/10/fabrika-galeri-3.webp",
+        "source": "https://www.tr.cimtasmarble.com/burdur-fabrika/"
+      },
+      {
+        "src": "https://www.tr.cimtasmarble.com/wp-content/uploads/2024/10/fabrika-galeri-6.webp",
+        "source": "https://www.tr.cimtasmarble.com/burdur-fabrika/"
+      }
+    ]
+  },
+  "rosesborn gul uretim ciftligi|rosesborn.com": {
+    "kind": "project",
+    "source": "https://rosesborn.com/",
+    "photos": [
+      {
+        "src": "https://rosesborn.com/wp-content/uploads/2023/03/WhatsApp-Gorsel-2023-03-14-saat-23.57.24-1024x682.jpg",
+        "source": "https://rosesborn.com/"
+      },
+      {
+        "src": "https://rosesborn.com/wp-content/uploads/2023/03/www-768x484.jpg",
+        "source": "https://rosesborn.com/"
+      },
+      {
+        "src": "https://rosesborn.com/wp-content/uploads/2023/02/1590766772868.jpg",
+        "source": "https://rosesborn.com/"
+      }
+    ]
   }
 }
 
