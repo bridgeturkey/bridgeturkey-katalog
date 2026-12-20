@@ -47869,6 +47869,20 @@
         "source": "https://www.denizlibranda.com.tr/tente-modelleri/mafsalli-tente.html"
       }
     ]
+  },
+  "ht metal makine|htmetalmakine.com": {
+    "kind": "project",
+    "source": "https://htmetalmakine.com/",
+    "photos": [
+      {
+        "src": "https://htmetalmakine.com/wp-content/uploads/2024/07/Fabrika.jpeg",
+        "source": "https://htmetalmakine.com/"
+      },
+      {
+        "src": "https://htmetalmakine.com/wp-content/uploads/2024/07/vagon.jpg",
+        "source": "https://htmetalmakine.com/"
+      }
+    ]
   }
 }
 
