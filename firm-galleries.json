@@ -47685,6 +47685,42 @@
         "source": "https://www.kargisan.com.tr/departmanlar/kesim-ve-uretim-sureci"
       }
     ]
+  },
+  "elektromasyon|elektromasyon.com": {
+    "kind": "project",
+    "source": "https://elektromasyon.com/",
+    "photos": [
+      {
+        "src": "https://elektromasyon.com/assets/applications/application-10.webp",
+        "source": "https://elektromasyon.com/"
+      },
+      {
+        "src": "https://elektromasyon.com/assets/applications/application-12.webp",
+        "source": "https://elektromasyon.com/"
+      },
+      {
+        "src": "https://elektromasyon.com/assets/applications/application-09.webp",
+        "source": "https://elektromasyon.com/"
+      },
+      {
+        "src": "https://elektromasyon.com/assets/applications/application-11.webp",
+        "source": "https://elektromasyon.com/"
+      }
+    ]
+  },
+  "dokuteks dar dokuma|dokuteks.com": {
+    "kind": "project",
+    "source": "https://dokuteks.com/index.php/fabrika/",
+    "photos": [
+      {
+        "src": "https://dokuteks.com/wp-content/uploads/2019/04/4-1024x682.jpg",
+        "source": "https://dokuteks.com/index.php/fabrika/"
+      },
+      {
+        "src": "https://dokuteks.com/wp-content/uploads/2019/04/7-1024x682.jpg",
+        "source": "https://dokuteks.com/index.php/fabrika/"
+      }
+    ]
   }
 }
 

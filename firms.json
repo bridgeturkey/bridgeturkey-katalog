@@ -37574,6 +37574,45 @@
       "en": "Women’s woven garment manufacturing, sample development, cutting and sewing.",
       "sr": "Proizvodnja ženske odeće od tkanih materijala, izrada uzoraka, krojenje i šivenje."
     }
+  },
+  {
+    "name": "Elektromasyon",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. 10569. Sok. No:47, Karatay, Konya",
+    "phone": "+90 332 350 03 30",
+    "email": "info@elektromasyon.com",
+    "website": "https://elektromasyon.com/iletisimbilgilerimiz.html",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://elektromasyon.com/assets/applications/application-10.webp",
+    "services": {
+      "tr": "Elektronik kart dizgi ve montajı, su ölçüm ve sulama kontrol sistemleri.",
+      "en": "PCB assembly, water metering and irrigation control systems.",
+      "sr": "Montaža štampanih ploča, sistemi za merenje vode i upravljanje navodnjavanjem."
+    }
+  },
+  {
+    "name": "Dokuteks Dar Dokuma",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Karabük",
+    "district": "Merkez",
+    "location": "Karabük OSB Mevkii, Karanfil Sok. No:8/3, Merkez, Karabük",
+    "phone": "+90 370 447 66 00",
+    "email": "info@dokuteks.com",
+    "website": "https://dokuteks.com/index.php/iletisim/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://dokuteks.com/wp-content/uploads/2019/04/4-1024x682.jpg",
+    "services": {
+      "tr": "Dar dokuma şerit, grogren, lastik ve tekstil aksesuarı üretimi.",
+      "en": "Manufacture of narrow woven tapes, grosgrain ribbons, elastics and textile trims.",
+      "sr": "Proizvodnja uskih tkanih traka, grogren traka, elastike i tekstilne galanterije."
+    }
   }
 ]
 
