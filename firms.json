@@ -37396,5 +37396,45 @@
       "en": "Manufactures polishing, sizing, epoxy curing and horizontal splitting machinery for marble and natural stone.",
       "sr": "Proizvodi mašine za poliranje, dimenzionisanje, očvršćavanje epoksida i horizontalno rezanje mermera i prirodnog kamena."
     }
+  },
+  {
+    "name": "Bandırma Reklam Hizmetleri",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "Balıkesir",
+    "district": "Bandırma",
+    "location": "Hacı Yusuf Mah. 2. Okul Sok. No:7/B, Bandırma, Balıkesir",
+    "phone": "+90 541 257 42 10",
+    "email": "reklam@bandirmareklamhizmetleri.com",
+    "website": "https://bandirmareklamhizmetleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://bandirmareklamhizmetleri.com/assets/img/ref-01.webp",
+    "services": {
+      "tr": "Tabela imalatı ve montajı, kutu harf tabela, araç giydirme ve dijital baskı.",
+      "en": "Sign fabrication and installation, channel lettering, vehicle wraps and digital printing.",
+      "sr": "Izrada i montaža reklama, svetleća slova, oblepljivanje vozila i digitalna štampa."
+    }
+  },
+  {
+    "name": "Fabeltek Fabrika Elektrik Teknolojileri",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Çorum Sanayi Sitesi 11. Sok. No:25, Merkez, Çorum",
+    "phone": "+90 364 333 00 73",
+    "email": "info@fabeltek.com",
+    "website": "https://fabeltek.com/tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://fabeltek.com/images/1200/19852177/pano1-doskMUBSCHwog8JVOdpvJg.jpg",
+    "services": {
+      "tr": "Endüstriyel elektrik projeleri, MCC ve PLC panoları imalatı, otomasyon ve devreye alma.",
+      "en": "Industrial electrical projects, MCC and PLC panel manufacturing, automation and commissioning.",
+      "sr": "Industrijski elektroprojekti, izrada MCC i PLC ormara, automatizacija i puštanje u rad."
+    }
   }
 ]

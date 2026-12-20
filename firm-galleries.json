@@ -47535,5 +47535,45 @@
         "source": "https://htsmakine.com/"
       }
     ]
+  },
+  "bandirma reklam hizmetleri|bandirmareklamhizmetleri.com": {
+    "kind": "project",
+    "source": "https://bandirmareklamhizmetleri.com/#referanslar",
+    "photos": [
+      {
+        "src": "https://bandirmareklamhizmetleri.com/assets/img/ref-01.webp",
+        "source": "https://bandirmareklamhizmetleri.com/#referanslar"
+      },
+      {
+        "src": "https://bandirmareklamhizmetleri.com/assets/img/ref-03.webp",
+        "source": "https://bandirmareklamhizmetleri.com/#referanslar"
+      },
+      {
+        "src": "https://bandirmareklamhizmetleri.com/assets/img/ref-06.webp",
+        "source": "https://bandirmareklamhizmetleri.com/#referanslar"
+      },
+      {
+        "src": "https://bandirmareklamhizmetleri.com/assets/img/ref-10.webp",
+        "source": "https://bandirmareklamhizmetleri.com/#referanslar"
+      }
+    ]
+  },
+  "fabeltek fabrika elektrik teknolojileri|fabeltek.com": {
+    "kind": "project",
+    "source": "https://fabeltek.com/tr/",
+    "photos": [
+      {
+        "src": "https://fabeltek.com/images/1200/19852177/pano1-doskMUBSCHwog8JVOdpvJg.jpg",
+        "source": "https://fabeltek.com/tr/"
+      },
+      {
+        "src": "https://fabeltek.com/images/899/19861408/dozaj_pano-N48ZI3aIUUvF7ncP31QxWw.jpg",
+        "source": "https://fabeltek.com/tr/"
+      },
+      {
+        "src": "https://fabeltek.com/images/675/19881163/WhatsAppImage2025-10-11at11.14.27-BE-P0IryIoY7I0n3nrq9Ww.jpeg",
+        "source": "https://fabeltek.com/tr/"
+      }
+    ]
   }
 }
