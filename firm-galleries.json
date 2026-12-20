@@ -47653,5 +47653,23 @@
         "source": "https://www.buldangokcetekstil.com/"
       }
     ]
+  },
+  "kup yapi metal|kupyapimetal.com.tr": {
+    "kind": "project",
+    "source": "https://kupyapimetal.com.tr/projelerimiz",
+    "photos": [
+      {
+        "src": "https://kupyapimetal.com.tr//panel/uploads/portfolio_v/1080x426/img-2748-min.JPG",
+        "source": "https://kupyapimetal.com.tr/proje-icerik/yozgat-millet-bahcesi-7"
+      },
+      {
+        "src": "https://kupyapimetal.com.tr//panel/uploads/portfolio_v/1080x426/a6a77c27-0424-4d21-b728-c24d812b2d94.jpeg",
+        "source": "https://kupyapimetal.com.tr/proje-icerik/celik-ve-demir-dograma-imallatlarimiz-12"
+      },
+      {
+        "src": "https://kupyapimetal.com.tr//panel/uploads/portfolio_v/1080x426/img-20241226-wa0015.jpg",
+        "source": "https://kupyapimetal.com.tr/proje-icerik/yozgat-sorgun-hukumet-konagi-17"
+      }
+    ]
   }
 }

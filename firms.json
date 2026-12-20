@@ -37534,5 +37534,25 @@
       "en": "Buldan weaving, peshtemal and hand towel production.",
       "sr": "Tkanje iz Buldana, proizvodnja peštemala i peškira."
     }
+  },
+  {
+    "name": "Küp Yapı Metal",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "Yozgat",
+    "district": "Merkez",
+    "location": "Merkez, Yozgat",
+    "phone": "+90 551 357 53 66",
+    "email": "kupyapimetal@gmail.com",
+    "website": "https://kupyapimetal.com.tr/iletisim",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://kupyapimetal.com.tr//panel/uploads/portfolio_v/1080x426/img-2748-min.JPG",
+    "services": {
+      "tr": "Çelik konstrüksiyon, demir doğrama ve alüminyum uygulamaları.",
+      "en": "Structural steel, ironwork and aluminium installations.",
+      "sr": "Čelične konstrukcije, bravarski radovi i montaža aluminijumskih elemenata."
+    }
   }
 ]
