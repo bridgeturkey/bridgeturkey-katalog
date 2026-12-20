@@ -37921,5 +37921,25 @@
       "en": "Supplies food packaging such as foam trays and transparent containers.",
       "sr": "Nudi ambalažu za hranu, kao što su posude od pene i providne posude."
     }
+  },
+  {
+    "name": "Elman Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Adana",
+    "district": "Çukurova",
+    "location": "Güzelyalı Mah., Süleyman Demirel Blv., Gölçiçeği Apt. No:39/B-C-D, Çukurova, Adana",
+    "phone": "+90 322 428 88 10",
+    "email": "",
+    "website": "https://www.elmantech.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elmantech.com/images/projeler/11/10.webp",
+    "services": {
+      "tr": "Tarımsal sulama ve su yönetimi için otomasyon yazılımı ve sistem entegrasyonu geliştirir.",
+      "en": "Develops automation software and system integration for agricultural irrigation and water management.",
+      "sr": "Razvija softver za automatizaciju i integriše sisteme za poljoprivredno navodnjavanje i upravljanje vodom."
+    }
   }
 ]

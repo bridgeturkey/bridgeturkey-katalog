@@ -48007,5 +48007,23 @@
         "source": "https://www.gimatplastik.com/foto-galeri"
       }
     ]
+  },
+  "elman teknoloji|elmantech.com": {
+    "kind": "project",
+    "source": "https://www.elmantech.com/Projects/BayirkoySulamaOtomasyonu",
+    "photos": [
+      {
+        "src": "https://www.elmantech.com/images/projeler/11/10.webp",
+        "source": "https://www.elmantech.com/Projects/BayirkoySulamaOtomasyonu"
+      },
+      {
+        "src": "https://www.elmantech.com/images/projeler/11/8.webp",
+        "source": "https://www.elmantech.com/Projects/BayirkoySulamaOtomasyonu"
+      },
+      {
+        "src": "https://www.elmantech.com/images/projeler/11/9.webp",
+        "source": "https://www.elmantech.com/Projects/BayirkoySulamaOtomasyonu"
+      }
+    ]
   }
 }
