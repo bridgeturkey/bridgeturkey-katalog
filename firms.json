@@ -37297,5 +37297,45 @@
   "profile": "",
   "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
   "image": "https://43e8e879e8.clvaw-cdnwnd.com/0eedbd55c1c9b3968e8337e811f27af9/200000188-9516695168/WhatsApp%20Image%202025-12-20%20at%2019.48.09%20%288%29.jpeg?ph=43e8e879e8"
-}
+},
+  {
+    "name": "Fırınmak Fırın Teknolojileri",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Aslım Cad., Atiker 1. Sanayi Sitesi No:40H, Karatay, Konya",
+    "phone": "+90 332 248 78 74",
+    "email": "firinmak@firinmak.com.tr",
+    "website": "https://www.firinmak.com.tr/",
+    "services": {
+      "tr": "Profesyonel taş tabanlı pizza, pide ve lahmacun fırınları ile döner ocakları üretimi.",
+      "en": "Manufactures professional stone-deck pizza, pide and lahmacun ovens and döner grills.",
+      "sr": "Proizvodi profesionalne peći na kamenoj podlozi za picu, pide i lahmadžun, kao i roštilje za doner."
+    },
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.firinmak.com.tr/upload/foto-galeri-f09f2.webp"
+  },
+  {
+    "name": "Normmed Medikal",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB Mah. Havalandırmacılar Cad. No:193, Yenimahalle, Ankara",
+    "phone": "+90 312 395 61 84",
+    "email": "info@normmed.com.tr",
+    "website": "https://www.normmed.com.tr/tr/",
+    "services": {
+      "tr": "Ortopedik implant ve cerrahi alet üretimi; kalça, diz, omurga ve travma ürünleri.",
+      "en": "Manufactures orthopaedic implants and surgical instruments for hip, knee, spine and trauma applications.",
+      "sr": "Proizvodi ortopedske implantate i hirurške instrumente za kuk, koleno, kičmu i traumatologiju."
+    },
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://www.normmed.com.tr/assets/video/hero-film.webp"
+  }
 ]

@@ -47457,5 +47457,37 @@
         "source": "https://www.atamobilya.com/en/"
       }
     ]
+  },
+  "firinmak firin teknolojileri|firinmak.com.tr": {
+    "kind": "project",
+    "source": "https://www.firinmak.com.tr/fotogaleri",
+    "photos": [
+      {
+        "src": "https://www.firinmak.com.tr/upload/foto-galeri-f09f2.webp",
+        "source": "https://www.firinmak.com.tr/fotogaleri"
+      },
+      {
+        "src": "https://www.firinmak.com.tr/upload/pizza-locale--84b8f.webp",
+        "source": "https://www.firinmak.com.tr/fotogaleri"
+      },
+      {
+        "src": "https://www.firinmak.com.tr/upload/gazli-odunlu-doner-ocagi--051cc.webp",
+        "source": "https://www.firinmak.com.tr/fotogaleri"
+      }
+    ]
+  },
+  "normmed medikal|normmed.com.tr": {
+    "kind": "product",
+    "source": "https://www.normmed.com.tr/tr/",
+    "photos": [
+      {
+        "src": "https://www.normmed.com.tr/assets/video/hero-film.webp",
+        "source": "https://www.normmed.com.tr/tr/"
+      },
+      {
+        "src": "https://www.normmed.com.tr/assets/img/u/kurs-set.webp",
+        "source": "https://www.normmed.com.tr/tr/"
+      }
+    ]
   }
 }
