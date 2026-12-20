@@ -37790,6 +37790,44 @@
       "en": "Freight wagon components, containers and structural steel fabrication.",
       "sr": "Proizvodnja delova teretnih vagona, kontejnera i čeličnih konstrukcija."
     }
+  },
+  {
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Aydın",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "name": "Gönülaçar İncir",
+    "district": "İncirliova",
+    "location": "Dereağzı, Aydın Tire Yolu, 09600 İncirliova, Aydın",
+    "phone": "+90 256 585 23 22",
+    "email": "info@gonulacarincir.com.tr",
+    "website": "https://gonulacarincir.com.tr/",
+    "services": {
+      "tr": "Kuru incir işleme ve toptan dökme, Lerida ve Garland incir tedariki.",
+      "en": "Dried fig processing and wholesale bulk, Lerida and Garland figs.",
+      "sr": "Prerada suvih smokava i veleprodaja rinfuznih, Lerida i Garland smokava."
+    },
+    "image": "https://gonulacarincir.com.tr/wp-content/uploads/2021/12/dokme-incir-400x400.png"
+  },
+  {
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Aydın",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "name": "Gerbay Tarım Ürünleri",
+    "district": "Germencik",
+    "location": "Camikebir Mah. Kore Şehitleri Cad. No:34, İç Kapı No:10, Germencik, Aydın",
+    "phone": "+90 532 714 19 73",
+    "email": "iletisim@gerbaytarim.com",
+    "website": "https://gerbaytarim.com/",
+    "services": {
+      "tr": "Kuru incir işleme ve paketleme, incir cipsi ve zeytinyağlı incir.",
+      "en": "Dried fig processing and packing, fig chips and figs in olive oil.",
+      "sr": "Prerada i pakovanje suvih smokava, čips od smokava i smokve u maslinovom ulju."
+    },
+    "image": "https://gerbaytarim.com/storage/products/garland_incir.webp"
   }
 ]
 
