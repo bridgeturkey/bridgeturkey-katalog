@@ -47915,6 +47915,28 @@
         "source": "https://gerbaytarim.com/urunler/incir-cipsi"
       }
     ]
+  },
+  "eday sandalye|edaysandalye.com": {
+    "kind": "project",
+    "source": "https://www.eday.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.eday.com.tr/images/image1.jpg",
+        "source": "https://www.eday.com.tr/"
+      },
+      {
+        "src": "https://www.eday.com.tr/images/big-image0.jpg",
+        "source": "https://www.eday.com.tr/"
+      },
+      {
+        "src": "https://www.eday.com.tr/images/big-image4.jpg",
+        "source": "https://www.eday.com.tr/"
+      },
+      {
+        "src": "https://www.eday.com.tr/images/big-image5.jpg",
+        "source": "https://www.eday.com.tr/"
+      }
+    ]
   }
 }
 
