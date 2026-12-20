@@ -37337,5 +37337,64 @@
     "profile": "",
     "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
     "image": "https://www.normmed.com.tr/assets/video/hero-film.webp"
+  },
+  {
+    "name": "Güngel Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Fakıpaşa Mah. Kurtuluş Cad. Nakilcioğlu Apt. No:18, Kat:1, Daire:1, Merkez, Afyonkarahisar",
+    "phone": "+90 532 061 28 78",
+    "email": "",
+    "website": "https://rentacarafyon.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://rentacarafyon.com/pictures/Vito2.jpeg",
+    "services": {
+      "tr": "Afyonkarahisar Merkez ofisinden günlük, haftalık ve aylık sürücüsüz binek ve hafif ticari araç kiralama.",
+      "en": "Daily, weekly and monthly self-drive car and light commercial vehicle rental from its central Afyonkarahisar office.",
+      "sr": "Dnevni, nedeljni i mesečni najam putničkih i lakih komercijalnih vozila bez vozača iz poslovnice u centru Afjonkarahisara."
+    }
+  },
+  {
+    "name": "As Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika",
+    "province": "Burdur",
+    "district": "Merkez",
+    "location": "Yeni Sanayi Sitesi 12. Sok. No:10, Merkez, Burdur",
+    "phone": "+90 248 252 99 77",
+    "email": "",
+    "website": "https://aselektrikburdur.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://aselektrikburdur.com/upload_files/photo_galeri/image3.jpg",
+    "services": {
+      "tr": "Sanayi elektriği, fabrika elektrik tesisatı, kompanzasyon ve otomasyon uygulamaları.",
+      "en": "Industrial electrical installations, factory wiring, power factor correction and automation.",
+      "sr": "Industrijske elektroinstalacije, fabričko ožičenje, kompenzacija reaktivne energije i automatizacija."
+    }
+  },
+  {
+    "name": "HTS Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Çamlıca OSB Mah. Kadir Koçdemir Cad. No:39, Bucak, Burdur",
+    "phone": "+90 248 502 11 99",
+    "email": "sales@htsmakine.com",
+    "website": "https://htsmakine.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+    "image": "https://htsmakine.com/wp-content/uploads/2021/06/samet-work-1024x804.jpg",
+    "services": {
+      "tr": "Mermer ve doğal taş için cila, ebatlama, epoksi fırını ve yatay yarma makineleri üretimi.",
+      "en": "Manufactures polishing, sizing, epoxy curing and horizontal splitting machinery for marble and natural stone.",
+      "sr": "Proizvodi mašine za poliranje, dimenzionisanje, očvršćavanje epoksida i horizontalno rezanje mermera i prirodnog kamena."
+    }
   }
 ]

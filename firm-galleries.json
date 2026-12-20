@@ -47489,5 +47489,51 @@
         "source": "https://www.normmed.com.tr/tr/"
       }
     ]
+  },
+  "gungel rent a car|rentacarafyon.com": {
+    "kind": "product",
+    "source": "https://rentacarafyon.com/",
+    "photos": [
+      {
+        "src": "https://rentacarafyon.com/pictures/Vito2.jpeg",
+        "source": "https://rentacarafyon.com/"
+      },
+      {
+        "src": "https://rentacarafyon.com/pictures/Clio1.jpeg",
+        "source": "https://rentacarafyon.com/"
+      },
+      {
+        "src": "https://rentacarafyon.com/pictures/Berlingo1.jpeg",
+        "source": "https://rentacarafyon.com/"
+      }
+    ]
+  },
+  "as elektrik|aselektrikburdur.com": {
+    "kind": "project",
+    "source": "https://aselektrikburdur.com/galeri01.php",
+    "photos": [
+      {
+        "src": "https://aselektrikburdur.com/upload_files/photo_galeri/image3.jpg",
+        "source": "https://aselektrikburdur.com/galeri01.php"
+      },
+      {
+        "src": "https://aselektrikburdur.com/upload_files/photo_galeri/image4.jpg",
+        "source": "https://aselektrikburdur.com/galeri01.php"
+      },
+      {
+        "src": "https://aselektrikburdur.com/upload_files/photo_galeri/image5.jpg",
+        "source": "https://aselektrikburdur.com/galeri01.php"
+      }
+    ]
+  },
+  "hts makine|htsmakine.com": {
+    "kind": "product",
+    "source": "https://htsmakine.com/",
+    "photos": [
+      {
+        "src": "https://htsmakine.com/wp-content/uploads/2021/06/samet-work-1024x804.jpg",
+        "source": "https://htsmakine.com/"
+      }
+    ]
   }
 }
