@@ -47411,5 +47411,51 @@
         "source": "https://hisarplastik.net/galeri.html"
       }
     ]
+  },
+"kopuzlar reklam|kopuzlarreklam.com": {
+    "kind": "project",
+    "source": "https://www.kopuzlarreklam.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.kopuzlarreklam.com/wp-content/uploads/2024/02/9-9.jpg",
+        "source": "https://www.kopuzlarreklam.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.kopuzlarreklam.com/wp-content/uploads/2024/02/6-6.jpg",
+        "source": "https://www.kopuzlarreklam.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.kopuzlarreklam.com/wp-content/uploads/2024/02/1-1.jpg",
+        "source": "https://www.kopuzlarreklam.com/foto-galeri/"
+      }
+    ]
+  },
+  "dreny mobilya|dreny.com.tr": {
+    "kind": "project",
+    "source": "https://www.dreny.com.tr/proje-tilya-resort-hotel.html",
+    "photos": [
+      {
+        "src": "https://www.dreny.com.tr/projeler/tilya/tilya-resort-hotel09.jpg",
+        "source": "https://www.dreny.com.tr/proje-tilya-resort-hotel.html"
+      },
+      {
+        "src": "https://www.dreny.com.tr/projeler/tilya/tilya-resort-hotel06.jpg",
+        "source": "https://www.dreny.com.tr/proje-tilya-resort-hotel.html"
+      }
+    ]
+  },
+  "ata ahsap mobilya|atamobilya.com": {
+    "kind": "product",
+    "source": "https://www.atamobilya.com/en/",
+    "photos": [
+      {
+        "src": "https://43e8e879e8.clvaw-cdnwnd.com/0eedbd55c1c9b3968e8337e811f27af9/200000188-9516695168/WhatsApp%20Image%202025-12-20%20at%2019.48.09%20%288%29.jpeg?ph=43e8e879e8",
+        "source": "https://www.atamobilya.com/en/"
+      },
+      {
+        "src": "https://43e8e879e8.clvaw-cdnwnd.com/0eedbd55c1c9b3968e8337e811f27af9/200000164-35d1035d12/WhatsApp%20Image%202025-12-20%20at%2019.42.59.jpeg?ph=43e8e879e8",
+        "source": "https://www.atamobilya.com/en/"
+      }
+    ]
   }
 }
