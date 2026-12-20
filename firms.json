@@ -37163,5 +37163,44 @@
   "profile": "",
   "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
   "image": "https://www.simyazen.com.tr/idea/do/60/myassets/products/023/img-3838.jpg"
+},
+{
+  "name": "EVS Mimarlık",
+  "province": "Karabük",
+  "district": "Safranbolu",
+  "location": "Emek Mah. Kardeş Kazan Cad. Bulgulu Apt. No:20/2, Safranbolu, Karabük",
+  "email": "evsmimarlikmobilya@gmail.com",
+  "phone": "+90 543 731 43 90",
+  "website": "https://www.xn--evsmimarlk-5ub.com/",
+  "services": {
+    "tr": "Safranbolu’da mimari proje, iç mekân uygulaması ve özel ölçü mobilya. Galeride tamamlanan kafe projesi yer alır.",
+    "en": "Architectural design, interior fit-outs and bespoke furniture in Safranbolu. The gallery shows a completed café project.",
+    "sr": "Arhitektonsko projektovanje, uređenje enterijera i nameštaj po meri u Safranboluu. Galerija prikazuje završen ugostiteljski prostor."
+  },
+  "sector": "Mimarlık ve Mühendislik",
+  "sector_en": "Architecture & Engineering",
+  "sector_sr": "Arhitektura i inženjerstvo",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://static.wixstatic.com/media/a6f6aa_ed4eaaf3c9cc4047bb501ca3504d8678~mv2.jpg"
+},
+{
+  "name": "Öz Niğde Ticaret",
+  "province": "Niğde",
+  "district": "Merkez",
+  "location": "Şah Süleyman Mah. Şehit Zekai Çamur Sok. No:20/A, Merkez, Niğde",
+  "email": "",
+  "phone": "+90 532 153 34 51",
+  "website": "https://oznigdeticaret.com/",
+  "services": {
+    "tr": "Niğde Merkez’de mutfak ve banyo dolabı, kapı ve yapı ürünleri satışı. Yeni ve ikinci el ürün seçenekleri sunar.",
+    "en": "Retailer in central Niğde offering kitchen and bathroom cabinets, doors and building products, both new and second-hand.",
+    "sr": "Prodavnica u centru Niğdea nudi kuhinjske i kupatilske elemente, vrata i građevinske proizvode, nove i polovne."
+  },
+  "sector": "Mobilya ve Dekorasyon",
+  "sector_en": "Furniture & Decoration",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://oznigdeticaret.com/assets/images/gallery/1609858604_WhatsApp%20Image%202021-01-05%20at%2013.41.04%20%281%29.jpeg"
 }
 ]

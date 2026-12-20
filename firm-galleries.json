@@ -47347,5 +47347,33 @@
         "source": "https://www.simyazen.com.tr/"
       }
     ]
+  },
+"evs mimarlik|xn--evsmimarlk-5ub.com": {
+    "kind": "project",
+    "source": "https://www.xn--evsmimarlk-5ub.com/#projeler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/a6f6aa_ed4eaaf3c9cc4047bb501ca3504d8678~mv2.jpg",
+        "source": "https://www.xn--evsmimarlk-5ub.com/#projeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a6f6aa_6c7dc53ebbfd4d56b64737d3d48f5c56~mv2.jpg",
+        "source": "https://www.xn--evsmimarlk-5ub.com/#projeler"
+      }
+    ]
+  },
+  "oz nigde ticaret|oznigdeticaret.com": {
+    "kind": "product",
+    "source": "https://oznigdeticaret.com/",
+    "photos": [
+      {
+        "src": "https://oznigdeticaret.com/assets/images/gallery/1609858604_WhatsApp%20Image%202021-01-05%20at%2013.41.04%20%281%29.jpeg",
+        "source": "https://oznigdeticaret.com/"
+      },
+      {
+        "src": "https://oznigdeticaret.com/assets/images/gallery/1609858628_WhatsApp%20Image%202021-01-05%20at%2013.41.04.jpeg",
+        "source": "https://oznigdeticaret.com/"
+      }
+    ]
   }
 }
