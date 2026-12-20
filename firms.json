@@ -37125,5 +37125,43 @@
   "profile": "",
   "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
   "image": "https://fiytinanakliyat.com/uploads/galeriler/large/WhatsApp_Image_2020_12_15_at_144838.jpeg"
+},
+{
+  "name": "Kavalan Zeytincilik",
+  "location": "Dursunlu Mah. Dursunlu Sok. No:5, Gömeç, Balıkesir",
+  "email": "info@kavalanzeytin.com",
+  "website": "https://www.kavalanzeytin.com/",
+  "services": {
+    "tr": "Gömeç’te kendi bahçelerinden toplanan zeytinlerden sofralık zeytin ve natürel sızma zeytinyağı üretir.",
+    "en": "Produces table olives and extra virgin olive oil from olives grown in its own orchards in Gömeç.",
+    "sr": "Proizvodi stone masline i ekstra devičansko maslinovo ulje od maslina iz sopstvenih maslinjaka u Gömeçu."
+  },
+  "sector": "Gıda ve İçecek",
+  "sector_en": "Food & Beverage",
+  "province": "Balıkesir",
+  "district": "Gömeç",
+  "phone": "",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://www.kavalanzeytin.com/idea/he/60/myassets/std_theme_files/tpl-bree-balla/assets/uploads/slider_1.png"
+},
+{
+  "name": "Simyazen Zeytincilik",
+  "location": "Yaya Mah. Atatürk Cad. Aziz Efendi Sok. No:4/B, Gömeç, Balıkesir",
+  "email": "info@simyazen.com.tr",
+  "website": "https://www.simyazen.com.tr/",
+  "services": {
+    "tr": "Gömeç merkezli aile üreticisi. Edremit Körfezi çevresinde yetiştirdiği zeytinleri, sofralık zeytin ve natürel sızma zeytinyağı olarak sunar.",
+    "en": "Family producer based in Gömeç offering table olives and extra virgin olive oil from olives grown around the Gulf of Edremit.",
+    "sr": "Porodični proizvođač iz Gömeça nudi stone masline i ekstra devičansko maslinovo ulje od maslina uzgajanih oko Edremitskog zaliva."
+  },
+  "sector": "Gıda ve İçecek",
+  "sector_en": "Food & Beverage",
+  "province": "Balıkesir",
+  "district": "Gömeç",
+  "phone": "",
+  "profile": "",
+  "note": "Firma bilgileri resmî kaynaklardan doğrulanmıştır.",
+  "image": "https://www.simyazen.com.tr/idea/do/60/myassets/products/023/img-3838.jpg"
 }
 ]

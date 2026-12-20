@@ -47315,5 +47315,37 @@
       "source": "https://fiytinanakliyat.com/foto-galeri.html"
     }
   ]
-}
+},
+"kavalan zeytincilik|kavalanzeytin.com": {
+    "kind": "product",
+    "source": "https://www.kavalanzeytin.com/",
+    "photos": [
+      {
+        "src": "https://www.kavalanzeytin.com/idea/he/60/myassets/std_theme_files/tpl-bree-balla/assets/uploads/slider_1.png",
+        "source": "https://www.kavalanzeytin.com/"
+      },
+      {
+        "src": "https://www.kavalanzeytin.com/idea/he/60/myassets/products/045/tas-kirma.jpg",
+        "source": "https://www.kavalanzeytin.com/"
+      },
+      {
+        "src": "https://www.kavalanzeytin.com/idea/he/60/myassets/products/033/2-kg-gemlik-siyah-zeytin-trend.jpg",
+        "source": "https://www.kavalanzeytin.com/"
+      }
+    ]
+  },
+  "simyazen zeytincilik|simyazen.com.tr": {
+    "kind": "product",
+    "source": "https://www.simyazen.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.simyazen.com.tr/idea/do/60/myassets/products/023/img-3838.jpg",
+        "source": "https://www.simyazen.com.tr/"
+      },
+      {
+        "src": "https://www.simyazen.com.tr/idea/do/60/myassets/products/017/img-3807.jpg",
+        "source": "https://www.simyazen.com.tr/"
+      }
+    ]
+  }
 }
