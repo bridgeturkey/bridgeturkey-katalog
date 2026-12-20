@@ -47775,6 +47775,46 @@
         "source": "https://www.assaelektrik.com/tr/fotograf-galerisi"
       }
     ]
+  },
+  "bacaksizoglu mermer|bacaksizoglumermer.com": {
+    "kind": "project",
+    "source": "https://bacaksizoglumermer.com/sontema/",
+    "photos": [
+      {
+        "src": "https://bacaksizoglumermer.com/sontema/wp-content/uploads/2022/05/1.jpg",
+        "source": "https://bacaksizoglumermer.com/sontema/"
+      },
+      {
+        "src": "https://bacaksizoglumermer.com/sontema/wp-content/uploads/2022/05/3-2.png",
+        "source": "https://bacaksizoglumermer.com/sontema/"
+      },
+      {
+        "src": "https://bacaksizoglumermer.com/sontema/wp-content/uploads/2022/05/5-1.png",
+        "source": "https://bacaksizoglumermer.com/sontema/"
+      }
+    ]
+  },
+  "vera sogutma|verasogutma.com": {
+    "kind": "project",
+    "source": "https://www.verasogutma.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.verasogutma.com/uploads/vera-sogutma-referans-antalya-paindore.jpg",
+        "source": "https://www.verasogutma.com/projeler"
+      },
+      {
+        "src": "https://www.verasogutma.com/uploads/vera-sogutma-referans-manisa-cadde45.jpg",
+        "source": "https://www.verasogutma.com/projeler"
+      },
+      {
+        "src": "https://www.verasogutma.com/uploads/vera-sogutma-referans-denizli-saray-kuruyemis.jpg",
+        "source": "https://www.verasogutma.com/projeler"
+      },
+      {
+        "src": "https://www.verasogutma.com/images/about-us-image.jpg",
+        "source": "https://www.verasogutma.com/kurumsal"
+      }
+    ]
   }
 }
 
