@@ -38789,5 +38789,65 @@
       "en": "Manufactures electrical enclosures and provides custom laser cutting for metal.",
       "sr": "Proizvodi električne ormare i pruža usluge laserskog sečenja metala po meri."
     }
+  },
+  {
+    "name": "Bucak Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Mehmet Akif Mah. Adnan Menderes Blv. No:73, Bucak, Burdur",
+    "phone": "+90 546 604 27 02",
+    "email": "",
+    "website": "https://www.bucakreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bucakreklam.com/wp-content/uploads/2022/11/bucakisiklitabela.jpg",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf ve araç giydirme uygulamaları yapar.",
+      "en": "Produces illuminated signs and channel letters and applies vehicle wraps.",
+      "sr": "Izrađuje svetleće reklame i trodimenzionalna slova i radi oblepljivanje vozila."
+    }
+  },
+  {
+    "name": "Türkerler Seç Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo i gradnja (construction)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Pirler Mah. Adnan Menderes Blv., Merkez, Kütahya",
+    "phone": "+90 274 224 42 24",
+    "email": "info@turkerlersecyapi.com",
+    "website": "https://secyapi.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://secyapi.com/wp-content/uploads/2025/03/Ekran-Resmi-2025-03-28-14.50.00.png",
+    "services": {
+      "tr": "İnşaat, dış cephe mantolama ve iç mekân uygulamaları yapar.",
+      "en": "Provides construction, exterior insulation and interior fit-outs.",
+      "sr": "Izvodi građevinske radove, fasadnu izolaciju i uređenje enterijera."
+    }
+  },
+  {
+    "name": "Aşkar Profil",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Düzce",
+    "district": "Gümüşova",
+    "location": "Merkez Mah. Şifalı Su OSB Cad. Poliprofil Blok No:10, Gümüşova, Düzce",
+    "phone": "+90 553 104 81 08",
+    "email": "info@askarprofil.com",
+    "website": "https://askarprofil.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://askarprofil.com/uploads/equipment/19b538ee-501b-4a90-8da7-44ae0c8094a1.jpg",
+    "services": {
+      "tr": "PVC, TPE ve kauçuk profiller, fitiller ve hortumlar üretir.",
+      "en": "Manufactures PVC, TPE and rubber profiles, seals and hoses.",
+      "sr": "Proizvodi PVC, TPE i gumene profile, zaptivke i creva."
+    }
   }
 ]

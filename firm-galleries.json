@@ -48707,5 +48707,59 @@
         "source": "https://nklazer.com/portfolio/elektrik-panolari/"
       }
     ]
+  },
+  "bucak reklam|bucakreklam.com": {
+    "kind": "project",
+    "source": "https://www.bucakreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.bucakreklam.com/wp-content/uploads/2022/11/bucakisiklitabela.jpg",
+        "source": "https://www.bucakreklam.com/bucak-cigkofteci-omer-usta-isil-isil-oldu/"
+      },
+      {
+        "src": "https://www.bucakreklam.com/wp-content/uploads/2022/11/bucakdetayiletisimkutuharftabela.jpg",
+        "source": "https://www.bucakreklam.com/detay-iletisimde-bizi-tercih-etti/"
+      },
+      {
+        "src": "https://www.bucakreklam.com/wp-content/uploads/2022/11/teknobizisiklikutuharf.jpg",
+        "source": "https://www.bucakreklam.com/tekno-biz-bucakda-hizmetinizde/"
+      }
+    ]
+  },
+  "turkerler sec yapi|secyapi.com": {
+    "kind": "project",
+    "source": "https://secyapi.com/index.php/projeler/",
+    "photos": [
+      {
+        "src": "https://secyapi.com/wp-content/uploads/2025/03/Ekran-Resmi-2025-03-28-14.50.00.png",
+        "source": "https://secyapi.com/index.php/projeler/"
+      },
+      {
+        "src": "https://secyapi.com/wp-content/uploads/2025/03/Ekran-Resmi-2025-03-28-14.46.25-768x508.png",
+        "source": "https://secyapi.com/index.php/projeler/"
+      },
+      {
+        "src": "https://secyapi.com/wp-content/uploads/2025/03/Ekran-Resmi-2025-03-28-14.52.31-768x510.png",
+        "source": "https://secyapi.com/index.php/projeler/"
+      }
+    ]
+  },
+  "askar profil|askarprofil.com": {
+    "kind": "project",
+    "source": "https://askarprofil.com/uretim",
+    "photos": [
+      {
+        "src": "https://askarprofil.com/uploads/equipment/19b538ee-501b-4a90-8da7-44ae0c8094a1.jpg",
+        "source": "https://askarprofil.com/uretim"
+      },
+      {
+        "src": "https://askarprofil.com/uploads/equipment/c170c244-4655-46d7-80d7-e5ed0c0684b1.jpg",
+        "source": "https://askarprofil.com/uretim"
+      },
+      {
+        "src": "https://askarprofil.com/uploads/equipment/bcb53d51-756c-4463-98f1-6d0d0fc8df55.jpg",
+        "source": "https://askarprofil.com/uretim"
+      }
+    ]
   }
 }
