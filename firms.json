@@ -39029,5 +39029,25 @@
       "en": "Manufactures shredder blades for recycling machinery and industrial spare parts.",
       "sr": "Proizvodi noževe za industrijske drobilice u reciklaži i rezervne delove."
     }
+  },
+  {
+    "name": "Çevre Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo i gradnja (construction)",
+    "province": "Nevşehir",
+    "district": "Merkez",
+    "location": "Kasapoğlu Mah. Niğde Cad. No:94, Göre, Merkez, Nevşehir",
+    "phone": "+90 384 232 86 66",
+    "email": "cevrebimsfabrika@gmail.com",
+    "website": "https://www.cevrebims.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cevrebims.com/uploads/cevrebims-65f7f028a627b.jpg",
+    "services": {
+      "tr": "Bims blok ve hafif yapı elemanları üretir.",
+      "en": "Manufactures pumice blocks and lightweight building components.",
+      "sr": "Proizvodi blokove od plovućca i lake građevinske elemente."
+    }
   }
 ]

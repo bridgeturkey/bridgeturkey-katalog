@@ -48907,5 +48907,19 @@
         "source": "https://idmmuhendislik.com/"
       }
     ]
+  },
+  "cevre bims|cevrebims.com": {
+    "kind": "product",
+    "source": "https://www.cevrebims.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.cevrebims.com/uploads/cevrebims-65f7f028a627b.jpg",
+        "source": "https://www.cevrebims.com/tr/galeri"
+      },
+      {
+        "src": "https://www.cevrebims.com/uploads/cevrebims3-65f7f028a77c1.jpg",
+        "source": "https://www.cevrebims.com/tr/galeri"
+      }
+    ]
   }
 }
