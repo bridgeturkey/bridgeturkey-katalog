@@ -38000,5 +38000,43 @@
       "en": "Manufactures vacuum blood collection tubes and related sampling consumables.",
       "sr": "Proizvodi vakuumske epruvete za uzimanje krvi i prateći potrošni materijal."
     }
+  },
+  {
+    "name": "Yüce Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Amasya",
+    "district": "Suluova",
+    "location": "Suluova OSB, 6. Sok. No:5, Suluova, Amasya",
+    "phone": "+90 358 400 00 49",
+    "email": "yucemakina05@gmail.com",
+    "website": "https://yucemakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yucemakina.com.tr/images/galleries/actual/WhatsApp_Image_2024-03-20_at_09.55.45_1.jpeg",
+    "services": {
+      "tr": "Yem karma makineleri ve tarımsal ekipman üretir.",
+      "en": "Manufactures feed mixers and agricultural equipment.",
+      "sr": "Proizvodi mešalice za stočnu hranu i poljoprivrednu opremu."
+    }
+  },
+  {
+    "name": "Etaş Et Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Amasya",
+    "district": "Suluova",
+    "location": "Amasya–Samsun Karayolu 10. Km, Harmanağılı Köyü, Boğazköy Mevkii, Suluova, Amasya",
+    "phone": "+90 541 974 17 58",
+    "email": "",
+    "website": "https://amasyaetas.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://amasyaetas.com/wp-content/uploads/2020/09/IMG_6012-755x500.jpg",
+    "services": {
+      "tr": "Et ve işlenmiş et ürünleri üretir ve satışını yapar.",
+      "en": "Produces and sells meat and processed meat products.",
+      "sr": "Proizvodi i prodaje meso i prerađevine od mesa."
+    }
   }
 ]
