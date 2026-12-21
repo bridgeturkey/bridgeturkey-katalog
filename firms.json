@@ -38749,5 +38749,45 @@
       "en": "Makes stainless-steel tanks and equipment for dairy and food processing.",
       "sr": "Proizvodi rezervoare od nerđajućeg čelika i opremu za preradu mleka i hrane."
     }
+  },
+  {
+    "name": "Abidat Restorasyon",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjering (architecture)",
+    "province": "Kastamonu",
+    "district": "Merkez",
+    "location": "Hepkebirler Mah. Keten Sok. No:4/A, Merkez, Kastamonu",
+    "phone": "+90 366 214 66 14",
+    "email": "abidat@abidat.com.tr",
+    "website": "https://abidat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://abidat.com.tr/tema/yapidekorasyonv1/uploads/projeler/2-2.jpg",
+    "services": {
+      "tr": "Tarihi yapılar için restorasyon projesi hazırlayıp onarım uygulamaları yapar.",
+      "en": "Designs and carries out restoration projects for historic buildings.",
+      "sr": "Projektuje i izvodi restauraciju istorijskih objekata."
+    }
+  },
+  {
+    "name": "NK Lazer",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Çamlıca Mah. Alparslan Türkeş Blv. No:371, Bucak, Burdur",
+    "phone": "+90 248 317 14 54",
+    "email": "info@nklazer.com",
+    "website": "https://nklazer.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nklazer.com/wp-content/uploads/2016/08/Elektrik-Pano3-1-scaled.jpg",
+    "services": {
+      "tr": "Elektrik panosu üretimi ve özel ölçü metal lazer kesimi yapar.",
+      "en": "Manufactures electrical enclosures and provides custom laser cutting for metal.",
+      "sr": "Proizvodi električne ormare i pruža usluge laserskog sečenja metala po meri."
+    }
   }
 ]

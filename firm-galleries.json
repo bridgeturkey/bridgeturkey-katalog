@@ -48675,5 +48675,37 @@
         "source": "https://www.kayramakina.com/"
       }
     ]
+  },
+  "abidat restorasyon|abidat.com.tr": {
+    "kind": "project",
+    "source": "https://abidat.com.tr/projeler.html",
+    "photos": [
+      {
+        "src": "https://abidat.com.tr/tema/yapidekorasyonv1/uploads/projeler/2-2.jpg",
+        "source": "https://abidat.com.tr/Proje/abidat-konagi.html"
+      },
+      {
+        "src": "https://abidat.com.tr/tema/yapidekorasyonv1/uploads/projeler/10-1.jpg",
+        "source": "https://abidat.com.tr/Proje/ballik-konagi.html"
+      }
+    ]
+  },
+  "nk lazer|nklazer.com": {
+    "kind": "product",
+    "source": "https://nklazer.com/portfolio/elektrik-panolari/",
+    "photos": [
+      {
+        "src": "https://nklazer.com/wp-content/uploads/2016/08/Elektrik-Pano3-1-scaled.jpg",
+        "source": "https://nklazer.com/portfolio/elektrik-panolari/"
+      },
+      {
+        "src": "https://nklazer.com/wp-content/uploads/2016/08/Elektrik-Pano4-scaled.jpg",
+        "source": "https://nklazer.com/portfolio/elektrik-panolari/"
+      },
+      {
+        "src": "https://nklazer.com/wp-content/uploads/2016/08/Elektrik-Pano7-scaled.jpg",
+        "source": "https://nklazer.com/portfolio/elektrik-panolari/"
+      }
+    ]
   }
 }
