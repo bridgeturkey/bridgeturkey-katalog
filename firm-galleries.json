@@ -48227,5 +48227,23 @@
         "source": "https://nesilgidaimalat.com.tr/galeri/"
       }
     ]
+  },
+  "lake reklam|lakereklam.com": {
+    "kind": "project",
+    "source": "https://www.lakereklam.com/tabelalar",
+    "photos": [
+      {
+        "src": "https://www.lakereklam.com/yuklemeler/cozumler/1aa52363-a3d0-4bab-b7bf-48e88f101665.jpg",
+        "source": "https://www.lakereklam.com/tabelalar"
+      },
+      {
+        "src": "https://www.lakereklam.com/yuklemeler/cozumler/kelen-dekor_1.jpg",
+        "source": "https://www.lakereklam.com/tabelalar"
+      },
+      {
+        "src": "https://www.lakereklam.com/yuklemeler/cozumler/33d264f3-80cc-405f-850e-9382ae2f9f6e.jpg",
+        "source": "https://www.lakereklam.com/tabelalar"
+      }
+    ]
   }
 }

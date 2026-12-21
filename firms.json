@@ -38190,5 +38190,24 @@
       "en": "Produces marmalade and fruit-based foods.",
       "sr": "Proizvodi marmelade i proizvode od voća."
     }
+  },
+  {
+    "name": "Lake Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Pirler Mah. Adnan Menderes Blv. No:50/C, Merkez, Kütahya",
+    "phone": "+90 274 224 44 22",
+    "email": "info@lakereklam.com",
+    "website": "https://www.lakereklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lakereklam.com/yuklemeler/cozumler/1aa52363-a3d0-4bab-b7bf-48e88f101665.jpg",
+    "services": {
+      "tr": "Kutu harf, ışıklı tabela ve dış mekân tabela uygulamaları yapar.",
+      "en": "Fabricates channel letters, illuminated signs and outdoor signage.",
+      "sr": "Izrađuje 3D slova, svetleće oznake i spoljne reklamne table."
+    }
   }
 ]
