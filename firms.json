@@ -38869,5 +38869,25 @@
       "en": "Manufactures occipitocervical and thoracolumbar implant systems for spine surgery.",
       "sr": "Proizvodi okcipitocervikalne i torakolumbalne implantne sisteme za hirurgiju kičme."
     }
+  },
+  {
+    "name": "Alkan Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Sakarya",
+    "district": "Adapazarı",
+    "location": "Semerciler Mah. Saraybosna Cad. No:26, Adapazarı, Sakarya",
+    "phone": "+90 541 684 64 65",
+    "email": "info@alkanrent.com",
+    "website": "https://sakaryaalkanrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sakaryaalkanrentacar.com/storage/gallery/01KHX8CEM1DXXSW12W1GW8QXZR.webp",
+    "services": {
+      "tr": "Adapazarı ofisinden günlük ve uzun dönem araç kiralama sunar.",
+      "en": "Offers daily and long-term car rental from its Adapazarı office.",
+      "sr": "Nudi dnevni i dugoročni najam vozila iz poslovnice u Adapazariju."
+    }
   }
 ]

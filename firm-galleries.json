@@ -48779,5 +48779,23 @@
         "source": "https://ortlermedical.com/urun/oksipital-plak"
       }
     ]
+  },
+  "alkan rent a car|sakaryaalkanrentacar.com": {
+    "kind": "project",
+    "source": "https://sakaryaalkanrentacar.com/galeri",
+    "photos": [
+      {
+        "src": "https://sakaryaalkanrentacar.com/storage/gallery/01KHX8CEM1DXXSW12W1GW8QXZR.webp",
+        "source": "https://sakaryaalkanrentacar.com/galeri"
+      },
+      {
+        "src": "https://sakaryaalkanrentacar.com/storage/gallery/01KHX8CEKY6FW8Q8JKP1GXYFY4.webp",
+        "source": "https://sakaryaalkanrentacar.com/galeri"
+      },
+      {
+        "src": "https://sakaryaalkanrentacar.com/storage/gallery/01KHX8CEKWXS02X68MB4Q1ER0N.webp",
+        "source": "https://sakaryaalkanrentacar.com/galeri"
+      }
+    ]
   }
 }
