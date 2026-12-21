@@ -48155,5 +48155,41 @@
         "source": "https://www.emirmermer.com/galeri/1/fotograf-galerisi"
       }
     ]
+  },
+  "kumsel pano|kumsel.com.tr": {
+    "kind": "project",
+    "source": "https://www.kumsel.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://www.kumsel.com.tr/assets/opt/images/1554538647-ges-uygulamalari-1200.jpg",
+        "source": "https://www.kumsel.com.tr/projeler"
+      },
+      {
+        "src": "https://www.kumsel.com.tr/assets/opt/images/1554541927-aski-pompa-istasyonu-uygulamasi-1200.jpg",
+        "source": "https://www.kumsel.com.tr/projeler"
+      },
+      {
+        "src": "https://www.kumsel.com.tr/assets/opt/images/1554544976-dovft-kumsel-pano-1200.jpg",
+        "source": "https://www.kumsel.com.tr/projeler"
+      }
+    ]
+  },
+  "yenice teknik|yeniceteknik.com": {
+    "kind": "project",
+    "source": "https://www.yeniceteknik.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.yeniceteknik.com/images/projects/proje8.jpg",
+        "source": "https://www.yeniceteknik.com/galeri.html"
+      },
+      {
+        "src": "https://www.yeniceteknik.com/images/projects/proje12.jpg",
+        "source": "https://www.yeniceteknik.com/galeri.html"
+      },
+      {
+        "src": "https://www.yeniceteknik.com/images/projects/proje3.jpg",
+        "source": "https://www.yeniceteknik.com/galeri.html"
+      }
+    ]
   }
 }

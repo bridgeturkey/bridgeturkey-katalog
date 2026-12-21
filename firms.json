@@ -38114,5 +38114,43 @@
       "en": "Fabricates and installs marble and granite worktops, stair treads and natural stone finishes.",
       "sr": "Izrađuje i ugrađuje radne ploče, stepenike i obloge od mermera, granita i prirodnog kamena."
     }
+  },
+  {
+    "name": "Kumsel Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Dağyaka Mah. 2008. Cad. No:14/A, Saray, Kahramankazan, Ankara",
+    "phone": "+90 312 395 17 50",
+    "email": "info@kumsel.com.tr",
+    "website": "https://www.kumsel.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kumsel.com.tr/assets/opt/images/1554538647-ges-uygulamalari-1200.jpg",
+    "services": {
+      "tr": "Elektrik dağıtım ve otomasyon panoları imal eder.",
+      "en": "Manufactures electrical distribution and automation panels.",
+      "sr": "Proizvodi elektrodistributivne i automatizacione ormare."
+    }
+  },
+  {
+    "name": "Yenice Teknik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "province": "İzmir",
+    "district": "Çiğli",
+    "location": "Balatçık Mah. 8911/1 Sok. No:8B, Çiğli, İzmir",
+    "phone": "+90 545 203 03 36",
+    "email": "info@yeniceteknik.com",
+    "website": "https://www.yeniceteknik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yeniceteknik.com/images/projects/proje8.jpg",
+    "services": {
+      "tr": "Elektrik panosu imalatı, elektrik altyapısı ve saha montajı yapar.",
+      "en": "Builds electrical panels and installs electrical infrastructure on site.",
+      "sr": "Izrađuje elektroormare i izvodi elektroinstalacije na terenu."
+    }
   }
 ]
