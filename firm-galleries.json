@@ -48281,5 +48281,65 @@
         "source": "https://www.yamanotomatikkepenk.com/Projeler"
       }
     ]
+  },
+  "yaman dokuma tekstil|yamandokuma.com": {
+    "kind": "product",
+    "source": "https://www.yamandokuma.com/",
+    "photos": [
+      {
+        "src": "https://www.yamandokuma.com/resimler/kategori/11636542619.51848.jpg",
+        "source": "https://www.yamandokuma.com/"
+      },
+      {
+        "src": "https://www.yamandokuma.com/resimler/kategori/burumcuk-tulum1663848524.55668.jpg",
+        "source": "https://www.yamandokuma.com/"
+      }
+    ]
+  },
+  "uspar tekstil|uspar.com.tr": {
+    "kind": "project",
+    "source": "https://www.uspar.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.uspar.com.tr/media/2022/03/_DSF3650-2.jpg",
+        "source": "https://www.uspar.com.tr/"
+      },
+      {
+        "src": "https://www.uspar.com.tr/media/2025/09/Dokuma1.jpg",
+        "source": "https://www.uspar.com.tr/"
+      }
+    ]
+  },
+  "sefes mobilya|sefes.com.tr": {
+    "kind": "project",
+    "source": "https://www.sefes.com.tr/atolye-uretim",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/902f8c_a63564000f0442b099ee268adf121868f000.jpg",
+        "source": "https://www.sefes.com.tr/atolye-uretim"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/902f8c_8252a60f4efc4696b128d2ac35da9702f000.jpg",
+        "source": "https://www.sefes.com.tr/atolye-uretim"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/902f8c_a64ad79693684891a76d23934389b56ef000.jpg",
+        "source": "https://www.sefes.com.tr/atolye-uretim"
+      }
+    ]
+  },
+  "chef mutfak|chefsmutfak.com": {
+    "kind": "project",
+    "source": "https://chefsmutfak.com/",
+    "photos": [
+      {
+        "src": "https://chefsmutfak.com/wp-content/uploads/2023/11/11.jpg",
+        "source": "https://chefsmutfak.com/"
+      },
+      {
+        "src": "https://chefsmutfak.com/wp-content/uploads/2023/11/12.jpg",
+        "source": "https://chefsmutfak.com/"
+      }
+    ]
   }
 }

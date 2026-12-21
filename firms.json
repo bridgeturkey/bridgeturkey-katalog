@@ -38249,5 +38249,85 @@
       "en": "Manufactures and installs automatic shutters and garage door systems.",
       "sr": "Proizvodi i ugrađuje automatske roletne i garažna vrata."
     }
+  },
+  {
+    "name": "Yaman Dokuma Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB 1. Kısım, Fahri Karaca Cad. No:18, Honaz, Denizli",
+    "phone": "+90 532 436 96 54",
+    "email": "info@yamandokuma.com",
+    "website": "https://www.yamandokuma.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yamandokuma.com/resimler/kategori/11636542619.51848.jpg",
+    "services": {
+      "tr": "Dokuma kumaş ve ev tekstili üretir.",
+      "en": "Manufactures woven fabrics and home textiles.",
+      "sr": "Proizvodi tkanine i tekstil za domaćinstvo."
+    }
+  },
+  {
+    "name": "Uspar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB, Nevzat Koru Cad. No:7, Honaz, Denizli",
+    "phone": "+90 258 269 10 04",
+    "email": "info@uspar.com.tr",
+    "website": "https://www.uspar.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uspar.com.tr/media/2022/03/_DSF3650-2.jpg",
+    "services": {
+      "tr": "İplik ve ham dokuma kumaş üretir.",
+      "en": "Manufactures yarn and greige woven fabric.",
+      "sr": "Proizvodi predivo i neobrađene tkanine."
+    }
+  },
+  {
+    "name": "Sefes Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Kayseri 1. OSB, 8. Cad. No:23, Melikgazi, Kayseri",
+    "phone": "+90 352 321 41 51",
+    "email": "info@sefes.com.tr",
+    "website": "https://www.sefes.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/902f8c_a63564000f0442b099ee268adf121868f000.jpg",
+    "services": {
+      "tr": "Otel, restoran ve diğer ticari projeler için mobilya üretir.",
+      "en": "Manufactures furniture for hotels, restaurants and other commercial projects.",
+      "sr": "Proizvodi nameštaj za hotele, restorane i druge komercijalne projekte."
+    }
+  },
+  {
+    "name": "Chef Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Beyoğlu",
+    "location": "Kasımpaşa, Bayram Yeri Sok. No:1, Beyoğlu, İstanbul",
+    "phone": "+90 212 235 41 33",
+    "email": "info@chefsmutfak.com",
+    "website": "https://chefsmutfak.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://chefsmutfak.com/wp-content/uploads/2023/11/11.jpg",
+    "services": {
+      "tr": "Endüstriyel mutfak tasarımı ve mutfak ekipmanları sunar.",
+      "en": "Offers commercial kitchen design and equipment.",
+      "sr": "Nudi projektovanje i opremanje profesionalnih kuhinja."
+    }
   }
 ]
