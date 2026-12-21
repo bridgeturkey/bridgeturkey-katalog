@@ -48109,5 +48109,51 @@
         "source": "https://newmode.com.tr/"
       }
     ]
+  },
+  "ulmet is makineleri|ulmet.com.tr": {
+    "kind": "project",
+    "source": "https://ulmet.com.tr/uretim-tesisi/",
+    "photos": [
+      {
+        "src": "https://ulmet.com.tr/wp-content/uploads/2026/11/ulmet-fabrika-aksaray-1200x675.webp",
+        "source": "https://ulmet.com.tr/uretim-tesisi/"
+      }
+    ]
+  },
+  "agacli silo|agaclisilo.com": {
+    "kind": "project",
+    "source": "https://www.agaclisilo.com/projeler/guzel-un-silo-tesisi/",
+    "photos": [
+      {
+        "src": "https://www.agaclisilo.com/wp-content/uploads/2023/10/kgu-1.jpg",
+        "source": "https://www.agaclisilo.com/projeler/guzel-un-silo-tesisi/"
+      },
+      {
+        "src": "https://www.agaclisilo.com/wp-content/uploads/2023/10/kgu-2-e1696291818667.jpg",
+        "source": "https://www.agaclisilo.com/projeler/guzel-un-silo-tesisi/"
+      },
+      {
+        "src": "https://www.agaclisilo.com/wp-content/uploads/2023/09/agl-silo-fabrika-r.jpg",
+        "source": "https://www.agaclisilo.com/gorsel-galeri/"
+      }
+    ]
+  },
+  "emir mermer|emirmermer.com": {
+    "kind": "project",
+    "source": "https://www.emirmermer.com/galeri/1/fotograf-galerisi",
+    "photos": [
+      {
+        "src": "https://www.emirmermer.com/images/gallery/02521572615951emir_mermer%20%2884%29.jpeg",
+        "source": "https://www.emirmermer.com/galeri/1/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.emirmermer.com/images/gallery/05812539714388emir_mermer%20%2841%29.jpeg",
+        "source": "https://www.emirmermer.com/galeri/1/fotograf-galerisi"
+      },
+      {
+        "src": "https://www.emirmermer.com/images/gallery/04686198947019emir_mermer%20%2863%29.jpeg",
+        "source": "https://www.emirmermer.com/galeri/1/fotograf-galerisi"
+      }
+    ]
   }
 }

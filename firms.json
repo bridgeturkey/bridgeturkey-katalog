@@ -38057,5 +38057,62 @@
       "en": "Designs and manufactures plastic injection and blow moulds.",
       "sr": "Projektuje i proizvodi kalupe za brizganje i duvanje plastike."
     }
+  },
+  {
+    "name": "Ulmet İş Makineleri",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Kırımlı OSB, Şehit Erhan Karacan Sok. No:7/1, Merkez, Aksaray",
+    "phone": "+90 382 502 27 82",
+    "email": "info@ulmet.com.tr",
+    "website": "https://ulmet.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ulmet.com.tr/wp-content/uploads/2026/11/ulmet-fabrika-aksaray-1200x675.webp",
+    "services": {
+      "tr": "Transmikser, beton pompası ve beton santrali için yedek parçalar üretir.",
+      "en": "Manufactures spare parts for truck mixers, concrete pumps and batching plants.",
+      "sr": "Proizvodi rezervne delove za automiksere, pumpe za beton i betonare."
+    }
+  },
+  {
+    "name": "Ağaçlı Silo",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Erenler OSB Mah. Cumhuriyet Blv. No:29, Merkez, Aksaray",
+    "phone": "+90 382 502 03 00",
+    "email": "info@agaclisilo.com",
+    "website": "https://www.agaclisilo.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.agaclisilo.com/wp-content/uploads/2023/10/kgu-1.jpg",
+    "services": {
+      "tr": "Tahıl depolama siloları ve tahıl taşıma sistemleri üretir.",
+      "en": "Manufactures grain storage silos and grain handling systems.",
+      "sr": "Proizvodi silose za skladištenje žitarica i sisteme za njihov transport."
+    }
+  },
+  {
+    "name": "Emir Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "province": "Nevşehir",
+    "district": "Merkez",
+    "location": "Lale Sanayi Sitesi 8. Ek Bloklar No:14, Merkez, Nevşehir",
+    "phone": "+90 544 845 86 40",
+    "email": "info@emirmermer.com",
+    "website": "https://www.emirmermer.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emirmermer.com/images/gallery/02521572615951emir_mermer%20%2884%29.jpeg",
+    "services": {
+      "tr": "Mermer ve granit tezgâh, basamak ve doğal taş uygulamaları üretir ve monte eder.",
+      "en": "Fabricates and installs marble and granite worktops, stair treads and natural stone finishes.",
+      "sr": "Izrađuje i ugrađuje radne ploče, stepenike i obloge od mermera, granita i prirodnog kamena."
+    }
   }
 ]
