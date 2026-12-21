@@ -39069,5 +39069,45 @@
       "en": "Processes olives and produces olive oil.",
       "sr": "Prerađuje masline i proizvodi maslinovo ulje."
     }
+  },
+  {
+    "name": "Pozitif Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "Siirt",
+    "district": "Merkez",
+    "location": "Bahçelievler Mah. İbrahim Hakkı Cad. No:50/C, Merkez, Siirt",
+    "phone": "+90 484 224 85 86",
+    "email": "bilgi@pozitifreklam.com",
+    "website": "https://www.pozitifreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pozitifreklam.com/images/gallery/2397311925888-546-Resim%20079.jpg",
+    "services": {
+      "tr": "Tabela, dijital baskı ve matbaa hizmetleri sunar.",
+      "en": "Provides signage, digital printing and print-shop services.",
+      "sr": "Nudi izradu natpisa, digitalnu štampu i štamparske usluge."
+    }
+  },
+  {
+    "name": "Çankırı Makina ve Döküm",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Çankırı",
+    "district": "Korgun",
+    "location": "Büyük OSB Mah. Nevzat Ayaz Blv. No:5, Korgun, Çankırı",
+    "phone": "+90 376 343 13 00",
+    "email": "info@cankirimakina.com",
+    "website": "https://cankirimakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cankirimakina.com/wp-content/uploads/2016/05/PLASTIK_KABLO_ARABASI.jpg",
+    "services": {
+      "tr": "Makine parçaları ve endüstriyel kablo arabaları üretir.",
+      "en": "Manufactures machine components and industrial cable trolleys.",
+      "sr": "Proizvodi delove za mašine i industrijska kablovska kolica."
+    }
   }
 ]

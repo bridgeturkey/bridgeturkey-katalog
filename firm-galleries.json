@@ -48935,5 +48935,33 @@
         "source": "https://hosafogullari.com/foto/firmamiz.html"
       }
     ]
+  },
+  "pozitif reklam|pozitifreklam.com": {
+    "kind": "project",
+    "source": "https://www.pozitifreklam.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.pozitifreklam.com/images/gallery/2397311925888-546-Resim%20079.jpg",
+        "source": "https://www.pozitifreklam.com/foto-galeri"
+      },
+      {
+        "src": "https://www.pozitifreklam.com/images/gallery/3046950013376-948-10506794_681762131943834_4244773045837923951_o.jpg",
+        "source": "https://www.pozitifreklam.com/foto-galeri"
+      }
+    ]
+  },
+  "cankiri makina ve dokum|cankirimakina.com": {
+    "kind": "product",
+    "source": "https://cankirimakina.com/index.php/product/plastik-kablo-arabasi/",
+    "photos": [
+      {
+        "src": "https://cankirimakina.com/wp-content/uploads/2016/05/PLASTIK_KABLO_ARABASI.jpg",
+        "source": "https://cankirimakina.com/index.php/product/plastik-kablo-arabasi/"
+      },
+      {
+        "src": "https://cankirimakina.com/wp-content/uploads/2016/05/PLASTIK_KABLO_ARABASI1.jpg",
+        "source": "https://cankirimakina.com/index.php/product/plastik-kablo-arabasi/"
+      }
+    ]
   }
 }
