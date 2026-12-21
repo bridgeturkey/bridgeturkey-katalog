@@ -38629,5 +38629,65 @@
       "en": "Makes and installs bespoke kitchen and bathroom cabinets and furniture for commercial interiors.",
       "sr": "Izrađuje i montira kuhinjske i kupatilske elemente i nameštaj za poslovne prostore po meri."
     }
+  },
+  {
+    "name": "EKC Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Ankara",
+    "district": "Keçiören",
+    "location": "Şenlik Mah. Baldıran Sok. No:41/C, Keçiören, Ankara",
+    "phone": "+90 554 430 63 32",
+    "email": "info@ekcelektronik.com",
+    "website": "https://ekcelektronik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ekcelektronik.com/wp-content/uploads/2024/04/M-Bus-Okuyucu.png",
+    "services": {
+      "tr": "Elektronik kart, sayaç okuyucu ve ısıtma kontrol üniteleri tasarlar ve üretir.",
+      "en": "Designs and manufactures electronic boards, meter readers and heating controllers.",
+      "sr": "Projektuje i proizvodi elektronske ploče, čitače brojila i kontrolere grejanja."
+    }
+  },
+  {
+    "name": "TET Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedikköy Mah. 1495. Cad. Arıkanlar Plaza, Kat:1, No:26, Yenimahalle, Ankara",
+    "phone": "+90 552 944 17 82",
+    "email": "tetreklam@gmail.com",
+    "website": "https://tetreklam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tetreklam.com/assets/img/gorseller/dijital-baski/dijital-baski-01.webp",
+    "services": {
+      "tr": "Tabela, dijital baskı, folyo ve metal etiket üretimi yapar.",
+      "en": "Produces signage, digital prints, vinyl graphics and metal labels.",
+      "sr": "Proizvodi reklamne table, digitalne otiske, folije i metalne etikete."
+    }
+  },
+  {
+    "name": "Kılınç Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Sümer Mah. 3. Sanayi Sitesi 59. Sok. No:23, Merkezefendi, Denizli",
+    "phone": "+90 554 868 19 38",
+    "email": "info@kilincmutfak.net",
+    "website": "https://kilincmutfak.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://i.ytimg.com/vi/gveanvC-XZI/maxresdefault.jpg",
+    "services": {
+      "tr": "Paslanmaz çelik mutfak ekipmanları üretir; profesyonel mutfak projelendirme ve kurulumu yapar.",
+      "en": "Manufactures stainless-steel kitchen equipment and designs and installs professional kitchens.",
+      "sr": "Proizvodi kuhinjsku opremu od nerđajućeg čelika i projektuje i ugrađuje profesionalne kuhinje."
+    }
   }
 ]

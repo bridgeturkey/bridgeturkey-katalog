@@ -48583,5 +48583,51 @@
         "source": "https://avodesign.com.tr/"
       }
     ]
+  },
+  "ekc elektronik|ekcelektronik.com": {
+    "kind": "product",
+    "source": "https://ekcelektronik.com/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://ekcelektronik.com/wp-content/uploads/2024/04/M-Bus-Okuyucu.png",
+        "source": "https://ekcelektronik.com/urunlerimiz/"
+      },
+      {
+        "src": "https://ekcelektronik.com/wp-content/uploads/2024/05/EKC-Isitici-Kontrol-Unitesi.png",
+        "source": "https://ekcelektronik.com/urunlerimiz/"
+      },
+      {
+        "src": "https://ekcelektronik.com/wp-content/uploads/2024/05/termostat-konrol-unitesi-ekc.png",
+        "source": "https://ekcelektronik.com/urunlerimiz/"
+      }
+    ]
+  },
+  "tet reklam|tetreklam.com": {
+    "kind": "project",
+    "source": "https://tetreklam.com/urunler/uv-dijital-baski/dijital-baski/",
+    "photos": [
+      {
+        "src": "https://tetreklam.com/assets/img/gorseller/dijital-baski/dijital-baski-01.webp",
+        "source": "https://tetreklam.com/urunler/uv-dijital-baski/dijital-baski/"
+      },
+      {
+        "src": "https://tetreklam.com/assets/img/gorseller/dijital-baski/dijital-baski-02.webp",
+        "source": "https://tetreklam.com/urunler/uv-dijital-baski/dijital-baski/"
+      },
+      {
+        "src": "https://tetreklam.com/assets/img/gorseller/asit-indirme-etiket/asit-indirme-etiket-01.webp",
+        "source": "https://tetreklam.com/urunler/metal-etiket/asit-indirme-etiket/"
+      }
+    ]
+  },
+  "kilinc mutfak|kilincmutfak.net": {
+    "kind": "product",
+    "source": "https://kilincmutfak.net/anasayfa",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/gveanvC-XZI/maxresdefault.jpg",
+        "source": "https://kilincmutfak.net/anasayfa"
+      }
+    ]
   }
 }
