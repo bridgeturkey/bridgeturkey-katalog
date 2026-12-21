@@ -38329,5 +38329,125 @@
       "en": "Offers commercial kitchen design and equipment.",
       "sr": "Nudi projektovanje i opremanje profesionalnih kuhinja."
     }
+  },
+  {
+    "name": "Ahen Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "İmsan Sanayi Sitesi, A Blok No:1/F, Karatay, Konya",
+    "phone": "+90 332 503 11 55",
+    "email": "info@ahenotomotiv.com",
+    "website": "https://ahenotomotiv.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ahenotomotiv.com.tr/assets/img/uretim/kalite-kontrol.jpg",
+    "services": {
+      "tr": "Ticari araç motor parçaları üretir; kalıp, döküm ve işleme yapar.",
+      "en": "Manufactures commercial vehicle engine parts, with tooling, casting and machining.",
+      "sr": "Proizvodi delove motora za komercijalna vozila, uz izradu alata, livenje i obradu."
+    }
+  },
+  {
+    "name": "Başdaş Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Diyarbakır",
+    "district": "Bağlar",
+    "location": "Bağcılar Mah. Şanlıurfa Blv. 12. km, 1207. Sok. No:305/1, Bağlar, Diyarbakır",
+    "phone": "444 8 610",
+    "email": "bilgi@basdasotomotiv.com",
+    "website": "https://basdasotomotiv.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://basdasotomotiv.com.tr/assets/img/hakkimda.jpeg",
+    "services": {
+      "tr": "Binek ve hafif ticari araçlar için toptan yedek parça tedarik eder.",
+      "en": "Supplies wholesale spare parts for passenger cars and light commercial vehicles.",
+      "sr": "Snabdeva veleprodaju rezervnim delovima za putnička i laka komercijalna vozila."
+    }
+  },
+  {
+    "name": "Şenollar Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Demirkapı Mah. 1628. Sok. No:5, Bağcılar, İstanbul",
+    "phone": "+90 532 176 56 13",
+    "email": "info@senollar.com",
+    "website": "https://senollar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://senollar.com/cdn-cgi/image/width=1200,quality=78,format=auto,fit=cover/medya/kamyon-beyaz.jpg",
+    "services": {
+      "tr": "İstanbul içi ve şehirler arası evden eve nakliyat yapar.",
+      "en": "Provides local Istanbul and intercity home removals.",
+      "sr": "Obavlja selidbe u Istanbulu i međugradske selidbe."
+    }
+  },
+  {
+    "name": "Dinç Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Aydın",
+    "district": "Didim",
+    "location": "Didim, Aydın",
+    "phone": "+90 536 289 45 06",
+    "email": "",
+    "website": "https://dincnakliyat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dincnakliyat.com.tr/assets/img/galeri/dinc-iveco-filo-araci.jpg",
+    "services": {
+      "tr": "Didim şubesinden ev ve ofis taşımacılığı ile eşya paketleme hizmeti sunar.",
+      "en": "Provides home and office removals and packing through its Didim branch.",
+      "sr": "Preko poslovnice u Didimu nudi selidbe stanova i kancelarija i pakovanje stvari."
+    }
+  },
+  {
+    "name": "Multea",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Ömerli Mah. Harmantepe Cad. No:5, İç Kapı No:2, Arnavutköy, İstanbul",
+    "phone": "+90 542 407 76 37",
+    "email": "info@multea.com.tr",
+    "website": "https://multea.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://multea.com.tr/uploads/products/1781072491549-52lthe67lzx.jpg",
+    "services": {
+      "tr": "Çay makinesi, su ısıtıcı ve diğer elektrikli küçük ev aletleri üretir.",
+      "en": "Manufactures tea makers, kettles and other small electrical appliances.",
+      "sr": "Proizvodi aparate za čaj, kuvala za vodu i druge male električne uređaje."
+    }
+  },
+  {
+    "name": "Mimaradam",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kocaeli",
+    "district": "Darıca",
+    "location": "Bağlarbaşı Mah. Özbay Sok. No:7, Daire:7, Darıca, Kocaeli",
+    "phone": "+90 530 262 63 21",
+    "email": "info@mimaradam.com",
+    "website": "https://mimaradam.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mimaradam.com/uploads/mimaradam/projects/amade-cafe-restaurant/004.jpg",
+    "services": {
+      "tr": "İç mimari tasarım, proje ve uygulama hizmetleri sunar.",
+      "en": "Provides interior design, planning and fit-out services.",
+      "sr": "Nudi dizajn enterijera, projektovanje i izvođenje radova."
+    }
   }
 ]

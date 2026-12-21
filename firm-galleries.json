@@ -48341,5 +48341,105 @@
         "source": "https://chefsmutfak.com/"
       }
     ]
+  },
+  "ahen otomotiv|ahenotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://ahenotomotiv.com.tr/uretim.php",
+    "photos": [
+      {
+        "src": "https://ahenotomotiv.com.tr/assets/img/uretim/kalite-kontrol.jpg",
+        "source": "https://ahenotomotiv.com.tr/uretim.php"
+      },
+      {
+        "src": "https://ahenotomotiv.com.tr/assets/img/uretim/isleme.jpg",
+        "source": "https://ahenotomotiv.com.tr/uretim.php"
+      },
+      {
+        "src": "https://ahenotomotiv.com.tr/assets/img/uretim/kalip-tasarim.jpg",
+        "source": "https://ahenotomotiv.com.tr/uretim.php"
+      }
+    ]
+  },
+  "basdas otomotiv|basdasotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://basdasotomotiv.com.tr/hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://basdasotomotiv.com.tr/assets/img/hakkimda.jpeg",
+        "source": "https://basdasotomotiv.com.tr/hakkimizda.html"
+      }
+    ]
+  },
+  "senollar nakliyat|senollar.com": {
+    "kind": "project",
+    "source": "https://senollar.com/galeri/fotograflar",
+    "photos": [
+      {
+        "src": "https://senollar.com/cdn-cgi/image/width=1200,quality=78,format=auto,fit=cover/medya/kamyon-beyaz.jpg",
+        "source": "https://senollar.com/galeri/fotograflar"
+      },
+      {
+        "src": "https://senollar.com/cdn-cgi/image/width=1200,quality=78,format=auto,fit=cover/medya/kamyon-on.jpg",
+        "source": "https://senollar.com/galeri/fotograflar"
+      },
+      {
+        "src": "https://senollar.com/cdn-cgi/image/width=1200,quality=78,format=auto,fit=cover/medya/kasa-ici.jpg",
+        "source": "https://senollar.com/galeri/fotograflar"
+      }
+    ]
+  },
+  "dinc nakliyat|dincnakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://dincnakliyat.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://dincnakliyat.com.tr/assets/img/galeri/dinc-iveco-filo-araci.jpg",
+        "source": "https://dincnakliyat.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://dincnakliyat.com.tr/assets/img/galeri/dinc-esya-paketleme-1.jpg",
+        "source": "https://dincnakliyat.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://dincnakliyat.com.tr/assets/img/galeri/dinc-koltuk-koruma-ambalaj.jpg",
+        "source": "https://dincnakliyat.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "multea|multea.com.tr": {
+    "kind": "product",
+    "source": "https://multea.com.tr/tr/products",
+    "photos": [
+      {
+        "src": "https://multea.com.tr/uploads/products/1781072491549-52lthe67lzx.jpg",
+        "source": "https://multea.com.tr/tr/products"
+      },
+      {
+        "src": "https://multea.com.tr/uploads/products/1780986456458-7abn8452ynk.jpg",
+        "source": "https://multea.com.tr/tr/products"
+      },
+      {
+        "src": "https://multea.com.tr/uploads/products/1781072484969-aa6u17lrx8f.jpg",
+        "source": "https://multea.com.tr/tr/products"
+      }
+    ]
+  },
+  "mimaradam|mimaradam.com": {
+    "kind": "project",
+    "source": "https://mimaradam.com/pf/amade-cafe-restaurant/",
+    "photos": [
+      {
+        "src": "https://mimaradam.com/uploads/mimaradam/projects/amade-cafe-restaurant/004.jpg",
+        "source": "https://mimaradam.com/pf/amade-cafe-restaurant/"
+      },
+      {
+        "src": "https://mimaradam.com/uploads/mimaradam/projects/amade-cafe-restaurant/006.jpg",
+        "source": "https://mimaradam.com/pf/amade-cafe-restaurant/"
+      },
+      {
+        "src": "https://mimaradam.com/uploads/mimaradam/projects/amade-cafe-restaurant/008.jpg",
+        "source": "https://mimaradam.com/pf/amade-cafe-restaurant/"
+      }
+    ]
   }
 }
