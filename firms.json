@@ -38569,5 +38569,65 @@
       "en": "Manufactures pergola, vertical sliding glazing and winter garden systems.",
       "sr": "Proizvodi pergole, vertikalno klizne staklene sisteme i zimske bašte."
     }
+  },
+  {
+    "name": "Göbelez Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Durak Mah. 2. Dinçer Sok. No:1/G, Merkez, Uşak",
+    "phone": "+90 532 667 73 92",
+    "email": "",
+    "website": "https://www.gobelezrentacar.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gobelezrentacar.com/wp-content/uploads/2025/02/gobelez-oto-kiralama-11.jpg",
+    "services": {
+      "tr": "Uşak Merkez ofisinden binek ve hafif ticari araç kiralama ile kurumsal filo kiralama sunar.",
+      "en": "Offers car, light commercial vehicle and corporate fleet rental from its office in central Uşak.",
+      "sr": "Iznajmljuje putnička i laka komercijalna vozila i nudi poslovni najam flote iz poslovnice u centru Ušaka."
+    }
+  },
+  {
+    "name": "Yılmaz Aydın Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Sakarya",
+    "district": "Serdivan",
+    "location": "İstiklal Mah. Çelebi Sok. No:8, Kat:2, Serdivan, Sakarya",
+    "phone": "+90 534 545 53 62",
+    "email": "info@yilmazaydinmobilya.com",
+    "website": "https://yilmazaydinmobilya.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yilmazaydinmobilya.com/images/portfolio/Mutfak-modelleri1.webp",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, gardırop ve ahşap mobilya üretip monte eder.",
+      "en": "Makes and installs made-to-measure kitchen cabinets, wardrobes and wooden furniture.",
+      "sr": "Izrađuje i montira kuhinjske elemente, garderobere i drveni nameštaj po meri."
+    }
+  },
+  {
+    "name": "Avo Design",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kastamonu",
+    "district": "Merkez",
+    "location": "Mehmet Akif Ersoy Mah. Dağlar Sok. No:5/C, Merkez, Kastamonu",
+    "phone": "+90 533 462 07 37",
+    "email": "info@avodesign.com.tr",
+    "website": "https://avodesign.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avodesign.com.tr/wp-content/uploads/2026/02/uygulama-montaj.webp",
+    "services": {
+      "tr": "Mutfak ve banyo dolapları ile ticari mekânlar için ölçüye özel mobilya üretip kurar.",
+      "en": "Makes and installs bespoke kitchen and bathroom cabinets and furniture for commercial interiors.",
+      "sr": "Izrađuje i montira kuhinjske i kupatilske elemente i nameštaj za poslovne prostore po meri."
+    }
   }
 ]

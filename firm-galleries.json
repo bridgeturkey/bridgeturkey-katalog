@@ -48541,5 +48541,47 @@
         "source": "https://www.noraluminyum.com.tr/medya-pergola/"
       }
     ]
+  },
+  "gobelez oto kiralama|gobelezrentacar.com": {
+    "kind": "product",
+    "source": "https://www.gobelezrentacar.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.gobelezrentacar.com/wp-content/uploads/2025/02/gobelez-oto-kiralama-11.jpg",
+        "source": "https://www.gobelezrentacar.com/hakkimizda/"
+      }
+    ]
+  },
+  "yilmaz aydin mobilya|yilmazaydinmobilya.com": {
+    "kind": "project",
+    "source": "https://yilmazaydinmobilya.com/",
+    "photos": [
+      {
+        "src": "https://yilmazaydinmobilya.com/images/portfolio/Mutfak-modelleri1.webp",
+        "source": "https://yilmazaydinmobilya.com/"
+      },
+      {
+        "src": "https://yilmazaydinmobilya.com/images/portfolio/Mutfak-modelleri2.webp",
+        "source": "https://yilmazaydinmobilya.com/"
+      },
+      {
+        "src": "https://yilmazaydinmobilya.com/images/portfolio/Mutfak-modelleri3.webp",
+        "source": "https://yilmazaydinmobilya.com/"
+      },
+      {
+        "src": "https://yilmazaydinmobilya.com/images/portfolio/Mutfak-modelleri4.webp",
+        "source": "https://yilmazaydinmobilya.com/"
+      }
+    ]
+  },
+  "avo design|avodesign.com.tr": {
+    "kind": "project",
+    "source": "https://avodesign.com.tr/",
+    "photos": [
+      {
+        "src": "https://avodesign.com.tr/wp-content/uploads/2026/02/uygulama-montaj.webp",
+        "source": "https://avodesign.com.tr/"
+      }
+    ]
   }
 }
