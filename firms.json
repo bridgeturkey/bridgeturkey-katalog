@@ -38449,5 +38449,125 @@
       "en": "Provides interior design, planning and fit-out services.",
       "sr": "Nudi dizajn enterijera, projektovanje i izvođenje radova."
     }
+  },
+  {
+    "name": "Karatay Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Akademi Mah. Gürbulut Sok., Selçuk Üniversitesi Teknoloji Geliştirme Bölgesi No:67, Selçuklu, Konya",
+    "phone": "",
+    "email": "info@karatayteknoloji.com",
+    "website": "https://www.karatayteknoloji.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karatayteknoloji.com/assets/media/wp-content/uploads/2022/09/Adsiz-tasarim-2022-09-26T141233.311.png",
+    "services": {
+      "tr": "Üretim tesisleri için endüstriyel dijitalleşme, veri toplama ve otomasyon çözümleri geliştirir.",
+      "en": "Develops digitalisation, data collection and automation solutions for manufacturing facilities.",
+      "sr": "Razvija rešenja za digitalizaciju, prikupljanje podataka i automatizaciju proizvodnih pogona."
+    }
+  },
+  {
+    "name": "Kavaz İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo",
+    "province": "Erzurum",
+    "district": "Palandöken",
+    "location": "Palandöken, Erzurum",
+    "phone": "+90 542 193 61 25",
+    "email": "info@kavazinsaat.com.tr",
+    "website": "https://kavazinsaat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kavazinsaat.com.tr/assets/img/corum-havacilik-l.webp",
+    "services": {
+      "tr": "İnşaat, altyapı ve iç mekân tefrişatı projeleri yürütür.",
+      "en": "Undertakes construction, infrastructure and interior fit-out projects.",
+      "sr": "Izvodi građevinske, infrastrukturne i projekte opremanja enterijera."
+    }
+  },
+  {
+    "name": "Umea Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Kirazlık Mah. 1504. Sok. No:11-13, D:E, Tekkeköy, Samsun",
+    "phone": "+90 532 546 05 43",
+    "email": "info@umeamuhendislik.com",
+    "website": "https://umeamuhendislik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://umeamuhendislik.com/wp-content/uploads/2025/05/Tekstil-Makinalari-Yedek-Parca-Imalati-2-500x427.jpg",
+    "services": {
+      "tr": "Tekstil ve otomasyon makineleri için özel yedek parça üretir.",
+      "en": "Manufactures custom spare parts for textile and automation machinery.",
+      "sr": "Proizvodi rezervne delove po meri za tekstilne i automatizovane mašine."
+    }
+  },
+  {
+    "name": "Sütem Yayla Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Isparta",
+    "district": "Merkez",
+    "location": "Bozanönü Köyü yolu üzeri 3. km, Merkez, Isparta",
+    "phone": "+90 246 224 30 68",
+    "email": "yaylasut@yaylasut.com",
+    "website": "https://yaylasut.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yaylasut.com/assets/img/hero/tesis-hero-1440.jpg",
+    "services": {
+      "tr": "Yoğurt, peynir, ayran ve tereyağı üretir.",
+      "en": "Produces yogurt, cheese, ayran and butter.",
+      "sr": "Proizvodi jogurt, sir, ajran i puter."
+    }
+  },
+  {
+    "name": "Işıtan Mühendislik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ordu",
+    "district": "Altınordu",
+    "location": "Şarkiye Mah. Fatma Hatun Sok. No:7, Altınordu, Ordu",
+    "phone": "+90 452 225 13 35",
+    "email": "info@isitanelektrik.com.tr",
+    "website": "https://isitanmuhendislik.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://isitanmuhendislik.com.tr/wp-content/uploads/2020/07/057e86c1-e7ae-499e-b32c-6e5509aef2ec_42195-568406-MUIWTQDX-6152-726-ZETZQJBN-0330-1024x683.jpg",
+    "services": {
+      "tr": "Elektrik tesisatı ve aydınlatma projeleri uygular.",
+      "en": "Carries out electrical installation and lighting projects.",
+      "sr": "Izvodi projekte elektroinstalacija i rasvete."
+    }
+  },
+  {
+    "name": "Nor Alüminyum",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Burhan OSB Mah. 16. Cad. No:3, Akdeniz, Mersin",
+    "phone": "+90 549 502 03 30",
+    "email": "info@noraluminyum.com.tr",
+    "website": "https://www.noraluminyum.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.noraluminyum.com.tr/File_Uploadx/Sayfa/buyuk/nor-aluminyum-pergola-358342.JPG",
+    "services": {
+      "tr": "Pergola, giyotin cam ve kış bahçesi sistemleri üretir.",
+      "en": "Manufactures pergola, vertical sliding glazing and winter garden systems.",
+      "sr": "Proizvodi pergole, vertikalno klizne staklene sisteme i zimske bašte."
+    }
   }
 ]

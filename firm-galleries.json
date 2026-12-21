@@ -48441,5 +48441,105 @@
         "source": "https://mimaradam.com/pf/amade-cafe-restaurant/"
       }
     ]
+  },
+  "karatay teknoloji|karatayteknoloji.com": {
+    "kind": "project",
+    "source": "https://www.karatayteknoloji.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.karatayteknoloji.com/assets/media/wp-content/uploads/2022/09/Adsiz-tasarim-2022-09-26T141233.311.png",
+        "source": "https://www.karatayteknoloji.com/projeler/"
+      },
+      {
+        "src": "https://www.karatayteknoloji.com/assets/media/wp-content/uploads/2022/09/Adsiz-tasarim-2022-09-26T115018.720.png",
+        "source": "https://www.karatayteknoloji.com/projeler/"
+      }
+    ]
+  },
+  "kavaz insaat|kavazinsaat.com.tr": {
+    "kind": "project",
+    "source": "https://kavazinsaat.com.tr/projeler/bilim-corum/",
+    "photos": [
+      {
+        "src": "https://kavazinsaat.com.tr/assets/img/corum-havacilik-l.webp",
+        "source": "https://kavazinsaat.com.tr/projeler/bilim-corum/"
+      },
+      {
+        "src": "https://kavazinsaat.com.tr/assets/img/corum-doga-l.webp",
+        "source": "https://kavazinsaat.com.tr/projeler/bilim-corum/"
+      },
+      {
+        "src": "https://kavazinsaat.com.tr/assets/img/corum-matematik-l.webp",
+        "source": "https://kavazinsaat.com.tr/projeler/bilim-corum/"
+      }
+    ]
+  },
+  "umea muhendislik|umeamuhendislik.com": {
+    "kind": "product",
+    "source": "https://umeamuhendislik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://umeamuhendislik.com/wp-content/uploads/2025/05/Tekstil-Makinalari-Yedek-Parca-Imalati-2-500x427.jpg",
+        "source": "https://umeamuhendislik.com/galeri/"
+      },
+      {
+        "src": "https://umeamuhendislik.com/wp-content/uploads/2025/05/Otomasyon-Makineleri-Yedek-Parca-Imalati-2.png",
+        "source": "https://umeamuhendislik.com/galeri/"
+      },
+      {
+        "src": "https://umeamuhendislik.com/wp-content/uploads/2025/05/Cavus-Disli-Imalati.png",
+        "source": "https://umeamuhendislik.com/galeri/"
+      }
+    ]
+  },
+  "sutem yayla sut urunleri|yaylasut.com": {
+    "kind": "project",
+    "source": "https://yaylasut.com/galeri",
+    "photos": [
+      {
+        "src": "https://yaylasut.com/assets/img/hero/tesis-hero-1440.jpg",
+        "source": "https://yaylasut.com/galeri"
+      },
+      {
+        "src": "https://yaylasut.com/assets/img/about/hk-hatlar-1200.jpg",
+        "source": "https://yaylasut.com/galeri"
+      },
+      {
+        "src": "https://yaylasut.com/assets/img/about/hk-sogukoda-1200.jpg",
+        "source": "https://yaylasut.com/galeri"
+      }
+    ]
+  },
+  "isitan muhendislik|isitanmuhendislik.com.tr": {
+    "kind": "project",
+    "source": "https://isitanmuhendislik.com.tr/cumhuriyet-mahallesi-hz-bilal-camii/",
+    "photos": [
+      {
+        "src": "https://isitanmuhendislik.com.tr/wp-content/uploads/2020/07/057e86c1-e7ae-499e-b32c-6e5509aef2ec_42195-568406-MUIWTQDX-6152-726-ZETZQJBN-0330-1024x683.jpg",
+        "source": "https://isitanmuhendislik.com.tr/cumhuriyet-mahallesi-hz-bilal-camii/"
+      },
+      {
+        "src": "https://isitanmuhendislik.com.tr/wp-content/uploads/2020/07/adf1e07f-1223-4761-b955-f033ece7a5b9_42195-785645-ACDPBTAS-6152-286-HREQHJRZ-8754-1024x683.jpg",
+        "source": "https://isitanmuhendislik.com.tr/cumhuriyet-mahallesi-hz-bilal-camii/"
+      }
+    ]
+  },
+  "nor aluminyum|noraluminyum.com.tr": {
+    "kind": "project",
+    "source": "https://www.noraluminyum.com.tr/medya-pergola/",
+    "photos": [
+      {
+        "src": "https://www.noraluminyum.com.tr/File_Uploadx/Sayfa/buyuk/nor-aluminyum-pergola-358342.JPG",
+        "source": "https://www.noraluminyum.com.tr/medya-pergola/"
+      },
+      {
+        "src": "https://www.noraluminyum.com.tr/File_Uploadx/Sayfa/buyuk/nor-aluminyum-pergola-338628.JPG",
+        "source": "https://www.noraluminyum.com.tr/medya-pergola/"
+      },
+      {
+        "src": "https://www.noraluminyum.com.tr/File_Uploadx/Sayfa/buyuk/nor-aluminyum-pergola-994816.JPG",
+        "source": "https://www.noraluminyum.com.tr/medya-pergola/"
+      }
+    ]
   }
 }
