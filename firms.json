@@ -38152,5 +38152,43 @@
       "en": "Builds electrical panels and installs electrical infrastructure on site.",
       "sr": "Izrađuje elektroormare i izvodi elektroinstalacije na terenu."
     }
+  },
+  {
+    "name": "Gesa Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Kemerburgaz Cad. No:162, Kağıthane, İstanbul",
+    "phone": "+90 212 294 20 88",
+    "email": "info@gesatente.com",
+    "website": "https://www.gesatente.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gesatente.com/images/pergole_tente_maslak.jpg",
+    "services": {
+      "tr": "Pergola, tente ve branda sistemleri üretir ve monte eder.",
+      "en": "Manufactures and installs pergolas, awnings and tarp systems.",
+      "sr": "Proizvodi i ugrađuje pergole, tende i sisteme sa ceradama."
+    }
+  },
+  {
+    "name": "Öncüller Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "province": "Amasya",
+    "district": "Merzifon",
+    "location": "Kümbethatun OSB Mah. 2. Bulvar No:12/1, Merzifon, Amasya",
+    "phone": "+90 358 513 44 66",
+    "email": "info@nesilgidaimalat.com.tr",
+    "website": "https://nesilgidaimalat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nesilgidaimalat.com.tr/wp-content/uploads/2020/07/galeri1-7.jpg",
+    "services": {
+      "tr": "Marmelat ve meyve bazlı ürünler üretir.",
+      "en": "Produces marmalade and fruit-based foods.",
+      "sr": "Proizvodi marmelade i proizvode od voća."
+    }
   }
 ]

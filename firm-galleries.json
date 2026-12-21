@@ -48191,5 +48191,41 @@
         "source": "https://www.yeniceteknik.com/galeri.html"
       }
     ]
+  },
+  "gesa tente|gesatente.com": {
+    "kind": "project",
+    "source": "https://www.gesatente.com/",
+    "photos": [
+      {
+        "src": "https://www.gesatente.com/images/pergole_tente_maslak.jpg",
+        "source": "https://www.gesatente.com/"
+      },
+      {
+        "src": "https://www.gesatente.com/images/etiler_pergole.jpg",
+        "source": "https://www.gesatente.com/"
+      },
+      {
+        "src": "https://www.gesatente.com/images/pergole_fiyatlari.jpg",
+        "source": "https://www.gesatente.com/"
+      }
+    ]
+  },
+  "onculler gida|nesilgidaimalat.com.tr": {
+    "kind": "product",
+    "source": "https://nesilgidaimalat.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://nesilgidaimalat.com.tr/wp-content/uploads/2020/07/galeri1-7.jpg",
+        "source": "https://nesilgidaimalat.com.tr/galeri/"
+      },
+      {
+        "src": "https://nesilgidaimalat.com.tr/wp-content/uploads/2020/07/galeri1-2.jpg",
+        "source": "https://nesilgidaimalat.com.tr/galeri/"
+      },
+      {
+        "src": "https://nesilgidaimalat.com.tr/wp-content/uploads/2020/07/galeri1-10.jpg",
+        "source": "https://nesilgidaimalat.com.tr/galeri/"
+      }
+    ]
   }
 }
