@@ -38689,5 +38689,65 @@
       "en": "Manufactures stainless-steel kitchen equipment and designs and installs professional kitchens.",
       "sr": "Proizvodi kuhinjsku opremu od nerđajućeg čelika i projektuje i ugrađuje profesionalne kuhinje."
     }
+  },
+  {
+    "name": "Ölçer Kardeşler Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Bilecik",
+    "district": "Bozüyük",
+    "location": "Yeni Mah. Şekerci Sok. No:10/2, Bozüyük, Bilecik",
+    "phone": "+90 544 411 29 13",
+    "email": "info@olcerkardeslernakliyat.com",
+    "website": "https://olcerkardeslernakliyat.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://olcerkardeslernakliyat.com/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-28-at-14.40.48-1.jpeg",
+    "services": {
+      "tr": "Kara yolu yük taşımacılığı ve lojistik hizmeti sunar.",
+      "en": "Provides road freight transport and logistics services.",
+      "sr": "Pruža drumski prevoz tereta i logističke usluge."
+    }
+  },
+  {
+    "name": "Rolmak Döküm",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Karabük",
+    "district": "Merkez",
+    "location": "Akören Köyü, Organize Sanayi Bölgesi, Buket Sok. No:7/1, Merkez, Karabük",
+    "phone": "+90 370 447 65 65",
+    "email": "info@rolmakdokum.com.tr",
+    "website": "https://rolmakdokum.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rolmakdokum.com.tr/wp-content/uploads/2023/08/127-1024x683.jpg",
+    "services": {
+      "tr": "Karabük OSB’de döküm ve talaşlı işleme yapar.",
+      "en": "Provides casting and machining at its Karabük industrial site.",
+      "sr": "Obavlja livenje i mašinsku obradu u industrijskoj zoni Karabük."
+    }
+  },
+  {
+    "name": "Kayra Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Sakarya",
+    "district": "Serdivan",
+    "location": "Çark Sanayi No:49, Serdivan, Sakarya",
+    "phone": "+90 264 278 01 02",
+    "email": "info@kayramakina.com",
+    "website": "https://www.kayramakina.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kayramakina.com/images/product/kuru-haslama-set.png",
+    "services": {
+      "tr": "Süt ve gıda işleme için paslanmaz çelik tank ve makineler üretir.",
+      "en": "Makes stainless-steel tanks and equipment for dairy and food processing.",
+      "sr": "Proizvodi rezervoare od nerđajućeg čelika i opremu za preradu mleka i hrane."
+    }
   }
 ]

@@ -48629,5 +48629,51 @@
         "source": "https://kilincmutfak.net/anasayfa"
       }
     ]
+  },
+  "olcer kardesler nakliyat|olcerkardeslernakliyat.com": {
+    "kind": "project",
+    "source": "https://olcerkardeslernakliyat.com/galeri/",
+    "photos": [
+      {
+        "src": "https://olcerkardeslernakliyat.com/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-28-at-14.40.48-1.jpeg",
+        "source": "https://olcerkardeslernakliyat.com/galeri/"
+      },
+      {
+        "src": "https://olcerkardeslernakliyat.com/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-28-at-14.40.49-1.jpeg",
+        "source": "https://olcerkardeslernakliyat.com/galeri/"
+      },
+      {
+        "src": "https://olcerkardeslernakliyat.com/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-28-at-14.40.53-3.jpeg",
+        "source": "https://olcerkardeslernakliyat.com/galeri/"
+      }
+    ]
+  },
+  "rolmak dokum|rolmakdokum.com.tr": {
+    "kind": "project",
+    "source": "https://rolmakdokum.com.tr/",
+    "photos": [
+      {
+        "src": "https://rolmakdokum.com.tr/wp-content/uploads/2023/08/127-1024x683.jpg",
+        "source": "https://rolmakdokum.com.tr/"
+      }
+    ]
+  },
+  "kayra makina|kayramakina.com": {
+    "kind": "product",
+    "source": "https://www.kayramakina.com/",
+    "photos": [
+      {
+        "src": "https://www.kayramakina.com/images/product/kuru-haslama-set.png",
+        "source": "https://www.kayramakina.com/"
+      },
+      {
+        "src": "https://www.kayramakina.com/images/product/sut-alim-teknesi.png",
+        "source": "https://www.kayramakina.com/"
+      },
+      {
+        "src": "https://www.kayramakina.com/images/product/kasar-proses-tanki.png",
+        "source": "https://www.kayramakina.com/"
+      }
+    ]
   }
 }
