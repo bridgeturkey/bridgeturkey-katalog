@@ -48072,28 +48072,6 @@
       }
     ]
   },
-  "yuce makina|yucemakina.com.tr": {
-    "kind": "project",
-    "source": "https://yucemakina.com.tr/tr/galeri",
-    "photos": [
-      {
-        "src": "https://yucemakina.com.tr/images/galleries/actual/WhatsApp_Image_2024-03-20_at_09.55.45_1.jpeg",
-        "source": "https://yucemakina.com.tr/tr/galeri"
-      },
-      {
-        "src": "https://yucemakina.com.tr/images/galleries/actual/WhatsApp_Image_2024-03-20_at_10.10.42_2.jpeg",
-        "source": "https://yucemakina.com.tr/tr/galeri"
-      },
-      {
-        "src": "https://yucemakina.com.tr/images/galleries/actual/WhatsApp_Image_2024-03-20_at_10.10.47.jpeg",
-        "source": "https://yucemakina.com.tr/tr/galeri"
-      },
-      {
-        "src": "https://yucemakina.com.tr/images/galleries/actual/WhatsApp_Image_2024-03-20_at_10.10.55.jpeg",
-        "source": "https://yucemakina.com.tr/tr/galeri"
-      }
-    ]
-  },
   "etas et urunleri|amasyaetas.com": {
     "kind": "project",
     "source": "https://amasyaetas.com/galeri/",
