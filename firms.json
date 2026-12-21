@@ -39049,5 +39049,25 @@
       "en": "Manufactures pumice blocks and lightweight building components.",
       "sr": "Proizvodi blokove od plovućca i lake građevinske elemente."
     }
+  },
+  {
+    "name": "Hoşafoğulları Zeytinyağı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kilis",
+    "district": "Polateli",
+    "location": "Taşlıalan Köyü, Polateli, Kilis",
+    "phone": "+90 538 547 98 66",
+    "email": "info@hosafogullari.com",
+    "website": "https://hosafogullari.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hosafogullari.com/tema/salon/uploads/fotogaleri/diger/galeri-2.jpg",
+    "services": {
+      "tr": "Zeytin işleme ve zeytinyağı üretimi yapar.",
+      "en": "Processes olives and produces olive oil.",
+      "sr": "Prerađuje masline i proizvodi maslinovo ulje."
+    }
   }
 ]

@@ -48921,5 +48921,19 @@
         "source": "https://www.cevrebims.com/tr/galeri"
       }
     ]
+  },
+  "hosafogullari zeytinyagi|hosafogullari.com": {
+    "kind": "product",
+    "source": "https://hosafogullari.com/foto/firmamiz.html",
+    "photos": [
+      {
+        "src": "https://hosafogullari.com/tema/salon/uploads/fotogaleri/diger/galeri-2.jpg",
+        "source": "https://hosafogullari.com/foto/firmamiz.html"
+      },
+      {
+        "src": "https://hosafogullari.com/tema/salon/uploads/fotogaleri/diger/galeri-4.jpg",
+        "source": "https://hosafogullari.com/foto/firmamiz.html"
+      }
+    ]
   }
 }
