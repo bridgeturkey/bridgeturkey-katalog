@@ -48865,5 +48865,47 @@
         "source": "https://aslanmetalinsaat.com.tr/ferforje"
       }
     ]
+  },
+  "akm boru|akmboru.com": {
+    "kind": "product",
+    "source": "https://akmboru.com/",
+    "photos": [
+      {
+        "src": "https://akmboru.com/akm-boru-urunler-thum/entegre-contali-borular/1000mm-demirli-etc-betonerme-boru.jpg",
+        "source": "https://akmboru.com/"
+      },
+      {
+        "src": "https://akmboru.com/akm-boru-urunler-thum/entegre-contali-borular/150mm-etc-beton-boru-1.jpg",
+        "source": "https://akmboru.com/"
+      },
+      {
+        "src": "https://akmboru.com/akm-boru-urunler-thum/muayene-baca-tabani-ve-govdeleri-baglanti-elemanlari/1400mm-800-800-etc-kare-muayene-baca-taban-eleman.jpg",
+        "source": "https://akmboru.com/"
+      }
+    ]
+  },
+  "akba makina|akbamakina.com.tr": {
+    "kind": "product",
+    "source": "https://akbamakina.com.tr/",
+    "photos": [
+      {
+        "src": "https://akbamakina.com.tr/uploads/extra/kresim1.jpg",
+        "source": "https://akbamakina.com.tr/"
+      }
+    ]
+  },
+  "idm muhendislik|idmmuhendislik.com": {
+    "kind": "product",
+    "source": "https://idmmuhendislik.com/",
+    "photos": [
+      {
+        "src": "https://idmmuhendislik.com/bicak1.jpg",
+        "source": "https://idmmuhendislik.com/"
+      },
+      {
+        "src": "https://idmmuhendislik.com/bicak2.jpg",
+        "source": "https://idmmuhendislik.com/"
+      }
+    ]
   }
 }

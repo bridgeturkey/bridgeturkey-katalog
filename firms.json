@@ -38969,5 +38969,65 @@
       "en": "Fabricates and installs steel structures, wrought-iron gates and railings.",
       "sr": "Izrađuje i montira čelične konstrukcije, kapije i ograde od kovanog gvožđa."
     }
+  },
+  {
+    "name": "AKM Boru",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo i gradnja (construction)",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Bucak Organize Sanayi Bölgesi, Bucak, Burdur",
+    "phone": "+90 248 317 13 72",
+    "email": "",
+    "website": "https://akmboru.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akmboru.com/akm-boru-urunler-thum/entegre-contali-borular/1000mm-demirli-etc-betonerme-boru.jpg",
+    "services": {
+      "tr": "Beton ve betonarme boru ile prefabrik altyapı elemanları üretir.",
+      "en": "Manufactures concrete and reinforced-concrete pipes and precast infrastructure components.",
+      "sr": "Proizvodi betonske i armiranobetonske cevi i prefabrikovane infrastrukturne elemente."
+    }
+  },
+  {
+    "name": "Akba Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Erenler OSB Mah. 29. Sok. No:17, Taşpınar, Merkez, Aksaray",
+    "phone": "+90 382 215 22 84",
+    "email": "info@akbamakina.com.tr",
+    "website": "https://akbamakina.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akbamakina.com.tr/uploads/extra/kresim1.jpg",
+    "services": {
+      "tr": "Maden makineleri üretir; tesis kurulumu ve makine revizyonu yapar.",
+      "en": "Manufactures mining machinery and provides plant installation and equipment refurbishment.",
+      "sr": "Proizvodi rudarske mašine i nudi montažu postrojenja i remont opreme."
+    }
+  },
+  {
+    "name": "İDM Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Taşpazar Mah. 21 / Pir Ali Sultan Cad. No:3/1, Merkez, Aksaray",
+    "phone": "+90 538 887 60 40",
+    "email": "info@idmmuhendislik.com",
+    "website": "https://idmmuhendislik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://idmmuhendislik.com/bicak1.jpg",
+    "services": {
+      "tr": "Geri dönüşüm makineleri için parçalayıcı bıçakları ve endüstriyel yedek parçalar üretir.",
+      "en": "Manufactures shredder blades for recycling machinery and industrial spare parts.",
+      "sr": "Proizvodi noževe za industrijske drobilice u reciklaži i rezervne delove."
+    }
   }
 ]
