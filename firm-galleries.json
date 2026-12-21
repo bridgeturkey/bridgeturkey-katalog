@@ -48245,5 +48245,41 @@
         "source": "https://www.lakereklam.com/tabelalar"
       }
     ]
+  },
+  "gmc otomatik kapi sistemleri|gmcotomatikkapisistemleri.com": {
+    "kind": "project",
+    "source": "https://gmcotomatikkapisistemleri.com/galeri/",
+    "photos": [
+      {
+        "src": "https://gmcotomatikkapisistemleri.com/wp-content/gallery/gga/IMG-20250408-WA0085.jpg",
+        "source": "https://gmcotomatikkapisistemleri.com/galeri/"
+      },
+      {
+        "src": "https://gmcotomatikkapisistemleri.com/wp-content/gallery/gga/IMG-20250408-WA0088.jpg",
+        "source": "https://gmcotomatikkapisistemleri.com/galeri/"
+      },
+      {
+        "src": "https://gmcotomatikkapisistemleri.com/wp-content/gallery/gga/IMG-20250408-WA0086.jpg",
+        "source": "https://gmcotomatikkapisistemleri.com/galeri/"
+      }
+    ]
+  },
+  "yaman otomatik kepenk|yamanotomatikkepenk.com": {
+    "kind": "project",
+    "source": "https://www.yamanotomatikkepenk.com/Projeler",
+    "photos": [
+      {
+        "src": "https://www.yamanotomatikkepenk.com/yonetim/pages/resimler/1689963795asdafas.jpg",
+        "source": "https://www.yamanotomatikkepenk.com/Projeler"
+      },
+      {
+        "src": "https://www.yamanotomatikkepenk.com/yonetim/pages/resimler/1689963864cvbn.jpg",
+        "source": "https://www.yamanotomatikkepenk.com/Projeler"
+      },
+      {
+        "src": "https://www.yamanotomatikkepenk.com/yonetim/pages/resimler/1689963811asfg.jpg",
+        "source": "https://www.yamanotomatikkepenk.com/Projeler"
+      }
+    ]
   }
 }

@@ -38209,5 +38209,45 @@
       "en": "Fabricates channel letters, illuminated signs and outdoor signage.",
       "sr": "Izrađuje 3D slova, svetleće oznake i spoljne reklamne table."
     }
+  },
+  {
+    "name": "GMC Otomatik Kapı Sistemleri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Yeni Sanayi Sitesi 7. Cad. No:74/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 532 480 31 65",
+    "email": "gmcdoor@gmail.com",
+    "website": "https://gmcotomatikkapisistemleri.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gmcotomatikkapisistemleri.com/wp-content/gallery/gga/IMG-20250408-WA0085.jpg",
+    "services": {
+      "tr": "Fotoselli kapı, raylı bahçe kapısı ve kepenk sistemleri uygular.",
+      "en": "Installs automatic sliding doors, sliding gates and roller shutters.",
+      "sr": "Ugrađuje automatska klizna vrata, klizne kapije i rolo rešetke."
+    }
+  },
+  {
+    "name": "Yaman Otomatik Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Orhanlı Mah. Dost Sok. No:123, Tuzla, İstanbul",
+    "phone": "+90 212 262 77 45",
+    "email": "info@yamanotomatikkepenk.com",
+    "website": "https://www.yamanotomatikkepenk.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yamanotomatikkepenk.com/yonetim/pages/resimler/1689963795asdafas.jpg",
+    "services": {
+      "tr": "Otomatik kepenk ve garaj kapısı sistemleri üretir ve monte eder.",
+      "en": "Manufactures and installs automatic shutters and garage door systems.",
+      "sr": "Proizvodi i ugrađuje automatske roletne i garažna vrata."
+    }
   }
 ]
