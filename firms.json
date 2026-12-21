@@ -38849,5 +38849,25 @@
       "en": "Manufactures PVC, TPE and rubber profiles, seals and hoses.",
       "sr": "Proizvodi PVC, TPE i gumene profile, zaptivke i creva."
     }
+  },
+  {
+    "name": "Ortler Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicina",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Kılıçdede Mah. Ülkem Sok. Niş Borkonut İş Merkezi B Blok No:8B/10, İlkadım, Samsun",
+    "phone": "+90 850 259 12 02",
+    "email": "info@ortlermedical.com",
+    "website": "https://ortlermedical.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ortlermedical.com/dosyalar/urunler/t4_nb4y7t62srz5a9le8u3cmvphf1_jkgod.jpg",
+    "services": {
+      "tr": "Omurga cerrahisi için oksipitoservikal ve torakolomber implant sistemleri üretir.",
+      "en": "Manufactures occipitocervical and thoracolumbar implant systems for spine surgery.",
+      "sr": "Proizvodi okcipitocervikalne i torakolumbalne implantne sisteme za hirurgiju kičme."
+    }
   }
 ]

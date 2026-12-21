@@ -48761,5 +48761,23 @@
         "source": "https://askarprofil.com/uretim"
       }
     ]
+  },
+  "ortler medikal|ortlermedical.com": {
+    "kind": "product",
+    "source": "https://ortlermedical.com/urunler",
+    "photos": [
+      {
+        "src": "https://ortlermedical.com/dosyalar/urunler/t4_nb4y7t62srz5a9le8u3cmvphf1_jkgod.jpg",
+        "source": "https://ortlermedical.com/urun/lomber-tlif-peek-kafes"
+      },
+      {
+        "src": "https://ortlermedical.com/dosyalar/urunler/t4_7ghs83rp4z0a6mtfuevn1l_y9c2j5kdb.jpg",
+        "source": "https://ortlermedical.com/urun/servikal-anterior-plak"
+      },
+      {
+        "src": "https://ortlermedical.com/dosyalar/urunler/t4_uf2yne01tgmcvrbh347op69adzk8l5s_.jpg",
+        "source": "https://ortlermedical.com/urun/oksipital-plak"
+      }
+    ]
   }
 }
