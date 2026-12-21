@@ -48837,5 +48837,23 @@
         "source": "https://elifmobilyayapidekorasyon.com.tr/"
       }
     ]
+  },
+  "akin cagri insaat ve emprenye|akincagri.com.tr": {
+    "kind": "product",
+    "source": "https://akincagri.com.tr/tr/tesisimiz",
+    "photos": [
+      {
+        "src": "https://akincagri.com.tr/uploads/akincagri/gallery/3c09f495663344bd9ed537ad4b1c742e-1080.webp",
+        "source": "https://akincagri.com.tr/tr/tesisimiz"
+      },
+      {
+        "src": "https://akincagri.com.tr/uploads/akincagri/gallery/c6d26219de4e40e2b1d989c5267499a9-1080.webp",
+        "source": "https://akincagri.com.tr/tr/tesisimiz"
+      },
+      {
+        "src": "https://akincagri.com.tr/uploads/akincagri/gallery/217a192fdd2a4b5fa870b2698c7c1226-1080.webp",
+        "source": "https://akincagri.com.tr/tr/tesisimiz"
+      }
+    ]
   }
 }

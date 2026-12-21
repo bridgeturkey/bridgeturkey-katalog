@@ -38929,5 +38929,25 @@
       "en": "Makes custom kitchen cabinets and home furniture and carries out interior renovations.",
       "sr": "Izrađuje kuhinjske elemente i kućni nameštaj po meri i renovira enterijere."
     }
+  },
+  {
+    "name": "Akın Çağrı İnşaat ve Emprenye",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo i gradnja (construction)",
+    "province": "Yozgat",
+    "district": "Akdağmadeni",
+    "location": "Sarıyaprak Küme Evleri, Oluközü Beldesi 11. Cad. No:34, Akdağmadeni, Yozgat",
+    "phone": "+90 544 447 48 66",
+    "email": "",
+    "website": "https://akincagri.com.tr/tr",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akincagri.com.tr/uploads/akincagri/gallery/3c09f495663344bd9ed537ad4b1c742e-1080.webp",
+    "services": {
+      "tr": "Akdağmadeni tesisinde emprenyeli ahşap direk ve kereste üretir.",
+      "en": "Produces treated timber poles and lumber at its Akdağmadeni plant.",
+      "sr": "U pogonu u Akdağmadeniju proizvodi impregnirane drvene stubove i rezanu građu."
+    }
   }
 ]
