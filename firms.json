@@ -38019,5 +38019,43 @@
       "en": "Produces and sells meat and processed meat products.",
       "sr": "Proizvodi i prodaje meso i prerađevine od mesa."
     }
+  },
+  {
+    "name": "Mirbey Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "Tekirdağ",
+    "district": "Ergene",
+    "location": "Velimeşe OSB Mah. 122. Sok. No:7/2, Ergene, Tekirdağ",
+    "phone": "+90 282 502 00 54",
+    "email": "info@mirbeyplastik.com",
+    "website": "https://mirbeyplastik.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mirbeyplastik.com/images/Image%201%20Sclale%20Down.jpg",
+    "services": {
+      "tr": "Gıda ve kozmetik için enjeksiyon yöntemiyle plastik ambalaj üretir.",
+      "en": "Manufactures injection-moulded plastic packaging for food and cosmetics.",
+      "sr": "Proizvodi brizganu plastičnu ambalažu za hranu i kozmetiku."
+    }
+  },
+  {
+    "name": "Newmode Mold Industry",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "province": "Tekirdağ",
+    "district": "Çerkezköy",
+    "location": "Veliköy OSB Mah. 2. Cad., S.S. Kosikop Sanayi Sitesi A Blok No:2-4A, İç Kapı A14, Çerkezköy, Tekirdağ",
+    "phone": "+90 539 777 33 04",
+    "email": "info@newmode.com.tr",
+    "website": "https://newmode.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://newmode.com.tr/wp-content/uploads/2025/09/IMG_20250918_172521_637.jpg",
+    "services": {
+      "tr": "Plastik enjeksiyon ve şişirme kalıpları tasarlar ve üretir.",
+      "en": "Designs and manufactures plastic injection and blow moulds.",
+      "sr": "Projektuje i proizvodi kalupe za brizganje i duvanje plastike."
+    }
   }
 ]

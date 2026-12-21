@@ -48085,5 +48085,29 @@
         "source": "https://amasyaetas.com/galeri/"
       }
     ]
+  },
+  "mirbey plastik|mirbeyplastik.com": {
+    "kind": "product",
+    "source": "https://mirbeyplastik.com/tr/uretim",
+    "photos": [
+      {
+        "src": "https://mirbeyplastik.com/images/Image%201%20Sclale%20Down.jpg",
+        "source": "https://mirbeyplastik.com/tr/uretim"
+      },
+      {
+        "src": "https://mirbeyplastik.com/images/Image%202%20Scaled%20Down.jpg",
+        "source": "https://mirbeyplastik.com/tr/uretim"
+      }
+    ]
+  },
+  "newmode mold industry|newmode.com.tr": {
+    "kind": "product",
+    "source": "https://newmode.com.tr/",
+    "photos": [
+      {
+        "src": "https://newmode.com.tr/wp-content/uploads/2025/09/IMG_20250918_172521_637.jpg",
+        "source": "https://newmode.com.tr/"
+      }
+    ]
   }
 }
