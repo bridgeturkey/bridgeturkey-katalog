@@ -48855,5 +48855,15 @@
         "source": "https://akincagri.com.tr/tr/tesisimiz"
       }
     ]
+  },
+  "aslan metal insaat|aslanmetalinsaat.com.tr": {
+    "kind": "project",
+    "source": "https://aslanmetalinsaat.com.tr/ferforje",
+    "photos": [
+      {
+        "src": "https://aslanmetalinsaat.com.tr/uploads/2026/02/ferforje-kapi-1.jpg",
+        "source": "https://aslanmetalinsaat.com.tr/ferforje"
+      }
+    ]
   }
 }

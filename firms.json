@@ -38949,5 +38949,25 @@
       "en": "Produces treated timber poles and lumber at its Akdağmadeni plant.",
       "sr": "U pogonu u Akdağmadeniju proizvodi impregnirane drvene stubove i rezanu građu."
     }
+  },
+  {
+    "name": "Aslan Metal İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo i gradnja (construction)",
+    "province": "Çankırı",
+    "district": "Merkez",
+    "location": "Merkez, Çankırı",
+    "phone": "+90 553 270 20 70",
+    "email": "info@aslanmetalinsaat.com.tr",
+    "website": "https://aslanmetalinsaat.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aslanmetalinsaat.com.tr/uploads/2026/02/ferforje-kapi-1.jpg",
+    "services": {
+      "tr": "Çelik konstrüksiyon, ferforje kapı ve korkuluk imalatı ile montajı yapar.",
+      "en": "Fabricates and installs steel structures, wrought-iron gates and railings.",
+      "sr": "Izrađuje i montira čelične konstrukcije, kapije i ograde od kovanog gvožđa."
+    }
   }
 ]
