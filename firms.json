@@ -38889,5 +38889,45 @@
       "en": "Offers daily and long-term car rental from its Adapazarı office.",
       "sr": "Nudi dnevni i dugoročni najam vozila iz poslovnice u Adapazariju."
     }
+  },
+  {
+    "name": "UMT Car Rental",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Artvin",
+    "district": "Hopa",
+    "location": "Kuledibi Mah. Turgay Ciner Cad. No:12, Hopa, Artvin",
+    "phone": "+90 530 720 84 08",
+    "email": "info@umtcarrental.com",
+    "website": "https://umtcarrental.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://umtcarrental.com/wp-content/uploads/2025/05/UMTCarRentalToplu1-1024x614.jpg",
+    "services": {
+      "tr": "Hopa ofisinden binek ve hafif ticari araç kiralama sunar.",
+      "en": "Offers car and light commercial vehicle rental from its Hopa office.",
+      "sr": "Nudi najam putničkih i lakih komercijalnih vozila iz poslovnice u Hopi."
+    }
+  },
+  {
+    "name": "Elif Mobilya Yapı Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Balıkesir",
+    "district": "Altıeylül",
+    "location": "Gümüşçeşme Mah. Akın Sok. No:15, Altıeylül, Balıkesir",
+    "phone": "+90 537 255 01 75",
+    "email": "",
+    "website": "https://elifmobilyayapidekorasyon.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elifmobilyayapidekorasyon.com.tr/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-21-at-15.00.21-1-1024x768.jpeg",
+    "services": {
+      "tr": "Ölçüye göre mutfak dolabı ve ev mobilyası üretimi ile iç mekân tadilatı yapar.",
+      "en": "Makes custom kitchen cabinets and home furniture and carries out interior renovations.",
+      "sr": "Izrađuje kuhinjske elemente i kućni nameštaj po meri i renovira enterijere."
+    }
   }
 ]

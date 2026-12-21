@@ -48797,5 +48797,45 @@
         "source": "https://sakaryaalkanrentacar.com/galeri"
       }
     ]
+  },
+  "umt car rental|umtcarrental.com": {
+    "kind": "project",
+    "source": "https://umtcarrental.com/galeri/",
+    "photos": [
+      {
+        "src": "https://umtcarrental.com/wp-content/uploads/2025/05/UMTCarRentalToplu1-1024x614.jpg",
+        "source": "https://umtcarrental.com/galeri/"
+      },
+      {
+        "src": "https://umtcarrental.com/wp-content/uploads/2025/05/DaciaUmtCarRental-1024x614.jpg",
+        "source": "https://umtcarrental.com/galeri/"
+      },
+      {
+        "src": "https://umtcarrental.com/wp-content/uploads/2025/05/Talliant2-1024x614.jpg",
+        "source": "https://umtcarrental.com/galeri/"
+      },
+      {
+        "src": "https://umtcarrental.com/wp-content/uploads/2025/05/UMTCarRentalToplu2-1024x614.jpg",
+        "source": "https://umtcarrental.com/galeri/"
+      }
+    ]
+  },
+  "elif mobilya yapi dekorasyon|elifmobilyayapidekorasyon.com.tr": {
+    "kind": "project",
+    "source": "https://elifmobilyayapidekorasyon.com.tr/",
+    "photos": [
+      {
+        "src": "https://elifmobilyayapidekorasyon.com.tr/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-21-at-15.00.21-1-1024x768.jpeg",
+        "source": "https://elifmobilyayapidekorasyon.com.tr/"
+      },
+      {
+        "src": "https://elifmobilyayapidekorasyon.com.tr/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-21-at-15.00.33-2-1024x768.jpeg",
+        "source": "https://elifmobilyayapidekorasyon.com.tr/"
+      },
+      {
+        "src": "https://elifmobilyayapidekorasyon.com.tr/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-21-at-14.59.51-1024x768.jpeg",
+        "source": "https://elifmobilyayapidekorasyon.com.tr/"
+      }
+    ]
   }
 }
