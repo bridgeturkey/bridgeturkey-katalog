@@ -37941,5 +37941,64 @@
       "en": "Develops automation software and system integration for agricultural irrigation and water management.",
       "sr": "Razvija softver za automatizaciju i integriše sisteme za poljoprivredno navodnjavanje i upravljanje vodom."
     }
+  },
+  {
+    "name": "Erdem Toys",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Osmangazi Mah., Genç Osman Cad. No:12/4, Esenyurt, İstanbul",
+    "phone": "+90 212 616 86 30",
+    "email": "support@erdemtoys.com",
+    "website": "https://erdemtoys.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erdemtoys.com/about-2.webp",
+    "services": {
+      "tr": "Plastik oyuncak ve oyun havuzu topları üretir.",
+      "en": "Manufactures plastic toys and ball pit balls.",
+      "sr": "Proizvodi plastične igračke i loptice za bazene sa lopticama."
+    }
+  },
+  {
+    "name": "ERMED Hastane Ekipmanları",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Ferhuniye Mah., Mümtaz Koru Sok. No:1/A, Selçuklu, Konya",
+    "phone": "+90 544 202 21 62",
+    "email": "info@ermedmedical.com",
+    "website": "https://www.ermedmedical.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ermedmedical.com/assets/img/konya-magaza-ic.webp",
+    "services": {
+      "tr": "Hastane ekipmanları ve medikal malzeme tedarik eder.",
+      "en": "Supplies hospital equipment and medical supplies.",
+      "sr": "Snabdeva bolničkom opremom i medicinskim materijalom."
+    }
+  },
+  {
+    "name": "VacuSEL",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah., 10664. Sok. No:38/F, Karatay, Konya",
+    "phone": "+90 332 324 30 80",
+    "email": "bilgi@vacusel.com",
+    "website": "https://www.vacusel.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vacusel.com/upload/fotograf/MTVmNTI0OWM5OTNmNzE.jpg",
+    "services": {
+      "tr": "Vakumlu kan alma tüpleri ve ilgili numune alma sarf malzemeleri üretir.",
+      "en": "Manufactures vacuum blood collection tubes and related sampling consumables.",
+      "sr": "Proizvodi vakuumske epruvete za uzimanje krvi i prateći potrošni materijal."
+    }
   }
 ]

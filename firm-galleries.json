@@ -48025,5 +48025,51 @@
         "source": "https://www.elmantech.com/Projects/BayirkoySulamaOtomasyonu"
       }
     ]
+  },
+  "erdem toys|erdemtoys.com": {
+    "kind": "product",
+    "source": "https://erdemtoys.com/tr/about/",
+    "photos": [
+      {
+        "src": "https://erdemtoys.com/about-2.webp",
+        "source": "https://erdemtoys.com/tr/about/"
+      },
+      {
+        "src": "https://erdemtoys.com/about-1.webp",
+        "source": "https://erdemtoys.com/tr/about/"
+      }
+    ]
+  },
+  "ermed hastane ekipmanlari|ermedmedical.com": {
+    "kind": "project",
+    "source": "https://www.ermedmedical.com/kurumsal.html",
+    "photos": [
+      {
+        "src": "https://www.ermedmedical.com/assets/img/konya-magaza-ic.webp",
+        "source": "https://www.ermedmedical.com/kurumsal.html"
+      },
+      {
+        "src": "https://www.ermedmedical.com/assets/img/konya-merkez.webp",
+        "source": "https://www.ermedmedical.com/kurumsal.html"
+      }
+    ]
+  },
+  "vacusel|vacusel.com": {
+    "kind": "project",
+    "source": "https://www.vacusel.com/kurumsal#uretim",
+    "photos": [
+      {
+        "src": "https://www.vacusel.com/upload/fotograf/MTVmNTI0OWM5OTNmNzE.jpg",
+        "source": "https://www.vacusel.com/kurumsal#uretim"
+      },
+      {
+        "src": "https://www.vacusel.com/upload/fotograf/MTVmMjE2NWJjYjZmMmU.jpg",
+        "source": "https://www.vacusel.com/kurumsal#uretim"
+      },
+      {
+        "src": "https://www.vacusel.com/upload/fotograf/MTVmMjE2MmNjMTA4YmQ.jpg",
+        "source": "https://www.vacusel.com/kurumsal#uretim"
+      }
+    ]
   }
 }
