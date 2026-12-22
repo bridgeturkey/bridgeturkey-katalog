@@ -50017,5 +50017,91 @@
         "source": "https://orpayormanurunleri.com.tr/galeri"
       }
     ]
+  },
+  "altun yapi otomasyon|hizliotomatikkapisistemleri.com.tr": {
+    "kind": "project",
+    "source": "https://hizliotomatikkapisistemleri.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://hizliotomatikkapisistemleri.com.tr/wp-content/uploads/2025/02/IMG-20250227-WA0037-1-1536x1152.jpg",
+        "source": "https://hizliotomatikkapisistemleri.com.tr/galeri/"
+      },
+      {
+        "src": "https://hizliotomatikkapisistemleri.com.tr/wp-content/uploads/2025/02/IMG-20250227-WA0034-1536x1536.jpg",
+        "source": "https://hizliotomatikkapisistemleri.com.tr/galeri/"
+      },
+      {
+        "src": "https://hizliotomatikkapisistemleri.com.tr/wp-content/uploads/2025/02/IMG-20250227-WA0017-1152x1536.jpg",
+        "source": "https://hizliotomatikkapisistemleri.com.tr/galeri/"
+      }
+    ]
+  },
+  "reksa elektrik ve elektronik|reksaelektrik.com": {
+    "kind": "project",
+    "source": "https://www.reksaelektrik.com/tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.reksaelektrik.com/images/content/_gallery/2/5332bbdc-0c00-4cc8-af6e-e661a019e453.jpeg",
+        "source": "https://www.reksaelektrik.com/tr/foto-galeri"
+      },
+      {
+        "src": "https://www.reksaelektrik.com/images/content/_gallery/2/2124122d-c75d-486e-9954-5f3d39ba4316.jpeg",
+        "source": "https://www.reksaelektrik.com/tr/foto-galeri"
+      },
+      {
+        "src": "https://www.reksaelektrik.com/images/content/_gallery/2/a87583a4-576d-41a6-b728-5e11ef2b4c0c.jpg",
+        "source": "https://www.reksaelektrik.com/tr/foto-galeri"
+      }
+    ]
+  },
+  "ozmetin branda ve tente|ozmetin.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozmetin.com.tr/medya-galeri/",
+    "photos": [
+      {
+        "src": "https://www.ozmetin.com.tr/wp-content/uploads/2019/08/30-min.jpg",
+        "source": "https://www.ozmetin.com.tr/medya-galeri/"
+      },
+      {
+        "src": "https://www.ozmetin.com.tr/wp-content/uploads/2019/08/29-min.jpg",
+        "source": "https://www.ozmetin.com.tr/medya-galeri/"
+      },
+      {
+        "src": "https://www.ozmetin.com.tr/wp-content/uploads/2019/08/28-min.jpg",
+        "source": "https://www.ozmetin.com.tr/medya-galeri/"
+      }
+    ]
+  },
+  "armada bilgisayar|14armadabilgisayar.com": {
+    "kind": "project",
+    "source": "https://www.14armadabilgisayar.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.14armadabilgisayar.com/wp-content/uploads/2020/11/Armada-Bilgisayar-Dis-Cephe-2018.jpg",
+        "source": "https://www.14armadabilgisayar.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.14armadabilgisayar.com/wp-content/uploads/2020/11/Yonetim-Ofisi.jpg",
+        "source": "https://www.14armadabilgisayar.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.14armadabilgisayar.com/wp-content/uploads/2020/11/Teknik-Servis-3-3.jpg",
+        "source": "https://www.14armadabilgisayar.com/foto-galeri/"
+      }
+    ]
+  },
+  "kerem tutak lojistik|keremtutak.com.tr": {
+    "kind": "project",
+    "source": "https://keremtutak.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://keremtutak.com.tr//panel/uploads/galleries_v/images/resim-galerisi/851x606/whatsapp-image-2025-07-15-at-16-41-08.jpeg",
+        "source": "https://keremtutak.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://keremtutak.com.tr//panel/uploads/galleries_v/images/resim-galerisi/851x606/whatsapp-image-2025-07-15-at-16-40-35.jpeg",
+        "source": "https://keremtutak.com.tr/foto-galeri"
+      }
+    ]
   }
 }

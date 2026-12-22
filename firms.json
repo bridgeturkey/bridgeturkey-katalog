@@ -40449,5 +40449,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://orpayormanurunleri.com.tr/assets/images/gallery/galeri-602261065.webp"
+  },
+  {
+    "name": "Altun Yapı Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Düzce",
+    "district": "",
+    "location": "Düzce",
+    "phone": "+90 541 290 06 90",
+    "email": "hizliotomatikkapisistemleri@gmail.com",
+    "website": "https://hizliotomatikkapisistemleri.com.tr/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk ve garaj kapısı imalatı, bakım ve onarım.",
+      "en": "Manufacture, service and repair of automatic doors, shutters and garage doors.",
+      "sr": "Proizvodnja, servis i popravka automatskih vrata, roletni i garažnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hizliotomatikkapisistemleri.com.tr/wp-content/uploads/2025/02/IMG-20250227-WA0037-1-1536x1152.jpg"
+  },
+  {
+    "name": "Reksa Elektrik ve Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Malıköy Başkent OSB Mah. 21. Cad. No:3/1AK, Sincan, Ankara",
+    "phone": "+90 312 504 61 06",
+    "email": "",
+    "website": "https://www.reksaelektrik.com/tr",
+    "services": {
+      "tr": "Elektrik malzemeleri tedariki, tesisat, bakım ve onarım.",
+      "en": "Electrical materials supply, installation, maintenance and repair.",
+      "sr": "Snabdevanje elektromaterijalom, instalacije, održavanje i popravke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.reksaelektrik.com/images/content/_gallery/2/5332bbdc-0c00-4cc8-af6e-e661a019e453.jpeg"
+  },
+  {
+    "name": "Özmetin Branda ve Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Sultan Orhan Mah. Koca Beton Sanayi Sitesi No:4/6, Gebze, Kocaeli",
+    "phone": "+90 262 646 48 53",
+    "email": "info@ozmetin.com.tr",
+    "website": "https://www.ozmetin.com.tr/",
+    "services": {
+      "tr": "Branda, çadır, tente ve kaplama sistemleri imalatı.",
+      "en": "Manufacture of tarpaulin, tent, awning and enclosure systems.",
+      "sr": "Proizvodnja cerada, šatora, tendi i sistema zatvaranja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozmetin.com.tr/wp-content/uploads/2019/08/30-min.jpg"
+  },
+  {
+    "name": "Armada Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Bahçelievler Mah. Konuralp Cad. No:60/B, Merkez, Bolu",
+    "phone": "+90 374 213 29 39",
+    "email": "satis@14armadabilgisayar.com",
+    "website": "https://www.14armadabilgisayar.com/",
+    "services": {
+      "tr": "Kurumsal BT danışmanlığı, yazılım, ağ altyapısı ve teknik servis.",
+      "en": "Business IT consulting, software, network infrastructure and technical service.",
+      "sr": "Poslovno IT savetovanje, softver, mrežna infrastruktura i tehnički servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.14armadabilgisayar.com/wp-content/uploads/2020/11/Armada-Bilgisayar-Dis-Cephe-2018.jpg"
+  },
+  {
+    "name": "Kerem Tutak Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Camişerif Mah. 5246. Sok. Bulvar İşhanı No:1/4/70, Akdeniz, Mersin",
+    "phone": "+90 324 237 34 33",
+    "email": "info@keremtutak.com.tr",
+    "website": "https://www.keremtutak.com.tr/",
+    "services": {
+      "tr": "Karayolu ve denizyolu taşımacılığı, frigo soğuk zincir lojistiği.",
+      "en": "Road and sea transport and refrigerated cold-chain logistics.",
+      "sr": "Drumski i pomorski prevoz i logistika hladnog lanca."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://keremtutak.com.tr//panel/uploads/galleries_v/images/resim-galerisi/851x606/whatsapp-image-2025-07-15-at-16-41-08.jpeg"
   }
 ]
