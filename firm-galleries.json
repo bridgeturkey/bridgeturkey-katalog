@@ -49895,5 +49895,127 @@
         "source": "https://kilicayticaret.com.tr/galeri"
       }
     ]
+  },
+  "ege gunes tente|egegunestente.net": {
+    "kind": "project",
+    "source": "https://www.egegunestente.net/?Syf=4&pt=FOTO+GALER%C4%B0",
+    "photos": [
+      {
+        "src": "https://www.egegunestente.net/FileUpload/bs424980/Resim/aydinda_pergola_3000.jpg",
+        "source": "https://www.egegunestente.net/?Syf=4&pt=FOTO+GALER%C4%B0"
+      },
+      {
+        "src": "https://www.egegunestente.net/FileUpload/bs424980/Resim/aydinda_pergola_sistemleri_406.jpg",
+        "source": "https://www.egegunestente.net/?Syf=4&pt=FOTO+GALER%C4%B0"
+      },
+      {
+        "src": "https://www.egegunestente.net/FileUpload/bs424980/Resim/dikey_tente_aydinda_01.jpg",
+        "source": "https://www.egegunestente.net/?Syf=4&pt=FOTO+GALER%C4%B0"
+      }
+    ]
+  },
+  "neskon otomotiv|neskonotomotiv.com": {
+    "kind": "project",
+    "source": "https://neskonotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://neskonotomotiv.com/assets/img/1000471874.jpg",
+        "source": "https://neskonotomotiv.com/"
+      },
+      {
+        "src": "https://neskonotomotiv.com/assets/img/1000471870.jpg",
+        "source": "https://neskonotomotiv.com/"
+      },
+      {
+        "src": "https://neskonotomotiv.com/assets/img/1000471872.jpg",
+        "source": "https://neskonotomotiv.com/"
+      }
+    ]
+  },
+  "goksel nakliyat|gokselnakliyat.com": {
+    "kind": "project",
+    "source": "https://gokselnakliyat.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://gokselnakliyat.com/wp-content/uploads/2023/04/Goksel-Nakliyat-Galeri-10.jpeg",
+        "source": "https://gokselnakliyat.com/foto-galeri/"
+      },
+      {
+        "src": "https://gokselnakliyat.com/wp-content/uploads/2023/04/goksel-nakliyat-galeri-27-1.jpg",
+        "source": "https://gokselnakliyat.com/foto-galeri/"
+      },
+      {
+        "src": "https://gokselnakliyat.com/wp-content/uploads/2023/04/Goksel-Nakliyat-Galeri-9.jpeg",
+        "source": "https://gokselnakliyat.com/foto-galeri/"
+      }
+    ]
+  },
+  "mekel elektroteknik|mekelltd.com": {
+    "kind": "project",
+    "source": "https://www.mekelltd.com/",
+    "photos": [
+      {
+        "src": "https://www.mekelltd.com/_astro/pano-hat.J0ukX8Yl_EAjBa.webp",
+        "source": "https://www.mekelltd.com/"
+      },
+      {
+        "src": "https://www.mekelltd.com/_astro/abkant.BWM6Tmyg_Z1mOaTB.webp",
+        "source": "https://www.mekelltd.com/"
+      },
+      {
+        "src": "https://www.mekelltd.com/_astro/bara-montaj.DRgbGuZq_Z2e11Ef.webp",
+        "source": "https://www.mekelltd.com/"
+      }
+    ]
+  },
+  "dooray kapi sistemleri|dooraykapi.com": {
+    "kind": "project",
+    "source": "https://dooraykapi.com/galeri/",
+    "photos": [
+      {
+        "src": "https://dooraykapi.com/wp-content/uploads/dooray-1.jpg",
+        "source": "https://dooraykapi.com/galeri/"
+      },
+      {
+        "src": "https://dooraykapi.com/wp-content/uploads/doray-3.jpg",
+        "source": "https://dooraykapi.com/galeri/"
+      },
+      {
+        "src": "https://dooraykapi.com/wp-content/uploads/ucuz-yangin-kapisi.jpg",
+        "source": "https://dooraykapi.com/galeri/"
+      }
+    ]
+  },
+  "guneser rent a car|guneserrentacar.com": {
+    "kind": "project",
+    "source": "https://www.guneserrentacar.com/",
+    "photos": [
+      {
+        "src": "https://www.guneserrentacar.com/upload/whatsapp_image_2024-03-14_at_09-24-45.jpg",
+        "source": "https://www.guneserrentacar.com/"
+      },
+      {
+        "src": "https://www.guneserrentacar.com/upload/whatsapp_image_2024-03-14_at_08-57-02_1.jpg",
+        "source": "https://www.guneserrentacar.com/"
+      }
+    ]
+  },
+  "orpay orman urunleri|orpayormanurunleri.com.tr": {
+    "kind": "project",
+    "source": "https://orpayormanurunleri.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://orpayormanurunleri.com.tr/assets/images/gallery/galeri-602261065.webp",
+        "source": "https://orpayormanurunleri.com.tr/galeri"
+      },
+      {
+        "src": "https://orpayormanurunleri.com.tr/assets/images/gallery/galeri-507854699.webp",
+        "source": "https://orpayormanurunleri.com.tr/galeri"
+      },
+      {
+        "src": "https://orpayormanurunleri.com.tr/assets/images/gallery/galeri-198827624.webp",
+        "source": "https://orpayormanurunleri.com.tr/galeri"
+      }
+    ]
   }
 }
