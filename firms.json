@@ -39549,5 +39549,285 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://static.wixstatic.com/media/e03839_9e01b67c62eb489284fcd5cfd9dc8efb~mv2.jpg/v1/fill/w_726,h_380,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DJI_20260515090509_0595_D_JPG.jpg"
+  },
+  {
+    "name": "Aydın Nakliyat Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Samsun",
+    "district": "Terme",
+    "location": "Yalı Mah. Yaşar Doğu Cad. No:3/1, Terme, Samsun",
+    "phone": "+90 542 455 97 06",
+    "email": "info@aydinlojistik.com",
+    "website": "https://aydinlojistik.com/",
+    "services": {
+      "tr": "Yurt içi taşımacılık ve lojistik hizmetleri.",
+      "en": "Domestic transport and logistics services.",
+      "sr": "Domaći transport i logističke usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aydinlojistik.com/assets/upload/firma/da7279533d0b199502af133d5e0b5d4a.jpeg"
+  },
+  {
+    "name": "RSH Rüzgar İnşaat Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Üniversite Mah. Namık Çiftçi Cad. No:66/C, Merkez, Elazığ",
+    "phone": "+90 424 237 18 03",
+    "email": "iletisim@rshinsaatmobilya.com.tr",
+    "website": "https://www.rshinsaatmobilya.com.tr/",
+    "services": {
+      "tr": "Özel ölçü mutfak dolabı, TV ünitesi ve konut mobilyası.",
+      "en": "Custom kitchen cabinetry, TV units and residential furniture.",
+      "sr": "Kuhinjski elementi po meri, TV komode i nameštaj za stanove."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rshinsaatmobilya.com.tr/_next/image/?url=https%3A%2F%2Fnffiqdpdcgxzekvajcuy.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2FRSH%2Furunler%2Fmodern-led-aydinlatmali-ahsap-tv-unitesi%2F79081868-337d-4fb8-87e6-1ab2fd0f9ce7.jpeg&w=1920&q=75"
+  },
+  {
+    "name": "Elza Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Elazığ OSB 5. Yol No:15, Merkez, Elazığ",
+    "phone": "+90 424 255 52 52",
+    "email": "info@elzamutfak.com",
+    "website": "https://elzamutfak.com/",
+    "services": {
+      "tr": "Mutfak mobilyaları ve lake mobilya kapakları üretimi.",
+      "en": "Manufacture of kitchen furniture and lacquered cabinet fronts.",
+      "sr": "Proizvodnja kuhinjskog nameštaja i lakiranih frontova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elzamutfak.com/panel/uploads/settings_v/748x804/fabrika.jpg"
+  },
+  {
+    "name": "Tarlak Group",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Siirt",
+    "district": "Merkez",
+    "location": "Veysel Karani Mah. Sanayi Cad. No:56/A, Merkez, Siirt",
+    "phone": "+90 484 224 32 07",
+    "email": "",
+    "website": "https://tarlakgroup.com/",
+    "services": {
+      "tr": "Yapı, altyapı ve beton işleri.",
+      "en": "Construction, infrastructure and concrete works.",
+      "sr": "Građevinski, infrastrukturni i betonski radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://minio.pdntechnology.com.tr/pdn-cms-tarlaknew/media/payload/m1-9def039866.jpg"
+  },
+  {
+    "name": "İkizler İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Çobançeşme Mah. Sanayi Cad. Nish Residence C Blok Zemin Kat No:1, Bahçelievler, İstanbul",
+    "phone": "+90 212 892 49 02",
+    "email": "info@ikizlerinsaat.com.tr",
+    "website": "https://ikizlerinsaat.com.tr/",
+    "services": {
+      "tr": "Konut inşaatı ve kentsel dönüşüm projeleri.",
+      "en": "Residential construction and urban redevelopment projects.",
+      "sr": "Stambena izgradnja i projekti urbane obnove."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ikizlerinsaat.com.tr/wp-content/uploads/2026/05/cde01e12-f65c-4d34-afe9-ec3331754bca-1024x768.jpg"
+  },
+  {
+    "name": "Atanur Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Eskihisar Mah. 8000. Sok. No:27/1, Merkezefendi, Denizli",
+    "phone": "+90 505 237 85 27",
+    "email": "info@atanurenerji.com.tr",
+    "website": "https://www.atanurenerji.com.tr/",
+    "services": {
+      "tr": "Elektrik panosu ve kabinet üretimi; elektrik taahhüt hizmetleri.",
+      "en": "Electrical panel and cabinet manufacturing; electrical contracting.",
+      "sr": "Proizvodnja elektro ormara i kabineta; elektroinstalaterski radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atanurenerji.com.tr/thumb/resimler/baslik/img-20250514-wa0035-jpg1747645366.76098.webp/w900/h600/zc1"
+  },
+  {
+    "name": "Güleryüz Oto Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Malatya",
+    "district": "Yeşilyurt",
+    "location": "Tecde Mah. İsmet Paşa Cad. Venedik 2 Evleri Altı No:277, Yeşilyurt, Malatya",
+    "phone": "+90 539 850 55 00",
+    "email": "guleryuzotokiralama@gmail.com",
+    "website": "https://www.guleryuzotokiralama.com/",
+    "services": {
+      "tr": "Şoförsüz araç kiralama ve şoförlü transfer seçenekleri.",
+      "en": "Self-drive car rental and chauffeur transfer options.",
+      "sr": "Iznajmljivanje vozila bez vozača i transfer sa vozačem."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.guleryuzotokiralama.com/uploads/d310945d9c.jpg"
+  },
+  {
+    "name": "Esha Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Erkenez Mah. 23009. Sok. No:13/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 54 66",
+    "email": "info@eshatextile.com",
+    "website": "https://www.eshatextile.com/",
+    "services": {
+      "tr": "Örme kumaş üretimi.",
+      "en": "Knitted fabric manufacturing.",
+      "sr": "Proizvodnja pletenih tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eshatextile.com/image/yatay/1.jpg"
+  },
+  {
+    "name": "Aycan Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Kastamonu",
+    "district": "Merkez",
+    "location": "Candaroğulları Mah. Miralay Halit Bey Cad. Şimal Plaza No:55-1, Merkez, Kastamonu",
+    "phone": "+90 366 215 21 55",
+    "email": "aycan@aycanambalaj.com",
+    "website": "https://aycanambalaj.com/",
+    "services": {
+      "tr": "Ambalaj, endüstriyel temizlik ve züccaciye ürünleri tedariki.",
+      "en": "Packaging, industrial cleaning and household goods supply.",
+      "sr": "Snabdevanje ambalažom, sredstvima za industrijsko čišćenje i kućnim proizvodima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aycanambalaj.com/depo2.jpeg"
+  },
+  {
+    "name": "AKS Selçukoğulları Group",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Ağrı",
+    "district": "Merkez",
+    "location": "Hürriyet Mah. Mikail Aydemir Cad. Kemanlar Apt. 2 No:36 A, Merkez, Ağrı",
+    "phone": "+90 545 847 50 18",
+    "email": "",
+    "website": "https://aksgroup.com.tr/",
+    "services": {
+      "tr": "Yapı sistemleri, kapı, pencere ve duşakabin uygulamaları.",
+      "en": "Building systems, door, window and shower enclosure installations.",
+      "sr": "Građevinski sistemi, ugradnja vrata, prozora i tuš kabina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aksgroup.com.tr/media/97ef9c30-c985-4b0c-88c8-e12ca54e580b/detail.532ee44204a65bdf.webp"
+  },
+  {
+    "name": "Akdeniz Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Yavruturna Mah. Esnafevleri 3. Sok. No:2/E, Merkez, Çorum",
+    "phone": "+90 364 224 04 25",
+    "email": "bilgi@akdeniz-elektronik.com",
+    "website": "https://www.akdeniz-elektronik.com/",
+    "services": {
+      "tr": "Elektronik cihaz tamiri, uydu sistemleri kurulumu ve elektronik malzeme satışı.",
+      "en": "Electronic device repairs, satellite system installation and electronic supplies.",
+      "sr": "Popravka elektronskih uređaja, ugradnja satelitskih sistema i prodaja elektronske opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akdeniz-elektronik.com/wp-content/uploads/2.jpg"
+  },
+  {
+    "name": "Çalışganlar Deri",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bolu",
+    "district": "Gerede",
+    "location": "Deri İhtisas Organize Sanayi Bölgesi 6 Nolu Sok. No:4, Gerede, Bolu",
+    "phone": "+90 374 311 77 24",
+    "email": "info@calisganlarderi.com.tr",
+    "website": "https://www.calisganlarderi.com.tr/",
+    "services": {
+      "tr": "Ham deriden finisajlı deriye kadar deri üretimi.",
+      "en": "Leather production from raw hides to finished leather.",
+      "sr": "Proizvodnja kože od sirove do završno obrađene kože."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.calisganlarderi.com.tr/ajan360-content/uploads/2022/01/MG_9982.jpg"
+  },
+  {
+    "name": "Öztürkler Deri",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bolu",
+    "district": "Gerede",
+    "location": "Deri İhtisas OSB 3 Nolu Sok. No:3/2, Gerede, Bolu",
+    "phone": "+90 537 777 87 76",
+    "email": "ozturklerderi@gmail.com",
+    "website": "https://www.ozturklerderi.com/",
+    "services": {
+      "tr": "Büyükbaş ham deri işleme ve deri üretimi.",
+      "en": "Cattle hide processing and leather production.",
+      "sr": "Prerada goveđe kože i proizvodnja kože."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozturklerderi.com/wp-content/uploads/2026/02/dbec18ff-c509-4646-b2a8-b19a26404a14.jpg"
+  },
+  {
+    "name": "Gonca Deri",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bolu",
+    "district": "Gerede",
+    "location": "Güneydemirciler Köyü, Demirciler Mevkii, Gerede Deri İhtisas OSB 3 Nolu Sok. No:25/1, Gerede, Bolu",
+    "phone": "+90 212 549 88 90",
+    "email": "goncaderi@goncaderi.com",
+    "website": "https://www.goncaderi.com/",
+    "services": {
+      "tr": "Deri işleme, deri ürünleri üretimi ve tedariki.",
+      "en": "Leather processing, leather product manufacturing and supply.",
+      "sr": "Prerada kože, proizvodnja i snabdevanje kožnim proizvodima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.goncaderi.com/assets/process.png"
   }
 ]

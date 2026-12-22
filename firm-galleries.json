@@ -49311,5 +49311,221 @@
         "source": "https://www.ozgulmutfak.com/hakkimizda"
       }
     ]
+  },
+  "aydin nakliyat lojistik|aydinlojistik.com": {
+    "kind": "project",
+    "source": "https://aydinlojistik.com/galeri",
+    "photos": [
+      {
+        "src": "https://aydinlojistik.com/assets/upload/firma/da7279533d0b199502af133d5e0b5d4a.jpeg",
+        "source": "https://aydinlojistik.com/galeri"
+      },
+      {
+        "src": "https://aydinlojistik.com/assets/upload/firma/cdce34ef1724a33669358f5114f68341.jpeg",
+        "source": "https://aydinlojistik.com/galeri"
+      },
+      {
+        "src": "https://aydinlojistik.com/assets/upload/firma/b9bdc1eebac188128eeac0421a237b9b.jpg",
+        "source": "https://aydinlojistik.com/galeri"
+      }
+    ]
+  },
+  "rsh ruzgar insaat mobilya|rshinsaatmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://www.rshinsaatmobilya.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.rshinsaatmobilya.com.tr/_next/image/?url=https%3A%2F%2Fnffiqdpdcgxzekvajcuy.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2FRSH%2Furunler%2Fmodern-led-aydinlatmali-ahsap-tv-unitesi%2F79081868-337d-4fb8-87e6-1ab2fd0f9ce7.jpeg&w=1920&q=75",
+        "source": "https://www.rshinsaatmobilya.com.tr/"
+      },
+      {
+        "src": "https://www.rshinsaatmobilya.com.tr/_next/image/?url=https%3A%2F%2Fnffiqdpdcgxzekvajcuy.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2FRSH%2Furunler%2Fmodern-beyaz-l-seklinde-mutfak-dolabi%2F43b25129-5c87-42cd-8c0e-7482a69bb7b6.jpeg&w=1920&q=75",
+        "source": "https://www.rshinsaatmobilya.com.tr/"
+      }
+    ]
+  },
+  "elza mutfak|elzamutfak.com": {
+    "kind": "project",
+    "source": "https://elzamutfak.com/kurumsal",
+    "photos": [
+      {
+        "src": "https://www.elzamutfak.com/panel/uploads/settings_v/748x804/fabrika.jpg",
+        "source": "https://elzamutfak.com/kurumsal"
+      }
+    ]
+  },
+  "tarlak group|tarlakgroup.com": {
+    "kind": "project",
+    "source": "https://tarlakgroup.com/",
+    "photos": [
+      {
+        "src": "https://minio.pdntechnology.com.tr/pdn-cms-tarlaknew/media/payload/m1-9def039866.jpg",
+        "source": "https://tarlakgroup.com/"
+      },
+      {
+        "src": "https://minio.pdntechnology.com.tr/pdn-cms-tarlaknew/media/payload/k1-5fcf7bcd41.jpg",
+        "source": "https://tarlakgroup.com/"
+      },
+      {
+        "src": "https://minio.pdntechnology.com.tr/pdn-cms-tarlaknew/media/payload/eruh-631c4475f8.jpg",
+        "source": "https://tarlakgroup.com/"
+      }
+    ]
+  },
+  "ikizler insaat|ikizlerinsaat.com.tr": {
+    "kind": "project",
+    "source": "https://ikizlerinsaat.com.tr/",
+    "photos": [
+      {
+        "src": "https://ikizlerinsaat.com.tr/wp-content/uploads/2026/05/cde01e12-f65c-4d34-afe9-ec3331754bca-1024x768.jpg",
+        "source": "https://ikizlerinsaat.com.tr/"
+      },
+      {
+        "src": "https://ikizlerinsaat.com.tr/wp-content/uploads/2021/11/PHOTO-2026-05-22-19-40-02-1-1024x576.jpg",
+        "source": "https://ikizlerinsaat.com.tr/"
+      },
+      {
+        "src": "https://ikizlerinsaat.com.tr/wp-content/uploads/2026/07/DJI_20260702121622_0016_D-1024x576.jpg",
+        "source": "https://ikizlerinsaat.com.tr/"
+      }
+    ]
+  },
+  "atanur enerji|atanurenerji.com.tr": {
+    "kind": "product",
+    "source": "https://www.atanurenerji.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.atanurenerji.com.tr/thumb/resimler/baslik/img-20250514-wa0035-jpg1747645366.76098.webp/w900/h600/zc1",
+        "source": "https://www.atanurenerji.com.tr/"
+      },
+      {
+        "src": "https://www.atanurenerji.com.tr/resimler/baslik/0608-1-1-jpg1783210083783210.webp",
+        "source": "https://www.atanurenerji.com.tr/"
+      }
+    ]
+  },
+  "guleryuz oto kiralama|guleryuzotokiralama.com": {
+    "kind": "project",
+    "source": "https://www.guleryuzotokiralama.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.guleryuzotokiralama.com/uploads/d310945d9c.jpg",
+        "source": "https://www.guleryuzotokiralama.com/foto-galeri"
+      },
+      {
+        "src": "https://www.guleryuzotokiralama.com/uploads/1f0ea2a337.jpg",
+        "source": "https://www.guleryuzotokiralama.com/foto-galeri"
+      },
+      {
+        "src": "https://www.guleryuzotokiralama.com/uploads/cff32ae333.jpg",
+        "source": "https://www.guleryuzotokiralama.com/foto-galeri"
+      }
+    ]
+  },
+  "esha tekstil|eshatextile.com": {
+    "kind": "project",
+    "source": "https://www.eshatextile.com/hakkimizda.php",
+    "photos": [
+      {
+        "src": "https://www.eshatextile.com/image/yatay/1.jpg",
+        "source": "https://www.eshatextile.com/hakkimizda.php"
+      },
+      {
+        "src": "https://www.eshatextile.com/image/yatay/2.jpg",
+        "source": "https://www.eshatextile.com/hakkimizda.php"
+      },
+      {
+        "src": "https://www.eshatextile.com/image/yatay/4.jpg",
+        "source": "https://www.eshatextile.com/hakkimizda.php"
+      }
+    ]
+  },
+  "aycan ambalaj|aycanambalaj.com": {
+    "kind": "project",
+    "source": "https://aycanambalaj.com/#galeri",
+    "photos": [
+      {
+        "src": "https://aycanambalaj.com/depo2.jpeg",
+        "source": "https://aycanambalaj.com/#galeri"
+      },
+      {
+        "src": "https://aycanambalaj.com/depo1.jpeg",
+        "source": "https://aycanambalaj.com/#galeri"
+      }
+    ]
+  },
+  "aks selcukogullari group|aksgroup.com.tr": {
+    "kind": "project",
+    "source": "https://aksgroup.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://aksgroup.com.tr/media/97ef9c30-c985-4b0c-88c8-e12ca54e580b/detail.532ee44204a65bdf.webp",
+        "source": "https://aksgroup.com.tr/projeler/karaoglan"
+      },
+      {
+        "src": "https://aksgroup.com.tr/media/f7953026-7edc-486e-9acc-d1ba29f48e9a/detail.532ee44204a65bdf.webp",
+        "source": "https://aksgroup.com.tr/projeler/karaoglan"
+      },
+      {
+        "src": "https://aksgroup.com.tr/media/02a9f1c3-c494-42eb-bffd-11dee21fa679/detail.532ee44204a65bdf.webp",
+        "source": "https://aksgroup.com.tr/projeler/tulumtas-1"
+      }
+    ]
+  },
+  "akdeniz elektronik|akdeniz-elektronik.com": {
+    "kind": "project",
+    "source": "https://www.akdeniz-elektronik.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.akdeniz-elektronik.com/wp-content/uploads/2.jpg",
+        "source": "https://www.akdeniz-elektronik.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.akdeniz-elektronik.com/wp-content/uploads/1.jpg",
+        "source": "https://www.akdeniz-elektronik.com/hakkimizda/"
+      }
+    ]
+  },
+  "calisganlar deri|calisganlarderi.com.tr": {
+    "kind": "project",
+    "source": "https://www.calisganlarderi.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.calisganlarderi.com.tr/ajan360-content/uploads/2022/01/MG_9982.jpg",
+        "source": "https://www.calisganlarderi.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.calisganlarderi.com.tr/ajan360-content/uploads/2022/01/MG_9977.jpg",
+        "source": "https://www.calisganlarderi.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.calisganlarderi.com.tr/ajan360-content/uploads/2022/01/MG_9992.jpg",
+        "source": "https://www.calisganlarderi.com.tr/galeri/"
+      }
+    ]
+  },
+  "ozturkler deri|ozturklerderi.com": {
+    "kind": "product",
+    "source": "https://www.ozturklerderi.com/galeri-2",
+    "photos": [
+      {
+        "src": "https://www.ozturklerderi.com/wp-content/uploads/2026/02/dbec18ff-c509-4646-b2a8-b19a26404a14.jpg",
+        "source": "https://www.ozturklerderi.com/galeri-2"
+      },
+      {
+        "src": "https://www.ozturklerderi.com/wp-content/uploads/2026/02/9cddceb4-0d9a-4ca4-bc83-0f109288833c.jpg",
+        "source": "https://www.ozturklerderi.com/galeri-2"
+      }
+    ]
+  },
+  "gonca deri|goncaderi.com": {
+    "kind": "project",
+    "source": "https://www.goncaderi.com/#production",
+    "photos": [
+      {
+        "src": "https://www.goncaderi.com/assets/process.png",
+        "source": "https://www.goncaderi.com/#production"
+      }
+    ]
   }
 }
