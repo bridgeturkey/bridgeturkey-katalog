@@ -49701,5 +49701,103 @@
         "source": "https://www.yazicioglulojistik.com.tr/"
       }
     ]
+  },
+  "oz-aptur rent a car|ozaptur.com": {
+    "kind": "project",
+    "source": "https://www.ozaptur.com/manisa-arac-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.ozaptur.com/resimler/fotogaleri/buyuk/WhatsApp_Image_2021-07-09_at_14.57.24.jpeg",
+        "source": "https://www.ozaptur.com/manisa-arac-galeri.html"
+      },
+      {
+        "src": "https://www.ozaptur.com/resimler/fotogaleri/buyuk/4535.jpeg",
+        "source": "https://www.ozaptur.com/manisa-arac-galeri.html"
+      },
+      {
+        "src": "https://www.ozaptur.com/resimler/fotogaleri/buyuk/WhatsApp_Image_2021-07-09_at_14.57.27.jpeg",
+        "source": "https://www.ozaptur.com/manisa-arac-galeri.html"
+      }
+    ]
+  },
+  "senamed medikal|senamed.com.tr": {
+    "kind": "project",
+    "source": "https://www.senamed.com.tr/projeler/dokuz-eylul-universitesi-yogun-bakim",
+    "photos": [
+      {
+        "src": "https://www.senamed.com.tr/assets/img/gercek/deu-teslim-1.webp",
+        "source": "https://www.senamed.com.tr/projeler/dokuz-eylul-universitesi-yogun-bakim"
+      }
+    ]
+  },
+  "novotech biyomedikal|novotech.com.tr": {
+    "kind": "project",
+    "source": "https://www.novotech.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.novotech.com.tr/wp-content/uploads/2024/08/novotech-1.jpeg",
+        "source": "https://www.novotech.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "medicabay|medicabay.com": {
+    "kind": "project",
+    "source": "https://medicabay.com/tr/",
+    "photos": [
+      {
+        "src": "https://medicabay.com/wp-content/uploads/2026/11/medicabay-production-o2-central-768x594.webp",
+        "source": "https://medicabay.com/tr/"
+      },
+      {
+        "src": "https://medicabay.com/wp-content/uploads/2026/11/medicabay-production-filter-manifolds.webp",
+        "source": "https://medicabay.com/tr/"
+      },
+      {
+        "src": "https://medicabay.com/wp-content/uploads/2026/11/medicabay-production-plant-room-1024x409.webp",
+        "source": "https://medicabay.com/tr/"
+      }
+    ]
+  },
+  "mutlu mimarlik|mutlumimarlikinsaat.com": {
+    "kind": "project",
+    "source": "https://mutlumimarlikinsaat.com/",
+    "photos": [
+      {
+        "src": "https://mutlumimarlikinsaat.com/gercek/g_pirpir1.jpeg",
+        "source": "https://mutlumimarlikinsaat.com/"
+      },
+      {
+        "src": "https://mutlumimarlikinsaat.com/gercek/g_dereli1.jpeg",
+        "source": "https://mutlumimarlikinsaat.com/"
+      },
+      {
+        "src": "https://mutlumimarlikinsaat.com/gercek/g_siralik2.jpeg",
+        "source": "https://mutlumimarlikinsaat.com/"
+      }
+    ]
+  },
+  "iscan mimarlik|iscanmimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://iscanmimarlik.com.tr/",
+    "photos": [
+      {
+        "src": "https://iscanmimarlik.com.tr/assets/img/referans/otel-akcakoca-restoran.jpg",
+        "source": "https://iscanmimarlik.com.tr/"
+      },
+      {
+        "src": "https://iscanmimarlik.com.tr/assets/img/referans/otel-akcakoca-bina.jpg",
+        "source": "https://iscanmimarlik.com.tr/"
+      }
+    ]
+  },
+  "onur tente|byonurtente.com": {
+    "kind": "project",
+    "source": "https://byonurtente.com/",
+    "photos": [
+      {
+        "src": "https://byonurtente.com/wp-content/uploads/2024/05/IMG-20240511-WA0006.jpg",
+        "source": "https://byonurtente.com/"
+      }
+    ]
   }
 }

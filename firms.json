@@ -40049,5 +40049,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.yazicioglulojistik.com.tr/yazicioglu-nakliye-1.jpeg?v=4"
+  },
+  {
+    "name": "Öz-Aptur Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Manisa",
+    "district": "Şehzadeler",
+    "location": "Mimar Sinan Mah. Erler Cad. No:15/A, Şehzadeler, Manisa",
+    "phone": "+90 236 408 76 43",
+    "email": "",
+    "website": "https://www.ozaptur.com/",
+    "services": {
+      "tr": "Binek araç kiralama.",
+      "en": "Passenger car rental.",
+      "sr": "Iznajmljivanje putničkih automobila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozaptur.com/resimler/fotogaleri/buyuk/WhatsApp_Image_2021-07-09_at_14.57.24.jpeg"
+  },
+  {
+    "name": "Senamed Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Köşklü Çeşme Mah. Yeni Bağdat Cad. No:126, Gebze, Kocaeli",
+    "phone": "+90 542 574 16 77",
+    "email": "info@senamed.com.tr",
+    "website": "https://www.senamed.com.tr/",
+    "services": {
+      "tr": "Medikal gaz sistemleri, hasta başı ve yoğun bakım ünitelerinin üretimi ve kurulumu.",
+      "en": "Medical gas systems, bed head and intensive care units manufacturing and installation.",
+      "sr": "Proizvodnja i ugradnja medicinskih gasnih sistema, bolničkih i jedinica intenzivne nege."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.senamed.com.tr/assets/img/gercek/deu-teslim-1.webp"
+  },
+  {
+    "name": "Novotech Biyomedikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kocaeli",
+    "district": "Çayırova",
+    "location": "Taysad Organize Sanayi Bölgesi 12. Sok. No:6-3, Çayırova, Kocaeli",
+    "phone": "+90 262 502 45 45",
+    "email": "",
+    "website": "https://www.novotech.com.tr/",
+    "services": {
+      "tr": "Medikal plastik enjeksiyon, ekstrüzyon, montaj ve paketleme üretim hizmetleri.",
+      "en": "Medical plastic injection moulding, extrusion, assembly and packaging services.",
+      "sr": "Usluge brizganja i ekstruzije medicinske plastike, montaže i pakovanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.novotech.com.tr/wp-content/uploads/2024/08/novotech-1.jpeg"
+  },
+  {
+    "name": "Medicabay",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kocaeli",
+    "district": "Darıca",
+    "location": "Nenehatun Mah. Turgut Reis Cad. No:42-A, Darıca, Kocaeli",
+    "phone": "+90 534 563 17 93",
+    "email": "sales@medicabay.com",
+    "website": "https://medicabay.com/tr/",
+    "services": {
+      "tr": "Medikal gaz sistemleri ve hastane ekipmanlarının üretimi.",
+      "en": "Manufacturing of medical gas systems and hospital equipment.",
+      "sr": "Proizvodnja medicinskih gasnih sistema i bolničke opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medicabay.com/wp-content/uploads/2026/11/medicabay-production-o2-central-768x594.webp"
+  },
+  {
+    "name": "Mutlu Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Düzce",
+    "district": "Merkez",
+    "location": "Aziziye Mah. Turan Sok. Mutlu Apartmanı, Merkez, Düzce",
+    "phone": "+90 544 919 30 67",
+    "email": "",
+    "website": "https://mutlumimarlikinsaat.com/",
+    "services": {
+      "tr": "Mimari proje, planlama ve anahtar teslim yapı uygulamaları.",
+      "en": "Architectural design, planning and turnkey construction projects.",
+      "sr": "Arhitektonsko projektovanje, planiranje i izgradnja po sistemu ključ u ruke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mutlumimarlikinsaat.com/gercek/g_pirpir1.jpeg"
+  },
+  {
+    "name": "İşcan Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Düzce",
+    "district": "Akçakoca",
+    "location": "Ayazlı Mah. Ereğli Cad. Çiçek Apt. No:22, Akçakoca, Düzce",
+    "phone": "+90 536 788 65 81",
+    "email": "info@iscanmimarlik.com.tr",
+    "website": "https://iscanmimarlik.com.tr/",
+    "services": {
+      "tr": "Mimari proje, iç mimarlık ve uygulama hizmetleri.",
+      "en": "Architectural design, interior design and implementation.",
+      "sr": "Arhitektonsko projektovanje, dizajn enterijera i izvođenje radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://iscanmimarlik.com.tr/assets/img/referans/otel-akcakoca-restoran.jpg"
+  },
+  {
+    "name": "Onur Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Etiler Mah. 872. Sok. No:13/B, Muratpaşa, Antalya",
+    "phone": "+90 536 306 01 31",
+    "email": "info@byonurtente.com",
+    "website": "https://byonurtente.com/",
+    "services": {
+      "tr": "Tente, pergola ve gölgelendirme sistemleri.",
+      "en": "Awning, pergola and shading systems.",
+      "sr": "Tende, pergole i sistemi za zasenjivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://byonurtente.com/wp-content/uploads/2024/05/IMG-20240511-WA0006.jpg"
   }
 ]
