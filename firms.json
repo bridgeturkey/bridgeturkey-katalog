@@ -39129,5 +39129,45 @@
       "en": "Manufactures conveyors and steel structures and installs production plants.",
       "sr": "Proizvodi transportere i čelične konstrukcije i montira proizvodna postrojenja."
     }
+  },
+  {
+    "name": "Kayalar Mobilya ve Ebatlama",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Sinop",
+    "district": "Merkez",
+    "location": "Küçük Sanayi Sitesi, 16/A No:9, Merkez, Sinop",
+    "phone": "+90 546 886 43 69",
+    "email": "bilgi@kayalarmobilya.net",
+    "website": "https://www.kayalarmobilya.net/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kayalarmobilya.net/dosyalar/gorsel/2022/02/08/IMG_9943.jpg",
+    "services": {
+      "tr": "Panel ebatlama ve mobilya imalatı yapar.",
+      "en": "Provides panel cutting and furniture manufacturing.",
+      "sr": "Seče pločaste materijale po meri i proizvodi nameštaj."
+    }
+  },
+  {
+    "name": "Yaylaoğlu Toprak Sanayi",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo i gradnja (construction)",
+    "province": "Sinop",
+    "district": "Boyabat",
+    "location": "Karacaören Köyü Mevkii, Boyabat, Sinop",
+    "phone": "+90 368 315 41 85",
+    "email": "info@yaylaoglu.com",
+    "website": "https://yaylaoglu.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yaylaoglu.com/wp-content/uploads/2026/12/yaylaoglu-boyabat-tugla.webp",
+    "services": {
+      "tr": "Tuğla ve çatı kiremitleri üretir.",
+      "en": "Manufactures bricks and roof tiles.",
+      "sr": "Proizvodi opeku i crep."
+    }
   }
 ]

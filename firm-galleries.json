@@ -48985,5 +48985,37 @@
         "source": "https://farabimakinemetal.com/"
       }
     ]
+  },
+  "kayalar mobilya ve ebatlama|kayalarmobilya.net": {
+    "kind": "product",
+    "source": "https://www.kayalarmobilya.net/",
+    "photos": [
+      {
+        "src": "https://www.kayalarmobilya.net/dosyalar/gorsel/2022/02/08/IMG_9943.jpg",
+        "source": "https://www.kayalarmobilya.net/"
+      },
+      {
+        "src": "https://www.kayalarmobilya.net/dosyalar/gorsel/2022/02/08/IMG_9949.jpg",
+        "source": "https://www.kayalarmobilya.net/"
+      },
+      {
+        "src": "https://www.kayalarmobilya.net/dosyalar/gorsel/2022/02/08/IMG_9962.jpg",
+        "source": "https://www.kayalarmobilya.net/"
+      }
+    ]
+  },
+  "yaylaoglu toprak sanayi|yaylaoglu.com": {
+    "kind": "product",
+    "source": "https://yaylaoglu.com/",
+    "photos": [
+      {
+        "src": "https://yaylaoglu.com/wp-content/uploads/2026/12/yaylaoglu-boyabat-tugla.webp",
+        "source": "https://yaylaoglu.com/"
+      },
+      {
+        "src": "https://yaylaoglu.com/wp-content/uploads/2026/05/DSCF5330-e1792755081323.webp",
+        "source": "https://yaylaoglu.com/"
+      }
+    ]
   }
 }
