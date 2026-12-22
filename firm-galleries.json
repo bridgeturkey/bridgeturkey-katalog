@@ -50185,5 +50185,149 @@
         "source": "https://sozanbranda.com/"
       }
     ]
+  },
+  "akbor boru|akbor.com.tr": {
+    "kind": "project",
+    "source": "https://www.akbor.com.tr/contents/fotogaleri",
+    "photos": [
+      {
+        "src": "https://www.akbor.com.tr/uploads/akbor/contentPhoto13_3137381385653272f9dad5.jpg",
+        "source": "https://www.akbor.com.tr/contents/fotogaleri"
+      },
+      {
+        "src": "https://www.akbor.com.tr/uploads/akbor/contentPhoto13_34774643656532749320e2.jpg",
+        "source": "https://www.akbor.com.tr/contents/fotogaleri"
+      },
+      {
+        "src": "https://www.akbor.com.tr/uploads/akbor/contentPhoto13_15473560605653275a88ed7.jpg",
+        "source": "https://www.akbor.com.tr/contents/fotogaleri"
+      }
+    ]
+  },
+  "ozen dokuma|ozendokuma.com": {
+    "kind": "project",
+    "source": "https://www.ozendokuma.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.ozendokuma.com/images/media/MTVlNGE2YTcyOWYwNjA.jpg",
+        "source": "https://www.ozendokuma.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.ozendokuma.com/images/media/MTVlNGE2YTczZDM0ODc.jpg",
+        "source": "https://www.ozendokuma.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.ozendokuma.com/images/media/MTVlNGE2YTcxN2VhMTM.jpg",
+        "source": "https://www.ozendokuma.com/foto-galeri/"
+      }
+    ]
+  },
+  "nesil panjur|nesilpanjur.com": {
+    "kind": "project",
+    "source": "https://www.nesilpanjur.com/bedesten-bugday-pazari-projesi_1_b_tr.html",
+    "photos": [
+      {
+        "src": "https://www.nesilpanjur.com/upload/bedesten-bugday-pazari-kepenk-projesi-c2f07.jpg",
+        "source": "https://www.nesilpanjur.com/bedesten-bugday-pazari-projesi_1_b_tr.html"
+      },
+      {
+        "src": "https://www.nesilpanjur.com/upload/bedesten-bugday-pazari-kepenk-projesi-16f44.jpg",
+        "source": "https://www.nesilpanjur.com/bedesten-bugday-pazari-projesi_1_b_tr.html"
+      },
+      {
+        "src": "https://www.nesilpanjur.com/upload/bedesten-bugday-pazari-kepenk-projesi-37afb.jpg",
+        "source": "https://www.nesilpanjur.com/bedesten-bugday-pazari-projesi_1_b_tr.html"
+      }
+    ]
+  },
+  "doortas|doortas.com.tr": {
+    "kind": "project",
+    "source": "https://doortas.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://doortas.com.tr/wp-content/uploads/2021/01/20-1-1024x683.jpg",
+        "source": "https://doortas.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://doortas.com.tr/wp-content/uploads/2021/01/24-1-1024x683.jpg",
+        "source": "https://doortas.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://doortas.com.tr/wp-content/uploads/2021/01/22-1-1024x842.jpg",
+        "source": "https://doortas.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "tekkoc makine|tekkocmakine.com": {
+    "kind": "project",
+    "source": "https://tekkocmakine.com/galeri",
+    "photos": [
+      {
+        "src": "https://tekkocmakine.com/_next/image?url=%2Fimages%2Fservices-opt%2Ftasiyici-sistem-1.jpg&w=2048&q=75",
+        "source": "https://tekkocmakine.com/galeri"
+      },
+      {
+        "src": "https://tekkocmakine.com/_next/image?url=%2Fimages%2Fservices-opt%2Fmekanik-1.jpg&w=2048&q=75",
+        "source": "https://tekkocmakine.com/galeri"
+      },
+      {
+        "src": "https://tekkocmakine.com/_next/image?url=%2Fimages%2Fgaleri-opt%2Fbronz-imalati.jpg&w=2048&q=75",
+        "source": "https://tekkocmakine.com/galeri"
+      }
+    ]
+  },
+  "yeseren plastik|yeserenplastik.com": {
+    "kind": "project",
+    "source": "https://www.yeserenplastik.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.yeserenplastik.com/uploads/galeriler/large/B.jpeg",
+        "source": "https://www.yeserenplastik.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.yeserenplastik.com/uploads/galeriler/large/C.jpeg",
+        "source": "https://www.yeserenplastik.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.yeserenplastik.com/uploads/galeriler/large/f.jpeg",
+        "source": "https://www.yeserenplastik.com/foto-galeri.html"
+      }
+    ]
+  },
+  "durmusoglu zeytincilik|durmusoglugida.com.tr": {
+    "kind": "project",
+    "source": "https://www.durmusoglugida.com.tr/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.durmusoglugida.com.tr/_next/image?url=%2Fimages%2Ftesis%2Ftesis-zeytin-kabul.webp&w=3840&q=75",
+        "source": "https://www.durmusoglugida.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.durmusoglugida.com.tr/_next/image?url=%2Fimages%2Ftesis%2Ftesis-sevkiyat.webp&w=3840&q=75",
+        "source": "https://www.durmusoglugida.com.tr/tr/galeri"
+      },
+      {
+        "src": "https://www.durmusoglugida.com.tr/_next/image?url=%2Fimages%2Furunler%2Fyagli-sele-siyah-zeytin-teneke.webp&w=3840&q=75",
+        "source": "https://www.durmusoglugida.com.tr/tr/galeri"
+      }
+    ]
+  },
+  "ikram gida · koy sefasi|koysefasi.com.tr": {
+    "kind": "project",
+    "source": "https://koysefasi.com.tr/akhisar-fabrika/",
+    "photos": [
+      {
+        "src": "https://koysefasi.com.tr/wp-content/uploads/2022/11/ikram_fabrika_uretim.jpg",
+        "source": "https://koysefasi.com.tr/akhisar-fabrika/"
+      },
+      {
+        "src": "https://koysefasi.com.tr/wp-content/uploads/2022/11/ikram_fabrika_akhisar.jpg",
+        "source": "https://koysefasi.com.tr/akhisar-fabrika/"
+      },
+      {
+        "src": "https://koysefasi.com.tr/wp-content/uploads/2022/11/ikram_zeytin_uretim_fabrikasi.jpg",
+        "source": "https://koysefasi.com.tr/akhisar-fabrika/"
+      }
+    ]
   }
 }

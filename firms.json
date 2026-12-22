@@ -40649,5 +40649,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://sozanbranda.com/wp-content/uploads/2026/03/mudo-concept-maslak-teras-tente-branda-sistemleri-1-1536x1152.jpeg"
+  },
+  {
+    "name": "Akbor Boru",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi Mehmet Altınsoy Blv. No:11, Merkez, Aksaray",
+    "phone": "+90 382 266 20 47",
+    "email": "info@akbor.com.tr",
+    "website": "https://www.akbor.com.tr/",
+    "services": {
+      "tr": "Cam elyaf takviyeli plastik (CTP) boru ve bağlantı elemanları üretimi.",
+      "en": "Glass-reinforced plastic (GRP) pipe and fittings manufacturing.",
+      "sr": "Proizvodnja cevi i spojnih elemenata od plastike ojačane staklenim vlaknima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akbor.com.tr/uploads/akbor/contentPhoto13_3137381385653272f9dad5.jpg"
+  },
+  {
+    "name": "Özen Dokuma",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Karahallı",
+    "location": "Yeni Mah. Adnan Menderes Cad. No:22, Karahallı, Uşak",
+    "phone": "+90 258 241 53 40",
+    "email": "ozendokuma20@gmail.com",
+    "website": "https://www.ozendokuma.com/",
+    "services": {
+      "tr": "Dokuma kumaş ve ev tekstili üretimi.",
+      "en": "Woven fabrics and home textile manufacturing.",
+      "sr": "Proizvodnja tkanina i kućnog tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozendokuma.com/images/media/MTVlNGE2YTcyOWYwNjA.jpg"
+  },
+  {
+    "name": "Nesil Panjur",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Çelik Cad. No:67, Karatay, Konya",
+    "phone": "+90 332 251 80 04",
+    "email": "bilgi@nesilpanjur.com",
+    "website": "https://www.nesilpanjur.com/",
+    "services": {
+      "tr": "Panjur, garaj kapısı ve kepenk sistemleri üretimi ve montajı.",
+      "en": "Shutter, garage door and rolling shutter manufacturing and installation.",
+      "sr": "Proizvodnja i montaža roletni, garažnih vrata i industrijskih rolo vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nesilpanjur.com/upload/bedesten-bugday-pazari-kepenk-projesi-c2f07.jpg"
+  },
+  {
+    "name": "Doortaş",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Çekmeköy",
+    "location": "Mimar Sinan Mah. Bosna Cad. No:21/5, Çekmeköy, İstanbul",
+    "phone": "+90 216 641 10 80",
+    "email": "info@doortas.com.tr",
+    "website": "https://doortas.com.tr/",
+    "services": {
+      "tr": "Endüstriyel kapı, seksiyonel garaj kapısı ve hızlı sarmal kapı sistemleri.",
+      "en": "Industrial doors, sectional garage doors and high-speed roll-up door systems.",
+      "sr": "Industrijska vrata, segmentna garažna vrata i brza rolo vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://doortas.com.tr/wp-content/uploads/2021/01/20-1-1024x683.jpg"
+  },
+  {
+    "name": "Tekkoç Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "İnönü Mah. 1976/1 Sok. No:3/A, Gebze, Kocaeli",
+    "phone": "+90 262 642 22 79",
+    "email": "info@tekkocmakine.com",
+    "website": "https://tekkocmakine.com/",
+    "services": {
+      "tr": "Endüstriyel makine imalatı, talaşlı ve kaynaklı imalat ve bakım.",
+      "en": "Industrial machinery manufacturing, machining, welding and maintenance.",
+      "sr": "Proizvodnja industrijskih mašina, mašinska obrada, zavarivanje i održavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tekkocmakine.com/_next/image?url=%2Fimages%2Fservices-opt%2Ftasiyici-sistem-1.jpg&w=2048&q=75"
+  },
+  {
+    "name": "Yeşeren Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik Hurdacılar Sitesi D-2 Blok No:1033-1034, Yenimahalle, Ankara",
+    "phone": "+90 532 570 25 91",
+    "email": "info@efegranul.com",
+    "website": "https://www.yeserenplastik.com/",
+    "services": {
+      "tr": "Plastik hurda ve PET geri dönüşüm faaliyetleri.",
+      "en": "Plastic scrap and PET recycling activities.",
+      "sr": "Reciklaža plastičnog otpada i PET materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yeserenplastik.com/uploads/galeriler/large/B.jpeg"
+  },
+  {
+    "name": "Durmuşoğlu Zeytincilik",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Manisa",
+    "district": "Akhisar",
+    "location": "Eroğlu Mah. Eroğlu Köyü İç Yolu No:142, Akhisar, Manisa",
+    "phone": "+90 236 413 77 11",
+    "email": "info@durmusoglugida.com.tr",
+    "website": "https://www.durmusoglugida.com.tr/",
+    "services": {
+      "tr": "Sofralık zeytin ve naturel sızma zeytinyağı üretimi, işleme ve ambalajlama.",
+      "en": "Table olives and extra virgin olive oil production, processing and packaging.",
+      "sr": "Proizvodnja, prerada i pakovanje stolnih maslina i ekstra devičanskog maslinovog ulja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.durmusoglugida.com.tr/_next/image?url=%2Fimages%2Ftesis%2Ftesis-zeytin-kabul.webp&w=3840&q=75"
+  },
+  {
+    "name": "İkram Gıda · Köy Sefası",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Manisa",
+    "district": "Akhisar",
+    "location": "Süleymanlı Mah. Akhisar Zeytin İhtisas OSB Zeytin Sok. No:18, Akhisar, Manisa",
+    "phone": "+90 507 344 54 24",
+    "email": "",
+    "website": "https://koysefasi.com.tr/",
+    "services": {
+      "tr": "Sofralık zeytin, zeytin ezmesi ve zeytinyağı üretimi.",
+      "en": "Table olive, olive paste and olive oil production.",
+      "sr": "Proizvodnja stolnih maslina, paste od maslina i maslinovog ulja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://koysefasi.com.tr/wp-content/uploads/2022/11/ikram_fabrika_uretim.jpg"
   }
 ]
