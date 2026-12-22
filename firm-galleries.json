@@ -49041,5 +49041,15 @@
         "source": "https://www.yilmaztugla.com.tr/"
       }
     ]
+  },
+  "soylemez kaucuk otomotiv|soylemez.com.tr": {
+    "kind": "product",
+    "source": "https://www.soylemez.com.tr/kurumsal/",
+    "photos": [
+      {
+        "src": "https://www.soylemez.com.tr/_astro/plant-bartin.CxL3UdK0_Swvl7.webp",
+        "source": "https://www.soylemez.com.tr/kurumsal/"
+      }
+    ]
   }
 }

@@ -39209,5 +39209,25 @@
       "en": "Manufactures building bricks in Boyabat.",
       "sr": "Proizvodi građevinsku opeku u Bojabatu."
     }
+  },
+  {
+    "name": "Söylemez Kauçuk Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bartın",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi, Yanlızköyü Mah. 21 No’lu Sok. No:8, Merkez, Bartın",
+    "phone": "",
+    "email": "info@soylemez.com.tr",
+    "website": "https://www.soylemez.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.soylemez.com.tr/_astro/plant-bartin.CxL3UdK0_Swvl7.webp",
+    "services": {
+      "tr": "Otomotiv için kauçuk ve plastik parçalar üretir.",
+      "en": "Manufactures rubber and plastic automotive components.",
+      "sr": "Proizvodi gumene i plastične delove za automobilsku industriju."
+    }
   }
 ]
