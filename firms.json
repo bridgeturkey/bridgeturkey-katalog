@@ -39829,5 +39829,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.goncaderi.com/assets/process.png"
+  },
+  {
+    "name": "Roks Bilgisayar",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kastamonu",
+    "district": "Merkez",
+    "location": "Kuzeykent Mah. Kazım Karabekir Cad. Toplu İş Merkezi No:22EI, Merkez, Kastamonu",
+    "phone": "+90 366 215 41 16",
+    "email": "info@roksbilgisayar.com",
+    "website": "https://roksbilgisayar.com/",
+    "services": {
+      "tr": "Bilgisayar ve elektronik ürün satışı, bilgisayar ve yazıcı teknik servisi.",
+      "en": "Computer and electronics sales, computer and printer repair.",
+      "sr": "Prodaja računara i elektronike, servis računara i štampača."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://roksbilgisayar.com/wp-content/uploads/2025/10/sirketic.jpeg"
+  },
+  {
+    "name": "Aydın Yapı Grup",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Hamidiye Mah. 1925. Sok. No:4, Merkez, Karaman",
+    "phone": "+90 338 213 35 79",
+    "email": "info@aydinyapigrup.com.tr",
+    "website": "https://www.aydinyapigrup.com.tr/",
+    "services": {
+      "tr": "İnşaat, yapı uygulamaları, dekorasyon ve mantolama.",
+      "en": "Construction, building works, decoration and insulation.",
+      "sr": "Građevinski radovi, uređenje enterijera i izolacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aydinyapigrup.com.tr/storage/projects/antalya-manavgat-aydin-villalari-2023-03-13-640f2dd7622fe.jpeg"
+  },
+  {
+    "name": "AFC Door",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Hamidiye Mah. 727. Sok. No:96, Merkez, Karaman",
+    "phone": "+90 545 212 71 33",
+    "email": "afcdoor@gmail.com",
+    "website": "https://afcdoor.com/",
+    "services": {
+      "tr": "Lake ve melamin iç oda kapıları üretimi.",
+      "en": "Manufacture of lacquered and melamine interior doors.",
+      "sr": "Proizvodnja lakiranih i melaminskih unutrašnjih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://afcdoor.com/media/0491f87d-bf72-47ed-b57d-b7f148785806"
+  },
+  {
+    "name": "Ri-San Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bartın",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 3 Nolu Sok. No:3, Merkez, Bartın",
+    "phone": "+90 378 266 13 66",
+    "email": "info@risan.com.tr",
+    "website": "https://www.risan.com.tr/",
+    "services": {
+      "tr": "Tekstil ve giyim sektöründe fason dikim ve konfeksiyon üretimi.",
+      "en": "Contract sewing and garment production.",
+      "sr": "Uslužno šivenje i proizvodnja odeće."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.risan.com.tr/files/app/2025-06/dsc07104jpg_4S6cd.jpg"
+  },
+  {
+    "name": "Sinfish Lakerda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Sinop",
+    "district": "Merkez",
+    "location": "Akliman Yolu, Merkez, Sinop",
+    "phone": "+90 542 236 86 88",
+    "email": "",
+    "website": "https://www.sinfish.com.tr/",
+    "services": {
+      "tr": "Lakerda ve tuzlu balık ürünleri üretimi ve satışı.",
+      "en": "Production and sale of lakerda and salted fish products.",
+      "sr": "Proizvodnja i prodaja lakerde i usoljenih ribljih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sinfish.com.tr/assets/img/lakerda945x660.jpg"
   }
 ]

@@ -49527,5 +49527,87 @@
         "source": "https://www.goncaderi.com/#production"
       }
     ]
+  },
+  "roks bilgisayar|roksbilgisayar.com": {
+    "kind": "project",
+    "source": "https://roksbilgisayar.com/",
+    "photos": [
+      {
+        "src": "https://roksbilgisayar.com/wp-content/uploads/2025/10/sirketic.jpeg",
+        "source": "https://roksbilgisayar.com/"
+      },
+      {
+        "src": "https://roksbilgisayar.com/wp-content/uploads/2025/10/gallery_banner_3173327219.jpeg",
+        "source": "https://roksbilgisayar.com/"
+      },
+      {
+        "src": "https://roksbilgisayar.com/wp-content/uploads/2025/10/gallery_banner_2832422883.jpeg",
+        "source": "https://roksbilgisayar.com/"
+      }
+    ]
+  },
+  "aydin yapi grup|aydinyapigrup.com.tr": {
+    "kind": "project",
+    "source": "https://www.aydinyapigrup.com.tr/proje/antalya-manavgat-aydin-villalari",
+    "photos": [
+      {
+        "src": "https://www.aydinyapigrup.com.tr/storage/projects/antalya-manavgat-aydin-villalari-2023-03-13-640f2dd7622fe.jpeg",
+        "source": "https://www.aydinyapigrup.com.tr/proje/antalya-manavgat-aydin-villalari"
+      },
+      {
+        "src": "https://www.aydinyapigrup.com.tr/storage/projects/16786264953702.jpg",
+        "source": "https://www.aydinyapigrup.com.tr/proje/antalya-manavgat-aydin-villalari"
+      },
+      {
+        "src": "https://www.aydinyapigrup.com.tr/storage/projects/1678626495372WhatsApp%20Image%202023-03-02%20at%2014.14.38.jpeg",
+        "source": "https://www.aydinyapigrup.com.tr/proje/antalya-manavgat-aydin-villalari"
+      }
+    ]
+  },
+  "afc door|afcdoor.com": {
+    "kind": "project",
+    "source": "https://afcdoor.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://afcdoor.com/media/0491f87d-bf72-47ed-b57d-b7f148785806",
+        "source": "https://afcdoor.com/hakkimizda"
+      }
+    ]
+  },
+  "ri-san tekstil|risan.com.tr": {
+    "kind": "project",
+    "source": "https://www.risan.com.tr/kurumsal/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.risan.com.tr/files/app/2025-06/dsc07104jpg_4S6cd.jpg",
+        "source": "https://www.risan.com.tr/kurumsal/hakkimizda"
+      },
+      {
+        "src": "https://www.risan.com.tr/files/app/2025-06/dsc_6546jpg_mG7h2.jpg",
+        "source": "https://www.risan.com.tr/kurumsal/hakkimizda"
+      },
+      {
+        "src": "https://www.risan.com.tr/files/app/2025-06/dji_20240916125216_0060_djpg_4lJLW.JPG",
+        "source": "https://www.risan.com.tr/kurumsal/hakkimizda"
+      }
+    ]
+  },
+  "sinfish lakerda|sinfish.com.tr": {
+    "kind": "product",
+    "source": "https://www.sinfish.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.sinfish.com.tr/assets/img/lakerda945x660.jpg",
+        "source": "https://www.sinfish.com.tr/"
+      },
+      {
+        "src": "https://www.sinfish.com.tr/dosyalar/cache/kare-47ee59a7c13ce45a21df58e1ffdcbe55-900.webp",
+        "source": "https://www.sinfish.com.tr/urun/palamut-lakerda-premium-300-gr-lokum/"
+      },
+      {
+        "src": "https://www.sinfish.com.tr/dosyalar/cache/kare-74f75f085a9c2efa97a31d5fff159e60-900.webp",
+        "source": "https://www.sinfish.com.tr/urun/torik-lakerda-premium-300-gr-lokum/"
+      }
+    ]
   }
 }
