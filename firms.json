@@ -39309,5 +39309,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://koseogluahsap.com/wp-content/uploads/2021/05/cami-tavan-rize.png"
+  },
+  {
+    "name": "Değişim Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bingöl",
+    "district": "Merkez",
+    "location": "Selahaddin-i Eyyubi Mah. Zaman Sok. No:12, Merkez, Bingöl",
+    "phone": "+90 532 237 98 12",
+    "email": "info@perisugroup.com.tr",
+    "website": "https://perisugroup.com.tr/sirket/degisim-tekstil/",
+    "services": {
+      "tr": "Hazır giyim ve fason üretim, kurumsal kıyafet ve numune geliştirme.",
+      "en": "Ready-to-wear and contract manufacturing, corporate garments and sample development.",
+      "sr": "Konfekcija i ugovorna proizvodnja, radna odeća i razvoj uzoraka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://perisugroup.com.tr/wp-content/uploads/2025/10/degisim-tekstil-galeri13.jpeg"
+  },
+  {
+    "name": "Erva Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Kırklareli",
+    "district": "Babaeski",
+    "location": "Dindoğru Mah. Pehlivanköy Yolu Çimenlidere Mevkii Bekler Küme Evleri 1. Blok No:1/6, Babaeski, Kırklareli",
+    "phone": "+90 288 502 19 90",
+    "email": "",
+    "website": "https://www.ervaplast.com/",
+    "services": {
+      "tr": "PET ve PP tek kullanımlık sızdırmaz gıda ambalajı üretimi.",
+      "en": "Manufactures disposable PET and PP leak-resistant food packaging.",
+      "sr": "Proizvodnja jednokratne PET i PP ambalaže za hranu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ervaplast.com/wp-content/uploads/sizdirmaz-tek-kullanimlik-yemek-kabi.jpg"
+  },
+  {
+    "name": "Yılpak Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Kırklareli",
+    "district": "Merkez",
+    "location": "Cumhuriyet Mah. Kofçaz Yolu Cad. No:45 E İç Kapı No:3, Merkez, Kırklareli",
+    "phone": "+90 533 149 85 39",
+    "email": "info@yilpakambalaj.com",
+    "website": "https://www.yilpakambalaj.com/",
+    "services": {
+      "tr": "Ambalaj bandı, streç film ve shrink film ürünleri.",
+      "en": "Packaging tapes, stretch film and shrink film products.",
+      "sr": "Trake za pakovanje, streč i termoskupljajuće folije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yilpakambalaj.com/upload/media/2023-12/portfolyojpg-65813484c4361.webp"
+  },
+  {
+    "name": "TSN Makine ve Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Fuatpaşa Mah. 32. Sok. No:24/26, Merkez, Kütahya",
+    "phone": "",
+    "email": "info@tsnmakine.com",
+    "website": "https://tsnmakine.com/index.html",
+    "services": {
+      "tr": "Cam ve porselen sektörleri için CNC talaşlı imalat ve özel endüstriyel makine üretimi.",
+      "en": "CNC machining and custom industrial machinery for the glass and porcelain industries.",
+      "sr": "CNC obrada i izrada industrijskih mašina za industriju stakla i porcelana."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tsnmakine.com/assets/img/news/yeni-tsn-tesisi.jpeg"
+  },
+  {
+    "name": "Refsan Endüstriyel Fırın ve Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "1. OSB 1. Cad. No:2, Merkez, Kütahya",
+    "phone": "+90 850 255 02 74",
+    "email": "",
+    "website": "https://www.refsan.com.tr/",
+    "services": {
+      "tr": "Seramik sektörü için endüstriyel fırınlar ve üretim ekipmanları.",
+      "en": "Industrial kilns and production equipment for the ceramics sector.",
+      "sr": "Industrijske peći i proizvodna oprema za keramičku industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://29f8103a61.imgdist.com/public/users/Integrators/BeeProAgency/948914_933396/fbrka.jpg"
   }
 ]

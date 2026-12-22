@@ -49119,5 +49119,79 @@
         "source": "https://koseogluahsap.com/"
       }
     ]
+  },
+  "degisim tekstil|perisugroup.com.tr": {
+    "kind": "project",
+    "source": "https://perisugroup.com.tr/sirket/degisim-tekstil/",
+    "photos": [
+      {
+        "src": "https://perisugroup.com.tr/wp-content/uploads/2025/10/degisim-tekstil-galeri13.jpeg",
+        "source": "https://perisugroup.com.tr/sirket/degisim-tekstil/"
+      },
+      {
+        "src": "https://perisugroup.com.tr/wp-content/uploads/2025/10/degisim-tekstil-galeri28.jpeg",
+        "source": "https://perisugroup.com.tr/sirket/degisim-tekstil/"
+      },
+      {
+        "src": "https://perisugroup.com.tr/wp-content/uploads/2025/10/degisim-tekstil-galeri29.jpeg",
+        "source": "https://perisugroup.com.tr/sirket/degisim-tekstil/"
+      }
+    ]
+  },
+  "erva plastik|ervaplast.com": {
+    "kind": "product",
+    "source": "https://www.ervaplast.com/",
+    "photos": [
+      {
+        "src": "https://www.ervaplast.com/wp-content/uploads/sizdirmaz-tek-kullanimlik-yemek-kabi.jpg",
+        "source": "https://www.ervaplast.com/"
+      },
+      {
+        "src": "https://www.ervaplast.com/wp-content/uploads/baklava-500x2-1-1200x620.jpg",
+        "source": "https://www.ervaplast.com/"
+      },
+      {
+        "src": "https://www.ervaplast.com/wp-content/uploads/uc-bolmeli-mikrodalga-yemek-kabi-ep-605-606-black-2-1200x620.jpg",
+        "source": "https://www.ervaplast.com/"
+      }
+    ]
+  },
+  "yilpak ambalaj|yilpakambalaj.com": {
+    "kind": "product",
+    "source": "https://www.yilpakambalaj.com/",
+    "photos": [
+      {
+        "src": "https://www.yilpakambalaj.com/upload/media/2023-12/portfolyojpg-65813484c4361.webp",
+        "source": "https://www.yilpakambalaj.com/"
+      },
+      {
+        "src": "https://www.yilpakambalaj.com/upload/media/2023-12/portfolyo-2jpg-658134f620576.webp",
+        "source": "https://www.yilpakambalaj.com/"
+      }
+    ]
+  },
+  "tsn makine ve muhendislik|tsnmakine.com": {
+    "kind": "project",
+    "source": "https://tsnmakine.com/index.html",
+    "photos": [
+      {
+        "src": "https://tsnmakine.com/assets/img/news/yeni-tsn-tesisi.jpeg",
+        "source": "https://tsnmakine.com/index.html"
+      }
+    ]
+  },
+  "refsan endustriyel firin ve makina|refsan.com.tr": {
+    "kind": "project",
+    "source": "https://www.refsan.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://29f8103a61.imgdist.com/public/users/Integrators/BeeProAgency/948914_933396/fbrka.jpg",
+        "source": "https://www.refsan.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://29f8103a61.imgdist.com/public/users/Integrators/BeeProAgency/948914_933396/slmn.jpg",
+        "source": "https://www.refsan.com.tr/hakkimizda"
+      }
+    ]
   }
 }
