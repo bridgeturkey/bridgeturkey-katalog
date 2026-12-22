@@ -40549,5 +40549,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://keremtutak.com.tr//panel/uploads/galleries_v/images/resim-galerisi/851x606/whatsapp-image-2025-07-15-at-16-41-08.jpeg"
+  },
+  {
+    "name": "Ekici Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Amasya",
+    "district": "Merzifon",
+    "location": "Mehmet Akif Ersoy Mah. Ankara Yolu No:26/A, Merzifon, Amasya",
+    "phone": "+90 358 513 28 70",
+    "email": "amasya@assistcarrental.com",
+    "website": "https://ekicirentacar.com/",
+    "services": {
+      "tr": "Araç kiralama ve Merzifon şehir ofisi.",
+      "en": "Car rental and Merzifon city office.",
+      "sr": "Iznajmljivanje vozila i gradska poslovnica u Merzifonu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ekicirentacar.com/duyurular/merzifon-sehir-merkezi-ofis-arac-kiralamae547eb2627jpeg"
+  },
+  {
+    "name": "Azgüler Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Cumhuriyet Mah. Bülent Ecevit Blv. No:239/243A, Çorlu, Tekirdağ",
+    "phone": "+90 282 502 09 36",
+    "email": "info@azgulerelektronik.com",
+    "website": "https://azgulerelektronik.com/",
+    "services": {
+      "tr": "Endüstriyel elektronik kart ve kaynak makinesi bakım ve onarımı.",
+      "en": "Industrial electronic board and welding machine maintenance and repair.",
+      "sr": "Održavanje i popravka industrijskih elektronskih ploča i aparata za zavarivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://azgulerelektronik.com/images/gallery/3624784561420-620-servis4.jpg"
+  },
+  {
+    "name": "Custom Computer System",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Maslak Cad. Crystal Rezidans Kat:17 Daire:82 No:1/5, Bağcılar, İstanbul",
+    "phone": "+90 531 103 21 35",
+    "email": "",
+    "website": "https://www.customcomputersystem.com.tr/",
+    "services": {
+      "tr": "Kurumsal bilgisayar teknik desteği, bilgisayar toplama ve donanım onarımı.",
+      "en": "Corporate computer support, custom computer assembly and hardware repair.",
+      "sr": "Poslovna IT podrška, sklapanje računara i popravka hardvera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.customcomputersystem.com.tr/_img/galeri/g11-1500.webp"
+  },
+  {
+    "name": "DMB Baca ve İklimlendirme",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Küsget Halıcılar Sanayi Sitesi 60321. Sok. No:1/A, Şehitkamil, Gaziantep",
+    "phone": "+90 342 322 97 64",
+    "email": "info@dmbbaca.com",
+    "website": "https://www.dmbbaca.com/",
+    "services": {
+      "tr": "Endüstriyel baca sistemleri ve modüler su deposu imalatı ve montajı.",
+      "en": "Industrial chimney systems and modular water tank manufacturing and installation.",
+      "sr": "Proizvodnja i montaža industrijskih dimnjaka i modularnih rezervoara za vodu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dmbbaca.com/img/endustriyel/2.jpg"
+  },
+  {
+    "name": "Sözan Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Demirkapı Mah. 1592. Sok. No:19/A, Bağcılar, İstanbul",
+    "phone": "+90 545 892 85 60",
+    "email": "sozanbranda@gmail.com",
+    "website": "https://sozanbranda.com/",
+    "services": {
+      "tr": "Tente, pergola ve branda imalatı ve montajı.",
+      "en": "Awning, pergola and tarpaulin manufacturing and installation.",
+      "sr": "Proizvodnja i montaža tendi, pergola i cerada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sozanbranda.com/wp-content/uploads/2026/03/mudo-concept-maslak-teras-tente-branda-sistemleri-1-1536x1152.jpeg"
   }
 ]

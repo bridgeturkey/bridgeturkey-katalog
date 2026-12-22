@@ -50103,5 +50103,87 @@
         "source": "https://keremtutak.com.tr/foto-galeri"
       }
     ]
+  },
+  "ekici rent a car|ekicirentacar.com": {
+    "kind": "project",
+    "source": "https://ekicirentacar.com/",
+    "photos": [
+      {
+        "src": "https://ekicirentacar.com/duyurular/merzifon-sehir-merkezi-ofis-arac-kiralamae547eb2627jpeg",
+        "source": "https://ekicirentacar.com/"
+      }
+    ]
+  },
+  "azguler elektronik|azgulerelektronik.com": {
+    "kind": "project",
+    "source": "https://azgulerelektronik.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://azgulerelektronik.com/images/gallery/3624784561420-620-servis4.jpg",
+        "source": "https://azgulerelektronik.com/foto-galeri"
+      },
+      {
+        "src": "https://azgulerelektronik.com/images/gallery/5701539458935-103-WhatsApp%20Image%202025-08-21%20at%2009.56.51.jpeg",
+        "source": "https://azgulerelektronik.com/foto-galeri"
+      },
+      {
+        "src": "https://azgulerelektronik.com/images/gallery/4115095924686-344-kaynakmakinesitamiri6.png",
+        "source": "https://azgulerelektronik.com/foto-galeri"
+      }
+    ]
+  },
+  "custom computer system|customcomputersystem.com.tr": {
+    "kind": "project",
+    "source": "https://www.customcomputersystem.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.customcomputersystem.com.tr/_img/galeri/g11-1500.webp",
+        "source": "https://www.customcomputersystem.com.tr/"
+      },
+      {
+        "src": "https://www.customcomputersystem.com.tr/_img/galeri/g5-1500.webp",
+        "source": "https://www.customcomputersystem.com.tr/"
+      },
+      {
+        "src": "https://www.customcomputersystem.com.tr/_img/galeri/g6-1500.webp",
+        "source": "https://www.customcomputersystem.com.tr/"
+      }
+    ]
+  },
+  "dmb baca ve iklimlendirme|dmbbaca.com": {
+    "kind": "project",
+    "source": "https://www.dmbbaca.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.dmbbaca.com/img/endustriyel/2.jpg",
+        "source": "https://www.dmbbaca.com/galeri.html"
+      },
+      {
+        "src": "https://www.dmbbaca.com/img/endustriyel/3.jpg",
+        "source": "https://www.dmbbaca.com/galeri.html"
+      },
+      {
+        "src": "https://www.dmbbaca.com/img/endustriyel/1.jpg",
+        "source": "https://www.dmbbaca.com/galeri.html"
+      }
+    ]
+  },
+  "sozan branda|sozanbranda.com": {
+    "kind": "project",
+    "source": "https://sozanbranda.com/",
+    "photos": [
+      {
+        "src": "https://sozanbranda.com/wp-content/uploads/2026/03/mudo-concept-maslak-teras-tente-branda-sistemleri-1-1536x1152.jpeg",
+        "source": "https://sozanbranda.com/"
+      },
+      {
+        "src": "https://sozanbranda.com/wp-content/uploads/2026/02/pergola-1.jpg",
+        "source": "https://sozanbranda.com/"
+      },
+      {
+        "src": "https://sozanbranda.com/wp-content/uploads/2026/02/pergola-2.jpg",
+        "source": "https://sozanbranda.com/"
+      }
+    ]
   }
 }
