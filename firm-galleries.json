@@ -49609,5 +49609,97 @@
         "source": "https://www.sinfish.com.tr/urun/torik-lakerda-premium-300-gr-lokum/"
       }
     ]
+  },
+  "sev plastik|sevplastik.com": {
+    "kind": "project",
+    "source": "https://sevplastik.com/",
+    "photos": [
+      {
+        "src": "https://sevplastik.com/img/fabrika-1-640.webp",
+        "source": "https://sevplastik.com/"
+      },
+      {
+        "src": "https://sevplastik.com/img/fabrika-2-640.webp",
+        "source": "https://sevplastik.com/"
+      }
+    ]
+  },
+  "can plastik imalat|canplastikimalat.com": {
+    "kind": "project",
+    "source": "https://canplastikimalat.com/",
+    "photos": [
+      {
+        "src": "https://canplastikimalat.com/wp-content/themes/can-plastik/img/1-0-0.webp",
+        "source": "https://canplastikimalat.com/"
+      },
+      {
+        "src": "https://canplastikimalat.com/wp-content/themes/can-plastik/img/1-1-0.webp",
+        "source": "https://canplastikimalat.com/"
+      },
+      {
+        "src": "https://canplastikimalat.com/wp-content/themes/can-plastik/img/sakarya-can-plastik-imalat-sanayi-dis-cephe-gorseli.webp",
+        "source": "https://canplastikimalat.com/"
+      }
+    ]
+  },
+  "asintel muhendislik|asintel.com.tr": {
+    "kind": "product",
+    "source": "https://www.asintel.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.asintel.com.tr/wp-content/uploads/2024/03/foto-galeri_12.jpg",
+        "source": "https://www.asintel.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.asintel.com.tr/wp-content/uploads/2024/03/foto-galeri_10.jpg",
+        "source": "https://www.asintel.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.asintel.com.tr/wp-content/uploads/2024/03/foto-galeri_8.jpg",
+        "source": "https://www.asintel.com.tr/galeri/"
+      }
+    ]
+  },
+  "ata bilgisayar ve guvenlik|atabilgisayar.com.tr": {
+    "kind": "project",
+    "source": "https://www.atabilgisayar.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.atabilgisayar.com.tr/images/magaza.jpg",
+        "source": "https://www.atabilgisayar.com.tr/"
+      }
+    ]
+  },
+  "seckin krom|seckinkrom.com.tr": {
+    "kind": "project",
+    "source": "https://seckinkrom.com.tr/",
+    "photos": [
+      {
+        "src": "https://seckinkrom.com.tr/images/home1/urun3.jpg",
+        "source": "https://seckinkrom.com.tr/"
+      },
+      {
+        "src": "https://seckinkrom.com.tr/images/home1/urun4.jpg",
+        "source": "https://seckinkrom.com.tr/"
+      },
+      {
+        "src": "https://seckinkrom.com.tr/images/home1/slider2.jpg",
+        "source": "https://seckinkrom.com.tr/"
+      }
+    ]
+  },
+  "yazicioglu lojistik|yazicioglulojistik.com.tr": {
+    "kind": "project",
+    "source": "https://www.yazicioglulojistik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.yazicioglulojistik.com.tr/yazicioglu-nakliye-1.jpeg?v=4",
+        "source": "https://www.yazicioglulojistik.com.tr/"
+      },
+      {
+        "src": "https://www.yazicioglulojistik.com.tr/evden-eve-nakliyat-6.webp",
+        "source": "https://www.yazicioglulojistik.com.tr/"
+      }
+    ]
   }
 }

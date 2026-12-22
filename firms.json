@@ -39929,5 +39929,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sinfish.com.tr/assets/img/lakerda945x660.jpg"
+  },
+  {
+    "name": "Sev Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Hanlı Merkez Mah. 21. Sok. No:1, Arifiye, Sakarya",
+    "phone": "+90 545 768 02 61",
+    "email": "export@sevplastik.com",
+    "website": "https://sevplastik.com/",
+    "services": {
+      "tr": "Plastik enjeksiyonla ev gereçleri, raf ve düzenleyici üretimi.",
+      "en": "Injection-moulded household goods, shelving and organisers.",
+      "sr": "Proizvodnja kućnih plastičnih proizvoda, polica i organizatora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sevplastik.com/img/fabrika-1-640.webp"
+  },
+  {
+    "name": "Can Plastik İmalat",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "D100 Karayolu 10. km, Küçükesence Mah. Kaleyanı No:1, Erenler, Sakarya",
+    "phone": "+90 506 862 42 92",
+    "email": "info@canplastikimalat.com",
+    "website": "https://canplastikimalat.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon fason üretimi, plastik palet ve kasa imalatı.",
+      "en": "Contract plastic injection moulding, pallets and crates.",
+      "sr": "Uslužno brizganje plastike, proizvodnja paleta i gajbi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canplastikimalat.com/wp-content/themes/can-plastik/img/1-0-0.webp"
+  },
+  {
+    "name": "Asintel Mühendislik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kahramanmaraş",
+    "district": "Onikişubat",
+    "location": "Hayrullah Mah. Malik Ejder Cad. No:11-E, Onikişubat, Kahramanmaraş",
+    "phone": "+90 344 225 20 20",
+    "email": "info@asintel.com.tr",
+    "website": "https://www.asintel.com.tr/",
+    "services": {
+      "tr": "Endüstriyel elektronik kart onarımı, elektrik ve otomasyon hizmetleri.",
+      "en": "Industrial electronic board repair, electrical and automation services.",
+      "sr": "Servis industrijskih elektronskih ploča, električne i automatizacione usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.asintel.com.tr/wp-content/uploads/2024/03/foto-galeri_12.jpg"
+  },
+  {
+    "name": "Ata Bilgisayar ve Güvenlik",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Nevşehir",
+    "district": "Merkez",
+    "location": "Güzelyurt Mah. 80. Yıl Bulvarı (Kocaçay) No:23/A, Merkez, Nevşehir",
+    "phone": "+90 384 214 19 00",
+    "email": "",
+    "website": "https://www.atabilgisayar.com.tr/",
+    "services": {
+      "tr": "Bilgisayar teknik desteği, özel yazılım ve kurumsal ağ sistemleri.",
+      "en": "Computer support, custom software and business network systems.",
+      "sr": "Računarska podrška, razvoj softvera i poslovne mreže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atabilgisayar.com.tr/images/magaza.jpg"
+  },
+  {
+    "name": "Seçkin Krom",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Şabanoğlu Mah. Atatürk Bulvarı No:198/A, Tekkeköy, Samsun",
+    "phone": "+90 362 238 38 33",
+    "email": "",
+    "website": "https://seckinkrom.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak ve soğutma ekipmanları, market ve lokanta donanımları.",
+      "en": "Industrial kitchen and refrigeration equipment, supermarket and restaurant fittings.",
+      "sr": "Industrijska kuhinjska i rashladna oprema, oprema za markete i restorane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://seckinkrom.com.tr/images/home1/urun3.jpg"
+  },
+  {
+    "name": "Yazıcıoğlu Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Sultanbeyli",
+    "location": "Necip Fazıl Mah. Müminler Sok. No:17, Sultanbeyli, İstanbul",
+    "phone": "+90 544 272 04 48",
+    "email": "bilgi@yazicioglulojistik.com.tr",
+    "website": "https://www.yazicioglulojistik.com.tr/",
+    "services": {
+      "tr": "Evden eve ve ofis taşımacılığı, şehirlerarası parça eşya taşıma ve depolama.",
+      "en": "Household and office moving, intercity part-load household transport and storage.",
+      "sr": "Selidbe domaćinstava i kancelarija, međugradski zbirni prevoz stvari i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yazicioglulojistik.com.tr/yazicioglu-nakliye-1.jpeg?v=4"
   }
 ]
