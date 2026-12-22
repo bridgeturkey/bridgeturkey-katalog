@@ -40189,5 +40189,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://byonurtente.com/wp-content/uploads/2024/05/IMG-20240511-WA0006.jpg"
+  },
+  {
+    "name": "Elko Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl Mah. EMKO Sanayi Sitesi, Gümüşhane Sok. No:16/A, Odunpazarı, Eskişehir",
+    "phone": "+90 222 237 00 26",
+    "email": "info@elkoenerji.com",
+    "website": "https://elkoenerji.com/",
+    "services": {
+      "tr": "Elektrik panoları, kablo ve enerji taşıma, aydınlatma uygulamaları.",
+      "en": "Electrical panels, cable and power distribution and lighting installations.",
+      "sr": "Električni ormari, kablovski i energetski sistemi i instalacije rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elkoenerji.com/Theme/assets/img/elkoenerjimain.jpeg"
+  },
+  {
+    "name": "Erkullar Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Burdur",
+    "district": "Merkez",
+    "location": "Bağlar Mah. 14033. Sok. Kaymakçı Sitesi No:2/A, Merkez, Burdur",
+    "phone": "+90 248 233 26 00",
+    "email": "",
+    "website": "https://www.erkullarbilisim.com/",
+    "services": {
+      "tr": "Kurumsal yazılım, ağ altyapısı ve sistem entegrasyonu.",
+      "en": "Business software, network infrastructure and systems integration.",
+      "sr": "Poslovni softver, mrežna infrastruktura i integracija sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erkullarbilisim.com/muhendislik-projeleri/assets/img/sgk-thumb.webp"
+  },
+  {
+    "name": "Yazım Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Yenidoğan Mah. Abdi İpekçi Cad. No:80, Bayrampaşa, İstanbul",
+    "phone": "+90 212 615 60 19",
+    "email": "info@yazimreklam.com",
+    "website": "https://www.yazimreklam.com/",
+    "services": {
+      "tr": "Tabela, baskı ve açık hava reklam malzemeleri tedariki.",
+      "en": "Supply of signage, printing and outdoor advertising materials.",
+      "sr": "Snabdevanje materijalima za natpise, štampu i spoljašnje oglašavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yazimreklam.com/assets/Yazim1.jpg"
+  },
+  {
+    "name": "SD Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İzmir",
+    "district": "Buca",
+    "location": "Zafer Mah. 2363. Sok. No:11, Kaynaklar, Buca, İzmir",
+    "phone": "+90 553 948 98 45",
+    "email": "info@sdyapi.com.tr",
+    "website": "https://www.sdyapi.com.tr/",
+    "services": {
+      "tr": "İnşaat, alüminyum doğrama, cam ve cephe kaplama uygulamaları.",
+      "en": "Construction, aluminium joinery, glazing and facade cladding.",
+      "sr": "Građevinski radovi, aluminijumska stolarija, staklo i fasadne obloge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sdyapi.com.tr/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-02-at-12.10.54-PM-3.jpeg"
+  },
+  {
+    "name": "Dost Döşeme Tente Marin",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Muğla",
+    "district": "Bodrum",
+    "location": "İnönü Cad. No:19-27, Bodrum, Muğla",
+    "phone": "+90 531 670 60 64",
+    "email": "",
+    "website": "https://www.bodrumdostdoseme.com.tr/",
+    "services": {
+      "tr": "Koltuk döşeme, özel ölçülü minder ve otel mobilyası uygulamaları.",
+      "en": "Upholstery, custom cushions and hotel furniture projects.",
+      "sr": "Tapaciranje, jastuci po meri i projekti hotelskog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://panel.venio.com.tr/_dir/v1/resimler/2023-08-08_16-20-37.jpeg"
+  },
+  {
+    "name": "Kılıçay Ticaret",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Dörtyol Sanayi Sitesi, Hanlı Merkez 52. Sok. No:48, Arifiye, Sakarya",
+    "phone": "+90 532 544 48 44",
+    "email": "info@kilicayticaret.com.tr",
+    "website": "https://kilicayticaret.com.tr/",
+    "services": {
+      "tr": "Ticari araç karoser, treyler ve kasa ekipmanları tedariki.",
+      "en": "Supply of commercial vehicle body, trailer and cargo body equipment.",
+      "sr": "Snabdevanje opremom za karoserije komercijalnih vozila, prikolice i sanduke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kilicayticaret.com.tr/up-media/gallery/5/whatsapp-image-2026-07-23-at-14-20-19-342-m.jpeg?v=1.0.3"
   }
 ]
