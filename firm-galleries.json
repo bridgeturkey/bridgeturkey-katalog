@@ -49070,20 +49070,6 @@
       }
     ]
   },
-  "td rent a car|tdatvarackiralama.com": {
-    "kind": "product",
-    "source": "https://tdatvarackiralama.com/",
-    "photos": [
-      {
-        "src": "https://tdatvarackiralama.com/uploads/vehicles/vehicle_1781096701731_6a5n2b1h784.jpg",
-        "source": "https://tdatvarackiralama.com/"
-      },
-      {
-        "src": "https://tdatvarackiralama.com/uploads/vehicles/vehicle_1784729732625_7r8a0oqhgwu.jpg",
-        "source": "https://tdatvarackiralama.com/"
-      }
-    ]
-  },
   "saray reklam|sarayreklam.com": {
     "kind": "project",
     "source": "https://sarayreklam.com/",
