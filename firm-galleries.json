@@ -49051,5 +49051,87 @@
         "source": "https://www.soylemez.com.tr/kurumsal/"
       }
     ]
+  },
+  "casmoni tekstil|casmoni.com.tr": {
+    "kind": "project",
+    "source": "https://casmoni.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://casmoni.com.tr/upload/galeri/35_scasmoni5.jpg",
+        "source": "https://casmoni.com.tr/galeri"
+      },
+      {
+        "src": "https://casmoni.com.tr/upload/galeri/34_scasmoni4.jpg",
+        "source": "https://casmoni.com.tr/galeri"
+      },
+      {
+        "src": "https://casmoni.com.tr/upload/galeri/70_scasmoni2.jpg",
+        "source": "https://casmoni.com.tr/galeri"
+      }
+    ]
+  },
+  "td rent a car|tdatvarackiralama.com": {
+    "kind": "product",
+    "source": "https://tdatvarackiralama.com/",
+    "photos": [
+      {
+        "src": "https://tdatvarackiralama.com/uploads/vehicles/vehicle_1781096701731_6a5n2b1h784.jpg",
+        "source": "https://tdatvarackiralama.com/"
+      },
+      {
+        "src": "https://tdatvarackiralama.com/uploads/vehicles/vehicle_1784729732625_7r8a0oqhgwu.jpg",
+        "source": "https://tdatvarackiralama.com/"
+      }
+    ]
+  },
+  "saray reklam|sarayreklam.com": {
+    "kind": "project",
+    "source": "https://sarayreklam.com/",
+    "photos": [
+      {
+        "src": "https://sarayreklam.com/wp-content/uploads/2021/09/slider22.jpg",
+        "source": "https://sarayreklam.com/"
+      },
+      {
+        "src": "https://sarayreklam.com/wp-content/uploads/2021/09/slider1.jpg",
+        "source": "https://sarayreklam.com/"
+      }
+    ]
+  },
+  "beyoglu cikolata|beyoglucikolata.com": {
+    "kind": "project",
+    "source": "https://www.beyoglucikolata.com/",
+    "photos": [
+      {
+        "src": "https://static.ticimax.cloud/79849/uploads/images/kurumsal_web_icerik/ic.png",
+        "source": "https://www.beyoglucikolata.com/"
+      },
+      {
+        "src": "https://static.ticimax.cloud/79849/uploads/images/kurumsal_web_icerik/beyog-lu_39.jpg",
+        "source": "https://www.beyoglucikolata.com/"
+      },
+      {
+        "src": "https://static.ticimax.cloud/79849/uploads/images/kurumsal_web_icerik/damlacikolata.jpg",
+        "source": "https://www.beyoglucikolata.com/"
+      }
+    ]
+  },
+  "koseoglu ahsap dekor|koseogluahsap.com": {
+    "kind": "project",
+    "source": "https://koseogluahsap.com/",
+    "photos": [
+      {
+        "src": "https://koseogluahsap.com/wp-content/uploads/2021/05/cami-tavan-rize.png",
+        "source": "https://koseogluahsap.com/"
+      },
+      {
+        "src": "https://koseogluahsap.com/wp-content/uploads/2021/05/mihrap-minber-ahsap-768x1024-640x480.png",
+        "source": "https://koseogluahsap.com/"
+      },
+      {
+        "src": "https://koseogluahsap.com/wp-content/uploads/2021/05/camidagi-koyu-ahsap-calisma-640x480.png",
+        "source": "https://koseogluahsap.com/"
+      }
+    ]
   }
 }

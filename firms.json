@@ -39229,5 +39229,105 @@
       "en": "Manufactures rubber and plastic automotive components.",
       "sr": "Proizvodi gumene i plastične delove za automobilsku industriju."
     }
+  },
+  {
+    "name": "Casmoni Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća",
+    "province": "Kastamonu",
+    "district": "Merkez",
+    "location": "Ankara Yolu Üzeri 7. km, Örencik Mevkii, Merkez, Kastamonu",
+    "phone": "+90 366 212 24 64",
+    "email": "info@casmoni.com.tr",
+    "website": "https://casmoni.com.tr/",
+    "services": {
+      "tr": "Erkek takım elbise ve hazır giyim üretimi.",
+      "en": "Manufactures men’s suits and ready-to-wear clothing.",
+      "sr": "Proizvodi muška odela i konfekciju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://casmoni.com.tr/upload/galeri/35_scasmoni5.jpg"
+  },
+  {
+    "name": "TD Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Küçük Bölcek Mah. Büyük Bölcek Cad. Gerçekli Apt. No:41/B, Merkez, Aksaray",
+    "phone": "+90 546 585 34 68",
+    "email": "bilgi@tdaracatvkiralama.com",
+    "website": "https://tdatvarackiralama.com/",
+    "services": {
+      "tr": "Binek araç ve ATV kiralama hizmeti sunar.",
+      "en": "Offers passenger car and ATV rental.",
+      "sr": "Nudi iznajmljivanje putničkih automobila i ATV vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tdatvarackiralama.com/uploads/vehicles/vehicle_1781096701731_6a5n2b1h784.jpg"
+  },
+  {
+    "name": "Saray Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi",
+    "province": "Bayburt",
+    "district": "Merkez",
+    "location": "Velişaban Mah. Ozulu Cad. No:36, Merkez, Bayburt",
+    "phone": "+90 458 333 12 22",
+    "email": "bilgi@sarayreklam.com",
+    "website": "https://sarayreklam.com/",
+    "services": {
+      "tr": "Tabela, dijital baskı ve araç giydirme hizmetleri sunar.",
+      "en": "Provides signage, digital printing and vehicle wrapping.",
+      "sr": "Nudi izradu natpisa, digitalnu štampu i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sarayreklam.com/wp-content/uploads/2021/09/slider22.jpg"
+  },
+  {
+    "name": "Beyoğlu Çikolata",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kilis",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 28 No’lu Cad. No:4, Merkez, Kilis",
+    "phone": "+90 348 834 79 79",
+    "email": "info@beyoglucikolata.com",
+    "website": "https://www.beyoglucikolata.com/",
+    "services": {
+      "tr": "Çikolata, şekerleme ve pastacılık ürünleri üretir.",
+      "en": "Manufactures chocolate, confectionery and pastry products.",
+      "sr": "Proizvodi čokoladu, konditorske i poslastičarske proizvode."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.ticimax.cloud/79849/uploads/images/kurumsal_web_icerik/ic.png"
+  },
+  {
+    "name": "Köseoğlu Ahşap Dekor",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Rize",
+    "district": "",
+    "location": "Rize",
+    "phone": "+90 546 902 57 68",
+    "email": "",
+    "website": "https://koseogluahsap.com/",
+    "services": {
+      "tr": "Ahşap iç mekân dekorasyonu, minber, mihrap ve özel ahşap imalatı yapar.",
+      "en": "Makes bespoke wooden interior decoration, pulpits and mihrabs.",
+      "sr": "Izrađuje enterijersku drvenu dekoraciju, minbere i mihrabe po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://koseogluahsap.com/wp-content/uploads/2021/05/cami-tavan-rize.png"
   }
 ]
