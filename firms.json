@@ -39109,5 +39109,25 @@
       "en": "Manufactures machine components and industrial cable trolleys.",
       "sr": "Proizvodi delove za mašine i industrijska kablovska kolica."
     }
+  },
+  {
+    "name": "Farabi Makine Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Karaman Organize Sanayi Bölgesi, 1. Cad. No:37, Merkez, Karaman",
+    "phone": "+90 532 781 08 60",
+    "email": "sales@farabimakinemetal.com",
+    "website": "https://farabimakinemetal.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://farabimakinemetal.com/wp-content/uploads/2020/06/%C3%87elik-konstr%C3%BCksiyon-montaj-ve-kurulum-farabi-makine.jpg",
+    "services": {
+      "tr": "Konveyör ve çelik konstrüksiyon imalatı ile üretim tesisi montajı yapar.",
+      "en": "Manufactures conveyors and steel structures and installs production plants.",
+      "sr": "Proizvodi transportere i čelične konstrukcije i montira proizvodna postrojenja."
+    }
   }
 ]
