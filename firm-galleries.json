@@ -49193,5 +49193,123 @@
         "source": "https://www.refsan.com.tr/hakkimizda"
       }
     ]
+  },
+  "sedef ahsap|sedefahsap.com.tr": {
+    "kind": "project",
+    "source": "https://sedefahsap.com.tr/",
+    "photos": [
+      {
+        "src": "https://sedefahsap.com.tr/wp-content/uploads/2024/07/ankara-konut-projesi-sedef-ahsap-mobilya-tasarim-proje-uygulama6.jpg",
+        "source": "https://sedefahsap.com.tr/"
+      },
+      {
+        "src": "https://sedefahsap.com.tr/wp-content/uploads/2024/07/sedef-ahsap-ofis-tasarim-mobilya-tasarim-konsept-mobilya.jpg",
+        "source": "https://sedefahsap.com.tr/"
+      }
+    ]
+  },
+  "eraslan gunes enerji sistemleri|eraslan.com.tr": {
+    "kind": "project",
+    "source": "https://www.eraslan.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.eraslan.com.tr/images/projeler/erkanli-country-silivri.webp",
+        "source": "https://www.eraslan.com.tr/"
+      },
+      {
+        "src": "https://www.eraslan.com.tr/images/projeler/balikesir-gonen-kyk-yurdu.webp",
+        "source": "https://www.eraslan.com.tr/"
+      },
+      {
+        "src": "https://www.eraslan.com.tr/images/projeler/amasya-kyk-yurdu.webp",
+        "source": "https://www.eraslan.com.tr/"
+      }
+    ]
+  },
+  "afyon reklam|afyonreklam.com": {
+    "kind": "project",
+    "source": "https://www.afyonreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.afyonreklam.com/wp-content/uploads/elementor/thumbs/Afyon_Reklam_Kutahya_Seramik_Vitra-qjes75naz3hutcdtuwloh0xi0f86lw000a35ydvjbc.jpg",
+        "source": "https://www.afyonreklam.com/"
+      },
+      {
+        "src": "https://www.afyonreklam.com/wp-content/uploads/elementor/thumbs/Afyon_Reklam_Siemens-qjes72tseldzuihxbddsrjn489m2ysoszw4pijzpu0.jpg",
+        "source": "https://www.afyonreklam.com/"
+      },
+      {
+        "src": "https://www.afyonreklam.com/wp-content/uploads/elementor/thumbs/K-S-qjes75naz3hutcdtuwloh0xi0f86lw000a35ydvjbc.jpg",
+        "source": "https://www.afyonreklam.com/"
+      }
+    ]
+  },
+  "seha medikal|sehabio.com": {
+    "kind": "product",
+    "source": "https://www.sehabio.com/galeri/expomed-2022",
+    "photos": [
+      {
+        "src": "https://www.sehabio.com/uploads/b/a35758copy-261107-45ab747929.webp",
+        "source": "https://www.sehabio.com/"
+      },
+      {
+        "src": "https://www.sehabio.com/uploads/b/whatsappimage20221014at1-261107-b6794614f0.webp",
+        "source": "https://www.sehabio.com/galeri/expomed-2022"
+      },
+      {
+        "src": "https://www.sehabio.com/uploads/b/whatsappimage20221014at1-261107-91b1b38eee.webp",
+        "source": "https://www.sehabio.com/galeri/expomed-2022"
+      }
+    ]
+  },
+  "white city insaat|whitecityinsaat.com.tr": {
+    "kind": "project",
+    "source": "https://whitecityinsaat.com.tr/",
+    "photos": [
+      {
+        "src": "https://whitecityinsaat.com.tr/wp-content/uploads/2025/02/cropped-tamam.jpg",
+        "source": "https://whitecityinsaat.com.tr/"
+      },
+      {
+        "src": "https://whitecityinsaat.com.tr/wp-content/uploads/2025/02/480774194_122140125926529917_7377861032647657564_n-500x380.jpg",
+        "source": "https://whitecityinsaat.com.tr/"
+      },
+      {
+        "src": "https://whitecityinsaat.com.tr/wp-content/uploads/2025/02/8741e4d2-02a8-4f68-9f53-e8077b8c51e2-500x380.jpg",
+        "source": "https://whitecityinsaat.com.tr/"
+      }
+    ]
+  },
+  "erdinc kenar mimarlik ve dekorasyon|bilecikmimarlikdekorasyon.com": {
+    "kind": "project",
+    "source": "https://bilecikmimarlikdekorasyon.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://bilecikmimarlikdekorasyon.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-02-at-00.44.30-1.jpeg",
+        "source": "https://bilecikmimarlikdekorasyon.com/projelerimiz/"
+      },
+      {
+        "src": "https://bilecikmimarlikdekorasyon.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-02-at-00.44.28.jpeg.webp",
+        "source": "https://bilecikmimarlikdekorasyon.com/projelerimiz/"
+      },
+      {
+        "src": "https://bilecikmimarlikdekorasyon.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-02-at-00.44.32-2.jpeg.webp",
+        "source": "https://bilecikmimarlikdekorasyon.com/projelerimiz/"
+      }
+    ]
+  },
+  "ozgul endustriyel mutfak|ozgulmutfak.com": {
+    "kind": "project",
+    "source": "https://www.ozgulmutfak.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/e03839_9e01b67c62eb489284fcd5cfd9dc8efb~mv2.jpg/v1/fill/w_726,h_380,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DJI_20260515090509_0595_D_JPG.jpg",
+        "source": "https://www.ozgulmutfak.com/hakkimizda"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/e03839_3f5d75f84d5f477a9fcd7d957f0517a1~mv2.png/v1/crop/x_442,y_0,w_2238,h_1651/fill/w_740,h_546,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0809_PNG.png",
+        "source": "https://www.ozgulmutfak.com/hakkimizda"
+      }
+    ]
   }
 }
