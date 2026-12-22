@@ -39169,5 +39169,45 @@
       "en": "Manufactures bricks and roof tiles.",
       "sr": "Proizvodi opeku i crep."
     }
+  },
+  {
+    "name": "Ar-As Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bingöl",
+    "district": "Merkez",
+    "location": "Yenişehir Mah. Melikşah Sok. No:6/4, Merkez, Bingöl",
+    "phone": "+90 426 214 54 85",
+    "email": "bilgi@aras-enerji.com",
+    "website": "https://aras-enerji.com/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aras-enerji.com/wp-content/uploads/2024/08/KARLIOVA-BELEDIYESI-GES-BINGOL-_-KARLIOVA-774-kWp-.jpg",
+    "services": {
+      "tr": "Çatı ve arazi tipi güneş enerjisi santralleri kurar.",
+      "en": "Installs rooftop and ground-mounted solar power plants.",
+      "sr": "Instalira krovne i samostojeće solarne elektrane."
+    }
+  },
+  {
+    "name": "Yılmaz Tuğla",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo i gradnja (construction)",
+    "province": "Sinop",
+    "district": "Boyabat",
+    "location": "Sefa Mah. Ertuğrul Gazi Cad. No:37/1, Boyabat, Sinop",
+    "phone": "+90 541 673 25 53",
+    "email": "info@yilmaztugla.com.tr",
+    "website": "https://www.yilmaztugla.com.tr/",
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yilmaztugla.com.tr/wp-content/uploads/2023/10/bursa1-2.jpeg",
+    "services": {
+      "tr": "Boyabat’ta yapı tuğlası üretir.",
+      "en": "Manufactures building bricks in Boyabat.",
+      "sr": "Proizvodi građevinsku opeku u Bojabatu."
+    }
   }
 ]

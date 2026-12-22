@@ -49017,5 +49017,29 @@
         "source": "https://yaylaoglu.com/"
       }
     ]
+  },
+  "ar-as enerji|aras-enerji.com": {
+    "kind": "project",
+    "source": "https://aras-enerji.com/#projeler",
+    "photos": [
+      {
+        "src": "https://aras-enerji.com/wp-content/uploads/2024/08/KARLIOVA-BELEDIYESI-GES-BINGOL-_-KARLIOVA-774-kWp-.jpg",
+        "source": "https://aras-enerji.com/#projeler"
+      },
+      {
+        "src": "https://aras-enerji.com/wp-content/uploads/2024/08/ADANA-_-SEYHAN-BALAK-METAL-CATI-GES-1000-kWp.jpg",
+        "source": "https://aras-enerji.com/#projeler"
+      }
+    ]
+  },
+  "yilmaz tugla|yilmaztugla.com.tr": {
+    "kind": "product",
+    "source": "https://www.yilmaztugla.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.yilmaztugla.com.tr/wp-content/uploads/2023/10/bursa1-2.jpeg",
+        "source": "https://www.yilmaztugla.com.tr/"
+      }
+    ]
   }
 }
