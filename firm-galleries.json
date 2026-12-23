@@ -51061,5 +51061,113 @@
         "source": "https://www.basakevdenevenakliyat.com.tr/foto-galeri"
       }
     ]
+  },
+  "yakamoz pergola cam tente|yakamoztente.com": {
+    "kind": "project",
+    "source": "https://www.yakamoztente.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.yakamoztente.com/_dir/site_dogalgaz/resimler/2024-04-19_13-24-59.webp",
+        "source": "https://www.yakamoztente.com/"
+      },
+      {
+        "src": "https://www.yakamoztente.com/_dir/site_dogalgaz/resimler/2024-04-19_13-24-42.webp",
+        "source": "https://www.yakamoztente.com/"
+      },
+      {
+        "src": "https://www.yakamoztente.com/_dir/site_dogalgaz/resimler/2024-04-19_13-24-49.webp",
+        "source": "https://www.yakamoztente.com/"
+      }
+    ]
+  },
+  "arsan cadir|arsancadiralanya.com.tr": {
+    "kind": "project",
+    "source": "https://arsancadiralanya.com.tr/referanslar/",
+    "photos": [
+      {
+        "src": "https://arsancadiralanya.com.tr/wp-content/uploads/freshizer/6b3baa86f248623d5f95847fac0b46c6_Arsancadir.com_.tr-Otomatik-pergole-Tente-Referans-isler-44-1440-c-90.jpg",
+        "source": "https://arsancadiralanya.com.tr/referanslar/"
+      },
+      {
+        "src": "https://arsancadiralanya.com.tr/wp-content/uploads/freshizer/77cbfcf1d1717c8d7dbea75de551ad03_Kargicak-Viamar-Referans-Arsan-Cadir-Alanya-13-e1639577467685-1440-c-90.jpg",
+        "source": "https://arsancadiralanya.com.tr/referanslar/"
+      },
+      {
+        "src": "https://arsancadiralanya.com.tr/wp-content/uploads/freshizer/15a9e4bf21f1d245e1c913a38ff30245_Jut-Golgeleme-Arac-Otopark-Golge-sistemleri-01-1440-c-90.jpg",
+        "source": "https://arsancadiralanya.com.tr/referanslar/"
+      }
+    ]
+  },
+  "sms otomotiv|smsotomotivkonya.com": {
+    "kind": "product",
+    "source": "https://www.smsotomotivkonya.com/kurumsal.html",
+    "photos": [
+      {
+        "src": "https://www.smsotomotivkonya.com/img/slider/4.jpg",
+        "source": "https://www.smsotomotivkonya.com/"
+      },
+      {
+        "src": "https://www.smsotomotivkonya.com/img/slider/1.jpg",
+        "source": "https://www.smsotomotivkonya.com/"
+      },
+      {
+        "src": "https://www.smsotomotivkonya.com/img/slider/2.jpg",
+        "source": "https://www.smsotomotivkonya.com/"
+      }
+    ]
+  },
+  "hstr elektrik|hstr.com.tr": {
+    "kind": "product",
+    "source": "https://www.hstr.com.tr/teknoloji-ve-uretim.aspx",
+    "photos": [
+      {
+        "src": "https://www.hstr.com.tr/images/hizmet/montaj-hatti_ccb5a.jpg",
+        "source": "https://www.hstr.com.tr/teknoloji-ve-uretim.aspx"
+      },
+      {
+        "src": "https://www.hstr.com.tr/images/hizmet/plastik-enjeksiyon_bbe6c.jpg",
+        "source": "https://www.hstr.com.tr/teknoloji-ve-uretim.aspx"
+      },
+      {
+        "src": "https://www.hstr.com.tr/images/hizmet/metal-kapak_1c0d2.JPG",
+        "source": "https://www.hstr.com.tr/teknoloji-ve-uretim.aspx"
+      }
+    ]
+  },
+  "siseci reklam|sisecireklam.com": {
+    "kind": "project",
+    "source": "https://www.sisecireklam.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.sisecireklam.com/tema/modern/uploads/projeler/bursa-kutu-harf-tabela_3.webp",
+        "source": "https://www.sisecireklam.com/projeler"
+      },
+      {
+        "src": "https://www.sisecireklam.com/tema/modern/uploads/projeler/bursa-%C4%B1%C5%9F%C4%B1kl%C4%B1-tabela.webp",
+        "source": "https://www.sisecireklam.com/projeler"
+      },
+      {
+        "src": "https://www.sisecireklam.com/tema/modern/uploads/projeler/bursa-tabela.webp",
+        "source": "https://www.sisecireklam.com/projeler"
+      }
+    ]
+  },
+  "benarma reklam|benarma.com": {
+    "kind": "project",
+    "source": "https://benarma.com/referanslar",
+    "photos": [
+      {
+        "src": "https://benarma.com/content/thumb/1110x1110/whatsapp-i-d589b4bf.jpeg",
+        "source": "https://benarma.com/"
+      },
+      {
+        "src": "https://benarma.com/content/thumb/1110x1110/77093520-2533324236920719-8367_1.jpg",
+        "source": "https://benarma.com/hakkimizda"
+      },
+      {
+        "src": "https://benarma.com/content/thumb/1110x1110/75379801-2810826185596357-8752_1.jpg",
+        "source": "https://benarma.com/hakkimizda"
+      }
+    ]
   }
 }
