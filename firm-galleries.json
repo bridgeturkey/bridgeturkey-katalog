@@ -50800,24 +50800,6 @@
       }
     ]
   },
-  "ankamove lojistik|ankamove.com": {
-    "kind": "project",
-    "source": "https://www.ankamove.com/araclarimiz/",
-    "photos": [
-      {
-        "src": "https://www.ankamove.com/wp-content/uploads/2026/06/AnkaMove-Lojistik-Paketleme7.jpg",
-        "source": "https://www.ankamove.com/araclarimiz/"
-      },
-      {
-        "src": "https://www.ankamove.com/wp-content/uploads/2026/06/AnkaMove-Lojistik-Paketleme3.jpg",
-        "source": "https://www.ankamove.com/araclarimiz/"
-      },
-      {
-        "src": "https://www.ankamove.com/wp-content/uploads/2026/06/AnkaMove-Lojistik-Paketleme2.jpg",
-        "source": "https://www.ankamove.com/araclarimiz/"
-      }
-    ]
-  },
   "teslakrom|teslakrom.com": {
     "kind": "product",
     "source": "https://www.teslakrom.com/galeri/galeri",
