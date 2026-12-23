@@ -51747,5 +51747,179 @@
         "source": "https://palmiyeahsapdekorasyon.com/projeler/"
       }
     ]
+  },
+  "ratel otomotiv|ratelotomotiv.com": {
+    "kind": "project",
+    "source": "https://ratelotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://ratelotomotiv.com/images/factory-1.png",
+        "source": "https://ratelotomotiv.com/"
+      },
+      {
+        "src": "https://ratelotomotiv.com/images/factory-2.png",
+        "source": "https://ratelotomotiv.com/"
+      },
+      {
+        "src": "https://ratelotomotiv.com/images/automation-1.jpg",
+        "source": "https://ratelotomotiv.com/"
+      }
+    ]
+  },
+  "nesen otomotiv|nesenotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://nesenotomotiv.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://nesenotomotiv.com.tr/up-media/gallery/10/img-20251110-wa0089-114.webp?v=1.0.1",
+        "source": "https://nesenotomotiv.com.tr/galeri"
+      },
+      {
+        "src": "https://nesenotomotiv.com.tr/up-media/gallery/10/img-20251110-wa0092-112.webp?v=1.0.1",
+        "source": "https://nesenotomotiv.com.tr/galeri"
+      },
+      {
+        "src": "https://nesenotomotiv.com.tr/up-media/gallery/10/img-20251110-wa0087-113.webp?v=1.0.1",
+        "source": "https://nesenotomotiv.com.tr/galeri"
+      },
+      {
+        "src": "https://nesenotomotiv.com.tr/up-media/gallery/10/img-20251110-wa0102-123.webp?v=1.0.1",
+        "source": "https://nesenotomotiv.com.tr/galeri"
+      }
+    ]
+  },
+  "argenova teknoloji|argenova.com.tr": {
+    "kind": "project",
+    "source": "https://argenova.com.tr/",
+    "photos": [
+      {
+        "src": "https://argenova.com.tr/uploads/a_basari_hikayeleri/resim/701086_volvo-cars-toplanti-odasi-bilgilendirme-ekranlar.png",
+        "source": "https://argenova.com.tr/"
+      },
+      {
+        "src": "https://www.argenova.com.tr/uploads/512010_1571644425.jpg",
+        "source": "https://www.argenova.com.tr/volvo-cars-toplanti-odasi-bilgilendirme-ekranlar"
+      }
+    ]
+  },
+  "arz bilisim ve tanitim hizmetleri|arzbilisim.com": {
+    "kind": "project",
+    "source": "https://arzbilisim.com/",
+    "photos": [
+      {
+        "src": "https://arzbilisim.com/wp-content/uploads/2026/05/6.jpg",
+        "source": "https://arzbilisim.com/"
+      },
+      {
+        "src": "https://arzbilisim.com/wp-content/uploads/2026/05/1.jpg",
+        "source": "https://arzbilisim.com/"
+      },
+      {
+        "src": "https://arzbilisim.com/wp-content/uploads/2026/05/7.jpg",
+        "source": "https://arzbilisim.com/"
+      },
+      {
+        "src": "https://arzbilisim.com/wp-content/uploads/2026/05/11.jpg",
+        "source": "https://arzbilisim.com/"
+      }
+    ]
+  },
+  "dalmislar otomatik kepenk|otomatikkepenkistanbul.com": {
+    "kind": "project",
+    "source": "https://otomatikkepenkistanbul.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://otomatikkepenkistanbul.com/galeri/22.jpeg",
+        "source": "https://otomatikkepenkistanbul.com/galeri.html"
+      },
+      {
+        "src": "https://otomatikkepenkistanbul.com/galeri/3.jpeg",
+        "source": "https://otomatikkepenkistanbul.com/galeri.html"
+      },
+      {
+        "src": "https://otomatikkepenkistanbul.com/galeri/15.jpeg",
+        "source": "https://otomatikkepenkistanbul.com/galeri.html"
+      },
+      {
+        "src": "https://otomatikkepenkistanbul.com/galeri/23.jpeg",
+        "source": "https://otomatikkepenkistanbul.com/galeri.html"
+      }
+    ]
+  },
+  "ozlem ferforje|ozlemferforje.com": {
+    "kind": "project",
+    "source": "https://ozlemferforje.com/galeri",
+    "photos": [
+      {
+        "src": "https://ozlemferforje.com/assets/img/bahce-kapisi/bahce-kapisi-24.jpg",
+        "source": "https://ozlemferforje.com/galeri"
+      },
+      {
+        "src": "https://ozlemferforje.com/assets/img/bahce-kapisi/bahce-kapisi-14.webp",
+        "source": "https://ozlemferforje.com/galeri"
+      },
+      {
+        "src": "https://ozlemferforje.com/assets/img/bahce-kapisi/bahce-kapisi-25.jpg",
+        "source": "https://ozlemferforje.com/galeri"
+      },
+      {
+        "src": "https://ozlemferforje.com/assets/img/bahce-kapisi/bahce-kapisi-28.jpg",
+        "source": "https://ozlemferforje.com/galeri"
+      }
+    ]
+  },
+  "vip yapi otomasyon|vipyapiotomasyon.com.tr": {
+    "kind": "project",
+    "source": "https://vipyapiotomasyon.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://vipyapiotomasyon.com.tr/wp-content/uploads/2022/09/1563618655-au1JxPNWVG.png",
+        "source": "https://vipyapiotomasyon.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://vipyapiotomasyon.com.tr/wp-content/uploads/2022/06/1563622437-nCsFQkbCSB.png",
+        "source": "https://vipyapiotomasyon.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://vipyapiotomasyon.com.tr/wp-content/uploads/2022/06/IMG_1182-scaled.jpg",
+        "source": "https://vipyapiotomasyon.com.tr/"
+      }
+    ]
+  },
+  "lider aluminyum · edremit|lideraluminyum.com.tr": {
+    "kind": "project",
+    "source": "https://lideraluminyum.com.tr/",
+    "photos": [
+      {
+        "src": "https://lideraluminyum.com.tr/resimler/fotogaleri2/akcay-edremit-kis-bahcesi-yapimi-lider-aluminyum-3.webp",
+        "source": "https://lideraluminyum.com.tr/"
+      },
+      {
+        "src": "https://lideraluminyum.com.tr/resimler/fotogaleri2/akcay-edremit-kis-bahcesi-yapimi-lider-aluminyum-5.webp",
+        "source": "https://lideraluminyum.com.tr/"
+      },
+      {
+        "src": "https://lideraluminyum.com.tr/resimler/fotogaleri2/104459da-241c-4d9b-8db9-863884892b1f.webp",
+        "source": "https://lideraluminyum.com.tr/"
+      }
+    ]
+  },
+  "aykarlar cam aluminyum|aykarlar.com": {
+    "kind": "project",
+    "source": "https://aykarlar.com/",
+    "photos": [
+      {
+        "src": "https://aykarlar.com/assets/img/gallery-12-1024.webp",
+        "source": "https://aykarlar.com/"
+      },
+      {
+        "src": "https://aykarlar.com/assets/img/portfolio-2-640.webp",
+        "source": "https://aykarlar.com/galeri/"
+      },
+      {
+        "src": "https://aykarlar.com/assets/img/portfolio-1-640.webp",
+        "source": "https://aykarlar.com/galeri/"
+      }
+    ]
   }
 }
