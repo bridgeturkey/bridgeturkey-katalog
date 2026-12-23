@@ -50365,5 +50365,95 @@
         "source": "https://atesogluguvenlik.com/foto/firmamizdan-kareler"
       }
     ]
+  },
+  "altinoluk cam balkon|altinolukcambalkon.com": {
+    "kind": "project",
+    "source": "https://www.altinolukcambalkon.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.altinolukcambalkon.com/images/galeri/7.jpeg",
+        "source": "https://www.altinolukcambalkon.com/galeri.html"
+      },
+      {
+        "src": "https://www.altinolukcambalkon.com/images/galeri/15.jpg",
+        "source": "https://www.altinolukcambalkon.com/galeri.html"
+      },
+      {
+        "src": "https://www.altinolukcambalkon.com/images/galeri/18.jpg",
+        "source": "https://www.altinolukcambalkon.com/galeri.html"
+      }
+    ]
+  },
+  "piramit insaat|piramitinsaat.com": {
+    "kind": "project",
+    "source": "https://piramitinsaat.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://piramitinsaat.com/wp-content/uploads/2025/08/2-2.jpg",
+        "source": "https://piramitinsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://piramitinsaat.com/wp-content/uploads/2025/08/IMG-20250827-WA0037-1.jpg",
+        "source": "https://piramitinsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://piramitinsaat.com/wp-content/uploads/2025/08/Kapak-drone.png",
+        "source": "https://piramitinsaat.com/projelerimiz/"
+      }
+    ]
+  },
+  "my aktas insaat|myaktas.com": {
+    "kind": "project",
+    "source": "https://myaktas.com/projeler",
+    "photos": [
+      {
+        "src": "https://myaktas.com/wp-content/uploads/2023/06/Slayt7-17.jpg",
+        "source": "https://myaktas.com/projeler"
+      },
+      {
+        "src": "https://myaktas.com/wp-content/uploads/2023/06/Slayt5-19.jpg",
+        "source": "https://myaktas.com/projeler"
+      },
+      {
+        "src": "https://myaktas.com/wp-content/uploads/2023/06/Slayt3-19.jpg",
+        "source": "https://myaktas.com/projeler"
+      }
+    ]
+  },
+  "ekomaxi|ekomaxi.com": {
+    "kind": "project",
+    "source": "https://www.ekomaxi.com/tr/project-detail/157/turkiye-kmaras-elbistan-3-x-1518-ton-en-buyuk-grp-su-deposu",
+    "photos": [
+      {
+        "src": "https://www.ekomaxi.com/public/detay_resimler/1794919644_ekomaxi-elbistan-grp-su-deposu-1.jpg",
+        "source": "https://www.ekomaxi.com/tr/project-detail/157/turkiye-kmaras-elbistan-3-x-1518-ton-en-buyuk-grp-su-deposu"
+      },
+      {
+        "src": "https://www.ekomaxi.com/public/detay_resimler/1794919645_ekomaxi-elbistan-grp-su-deposu-2.jpg",
+        "source": "https://www.ekomaxi.com/tr/project-detail/157/turkiye-kmaras-elbistan-3-x-1518-ton-en-buyuk-grp-su-deposu"
+      },
+      {
+        "src": "https://www.ekomaxi.com/public/detay_resimler/1794919646_ekomaxi-elbistan-grp-su-deposu-3.jpg",
+        "source": "https://www.ekomaxi.com/tr/project-detail/157/turkiye-kmaras-elbistan-3-x-1518-ton-en-buyuk-grp-su-deposu"
+      }
+    ]
+  },
+  "grafik reklam|grafikreklam.com": {
+    "kind": "project",
+    "source": "https://grafikreklam.com/galeri/",
+    "photos": [
+      {
+        "src": "https://grafikreklam.com/wp-content/gallery/ga/IMG-20250313-WA0035.jpg",
+        "source": "https://grafikreklam.com/galeri/"
+      },
+      {
+        "src": "https://grafikreklam.com/wp-content/gallery/ga/IMG-20250313-WA0034.jpg",
+        "source": "https://grafikreklam.com/galeri/"
+      },
+      {
+        "src": "https://grafikreklam.com/wp-content/gallery/ga/IMG-20250313-WA0031.jpg",
+        "source": "https://grafikreklam.com/galeri/"
+      }
+    ]
   }
 }
