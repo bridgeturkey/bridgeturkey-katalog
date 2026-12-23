@@ -52993,5 +52993,147 @@
         "source": "https://aga.com.tr/referanslar/"
       }
     ]
+  },
+  "lara endustriyel|laraendustriyel.com": {
+    "kind": "project",
+    "source": "https://laraendustriyel.com/projekategori/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://laraendustriyel.com/upload/aska/whatsapp_image_2026-04-27_at_12-26-05.jpg",
+        "source": "https://laraendustriyel.com/projekategori/tamamlanan-projeler"
+      },
+      {
+        "src": "https://laraendustriyel.com/upload/seashell/screenshot_1.png",
+        "source": "https://laraendustriyel.com/projekategori/tamamlanan-projeler"
+      },
+      {
+        "src": "https://laraendustriyel.com/upload/ozhotels_side_premium/ekran_goruntusu_2026-04-03_100508.jpg",
+        "source": "https://laraendustriyel.com/projekategori/tamamlanan-projeler"
+      },
+      {
+        "src": "https://laraendustriyel.com/upload/regnum/screenshot_2.png",
+        "source": "https://laraendustriyel.com/projekategori/tamamlanan-projeler"
+      }
+    ]
+  },
+  "sahin metal · milano door|sahinmetal.web.tr": {
+    "kind": "project",
+    "source": "https://sahinmetal.web.tr/page/384/galeri.html",
+    "photos": [
+      {
+        "src": "https://sahinmetal.web.tr/doc/GALERI_64Sgaleri_600galeri_kshimg20170713wa0004.jpg",
+        "source": "https://sahinmetal.web.tr/page/384/galeri.html"
+      }
+    ]
+  },
+  "leilaplast|leilaplast.com": {
+    "kind": "product",
+    "source": "https://leilaplast.com/",
+    "photos": [
+      {
+        "src": "https://leilaplast.com/image/product.png",
+        "source": "https://leilaplast.com/"
+      }
+    ]
+  },
+  "zerak plastik|zerakplastik.com": {
+    "kind": "project",
+    "source": "https://zerakplastik.com/galeri",
+    "photos": [
+      {
+        "src": "https://zerakplastik.com/Resim/galeri/1-1037.jpg",
+        "source": "https://zerakplastik.com/galeri"
+      },
+      {
+        "src": "https://zerakplastik.com/Resim/galeri/2-1037.jpg",
+        "source": "https://zerakplastik.com/galeri"
+      },
+      {
+        "src": "https://zerakplastik.com/Resim/galeri/4-1038.jpg",
+        "source": "https://zerakplastik.com/galeri"
+      },
+      {
+        "src": "https://zerakplastik.com/Resim/galeri/5-1039.jpg",
+        "source": "https://zerakplastik.com/galeri"
+      },
+      {
+        "src": "https://zerakplastik.com/Resim/galeri/8-1041.jpg",
+        "source": "https://zerakplastik.com/galeri"
+      },
+      {
+        "src": "https://zerakplastik.com/Resim/galeri/11-1042.jpg",
+        "source": "https://zerakplastik.com/galeri"
+      }
+    ]
+  },
+  "mnl lojistik|mnllojistik.com": {
+    "kind": "project",
+    "source": "https://mnllojistik.com/",
+    "photos": [
+      {
+        "src": "https://mnllojistik.com/wp-content/uploads/2024/06/5434EAC7-1275-4453-B4CF-BC935E5F0B1F.jpg",
+        "source": "https://mnllojistik.com/"
+      },
+      {
+        "src": "https://mnllojistik.com/wp-content/uploads/2024/06/IMG_1493.jpg",
+        "source": "https://mnllojistik.com/"
+      },
+      {
+        "src": "https://mnllojistik.com/wp-content/uploads/2024/06/IMG_1500.jpg",
+        "source": "https://mnllojistik.com/"
+      }
+    ]
+  },
+  "toroplas plastik|toroplas.com": {
+    "kind": "project",
+    "source": "https://www.toroplas.com/",
+    "photos": [
+      {
+        "src": "https://www.toroplas.com/uploads/2026/09/toroplas-1.webp",
+        "source": "https://www.toroplas.com/"
+      },
+      {
+        "src": "https://www.toroplas.com/uploads/2026/09/uretim5.webp",
+        "source": "https://www.toroplas.com/kurumsal"
+      },
+      {
+        "src": "https://www.toroplas.com/uploads/2026/09/uretim4.webp",
+        "source": "https://www.toroplas.com/kurumsal"
+      },
+      {
+        "src": "https://www.toroplas.com/uploads/2026/09/uretim2.webp",
+        "source": "https://www.toroplas.com/kurumsal"
+      },
+      {
+        "src": "https://www.toroplas.com/uploads/2026/09/uretim1.webp",
+        "source": "https://www.toroplas.com/kurumsal"
+      },
+      {
+        "src": "https://www.toroplas.com/uploads/2026/09/uretim6.webp",
+        "source": "https://www.toroplas.com/kurumsal"
+      }
+    ]
+  },
+  "mahir plastik|mahirplastik.com.tr": {
+    "kind": "project",
+    "source": "https://www.mahirplastik.com.tr/contact.asp",
+    "photos": [
+      {
+        "src": "https://www.mahirplastik.com.tr/images/fabrika2.jpg",
+        "source": "https://www.mahirplastik.com.tr/contact.asp"
+      },
+      {
+        "src": "https://www.mahirplastik.com.tr/images/pressshop2.jpg",
+        "source": "https://www.mahirplastik.com.tr/"
+      },
+      {
+        "src": "https://www.mahirplastik.com.tr/images/kalip_uretimi.jpg",
+        "source": "https://www.mahirplastik.com.tr/"
+      },
+      {
+        "src": "https://www.mahirplastik.com.tr/images/quality.jpg",
+        "source": "https://www.mahirplastik.com.tr/"
+      }
+    ]
   }
 }
