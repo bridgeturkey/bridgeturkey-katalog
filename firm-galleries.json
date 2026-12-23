@@ -50686,24 +50686,6 @@
       }
     ]
   },
-  "zebre tente|zebre.com.tr": {
-    "kind": "project",
-    "source": "https://www.zebre.com.tr/galeri/",
-    "photos": [
-      {
-        "src": "https://www.zebre.com.tr/wp-content/uploads/2025/01/zebre-galeri-4.jpg",
-        "source": "https://www.zebre.com.tr/galeri/"
-      },
-      {
-        "src": "https://www.zebre.com.tr/wp-content/uploads/2025/01/zebre-galeri-5.jpg",
-        "source": "https://www.zebre.com.tr/galeri/"
-      },
-      {
-        "src": "https://www.zebre.com.tr/wp-content/uploads/2025/01/zebre-galeri-6.jpg",
-        "source": "https://www.zebre.com.tr/galeri/"
-      }
-    ]
-  },
   "zumrut medikal|konyamedikal.tr": {
     "kind": "product",
     "source": "https://konyamedikal.tr/sayfa-galeri",
