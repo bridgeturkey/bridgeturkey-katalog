@@ -42119,7 +42119,7 @@
     "district": "",
     "location": "Ankara",
     "phone": "+90 544 481 06 38",
-    "email": "",
+    "email": "info@mhmicmimarlik.com",
     "website": "https://mhmicmimarlik.com/",
     "services": {
       "tr": "Konut, ofis ve ticari mekân iç mimarlığı.",
@@ -42149,5 +42149,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://elektroent.com/wp-content/uploads/2026/04/access.webp"
+  },
+  {
+    "name": "Gökşin Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Niğde",
+    "district": "Merkez",
+    "location": "Aşağı Kayabaşı Mah. Öğretmenler Cad. Ecemiş Plaza Zemin Kat No:1, Merkez, Niğde",
+    "phone": "+90 536 546 29 99",
+    "email": "info@goksinrentacar.com",
+    "website": "https://goksinrentacar.com/",
+    "services": {
+      "tr": "Binek araç kiralama.",
+      "en": "Passenger car rental.",
+      "sr": "Iznajmljivanje putničkih vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://goksinrentacar.com/content/img/fotogaleri/polo.jpeg"
+  },
+  {
+    "name": "RZV Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Rize",
+    "district": "Çayeli",
+    "location": "Yaka Mah. Prof. Dr. Yaser Muşdal Cad. No:26, Çayeli, Rize",
+    "phone": "+90 464 533 00 00",
+    "email": "rzvrentacar@gmail.com",
+    "website": "https://rzvrentacar.com/",
+    "services": {
+      "tr": "Binek araç kiralama, havalimanı teslimi.",
+      "en": "Passenger car rental and airport delivery.",
+      "sr": "Iznajmljivanje putničkih vozila i isporuka na aerodromu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rzvrentacar.com/tema/genel/uploads/sayfalar/WhatsApp-Image-2026-02-26-at-11.53.jpg"
+  },
+  {
+    "name": "MSC Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Aydıntepe Mah. Akyıldız Çıkmazı No:15, Tuzla, İstanbul",
+    "phone": "+90 533 300 63 43",
+    "email": "info@msclojistik.com",
+    "website": "https://msclojistik.com/",
+    "services": {
+      "tr": "Uluslararası evden eve nakliyat ve karayolu taşımacılığı.",
+      "en": "International household moving and road transport.",
+      "sr": "Međunarodne selidbe i drumski transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.msclojistik.com/wp-content/uploads/2024/07/kurumsal.jpg"
+  },
+  {
+    "name": "Kardelen Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "",
+    "location": "Camişerif Mah. 5246 Sok. Soydan İşh. A Blok Kat:3 No:11, Mersin",
+    "phone": "+90 324 239 07 85",
+    "email": "info@kardelen.info",
+    "website": "https://www.kardelen.info/",
+    "services": {
+      "tr": "Uluslararası karayolu ve frigorifik yük taşımacılığı.",
+      "en": "International road and refrigerated freight transport.",
+      "sr": "Međunarodni drumski transport i prevoz rashlađenog tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kardelen.info/File_Uploadx/Sayfa/buyuk/kardelen-lojistik-foto-galeri-301473.JPG"
+  },
+  {
+    "name": "Aras Tente · İzmir",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İzmir",
+    "district": "Karabağlar",
+    "location": "Aşıkveysel Mah. 4001 Sok. No:7, Karabağlar, İzmir",
+    "phone": "+90 232 210 78 78",
+    "email": "info@arastente.com",
+    "website": "https://arastente.com/",
+    "services": {
+      "tr": "Tente, pergola ve gölgelendirme sistemleri imalatı ve montajı.",
+      "en": "Manufacture and installation of awnings, pergolas and shading systems.",
+      "sr": "Proizvodnja i montaža tendi, pergola i sistema za zasenčenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arastente.com/wp-content/uploads/2025/02/43.jpg"
+  },
+  {
+    "name": "GTMA İnşaat Mühendislik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "İnkilap Mah. Küçüksu Cad. Çeşminaz Sok. No:2 Bozkurt Plaza D:5, Ümraniye, İstanbul",
+    "phone": "+90 216 634 46 44",
+    "email": "gtma@gtma.com.tr",
+    "website": "https://www.gtma.com.tr/",
+    "services": {
+      "tr": "Endüstriyel tesis, konut ve ticari yapı inşaatı.",
+      "en": "Industrial facility, residential and commercial construction.",
+      "sr": "Izgradnja industrijskih, stambenih i poslovnih objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://res.cloudinary.com/tadkggxk/image/upload/v1796073358/gtma/projects/44/photo-01.jpg"
   }
 ]

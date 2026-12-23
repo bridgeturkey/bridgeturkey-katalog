@@ -51483,5 +51483,105 @@
         "source": "https://elektroent.com/"
       }
     ]
+  },
+  "goksin rent a car|goksinrentacar.com": {
+    "kind": "product",
+    "source": "https://goksinrentacar.com/galeri",
+    "photos": [
+      {
+        "src": "https://goksinrentacar.com/content/img/fotogaleri/polo.jpeg",
+        "source": "https://goksinrentacar.com/galeri"
+      },
+      {
+        "src": "https://goksinrentacar.com/content/img/fotogaleri/24653c71-5480-48c5-88d6-c8e825c5f2d7.jpg",
+        "source": "https://goksinrentacar.com/galeri"
+      },
+      {
+        "src": "https://goksinrentacar.com/content/img/fotogaleri/175437b2-1c58-44ee-96c2-ef192278993c.jpg",
+        "source": "https://goksinrentacar.com/galeri"
+      }
+    ]
+  },
+  "rzv rent a car|rzvrentacar.com": {
+    "kind": "product",
+    "source": "https://rzvrentacar.com/icerik/hakkimizda",
+    "photos": [
+      {
+        "src": "https://rzvrentacar.com/tema/genel/uploads/sayfalar/WhatsApp-Image-2026-02-26-at-11.53.jpg",
+        "source": "https://rzvrentacar.com/icerik/hakkimizda"
+      }
+    ]
+  },
+  "msc lojistik|msclojistik.com": {
+    "kind": "project",
+    "source": "https://www.msclojistik.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.msclojistik.com/wp-content/uploads/2024/07/kurumsal.jpg",
+        "source": "https://www.msclojistik.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.msclojistik.com/wp-content/uploads/2024/03/karayolu-tasimaciligi.jpg",
+        "source": "https://msclojistik.com/"
+      }
+    ]
+  },
+  "kardelen lojistik|kardelen.info": {
+    "kind": "project",
+    "source": "https://www.kardelen.info/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.kardelen.info/File_Uploadx/Sayfa/buyuk/kardelen-lojistik-foto-galeri-301473.JPG",
+        "source": "https://www.kardelen.info/foto-galeri/"
+      },
+      {
+        "src": "https://www.kardelen.info/File_Uploadx/Sayfa/buyuk/kardelen-lojistik-foto-galeri-1039295.JPG",
+        "source": "https://www.kardelen.info/foto-galeri/"
+      },
+      {
+        "src": "https://www.kardelen.info/File_Uploadx/Sayfa/buyuk/kardelen-lojistik-foto-galeri-610203.JPG",
+        "source": "https://www.kardelen.info/foto-galeri/"
+      }
+    ]
+  },
+  "aras tente · izmir|arastente.com": {
+    "kind": "project",
+    "source": "https://arastente.com/galeri/",
+    "photos": [
+      {
+        "src": "https://arastente.com/wp-content/uploads/2025/02/43.jpg",
+        "source": "https://arastente.com/galeri/"
+      },
+      {
+        "src": "https://arastente.com/wp-content/uploads/2025/02/11.jpg",
+        "source": "https://arastente.com/galeri/"
+      },
+      {
+        "src": "https://arastente.com/wp-content/uploads/2025/02/10.jpg",
+        "source": "https://arastente.com/galeri/"
+      },
+      {
+        "src": "https://arastente.com/wp-content/uploads/2025/02/9.jpg",
+        "source": "https://arastente.com/galeri/"
+      }
+    ]
+  },
+  "gtma insaat muhendislik|gtma.com.tr": {
+    "kind": "project",
+    "source": "https://www.gtma.com.tr/tr/projeler?category=industrial",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/tadkggxk/image/upload/v1796073358/gtma/projects/44/photo-01.jpg",
+        "source": "https://www.gtma.com.tr/tr/projeler?category=industrial"
+      },
+      {
+        "src": "https://res.cloudinary.com/tadkggxk/image/upload/v1796073365/gtma/projects/45/photo-01.jpg",
+        "source": "https://www.gtma.com.tr/tr/projeler?category=industrial"
+      },
+      {
+        "src": "https://res.cloudinary.com/tadkggxk/image/upload/v1796073157/gtma/projects/5/photo-01.png",
+        "source": "https://www.gtma.com.tr/tr/projeler?category=industrial"
+      }
+    ]
   }
 }
