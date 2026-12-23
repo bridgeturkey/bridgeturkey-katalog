@@ -50817,5 +50817,123 @@
         "source": "https://www.teslakrom.com/galeri/galeri"
       }
     ]
+  },
+  "milsan enerji|milsanenerji.com": {
+    "kind": "project",
+    "source": "https://www.milsanenerji.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.milsanenerji.com/images/foto/2066248345-WhatsApp%20Image%202019-10-19%20at%2021.22.37(2).jpeg",
+        "source": "https://www.milsanenerji.com/foto-galeri"
+      },
+      {
+        "src": "https://www.milsanenerji.com/images/foto/4132227691-WhatsApp%20Image%202019-10-19%20at%2021.22.27.jpeg",
+        "source": "https://www.milsanenerji.com/foto-galeri"
+      },
+      {
+        "src": "https://www.milsanenerji.com/images/foto/1145816634-WhatsApp%20Image%202019-10-19%20at%2021.22.39(1).jpeg",
+        "source": "https://www.milsanenerji.com/foto-galeri"
+      }
+    ]
+  },
+  "miray medikal|miraymedikal.com": {
+    "kind": "product",
+    "source": "https://www.miraymedikal.com/",
+    "photos": [
+      {
+        "src": "https://www.miraymedikal.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-26-at-11.22.36.jpeg",
+        "source": "https://www.miraymedikal.com/"
+      },
+      {
+        "src": "https://www.miraymedikal.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-06-at-15.26.31-2-e1736167179286.jpeg",
+        "source": "https://www.miraymedikal.com/"
+      }
+    ]
+  },
+  "askay makina|askaymakina.com": {
+    "kind": "product",
+    "source": "https://askaymakina.com",
+    "photos": [
+      {
+        "src": "https://cdn.rvyazilim.net/sites/cmufhe35f0005hujxtyxg2213/categories/01M5ABADJ58MY954WC3ZYB4XJA.jpeg",
+        "source": "https://askaymakina.com"
+      },
+      {
+        "src": "https://cdn.rvyazilim.net/sites/cmufhe35f0005hujxtyxg2213/contents/01M3CGWRKHTJNA54N09KPQHK1G.png",
+        "source": "https://askaymakina.com"
+      }
+    ]
+  },
+  "eryildiz tekstil|eryildiztekstil.com.tr": {
+    "kind": "product",
+    "source": "https://eryildiztekstil.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://eryildiztekstil.com.tr/images/1200/28002522/uretim3-vfAEMa3o4gApRwk8eyK01g.jpeg",
+        "source": "https://eryildiztekstil.com.tr/uretim"
+      },
+      {
+        "src": "https://eryildiztekstil.com.tr/images/633x633%2C1200x1200%2B0%2B200/28002475/uretim2-zbxW6kqhs457BUyKaxOZnw.jpeg",
+        "source": "https://eryildiztekstil.com.tr/uretim"
+      },
+      {
+        "src": "https://eryildiztekstil.com.tr/images/633x633%2C1200x1200%2B0%2B200/28002474/uretim4-MGcOag7irGCLCPm3N1JNpA.jpeg",
+        "source": "https://eryildiztekstil.com.tr/uretim"
+      }
+    ]
+  },
+  "sinal celik|sinalcelik.com": {
+    "kind": "project",
+    "source": "https://www.sinalcelik.com/fabrika/",
+    "photos": [
+      {
+        "src": "https://www.sinalcelik.com/images/site/fabrika/fabrika5.jpeg",
+        "source": "https://www.sinalcelik.com/fabrika/"
+      },
+      {
+        "src": "https://www.sinalcelik.com/images/site/fabrika/fabrika1.jpeg",
+        "source": "https://www.sinalcelik.com/fabrika/"
+      },
+      {
+        "src": "https://www.sinalcelik.com/images/site/fabrika/fabrika2.jpeg",
+        "source": "https://www.sinalcelik.com/fabrika/"
+      }
+    ]
+  },
+  "prudens yapi|prudensyapi.com": {
+    "kind": "project",
+    "source": "https://www.prudensyapi.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.prudensyapi.com/wp-content/uploads/11.jpg",
+        "source": "https://www.prudensyapi.com/galeri/"
+      },
+      {
+        "src": "https://www.prudensyapi.com/wp-content/uploads/133.jpg",
+        "source": "https://www.prudensyapi.com/galeri/"
+      },
+      {
+        "src": "https://www.prudensyapi.com/wp-content/uploads/14.jpg",
+        "source": "https://www.prudensyapi.com/galeri/"
+      }
+    ]
+  },
+  "alsancak orman urunleri|alsancakorman.com": {
+    "kind": "product",
+    "source": "https://alsancakorman.com/galeri/",
+    "photos": [
+      {
+        "src": "https://alsancakorman.com/assets/img/dsc03815.jpg",
+        "source": "https://alsancakorman.com/galeri/"
+      },
+      {
+        "src": "https://alsancakorman.com/assets/img/dsc03775.jpg",
+        "source": "https://alsancakorman.com/galeri/"
+      },
+      {
+        "src": "https://alsancakorman.com/assets/img/dsc03790.jpg",
+        "source": "https://alsancakorman.com/galeri/"
+      }
+    ]
   }
 }

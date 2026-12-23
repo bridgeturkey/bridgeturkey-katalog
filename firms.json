@@ -41369,5 +41369,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.teslakrom.com/uploads/gallery/images/galeri/galeri-6556769.webp"
+  },
+  {
+    "name": "Milsan Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Hamidiye Mah. Tekmarsan Sanayi Sitesi 2172. Sok. No:1/1A, Merkez, Karaman",
+    "phone": "+90 338 213 44 43",
+    "email": "info@milsanenerji.com",
+    "website": "https://www.milsanenerji.com/",
+    "services": {
+      "tr": "Makine ve tesis otomasyonu, PLC programlama, elektrik panoları ve saha servisi.",
+      "en": "Machine and plant automation, PLC programming, electrical panels and field service.",
+      "sr": "Automatizacija mašina i postrojenja, PLC programiranje, električni ormari i terenski servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.milsanenerji.com/images/foto/2066248345-WhatsApp%20Image%202019-10-19%20at%2021.22.37(2).jpeg"
+  },
+  {
+    "name": "Miray Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Çalı Mah. 14. (410) Sok. No:14/B, Nilüfer, Bursa",
+    "phone": "+90 549 600 14 63",
+    "email": "info@miraymedikal.com",
+    "website": "https://www.miraymedikal.com/",
+    "services": {
+      "tr": "Oftalmolojiye yönelik tıbbi ürün ve cihazlar.",
+      "en": "Ophthalmic medical products and devices.",
+      "sr": "Medicinski proizvodi i uređaji za oftalmologiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.miraymedikal.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-26-at-11.22.36.jpeg"
+  },
+  {
+    "name": "Askay Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Hacıeyüplü Mah. 3229. Sok. No:3/1, Merkezefendi, Denizli",
+    "phone": "+90 507 750 98 21",
+    "email": "info@askaymakina.com",
+    "website": "https://askaymakina.com/",
+    "services": {
+      "tr": "Yumurta viyolü üretim makineleri, kağıt hamuru kalıplama hatları ve kalıplar.",
+      "en": "Egg tray production machinery, pulp moulding lines and moulds.",
+      "sr": "Mašine za proizvodnju ambalaže za jaja, linije za oblikovanje papirne pulpe i kalupi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.rvyazilim.net/sites/cmufhe35f0005hujxtyxg2213/categories/01M5ABADJ58MY954WC3ZYB4XJA.jpeg"
+  },
+  {
+    "name": "Eryıldız Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Bozburun Mah. 7031. Sok. No:17/5, Merkezefendi, Denizli",
+    "phone": "+90 507 947 51 52",
+    "email": "info@eryildiztekstil.com.tr",
+    "website": "https://eryildiztekstil.com.tr/",
+    "services": {
+      "tr": "Çarşaf, alez, yastık kılıfı, örme kumaş ve otel tekstili üretimi.",
+      "en": "Manufacture of bed sheets, mattress protectors, pillowcases, knitted fabrics and hotel textiles.",
+      "sr": "Proizvodnja čaršava, zaštita za dušeke, jastučnica, pletenih tkanina i hotelskog tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eryildiztekstil.com.tr/images/1200/28002522/uretim3-vfAEMa3o4gApRwk8eyK01g.jpeg"
+  },
+  {
+    "name": "Şinal Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İzmir",
+    "district": "Bayraklı",
+    "location": "Adalet Mah. Manas Blv. No:39 İç Kapı No:2511, Bayraklı, İzmir",
+    "phone": "+90 541 358 90 56",
+    "email": "info@sinalcelik.com.tr",
+    "website": "https://www.sinalcelik.com/",
+    "services": {
+      "tr": "Yapısal çelik tasarımı, imalatı ve montajı.",
+      "en": "Structural steel design, fabrication and installation.",
+      "sr": "Projektovanje, izrada i montaža čeličnih konstrukcija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sinalcelik.com/images/site/fabrika/fabrika5.jpeg"
+  },
+  {
+    "name": "Prudens Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Irmak Mah. Hasan Güven Cad. No:129 A, Gaziemir, İzmir",
+    "phone": "+90 850 259 53 35",
+    "email": "info@prudensyapi.com",
+    "website": "https://www.prudensyapi.com/",
+    "services": {
+      "tr": "Endüstriyel yapı, fabrika, depo ve konut inşaatı.",
+      "en": "Industrial building, factory, warehouse and residential construction.",
+      "sr": "Izgradnja industrijskih objekata, fabrika, skladišta i stambenih objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.prudensyapi.com/wp-content/uploads/11.jpg"
+  },
+  {
+    "name": "Alsancak Orman Ürünleri",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İzmir",
+    "district": "Buca",
+    "location": "663/1 Sok. No:29, Buca, İzmir",
+    "phone": "+90 232 237 18 88",
+    "email": "info@alsancakorman.com",
+    "website": "https://alsancakorman.com/",
+    "services": {
+      "tr": "Kereste, doğal ve endüstriyel ahşap kaplamalar.",
+      "en": "Timber, natural and engineered wood veneers.",
+      "sr": "Drvena građa, prirodni i industrijski furniri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alsancakorman.com/assets/img/dsc03815.jpg"
   }
 ]
