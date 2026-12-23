@@ -43349,5 +43349,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.dekaled.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-28-at-02.32.13-1.jpeg"
+  },
+  {
+    "name": "Grafix Ajans",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Sarayaltı Mah. Celal Bayar Cad. No:104/A, UK12 Kat:0, Merkez, Uşak",
+    "phone": "+90 533 251 74 70",
+    "email": "usakgrafiksajans@gmail.com",
+    "website": "https://grafixajans.netlify.app/",
+    "services": {
+      "tr": "Tabela, dijital baskı, araç kaplama, kutu harf ve totem üretimi.",
+      "en": "Signage, digital printing, vehicle wrapping, channel letters and totems.",
+      "sr": "Reklamne table, digitalna štampa, brendiranje vozila, svetleća slova i totemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://grafixajans.netlify.app/images/%C3%87ALI%C5%9EMALARIM/nevagece1.jpeg"
+  },
+  {
+    "name": "Optimum Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Atatürk Mah. Gülay Sk. No:17, Ataşehir, İstanbul",
+    "phone": "+90 216 526 54 75",
+    "email": "info@optimumelektronik.com",
+    "website": "https://optimumelektronik.com/",
+    "services": {
+      "tr": "Elektronik kart dizgi, komponent tedariki ve test hizmetleri.",
+      "en": "Electronic board assembly, component sourcing and testing.",
+      "sr": "Montaža elektronskih ploča, nabavka komponenti i testiranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://optimumelektronik.com/assets/img/aoi.jpg"
+  },
+  {
+    "name": "Pars Teknolojileri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kocaeli",
+    "district": "Darıca",
+    "location": "Abdi İpekçi Mah. Ethem Bey Cad. No:115/A, Darıca, Kocaeli",
+    "phone": "+90 546 749 60 70",
+    "email": "info@parsteknolojileri.com",
+    "website": "https://parsteknolojileri.com/",
+    "services": {
+      "tr": "Elektronik kart tasarımı, SMD dizgi ve elektronik ürün üretimi.",
+      "en": "Electronic board design, SMD assembly and electronics manufacturing.",
+      "sr": "Dizajn elektronskih ploča, SMD montaža i proizvodnja elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://parsteknolojileri.com/images/galeri/smd-dizgi-hattimiz-37.jpg"
+  },
+  {
+    "name": "İzmir Tabela · Guida Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "Ertuğrul Mah. Aydın Cad. No:186/A, Torbalı, İzmir",
+    "phone": "+90 232 856 05 90",
+    "email": "info@izmirtabela.net",
+    "website": "https://izmirtabela.net/",
+    "services": {
+      "tr": "Yönlendirme, kutu harf, ışıklı tabela, totem ve lightbox imalatı.",
+      "en": "Wayfinding signs, channel letters, illuminated signs, totems and lightboxes.",
+      "sr": "Proizvodnja putokaza, svetlećih slova, reklamnih tabli, totema i svetlećih kutija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://izmirtabela.net/assets/uploads/2026/09/37085ece-f729-4d09-b155-3e02a06d5e8e-card.jpg"
+  },
+  {
+    "name": "Alem Frigo Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Mehmet Akif Ersoy Mah. 2. Öteyaka Küme Evleri No:15/1, Kemalpaşa, İzmir",
+    "phone": "+90 553 362 42 72",
+    "email": "info@alemfrigolojistik.com.tr",
+    "website": "https://alemfrigolojistik.com.tr/",
+    "services": {
+      "tr": "Frigorifik taşımacılık ve soğuk zincir lojistiği.",
+      "en": "Refrigerated transport and cold-chain logistics.",
+      "sr": "Hladnjački transport i logistika hladnog lanca."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alemfrigolojistik.com.tr/uploads/30112023141021.jpg"
+  },
+  {
+    "name": "Mega Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Kayseri OSB 22. Sk. No:1, Melikgazi, Kayseri",
+    "phone": "+90 352 321 14 69",
+    "email": "info@megakapi.com",
+    "website": "https://www.megakapi.com/",
+    "services": {
+      "tr": "Çelik kapı, sac kapı ve iç oda kapısı üretimi.",
+      "en": "Manufacturing steel, sheet-metal and interior doors.",
+      "sr": "Proizvodnja čeličnih, limenih i unutrašnjih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.megakapi.com/wp-content/uploads/2023/03/Mega-038-1024x683.jpg"
+  },
+  {
+    "name": "Sönmez Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Paşa Alanı Mah. Yeni Sanayi Sitesi 46. Sk. No:16, Karesi, Balıkesir",
+    "phone": "+90 266 249 24 33",
+    "email": "sonmez@sonmezmutfak.com",
+    "website": "https://sonmezmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak tezgahları, pişirme ve soğutma ekipmanları üretimi.",
+      "en": "Industrial kitchen counters, cooking and refrigeration equipment manufacturing.",
+      "sr": "Proizvodnja radnih stolova, opreme za kuvanje i hlađenje za profesionalne kuhinje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sonmezmutfak.com/resimler/GcHYvN8y7d4ECgJXLFlz.jpg"
   }
 ]
