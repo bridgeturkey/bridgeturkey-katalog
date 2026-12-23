@@ -51583,5 +51583,169 @@
         "source": "https://www.gtma.com.tr/tr/projeler?category=industrial"
       }
     ]
+  },
+  "rmt proje|rmtproje.com": {
+    "kind": "project",
+    "source": "https://rmtproje.com/",
+    "photos": [
+      {
+        "src": "https://rmtproje.com/images/projects/hasun/Hasun-1.jpg",
+        "source": "https://rmtproje.com/"
+      },
+      {
+        "src": "https://rmtproje.com/images/projects/saglam-metal/Saglam-1.jpg",
+        "source": "https://rmtproje.com/"
+      },
+      {
+        "src": "https://rmtproje.com/images/projects/celebi-limani/Celebi-1.jpg",
+        "source": "https://rmtproje.com/"
+      }
+    ]
+  },
+  "4a medical|4amedical.com": {
+    "kind": "project",
+    "source": "https://4amedical.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://4amedical.com/wp-content/uploads/2026/02/Fabrika-gorunum.webp",
+        "source": "https://4amedical.com/hakkimizda/"
+      },
+      {
+        "src": "https://4amedical.com/wp-content/uploads/2026/01/Tesis-1-1-1.webp",
+        "source": "https://4amedical.com/hakkimizda/"
+      },
+      {
+        "src": "https://4amedical.com/wp-content/uploads/2026/01/Tesis-2-1.webp",
+        "source": "https://4amedical.com/hakkimizda/"
+      }
+    ]
+  },
+  "inmed medical|inmed.com.tr": {
+    "kind": "product",
+    "source": "https://inmed.com.tr/",
+    "photos": [
+      {
+        "src": "https://inmed.com.tr/wp-content/uploads/2019/11/uc-parcali-800x600.jpg",
+        "source": "https://inmed.com.tr/"
+      },
+      {
+        "src": "https://inmed.com.tr/wp-content/uploads/2019/11/50-mil-800x600.jpg",
+        "source": "https://inmed.com.tr/"
+      }
+    ]
+  },
+  "dinamik endustriyel|dinamikendustriyel.com": {
+    "kind": "project",
+    "source": "https://www.dinamikendustriyel.com/projeler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/a5df49_426100e6555c44f89b9c4164f8d33323~mv2.jpg/v1/fit/w_1920%2Ch_1442%2Cq_90%2Cenc_avif%2Cquality_auto/a5df49_426100e6555c44f89b9c4164f8d33323~mv2.jpg",
+        "source": "https://www.dinamikendustriyel.com/projeler"
+      }
+    ]
+  },
+  "emirhan endustriyel mutfak|emirhanmutfak.com": {
+    "kind": "project",
+    "source": "https://emirhanmutfak.com/referans-projeler",
+    "photos": [
+      {
+        "src": "https://emirhanmutfak.com/reference-images/uretim-tesisi.jpg",
+        "source": "https://emirhanmutfak.com/referans-projeler"
+      },
+      {
+        "src": "https://emirhanmutfak.com/reference-images/restorant.jpeg",
+        "source": "https://emirhanmutfak.com/referans-projeler"
+      },
+      {
+        "src": "https://emirhanmutfak.com/reference-images/steak-house.jpg",
+        "source": "https://emirhanmutfak.com/referans-projeler"
+      },
+      {
+        "src": "https://emirhanmutfak.com/reference-images/kasap.jpeg",
+        "source": "https://emirhanmutfak.com/referans-projeler"
+      }
+    ]
+  },
+  "emeyinox|emeyinox.com": {
+    "kind": "project",
+    "source": "https://emeyinox.com/",
+    "photos": [
+      {
+        "src": "https://emeyinox.com/wp-content/uploads/2025/11/yemekservis.jpg",
+        "source": "https://emeyinox.com/"
+      }
+    ]
+  },
+  "thermax · aml otomotiv|ther-max.com.tr": {
+    "kind": "product",
+    "source": "https://www.ther-max.com.tr/about-thermax/",
+    "photos": [
+      {
+        "src": "https://www.ther-max.com.tr/wp-content/uploads/2018/05/thermax_aml_exterior_1-1-1500x886.jpg",
+        "source": "https://www.ther-max.com.tr/about-thermax/"
+      },
+      {
+        "src": "https://www.ther-max.com.tr/wp-content/uploads/2018/05/Layer-8.jpg",
+        "source": "https://www.ther-max.com.tr/gallery/"
+      },
+      {
+        "src": "https://www.ther-max.com.tr/wp-content/uploads/2018/05/Layer-1.jpg",
+        "source": "https://www.ther-max.com.tr/gallery/"
+      },
+      {
+        "src": "https://www.ther-max.com.tr/wp-content/uploads/2018/05/Layer-12.jpg",
+        "source": "https://www.ther-max.com.tr/gallery/"
+      },
+      {
+        "src": "https://www.ther-max.com.tr/wp-content/uploads/2018/05/Layer-17.jpg",
+        "source": "https://www.ther-max.com.tr/gallery/"
+      }
+    ]
+  },
+  "kartela mutfak|kartelamutfak.com": {
+    "kind": "project",
+    "source": "https://kartelamutfak.com/",
+    "photos": [
+      {
+        "src": "https://kartelamutfak.com/class/INNOVAEditor/assets/Buyukshowroom8.jpeg",
+        "source": "https://kartelamutfak.com/"
+      }
+    ]
+  },
+  "ahsap deco|ahsapdeco.com": {
+    "kind": "project",
+    "source": "https://ahsapdeco.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://ahsapdeco.com/wp-content/uploads/2024/05/20220806_121433-scaled.jpg",
+        "source": "https://ahsapdeco.com/hakkimizda/"
+      },
+      {
+        "src": "https://ahsapdeco.com/wp-content/uploads/2024/05/20220806_121025-scaled.jpg",
+        "source": "https://ahsapdeco.com/hakkimizda/"
+      },
+      {
+        "src": "https://ahsapdeco.com/wp-content/uploads/2025/04/Ekran-Resmi-2025-04-21-18.48.25-768x510.png",
+        "source": "https://ahsapdeco.com/hakkimizda/"
+      }
+    ]
+  },
+  "palmiye ahsap dekorasyon|palmiyeahsapdekorasyon.com": {
+    "kind": "project",
+    "source": "https://palmiyeahsapdekorasyon.com/projeler/",
+    "photos": [
+      {
+        "src": "https://palmiyeahsapdekorasyon.com/media/2026/09/ahsap-mutfak-dolaplari-masif-mutfak-dolaplari-lake-mutfak-dolaplari-127-1200.webp",
+        "source": "https://palmiyeahsapdekorasyon.com/projeler/"
+      },
+      {
+        "src": "https://palmiyeahsapdekorasyon.com/media/2026/09/ofis-mobilya-dekorasyon-22-1200.webp",
+        "source": "https://palmiyeahsapdekorasyon.com/projeler/"
+      },
+      {
+        "src": "https://palmiyeahsapdekorasyon.com/media/2026/09/kemal-tanca-magaza-dekorasyonu-8-1600.webp",
+        "source": "https://palmiyeahsapdekorasyon.com/projeler/"
+      }
+    ]
   }
 }

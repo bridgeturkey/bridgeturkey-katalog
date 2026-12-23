@@ -42269,5 +42269,205 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://res.cloudinary.com/tadkggxk/image/upload/v1796073358/gtma/projects/44/photo-01.jpg"
+  },
+  {
+    "name": "RMT Proje",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Eski Kuyumcular Mah. Kızılay Cad. Doğan Pasajı No:1 Kat:2 D:36, Karesi, Balıkesir",
+    "phone": "+90 266 606 01 32",
+    "email": "rmt@rmtproje.com",
+    "website": "https://rmtproje.com/",
+    "services": {
+      "tr": "Endüstriyel otomasyon yazılımı, SCADA ve sistem entegrasyonu.",
+      "en": "Industrial automation software, SCADA and system integration.",
+      "sr": "Softver za industrijsku automatizaciju, SCADA i integracija sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rmtproje.com/images/projects/hasun/Hasun-1.jpg"
+  },
+  {
+    "name": "4A Medical",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Akyurt",
+    "location": "Balıkhisar Mah. Köyiçi Serpmeleri No:795, Akyurt, Ankara",
+    "phone": "+90 312 363 50 52",
+    "email": "info@4amedical.com",
+    "website": "https://4amedical.com/",
+    "services": {
+      "tr": "Sterilizasyon paketleme ve kontrol ürünleri, tıbbi sarf malzemeleri.",
+      "en": "Sterilization packaging and control products, medical consumables.",
+      "sr": "Proizvodi za pakovanje i kontrolu sterilizacije, medicinski potrošni materijal."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://4amedical.com/wp-content/uploads/2026/02/Fabrika-gorunum.webp"
+  },
+  {
+    "name": "İnmed Medical",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Batman",
+    "district": "Merkez",
+    "location": "Batman Organize Sanayi Bölgesi 1. Cad. No:23/1, Merkez, Batman",
+    "phone": "+90 488 502 02 02",
+    "email": "info@inmed.com.tr",
+    "website": "https://inmed.com.tr/",
+    "services": {
+      "tr": "Şırınga, iğne ve serum setleri üretimi.",
+      "en": "Manufactures syringes, needles and infusion sets.",
+      "sr": "Proizvodnja špriceva, igala i infuzionih setova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://inmed.com.tr/wp-content/uploads/2019/11/uc-parcali-800x600.jpg"
+  },
+  {
+    "name": "Dinamik Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Çekmeköy",
+    "location": "Kirazlıdere Mah. Kazım Karabekir Cad. Koç Sok. No:17, Çekmeköy, İstanbul",
+    "phone": "+90 216 232 26 89",
+    "email": "info@dinamikendustriyel.com",
+    "website": "https://www.dinamikendustriyel.com/",
+    "services": {
+      "tr": "Profesyonel mutfak projelendirme, ekipman tedariki ve montajı.",
+      "en": "Professional kitchen design, equipment supply and installation.",
+      "sr": "Projektovanje profesionalnih kuhinja, nabavka i montaža opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/a5df49_426100e6555c44f89b9c4164f8d33323~mv2.jpg/v1/fit/w_1920%2Ch_1442%2Cq_90%2Cenc_avif%2Cquality_auto/a5df49_426100e6555c44f89b9c4164f8d33323~mv2.jpg"
+  },
+  {
+    "name": "Emirhan Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Aydıntepe Mah. Yeşildere Cad. No:1, Tuzla, İstanbul",
+    "phone": "+90 216 493 73 71",
+    "email": "emirhan@emirhanmutfak.com.tr",
+    "website": "https://emirhanmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanı, özel paslanmaz imalat ve mutfak projeleri.",
+      "en": "Industrial kitchen equipment, custom stainless steel fabrication and kitchen projects.",
+      "sr": "Industrijska kuhinjska oprema, izrada od nerđajućeg čelika po meri i projekti kuhinja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emirhanmutfak.com/reference-images/uretim-tesisi.jpg"
+  },
+  {
+    "name": "Emeyinox",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Maltepe Mah. Çiftehavuzlar Cad. Maltepe Sanayi Çarşısı No:1/151, Zeytinburnu, İstanbul",
+    "phone": "+90 533 654 12 27",
+    "email": "info@emeyinox.com",
+    "website": "https://emeyinox.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak, paslanmaz ekipman ve servis üniteleri üretimi.",
+      "en": "Industrial kitchens, stainless steel equipment and serving units.",
+      "sr": "Industrijske kuhinje, oprema od nerđajućeg čelika i jedinice za posluživanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emeyinox.com/wp-content/uploads/2025/11/yemekservis.jpg"
+  },
+  {
+    "name": "TherMax · AML Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Barış Mah. 1801 Sok. No:12, Gebze, Kocaeli",
+    "phone": "+90 262 641 10 65",
+    "email": "info@ther-max.com.tr",
+    "website": "https://www.ther-max.com.tr/",
+    "services": {
+      "tr": "Otomotiv su pompası, termostat ve ilgili yedek parça üretimi.",
+      "en": "Automotive water pumps, thermostats and related spare parts.",
+      "sr": "Automobilske pumpe za vodu, termostati i povezani rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ther-max.com.tr/wp-content/uploads/2018/05/thermax_aml_exterior_1-1-1500x886.jpg"
+  },
+  {
+    "name": "Kartela Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Talatpaşa Mah. Fatih Sultan Mehmet Cad. No:3/1, Esenyurt, İstanbul",
+    "phone": "+90 531 583 01 55",
+    "email": "info@kartelamutfak.com",
+    "website": "https://kartelamutfak.com/",
+    "services": {
+      "tr": "Özel ölçü mutfak, banyo ve giyinme odası mobilyası üretimi.",
+      "en": "Custom kitchen, bathroom and dressing room furniture.",
+      "sr": "Izrada kuhinjskog, kupatilskog i garderobnog nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kartelamutfak.com/class/INNOVAEditor/assets/Buyukshowroom8.jpeg"
+  },
+  {
+    "name": "Ahşap Deco",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Büyükçekmece",
+    "location": "Çakmaklı Mah. Hadımköy Yolu Cad. No:55/B, Büyükçekmece, İstanbul",
+    "phone": "+90 533 304 11 83",
+    "email": "info@ahsapdeco.com",
+    "website": "https://ahsapdeco.com/",
+    "services": {
+      "tr": "Özel ahşap mobilya imalatı ve iç mekân dekorasyonu.",
+      "en": "Custom wooden furniture manufacturing and interior decoration.",
+      "sr": "Izrada drvenog nameštaja po meri i uređenje enterijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ahsapdeco.com/wp-content/uploads/2024/05/20220806_121433-scaled.jpg"
+  },
+  {
+    "name": "Palmiye Ahşap Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Yeşilce Mah. Göktürk Cad. Daim Sok. No:11/1, Kağıthane, İstanbul",
+    "phone": "+90 530 422 72 74",
+    "email": "palmiyemobilya2024@gmail.com",
+    "website": "https://palmiyeahsapdekorasyon.com/",
+    "services": {
+      "tr": "Özel üretim mobilya, ahşap kapı ve mağaza dekorasyonu.",
+      "en": "Custom furniture, wooden doors and retail interior fit-out.",
+      "sr": "Nameštaj po meri, drvena vrata i uređenje prodajnih prostora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://palmiyeahsapdekorasyon.com/media/2026/09/ahsap-mutfak-dolaplari-masif-mutfak-dolaplari-lake-mutfak-dolaplari-127-1200.webp"
   }
 ]
