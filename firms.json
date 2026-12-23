@@ -41169,5 +41169,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.burcanpolimer.com/FileUpload/bs631313/HeaderImages/crop/216364.jpg"
+  },
+  {
+    "name": "Çengel Orman Ürünleri",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Avcılar Mah. İskele Mevkii No:216, Edremit, Balıkesir",
+    "phone": "+90 507 873 75 00",
+    "email": "info@cengelormanurunleri.com",
+    "website": "https://www.cengelormanurunleri.com/",
+    "services": {
+      "tr": "Doğal ahşap masa, mobilya, dekoratif ahşap ürünler ve özel uygulamalar.",
+      "en": "Natural wood tables, furniture, decorative wood products and custom projects.",
+      "sr": "Stolovi od prirodnog drveta, nameštaj, dekorativni proizvodi i izrada po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cengelormanurunleri.com/wp-content/uploads/2018/03/WhatsApp-Image-2018-03-13-at-20.44.30-min.jpeg"
+  },
+  {
+    "name": "Sata Alüminyum",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Merkez Mah. Dumlupınar Cad. No:15/A, Kağıthane, İstanbul",
+    "phone": "+90 538 253 88 66",
+    "email": "iletisim@sataaluminyum.com.tr",
+    "website": "https://sataaluminyum.com.tr/",
+    "services": {
+      "tr": "Alüminyum doğrama, cam sistemleri ve cephe uygulamaları.",
+      "en": "Aluminium joinery, glazing systems and facade installations.",
+      "sr": "Aluminijumska stolarija, stakleni sistemi i fasadni radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sataaluminyum.com.tr/uploads/1782597422213-48441e6c-8bae-4046-bb88-1f1f9271dba8.jpe.jpg"
+  },
+  {
+    "name": "Zebre Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Balıkesir",
+    "district": "",
+    "location": "Balıkesir",
+    "phone": "+90 506 692 90 54",
+    "email": "info@zebre.com.tr",
+    "website": "https://www.zebre.com.tr/",
+    "services": {
+      "tr": "Tente, pergola, zip perde ve gölgelendirme sistemleri.",
+      "en": "Awnings, pergolas, zip blinds and shading systems.",
+      "sr": "Tende, pergole, zip roletne i sistemi za zasenjivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zebre.com.tr/wp-content/uploads/2025/01/zebre-galeri-4.jpg"
+  },
+  {
+    "name": "Zümrüt Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Aşkan Mah. Yeni Meram Cad. No:164/B, Meram, Konya",
+    "phone": "+90 507 790 41 67",
+    "email": "",
+    "website": "https://konyamedikal.tr/",
+    "services": {
+      "tr": "Medikal ürün, ortopedik destek ve hasta bakım ekipmanı satışı.",
+      "en": "Retail of medical products, orthopaedic supports and patient care equipment.",
+      "sr": "Prodaja medicinskih proizvoda, ortopedskih pomagala i opreme za negu pacijenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konyamedikal.tr/uploads/gallery_banner_2788129695.jpg"
+  },
+  {
+    "name": "Aktif Fason Kesim Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Önder Mah. Akçakale Cad. No:4/G, Siteler, Altındağ, Ankara",
+    "phone": "+90 533 148 71 13",
+    "email": "",
+    "website": "https://aktiffasonkesimmobilya.com/",
+    "services": {
+      "tr": "CNC fason kesim, özel ölçü mobilya ve mutfak dolabı imalatı.",
+      "en": "Contract CNC cutting, custom furniture and kitchen cabinet manufacturing.",
+      "sr": "Uslužno CNC sečenje, izrada nameštaja po meri i kuhinjskih elemenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aktiffasonkesimmobilya.com/wp-content/uploads/2026/04/659426136_18068246564363223_6965877894623555507_n.jpg"
+  },
+  {
+    "name": "Sivas Atabey Tur",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Pulur Mah. Atatürk Cad. Şoförler ve Otomobilciler Odası Binası No:84 Kat:4, Merkez, Sivas",
+    "phone": "+90 346 224 78 58",
+    "email": "",
+    "website": "https://www.sivasatabeytur.com/",
+    "services": {
+      "tr": "Öğrenci, personel ve turizm taşımacılığı, özel transfer hizmetleri.",
+      "en": "School, staff and tourist transport and private transfers.",
+      "sr": "Prevoz učenika, zaposlenih i turista i privatni transferi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sivasatabeytur.com/template/slider/slider_67bf6194e2617.png"
   }
 ]

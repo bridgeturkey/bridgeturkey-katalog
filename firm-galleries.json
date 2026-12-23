@@ -50649,5 +50649,101 @@
         "source": "https://www.burcanpolimer.com/?Syf=4&pt=Foto+Galeri"
       }
     ]
+  },
+  "cengel orman urunleri|cengelormanurunleri.com": {
+    "kind": "product",
+    "source": "https://www.cengelormanurunleri.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.cengelormanurunleri.com/wp-content/uploads/2018/03/WhatsApp-Image-2018-03-13-at-20.44.30-min.jpeg",
+        "source": "https://www.cengelormanurunleri.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.cengelormanurunleri.com/wp-content/uploads/2018/03/WhatsApp-Image-2018-03-13-at-20.44.33-min.jpeg",
+        "source": "https://www.cengelormanurunleri.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.cengelormanurunleri.com/wp-content/uploads/2018/03/WhatsApp-Image-2018-03-13-at-20.44.37-___.jpg",
+        "source": "https://www.cengelormanurunleri.com/foto-galeri/"
+      }
+    ]
+  },
+  "sata aluminyum|sataaluminyum.com.tr": {
+    "kind": "project",
+    "source": "https://sataaluminyum.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://sataaluminyum.com.tr/uploads/1782597422213-48441e6c-8bae-4046-bb88-1f1f9271dba8.jpe.jpg",
+        "source": "https://sataaluminyum.com.tr/projeler"
+      },
+      {
+        "src": "https://sataaluminyum.com.tr/uploads/1786115210371-5cdbeb63-c966-48a6-bd6c-6243643a5538.jpg",
+        "source": "https://sataaluminyum.com.tr/projeler"
+      },
+      {
+        "src": "https://sataaluminyum.com.tr/uploads/1782676574322-9d441c57-23a8-42f6-be3d-3128c020a13d.jpg",
+        "source": "https://sataaluminyum.com.tr/projeler"
+      }
+    ]
+  },
+  "zebre tente|zebre.com.tr": {
+    "kind": "project",
+    "source": "https://www.zebre.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.zebre.com.tr/wp-content/uploads/2025/01/zebre-galeri-4.jpg",
+        "source": "https://www.zebre.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.zebre.com.tr/wp-content/uploads/2025/01/zebre-galeri-5.jpg",
+        "source": "https://www.zebre.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.zebre.com.tr/wp-content/uploads/2025/01/zebre-galeri-6.jpg",
+        "source": "https://www.zebre.com.tr/galeri/"
+      }
+    ]
+  },
+  "zumrut medikal|konyamedikal.tr": {
+    "kind": "product",
+    "source": "https://konyamedikal.tr/sayfa-galeri",
+    "photos": [
+      {
+        "src": "https://konyamedikal.tr/uploads/gallery_banner_2788129695.jpg",
+        "source": "https://konyamedikal.tr/sayfa-galeri"
+      },
+      {
+        "src": "https://konyamedikal.tr/uploads/gallery_banner_2475920783.jpg",
+        "source": "https://konyamedikal.tr/sayfa-galeri"
+      }
+    ]
+  },
+  "aktif fason kesim mobilya|aktiffasonkesimmobilya.com": {
+    "kind": "project",
+    "source": "https://aktiffasonkesimmobilya.com/galeri/",
+    "photos": [
+      {
+        "src": "https://aktiffasonkesimmobilya.com/wp-content/uploads/2026/04/659426136_18068246564363223_6965877894623555507_n.jpg",
+        "source": "https://aktiffasonkesimmobilya.com/galeri/"
+      },
+      {
+        "src": "https://aktiffasonkesimmobilya.com/wp-content/uploads/2026/04/658846356_18068253437363223_3408211184855542026_n.jpg",
+        "source": "https://aktiffasonkesimmobilya.com/galeri/"
+      },
+      {
+        "src": "https://aktiffasonkesimmobilya.com/wp-content/uploads/2026/04/657828000_18068253527363223_3822695806913162869_n.jpg",
+        "source": "https://aktiffasonkesimmobilya.com/galeri/"
+      }
+    ]
+  },
+  "sivas atabey tur|sivasatabeytur.com": {
+    "kind": "project",
+    "source": "https://www.sivasatabeytur.com/",
+    "photos": [
+      {
+        "src": "https://www.sivasatabeytur.com/template/slider/slider_67bf6194e2617.png",
+        "source": "https://www.sivasatabeytur.com/"
+      }
+    ]
   }
 }
