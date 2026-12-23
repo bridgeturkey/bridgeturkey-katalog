@@ -40949,5 +40949,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://grafikreklam.com/wp-content/gallery/ga/IMG-20250313-WA0035.jpg"
+  },
+  {
+    "name": "Koçulu Peynircilik",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kars",
+    "district": "Merkez",
+    "location": "Artvin–Göle Yolu 47. km, Büyük Boğatepe Köyü, Merkez, Kars",
+    "phone": "+90 554 181 30 36",
+    "email": "info@koculuciftligi.com",
+    "website": "https://koculupeynircilik.com/",
+    "services": {
+      "tr": "Kars gravyeri ve yöresel peynir üretimi.",
+      "en": "Production of Kars gruyere and regional cheeses.",
+      "sr": "Proizvodnja karskog gruyère sira i regionalnih sireva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://koculupeynircilik.com/wp-content/uploads/2020/07/IMG_8066-1-scaled.jpg"
+  },
+  {
+    "name": "Atabey Doğal Süt Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kars",
+    "district": "Sarıkamış",
+    "location": "Tepe Mah. Şehit Kemal Mutlu Cad. No:255, Sarıkamış, Kars",
+    "phone": "+90 474 413 74 60",
+    "email": "bilgi@atabeysut.com",
+    "website": "https://www.atabeysut.com/",
+    "services": {
+      "tr": "Kars kaşarı ve yöresel süt ürünleri üretimi ve satışı.",
+      "en": "Production and sale of Kars kashar cheese and regional dairy products.",
+      "sr": "Proizvodnja i prodaja kašar sira iz Karsa i regionalnih mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atabeysut.com/image/cache/catalog/urunler/IMG_6337-550x550w.jpeg"
+  },
+  {
+    "name": "Truva Büro",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Yenibosna Merkez Mah. Hafız Burhan Sok. No:13/1, Bahçelievler, İstanbul",
+    "phone": "+90 212 651 71 78",
+    "email": "info@truvaburo.com",
+    "website": "https://www.truvaburo.com/tr/anasayfa",
+    "services": {
+      "tr": "Kurumsal teknoloji tedariki, yazıcı ve toner satışı, teknik destek.",
+      "en": "Corporate IT supply, printers, toner and technical support.",
+      "sr": "Nabavka poslovne IT opreme, štampača, tonera i tehnička podrška."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.truvaburo.com/img/gallery/3.jpg"
+  },
+  {
+    "name": "Ar-Net Bilişim Sistemleri",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Kızılırmak Mah. Dumlupınar Blv. NextLevel No:3/A İç Kapı No:10, Çankaya, Ankara",
+    "phone": "+90 507 841 80 75",
+    "email": "bilgi@ar-net.com.tr",
+    "website": "https://www.ar-net.com.tr/",
+    "services": {
+      "tr": "Veri merkezi, ağ altyapısı ve yapısal kablolama hizmetleri.",
+      "en": "Data centre, network infrastructure and structured cabling services.",
+      "sr": "Usluge data centara, mrežne infrastrukture i strukturnog kabliranja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ar-net.com.tr/wp-content/uploads/2022/10/Arnet-hizmet-kategori14.png"
+  },
+  {
+    "name": "Hedef Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Orhangazi Mah. Vatan Cad. No:54, Pendik, İstanbul",
+    "phone": "+90 532 399 92 15",
+    "email": "info@hedefnakliyat.com",
+    "website": "https://www.hedefnakliyat.com/",
+    "services": {
+      "tr": "Ev ve ofis taşımacılığı, şehirler arası nakliye ve asansörlü taşıma.",
+      "en": "Household and office moving, intercity transport and lift-assisted moving.",
+      "sr": "Selidbe stanova i kancelarija, međugradski prevoz i selidbe uz lift."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hedefnakliyat.com/images/pages/gallery-6.webp"
   }
 ]

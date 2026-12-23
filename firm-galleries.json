@@ -50455,5 +50455,95 @@
         "source": "https://grafikreklam.com/galeri/"
       }
     ]
+  },
+  "koculu peynircilik|koculupeynircilik.com": {
+    "kind": "product",
+    "source": "https://koculupeynircilik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://koculupeynircilik.com/wp-content/uploads/2020/07/IMG_8066-1-scaled.jpg",
+        "source": "https://koculupeynircilik.com/galeri/"
+      },
+      {
+        "src": "https://koculupeynircilik.com/wp-content/uploads/2020/07/Eski-Kars-Ka%C5%9Far%C4%B1-b%C3%BCy%C3%BCk-3-1.jpg",
+        "source": "https://koculupeynircilik.com/galeri/"
+      },
+      {
+        "src": "https://koculupeynircilik.com/wp-content/uploads/2020/07/8-1.png",
+        "source": "https://koculupeynircilik.com/galeri/"
+      }
+    ]
+  },
+  "atabey dogal sut urunleri|atabeysut.com": {
+    "kind": "product",
+    "source": "https://www.atabeysut.com/teker-eski-kasar-55-kg-cbtk0125",
+    "photos": [
+      {
+        "src": "https://www.atabeysut.com/image/cache/catalog/urunler/IMG_6337-550x550w.jpeg",
+        "source": "https://www.atabeysut.com/teker-eski-kasar-55-kg-cbtk0125"
+      },
+      {
+        "src": "https://www.atabeysut.com/image/cache/catalog/urunler/atabey-tekerlek-eski-kasar-peyniri-kars-ardahan-eski-kasar-550x550.png",
+        "source": "https://www.atabeysut.com/teker-eski-kasar-55-kg-cbtk0125"
+      },
+      {
+        "src": "https://www.atabeysut.com/image/cache/catalog/urunler/1000x1000_thumb_0001_3-550x550.jpg",
+        "source": "https://www.atabeysut.com/teker-eski-kasar-55-kg-cbtk0125"
+      }
+    ]
+  },
+  "truva buro|truvaburo.com": {
+    "kind": "project",
+    "source": "https://www.truvaburo.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.truvaburo.com/img/gallery/3.jpg",
+        "source": "https://www.truvaburo.com/tr/galeri"
+      },
+      {
+        "src": "https://www.truvaburo.com/img/gallery/1.jpg",
+        "source": "https://www.truvaburo.com/tr/galeri"
+      },
+      {
+        "src": "https://www.truvaburo.com/img/gallery/4.jpg",
+        "source": "https://www.truvaburo.com/tr/galeri"
+      }
+    ]
+  },
+  "ar-net bilisim sistemleri|ar-net.com.tr": {
+    "kind": "project",
+    "source": "https://www.ar-net.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.ar-net.com.tr/wp-content/uploads/2022/10/Arnet-hizmet-kategori14.png",
+        "source": "https://www.ar-net.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.ar-net.com.tr/wp-content/uploads/2022/10/Arnet-hizmet-kategori7.png",
+        "source": "https://www.ar-net.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.ar-net.com.tr/wp-content/uploads/2022/10/Arnet-hizmet-kategori6.png",
+        "source": "https://www.ar-net.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "hedef nakliyat|hedefnakliyat.com": {
+    "kind": "project",
+    "source": "https://www.hedefnakliyat.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.hedefnakliyat.com/images/pages/gallery-6.webp",
+        "source": "https://www.hedefnakliyat.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.hedefnakliyat.com/images/content/galeri-istanbul-evden-eve-nakliyat-3.webp",
+        "source": "https://www.hedefnakliyat.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.hedefnakliyat.com/images/content/galeri-istanbul-evden-eve-nakliyat-9.webp",
+        "source": "https://www.hedefnakliyat.com/foto-galeri/"
+      }
+    ]
   }
 }
