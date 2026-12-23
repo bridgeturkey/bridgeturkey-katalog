@@ -41769,5 +41769,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://benarma.com/content/thumb/1110x1110/whatsapp-i-d589b4bf.jpeg"
+  },
+  {
+    "name": "MG Su Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Adıyaman",
+    "district": "Sincik",
+    "location": "Karaman Mah. Karşıyaka Küme Evleri No:24/1, Sincik, Adıyaman",
+    "phone": "+90 538 270 44 90",
+    "email": "info@mgsutekstil.com",
+    "website": "https://mgsutekstil.com/",
+    "services": {
+      "tr": "Erkek gömlek, kravat ve aksesuar üretimi; kesim, dikim ve paketleme.",
+      "en": "Men’s shirts, ties and accessories; cutting, sewing and packaging.",
+      "sr": "Proizvodnja muških košulja, kravata i dodataka; krojenje, šivenje i pakovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mgsutekstil.com/images/tarihce1.webp"
+  },
+  {
+    "name": "Sur Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Köşklü Çeşme Mah. Yeni Bağdat Cad. No:210/A, Gebze, Kocaeli",
+    "phone": "+90 262 606 07 15",
+    "email": "",
+    "website": "https://surreklam.com/",
+    "services": {
+      "tr": "Fabrika cephe tabelaları, kutu harf, yönlendirme, dijital baskı ve araç kaplama.",
+      "en": "Factory façade signs, channel letters, wayfinding, digital printing and vehicle wraps.",
+      "sr": "Reklamne table za fabrike, reljefna slova, putokazi, digitalna štampa i oblepljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://surreklam.com/wp-content/uploads/2024/07/WhatsApp-Image-2024-07-01-at-15.05.30.jpeg"
+  },
+  {
+    "name": "Form Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Üçevler Mah. 6. Cad. No:17 B Blok No:5, Nilüfer, Bursa",
+    "phone": "+90 530 220 23 87",
+    "email": "",
+    "website": "https://formotomotiv.com.tr/",
+    "services": {
+      "tr": "Honda araç bakım ve onarımı, arıza tespiti ve yedek parça.",
+      "en": "Honda vehicle maintenance and repair, diagnostics and spare parts.",
+      "sr": "Održavanje i popravka Honda vozila, dijagnostika i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://formotomotiv.com.tr/wp-content/uploads/2026/12/form-otomotiv-foto-22.webp"
+  },
+  {
+    "name": "Lutuf Mensucat",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Eyüp Sultan Mah. Doğu Çevre Yolu Blv. A Blok No:2/2A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 44 80",
+    "email": "info@lutufmensucat.com.tr",
+    "website": "https://www.lutufmensucat.com.tr/tr/",
+    "services": {
+      "tr": "Hambezi ve dokuma kumaş üretimi.",
+      "en": "Greige and woven fabric production.",
+      "sr": "Proizvodnja sirovih i tkanih tekstilnih materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lutufmensucat.com.tr/images/galeri/lutuf_mensucat_dokuma_01.jpg"
+  },
+  {
+    "name": "Kerem Moda",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Beylikdüzü OSB Mah. Çiğdem Cad. No:3/A B Blok, Beylikdüzü, İstanbul",
+    "phone": "+90 212 876 65 92",
+    "email": "info@keremmoda.com.tr",
+    "website": "https://keremmoda.com.tr/",
+    "services": {
+      "tr": "Kadın, erkek ve çocuk hazır giyim üretimi.",
+      "en": "Ready-to-wear clothing manufacturing for women, men and children.",
+      "sr": "Proizvodnja konfekcije za žene, muškarce i decu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://keremmoda.com.tr/wp-content/uploads/2022/04/Keremmoda_190.jpg"
+  },
+  {
+    "name": "Özkara Konsept",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Mimarsinan OSB 13. Cad. No:16, Melikgazi, Kayseri",
+    "phone": "+90 850 308 66 38",
+    "email": "info@ozkarakonsept.com.tr",
+    "website": "https://www.ozkarakonsept.com.tr/",
+    "services": {
+      "tr": "Dış mekân fanus ve tünel kapama sistemleri, havuz kapamaları ve projeye özel yapılar.",
+      "en": "Outdoor dome and tunnel enclosures, pool covers and bespoke structures.",
+      "sr": "Kupole i tunelski sistemi za spoljne prostore, pokrivanje bazena i objekti po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozkarakonsept.com.tr/image/ozkara-tunel-revize-03.jpeg"
   }
 ]

@@ -51169,5 +51169,113 @@
         "source": "https://benarma.com/hakkimizda"
       }
     ]
+  },
+  "mg su tekstil|mgsutekstil.com": {
+    "kind": "project",
+    "source": "https://mgsutekstil.com/galeri",
+    "photos": [
+      {
+        "src": "https://mgsutekstil.com/images/tarihce1.webp",
+        "source": "https://mgsutekstil.com/hakkimizda"
+      },
+      {
+        "src": "https://mgsutekstil.com/images/galeri1.webp",
+        "source": "https://mgsutekstil.com/galeri"
+      },
+      {
+        "src": "https://mgsutekstil.com/images/tarihce2.webp",
+        "source": "https://mgsutekstil.com/hakkimizda"
+      }
+    ]
+  },
+  "sur reklam|surreklam.com": {
+    "kind": "project",
+    "source": "https://surreklam.com/fotograf-galeri/",
+    "photos": [
+      {
+        "src": "https://surreklam.com/wp-content/uploads/2024/07/WhatsApp-Image-2024-07-01-at-15.05.30.jpeg",
+        "source": "https://surreklam.com/fotograf-galeri/"
+      },
+      {
+        "src": "https://surreklam.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-08-at-12.40.32-1.jpeg",
+        "source": "https://surreklam.com/fotograf-galeri/"
+      },
+      {
+        "src": "https://surreklam.com/wp-content/uploads/2023/11/WhatsApp-Image-2023-08-11-at-09.59.50.jpeg",
+        "source": "https://surreklam.com/fotograf-galeri/"
+      }
+    ]
+  },
+  "form otomotiv|formotomotiv.com.tr": {
+    "kind": "project",
+    "source": "https://formotomotiv.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://formotomotiv.com.tr/wp-content/uploads/2026/12/form-otomotiv-foto-22.webp",
+        "source": "https://formotomotiv.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://formotomotiv.com.tr/wp-content/uploads/2026/12/form-otomotiv-foto-2.webp",
+        "source": "https://formotomotiv.com.tr/"
+      },
+      {
+        "src": "https://formotomotiv.com.tr/wp-content/uploads/2026/12/form-otomotiv-foto-4.webp",
+        "source": "https://formotomotiv.com.tr/"
+      }
+    ]
+  },
+  "lutuf mensucat|lutufmensucat.com.tr": {
+    "kind": "project",
+    "source": "https://www.lutufmensucat.com.tr/tr/galeri.php",
+    "photos": [
+      {
+        "src": "https://www.lutufmensucat.com.tr/images/galeri/lutuf_mensucat_dokuma_01.jpg",
+        "source": "https://www.lutufmensucat.com.tr/tr/galeri.php"
+      },
+      {
+        "src": "https://www.lutufmensucat.com.tr/images/galeri/lutuf_mensucat_dokuma_04.jpg",
+        "source": "https://www.lutufmensucat.com.tr/tr/galeri.php"
+      },
+      {
+        "src": "https://www.lutufmensucat.com.tr/images/galeri/lutuf_mensucat_dokuma_13.jpg",
+        "source": "https://www.lutufmensucat.com.tr/tr/galeri.php"
+      }
+    ]
+  },
+  "kerem moda|keremmoda.com.tr": {
+    "kind": "project",
+    "source": "https://keremmoda.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://keremmoda.com.tr/wp-content/uploads/2022/04/Keremmoda_190.jpg",
+        "source": "https://keremmoda.com.tr/uretim/"
+      },
+      {
+        "src": "https://keremmoda.com.tr/wp-content/uploads/2022/04/Keremmoda_051.jpg",
+        "source": "https://keremmoda.com.tr/uretim/"
+      },
+      {
+        "src": "https://keremmoda.com.tr/wp-content/uploads/2022/04/Keremmoda_241.jpg",
+        "source": "https://keremmoda.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "ozkara konsept|ozkarakonsept.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozkarakonsept.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.ozkarakonsept.com.tr/image/ozkara-tunel-revize-03.jpeg",
+        "source": "https://www.ozkarakonsept.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ozkarakonsept.com.tr/image/ozkara-tunel-ek-14.jpeg",
+        "source": "https://www.ozkarakonsept.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ozkarakonsept.com.tr/image/otel-gercek-uygulama-01-scaled.jpg",
+        "source": "https://www.ozkarakonsept.com.tr/galeri/"
+      }
+    ]
   }
 }
