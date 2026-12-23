@@ -51277,5 +51277,107 @@
         "source": "https://www.ozkarakonsept.com.tr/galeri/"
       }
     ]
+  },
+  "kesra elektrik|kesra.com.tr": {
+    "kind": "product",
+    "source": "https://kesra.com.tr/gallery/image",
+    "photos": [
+      {
+        "src": "https://kesra.com.tr/public/uploads/products/JsfA6GlmCC.jpg",
+        "source": "https://kesra.com.tr/"
+      },
+      {
+        "src": "https://kesra.com.tr/public/uploads/banks/ZufftB7MpC4zU.jpg",
+        "source": "https://kesra.com.tr/gallery/image"
+      }
+    ]
+  },
+  "ats pano|atsadana.com.tr": {
+    "kind": "product",
+    "source": "https://atsadana.com.tr/",
+    "photos": [
+      {
+        "src": "https://atsadana.com.tr/asset/files/sertifikalar/dikili-moduler-tip-dahili-pano.jpg",
+        "source": "https://atsadana.com.tr/"
+      },
+      {
+        "src": "https://atsadana.com.tr/asset/files/sertifikalar/piyano-panolar_alhj78ylcd.jpg",
+        "source": "https://atsadana.com.tr/"
+      }
+    ]
+  },
+  "mirmaksan|mirmaksan.com.tr": {
+    "kind": "project",
+    "source": "https://mirmaksan.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://mirmaksan.com.tr/wp-content/uploads/2023/12/galeri-1-scaled.jpg",
+        "source": "https://mirmaksan.com.tr/galeri/"
+      },
+      {
+        "src": "https://mirmaksan.com.tr/wp-content/uploads/2023/12/galeri-7-scaled.jpg",
+        "source": "https://mirmaksan.com.tr/galeri/"
+      }
+    ]
+  },
+  "akgun elektrik|akgun-elektrik.com.tr": {
+    "kind": "project",
+    "source": "https://akgun-elektrik.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://akgun-elektrik.com.tr/images/history/9.png",
+        "source": "https://akgun-elektrik.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://akgun-elektrik.com.tr/images/history/10.png",
+        "source": "https://akgun-elektrik.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "stalo muhendislik|stalo.com.tr": {
+    "kind": "project",
+    "source": "https://www.stalo.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://www.stalo.com.tr/assets/img/news/ofis.webp",
+        "source": "https://www.stalo.com.tr/"
+      },
+      {
+        "src": "https://www.stalo.com.tr/assets/img/news/liftex-detay-3.webp",
+        "source": "https://www.stalo.com.tr/"
+      }
+    ]
+  },
+  "tolmed medikal|tolmed.com.tr": {
+    "kind": "product",
+    "source": "https://www.tolmed.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.tolmed.com.tr/images/urunler/d41d8cd98f00b204e9800998ecf8427e7.jpg",
+        "source": "https://www.tolmed.com.tr/"
+      },
+      {
+        "src": "https://www.tolmed.com.tr/images/urunler/ea330efcc6213a2dab853c9b60459c4a.jpeg",
+        "source": "https://www.tolmed.com.tr/"
+      }
+    ]
+  },
+  "erdogan torna|erdogantorna.com.tr": {
+    "kind": "product",
+    "source": "https://erdogantorna.com.tr/",
+    "photos": [
+      {
+        "src": "https://erdogantorna.com.tr/upload/20190919__4203760028.JPG",
+        "source": "https://erdogantorna.com.tr/"
+      },
+      {
+        "src": "https://erdogantorna.com.tr/upload/webcizgisiCom18.09.2025_21.44.06_JNi5z.JPG",
+        "source": "https://erdogantorna.com.tr/"
+      },
+      {
+        "src": "https://erdogantorna.com.tr/upload/webcizgisiCom21.08.2025_07.44.10_kDQbZ.JPG",
+        "source": "https://erdogantorna.com.tr/"
+      }
+    ]
   }
 }

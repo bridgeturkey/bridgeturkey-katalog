@@ -41889,5 +41889,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ozkarakonsept.com.tr/image/ozkara-tunel-revize-03.jpeg"
+  },
+  {
+    "name": "Kesra Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Ova Mah. Tekel Cad. 44374 Sok. Modern Sanayi Sitesi C Blok No:7/AK, Seyhan, Adana",
+    "phone": "+90 533 207 69 66",
+    "email": "info@kesra.com.tr",
+    "website": "https://kesra.com.tr/",
+    "services": {
+      "tr": "Alçak gerilim pano imalatı, elektrik malzemesi tedariki ve projelendirme.",
+      "en": "Low-voltage panel manufacturing, electrical supplies and project design.",
+      "sr": "Proizvodnja niskonaponskih ormara, elektro materijal i projektovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kesra.com.tr/public/uploads/products/JsfA6GlmCC.jpg"
+  },
+  {
+    "name": "ATS Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Yeşiloba Mah. 46247 Sok. Orta Ölçekli Sanayi Sitesi No:14/A, Seyhan, Adana",
+    "phone": "+90 507 615 60 90",
+    "email": "info@atsadana.com.tr",
+    "website": "https://atsadana.com.tr/",
+    "services": {
+      "tr": "Endüstriyel elektrik panoları, şantiye panoları ve kablo kanalları imalatı.",
+      "en": "Industrial electrical panels, construction-site panels and cable trays.",
+      "sr": "Proizvodnja industrijskih razvodnih ormara, gradilišnih ormara i kablovskih kanala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atsadana.com.tr/asset/files/sertifikalar/dikili-moduler-tip-dahili-pano.jpg"
+  },
+  {
+    "name": "Mirmaksan",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Çalı Sanayi Bölgesi 3.410 Sok. No:11, Nilüfer, Bursa",
+    "phone": "+90 224 216 17 39",
+    "email": "mirmaksan@mirmaksan.com.tr",
+    "website": "https://mirmaksan.com.tr/",
+    "services": {
+      "tr": "CNC talaşlı imalat, taşlama, kaynak ve özel metal parçalar.",
+      "en": "CNC machining, grinding, welding and custom metal parts.",
+      "sr": "CNC obrada, brušenje, zavarivanje i metalni delovi po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mirmaksan.com.tr/wp-content/uploads/2023/12/galeri-1-scaled.jpg"
+  },
+  {
+    "name": "Akgün Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Balıkesir",
+    "district": "Bandırma",
+    "location": "600 Evler Mah. 2118 Sok. No:5, Bandırma, Balıkesir",
+    "phone": "+90 266 721 04 83",
+    "email": "info@akgun-elektrik.com.tr",
+    "website": "https://akgun-elektrik.com.tr/",
+    "services": {
+      "tr": "Elektrik mühendisliği, pano imalatı, fabrika elektrik tesisatı ve elektrik malzemeleri.",
+      "en": "Electrical engineering, panel manufacturing, factory wiring and electrical supplies.",
+      "sr": "Elektroinženjering, proizvodnja razvodnih ormara, industrijske instalacije i elektro materijal."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akgun-elektrik.com.tr/images/history/9.png"
+  },
+  {
+    "name": "Stalo Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "30 Ağustos Zafer Mah. Mimar Sinan Cad. No:8/12, Kayapa, Nilüfer, Bursa",
+    "phone": "+90 224 606 00 44",
+    "email": "info@stalo.com.tr",
+    "website": "https://www.stalo.com.tr/",
+    "services": {
+      "tr": "Endüstriyel kaldırma sistemleri, servo manipülatörler ve otomasyon çözümleri.",
+      "en": "Industrial lifting systems, servo manipulators and automation solutions.",
+      "sr": "Industrijski sistemi za podizanje, servo manipulatori i automatizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.stalo.com.tr/assets/img/news/ofis.webp"
+  },
+  {
+    "name": "Tolmed Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ostim OSB Mah. Örnek Sanayi Sitesi 1262. Cad. No:5, Yenimahalle, Ankara",
+    "phone": "+90 312 472 22 99",
+    "email": "info@tolmed.com.tr",
+    "website": "https://www.tolmed.com.tr/",
+    "services": {
+      "tr": "Omurga stabilizasyon sistemleri ve cerrahi el aleti setleri üretimi.",
+      "en": "Spinal stabilization systems and surgical instrument sets.",
+      "sr": "Proizvodnja sistema za stabilizaciju kičme i setova hirurških instrumenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tolmed.com.tr/images/urunler/d41d8cd98f00b204e9800998ecf8427e7.jpg"
+  },
+  {
+    "name": "Erdoğan Torna",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Şabanoğlu Mah. 72. Sok. No:1205/18, Tekkeköy, Samsun",
+    "phone": "+90 532 333 33 64",
+    "email": "info@erdogantorna.com.tr",
+    "website": "https://erdogantorna.com.tr/",
+    "services": {
+      "tr": "Torna, özel kalıp ve sanayi makineleri yedek parça imalatı.",
+      "en": "Turning, custom molds and industrial machine spare parts.",
+      "sr": "Strugarska obrada, kalupi po meri i rezervni delovi industrijskih mašina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erdogantorna.com.tr/upload/20190919__4203760028.JPG"
   }
 ]
