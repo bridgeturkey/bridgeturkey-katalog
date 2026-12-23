@@ -41049,5 +41049,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.hedefnakliyat.com/images/pages/gallery-6.webp"
+  },
+  {
+    "name": "Marka Çelik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Düzce",
+    "district": "Kaynaşlı",
+    "location": "Yenidoğan Mevkii 116. Sok. No:3, Üçköprü Köyü, Kaynaşlı, Düzce",
+    "phone": "+90 380 548 86 44",
+    "email": "",
+    "website": "https://markacelik.com.tr/",
+    "services": {
+      "tr": "Yapısal çelik konstrüksiyon imalatı ve montajı.",
+      "en": "Structural steel fabrication and installation.",
+      "sr": "Izrada i montaža čeličnih konstrukcija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://markacelik.com.tr/upload/whatsapp_image_2025-04-13_at_5-03-16_pm_3.jpg"
+  },
+  {
+    "name": "YG Mimarlık & Mobilya",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Antalya",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 1. Kısım 1. Tevsiye Alanı 10. Cad. No:4, Merkez, Antalya",
+    "phone": "+90 242 502 43 45",
+    "email": "info@ygmimarlikmobilya.com.tr",
+    "website": "https://www.ygmimarlikmobilya.com.tr/",
+    "services": {
+      "tr": "Mimari ve iç mimari proje, uygulama ve özel mobilya üretimi.",
+      "en": "Architectural and interior design, implementation and custom furniture production.",
+      "sr": "Arhitektonsko projektovanje, dizajn enterijera, izvođenje i izrada nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ygmimarlikmobilya.com.tr/images/w1400_h1000_zc1_at__sG3fqCijh5ndW8V2yNSQ9YegE0kzo6TZ.jpg"
+  },
+  {
+    "name": "Done Mensucat",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Onikişubat",
+    "location": "Organize Sanayi Bölgesi 3. Cad. No:5, Onikişubat, Kahramanmaraş",
+    "phone": "+90 344 257 93 20",
+    "email": "info@donemensucat.com.tr",
+    "website": "https://www.donemensucat.com.tr/",
+    "services": {
+      "tr": "İplik üretimi.",
+      "en": "Yarn manufacturing.",
+      "sr": "Proizvodnja pređe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.donemensucat.com.tr/data/image/block/setting/200/4-tr-big.jpg"
+  },
+  {
+    "name": "3A Mekanik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Güvenevler Mah. 29023 No’lu Cad. No:55, Şehitkamil, Gaziantep",
+    "phone": "+90 532 633 78 76",
+    "email": "info@3amekanik.com.tr",
+    "website": "https://www.3amekanik.com.tr/",
+    "services": {
+      "tr": "Mekanik tesisat, ısıtma, soğutma ve havalandırma projeleri.",
+      "en": "Mechanical installations, heating, cooling and ventilation projects.",
+      "sr": "Mašinske instalacije, projekti grejanja, hlađenja i ventilacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.3amekanik.com.tr/tema/genel/uploads/projeler/diger/e2.webp"
+  },
+  {
+    "name": "Medikal Tarım",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Nuri Has Mah. Güneş Sok. No:11, Melikgazi, Kayseri",
+    "phone": "+90 352 222 45 53",
+    "email": "info@demirmedikal.com.tr",
+    "website": "https://www.medikaltarim.com/",
+    "services": {
+      "tr": "Elma yetiştiriciliği, depolama, tasnif ve paketleme.",
+      "en": "Apple growing, storage, sorting and packing.",
+      "sr": "Uzgoj jabuka, skladištenje, sortiranje i pakovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.medikaltarim.com/images/content/gallery/bahce-10.jpg"
+  },
+  {
+    "name": "Burcan Polimer",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Üçevler Mah. Niltim Ticaret Merkezi 70. Sok. No:171/I, Nilüfer, Bursa",
+    "phone": "+90 533 419 90 66",
+    "email": "",
+    "website": "https://www.burcanpolimer.com/",
+    "services": {
+      "tr": "Hotmelt yapıştırıcı, EVA laminasyon ve medikal amaçlı film üretimi.",
+      "en": "Manufacture of hot-melt adhesive, EVA lamination and medical-purpose films.",
+      "sr": "Proizvodnja hot-melt lepljivih, EVA laminacionih i filmova za medicinsku namenu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.burcanpolimer.com/FileUpload/bs631313/HeaderImages/crop/216364.jpg"
   }
 ]

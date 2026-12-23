@@ -50545,5 +50545,113 @@
         "source": "https://www.hedefnakliyat.com/foto-galeri/"
       }
     ]
+  },
+  "marka celik|markacelik.com.tr": {
+    "kind": "project",
+    "source": "https://www.markacelik.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://markacelik.com.tr/upload/whatsapp_image_2025-04-13_at_5-03-16_pm_3.jpg",
+        "source": "https://www.markacelik.com.tr/projeler"
+      },
+      {
+        "src": "https://markacelik.com.tr/upload/tunc_et/whatsapp_image_2025-08-14_at_8-37-22_am_1.jpg",
+        "source": "https://www.markacelik.com.tr/projeler"
+      },
+      {
+        "src": "https://markacelik.com.tr/upload/ys-arm/yn1.jpg",
+        "source": "https://www.markacelik.com.tr/projeler"
+      }
+    ]
+  },
+  "yg mimarlik & mobilya|ygmimarlikmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://www.ygmimarlikmobilya.com.tr/tr/projelerimiz",
+    "photos": [
+      {
+        "src": "https://www.ygmimarlikmobilya.com.tr/images/w1400_h1000_zc1_at__sG3fqCijh5ndW8V2yNSQ9YegE0kzo6TZ.jpg",
+        "source": "https://www.ygmimarlikmobilya.com.tr/tr/projelerimiz"
+      },
+      {
+        "src": "https://www.ygmimarlikmobilya.com.tr/images/w1400_h1000_zc1_at__ZUJ1REC7qyKx9GMB3W0tve8OXglnb6Ns.jpg",
+        "source": "https://www.ygmimarlikmobilya.com.tr/tr/projelerimiz"
+      },
+      {
+        "src": "https://www.ygmimarlikmobilya.com.tr/images/w1400_h1000_zc1_at__L0fzpEgnwj2kt5CsIavoDQrP7Km9T1ch.JPG",
+        "source": "https://www.ygmimarlikmobilya.com.tr/tr/projelerimiz"
+      }
+    ]
+  },
+  "done mensucat|donemensucat.com.tr": {
+    "kind": "product",
+    "source": "https://www.donemensucat.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.donemensucat.com.tr/data/image/block/setting/200/4-tr-big.jpg",
+        "source": "https://www.donemensucat.com.tr/"
+      },
+      {
+        "src": "https://www.donemensucat.com.tr/data/image/block/setting/200/1-tr-big.jpg",
+        "source": "https://www.donemensucat.com.tr/"
+      },
+      {
+        "src": "https://www.donemensucat.com.tr/data/image/block/setting/200/6-tr-small.jpg",
+        "source": "https://www.donemensucat.com.tr/"
+      }
+    ]
+  },
+  "3a mekanik|3amekanik.com.tr": {
+    "kind": "project",
+    "source": "https://www.3amekanik.com.tr/proje/adana-erkan-koleji",
+    "photos": [
+      {
+        "src": "https://www.3amekanik.com.tr/tema/genel/uploads/projeler/diger/e2.webp",
+        "source": "https://www.3amekanik.com.tr/proje/adana-erkan-koleji"
+      },
+      {
+        "src": "https://www.3amekanik.com.tr/tema/genel/uploads/projeler/diger/e1.jpg",
+        "source": "https://www.3amekanik.com.tr/proje/adana-erkan-koleji"
+      },
+      {
+        "src": "https://www.3amekanik.com.tr/tema/genel/uploads/projeler/diger/e3.webp",
+        "source": "https://www.3amekanik.com.tr/proje/adana-erkan-koleji"
+      }
+    ]
+  },
+  "medikal tarim|medikaltarim.com": {
+    "kind": "product",
+    "source": "https://www.medikaltarim.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://www.medikaltarim.com/images/content/gallery/bahce-10.jpg",
+        "source": "https://www.medikaltarim.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.medikaltarim.com/images/content/gallery/bahce-03.jpg",
+        "source": "https://www.medikaltarim.com/foto-galeri.html"
+      },
+      {
+        "src": "https://www.medikaltarim.com/images/content/gallery/bahce-09.jpg",
+        "source": "https://www.medikaltarim.com/foto-galeri.html"
+      }
+    ]
+  },
+  "burcan polimer|burcanpolimer.com": {
+    "kind": "product",
+    "source": "https://www.burcanpolimer.com/?Syf=4&pt=Foto+Galeri",
+    "photos": [
+      {
+        "src": "https://www.burcanpolimer.com/FileUpload/bs631313/HeaderImages/crop/216364.jpg",
+        "source": "https://www.burcanpolimer.com/?Syf=4&pt=Foto+Galeri"
+      },
+      {
+        "src": "https://www.burcanpolimer.com/FileUpload/bs631313/HeaderImages/crop/338660.jpg",
+        "source": "https://www.burcanpolimer.com/?Syf=4&pt=Foto+Galeri"
+      },
+      {
+        "src": "https://www.burcanpolimer.com/FileUpload/bs631313/HeaderImages/crop/216366.jpg",
+        "source": "https://www.burcanpolimer.com/?Syf=4&pt=Foto+Galeri"
+      }
+    ]
   }
 }
