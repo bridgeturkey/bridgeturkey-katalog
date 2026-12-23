@@ -43869,5 +43869,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.mahirplastik.com.tr/images/fabrika2.jpg"
+  },
+  {
+    "name": "Tokat Anka Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Tokat",
+    "district": "Merkez",
+    "location": "Bedestenlioğlu OSB Mah. 6. Cad. No:29, Merkez, Tokat",
+    "phone": "+90 552 886 60 02",
+    "email": "iletisim@ankagida.com.tr",
+    "website": "https://www.ankagida.com.tr/",
+    "services": {
+      "tr": "Gıda ürünleri dağıtımı ve toptan tedarik.",
+      "en": "Food distribution and wholesale supply.",
+      "sr": "Distribucija i veleprodajno snabdevanje prehrambenim proizvodima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ankagida.com.tr/images/banner/202577-3QKRODCS46C116G-img-20250704-wa0008.JPG"
+  },
+  {
+    "name": "Sanat Grup Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 27. Cad. No:2/B, Merkez, Karaman",
+    "phone": "+90 546 793 76 25",
+    "email": "info@sanatgrup.com",
+    "website": "https://www.sanatgrup.com/",
+    "services": {
+      "tr": "Meyve ambalajları, viyol ve köşebent üretimi ve ambalaj tedariki.",
+      "en": "Fruit packaging, tray and corner protector manufacturing and supply.",
+      "sr": "Proizvodnja i snabdevanje ambalažom za voće, podloškama i ugaonim zaštitama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sanatgrup.com/wp-content/uploads/2023/10/Sanat-Grup-Ambalaj-Ofis.jpg?id=4288"
+  },
+  {
+    "name": "Mustaş Makine İnşaat",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Yaka Mah. Yaka Cad. No:166, Meram, Konya",
+    "phone": "+90 545 665 70 30",
+    "email": "info@mustasmakineinsaat.com",
+    "website": "https://www.mustasmakineinsaat.com/",
+    "services": {
+      "tr": "Çiftlik ekipmanları, sağım sistemleri ve tarımsal tesis kurulumu.",
+      "en": "Farm equipment, milking systems and agricultural facility installation.",
+      "sr": "Oprema za farme, sistemi za mužu i izgradnja poljoprivrednih objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mustasmakineinsaat.com/uploads/gallery/mustas_6ae8f9ca4f6eb.jpeg"
+  },
+  {
+    "name": "Agronet Seracılık",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kırşehir",
+    "district": "Merkez",
+    "location": "Karalar Köyü No:174/2, Merkez, Kırşehir",
+    "phone": "+90 386 213 25 25",
+    "email": "info@agronet.com.tr",
+    "website": "https://www.agronet.com.tr/",
+    "services": {
+      "tr": "Seracılık ve domates üretimi, paketleme.",
+      "en": "Greenhouse tomato growing and packing.",
+      "sr": "Plastenička proizvodnja i pakovanje paradajza."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.agronet.com.tr/assets/public/images/slide-1.jpg"
+  },
+  {
+    "name": "Freshiva · Topçuoğlu Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Tokat",
+    "district": "Merkez",
+    "location": "Bedestenlioğlu OSB Mah. 2. Kısım 6. Cad. No:34, Merkez, Tokat",
+    "phone": "+90 850 309 79 79",
+    "email": "info@freshiva.com.tr",
+    "website": "https://www.freshiva.com.tr/",
+    "services": {
+      "tr": "Dondurulmuş patates ürünleri üretimi ve tedariki.",
+      "en": "Frozen potato product manufacturing and supply.",
+      "sr": "Proizvodnja i snabdevanje zamrznutim proizvodima od krompira."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://d25tea7qfcsjlw.cloudfront.net/29155/modul/646048/2bbd.jpg"
+  },
+  {
+    "name": "MAK Endüstriyel · Baba's",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Çorum Sanayi Sitesi 20. Cad. No:14, Merkez, Çorum",
+    "phone": "+90 532 628 00 99",
+    "email": "info@makendustri.com",
+    "website": "https://makendustri.com/",
+    "services": {
+      "tr": "Pelet ve odun sobaları, barbekü ve ateş çukuru üretimi.",
+      "en": "Manufacturing pellet and wood stoves, barbecues and fire pits.",
+      "sr": "Proizvodnja peći na pelet i drva, roštilja i ložišta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://makendustri.com/storage/media/2026/10/miewxsz1u85awezws48u6z7k.webp"
   }
 ]

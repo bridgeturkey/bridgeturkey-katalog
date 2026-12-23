@@ -53135,5 +53135,113 @@
         "source": "https://www.mahirplastik.com.tr/"
       }
     ]
+  },
+  "tokat anka gida|ankagida.com.tr": {
+    "kind": "project",
+    "source": "https://www.ankagida.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ankagida.com.tr/images/banner/202577-3QKRODCS46C116G-img-20250704-wa0008.JPG",
+        "source": "https://www.ankagida.com.tr/"
+      },
+      {
+        "src": "https://www.ankagida.com.tr/images/banner/202574-9Q6EPI98KNV9POM-img-20250704-wa0014.JPG",
+        "source": "https://www.ankagida.com.tr/"
+      }
+    ]
+  },
+  "sanat grup ambalaj|sanatgrup.com": {
+    "kind": "project",
+    "source": "https://www.sanatgrup.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.sanatgrup.com/wp-content/uploads/2023/10/Sanat-Grup-Ambalaj-Ofis.jpg?id=4288",
+        "source": "https://www.sanatgrup.com/hakkimizda/"
+      }
+    ]
+  },
+  "mustas makine insaat|mustasmakineinsaat.com": {
+    "kind": "project",
+    "source": "https://www.mustasmakineinsaat.com/gallery.php",
+    "photos": [
+      {
+        "src": "https://www.mustasmakineinsaat.com/uploads/gallery/mustas_6ae8f9ca4f6eb.jpeg",
+        "source": "https://www.mustasmakineinsaat.com/gallery.php"
+      },
+      {
+        "src": "https://www.mustasmakineinsaat.com/uploads/gallery/698060ca2dcb3.jpg",
+        "source": "https://www.mustasmakineinsaat.com/gallery.php"
+      },
+      {
+        "src": "https://www.mustasmakineinsaat.com/uploads/gallery/mustas_6ae8f9adca273.jpeg",
+        "source": "https://www.mustasmakineinsaat.com/gallery.php"
+      },
+      {
+        "src": "https://www.mustasmakineinsaat.com/uploads/gallery/mustas_6ae8f9d9729c6.jpeg",
+        "source": "https://www.mustasmakineinsaat.com/gallery.php"
+      },
+      {
+        "src": "https://www.mustasmakineinsaat.com/uploads/gallery/mustas_6ae8f9e881e1a.jpeg",
+        "source": "https://www.mustasmakineinsaat.com/gallery.php"
+      },
+      {
+        "src": "https://www.mustasmakineinsaat.com/uploads/projects/696408627550d.jpg",
+        "source": "https://www.mustasmakineinsaat.com/"
+      }
+    ]
+  },
+  "agronet seracilik|agronet.com.tr": {
+    "kind": "project",
+    "source": "https://www.agronet.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.agronet.com.tr/assets/public/images/slide-1.jpg",
+        "source": "https://www.agronet.com.tr/"
+      },
+      {
+        "src": "https://www.agronet.com.tr/assets/public/images/index-4.jpg",
+        "source": "https://www.agronet.com.tr/"
+      },
+      {
+        "src": "https://www.agronet.com.tr/assets/public/images/index-5.jpg",
+        "source": "https://www.agronet.com.tr/"
+      },
+      {
+        "src": "https://www.agronet.com.tr/assets/public/images/slide-3.jpg",
+        "source": "https://www.agronet.com.tr/"
+      },
+      {
+        "src": "https://www.agronet.com.tr/assets/public/images/fide-8.jpg",
+        "source": "https://www.agronet.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.agronet.com.tr/assets/public/images/iletisim_header.jpg",
+        "source": "https://www.agronet.com.tr/iletisim/"
+      }
+    ]
+  },
+  "freshiva · topcuoglu gida|freshiva.com.tr": {
+    "kind": "product",
+    "source": "https://www.freshiva.com.tr/",
+    "photos": [
+      {
+        "src": "https://d25tea7qfcsjlw.cloudfront.net/29155/modul/646048/2bbd.jpg",
+        "source": "https://www.freshiva.com.tr/"
+      }
+    ]
+  },
+  "mak endustriyel · baba's|makendustri.com": {
+    "kind": "product",
+    "source": "https://makendustri.com/",
+    "photos": [
+      {
+        "src": "https://makendustri.com/storage/media/2026/10/miewxsz1u85awezws48u6z7k.webp",
+        "source": "https://makendustri.com/"
+      },
+      {
+        "src": "https://makendustri.com/storage/media/2026/10/zfumdursldwsyuvpwnhcnm6a.webp",
+        "source": "https://makendustri.com/"
+      }
+    ]
   }
 }
