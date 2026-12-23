@@ -41509,5 +41509,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://alsancakorman.com/assets/img/dsc03815.jpg"
+  },
+  {
+    "name": "Senkron Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Karabük",
+    "district": "Merkez",
+    "location": "OSB Mevkii Zambak Sok. No:2 İç Kapı No:1 Kale Köyü, Merkez, Karabük",
+    "phone": "+90 370 415 64 82",
+    "email": "info@senkronelk.com",
+    "website": "https://www.senkronelk.com/",
+    "services": {
+      "tr": "Elektrik dağıtım panoları, kompanzasyon ve endüstriyel otomasyon sistemleri.",
+      "en": "Electrical distribution panels, compensation panels and industrial automation.",
+      "sr": "Električni razvodni ormari, kompenzacioni ormari i industrijska automatizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.senkronelk.com/uploads/image/2021-12-30/164087073161cdb34bae824/WhatsApp%20Image%202021-12-30%20at%2014.47.14%20(1).png"
+  },
+  {
+    "name": "Damga Makina",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Mah. Atatürk Blv. No:100C, 1. Bodrum No:03, Başakşehir, İstanbul",
+    "phone": "+90 212 659 35 08",
+    "email": "info@damga.com.tr",
+    "website": "https://damga.com.tr/",
+    "services": {
+      "tr": "Endüstriyel çay ve su otomatları, kahve ve mutfak ekipmanları üretimi.",
+      "en": "Manufacture of commercial tea and water dispensers, coffee and kitchen equipment.",
+      "sr": "Proizvodnja profesionalnih aparata za čaj i vodu, kafu i kuhinjske opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://damga.com.tr/uploads/damga.com.tr/fuarlar/ambiante-5.jpg"
+  },
+  {
+    "name": "Ceysan Termoform",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "İzmir",
+    "district": "Menderes",
+    "location": "Estim Sanayi Sitesi 4. Cad. No:103-B, Menderes, İzmir",
+    "phone": "+90 232 257 64 14",
+    "email": "info@ceysanvakum.com",
+    "website": "https://ceysanvakum.com/",
+    "services": {
+      "tr": "Vakum termoform plastik parçalar, kalıp imalatı ve CNC kesim.",
+      "en": "Vacuum thermoformed plastic parts, mould making and CNC cutting.",
+      "sr": "Vakuumski termoformirani plastični delovi, izrada kalupa i CNC sečenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ceysanvakum.com/resimler/galeri/208.jpg"
+  },
+  {
+    "name": "RS Hidrolik Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "OSB 8. Cad. No:33/1, Odunpazarı, Eskişehir",
+    "phone": "+90 506 544 06 01",
+    "email": "info@rshidrolik.com",
+    "website": "https://www.rshidrolik.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon parça üretimi, gruplama ve montaj.",
+      "en": "Plastic injection moulded parts, grouping and assembly.",
+      "sr": "Proizvodnja plastičnih delova brizganjem, grupisanje i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rshidrolik.com/uploads/1680a4782c60669d4de4697e9e1c5bd9.jpeg"
+  },
+  {
+    "name": "Yılmaz Nakliyat · Hatay",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Hatay",
+    "district": "Antakya",
+    "location": "Narlıca Mah. Adnan Menderes Cad. No:33, Antakya, Hatay",
+    "phone": "+90 535 769 87 88",
+    "email": "info@hatayyilmaznakliyat.com",
+    "website": "https://www.hatayyilmaznakliyat.com/",
+    "services": {
+      "tr": "Evden eve, asansörlü ve şehirlerarası taşımacılık.",
+      "en": "Household removals, lift-assisted moves and intercity transport.",
+      "sr": "Selidbe, selidbe uz pomoć lifta i međugradski transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hatayyilmaznakliyat.com/userdata/urunResimleri/2/yilmaz-nakliyat-2USPM.jpg"
+  },
+  {
+    "name": "Tanğ Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Gürselpaşa Mah. 75248 Sok. No:7, Seyhan, Adana",
+    "phone": "+90 539 944 56 39",
+    "email": "info@tangnakliyat.com",
+    "website": "https://www.adana-evdenevenakliyat.com/",
+    "services": {
+      "tr": "Evden eve, şehirlerarası ve parça eşya taşımacılığı; ambalajlama.",
+      "en": "Home removals, intercity and partial household goods transport; packing.",
+      "sr": "Selidbe, međugradski i delimični prevoz kućnih stvari; pakovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adana-evdenevenakliyat.com/wp-content/uploads/2022/04/adana-evden-eve-nakliyat-19.jpeg"
+  },
+  {
+    "name": "Başak Nakliyat · Adana",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Tellidere Mah. 72119 Sok. No:16/2, Seyhan, Adana",
+    "phone": "+90 533 221 13 65",
+    "email": "info@basakevdenevenakliyat.com.tr",
+    "website": "https://www.basakevdenevenakliyat.com.tr/",
+    "services": {
+      "tr": "Ev ve ofis taşımacılığı, paketleme, asansörlü ve parça eşya taşıma.",
+      "en": "Home and office removals, packing, lift-assisted moves and partial loads.",
+      "sr": "Selidbe domova i kancelarija, pakovanje, selidbe uz pomoć lifta i delimični teret."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.basakevdenevenakliyat.com.tr/wp-content/uploads/2026/02/evden-eve.png"
   }
 ]
