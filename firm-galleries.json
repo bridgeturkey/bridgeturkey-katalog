@@ -52913,5 +52913,85 @@
         "source": "https://cmebranda.com/"
       }
     ]
+  },
+  "onat led|onatled.com": {
+    "kind": "project",
+    "source": "https://onatled.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://onatled.com/wp-content/uploads/2025/10/hakkimizda-onat-led-1024x683.webp",
+        "source": "https://onatled.com/hakkimizda/"
+      }
+    ]
+  },
+  "soft aydinlatma teknolojileri|magnetled.com": {
+    "kind": "project",
+    "source": "https://magnetled.com/",
+    "photos": [
+      {
+        "src": "https://magnetled.com/wp-content/uploads/2021/04/cropped-ProjeDap04.jpeg",
+        "source": "https://magnetled.com/"
+      },
+      {
+        "src": "https://magnetled.com/wp-content/uploads/2021/05/WhatsApp-Image-2021-05-03-at-18.19.49-1.jpeg",
+        "source": "https://magnetled.com/"
+      },
+      {
+        "src": "https://magnetled.com/wp-content/uploads/2023/05/WhatsApp-Image-2021-05-03-at-18.19.50-1.jpeg",
+        "source": "https://magnetled.com/"
+      },
+      {
+        "src": "https://magnetled.com/wp-content/uploads/2021/04/WhatsApp-Image-2021-03-29-at-16.12.49.jpeg",
+        "source": "https://magnetled.com/"
+      },
+      {
+        "src": "https://magnetled.com/wp-content/uploads/2023/05/IMG-20201127-WA0006.jpg",
+        "source": "https://magnetled.com/"
+      }
+    ]
+  },
+  "besa design aydinlatma|besaaydinlatma.com": {
+    "kind": "project",
+    "source": "https://www.besaaydinlatma.com/sayfa/projelerimiz",
+    "photos": [
+      {
+        "src": "https://www.besaaydinlatma.com/idea/lh/74/themes/selftpl_6ab64eb68a182/assets/uploads/besa-proje-otel-04.jpg",
+        "source": "https://www.besaaydinlatma.com/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.besaaydinlatma.com/idea/lh/74/themes/selftpl_6ab64eb68a182/assets/uploads/besa-proje-otel-05.jpg",
+        "source": "https://www.besaaydinlatma.com/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.besaaydinlatma.com/idea/lh/74/themes/selftpl_6ab64eb68a182/assets/uploads/besa-proje-otel-07.jpg",
+        "source": "https://www.besaaydinlatma.com/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.besaaydinlatma.com/idea/lh/74/themes/selftpl_6ab64eb68a182/assets/uploads/besa-proje-restoran-04.jpg",
+        "source": "https://www.besaaydinlatma.com/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.besaaydinlatma.com/idea/lh/74/themes/selftpl_6ab64eb68a182/assets/uploads/besa-proje-restoran-06.jpg",
+        "source": "https://www.besaaydinlatma.com/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.besaaydinlatma.com/idea/lh/74/themes/selftpl_6ab64eb68a182/assets/uploads/besa-proje-restoran-07.jpg",
+        "source": "https://www.besaaydinlatma.com/sayfa/projelerimiz"
+      }
+    ]
+  },
+  "agaoglu pvc|aga.com.tr": {
+    "kind": "project",
+    "source": "https://aga.com.tr/",
+    "photos": [
+      {
+        "src": "https://aga.com.tr/wp-content/uploads/agaoglu-fabrika-dis-gorunum-winlife-gealan-pvc-pencere-kapi-sistemleri.jpg",
+        "source": "https://aga.com.tr/"
+      },
+      {
+        "src": "https://aga.com.tr/wp-content/uploads/erkut-insaat-ankara-yapracik-14-bolge-toki-referans-agaoglu-winlife-gealan-pvc-pencere-kapi-sistemleri-768x517.jpg",
+        "source": "https://aga.com.tr/referanslar/"
+      }
+    ]
   }
 }

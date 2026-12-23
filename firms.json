@@ -43649,5 +43649,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.cmebranda.com/wp-content/uploads/2019/04/%C5%9Eeffaf-Branda-1170x500.jpg"
+  },
+  {
+    "name": "Onat LED",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Barbaros Cad. Hattat Sok. No:19, Şerifali, Ümraniye, İstanbul",
+    "phone": "+90 533 779 84 84",
+    "email": "info@onatgroup.com",
+    "website": "https://onatled.com/",
+    "services": {
+      "tr": "Mimari ve endüstriyel LED aydınlatma armatürleri üretimi.",
+      "en": "Manufacture of architectural and industrial LED luminaires.",
+      "sr": "Proizvodnja arhitektonskih i industrijskih LED svetiljki."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://onatled.com/wp-content/uploads/2025/10/hakkimizda-onat-led-1024x683.webp"
+  },
+  {
+    "name": "Soft Aydınlatma Teknolojileri",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Kartal",
+    "location": "Cumhuriyet Mah. Kartal Cad. Sarıca Sok. No:2 Kat:1, Yakacık, Kartal, İstanbul",
+    "phone": "+90 216 466 30 03",
+    "email": "info@softaydinlatma.com",
+    "website": "https://magnetled.com/",
+    "services": {
+      "tr": "Manyetik ray, LED ve projeye özel aydınlatma sistemleri üretimi.",
+      "en": "Manufacturing magnetic track, LED and custom lighting systems.",
+      "sr": "Proizvodnja magnetnih šinskih, LED i posebnih sistema rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://magnetled.com/wp-content/uploads/2021/04/cropped-ProjeDap04.jpeg"
+  },
+  {
+    "name": "Besa Design Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Beyoğlu",
+    "location": "Emekyemez Mah. Bankalar Cad. Şişhane Sok. No:20/A, Beyoğlu, İstanbul",
+    "phone": "+90 542 699 12 56",
+    "email": "info@besaaydinlatma.com",
+    "website": "https://www.besaaydinlatma.com/",
+    "services": {
+      "tr": "Avize, aplik ve projeye özel aydınlatma üretimi.",
+      "en": "Manufacturing chandeliers, wall lights and custom project lighting.",
+      "sr": "Proizvodnja lustera, zidnih svetiljki i rasvete po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.besaaydinlatma.com/idea/lh/74/themes/selftpl_6ab64eb68a182/assets/uploads/besa-proje-otel-04.jpg"
+  },
+  {
+    "name": "Ağaoğlu PVC",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Niğde",
+    "district": "Merkez",
+    "location": "Birko Cad. No:8, Fertek, Merkez, Niğde",
+    "phone": "+90 388 333 03 33",
+    "email": "fabrika@aga.com.tr",
+    "website": "https://aga.com.tr/",
+    "services": {
+      "tr": "PVC pencere, kapı, sürme ve panjur sistemleri üretimi.",
+      "en": "Manufacturing PVC windows, doors, sliding systems and shutters.",
+      "sr": "Proizvodnja PVC prozora, vrata, kliznih sistema i roletni."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aga.com.tr/wp-content/uploads/agaoglu-fabrika-dis-gorunum-winlife-gealan-pvc-pencere-kapi-sistemleri.jpg"
   }
 ]
