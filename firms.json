@@ -43489,5 +43489,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://sonmezmutfak.com/resimler/GcHYvN8y7d4ECgJXLFlz.jpg"
+  },
+  {
+    "name": "Tepeli Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Marmara Mah. Erenter Sk. No:1, Beylikdüzü, İstanbul",
+    "phone": "+90 212 909 10 11",
+    "email": "info@tepelimimarlik.com",
+    "website": "https://www.tepelimimarlik.com/",
+    "services": {
+      "tr": "Konut ve ticari iç mimarlık, özel mobilya ve uygulama projeleri.",
+      "en": "Residential and commercial interior design, bespoke furniture and fit-out projects.",
+      "sr": "Enterijer stambenih i poslovnih prostora, nameštaj po meri i izvođenje radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tepelimimarlik.com/wp-content/uploads/2019/02/demir_la_vida_icmimar-1-1024x768-1.jpg"
+  },
+  {
+    "name": "Bilser Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Konak Mah. İzmir Yolu Cad. Çağlayan İş Merkezi No:93 D:15, Nilüfer, Bursa",
+    "phone": "+90 224 453 52 70",
+    "email": "muhasebe@bilsermimarlik.com",
+    "website": "https://bilsermimarlik.com.tr/",
+    "services": {
+      "tr": "Konut, ticari yapı, otel ve okul projeleri; mimarlık ve yapı uygulaması.",
+      "en": "Residential, commercial, hotel and school architecture and construction projects.",
+      "sr": "Arhitektura i izgradnja stambenih, poslovnih, hotelskih i školskih objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bilsermimarlik.com.tr/images/projects/gallery/aae2e02b-3f6b-49de-97e8-6ee86a7e4f4a_1.jpg"
+  },
+  {
+    "name": "ENT-Y Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Bahçeşehir, Akzirve Strada, Başakşehir, İstanbul",
+    "phone": "+90 540 490 55 98",
+    "email": "entymimarlik@gmail.com",
+    "website": "https://entymimarlik.com.tr/",
+    "services": {
+      "tr": "Mimari tasarım, projelendirme, fabrika ve endüstriyel zemin uygulamaları.",
+      "en": "Architectural design, project development, factory and industrial flooring projects.",
+      "sr": "Arhitektonsko projektovanje, razvoj projekata, izgradnja fabrika i industrijski podovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://entymimarlik.com.tr/assets/zemin-01.jpg"
+  },
+  {
+    "name": "Teksan Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Maltepe",
+    "location": "Zümrütevler Mah. Nil Cad. Seher Sk. No:48/2, Maltepe, İstanbul",
+    "phone": "+90 216 352 33 32",
+    "email": "info@teksanmedikal.net",
+    "website": "https://teksanmedikal.net/",
+    "services": {
+      "tr": "Hastane mobilyası, muayene masası, sedye ve fizik tedavi ekipmanları üretimi.",
+      "en": "Hospital furniture, examination tables, stretchers and physical therapy equipment manufacturing.",
+      "sr": "Proizvodnja bolničkog nameštaja, stolova za pregled, nosila i opreme za fizikalnu terapiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vsp17.kmk.net.tr/resimler/fotograflar/1_202610811157_1.jpg"
+  },
+  {
+    "name": "Konfarma Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Faydasıçok Sanayi Sitesi 10773 Sk. A1 Blok No:5/B, Karatay, Konya",
+    "phone": "+90 332 342 73 83",
+    "email": "info@konfarmamedikal.com",
+    "website": "https://konfarmamedikal.com/",
+    "services": {
+      "tr": "Tek kullanımlık medikal sarf malzemeleri; solunum ve anestezi ürünleri üretimi.",
+      "en": "Manufacturing disposable medical consumables and respiratory and anesthesia products.",
+      "sr": "Proizvodnja medicinskog potrošnog materijala za jednokratnu upotrebu, respiratornih i anestezioloških proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konfarmamedikal.com/Upload/konfarma014.jpg"
+  },
+  {
+    "name": "Damla Sağlık",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Osmangazi Mah. Battalgazi Cad. No:15, Sancaktepe, İstanbul",
+    "phone": "+90 216 614 04 12",
+    "email": "damla@damlasaglik.net",
+    "website": "https://damlasaglik.net/",
+    "services": {
+      "tr": "Medikal tekstil, pansuman malzemeleri, flaster ve sağlık sarf ürünleri.",
+      "en": "Medical textiles, dressings, adhesive plasters and healthcare consumables.",
+      "sr": "Medicinski tekstil, zavoji, flasteri i zdravstveni potrošni materijal."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://damlasaglik.net/assets/img/normal/why_1_1.jpg"
+  },
+  {
+    "name": "SPH Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Hamidiye Mah. Serdar Sk. No:27/A-B, Kağıthane, İstanbul",
+    "phone": "+90 212 321 07 75",
+    "email": "info@sphbilisim.com",
+    "website": "https://sphbilisim.com/",
+    "services": {
+      "tr": "Etkinlik teknolojileri, bilgisayar, ekran ve kiosk kiralama; kayıt ve yazılım çözümleri.",
+      "en": "Event technology, computer, display and kiosk rentals; registration and software solutions.",
+      "sr": "Tehnologija za događaje, iznajmljivanje računara, ekrana i kioska; registracija i softverska rešenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sphbilisim.com/images/ps4kira.jpg"
+  },
+  {
+    "name": "CME Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Beyoğlu",
+    "location": "Fişekhane Deresi Cad. No:17, Kasımpaşa, Beyoğlu, İstanbul",
+    "phone": "+90 212 253 21 72",
+    "email": "info@cmebranda.com",
+    "website": "https://www.cmebranda.com/",
+    "services": {
+      "tr": "Çadır, branda, tente ve dış mekân gölgelendirme sistemleri imalatı.",
+      "en": "Manufacturing tents, tarpaulins, awnings and outdoor shading systems.",
+      "sr": "Proizvodnja šatora, cerada, tendi i sistema za zasenčenje spoljašnjih prostora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cmebranda.com/wp-content/uploads/2019/04/%C5%9Eeffaf-Branda-1170x500.jpg"
   }
 ]
