@@ -43229,5 +43229,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.cnrmotors.com.tr/images/dis-ve-otopark.webp"
+  },
+  {
+    "name": "Roll Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Yeniceköy Mah. Fatih Sultan Mehmet Blv. No:23, İnegöl, Bursa",
+    "phone": "+90 224 714 20 00",
+    "email": "info@rollmobilya.com",
+    "website": "https://www.rollmobilya.com/",
+    "services": {
+      "tr": "Koltuk, köşe takımı, yemek odası, yatak odası ve mobilya üretimi.",
+      "en": "Sofas, corner seating, dining and bedroom furniture manufacturing.",
+      "sr": "Proizvodnja sofa, ugaonih garnitura, trpezarijskog i spavaćeg nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rollmobilya.com/wp-content/uploads/2023/01/uretim-1-1200x800.jpg"
+  },
+  {
+    "name": "RMZ Ofis Mobilyaları",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Sarıyer",
+    "location": "Ayazağa Mah. Çakırlar Sk. No:11/A, Sarıyer, İstanbul",
+    "phone": "+90 212 324 25 80",
+    "email": "info@rmzofis.com",
+    "website": "https://rmzofis.com/",
+    "services": {
+      "tr": "Metal dolap, arşiv sistemleri, metal ofis mobilyaları üretimi.",
+      "en": "Metal cabinets, archive systems and metal office furniture manufacturing.",
+      "sr": "Proizvodnja metalnih ormara, arhivskih sistema i kancelarijskog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rmzofis.com/wp-content/uploads/2026/08/IMG_1025-460x295.webp"
+  },
+  {
+    "name": "Tuncay Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Hüdai Cad. No:37, Karatay, Konya",
+    "phone": "+90 332 342 11 99",
+    "email": "info@tuncayreklam.com.tr",
+    "website": "https://tuncayreklam.com/",
+    "services": {
+      "tr": "Tabela, totem, dijital baskı, araç giydirme ve fuar standı uygulamaları.",
+      "en": "Signage, totems, digital printing, vehicle wrapping and exhibition stands.",
+      "sr": "Reklamne table, totemi, digitalna štampa, brendiranje vozila i sajamski štandovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tuncayreklam.com/img/tuncay.jpg"
+  },
+  {
+    "name": "Yaşar Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Çekmeköy",
+    "location": "Güngören Mah. İzan Sk. No:3/A, Çekmeköy, İstanbul",
+    "phone": "+90 216 429 85 82",
+    "email": "",
+    "website": "https://yasarelektronik.net/",
+    "services": {
+      "tr": "Televizyon, elektronik kart, robot süpürge ve ses sistemi onarımı.",
+      "en": "TV, electronic board, robot vacuum and audio system repair.",
+      "sr": "Popravka televizora, elektronskih ploča, robotskih usisivača i audio sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yasarelektronik.net/wp-content/themes/yasar-elektronik/assets/img/tamir-atolyesi-2.jpg"
+  },
+  {
+    "name": "Osmanlı Ekonomik Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Kılıçdede Mah. Ersöz Sk. Nazar Apt. No:2, İlkadım, Samsun",
+    "phone": "+90 545 946 76 28",
+    "email": "samsun_osmanlirentacar@hotmail.com",
+    "website": "https://www.osmanlirentacar.com/",
+    "services": {
+      "tr": "Günlük, haftalık ve aylık araç kiralama; filo kiralama.",
+      "en": "Daily, weekly and monthly car rental; fleet rental.",
+      "sr": "Dnevni, nedeljni i mesečni najam vozila; najam flote."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.osmanlirentacar.com/upload/otokiralama/samsun-oto-kiralama-9.jpg"
+  },
+  {
+    "name": "Deka LED",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Orhangazi Mah. İSİSO Cad. Fabrika No:14, Esenyurt, İstanbul",
+    "phone": "+90 212 576 56 58",
+    "email": "info@dekaled.com",
+    "website": "https://www.dekaled.com/",
+    "services": {
+      "tr": "İç, dış ve endüstriyel alanlar için LED aydınlatma armatürleri üretimi.",
+      "en": "Manufacturing LED luminaires for indoor, outdoor and industrial areas.",
+      "sr": "Proizvodnja LED svetiljki za unutrašnju, spoljašnju i industrijsku rasvetu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dekaled.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-28-at-02.32.13-1.jpeg"
   }
 ]

@@ -52471,5 +52471,121 @@
         "source": "https://www.cnrmotors.com.tr/galeri/"
       }
     ]
+  },
+  "roll mobilya|rollmobilya.com": {
+    "kind": "project",
+    "source": "https://www.rollmobilya.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://www.rollmobilya.com/wp-content/uploads/2023/01/uretim-1-1200x800.jpg",
+        "source": "https://www.rollmobilya.com/kurumsal/"
+      },
+      {
+        "src": "https://www.rollmobilya.com/wp-content/uploads/2023/01/dikis-1-1200x800.jpg",
+        "source": "https://www.rollmobilya.com/kurumsal/"
+      },
+      {
+        "src": "https://www.rollmobilya.com/wp-content/uploads/2023/01/zimpara-1-1200x800.jpg",
+        "source": "https://www.rollmobilya.com/kurumsal/"
+      },
+      {
+        "src": "https://www.rollmobilya.com/wp-content/uploads/2023/01/roll-fabrika-drone-1.jpg",
+        "source": "https://www.rollmobilya.com/kurumsal/"
+      }
+    ]
+  },
+  "rmz ofis mobilyalari|rmzofis.com": {
+    "kind": "project",
+    "source": "https://rmzofis.com/galeri/",
+    "photos": [
+      {
+        "src": "https://rmzofis.com/wp-content/uploads/2026/08/IMG_1025-460x295.webp",
+        "source": "https://rmzofis.com/galeri/"
+      },
+      {
+        "src": "https://rmzofis.com/wp-content/uploads/2026/08/Adsiz-tasarim-24-scaled.webp",
+        "source": "https://rmzofis.com/galeri/"
+      }
+    ]
+  },
+  "tuncay reklam|tuncayreklam.com": {
+    "kind": "project",
+    "source": "https://tuncayreklam.com/",
+    "photos": [
+      {
+        "src": "https://tuncayreklam.com/img/tuncay.jpg",
+        "source": "https://tuncayreklam.com/"
+      },
+      {
+        "src": "https://tuncayreklam.com/upload/urundosyalari/140.jpg",
+        "source": "https://tuncayreklam.com/"
+      },
+      {
+        "src": "https://tuncayreklam.com/upload/urundosyalari/124.jpg",
+        "source": "https://tuncayreklam.com/"
+      },
+      {
+        "src": "https://tuncayreklam.com/upload/urundosyalari/402.jpg",
+        "source": "https://tuncayreklam.com/"
+      },
+      {
+        "src": "https://tuncayreklam.com/upload/urundosyalari/254.jpg",
+        "source": "https://tuncayreklam.com/"
+      }
+    ]
+  },
+  "yasar elektronik|yasarelektronik.net": {
+    "kind": "project",
+    "source": "https://yasarelektronik.net/",
+    "photos": [
+      {
+        "src": "https://yasarelektronik.net/wp-content/themes/yasar-elektronik/assets/img/tamir-atolyesi-2.jpg",
+        "source": "https://yasarelektronik.net/"
+      },
+      {
+        "src": "https://yasarelektronik.net/wp-content/themes/yasar-elektronik/assets/img/tamir-atolyesi-3.jpg",
+        "source": "https://yasarelektronik.net/"
+      },
+      {
+        "src": "https://yasarelektronik.net/wp-content/themes/yasar-elektronik/assets/img/tamir-atolyesi-4.jpg",
+        "source": "https://yasarelektronik.net/"
+      },
+      {
+        "src": "https://yasarelektronik.net/wp-content/themes/yasar-elektronik/assets/img/tamir-atolyesi-5.jpg",
+        "source": "https://yasarelektronik.net/"
+      }
+    ]
+  },
+  "osmanli ekonomik rent a car|osmanlirentacar.com": {
+    "kind": "project",
+    "source": "https://www.osmanlirentacar.com/sayfa/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.osmanlirentacar.com/upload/otokiralama/samsun-oto-kiralama-9.jpg",
+        "source": "https://www.osmanlirentacar.com/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.osmanlirentacar.com/upload/otokiralama/samsun-oto-kiralama-8.jpg",
+        "source": "https://www.osmanlirentacar.com/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.osmanlirentacar.com/upload/otokiralama/samsun-oto-kiralama-5.jpg",
+        "source": "https://www.osmanlirentacar.com/sayfa/hakkimizda"
+      },
+      {
+        "src": "https://www.osmanlirentacar.com/upload/otokiralama/samsun-oto-kiralama-1.jpg",
+        "source": "https://www.osmanlirentacar.com/sayfa/hakkimizda"
+      }
+    ]
+  },
+  "deka led|dekaled.com": {
+    "kind": "project",
+    "source": "https://www.dekaled.com/",
+    "photos": [
+      {
+        "src": "https://www.dekaled.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-28-at-02.32.13-1.jpeg",
+        "source": "https://www.dekaled.com/"
+      }
+    ]
   }
 }
