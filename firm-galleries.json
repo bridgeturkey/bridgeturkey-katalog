@@ -51379,5 +51379,109 @@
         "source": "https://erdogantorna.com.tr/"
       }
     ]
+  },
+  "benna celik kapi|benna.com.tr": {
+    "kind": "product",
+    "source": "https://benna.com.tr/",
+    "photos": [
+      {
+        "src": "https://benna.com.tr/uploads/b/bennacelikkapilar-a7bfc878.webp",
+        "source": "https://benna.com.tr/"
+      }
+    ]
+  },
+  "azer mimarlik|azermimarlik.com": {
+    "kind": "project",
+    "source": "https://azermimarlik.com/projeler.html",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/62a0c6_7e197378a706438f92ea916d5d4f5a3f~mv2.jpg/v1/fill/w_1800,h_1200,q_88,enc_auto/azer-mimarlik.jpg",
+        "source": "https://azermimarlik.com/projeler.html"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/62a0c6_e4f46ebdcbc340e2aa49f0ce29a28a4e~mv2.jpg/v1/fill/w_1800,h_1200,q_88,enc_auto/azer-mimarlik.jpg",
+        "source": "https://azermimarlik.com/projeler.html"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/62a0c6_d7d26d5853cd4cd0b7848f958df74b7a~mv2.jpg/v1/fill/w_1800,h_1200,q_88,enc_auto/azer-mimarlik.jpg",
+        "source": "https://azermimarlik.com/projeler.html"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/62a0c6_4715ff568ba249cf8ec4944c78824be3~mv2.jpg/v1/fill/w_1800,h_1200,q_88,enc_auto/azer-mimarlik.jpg",
+        "source": "https://azermimarlik.com/projeler.html"
+      }
+    ]
+  },
+  "zerart mimarlik|zerartmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.zerartmimarlik.com/proje/hatay-daire-tasarimi-ve-uygulamasi-18/",
+    "photos": [
+      {
+        "src": "https://www.zerartmimarlik.com/data/foto/n_hatay-kyok.jpg",
+        "source": "https://www.zerartmimarlik.com/proje/hatay-daire-tasarimi-ve-uygulamasi-18/"
+      },
+      {
+        "src": "https://www.zerartmimarlik.com/data/foto/n_hatay-svfa.jpg",
+        "source": "https://www.zerartmimarlik.com/proje/hatay-daire-tasarimi-ve-uygulamasi-18/"
+      },
+      {
+        "src": "https://www.zerartmimarlik.com/data/foto/n_folkart-zjij.jpg",
+        "source": "https://www.zerartmimarlik.com/proje/folkart-time-ofis-tasarim-ve-uygulama-19/"
+      },
+      {
+        "src": "https://www.zerartmimarlik.com/data/foto/n_sahlevler-ascr.jpg",
+        "source": "https://www.zerartmimarlik.com/proje/sahilevleri-daire-tasarimi-ve-uygulamasi-17/"
+      }
+    ]
+  },
+  "3d yapim mimarlik|3dyapimmimarlik.com": {
+    "kind": "project",
+    "source": "https://3dyapimmimarlik.com/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://3dyapimmimarlik.com/img/31039256332280224878_04_IMG_0770.JPG",
+        "source": "https://3dyapimmimarlik.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://3dyapimmimarlik.com/img/30444220752442623432_02_IMG_0459.JPG",
+        "source": "https://3dyapimmimarlik.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://3dyapimmimarlik.com/img/31129309752778323062_01_7128BF64-3850-4787-BDCB-55427056648C.jpeg",
+        "source": "https://3dyapimmimarlik.com/tamamlanan-projeler"
+      }
+    ]
+  },
+  "mhm ic mimarlik|mhmicmimarlik.com": {
+    "kind": "project",
+    "source": "https://mhmicmimarlik.com/projeler/",
+    "photos": [
+      {
+        "src": "https://mhmicmimarlik.com/assets/projects/eczane-ic-mimari-tasarimi/kayseri-eczane-ic-mimari-tasarimi-01.webp",
+        "source": "https://mhmicmimarlik.com/projeler/"
+      },
+      {
+        "src": "https://mhmicmimarlik.com/assets/projects/spor-merkezi-ic-mimari-tasarimi/kayseri-spor-merkezi-ic-mimari-tasarimi-01.webp",
+        "source": "https://mhmicmimarlik.com/projeler/"
+      },
+      {
+        "src": "https://mhmicmimarlik.com/assets/projects/ozel-daire-ic-mimari-tasarimi/kayseri-ozel-daire-ic-mimari-tasarimi-01.webp",
+        "source": "https://mhmicmimarlik.com/projeler/"
+      }
+    ]
+  },
+  "elektroent|elektroent.com": {
+    "kind": "product",
+    "source": "https://elektroent.com/",
+    "photos": [
+      {
+        "src": "https://elektroent.com/wp-content/uploads/2026/04/access.webp",
+        "source": "https://elektroent.com/"
+      },
+      {
+        "src": "https://elektroent.com/wp-content/uploads/2026/04/taksi-akilli-350-1.webp",
+        "source": "https://elektroent.com/"
+      }
+    ]
   }
 }

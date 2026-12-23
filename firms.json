@@ -42029,5 +42029,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://erdogantorna.com.tr/upload/20190919__4203760028.JPG"
+  },
+  {
+    "name": "Benna Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Sivas",
+    "district": "",
+    "location": "Sivas",
+    "phone": "+90 543 215 26 50",
+    "email": "",
+    "website": "https://benna.com.tr/",
+    "services": {
+      "tr": "Çelik kapı üretimi ve satışı.",
+      "en": "Steel door manufacturing and sales.",
+      "sr": "Proizvodnja i prodaja čeličnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://benna.com.tr/uploads/b/bennacelikkapilar-a7bfc878.webp"
+  },
+  {
+    "name": "Azer Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İzmir",
+    "district": "Karaburun",
+    "location": "Mordoğan Mah. 571. Sok. No:6/1, Karaburun, İzmir",
+    "phone": "+90 532 745 49 32",
+    "email": "info@azermimarlik.com",
+    "website": "https://azermimarlik.com/",
+    "services": {
+      "tr": "Mimari proje, iç mekân tasarımı ve uygulama.",
+      "en": "Architectural design, interior design and implementation.",
+      "sr": "Arhitektonsko projektovanje, dizajn enterijera i izvođenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/62a0c6_7e197378a706438f92ea916d5d4f5a3f~mv2.jpg/v1/fill/w_1800,h_1200,q_88,enc_auto/azer-mimarlik.jpg"
+  },
+  {
+    "name": "Zerart Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İzmir",
+    "district": "Karşıyaka",
+    "location": "Yalı Mah. 6470/1 Sok. No:8/7, Karşıyaka, İzmir",
+    "phone": "+90 232 367 72 72",
+    "email": "info@zerartmimarlik.com",
+    "website": "https://www.zerartmimarlik.com/",
+    "services": {
+      "tr": "İç mimarlık, konut ve ofis tasarım ve uygulama.",
+      "en": "Interior design and implementation for homes and offices.",
+      "sr": "Dizajn enterijera i izvođenje radova za stanove i kancelarije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zerartmimarlik.com/data/foto/n_hatay-kyok.jpg"
+  },
+  {
+    "name": "3D Yapım Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Reşadiye Mah. Mehmet Ağa Sok. Berat Apt. No:46/1, Çorlu, Tekirdağ",
+    "phone": "+90 282 653 76 05",
+    "email": "",
+    "website": "https://3dyapimmimarlik.com/",
+    "services": {
+      "tr": "Mimari uygulama, ince yapı ve iç mekân işleri.",
+      "en": "Architectural implementation, finishing and interior works.",
+      "sr": "Arhitektonsko izvođenje, završni i unutrašnji radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://3dyapimmimarlik.com/img/31039256332280224878_04_IMG_0770.JPG"
+  },
+  {
+    "name": "MHM İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ankara",
+    "district": "",
+    "location": "Ankara",
+    "phone": "+90 544 481 06 38",
+    "email": "",
+    "website": "https://mhmicmimarlik.com/",
+    "services": {
+      "tr": "Konut, ofis ve ticari mekân iç mimarlığı.",
+      "en": "Interior design for homes, offices and commercial spaces.",
+      "sr": "Dizajn enterijera za domove, kancelarije i poslovne prostore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mhmicmimarlik.com/assets/projects/eczane-ic-mimari-tasarimi/kayseri-eczane-ic-mimari-tasarimi-01.webp"
+  },
+  {
+    "name": "ElektroEnt",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Yukarı Dudullu Mah. Tavukçu Yolu Cad. Anıl Sok. No:5, Ümraniye, İstanbul",
+    "phone": "+90 216 466 46 37",
+    "email": "bilgi@elektroent.com",
+    "website": "https://elektroent.com/",
+    "services": {
+      "tr": "Elektronik kart üretimi, dizgi ve elektronik ürün geliştirme.",
+      "en": "Electronic board production, assembly and electronic product development.",
+      "sr": "Proizvodnja elektronskih ploča, montaža i razvoj elektronskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elektroent.com/wp-content/uploads/2026/04/access.webp"
   }
 ]
