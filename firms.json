@@ -43029,5 +43029,205 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.prolux.com.tr/pro/27.jpg"
+  },
+  {
+    "name": "Mizan Kalıp",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. 10665 Sk. No:2/D, Karatay, Konya",
+    "phone": "+90 332 342 51 21",
+    "email": "bilgi@mizankalip.com.tr",
+    "website": "https://www.mizankalip.com.tr/",
+    "services": {
+      "tr": "Plastik enjeksiyon ve IML kalıp tasarımı, üretimi.",
+      "en": "Plastic injection and IML mold design and production.",
+      "sr": "Projektovanje i proizvodnja kalupa za brizganje plastike i IML."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mizankalip.com.tr/assets/images/kalipuretim/klp.jpg"
+  },
+  {
+    "name": "Ensar Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Bağlar Mah. Yalçın Koreş Cad. No:16/3 Z1, Bağcılar, İstanbul",
+    "phone": "+90 212 656 70 32",
+    "email": "info@ensarplastik.com.tr",
+    "website": "https://www.ensarplastik.com.tr/",
+    "services": {
+      "tr": "Rulo, ekmek, manav ve taşıma poşetleri, plastik tabaka imalatı.",
+      "en": "Manufacture of roll bags, bread, produce and carrier bags, plastic sheets.",
+      "sr": "Proizvodnja kesa u rolni, kesa za hleb, voće i povrće, nosivih kesa i plastičnih folija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ensarplastik.com.tr/wp-content/uploads/2020/11/slider.jpg"
+  },
+  {
+    "name": "Erdem Plastik Kalıp",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Mutfakçılar Sanayi Sitesi M1 Blok No:30, Başakşehir, İstanbul",
+    "phone": "+90 212 613 92 44",
+    "email": "erdemplastik_kalip@hotmail.com",
+    "website": "https://www.erdemkalipplastiksanayi.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon fason baskı, kalıp imalatı ve tasarım.",
+      "en": "Contract plastic injection molding, mold manufacturing and design.",
+      "sr": "Uslužno brizganje plastike, izrada i projektovanje kalupa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/7234fc_2fa0a3cecdf64716be29f6b21c28bc9d~mv2.jpeg/v1/fit/w_480%2Ch_480%2Cq_90%2Cenc_avif%2Cquality_auto/7234fc_2fa0a3cecdf64716be29f6b21c28bc9d~mv2.jpeg"
+  },
+  {
+    "name": "Kafkas Havalandırma",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Yamanevler Mah. Küçüksu Cad. Burak Reis Sok. No:4, Ümraniye, İstanbul",
+    "phone": "+90 216 634 44 75",
+    "email": "info@kafkashavalandirma.com",
+    "website": "https://www.kafkashavalandirma.com/",
+    "services": {
+      "tr": "Endüstriyel havalandırma, toz toplama ve kanal imalatı, montajı.",
+      "en": "Industrial ventilation, dust collection, duct manufacture and installation.",
+      "sr": "Industrijska ventilacija, sakupljanje prašine, izrada i montaža kanala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kafkashavalandirma.com/upload/galeri/kafkas-galeri-kanal-montaji-3.jpg"
+  },
+  {
+    "name": "Demsan Döküm",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Emek Mah. Kağan Sk. No:25/A, Sancaktepe, İstanbul",
+    "phone": "+90 216 505 97 37",
+    "email": "info@demsandokum.com",
+    "website": "https://demsandokum.com/",
+    "services": {
+      "tr": "Döküm, polimer ve paslanmaz drenaj ızgaraları, rögar kapakları.",
+      "en": "Cast, polymer and stainless drainage grates and manhole covers.",
+      "sr": "Livene, polimerne i nerđajuće drenažne rešetke i poklopci šahtova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demsandokum.com/assets/img/blog/yagmur-suyu-izgarasi-nasil-secilir-kart.jpg"
+  },
+  {
+    "name": "Ürgüp Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Nevşehir",
+    "district": "Ürgüp",
+    "location": "Sivritaş Mah. Yeni Sanayi Sitesi 2. Cad. No:54, Ürgüp, Nevşehir",
+    "phone": "+90 554 501 77 85",
+    "email": "",
+    "website": "https://www.urgupotomotiv.com/",
+    "services": {
+      "tr": "Otomotiv bakım, mekanik onarım, arıza tespiti ve egzoz emisyon ölçümü.",
+      "en": "Vehicle maintenance, mechanical repair, diagnostics and exhaust emissions testing.",
+      "sr": "Održavanje vozila, mehaničke popravke, dijagnostika i merenje izduvnih gasova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.urgupotomotiv.com/assets/images/dis-cephe-genis.webp"
+  },
+  {
+    "name": "Fine Fries · Çalapverdi Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kırklareli",
+    "district": "Merkez",
+    "location": "Çarşı Mah. Sinema Sk. No:62/1, Kavaklı, Merkez, Kırklareli",
+    "phone": "+90 288 246 12 55",
+    "email": "bilgi@calapverdi.com.tr",
+    "website": "https://finefries.com.tr/",
+    "services": {
+      "tr": "Dondurulmuş soğan halkası, kroket, sebze, meyve ve diğer gıda ürünleri.",
+      "en": "Frozen onion rings, croquettes, vegetables, fruits and other food products.",
+      "sr": "Zamrznuti kolutovi luka, kroketi, povrće, voće i drugi prehrambeni proizvodi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://finefries.com.tr/assets/foto-tabela.webp"
+  },
+  {
+    "name": "Oliven",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "İTOSB 8. Cad. No:6, Tepeören, Tuzla, İstanbul",
+    "phone": "+90 216 593 27 97",
+    "email": "oliven@oliven.com.tr",
+    "website": "https://www.oliven.com.tr/",
+    "services": {
+      "tr": "Toplu yemek üretimi, yerinde ve taşıma yemek hizmetleri.",
+      "en": "Mass catering, on-site meal production and delivered meals.",
+      "sr": "Industrijska priprema obroka, ketering na lokaciji i dostava obroka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.oliven.com.tr/Upload/Galeri/Buyuk/1300x868.jpg"
+  },
+  {
+    "name": "Kardeşler Oto Elektrik Elektronik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Saray Mah. Ömer Faik Atakan Cad. Fatih Sultan Mehmet Sanayi Sitesi A/1 Blok No:3, Ümraniye, İstanbul",
+    "phone": "+90 554 632 85 50",
+    "email": "iletisim@kardeslerotoelektronik.com",
+    "website": "https://www.kardeslerotoelektronik.com/",
+    "services": {
+      "tr": "Oto elektrik ve elektronik, kontrol ünitesi ve gösterge tamiri.",
+      "en": "Automotive electrical and electronic service, control unit and instrument repair.",
+      "sr": "Autoelektrika i elektronika, popravka upravljačkih jedinica i instrumenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kardeslerotoelektronik.com/images/web/atolye-cephe.jpg"
+  },
+  {
+    "name": "CNR Motors",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Sarıyer",
+    "location": "Maslak, 13. Sk. Atatürk Oto Sanayi Sitesi 2. Kısım No:445, Sarıyer, İstanbul",
+    "phone": "+90 537 841 26 23",
+    "email": "info@cnrmotors.com.tr",
+    "website": "https://www.cnrmotors.com.tr/",
+    "services": {
+      "tr": "Otomotiv bakım ve onarım, kaporta, mekanik servis ve yedek parça.",
+      "en": "Vehicle maintenance and repair, bodywork, mechanical service and spare parts.",
+      "sr": "Održavanje i popravka vozila, limarija, mehanički servis i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cnrmotors.com.tr/images/dis-ve-otopark.webp"
   }
 ]

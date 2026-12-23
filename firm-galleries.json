@@ -52275,5 +52275,201 @@
         "source": "https://www.prolux.com.tr/"
       }
     ]
+  },
+  "mizan kalip|mizankalip.com.tr": {
+    "kind": "product",
+    "source": "https://www.mizankalip.com.tr/kalipuretimi.php",
+    "photos": [
+      {
+        "src": "https://www.mizankalip.com.tr/assets/images/kalipuretim/klp.jpg",
+        "source": "https://www.mizankalip.com.tr/kalipuretimi.php"
+      }
+    ]
+  },
+  "ensar plastik|ensarplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.ensarplastik.com.tr/uretim-parkurumuz/",
+    "photos": [
+      {
+        "src": "https://ensarplastik.com.tr/wp-content/uploads/2020/11/slider.jpg",
+        "source": "https://www.ensarplastik.com.tr/uretim-parkurumuz/"
+      },
+      {
+        "src": "https://ensarplastik.com.tr/wp-content/uploads/2020/11/slider2-1.jpg",
+        "source": "https://www.ensarplastik.com.tr/"
+      },
+      {
+        "src": "https://ensarplastik.com.tr/wp-content/uploads/2020/11/slider3.jpg",
+        "source": "https://www.ensarplastik.com.tr/"
+      },
+      {
+        "src": "https://ensarplastik.com.tr/wp-content/uploads/2020/11/slider4.jpg",
+        "source": "https://www.ensarplastik.com.tr/"
+      }
+    ]
+  },
+  "erdem plastik kalip|erdemkalipplastiksanayi.com": {
+    "kind": "product",
+    "source": "https://www.erdemkalipplastiksanayi.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/7234fc_2fa0a3cecdf64716be29f6b21c28bc9d~mv2.jpeg/v1/fit/w_480%2Ch_480%2Cq_90%2Cenc_avif%2Cquality_auto/7234fc_2fa0a3cecdf64716be29f6b21c28bc9d~mv2.jpeg",
+        "source": "https://www.erdemkalipplastiksanayi.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/7234fc_85c406d6fbd6401781c371d7f4b64410~mv2.jpeg/v1/fit/w_480%2Ch_480%2Cq_90%2Cenc_avif%2Cquality_auto/7234fc_85c406d6fbd6401781c371d7f4b64410~mv2.jpeg",
+        "source": "https://www.erdemkalipplastiksanayi.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/7234fc_c373c15393764da0a61b1bf50ffed837~mv2.jpg/v1/fit/w_480%2Ch_480%2Cq_90%2Cenc_avif%2Cquality_auto/7234fc_c373c15393764da0a61b1bf50ffed837~mv2.jpg",
+        "source": "https://www.erdemkalipplastiksanayi.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/7234fc_0dae46e44cf54612a343dd8ed51bf9af~mv2.jpeg/v1/fit/w_480%2Ch_480%2Cq_90%2Cenc_avif%2Cquality_auto/7234fc_0dae46e44cf54612a343dd8ed51bf9af~mv2.jpeg",
+        "source": "https://www.erdemkalipplastiksanayi.com/"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/7234fc_cedb6dc0667740f78c092827def436ae~mv2.jpeg/v1/fit/w_480%2Ch_480%2Cq_90%2Cenc_avif%2Cquality_auto/7234fc_cedb6dc0667740f78c092827def436ae~mv2.jpeg",
+        "source": "https://www.erdemkalipplastiksanayi.com/"
+      }
+    ]
+  },
+  "kafkas havalandirma|kafkashavalandirma.com": {
+    "kind": "project",
+    "source": "https://www.kafkashavalandirma.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.kafkashavalandirma.com/upload/galeri/kafkas-galeri-kanal-montaji-3.jpg",
+        "source": "https://www.kafkashavalandirma.com/galeri"
+      },
+      {
+        "src": "https://www.kafkashavalandirma.com/upload/icerik/resize/600x400c/kafkas-fabrika-paslanmaz-celik-baca-hatti-01.jpg",
+        "source": "https://www.kafkashavalandirma.com/projeler"
+      },
+      {
+        "src": "https://www.kafkashavalandirma.com/upload/icerik/kafkas-cnc-plazma-kesim-atolyesi-01.jpg",
+        "source": "https://www.kafkashavalandirma.com/projeler"
+      },
+      {
+        "src": "https://www.kafkashavalandirma.com/upload/galeri/kafkas-galeri-kanal-montaji-1.jpg",
+        "source": "https://www.kafkashavalandirma.com/galeri"
+      },
+      {
+        "src": "https://www.kafkashavalandirma.com/upload/galeri/kafkas-galeri-mutfak-ofis-4.jpg",
+        "source": "https://www.kafkashavalandirma.com/galeri"
+      }
+    ]
+  },
+  "demsan dokum|demsandokum.com": {
+    "kind": "project",
+    "source": "https://demsandokum.com/",
+    "photos": [
+      {
+        "src": "https://demsandokum.com/assets/img/blog/yagmur-suyu-izgarasi-nasil-secilir-kart.jpg",
+        "source": "https://demsandokum.com/"
+      },
+      {
+        "src": "https://demsandokum.com/uygulama-gorselleri/sfero-dokum-izgara/sfero-dokum-izgara-uygulamalari-hero.webp",
+        "source": "https://demsandokum.com/uygulamalar.php"
+      }
+    ]
+  },
+  "urgup otomotiv|urgupotomotiv.com": {
+    "kind": "project",
+    "source": "https://www.urgupotomotiv.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.urgupotomotiv.com/assets/images/dis-cephe-genis.webp",
+        "source": "https://www.urgupotomotiv.com/galeri.html"
+      },
+      {
+        "src": "https://www.urgupotomotiv.com/assets/images/servis-ic-mekan-1.webp",
+        "source": "https://www.urgupotomotiv.com/galeri.html"
+      },
+      {
+        "src": "https://www.urgupotomotiv.com/assets/images/servis-ic-mekan-2.webp",
+        "source": "https://www.urgupotomotiv.com/galeri.html"
+      },
+      {
+        "src": "https://www.urgupotomotiv.com/assets/images/servis-ic-mekan-3.webp",
+        "source": "https://www.urgupotomotiv.com/galeri.html"
+      }
+    ]
+  },
+  "fine fries · calapverdi gida|finefries.com.tr": {
+    "kind": "product",
+    "source": "https://finefries.com.tr/uretim-kalitemiz.html",
+    "photos": [
+      {
+        "src": "https://finefries.com.tr/assets/foto-tabela.webp",
+        "source": "https://finefries.com.tr/uretim-kalitemiz.html"
+      },
+      {
+        "src": "https://finefries.com.tr/assets/f0035.webp",
+        "source": "https://finefries.com.tr/galeri.html"
+      },
+      {
+        "src": "https://finefries.com.tr/assets/bg-tesis.webp",
+        "source": "https://finefries.com.tr/uretim-kalitemiz.html"
+      }
+    ]
+  },
+  "oliven|oliven.com.tr": {
+    "kind": "project",
+    "source": "https://www.oliven.com.tr/uretim-alanimiz",
+    "photos": [
+      {
+        "src": "https://www.oliven.com.tr/Upload/Galeri/Buyuk/1300x868.jpg",
+        "source": "https://www.oliven.com.tr/uretim-alanimiz"
+      },
+      {
+        "src": "https://www.oliven.com.tr/Upload/Galeri/Buyuk/uretim-alanimiz1.jpg",
+        "source": "https://www.oliven.com.tr/uretim-alanimiz"
+      },
+      {
+        "src": "https://www.oliven.com.tr/Upload/Galeri/Buyuk/IMG_4818.jpeg",
+        "source": "https://www.oliven.com.tr/hizmetler/yerinde-yemek-uretimi"
+      },
+      {
+        "src": "https://www.oliven.com.tr/Upload/Galeri/Buyuk/uretim-alanimiz3.jpg",
+        "source": "https://www.oliven.com.tr/uretim-alanimiz"
+      },
+      {
+        "src": "https://www.oliven.com.tr/Upload/Galeri/Buyuk/uretim-alanimiz2.jpg",
+        "source": "https://www.oliven.com.tr/uretim-alanimiz"
+      }
+    ]
+  },
+  "kardesler oto elektrik elektronik|kardeslerotoelektronik.com": {
+    "kind": "project",
+    "source": "https://www.kardeslerotoelektronik.com/hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://www.kardeslerotoelektronik.com/images/web/atolye-cephe.jpg",
+        "source": "https://www.kardeslerotoelektronik.com/hakkimizda.html"
+      },
+      {
+        "src": "https://www.kardeslerotoelektronik.com/images/web/onarim-tezgahi.jpg",
+        "source": "https://www.kardeslerotoelektronik.com/hakkimizda.html"
+      },
+      {
+        "src": "https://www.kardeslerotoelektronik.com/images/web/beyin-tamir-kosesi.jpg",
+        "source": "https://www.kardeslerotoelektronik.com/hakkimizda.html"
+      },
+      {
+        "src": "https://www.kardeslerotoelektronik.com/images/thumb/mercedes-cls-lift.jpg",
+        "source": "https://www.kardeslerotoelektronik.com/"
+      }
+    ]
+  },
+  "cnr motors|cnrmotors.com.tr": {
+    "kind": "project",
+    "source": "https://www.cnrmotors.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.cnrmotors.com.tr/images/dis-ve-otopark.webp",
+        "source": "https://www.cnrmotors.com.tr/galeri/"
+      }
+    ]
   }
 }
