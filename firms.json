@@ -42649,5 +42649,205 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://aykarlar.com/assets/img/gallery-12-1024.webp"
+  },
+  {
+    "name": "Aral Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Erkenez Mah. Recep Tayyip Erdoğan Blv. No:176/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 15 73",
+    "email": "info@araltextile.com",
+    "website": "https://araltextile.com/",
+    "services": {
+      "tr": "Ring, kompakt ve open-end iplik, örme kumaş üretimi.",
+      "en": "Ring, compact and open-end yarn, knitted fabric manufacturing.",
+      "sr": "Proizvodnja ring, kompaktne i open-end pređe i pletenih tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://araltextile.com/wp-content/uploads/2019/05/Ana-Sayfa-6-Edited.jpg"
+  },
+  {
+    "name": "Bahar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB 2. Kısım Ahmet Uz Cad. No:6, Honaz, Denizli",
+    "phone": "+90 258 269 26 01",
+    "email": "info@bahartextile.com",
+    "website": "https://www.bahartextile.com/",
+    "services": {
+      "tr": "Havlu, bornoz, nevresim ve otel tekstili üretimi.",
+      "en": "Manufacturing of towels, bathrobes, bed linen and hotel textiles.",
+      "sr": "Proizvodnja peškira, bade-mantila, posteljine i hotelskog tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bahartextile.com/images/production/dokuma/do1.jpg"
+  },
+  {
+    "name": "Doğusan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Türkoğlu",
+    "location": "Türkoğlu OSB, Türkoğlu, Kahramanmaraş",
+    "phone": "+90 537 396 25 73",
+    "email": "info@dogusantextile.com.tr",
+    "website": "https://www.dogusantextile.com/",
+    "services": {
+      "tr": "Dokuma ve örme kumaş üretimi ve ihracatı.",
+      "en": "Manufacturing and export of woven and knitted fabrics.",
+      "sr": "Proizvodnja i izvoz tkanih i pletenih materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dogusantextile.com/images/hasil-cozgu.jpg"
+  },
+  {
+    "name": "ABC Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Kayseri",
+    "district": "Yahyalı",
+    "location": "Seydili Mah. Atatürk Blv. No:35/B, Yahyalı, Kayseri",
+    "phone": "+90 352 611 43 36",
+    "email": "",
+    "website": "https://www.abcbilgisayar.net/",
+    "services": {
+      "tr": "Bilgisayar, kurumsal yazılım, ağ altyapısı ve güvenlik sistemi kurulumu.",
+      "en": "Computers, enterprise software, network infrastructure and security installation.",
+      "sr": "Računari, poslovni softver, mrežna infrastruktura i ugradnja sigurnosnih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.abcbilgisayar.net/upload/whatsapp_image_2024-01-22_at_08-04-18.jpg"
+  },
+  {
+    "name": "Safir Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Fulya Mah. Büyükdere Cad. Torun Center No:74/D Kat:3 Ofis:10, Şişli, İstanbul",
+    "phone": "+90 212 982 12 90",
+    "email": "info@safirteknoloji.com",
+    "website": "https://www.safirteknoloji.com/",
+    "services": {
+      "tr": "Kurumsal ağ, Wi-Fi, kablosuz iletişim ve altyapı kurulumu.",
+      "en": "Enterprise networks, Wi-Fi, wireless communications and infrastructure installation.",
+      "sr": "Poslovne mreže, Wi-Fi, bežične komunikacije i ugradnja infrastrukture."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.safirteknoloji.com/uploads/portal/products/projeler/gumus-doga-balik-ciftligi-uzaktan-yemleme-projesi-g4-lg.webp"
+  },
+  {
+    "name": "Efe Tech Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Reşadiye Mah. Şehit Pilot Ulaş Türk Cad. Balcıoğlu Apt. No:33/C, Çorlu, Tekirdağ",
+    "phone": "+90 282 651 12 11",
+    "email": "info@efetechbilisim.com",
+    "website": "https://efetechbilisim.com/",
+    "services": {
+      "tr": "Ağ altyapısı, fiber optik, kamera ve alarm sistemi kurulumu, teknik servis.",
+      "en": "Network infrastructure, fibre optics, camera and alarm installation, technical service.",
+      "sr": "Mrežna infrastruktura, optička vlakna, ugradnja kamera i alarma, tehnički servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://efetechbilisim.com/images/projects/erzurum-insansiz-market-1.webp"
+  },
+  {
+    "name": "Mentext Electronic",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar (Organize) OSB Mah. 2. Bölge Celal Doğan Blv. No:12/1 İç Kapı No:30, Şehitkamil, Gaziantep",
+    "phone": "+90 530 611 18 71",
+    "email": "info@mentextelectronic.com",
+    "website": "https://mentextelectronic.com/",
+    "services": {
+      "tr": "Elektronik kart ve sürücü onarımı, makine montajı ve bakım.",
+      "en": "Electronic board and drive repair, machine installation and maintenance.",
+      "sr": "Popravka elektronskih ploča i pogona, montaža i održavanje mašina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mentextelectronic.com/storage/media/multimedya/multimedya-01.webp"
+  },
+  {
+    "name": "Nil Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Bayraklı",
+    "location": "Emek Mah. 7065 Sok. No:130/B, Bayraklı, İzmir",
+    "phone": "+90 232 366 21 31",
+    "email": "info@nilendustriyel.com",
+    "website": "https://nilendustriyel.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ve çamaşırhane ekipmanları montajı, bakım ve servis.",
+      "en": "Installation, maintenance and service of industrial kitchen and laundry equipment.",
+      "sr": "Montaža, održavanje i servis industrijske kuhinjske i perioničke opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nilendustriyel.com/wp-content/uploads/2018/01/16640846_1866081433667977_7949289683135784239_n.jpg"
+  },
+  {
+    "name": "Aqua Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Mahmutbey Mah. 2655. Sok. No:9, Bağcılar, İstanbul",
+    "phone": "+90 212 476 51 53",
+    "email": "iletisim@aquamedikal.com",
+    "website": "https://aquamedikal.com/",
+    "services": {
+      "tr": "Dezenfektan, antiseptik, ultrason jeli ve medikal ürün üretimi.",
+      "en": "Manufacturing of disinfectants, antiseptics, ultrasound gels and medical products.",
+      "sr": "Proizvodnja dezinficijenasa, antiseptika, ultrazvučnih gelova i medicinskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aquamedikal.com/images/gallery/photo-6.webp"
+  },
+  {
+    "name": "Becas Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Esenler",
+    "location": "Oruç Reis Mah. Giyimkent Sitesi 4. Sok. No:123A, Esenler, İstanbul",
+    "phone": "+90 212 885 99 99",
+    "email": "info@becasmedikal.com.tr",
+    "website": "https://becasmedikal.com.tr/",
+    "services": {
+      "tr": "Medikal ve kozmetik cihaz üretimi, satışı ve teknik servisi.",
+      "en": "Manufacturing, sales and technical service of medical and cosmetic devices.",
+      "sr": "Proizvodnja, prodaja i tehnički servis medicinskih i kozmetičkih uređaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://becasmedikal.com.tr/wp-content/uploads/2018/11/slider1.jpg"
   }
 ]

@@ -51921,5 +51921,185 @@
         "source": "https://aykarlar.com/galeri/"
       }
     ]
+  },
+  "aral tekstil|araltextile.com": {
+    "kind": "project",
+    "source": "https://araltextile.com/",
+    "photos": [
+      {
+        "src": "https://araltextile.com/wp-content/uploads/2019/05/Ana-Sayfa-6-Edited.jpg",
+        "source": "https://araltextile.com/"
+      },
+      {
+        "src": "https://araltextile.com/wp-content/uploads/2019/05/Ana-Sayfa-2-Edited.jpg",
+        "source": "https://araltextile.com/"
+      },
+      {
+        "src": "https://araltextile.com/wp-content/uploads/2019/06/lp-banner-gorsel-3-rev.png",
+        "source": "https://araltextile.com/"
+      }
+    ]
+  },
+  "bahar tekstil|bahartextile.com": {
+    "kind": "project",
+    "source": "https://www.bahartextile.com/uretim.html",
+    "photos": [
+      {
+        "src": "https://www.bahartextile.com/images/production/dokuma/do1.jpg",
+        "source": "https://www.bahartextile.com/uretim.html"
+      },
+      {
+        "src": "https://www.bahartextile.com/images/production/nevresim/n3.jpg",
+        "source": "https://www.bahartextile.com/uretim.html"
+      },
+      {
+        "src": "https://www.bahartextile.com/images/production/havlubornoz/hb6.jpg",
+        "source": "https://www.bahartextile.com/uretim.html"
+      },
+      {
+        "src": "https://www.bahartextile.com/images/production/depo/d1.jpg",
+        "source": "https://www.bahartextile.com/uretim.html"
+      }
+    ]
+  },
+  "dogusan tekstil|dogusantextile.com": {
+    "kind": "project",
+    "source": "https://www.dogusantextile.com/about",
+    "photos": [
+      {
+        "src": "https://www.dogusantextile.com/images/hasil-cozgu.jpg",
+        "source": "https://www.dogusantextile.com/about"
+      }
+    ]
+  },
+  "abc bilgisayar|abcbilgisayar.net": {
+    "kind": "project",
+    "source": "https://www.abcbilgisayar.net/galeri",
+    "photos": [
+      {
+        "src": "https://www.abcbilgisayar.net/upload/whatsapp_image_2024-01-22_at_08-04-18.jpg",
+        "source": "https://www.abcbilgisayar.net/galeri"
+      },
+      {
+        "src": "https://www.abcbilgisayar.net/upload/20240120_113224.jpg",
+        "source": "https://www.abcbilgisayar.net/galeri"
+      },
+      {
+        "src": "https://www.abcbilgisayar.net/upload/20240120_114714.jpg",
+        "source": "https://www.abcbilgisayar.net/galeri"
+      }
+    ]
+  },
+  "safir teknoloji|safirteknoloji.com": {
+    "kind": "project",
+    "source": "https://www.safirteknoloji.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.safirteknoloji.com/uploads/portal/products/projeler/gumus-doga-balik-ciftligi-uzaktan-yemleme-projesi-g4-lg.webp",
+        "source": "https://www.safirteknoloji.com/"
+      },
+      {
+        "src": "https://www.safirteknoloji.com/uploads/portal/products/projeler/ofis-operasyon-tam-yigin-ag-1-md.webp",
+        "source": "https://www.safirteknoloji.com/projeler/"
+      },
+      {
+        "src": "https://www.safirteknoloji.com/uploads/portal/products/projeler/dostel-otomotiv-makina-g1-md.webp",
+        "source": "https://www.safirteknoloji.com/projeler/kablosuz-aktarim/"
+      }
+    ]
+  },
+  "efe tech bilisim|efetechbilisim.com": {
+    "kind": "project",
+    "source": "https://efetechbilisim.com/projeler",
+    "photos": [
+      {
+        "src": "https://efetechbilisim.com/images/projects/erzurum-insansiz-market-1.webp",
+        "source": "https://efetechbilisim.com/"
+      },
+      {
+        "src": "https://efetechbilisim.com/images/projects/kamera-alarm-seti-3.webp",
+        "source": "https://efetechbilisim.com/projeler"
+      },
+      {
+        "src": "https://efetechbilisim.com/images/projects/corlu-kunefe-9-kamera-2.webp",
+        "source": "https://efetechbilisim.com/projeler"
+      },
+      {
+        "src": "https://efetechbilisim.com/images/projects/luleburgaz-21-kamera-1.webp",
+        "source": "https://efetechbilisim.com/projeler"
+      }
+    ]
+  },
+  "mentext electronic|mentextelectronic.com": {
+    "kind": "project",
+    "source": "https://mentextelectronic.com/multimedya",
+    "photos": [
+      {
+        "src": "https://mentextelectronic.com/storage/media/multimedya/multimedya-01.webp",
+        "source": "https://mentextelectronic.com/multimedya"
+      },
+      {
+        "src": "https://mentextelectronic.com/storage/media/multimedya/multimedya-03.webp",
+        "source": "https://mentextelectronic.com/multimedya"
+      },
+      {
+        "src": "https://mentextelectronic.com/storage/media/multimedya/multimedya-06.webp",
+        "source": "https://mentextelectronic.com/multimedya"
+      },
+      {
+        "src": "https://mentextelectronic.com/storage/media/multimedya/multimedya-14.webp",
+        "source": "https://mentextelectronic.com/multimedya"
+      }
+    ]
+  },
+  "nil endustriyel mutfak|nilendustriyel.com": {
+    "kind": "project",
+    "source": "https://nilendustriyel.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.nilendustriyel.com/wp-content/uploads/2018/01/16640846_1866081433667977_7949289683135784239_n.jpg",
+        "source": "https://nilendustriyel.com/galeri/"
+      },
+      {
+        "src": "https://www.nilendustriyel.com/wp-content/uploads/2018/01/1916468_1712103349065787_5297993438058152346_n.jpg",
+        "source": "https://nilendustriyel.com/galeri/"
+      },
+      {
+        "src": "https://www.nilendustriyel.com/wp-content/uploads/2018/01/12920300_1722524488023673_4068324384168047468_n.jpg",
+        "source": "https://nilendustriyel.com/galeri/"
+      },
+      {
+        "src": "https://www.nilendustriyel.com/wp-content/uploads/2018/01/12928299_1722524398023682_223129042691280167_n.jpg",
+        "source": "https://nilendustriyel.com/galeri/"
+      }
+    ]
+  },
+  "aqua medikal|aquamedikal.com": {
+    "kind": "project",
+    "source": "https://aquamedikal.com/tr/galeri/",
+    "photos": [
+      {
+        "src": "https://aquamedikal.com/images/gallery/photo-6.webp",
+        "source": "https://aquamedikal.com/tr/galeri/"
+      },
+      {
+        "src": "https://aquamedikal.com/images/gallery/photo-5.webp",
+        "source": "https://aquamedikal.com/tr/galeri/"
+      },
+      {
+        "src": "https://aquamedikal.com/images/gallery/photo-9.webp",
+        "source": "https://aquamedikal.com/tr/galeri/"
+      }
+    ]
+  },
+  "becas medikal|becasmedikal.com.tr": {
+    "kind": "project",
+    "source": "https://becasmedikal.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://becasmedikal.com.tr/wp-content/uploads/2018/11/slider1.jpg",
+        "source": "https://becasmedikal.com.tr/hakkimizda/"
+      }
+    ]
   }
 }
