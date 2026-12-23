@@ -50329,5 +50329,41 @@
         "source": "https://koysefasi.com.tr/akhisar-fabrika/"
       }
     ]
+  },
+  "alba dekorasyon|albadekor.com.tr": {
+    "kind": "project",
+    "source": "https://www.albadekor.com.tr/",
+    "photos": [
+      {
+        "src": "https://cdn.sanity.io/images/bg8kjtk4/production/4151d5c3735b266f0494e5554163251dc01cf93b-1600x730.jpg?w=3840&q=75&fit=clip&auto=format",
+        "source": "https://www.albadekor.com.tr/"
+      },
+      {
+        "src": "https://cdn.sanity.io/images/bg8kjtk4/production/0624777be2c6421bcd5ddd7953cfcf47296be2b3-1882x859.jpg?w=3840&q=75&fit=clip&auto=format",
+        "source": "https://www.albadekor.com.tr/"
+      },
+      {
+        "src": "https://cdn.sanity.io/images/bg8kjtk4/production/11ed898b3303f66aa9e4d2a38ea8c0b1a8f050da-1600x694.jpg?w=3840&q=75&fit=clip&auto=format",
+        "source": "https://www.albadekor.com.tr/"
+      }
+    ]
+  },
+  "atesoglu elektronik|atesogluguvenlik.com": {
+    "kind": "project",
+    "source": "https://atesogluguvenlik.com/foto/firmamizdan-kareler",
+    "photos": [
+      {
+        "src": "https://atesogluguvenlik.com/tema/genel/uploads/fotogaleri/diger/IMG_7247.jpeg",
+        "source": "https://atesogluguvenlik.com/foto/firmamizdan-kareler"
+      },
+      {
+        "src": "https://atesogluguvenlik.com/tema/genel/uploads/fotogaleri/diger/IMG_7226.jpeg",
+        "source": "https://atesogluguvenlik.com/foto/firmamizdan-kareler"
+      },
+      {
+        "src": "https://atesogluguvenlik.com/tema/genel/uploads/fotogaleri/diger/IMG_7223.jpeg",
+        "source": "https://atesogluguvenlik.com/foto/firmamizdan-kareler"
+      }
+    ]
   }
 }

@@ -40809,5 +40809,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://koysefasi.com.tr/wp-content/uploads/2022/11/ikram_fabrika_uretim.jpg"
+  },
+  {
+    "name": "Alba Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Yavuz Selim Mah. 78. Sok. No:32/A Daire 3, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 533 727 46 49",
+    "email": "albadekor@gmail.com",
+    "website": "https://www.albadekor.com.tr/",
+    "services": {
+      "tr": "Özel ölçü mobilya, mutfak dolabı ve mağaza dekorasyonu üretimi.",
+      "en": "Custom furniture, kitchen cabinetry and retail fit-outs.",
+      "sr": "Izrada nameštaja po meri, kuhinjskih elemenata i uređenje prodavnica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.sanity.io/images/bg8kjtk4/production/4151d5c3735b266f0494e5554163251dc01cf93b-1600x730.jpg?w=3840&q=75&fit=clip&auto=format"
+  },
+  {
+    "name": "Ateşoğlu Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Dersankoop San. Sit. S1E Blok No:134, Başakşehir, İstanbul",
+    "phone": "+90 212 909 28 18",
+    "email": "atesogluguvenlik@gmail.com",
+    "website": "https://atesogluguvenlik.com/",
+    "services": {
+      "tr": "Elektronik güvenlik ve elektrik sistemleri satışı, kurulum ve servis.",
+      "en": "Electronic security and electrical systems sales, installation and service.",
+      "sr": "Prodaja, ugradnja i servis elektronskih sigurnosnih i električnih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atesogluguvenlik.com/tema/genel/uploads/fotogaleri/diger/IMG_7247.jpeg"
   }
 ]
