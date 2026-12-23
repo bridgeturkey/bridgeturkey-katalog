@@ -41269,5 +41269,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sivasatabeytur.com/template/slider/slider_67bf6194e2617.png"
+  },
+  {
+    "name": "Emek Orman Ürünleri",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Keresteciler Sitesi 19. Sok. No:30-38, Başakşehir, İstanbul",
+    "phone": "+90 212 670 44 25",
+    "email": "satis@emekorman.com.tr",
+    "website": "https://www.emekormanurunleri.com/",
+    "services": {
+      "tr": "Mobilya panelleri, iç kapı ve aksesuar tedariği; CNC fason işleme.",
+      "en": "Furniture panels, interior doors and accessories; contract CNC machining.",
+      "sr": "Ploče za nameštaj, unutrašnja vrata i pribor; uslužna CNC obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emekormanurunleri.com/assets/images/foto-galeri/showroom-dis-gorunum.webp"
+  },
+  {
+    "name": "Protev",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Sanayi Mah. 2469 Sok. No:30, Bucak, Burdur",
+    "phone": "",
+    "email": "info@protev.com.tr",
+    "website": "https://www.protev.com.tr/",
+    "services": {
+      "tr": "Çelik konstrüksiyonlu taşınabilir ev üretimi ve kurulumu.",
+      "en": "Manufacture and installation of portable steel-frame homes.",
+      "sr": "Proizvodnja i montaža prenosivih kuća sa čeličnom konstrukcijom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.protev.com.tr/img/images/IMG-20240406-WA0026.jpg"
+  },
+  {
+    "name": "Akten Recycle",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Burhan OSB Mah. 3. Cad. No:7, Akdeniz, Mersin",
+    "phone": "+90 324 237 50 10",
+    "email": "info@aktenrecycle.com.tr",
+    "website": "https://www.aktenrecycle.com.tr/",
+    "services": {
+      "tr": "PET geri dönüşümü; rPET granül, PET ve HDPE/PP çapak üretimi.",
+      "en": "PET recycling; production of rPET granules, PET and HDPE/PP flakes.",
+      "sr": "Reciklaža PET-a; proizvodnja rPET granula, PET i HDPE/PP ljuspica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aktenrecycle.com.tr/uploads/gallery/akten-recycle-factory-exterior.jpg"
+  },
+  {
+    "name": "Evcen Karo Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Hamidiye Mah., Merkez, Karaman",
+    "phone": "+90 506 602 35 37",
+    "email": "bilgi@evcenkarobims.com",
+    "website": "https://www.evcenkarobims.com/",
+    "services": {
+      "tr": "Bims blok, hafif yapı elemanları ve karo üretimi.",
+      "en": "Manufacture of pumice blocks, lightweight building elements and tiles.",
+      "sr": "Proizvodnja blokova od plovućca, lakih građevinskih elemenata i pločica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.evcenkarobims.com/wp-content/uploads/photo-gallery/evcen/IMG_20220620_150757.jpg?bwg=1656695097"
+  },
+  {
+    "name": "AnkaMove Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Eyüp Sultan Mah. Kızılay Cad. No:52, Sancaktepe, İstanbul",
+    "phone": "+90 530 717 89 34",
+    "email": "info@ankamove.com",
+    "website": "https://www.ankamove.com/",
+    "services": {
+      "tr": "Uluslararası evden eve nakliyat, ambalajlama ve taşınma hizmetleri.",
+      "en": "International household removals, packing and relocation services.",
+      "sr": "Međunarodne selidbe, pakovanje i usluge preseljenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ankamove.com/wp-content/uploads/2026/06/AnkaMove-Lojistik-Paketleme7.jpg"
+  },
+  {
+    "name": "Teslakrom",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Mithatpaşa Mah. 159. Sok. No:7, Akdeniz, Mersin",
+    "phone": "+90 532 261 63 76",
+    "email": "info@teslakrom.com",
+    "website": "https://www.teslakrom.com/",
+    "services": {
+      "tr": "Paslanmaz endüstriyel mutfak ekipmanı, tantuni ve künefe ocakları, yağ tutucu üretimi.",
+      "en": "Stainless commercial kitchen equipment, tantuni and künefe cookers and grease traps.",
+      "sr": "Proizvodnja inox opreme za profesionalne kuhinje, rešoa za tantuni i künefe i separatora masti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teslakrom.com/uploads/gallery/images/galeri/galeri-6556769.webp"
   }
 ]

@@ -50727,5 +50727,113 @@
         "source": "https://www.sivasatabeytur.com/"
       }
     ]
+  },
+  "emek orman urunleri|emekormanurunleri.com": {
+    "kind": "product",
+    "source": "https://www.emekormanurunleri.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.emekormanurunleri.com/assets/images/foto-galeri/showroom-dis-gorunum.webp",
+        "source": "https://www.emekormanurunleri.com/hakkimizda"
+      },
+      {
+        "src": "https://www.emekormanurunleri.com/assets/images/foto-galeri/imalat-1.webp",
+        "source": "https://www.emekormanurunleri.com/hakkimizda"
+      },
+      {
+        "src": "https://www.emekormanurunleri.com/assets/images/foto-galeri/depo-1.webp",
+        "source": "https://www.emekormanurunleri.com/hakkimizda"
+      }
+    ]
+  },
+  "protev|protev.com.tr": {
+    "kind": "project",
+    "source": "https://www.protev.com.tr/galeri%CC%87",
+    "photos": [
+      {
+        "src": "https://www.protev.com.tr/img/images/IMG-20240406-WA0026.jpg",
+        "source": "https://www.protev.com.tr/galeri%CC%87"
+      },
+      {
+        "src": "https://www.protev.com.tr/img/images/2-min.JPG",
+        "source": "https://www.protev.com.tr/galeri%CC%87"
+      },
+      {
+        "src": "https://www.protev.com.tr/img/images/FOT_4747-min.JPG",
+        "source": "https://www.protev.com.tr/galeri%CC%87"
+      }
+    ]
+  },
+  "akten recycle|aktenrecycle.com.tr": {
+    "kind": "product",
+    "source": "https://www.aktenrecycle.com.tr/foto-galeri.php",
+    "photos": [
+      {
+        "src": "https://www.aktenrecycle.com.tr/uploads/gallery/akten-recycle-factory-exterior.jpg",
+        "source": "https://www.aktenrecycle.com.tr/foto-galeri.php"
+      },
+      {
+        "src": "https://www.aktenrecycle.com.tr/uploads/gallery/net-plasmak-crusher-line.jpg",
+        "source": "https://www.aktenrecycle.com.tr/foto-galeri.php"
+      },
+      {
+        "src": "https://www.aktenrecycle.com.tr/uploads/gallery/akten-bigbag-closeup.jpg",
+        "source": "https://www.aktenrecycle.com.tr/foto-galeri.php"
+      }
+    ]
+  },
+  "evcen karo bims|evcenkarobims.com": {
+    "kind": "product",
+    "source": "https://www.evcenkarobims.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.evcenkarobims.com/wp-content/uploads/photo-gallery/evcen/IMG_20220620_150757.jpg?bwg=1656695097",
+        "source": "https://www.evcenkarobims.com/galeri/"
+      },
+      {
+        "src": "https://www.evcenkarobims.com/wp-content/uploads/photo-gallery/evcen/IMG_20220620_144823.jpg?bwg=1656695097",
+        "source": "https://www.evcenkarobims.com/galeri/"
+      },
+      {
+        "src": "https://www.evcenkarobims.com/wp-content/uploads/photo-gallery/evcen/IMG_20220620_144038.jpg?bwg=1656695097",
+        "source": "https://www.evcenkarobims.com/galeri/"
+      }
+    ]
+  },
+  "ankamove lojistik|ankamove.com": {
+    "kind": "project",
+    "source": "https://www.ankamove.com/araclarimiz/",
+    "photos": [
+      {
+        "src": "https://www.ankamove.com/wp-content/uploads/2026/06/AnkaMove-Lojistik-Paketleme7.jpg",
+        "source": "https://www.ankamove.com/araclarimiz/"
+      },
+      {
+        "src": "https://www.ankamove.com/wp-content/uploads/2026/06/AnkaMove-Lojistik-Paketleme3.jpg",
+        "source": "https://www.ankamove.com/araclarimiz/"
+      },
+      {
+        "src": "https://www.ankamove.com/wp-content/uploads/2026/06/AnkaMove-Lojistik-Paketleme2.jpg",
+        "source": "https://www.ankamove.com/araclarimiz/"
+      }
+    ]
+  },
+  "teslakrom|teslakrom.com": {
+    "kind": "product",
+    "source": "https://www.teslakrom.com/galeri/galeri",
+    "photos": [
+      {
+        "src": "https://www.teslakrom.com/uploads/gallery/images/galeri/galeri-6556769.webp",
+        "source": "https://www.teslakrom.com/galeri/galeri"
+      },
+      {
+        "src": "https://www.teslakrom.com/uploads/gallery/images/galeri/galeri-1433073.webp",
+        "source": "https://www.teslakrom.com/galeri/galeri"
+      },
+      {
+        "src": "https://www.teslakrom.com/uploads/gallery/images/galeri/galeri-9796682.webp",
+        "source": "https://www.teslakrom.com/galeri/galeri"
+      }
+    ]
   }
 }
