@@ -45869,5 +45869,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://helenkreatif.com/wp-content/uploads/2026/02/usta-lezzet-tabela-kutahya.webp"
+  },
+  {
+    "name": "Voyled Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "7 Eylül Mah. 5542 Sok. No:17, Torbalı, İzmir",
+    "phone": "+90 533 093 35 23",
+    "email": "satis@voyled.com",
+    "website": "https://www.voyled.com/",
+    "services": {
+      "tr": "LED armatür, projektör ve endüstriyel aydınlatma imalatı.",
+      "en": "LED luminaires, floodlights and industrial lighting manufacturing.",
+      "sr": "Proizvodnja LED svetiljki, reflektora i industrijske rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.voyled.com/Content/uploads/FotoGaleri/small/led-aydinlatma-imalati.jpg"
+  },
+  {
+    "name": "Erenköy Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Kadıköy",
+    "location": "Erenköy Mah. Tellikavak Sok. No:10/D, Kadıköy, İstanbul",
+    "phone": "+90 553 902 96 55",
+    "email": "info@erenkoybilgisayar.com.tr",
+    "website": "https://www.erenkoybilgisayar.com.tr/",
+    "services": {
+      "tr": "Bilgisayar ve dizüstü cihaz bakım, donanım onarımı ve kurulum.",
+      "en": "Computer and laptop maintenance, hardware repair and setup.",
+      "sr": "Održavanje računara i laptopova, popravka hardvera i instalacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erenkoybilgisayar.com.tr/uploads/20260706-766e07999609.jpg"
+  },
+  {
+    "name": "Ceka Mold",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Eskoop Sanayi Sitesi C/7 Blok No:428/430/432, Başakşehir, İstanbul",
+    "phone": "+90 212 549 66 07",
+    "email": "info@cekamold.com.tr",
+    "website": "https://cekamold.com.tr/",
+    "services": {
+      "tr": "Hassas kalıp imalatı, CNC işleme ve endüstriyel kalıp tasarımı.",
+      "en": "Precision mold manufacturing, CNC machining and industrial mold design.",
+      "sr": "Precizna izrada kalupa, CNC obrada i dizajn industrijskih kalupa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cekamold.com.tr/resimler/datag/image5.jpg"
+  },
+  {
+    "name": "AYS Paslanmaz",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB Mah. 1472. Sok. No:64, Yenimahalle, Ankara",
+    "phone": "+90 312 395 06 49",
+    "email": "info@ayspaslanmaz.com",
+    "website": "https://www.ayspaslanmaz.com/",
+    "services": {
+      "tr": "Paslanmaz su deposu, kollektör ve özel paslanmaz imalat.",
+      "en": "Stainless-steel water tanks, manifolds and custom stainless fabrication.",
+      "sr": "Rezervoari za vodu od nerđajućeg čelika, kolektori i izrada po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ayspaslanmaz.com/wp-content/uploads/Moduler-Su-Deposu.jpg"
+  },
+  {
+    "name": "Doruk Metal Tasarım",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Körfez",
+    "location": "Güney Mah. Taner Sok. Tan Apt. B Blok No:2/B, Körfez, Kocaeli",
+    "phone": "+90 551 598 19 41",
+    "email": "info@dorukmetal.com",
+    "website": "https://dorukmetaltasarim.com/",
+    "services": {
+      "tr": "Metal imalatı, lazer kesim, çelik konstrüksiyon ve endüstriyel montaj.",
+      "en": "Metal fabrication, laser cutting, steel structures and industrial installation.",
+      "sr": "Izrada metalnih proizvoda, lasersko sečenje, čelične konstrukcije i industrijska montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dorukmetaltasarim.com/_next/image?url=%2Fmaterdirsekvefiltreimalati.jpeg&w=3840&q=75"
+  },
+  {
+    "name": "NC Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "BOSB Mah. Orkide Cad. No:7/1, Beylikdüzü, İstanbul",
+    "phone": "",
+    "email": "info@ncelektronik.com.tr",
+    "website": "https://ncelektronik.com.tr/",
+    "services": {
+      "tr": "Elektronik kart dizgi, lehimleme ve montaj hizmetleri.",
+      "en": "Electronic board assembly, soldering and mounting services.",
+      "sr": "Usluge montaže elektronskih ploča, lemljenja i sklapanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ncelektronik.com.tr/assets/foto-giris.jpg"
   }
 ]
