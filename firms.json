@@ -44669,5 +44669,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://motechpro.com.tr/images/galeri/motor-servisi.jpg"
+  },
+  {
+    "name": "Alkan Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Şile",
+    "location": "Avcı Koru Mah. Alkan Sok. No:43/3, Şile, İstanbul",
+    "phone": "+90 216 735 25 40",
+    "email": "info@alkanaydinlatma.com",
+    "website": "https://www.alkanaydinlatma.com/",
+    "services": {
+      "tr": "İç ve dış mekân LED armatürleri, endüstriyel aydınlatma ve aydınlatma projeleri.",
+      "en": "Indoor and outdoor LED luminaires, industrial lighting and lighting projects.",
+      "sr": "Unutrašnje i spoljašnje LED svetiljke, industrijska rasveta i projekti rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alkanaydinlatma.com/templates/frontend/images/uretim/alkan-aydinlatma-uretim-5.jpg"
+  },
+  {
+    "name": "Önder Branda ve Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Merkezefendi Mah. 29 Ekim Blv. No:11/B, Merkezefendi, Denizli",
+    "phone": "+90 555 887 66 33",
+    "email": "info@onderbranda.com",
+    "website": "https://www.onderbranda.com/",
+    "services": {
+      "tr": "Branda, dekoratif tente, pergola, cam kapama ve fabrika ara bölmeleri.",
+      "en": "Tarpaulins, decorative awnings, pergolas, glass enclosures and factory partitions.",
+      "sr": "Cerade, dekorativne tende, pergole, staklene ograde i pregrade za fabrike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.onderbranda.com/assets/www.onderbranda.com/wp-content/uploads/IMG_7537.jpeg"
+  },
+  {
+    "name": "Vurallar Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Bozburun Mah. 7045 Sok., Merkezefendi, Denizli",
+    "phone": "+90 258 372 02 66",
+    "email": "info@vurallarbranda.com.tr",
+    "website": "https://vurallarbranda.com.tr/",
+    "services": {
+      "tr": "Tente kumaşları, branda, PVC kaplı kumaş, şeffaf mika ve gölgeleme malzemeleri toptan satışı.",
+      "en": "Wholesale awning fabrics, tarpaulins, PVC-coated fabrics, clear vinyl and shading materials.",
+      "sr": "Veleprodaja platna za tende, cerada, PVC platna, prozirnog vinila i materijala za senčenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vurallarbranda.com.tr/assets/uploads/slider/gucune-guc-katan-25-07-2019-06-52-54.jpg"
+  },
+  {
+    "name": "4Gen Grup İnşaat",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Yeşilbağlar Mah. D100 Blv. No:20 Kat:10 D:52, Pendik, İstanbul",
+    "phone": "+90 532 465 88 50",
+    "email": "info@4gengrupinsaat.com.tr",
+    "website": "https://www.4gengrupinsaat.com.tr/",
+    "services": {
+      "tr": "Mimari proje, müteahhitlik, kentsel dönüşüm ve anahtar teslim uygulama.",
+      "en": "Architectural projects, contracting, urban renewal and turnkey construction.",
+      "sr": "Arhitektonski projekti, izvođenje radova, urbana obnova i izgradnja po sistemu ključ u ruke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.4gengrupinsaat.com.tr/images/projects/04780022237610taksim.webp"
+  },
+  {
+    "name": "DoğanLED · Kolaylık Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Beylikdüzü OSB Mah. Mermerciler Sanayi Sitesi 5. Cad. No:8/3, Beylikdüzü, İstanbul",
+    "phone": "+90 212 677 39 92",
+    "email": "info@doganled.com.tr",
+    "website": "https://www.kolaylik.com.tr/",
+    "services": {
+      "tr": "LED projektör, iç ve dış mekân armatürleri, alçak gerilim elektrik malzemeleri imalatı.",
+      "en": "Manufacture of LED floodlights, interior and exterior luminaires and low-voltage electrical materials.",
+      "sr": "Proizvodnja LED reflektora, unutrašnjih i spoljašnjih svetiljki i niskonaponskog elektromaterijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kolaylik.com.tr/yuklenen/kategoriler/1635331900/k-1635331900-17428949649266.png"
+  },
+  {
+    "name": "Uşak Çınar Deri",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Karma OSB 7. Cad. No:28, Merkez, Uşak",
+    "phone": "+90 505 001 95 28",
+    "email": "info@usakcinarderi.com",
+    "website": "https://usakcinarderi.com/",
+    "services": {
+      "tr": "Kuzu derisi işleme, renk ve doku uygulamaları, tekstil ve moda üreticilerine deri tedariki.",
+      "en": "Lambskin processing, color and texture finishing, leather supply to textile and fashion manufacturers.",
+      "sr": "Obrada jagnjeće kože, bojenje i završna obrada tekstura, snabdevanje proizvođača tekstila i mode kožom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://usakcinarderi.com/assets/images/uretim/uretim-hero.jpg"
   }
 ]

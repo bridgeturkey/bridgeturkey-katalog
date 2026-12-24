@@ -54003,5 +54003,149 @@
         "source": "https://motechpro.com.tr/galeri/"
       }
     ]
+  },
+  "alkan aydinlatma|alkanaydinlatma.com": {
+    "kind": "project",
+    "source": "https://www.alkanaydinlatma.com/tr/alkan-aydinlatma-uretim",
+    "photos": [
+      {
+        "src": "https://www.alkanaydinlatma.com/templates/frontend/images/uretim/alkan-aydinlatma-uretim-5.jpg",
+        "source": "https://www.alkanaydinlatma.com/tr/alkan-aydinlatma-uretim"
+      },
+      {
+        "src": "https://www.alkanaydinlatma.com/templates/uploads/files/images/led-tu%CC%88p2.jpg",
+        "source": "https://www.alkanaydinlatma.com/tr/alkan-aydinlatma-uretim"
+      },
+      {
+        "src": "https://www.alkanaydinlatma.com/templates/uploads/files/images/led-tu%CC%88p.jpg",
+        "source": "https://www.alkanaydinlatma.com/tr/alkan-aydinlatma-uretim"
+      },
+      {
+        "src": "https://www.alkanaydinlatma.com/templates/frontend/images/uretim/alkan-aydinlatma-uretim-6.jpg",
+        "source": "https://www.alkanaydinlatma.com/tr/alkan-aydinlatma-uretim"
+      },
+      {
+        "src": "https://www.alkanaydinlatma.com/templates/uploads/files/images/lazer.jpg",
+        "source": "https://www.alkanaydinlatma.com/tr/alkan-aydinlatma-uretim"
+      },
+      {
+        "src": "https://www.alkanaydinlatma.com/templates/uploads/files/images/Lazer2.jpg",
+        "source": "https://www.alkanaydinlatma.com/tr/alkan-aydinlatma-uretim"
+      }
+    ]
+  },
+  "onder branda ve tente|onderbranda.com": {
+    "kind": "project",
+    "source": "https://www.onderbranda.com/",
+    "photos": [
+      {
+        "src": "https://www.onderbranda.com/assets/www.onderbranda.com/wp-content/uploads/IMG_7537.jpeg",
+        "source": "https://www.onderbranda.com/"
+      },
+      {
+        "src": "https://www.onderbranda.com/assets/www.onderbranda.com/wp-content/uploads/giyotin-cam15-scaled.jpg",
+        "source": "https://www.onderbranda.com/"
+      },
+      {
+        "src": "https://www.onderbranda.com/assets/www.onderbranda.com/wp-content/uploads/denizli-branda-tente.jpeg",
+        "source": "https://www.onderbranda.com/"
+      },
+      {
+        "src": "https://www.onderbranda.com/assets/www.onderbranda.com/wp-content/uploads/IMG_8197.jpeg",
+        "source": "https://www.onderbranda.com/"
+      }
+    ]
+  },
+  "vurallar branda|vurallarbranda.com.tr": {
+    "kind": "project",
+    "source": "https://vurallarbranda.com.tr/",
+    "photos": [
+      {
+        "src": "https://vurallarbranda.com.tr/assets/uploads/slider/gucune-guc-katan-25-07-2019-06-52-54.jpg",
+        "source": "https://vurallarbranda.com.tr/"
+      },
+      {
+        "src": "https://vurallarbranda.com.tr/assets/uploads/slider/vurallar-branda-07-08-2019-14-38-11.jpg",
+        "source": "https://vurallarbranda.com.tr/"
+      },
+      {
+        "src": "https://vurallarbranda.com.tr/assets/uploads/slider/binlerce-branda-07-08-2019-14-39-02.jpg",
+        "source": "https://vurallarbranda.com.tr/"
+      },
+      {
+        "src": "https://vurallarbranda.com.tr/assets/uploads/slider/gucune-guc-katan-25-07-2019-06-53-30.jpg",
+        "source": "https://vurallarbranda.com.tr/"
+      }
+    ]
+  },
+  "4gen grup insaat|4gengrupinsaat.com.tr": {
+    "kind": "project",
+    "source": "https://www.4gengrupinsaat.com.tr/proje/taksim-otel-projesi",
+    "photos": [
+      {
+        "src": "https://www.4gengrupinsaat.com.tr/images/projects/04780022237610taksim.webp",
+        "source": "https://www.4gengrupinsaat.com.tr/proje/taksim-otel-projesi"
+      },
+      {
+        "src": "https://www.4gengrupinsaat.com.tr/images/projects/0468192392035112.webp",
+        "source": "https://www.4gengrupinsaat.com.tr/proje/taksim-otel-projesi"
+      },
+      {
+        "src": "https://www.4gengrupinsaat.com.tr/images/projects/0841779576153613.webp",
+        "source": "https://www.4gengrupinsaat.com.tr/proje/taksim-otel-projesi"
+      },
+      {
+        "src": "https://www.4gengrupinsaat.com.tr/images/projects/04407848010730gumussuyu-konut-projesi-1.webp",
+        "source": "https://www.4gengrupinsaat.com.tr/proje/gumussuyu-konut-projesi"
+      },
+      {
+        "src": "https://www.4gengrupinsaat.com.tr/images/projects/1843983299498gumussuyu-konut-projesi-2.webp",
+        "source": "https://www.4gengrupinsaat.com.tr/proje/gumussuyu-konut-projesi"
+      },
+      {
+        "src": "https://www.4gengrupinsaat.com.tr/images/projects/35970069613419gumussuyu-konut-projesi-4.webp",
+        "source": "https://www.4gengrupinsaat.com.tr/proje/gumussuyu-konut-projesi"
+      }
+    ]
+  },
+  "doganled · kolaylik elektrik|kolaylik.com.tr": {
+    "kind": "product",
+    "source": "https://www.kolaylik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.kolaylik.com.tr/yuklenen/kategoriler/1635331900/k-1635331900-17428949649266.png",
+        "source": "https://www.kolaylik.com.tr/"
+      }
+    ]
+  },
+  "usak cinar deri|usakcinarderi.com": {
+    "kind": "project",
+    "source": "https://usakcinarderi.com/tr/uretim-sureci",
+    "photos": [
+      {
+        "src": "https://usakcinarderi.com/assets/images/uretim/uretim-hero.jpg",
+        "source": "https://usakcinarderi.com/tr/uretim-sureci"
+      },
+      {
+        "src": "https://usakcinarderi.com/assets/images/uretim/story-compliance.jpg",
+        "source": "https://usakcinarderi.com/tr/uretim-sureci"
+      },
+      {
+        "src": "https://usakcinarderi.com/assets/images/factory/tour-import-export.jpg",
+        "source": "https://usakcinarderi.com/tr/fabrikamiz"
+      },
+      {
+        "src": "https://usakcinarderi.com/assets/images/factory/tour-raw-materials.jpg",
+        "source": "https://usakcinarderi.com/tr/fabrikamiz"
+      },
+      {
+        "src": "https://usakcinarderi.com/assets/images/slider/slider1.jpg",
+        "source": "https://usakcinarderi.com/"
+      },
+      {
+        "src": "https://usakcinarderi.com/assets/images/story1.jpg",
+        "source": "https://usakcinarderi.com/"
+      }
+    ]
   }
 }
