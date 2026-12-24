@@ -44789,5 +44789,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://usakcinarderi.com/assets/images/uretim/uretim-hero.jpg"
+  },
+  {
+    "name": "Adelfa Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 16. Cad. No:39, Melikgazi, Kayseri",
+    "phone": "+90 352 321 13 32",
+    "email": "info@zaferkanepe.com.tr",
+    "website": "https://adelfamobilya.com/",
+    "services": {
+      "tr": "Koltuk takımları, köşe takımları ve sandalye üretimi.",
+      "en": "Manufacture of sofa sets, sectional sofas and chairs.",
+      "sr": "Proizvodnja garnitura, ugaonih garnitura i stolica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adelfamobilya.com/depo/kurumsal/004.jpg"
+  },
+  {
+    "name": "Uçar Sentetik Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar OSB Mah. 5. Bölge 83570 Nolu Cad. No:22, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 37 61",
+    "email": "info@ucarsentetik.com",
+    "website": "https://ucarsentetik.com/",
+    "services": {
+      "tr": "PP iplik, dokuma PP kumaş, çuval ve FIBC big bag ambalaj üretimi.",
+      "en": "Manufacture of PP yarn, woven PP fabric, sacks and FIBC bulk bags.",
+      "sr": "Proizvodnja PP prediva, tkanog PP platna, vreća i FIBC jumbo vreća."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ucarsentetik.com/assets/images/factory-cutting-202611-2560.webp"
+  },
+  {
+    "name": "Always Star Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Hamzabey İhtisas OSB 2. Cad. No:9, İnegöl, Bursa",
+    "phone": "+90 224 211 40 94",
+    "email": "info@alwaysstar.com.tr",
+    "website": "https://www.alwaysstar.com.tr/",
+    "services": {
+      "tr": "Masa ve sandalye takımları, mutfak köşesi ve sehpa üretimi.",
+      "en": "Manufacture of dining table and chair sets, kitchen corner sets and coffee tables.",
+      "sr": "Proizvodnja kompleta stolova i stolica, kuhinjskih ugaonih garnitura i klub stolova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alwaysstar.com.tr/image/catalog/ptblock/ana2.jpg"
+  },
+  {
+    "name": "Dalgıç Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Eski Adana Yolu D-400 12. km, Dalgıç Lojistik Otobüs ve Tır Garajı, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 25 40",
+    "email": "info@dalgiclojistik.com",
+    "website": "https://dalgiclojistik.com/",
+    "services": {
+      "tr": "Karayolu yük taşımacılığı, filo kiralama ve toplu taşıma.",
+      "en": "Road freight transport, fleet rental and passenger transport.",
+      "sr": "Drumski teretni prevoz, iznajmljivanje voznog parka i prevoz putnika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dalgiclojistik.com/upload/Genel-Goruntuler-898525.jpg"
+  },
+  {
+    "name": "Ortholand · BeyazGrup Sağlık",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Başkent OSB 19. Cad. No:24, Malıköy, Sincan, Ankara",
+    "phone": "+90 312 434 12 32",
+    "email": "beyazgrup@beyazgrup.org",
+    "website": "https://ortholand.com.tr/",
+    "services": {
+      "tr": "Ortopedik destek ürünleri, ortezler, medikal terlik, varis çorabı üretimi.",
+      "en": "Manufacture of orthopedic supports, orthoses, medical slippers and compression stockings.",
+      "sr": "Proizvodnja ortopedskih pomagala, ortoza, medicinskih papuča i kompresivnih čarapa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ortholand.com.tr/resimler/genel/64_ortholand-hakkinda_61eeb37e4ae97.jpg"
+  },
+  {
+    "name": "MCARIS Ambulans",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Batı Sitesi Mah. 2308. Cad. Gersan Sanayi Sitesi Elektrotek No:62, Yenimahalle, Ankara",
+    "phone": "+90 312 511 07 72",
+    "email": "info@mcaris.com.tr",
+    "website": "https://www.ambulancemc.com/",
+    "services": {
+      "tr": "Ambulans ve mobil sağlık aracı imalatı, sedye ve medikal ekipman tedariki.",
+      "en": "Ambulance and mobile healthcare vehicle manufacturing, stretcher and medical equipment supply.",
+      "sr": "Proizvodnja ambulantnih i mobilnih zdravstvenih vozila, snabdevanje nosilima i medicinskom opremom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ambulancemc.com/wp-content/themes/mcaris/assets/img/galeri/yeni/arkadan-gorunum-mercedes-ve-ford-ambulanslar.webp"
+  },
+  {
+    "name": "Tabela34",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Esenler",
+    "location": "Oruçreis Mah. 600. Sok. No:5, Esenler, İstanbul",
+    "phone": "+90 537 359 71 87",
+    "email": "info@tabela34.com",
+    "website": "https://tabela34.com/",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, totem tabela, dijital baskı ve araç kaplama.",
+      "en": "Illuminated signs, channel lettering, pylon signs, digital printing and vehicle wrapping.",
+      "sr": "Svetleće reklame, 3D slova, reklamni piloni, digitalna štampa i oblepljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tabela34.com/wp-content/uploads/2026/01/tabela92-2.webp"
+  },
+  {
+    "name": "Mahir Akbaş Group",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "",
+    "location": "Mersin, Türkiye",
+    "phone": "+90 533 263 83 26",
+    "email": "info@mahirakbasgroup.com",
+    "website": "https://mahirakbasgroup.com/",
+    "services": {
+      "tr": "Konteyner taşımacılığı, özel amaçlı dorse, parsiyel ve komple yük taşımacılığı.",
+      "en": "Container transport, special-purpose trailers, groupage and full-load transport.",
+      "sr": "Kontejnerski transport, specijalne prikolice, zbirni i puni teretni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mahirakbasgroup.com/assets/img/project/3.jpeg"
   }
 ]
