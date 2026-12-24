@@ -45269,5 +45269,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.folpa.com.tr/wp-content/uploads/2020/02/galeri4.jpg"
+  },
+  {
+    "name": "Arsel Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Hacı Yusuf Mescit Mah. Gürhanlar Sok. No:5/E, Aslım Sanayi Sitesi, Karatay, Konya",
+    "phone": "+90 332 236 10 41",
+    "email": "bilgi@arselendustriyelmutfak.com",
+    "website": "https://arselendustriyelmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak makineleri, kıyma makineleri, hamur açma makineleri ve planet mikser üretimi.",
+      "en": "Industrial kitchen equipment, meat grinders, dough rollers and planetary mixer manufacturing.",
+      "sr": "Proizvodnja profesionalne kuhinjske opreme, mašina za mlevenje mesa, razvlačenje testa i planetarnih miksera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arselendustriyelmutfak.com/arsel/urun/kiyma-makinasi.jpg"
+  },
+  {
+    "name": "Secol Power LED",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Üçevler Mah. Nilüfer Ticaret Merkezi 64. Sok. No:4, Nilüfer, Bursa",
+    "phone": "+90 224 443 05 84",
+    "email": "",
+    "website": "https://secol.com.tr/",
+    "services": {
+      "tr": "LED, LED modülleri ve yarı iletken kılıflama üretimi.",
+      "en": "LED, LED module and semiconductor packaging manufacturing.",
+      "sr": "Proizvodnja LED dioda, LED modula i pakovanja poluprovodnika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://secol.com.tr/opt/2024/03/img_0318-edited.jpg.webp"
+  },
+  {
+    "name": "Atesa Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Adana",
+    "district": "Sarıçam",
+    "location": "Acıdere OSB Mah. Cumhuriyet Bulvarı No:17, Sarıçam, Adana",
+    "phone": "+90 322 394 35 42",
+    "email": "atesatekstil@superonline.com",
+    "website": "https://atesa.com.tr/",
+    "services": {
+      "tr": "Open-end iplik üretimi ve kalite kontrol laboratuvarı.",
+      "en": "Open-end yarn manufacturing and quality control laboratory.",
+      "sr": "Proizvodnja open-end prediva i laboratorija za kontrolu kvaliteta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atesa.com.tr/assets/images/atesa7.jpg"
+  },
+  {
+    "name": "Kafmed Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Van",
+    "district": "Tuşba",
+    "location": "Bardakçı Mah. Teknokent Sk. Kaf Grup Sağlık Hiz. Apt. No:3/1, Tuşba, Van",
+    "phone": "+90 432 214 06 82",
+    "email": "info@kafmedmedikal.com",
+    "website": "https://www.kafmedmedikal.com/",
+    "services": {
+      "tr": "Tıbbi cihaz, hijyen ve medikal sarf malzemeleri üretimi.",
+      "en": "Medical device, hygiene and medical consumable manufacturing.",
+      "sr": "Proizvodnja medicinskih uređaja, higijenskih i potrošnih medicinskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kafmedmedikal.com/upload/van-fabrika-1357-BUY5QC0Y_548-tr_2.jpeg"
+  },
+  {
+    "name": "Kayteks Örme Giyim",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB Mah. 608 Cad. Kayteks Blok No:4, Honaz, Denizli",
+    "phone": "+90 258 213 11 11",
+    "email": "marketing@kayteks.com",
+    "website": "https://www.kayteks.com/",
+    "services": {
+      "tr": "Örme kumaş, ev ve otel tekstili üretimi.",
+      "en": "Knitted fabric, home and hotel textile manufacturing.",
+      "sr": "Proizvodnja pletenih tkanina, kućnog i hotelskog tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kayteks.com/frontend/assets/v3/img/r/assets-images-corporate-kayteks-factory-exterior-4644b4.jpg"
+  },
+  {
+    "name": "Modateks Dokuma",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "OSB 1. Bölge Nevzat Koru Cad. No:13, Honaz, Denizli",
+    "phone": "+90 258 269 19 80",
+    "email": "info@modateks.moda",
+    "website": "https://www.modateks.moda/",
+    "services": {
+      "tr": "Pamuklu, polyester, viskon ve karışımlı dokuma kumaş üretimi.",
+      "en": "Manufacturing of cotton, polyester, viscose and blended woven fabrics.",
+      "sr": "Proizvodnja tkanina od pamuka, poliestera, viskoze i mešavina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.modateks.moda/resimler/baslik/1-webp1738821513.05907.webp"
   }
 ]
