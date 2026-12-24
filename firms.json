@@ -45629,5 +45629,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cebidesign.com/assets/images/about/hero.jpg"
+  },
+  {
+    "name": "Dizayn Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Pelitlibağ Mah. Hürriyet Cad. No:65/A, Pamukkale, Denizli",
+    "phone": "+90 532 337 90 27",
+    "email": "",
+    "website": "https://www.dizaynelektronik.com/",
+    "services": {
+      "tr": "Televizyon tamiri, uydu ve elektronik sistemlerin kurulumu.",
+      "en": "Television repair, satellite and electronics system installation.",
+      "sr": "Popravka televizora i ugradnja satelitskih i elektronskih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dizaynelektronik.com/img/denizli-dizayn-elektronik-magaza-cephesi.webp"
+  },
+  {
+    "name": "Brusa Elektronik ve Otomasyon",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Duaçınarı Mah. 2. Belde Sok. No:2 Kat:1, Yıldırım, Bursa",
+    "phone": "+90 544 273 43 46",
+    "email": "info@brusaelektronikveotomasyon.com.tr",
+    "website": "https://brusaelektronikveotomasyon.com.tr/",
+    "services": {
+      "tr": "Endüstriyel elektronik kart ve sürücü tamiri.",
+      "en": "Industrial electronic board and drive repair.",
+      "sr": "Popravka industrijskih elektronskih ploča i pogona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn.sanity.io/images/y0x797z5/production/edb7f51b6bc783e54f4de1e823b272233ad99c2c-2048x1405.jpg?w=800"
+  },
+  {
+    "name": "Seha Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "Erenler Mah. Turan Güneş Cad. No:107/A, İzmit, Kocaeli",
+    "phone": "+90 507 007 15 02",
+    "email": "info@sehaendustriyelmutfak.com",
+    "website": "https://sehaendustriyelmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak, pişirme ve soğutma ekipmanları tedariği.",
+      "en": "Supply of commercial kitchen, cooking and refrigeration equipment.",
+      "sr": "Snabdevanje profesionalnom kuhinjskom, termičkom i rashladnom opremom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=606%2Ch=424%2Cfit=crop/AQEVMGLZW9tgr6ZQ/whatsapp-image-2024-01-22-at-11.23.27-A1ara8vgGKSzJqp6.jpeg"
+  },
+  {
+    "name": "Erdirenler Dişli Sanayi",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Büyükkayacık Mah. Konya OSB Evrenköy Cad. No:17, Selçuklu, Konya",
+    "phone": "+90 332 239 05 12",
+    "email": "info@erdirenler.com",
+    "website": "https://erdirenler.com.tr/",
+    "services": {
+      "tr": "Otomotiv ve tarım makineleri için şanzıman, dişli ve yedek parça üretimi.",
+      "en": "Gearboxes, gears and spare parts for automotive and agricultural machinery.",
+      "sr": "Proizvodnja menjača, zupčanika i rezervnih delova za automobile i poljoprivredne mašine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erdirenler.com.tr/temalar/default/assets/images/kurumsal.png"
+  },
+  {
+    "name": "Ankaplastik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Küçükbalıklı Mah. 2. Ordulu Sok. No:83, Osmangazi, Bursa",
+    "phone": "+90 224 999 91 12",
+    "email": "info@ankaplastik.com",
+    "website": "https://ankaplastik.com/",
+    "services": {
+      "tr": "Otomotiv yan sanayi için tampon baskı, serigrafi ve trim parçası montajı.",
+      "en": "Pad printing, screen printing and trim part assembly for automotive suppliers.",
+      "sr": "Tampon i sito štampa i montaža ukrasnih delova za automobilsku industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ankaplastik.com/part-isofix-insert-pins-1024w.webp"
+  },
+  {
+    "name": "Mahmutoğulları Yöresel Ürünler",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ata Mah. Mavi Yıldız Cad. Panorama Gold AVM E Blok No:11/E 4, Yenimahalle, Ankara",
+    "phone": "+90 544 331 13 48",
+    "email": "info@yoreselkarsurunleri.com",
+    "website": "https://yoreselkarsurunleri.com/",
+    "services": {
+      "tr": "Kars peynirleri, bal ve yöresel gıda ürünleri satışı.",
+      "en": "Sale of Kars cheeses, honey and regional foods.",
+      "sr": "Prodaja sireva iz Karsa, meda i regionalnih prehrambenih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yoreselkarsurunleri.com/uploads/dukkan-dis.jpg"
   }
 ]

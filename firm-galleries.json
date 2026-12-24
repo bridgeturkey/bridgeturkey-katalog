@@ -55135,5 +55135,97 @@
         "source": "https://cebidesign.com/tr/about"
       }
     ]
+  },
+  "dizayn elektronik|dizaynelektronik.com": {
+    "kind": "project",
+    "source": "https://www.dizaynelektronik.com/",
+    "photos": [
+      {
+        "src": "https://www.dizaynelektronik.com/img/denizli-dizayn-elektronik-magaza-cephesi.webp",
+        "source": "https://www.dizaynelektronik.com/"
+      }
+    ]
+  },
+  "brusa elektronik ve otomasyon|brusaelektronikveotomasyon.com.tr": {
+    "kind": "project",
+    "source": "https://brusaelektronikveotomasyon.com.tr/#gallery",
+    "photos": [
+      {
+        "src": "https://cdn.sanity.io/images/y0x797z5/production/edb7f51b6bc783e54f4de1e823b272233ad99c2c-2048x1405.jpg?w=800",
+        "source": "https://brusaelektronikveotomasyon.com.tr/#gallery"
+      }
+    ]
+  },
+  "seha endustriyel mutfak|sehaendustriyelmutfak.com": {
+    "kind": "project",
+    "source": "https://sehaendustriyelmutfak.com/contact",
+    "photos": [
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=606%2Ch=424%2Cfit=crop/AQEVMGLZW9tgr6ZQ/whatsapp-image-2024-01-22-at-11.23.27-A1ara8vgGKSzJqp6.jpeg",
+        "source": "https://sehaendustriyelmutfak.com/contact"
+      }
+    ]
+  },
+  "erdirenler disli sanayi|erdirenler.com.tr": {
+    "kind": "product",
+    "source": "https://erdirenler.com.tr/",
+    "photos": [
+      {
+        "src": "https://erdirenler.com.tr/temalar/default/assets/images/kurumsal.png",
+        "source": "https://erdirenler.com.tr/"
+      },
+      {
+        "src": "https://erdirenler.com.tr/upload/urunler/1-9-kollu-73.jpg",
+        "source": "https://erdirenler.com.tr/"
+      },
+      {
+        "src": "https://erdirenler.com.tr/upload/urunler/36-lik-rotovator-360.jpg",
+        "source": "https://erdirenler.com.tr/"
+      },
+      {
+        "src": "https://erdirenler.com.tr/upload/urunler/ayirici-674.jpg",
+        "source": "https://erdirenler.com.tr/"
+      },
+      {
+        "src": "https://erdirenler.com.tr/upload/urunler/balya-makinesi-govde-c-423.jpg",
+        "source": "https://erdirenler.com.tr/"
+      }
+    ]
+  },
+  "ankaplastik|ankaplastik.com": {
+    "kind": "product",
+    "source": "https://ankaplastik.com/",
+    "photos": [
+      {
+        "src": "https://ankaplastik.com/part-isofix-insert-pins-1024w.webp",
+        "source": "https://ankaplastik.com/"
+      },
+      {
+        "src": "https://ankaplastik.com/part-isofix-guide-beige.webp",
+        "source": "https://ankaplastik.com/"
+      },
+      {
+        "src": "https://ankaplastik.com/part-isofix-trim-beige.webp",
+        "source": "https://ankaplastik.com/"
+      },
+      {
+        "src": "https://ankaplastik.com/part-top-tether-panel.webp",
+        "source": "https://ankaplastik.com/"
+      },
+      {
+        "src": "https://ankaplastik.com/portfolio-11.webp",
+        "source": "https://ankaplastik.com/"
+      }
+    ]
+  },
+  "mahmutogullari yoresel urunler|yoreselkarsurunleri.com": {
+    "kind": "project",
+    "source": "https://yoreselkarsurunleri.com/#uretim",
+    "photos": [
+      {
+        "src": "https://yoreselkarsurunleri.com/uploads/dukkan-dis.jpg",
+        "source": "https://yoreselkarsurunleri.com/#uretim"
+      }
+    ]
   }
 }
