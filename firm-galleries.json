@@ -55350,24 +55350,6 @@
       }
     ]
   },
-  "mkt tarim|mkttarimlojistik.com.tr": {
-    "kind": "product",
-    "source": "https://mkttarimlojistik.com.tr/",
-    "photos": [
-      {
-        "src": "https://mkttarimlojistik.com.tr/_astro/tesis-tabela.CxLoEIpr_aGHMu.jpg",
-        "source": "https://mkttarimlojistik.com.tr/"
-      },
-      {
-        "src": "https://mkttarimlojistik.com.tr/_astro/tesis-havadan.C279wD7H_Z1DSKGP.jpg",
-        "source": "https://mkttarimlojistik.com.tr/"
-      },
-      {
-        "src": "https://mkttarimlojistik.com.tr/_astro/paketleme-hatti.A3Gy3N5J_Z2aFfS6.jpg",
-        "source": "https://mkttarimlojistik.com.tr/"
-      }
-    ]
-  },
   "helen kreatif|helenkreatif.com": {
     "kind": "project",
     "source": "https://helenkreatif.com/projelerimiz/",
