@@ -46529,5 +46529,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.highlight.com.tr/idea/sl/93/themes/selftpl_6b239604adc9d/assets/uploads/about_intro_image_2.jpg?revision=8.4.4.4-6-1797700766"
+  },
+  {
+    "name": "Pazaroğlu Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Fuatpaşa Mah. Yeni Sanayi Sitesi 16. Sok. No:33, Merkez, Kütahya",
+    "phone": "+90 274 231 49 00",
+    "email": "",
+    "website": "https://pazarogluotomotiv.com/",
+    "services": {
+      "tr": "Oto servis ve bakım, yedek parça, araç alım satımı.",
+      "en": "Auto servicing and maintenance, spare parts and vehicle sales.",
+      "sr": "Servis i održavanje vozila, rezervni delovi i prodaja automobila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pazarogluotomotiv.com/assets/img/servis-galeri-8.webp"
+  },
+  {
+    "name": "Özgenç Grup TV Servisi",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Sümer Mah. Merv Cad. No:87/A, Zeytinburnu, İstanbul",
+    "phone": "+90 534 642 70 88",
+    "email": "info@ozgenctvservisi.com",
+    "website": "https://ozgenctvservisi.com/",
+    "services": {
+      "tr": "Televizyon, ekran paneli ve elektronik cihaz tamiri.",
+      "en": "Television, display panel and electronic device repairs.",
+      "sr": "Popravka televizora, ekrana i elektronskih uređaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozgenctvservisi.com/images/G4%20ozgenc%20tv%20tamiri%20servisi.webp"
+  },
+  {
+    "name": "Mızrak Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Mimarsinan Mah. Tuna Cad. Susurluk Sok. No:71/A, Kocasinan, Kayseri",
+    "phone": "+90 352 233 65 85",
+    "email": "mizrakelektronik@hotmail.com",
+    "website": "https://www.mizrakelektronik.com.tr/",
+    "services": {
+      "tr": "Televizyon, robot süpürge ve ev aletleri teknik servisi.",
+      "en": "Technical service for TVs, robot vacuum cleaners and household appliances.",
+      "sr": "Servis televizora, robotskih usisivača i kućnih aparata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mizrakelektronik.com.tr/images/0/22815650/1-LfZAQzQ-dMmSj5IFEmjFoA.png"
+  },
+  {
+    "name": "Melkatek Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Tandoğan Mah. Buhara Cad. No:10/B, Sincan, Ankara",
+    "phone": "+90 532 671 41 72",
+    "email": "info@melkatekelektronik.com.tr",
+    "website": "https://www.melkatekelektronik.com.tr/",
+    "services": {
+      "tr": "Uydu sistemi, televizyon ve elektronik cihaz tamiri.",
+      "en": "Satellite system installation, television and electronics repair.",
+      "sr": "Ugradnja satelitskih sistema, popravka televizora i elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.melkatekelektronik.com.tr/wp-content/uploads/514439299.jpg"
+  },
+  {
+    "name": "Türk Tır Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Güzelyalı Mah. Bağdat Cad. No:4/3, Pendik, İstanbul",
+    "phone": "+90 216 494 12 56",
+    "email": "info@turktir.com",
+    "website": "https://www.turktir.com/",
+    "services": {
+      "tr": "Uluslararası karayolu, proje taşımacılığı ve ağır nakliye.",
+      "en": "International road freight, project logistics and heavy transport.",
+      "sr": "Međunarodni drumski prevoz, projektna logistika i prevoz teških tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.turktir.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-01-at-15.34.34-1024x576.jpeg"
+  },
+  {
+    "name": "Diriler Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Örnek Sanayi Sitesi 60012. Cad. No:11, Şehitkamil, Gaziantep",
+    "phone": "+90 342 235 15 55",
+    "email": "diriler@diriler.com.tr",
+    "website": "https://diriler.com/",
+    "services": {
+      "tr": "Halı konfeksiyon, tıraş ve çözgü makineleri imalatı.",
+      "en": "Manufacture of carpet finishing, shearing and warping machinery.",
+      "sr": "Proizvodnja mašina za doradu, šišanje i snovanje tepiha."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://diriler.com/upload/sayfa/temp/hakkimizda-resim-333870_w800_h450.jpg"
+  },
+  {
+    "name": "Özbir Ferforje",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Huzur Mah. Çamlıca Cad. No:56/C, Ümraniye, İstanbul",
+    "phone": "+90 539 651 24 52",
+    "email": "",
+    "website": "https://ferforjedukkani.com/",
+    "services": {
+      "tr": "Özel ölçü demir ve ferforje kapı, korkuluk imalatı ve montajı.",
+      "en": "Custom iron and wrought-iron gates and railings, manufacturing and installation.",
+      "sr": "Izrada i montaža gvozdenih i kovanih kapija i ograda po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ferforjedukkani.com/assets/gorseller/kapi/bahce-kapisi/7-min.jpg"
+  },
+  {
+    "name": "Çetinler Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Yalova",
+    "district": "Merkez",
+    "location": "İstiklal Cad. No:45, Merkez, Yalova",
+    "phone": "+90 850 807 13 05",
+    "email": "info@cetinlergroup.com",
+    "website": "https://cetinlergroup.com/",
+    "services": {
+      "tr": "Günlük, haftalık, aylık ve kurumsal araç kiralama.",
+      "en": "Daily, weekly, monthly and corporate car rental.",
+      "sr": "Dnevno, nedeljno, mesečno i korporativno iznajmljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cetinlergroup.com/assets/magaza.jpg"
   }
 ]
