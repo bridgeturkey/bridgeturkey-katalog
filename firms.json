@@ -45389,5 +45389,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.modateks.moda/resimler/baslik/1-webp1738821513.05907.webp"
+  },
+  {
+    "name": "İdeal Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İstanbul",
+    "district": "Eyüpsultan",
+    "location": "Defterdar Mah. Çaycılar Sok. No:28, Eyüpsultan, İstanbul",
+    "phone": "+90 212 612 68 40",
+    "email": "info@idealplastik.com.tr",
+    "website": "https://www.idealplastik.com.tr/",
+    "services": {
+      "tr": "Plastik enjeksiyon, kalıp imalatı ve endüstriyel plastik parça üretimi.",
+      "en": "Plastic injection moulding, mould making and industrial plastic component production.",
+      "sr": "Brizganje plastike, izrada kalupa i proizvodnja industrijskih plastičnih delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.idealplastik.com.tr/images/facility/injection-machine.jpeg"
+  },
+  {
+    "name": "Mediteks",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Edirne",
+    "district": "Süloğlu",
+    "location": "Organize Sanayi Bölgesi 4. Cad. No:5, Süloğlu, Edirne",
+    "phone": "+90 212 674 29 68",
+    "email": "mediteks@mediteks.com",
+    "website": "https://mediteks.com/",
+    "services": {
+      "tr": "Medikal tekstil, bandaj ve ilk yardım ürünleri üretimi.",
+      "en": "Medical textile, bandage and first-aid product manufacturing.",
+      "sr": "Proizvodnja medicinskog tekstila, zavoja i proizvoda za prvu pomoć."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mediteks.com/wp-content/uploads/2026/07/bannersol.jpg"
+  },
+  {
+    "name": "Elit Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Zeytinlik Mah. 4095 Sok. No:34, Kepez, Antalya",
+    "phone": "+90 530 854 07 21",
+    "email": "info@elittente.tr",
+    "website": "https://elittente.tr/",
+    "services": {
+      "tr": "Pergola, tente, cam kapama ve gölgelendirme sistemleri uygulamaları.",
+      "en": "Pergola, awning, glass enclosure and shading system installations.",
+      "sr": "Ugradnja pergola, tendi, staklenih zatvaranja i sistema za zasenčenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elittente.tr/storage/1766940825_WhatsApp%20Image%202025-12-28%20at%2019.21.35.jpeg"
+  },
+  {
+    "name": "Osmanlı Un · Unsan",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Çiftlik OSB Mah. 2. Cad. No:1/1, Selyeri, Tekkeköy, Samsun",
+    "phone": "+90 850 433 00 55",
+    "email": "bilgi@osmanliun.com",
+    "website": "https://osmanliun.com/",
+    "services": {
+      "tr": "Buğday unu ve pastacılık, ekmekçilik amaçlı un üretimi.",
+      "en": "Wheat flour manufacturing for bakeries and pastry businesses.",
+      "sr": "Proizvodnja pšeničnog brašna za pekare i poslastičarnice."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.osmanliun.com/Uploads/Large/foto-galeri-okCc6C8LPh79.jpg"
+  },
+  {
+    "name": "Mavi Tanıtım",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Şanlıurfa",
+    "district": "Haliliye",
+    "location": "Paşabağı Mah. Mevlana Cad. No:2 D:3, Mavi Plaza, Haliliye, Şanlıurfa",
+    "phone": "+90 414 316 11 72",
+    "email": "info@mavitanitim.com",
+    "website": "https://mavitanitim.com/",
+    "services": {
+      "tr": "Açık hava reklamcılığı, billboard, megalight, raket ve dijital reklam alanları.",
+      "en": "Outdoor advertising, billboards, megalights, street displays and digital advertising spaces.",
+      "sr": "Spoljno oglašavanje, bilbordi, megalajt, ulični displeji i digitalni oglasni prostori."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mavi-media.pantheonajans.net/locations/midyat-001/photo-8566d85d43bb.webp"
+  },
+  {
+    "name": "Tabanlı Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "İsabey Mah. İsmetiye Cad. No:153/3, Yıldırım, Bursa",
+    "phone": "+90 224 371 40 20",
+    "email": "info@tabanli.com",
+    "website": "https://www.tabanli.com/",
+    "services": {
+      "tr": "Gıda işleme makineleri ve üretim hatları imalatı.",
+      "en": "Food processing machinery and production line manufacturing.",
+      "sr": "Proizvodnja mašina i proizvodnih linija za preradu hrane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/f15e30_40ab843a6cdc4d3da67e5793c440374a~mv2.jpg/v1/fit/w_480%2Ch_365%2Cq_90%2Cenc_avif%2Cquality_auto/f15e30_40ab843a6cdc4d3da67e5793c440374a~mv2.jpg"
   }
 ]
