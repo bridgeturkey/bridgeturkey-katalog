@@ -46669,5 +46669,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cetinlergroup.com/assets/magaza.jpg"
+  },
+  {
+    "name": "Özgüneşler Geri Dönüşüm",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Karma OSB, 7. Cad. No:17, Merkez, Uşak",
+    "phone": "+90 276 234 04 09",
+    "email": "info@ozgunesler.com.tr",
+    "website": "https://ozgunesler.com.tr/",
+    "services": {
+      "tr": "PET kırığı, PP ve LDPE granül geri dönüşümü ve üretimi.",
+      "en": "Recycled PET flakes, PP and LDPE granule production.",
+      "sr": "Reciklaža PET pahuljica i proizvodnja PP i LDPE granulata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozgunesler.com.tr/ykimg/gallery/ob.jpg"
+  },
+  {
+    "name": "Canpolat Konfeksiyon Güvey",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Onikişubat",
+    "location": "Vadi Mah. 97080. Sok. No:1/A, Onikişubat, Kahramanmaraş",
+    "phone": "+90 538 082 04 70",
+    "email": "bilgi@canpolatkonfeksiyonguvey.com",
+    "website": "https://canpolatkonfeksiyonguvey.com/",
+    "services": {
+      "tr": "Erkek takım elbise, ceket, pantolon ve yelek üretimi.",
+      "en": "Manufacture of men’s suits, jackets, trousers and waistcoats.",
+      "sr": "Proizvodnja muških odela, sakoa, pantalona i prsluka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canpolatkonfeksiyonguvey.com/upload/galeri/DSC_4887.jpg"
+  },
+  {
+    "name": "Özmat Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kastamonu",
+    "district": "Merkez",
+    "location": "Aktekke Mah. Yalçın Cad. Barutçuoğlu Plaza Kat:3 No:12, Merkez, Kastamonu",
+    "phone": "+90 366 212 87 03",
+    "email": "ozmatmimarlik@hotmail.com",
+    "website": "https://ozmatmimarlik.com.tr/",
+    "services": {
+      "tr": "Mimari tasarım, mühendislik ve konut projelerinin uygulaması.",
+      "en": "Architectural design, engineering and residential project delivery.",
+      "sr": "Arhitektonsko projektovanje, inženjering i realizacija stambenih projekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozmatmimarlik.com.tr/icerik/projeler/ozmat-premium/kusbakisi-gorseller/008.jpg"
+  },
+  {
+    "name": "SOHO Light",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Ferhatpaşa Mah. Üsküdar Cad. Coşkun İş Merkezi No:42/5, Ataşehir, İstanbul",
+    "phone": "+90 216 576 69 41",
+    "email": "info@soholight.com",
+    "website": "https://soholight.com/",
+    "services": {
+      "tr": "Mimari ve dekoratif aydınlatma tasarımı, üretimi ve proje uygulaması.",
+      "en": "Architectural and decorative lighting design, manufacture and installation.",
+      "sr": "Projektovanje, proizvodnja i ugradnja arhitektonske i dekorativne rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://soholight.com/asset/files/projeler/grundfos/01.jpg"
+  },
+  {
+    "name": "Medimport · ArmoLine",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Mah. Aykosan 4’lü A Blok Sok. Kat:3 No:245, Başakşehir, İstanbul",
+    "phone": "+90 212 534 88 64",
+    "email": "info@medimport.com.tr",
+    "website": "https://www.medimport.com.tr/",
+    "services": {
+      "tr": "ArmoLine markalı aspiratör, nebülizatör ve ortopedik ürün imalatı ve dağıtımı.",
+      "en": "Manufacture and distribution of ArmoLine suction units, nebulizers and orthopaedic products.",
+      "sr": "Proizvodnja i distribucija ArmoLine aspiratora, nebulizatora i ortopedskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.medimport.com.tr/dosyalar/galeri/FUAR_1.jpg"
+  },
+  {
+    "name": "Adora Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Erkenez Mah. 23009. Sok. No:14B, Kahramanmaraş Havalimanı, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 532 443 46 50",
+    "email": "",
+    "website": "https://www.adorarentacar.com/",
+    "services": {
+      "tr": "Binek araç kiralama, şoförlü ve havalimanı teslimatlı araç kiralama hizmetleri.",
+      "en": "Passenger car rental, chauffeur and airport delivery services.",
+      "sr": "Iznajmljivanje putničkih vozila, usluge sa vozačem i dostavom na aerodrom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adorarentacar.com/userfiles/image/Gallery/mercedes-c180-2013-ve-uzeri-cam-tavanli/s_mercedes-c180-2013-80306.jpeg"
+  },
+  {
+    "name": "Gigabt Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İzmir",
+    "district": "Çiğli",
+    "location": "Ataşehir Mah. 8220. Sok. No:14/B, Çiğli, İzmir",
+    "phone": "+90 232 570 01 59",
+    "email": "bilgi@gigabt.com.tr",
+    "website": "https://www.gigabt.com.tr/",
+    "services": {
+      "tr": "Notebook ve bilgisayar teknik servisi, donanım, yazıcı ve yedek parça hizmetleri.",
+      "en": "Laptop and computer repair, hardware, printer and spare parts services.",
+      "sr": "Servis laptopova i računara, hardver, štampači i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gigabt.com.tr/wp-content/uploads/2026/11/gigabt-servis-magaza-ic.webp"
+  },
+  {
+    "name": "Demstar Çay Kazanları",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Önder Mah. Altınay Cad. No:40/3, Altındağ, Ankara",
+    "phone": "+90 535 203 69 29",
+    "email": "iletisim@demstarcaykazanlari.com",
+    "website": "https://demstarcaykazanlari.com/",
+    "services": {
+      "tr": "Paslanmaz çelik, bakır işlemeli ve boyalı endüstriyel çay kazanı üretimi.",
+      "en": "Manufacture of stainless steel, copper-decorated and painted commercial tea boilers.",
+      "sr": "Proizvodnja ugostiteljskih kotlova za čaj od nerđajućeg čelika, sa bakarnim ukrasima ili bojom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demstarcaykazanlari.com/wp-content/uploads/2024/03/bakir-cay-kazani-demstar-cay-kazani-04.jpg"
   }
 ]
