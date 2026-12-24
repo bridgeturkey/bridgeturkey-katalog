@@ -55015,5 +55015,125 @@
         "source": "https://www.tabanli.com/"
       }
     ]
+  },
+  "is lojistik|islojistik.com": {
+    "kind": "project",
+    "source": "https://www.islojistik.com/fotogaleri-uygulamalar-28-sayfa-1.html",
+    "photos": [
+      {
+        "src": "https://www.islojistik.com/upload/galeri/1ac15eab-575d-45b4-b6dc-263a13dc5997_4.jpg",
+        "source": "https://www.islojistik.com/fotogaleri-uygulamalar-28-sayfa-1.html"
+      },
+      {
+        "src": "https://www.islojistik.com/upload/galeri/2a5eb8c9-a076-49cf-a605-dc437ec77504_3.jpg",
+        "source": "https://www.islojistik.com/fotogaleri-uygulamalar-28-sayfa-1.html"
+      },
+      {
+        "src": "https://www.islojistik.com/upload/galeri/7c356343-70b2-427a-8517-7658683733c6_2.jpg",
+        "source": "https://www.islojistik.com/fotogaleri-uygulamalar-28-sayfa-1.html"
+      },
+      {
+        "src": "https://www.islojistik.com/upload/galeri/8a55f504-fa97-4d7a-804f-05604da43a94_1.jpg",
+        "source": "https://www.islojistik.com/fotogaleri-uygulamalar-28-sayfa-1.html"
+      },
+      {
+        "src": "https://www.islojistik.com/upload/galeri/3948b040-7bb5-4423-bf0b-77754c4dd472_3.jpg",
+        "source": "https://www.islojistik.com/fotogaleri-uygulamalar-28-sayfa-1.html"
+      },
+      {
+        "src": "https://www.islojistik.com/upload/galeri/a2f15f72-737a-4dd6-a62b-7e4b684e02c7_1.jpg",
+        "source": "https://www.islojistik.com/fotogaleri-uygulamalar-28-sayfa-1.html"
+      }
+    ]
+  },
+  "guzel marmara lojistik|guzelmarmaralojistik.com.tr": {
+    "kind": "project",
+    "source": "https://guzelmarmaralojistik.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://guzelmarmaralojistik.com.tr/public/img/1614251207.jpeg",
+        "source": "https://guzelmarmaralojistik.com.tr/galeri"
+      },
+      {
+        "src": "https://guzelmarmaralojistik.com.tr/public/img/1614931456.jpeg",
+        "source": "https://guzelmarmaralojistik.com.tr/galeri"
+      },
+      {
+        "src": "https://guzelmarmaralojistik.com.tr/public/img/1614251295.jpeg",
+        "source": "https://guzelmarmaralojistik.com.tr/galeri"
+      },
+      {
+        "src": "https://guzelmarmaralojistik.com.tr/public/img/1614251216.jpeg",
+        "source": "https://guzelmarmaralojistik.com.tr/galeri"
+      },
+      {
+        "src": "https://guzelmarmaralojistik.com.tr/public/img/1614251184.jpeg",
+        "source": "https://guzelmarmaralojistik.com.tr/galeri"
+      },
+      {
+        "src": "https://guzelmarmaralojistik.com.tr/public/img/OsTZzbO304gmrIOtTF7f.jpg",
+        "source": "https://guzelmarmaralojistik.com.tr/"
+      }
+    ]
+  },
+  "demirkan lojistik|demirkanlojistik.com": {
+    "kind": "project",
+    "source": "https://www.demirkanlojistik.com/",
+    "photos": [
+      {
+        "src": "https://www.demirkanlojistik.com/wp-content/uploads/s3.jpg",
+        "source": "https://www.demirkanlojistik.com/"
+      },
+      {
+        "src": "https://www.demirkanlojistik.com/wp-content/uploads/s2.jpg",
+        "source": "https://www.demirkanlojistik.com/"
+      },
+      {
+        "src": "https://www.demirkanlojistik.com/wp-content/uploads/s1.jpg",
+        "source": "https://www.demirkanlojistik.com/"
+      },
+      {
+        "src": "https://www.demirkanlojistik.com/wp-content/uploads/s4.jpg",
+        "source": "https://www.demirkanlojistik.com/"
+      }
+    ]
+  },
+  "monarch mutfak|monarchmutfak.com": {
+    "kind": "project",
+    "source": "https://www.monarchmutfak.com/iletisim/",
+    "photos": [
+      {
+        "src": "https://www.monarchmutfak.com/wp-content/uploads/2020/12/iletisim-1.jpg",
+        "source": "https://www.monarchmutfak.com/iletisim/"
+      }
+    ]
+  },
+  "asir mobilya|asirmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://asirmobilya.com.tr/",
+    "photos": [
+      {
+        "src": "https://asirmobilya.com.tr/assets/images/kurumsal/3-min2.jpg",
+        "source": "https://asirmobilya.com.tr/"
+      }
+    ]
+  },
+  "cebi design|cebidesign.com": {
+    "kind": "project",
+    "source": "https://cebidesign.com/tr/about",
+    "photos": [
+      {
+        "src": "https://cebidesign.com/assets/images/about/hero.jpg",
+        "source": "https://cebidesign.com/tr/about"
+      },
+      {
+        "src": "https://cebidesign.com/assets/images/about/2010.png",
+        "source": "https://cebidesign.com/tr/about"
+      },
+      {
+        "src": "https://cebidesign.com/assets/images/about/1999.png",
+        "source": "https://cebidesign.com/tr/about"
+      }
+    ]
   }
 }

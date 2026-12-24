@@ -45509,5 +45509,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://static.wixstatic.com/media/f15e30_40ab843a6cdc4d3da67e5793c440374a~mv2.jpg/v1/fit/w_480%2Ch_365%2Cq_90%2Cenc_avif%2Cquality_auto/f15e30_40ab843a6cdc4d3da67e5793c440374a~mv2.jpg"
+  },
+  {
+    "name": "İş Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kocaeli",
+    "district": "Körfez",
+    "location": "Mimar Sinan Mah. Eşref Bitlis Cad. No:365/10, Körfez, Kocaeli",
+    "phone": "+90 532 436 65 21",
+    "email": "info@islojistik.com",
+    "website": "https://www.islojistik.com/",
+    "services": {
+      "tr": "Konteyner, komple ve parsiyel yük taşımacılığı.",
+      "en": "Container, full and partial load transport.",
+      "sr": "Kontejnerski, kompletni i zbirni transport tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.islojistik.com/upload/galeri/1ac15eab-575d-45b4-b6dc-263a13dc5997_4.jpg"
+  },
+  {
+    "name": "Güzel Marmara Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Karaaptiler Mah. Nakliyeciler Sitesi Kamyon Tır Parkı B Blok No:8, Arifiye, Sakarya",
+    "phone": "+90 507 357 15 51",
+    "email": "bilgi@guzelmarmaralojistik.com.tr",
+    "website": "https://guzelmarmaralojistik.com.tr/",
+    "services": {
+      "tr": "Yurt içi lojistik, konteyner taşımacılığı ve depolama.",
+      "en": "Domestic logistics, container transport and warehousing.",
+      "sr": "Domaća logistika, kontejnerski transport i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guzelmarmaralojistik.com.tr/public/img/1614251207.jpeg"
+  },
+  {
+    "name": "Demirkan Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "İstasyon Mah. Güney Yan Yol Cad. 1456 Sok. No:54 D:2, Gebze, Kocaeli",
+    "phone": "+90 262 643 37 24",
+    "email": "info@demirkanlojistik.com",
+    "website": "https://www.demirkanlojistik.com/",
+    "services": {
+      "tr": "Komple ve parsiyel yük, uluslararası taşımacılık ve depolama.",
+      "en": "Full and partial load transport, international transport and warehousing.",
+      "sr": "Kompletni i zbirni transport, međunarodni prevoz i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.demirkanlojistik.com/wp-content/uploads/s3.jpg"
+  },
+  {
+    "name": "Monarch Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Yolören Mah. 3117 Sok. No:21, Kuruçay Sanayi Sitesi, Edremit, Balıkesir",
+    "phone": "+90 266 392 13 68",
+    "email": "info@monarchmutfak.com",
+    "website": "https://www.monarchmutfak.com/",
+    "services": {
+      "tr": "Mutfak mobilyası, iç mekân mobilyası tasarım ve üretimi.",
+      "en": "Kitchen and interior furniture design and manufacturing.",
+      "sr": "Dizajn i proizvodnja kuhinjskog i enterijerskog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.monarchmutfak.com/wp-content/uploads/2020/12/iletisim-1.jpg"
+  },
+  {
+    "name": "Asır Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 24. Cad. No:57, Melikgazi, Kayseri",
+    "phone": "+90 352 322 10 82",
+    "email": "asir@asirmobilya.com.tr",
+    "website": "https://asirmobilya.com.tr/",
+    "services": {
+      "tr": "Oturma grupları, yatak odası ve modüler mobilya imalatı.",
+      "en": "Living room, bedroom and modular furniture manufacturing.",
+      "sr": "Proizvodnja nameštaja za dnevne i spavaće sobe i modularnog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asirmobilya.com.tr/assets/images/kurumsal/3-min2.jpg"
+  },
+  {
+    "name": "Çebi Design",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Çanakkale",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi, Karacaören, Merkez, Çanakkale",
+    "phone": "444 58 57",
+    "email": "info@cebidesign.com",
+    "website": "https://cebidesign.com/tr",
+    "services": {
+      "tr": "Kapı kolları, mobilya kulpları ve kapı aksesuarları imalatı.",
+      "en": "Door handles, furniture handles and door hardware manufacturing.",
+      "sr": "Proizvodnja kvaka, ručki za nameštaj i okova za vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cebidesign.com/assets/images/about/hero.jpg"
   }
 ]
