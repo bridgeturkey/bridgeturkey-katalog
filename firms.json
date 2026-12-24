@@ -44949,5 +44949,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://mahirakbasgroup.com/assets/img/project/3.jpeg"
+  },
+  {
+    "name": "Artek Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Yavuz Selim Mah. Küçük Sanayi Sitesi 43. Cad. No:1/D, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 534 592 95 75",
+    "email": "info@artekotomatikkapi.com.tr",
+    "website": "https://artekotomatikkapi.com.tr/",
+    "services": {
+      "tr": "Otomatik bahçe kapıları, fotoselli kapılar ve kepenk sistemleri.",
+      "en": "Automatic garden gates, sliding doors and shutter systems.",
+      "sr": "Automatske dvorišne kapije, klizna vrata i sistemi roletni."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://artekotomatikkapi.com.tr/images/hizgorsel/org/GY-4.jpeg"
+  },
+  {
+    "name": "Metaltaş Mekanik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Sahabiye Mah. Otak Sk. No:21/8, Ömercikler İş Merkezi, Kocasinan, Kayseri",
+    "phone": "+90 540 177 33 33",
+    "email": "info@metaltas.com.tr",
+    "website": "https://www.metaltas.com.tr/",
+    "services": {
+      "tr": "Mekanik tesisat, havalandırma, endüstriyel borulama ve izolasyon.",
+      "en": "Mechanical installation, ventilation, industrial piping and insulation.",
+      "sr": "Mašinske instalacije, ventilacija, industrijski cevovodi i izolacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.metaltas.com.tr/wp-content/uploads/2026/03/4.jpg"
+  },
+  {
+    "name": "İsfer Mekanik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Ahmetturangazi OSB Mah. OSB-19 Sok. No:11, Merkez, Sivas",
+    "phone": "+90 545 937 23 36",
+    "email": "",
+    "website": "https://isfermekanik.com/",
+    "services": {
+      "tr": "Altyapı ve sulama işleri, PE boru kaynak ve endüstriyel borulama.",
+      "en": "Infrastructure, irrigation, PE pipe welding and industrial piping.",
+      "sr": "Infrastruktura, navodnjavanje, zavarivanje PE cevi i industrijski cevovodi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://isfermekanik.com/uploads/k/isfer-mekanik-sivas-osb-tesisi.webp"
+  },
+  {
+    "name": "RCA Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Sahabiye Mah. Ahmet Paşa Cad. İkizler İş Merkezi B Blok No:603, Kocasinan, Kayseri",
+    "phone": "+90 352 240 42 38",
+    "email": "info@rcamuhendislik.com",
+    "website": "https://www.rcamuhendislik.com/",
+    "services": {
+      "tr": "Mekanik tesisat, ısıtma, soğutma ve havalandırma projeleri.",
+      "en": "Mechanical installation, heating, cooling and ventilation projects.",
+      "sr": "Projekti mašinskih instalacija, grejanja, hlađenja i ventilacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/3170d5_f5f0848ad5534a82b28df777a37a7bb9~mv2.jpeg/v1/fit/w_480%2Ch_360%2Cq_90%2Cenc_avif%2Cquality_auto/3170d5_f5f0848ad5534a82b28df777a37a7bb9~mv2.jpeg"
+  },
+  {
+    "name": "İnka Elektromekanik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Sahabiye Mah. Ahmet Paşa Cad. Özal Plaza Kat:6 No:44, Kocasinan, Kayseri",
+    "phone": "+90 352 332 18 18",
+    "email": "info@inkamekanik.com.tr",
+    "website": "https://www.inkamekanik.com.tr/",
+    "services": {
+      "tr": "Isıtma, soğutma, havalandırma ve mekanik tesisat proje ve uygulamaları.",
+      "en": "Heating, cooling, ventilation and mechanical installation design and implementation.",
+      "sr": "Projektovanje i izvođenje grejanja, hlađenja, ventilacije i mašinskih instalacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.inkamekanik.com.tr/wp-content/uploads/2026/12/inka-femas-0-2-720x500.webp"
+  },
+  {
+    "name": "Yaşar Gülmez İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Yozgat",
+    "district": "Merkez",
+    "location": "Medrese Mah. Sarraflar Cad. No:75/A, Merkez, Yozgat",
+    "phone": "+90 542 212 85 92",
+    "email": "info@yasargulmezinsaat.com.tr",
+    "website": "https://yasargulmezinsaat.com.tr/",
+    "services": {
+      "tr": "Konut projeleri ve inşaat uygulamaları.",
+      "en": "Residential construction projects.",
+      "sr": "Projekti stambene izgradnje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yasargulmezinsaat.com.tr/images/1200/22208968/WhatsAppImage2025-12-10at10.40.234-5Vz7pNGgLDVjUlC3DwKdaA.jpeg"
+  },
+  {
+    "name": "Esam Teknoloji",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Konya OSB 508. Sok. No:4/1, Büyükkayacık, Selçuklu, Konya",
+    "phone": "+90 850 840 36 57",
+    "email": "info@esamteknoloji.com",
+    "website": "https://esamteknoloji.com/",
+    "services": {
+      "tr": "Telefon aksesuarları ve elektronik ürün üretimi ve tedariği.",
+      "en": "Manufacturing and supply of phone accessories and electronic products.",
+      "sr": "Proizvodnja i snabdevanje dodatnom opremom za telefone i elektronskim proizvodima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://esamteknoloji.com/wp-content/uploads/2021/08/Artboard-1-copy-2.png"
   }
 ]
