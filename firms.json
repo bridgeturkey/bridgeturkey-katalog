@@ -45089,5 +45089,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://esamteknoloji.com/wp-content/uploads/2021/08/Artboard-1-copy-2.png"
+  },
+  {
+    "name": "Anfield Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Nevşehir",
+    "district": "Merkez",
+    "location": "Tekelli Mah. 2. Çeşme Sok. No:16/A, Uçhisar, Merkez, Nevşehir",
+    "phone": "+90 384 219 21 92",
+    "email": "info@anfieldrentacar.com",
+    "website": "https://arackiralamakapadokya.com/",
+    "services": {
+      "tr": "Kapadokya’da günlük araç kiralama ve şoförlü araç kiralama.",
+      "en": "Daily and chauffeur-driven car rental in Cappadocia.",
+      "sr": "Dnevno iznajmljivanje vozila i vozila sa vozačem u Kapadokiji."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arackiralamakapadokya.com/images/upload/_1542974411.jpg"
+  },
+  {
+    "name": "Furkan Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Giresun",
+    "district": "Merkez",
+    "location": "Şeyh Keramettin Mah. Cemal Gürsel Cad. No:30/4 D:8, Merkez, Giresun",
+    "phone": "+90 543 477 02 18",
+    "email": "info@furkanbilisim.com.tr",
+    "website": "https://www.furkanbilisim.com.tr/",
+    "services": {
+      "tr": "Bilgisayar teknik servis, ağ altyapısı ve ERP desteği.",
+      "en": "Computer technical service, network infrastructure and ERP support.",
+      "sr": "Servis računara, mrežna infrastruktura i ERP podrška."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.furkanbilisim.com.tr/Upload/hakkimizda.jpg"
+  },
+  {
+    "name": "Özdemir Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Beşiktaş",
+    "location": "Ortaköy, Dereboyu Cad. Eski Bahçe Sok. No:21/A, Beşiktaş, İstanbul",
+    "phone": "+90 212 236 46 54",
+    "email": "info@ozdemirbilisim.com",
+    "website": "https://ozdemirbilisim.com/",
+    "services": {
+      "tr": "Bilgisayar teknik servis, sunucu kurulumu ve ağ altyapısı.",
+      "en": "Computer technical service, server setup and network infrastructure.",
+      "sr": "Servis računara, instalacija servera i mrežna infrastruktura."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozdemirbilisim.com/__l5e/assets-v1/8bd9290a-0c5c-46d9-8f8f-3e939ab65c31/ozdemir-shop.jpg"
+  },
+  {
+    "name": "Röper İnşaat",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Atatürk Bulvarı No:130/B, Odunpazarı, Eskişehir",
+    "phone": "+90 222 225 08 59",
+    "email": "roperinsaat@hotmail.com",
+    "website": "https://roperinsaat.com/",
+    "services": {
+      "tr": "PVC doğrama, otomatik garaj kapıları, kepenk ve çelik kapılar.",
+      "en": "PVC joinery, automatic garage doors, shutters and steel doors.",
+      "sr": "PVC stolarija, automatska garažna vrata, roletne i čelična vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://roperinsaat.com/Content/img/rp_06.jpg"
+  },
+  {
+    "name": "Selin Demir Doğrama",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Eskişehir",
+    "district": "Tepebaşı",
+    "location": "Baksan Sanayi Sitesi 82/5, Tepebaşı, Eskişehir",
+    "phone": "+90 544 301 31 94",
+    "email": "info@selindemirdograma.com",
+    "website": "https://www.selindemirdograma.com/",
+    "services": {
+      "tr": "Demir doğrama, ferforje, otomatik garaj kapısı ve metal merdiven.",
+      "en": "Iron joinery, wrought iron, automatic garage doors and metal stairs.",
+      "sr": "Gvozdena stolarija, kovano gvožđe, automatska garažna vrata i metalne stepenice."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.selindemirdograma.com/upload/slide_3.jpg"
+  },
+  {
+    "name": "Deniz Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Ova Mah. Tekel Cad. No:65, Seyhan, Adana",
+    "phone": "+90 322 429 66 87",
+    "email": "sales@denizplastik.com.tr",
+    "website": "https://denizplastik.com.tr/",
+    "services": {
+      "tr": "Poşet, çöp torbası, tek kullanımlık plastik ürün ve geri dönüşüm granülü.",
+      "en": "Bags, refuse sacks, disposable plastic products and recycled granules.",
+      "sr": "Kese, vreće za otpad, jednokratni plastični proizvodi i reciklirani granulat."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://denizplastik.com.tr/wp-content/uploads/2020/06/DSC_9506-copy-838x512.jpg"
+  },
+  {
+    "name": "Kraftora Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İzmir",
+    "district": "Bayraklı",
+    "location": "Mansuroğlu Mah. 286/1 Sk. No:1 İç Kapı No:215, Bayraklı, İzmir",
+    "phone": "+90 544 979 26 20",
+    "email": "info@kraftorapack.com",
+    "website": "https://kraftorapack.com/",
+    "services": {
+      "tr": "Oluklu mukavva ve kağıt ambalaj çözümleri.",
+      "en": "Corrugated cardboard and paper packaging solutions.",
+      "sr": "Rešenja za ambalažu od valovitog kartona i papira."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kraftorapack.com/galeri/galeri-5.jpg"
+  },
+  {
+    "name": "Nor Grup · Akstar",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Konya",
+    "district": "Ilgın",
+    "location": "Uçarı Mah. 119003 Sk. No:82, Ilgın, Konya",
+    "phone": "+90 324 326 56 47",
+    "email": "info@norgrup.com",
+    "website": "https://norgrup.com.tr/",
+    "services": {
+      "tr": "Yağmurlama, damla sulama, PE kangal boru ve kaplin sistemleri.",
+      "en": "Sprinkler and drip irrigation, PE coil pipes and coupling systems.",
+      "sr": "Sistemi prskanja i kap po kap, PE cevi u koturu i spojnice."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://norgrup.com.tr/img/hero.jpg"
+  },
+  {
+    "name": "Folpa Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Ulubatlı Hasan Bulvarı Güzeler İş Merkezi 102/C No:39-40, Osmangazi, Bursa",
+    "phone": "444 6 988",
+    "email": "info@folpa.com.tr",
+    "website": "https://www.folpa.com.tr/",
+    "services": {
+      "tr": "Dijital baskı makineleri, reklam malzemeleri, tabela ve display ürünleri.",
+      "en": "Digital printing machines, advertising materials, signs and display products.",
+      "sr": "Mašine za digitalnu štampu, reklamni materijal, natpisi i displeji."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.folpa.com.tr/wp-content/uploads/2020/02/galeri4.jpg"
   }
 ]
