@@ -47069,5 +47069,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://gulertransport.com/uploads/sayfa/WhatsApp%20Image%202026-05-19%20at%2016.52.42.jpeg"
+  },
+  {
+    "name": "Dexxon Medical",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Esentepe Mah. Talatpaşa Cad. No:5, Şişli, İstanbul",
+    "phone": "+90 850 202 09 15",
+    "email": "info@dexxonmedical.com",
+    "website": "https://dexxonmedical.com/",
+    "services": {
+      "tr": "Medikal maske, koruyucu tulum, önlük ve bone tedariki.",
+      "en": "Medical masks, protective coveralls, gowns and caps.",
+      "sr": "Medicinske maske, zaštitni kombinezoni, mantili i kape."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dexxonmedical.com/Content/images/WhatsApp%20Image%202021-10-08%20at%2011.49.36_220cb4167975402e85d5a9e61811f64a.jpeg"
+  },
+  {
+    "name": "Aşık Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Hürriyet Mah. Kışla Sok. No:15, İlkadım, Samsun",
+    "phone": "+90 539 612 83 55",
+    "email": "",
+    "website": "https://asikteknoloji.com/",
+    "services": {
+      "tr": "Bilgisayar ve telefon satışı, bilgisayar ve telefon teknik servisi.",
+      "en": "Computer and phone sales, computer and phone repair.",
+      "sr": "Prodaja i servis računara i telefona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asikteknoloji.com/img/galeri/lenovo-loq-laptop-600.webp"
+  },
+  {
+    "name": "Tekin Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Mardin",
+    "district": "Artuklu",
+    "location": "13 Mart Mah. 45. Sok. No:10/Z1, Artuklu, Mardin",
+    "phone": "",
+    "email": "tekinotomotiv47@hotmail.com",
+    "website": "https://www.tekinmedikal.com.tr/",
+    "services": {
+      "tr": "Tekerlekli sandalye, yürüteç ve hasta yatağı tedariki.",
+      "en": "Supply of wheelchairs, walkers and hospital beds.",
+      "sr": "Snabdevanje invalidskim kolicima, hodalicama i bolničkim krevetima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tekinmedikal.com.tr/images/photos/WhatsApp_Image_2026-05-09_at_15.18.50.jpeg"
+  },
+  {
+    "name": "Toykar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "1. OSB Mah. 12. Cad. No:2/17A, Arifiye, Sakarya",
+    "phone": "+90 264 241 26 76",
+    "email": "bilgi@toykaroto.com.tr",
+    "website": "https://www.toykaroto.com.tr/",
+    "services": {
+      "tr": "Toyota özel servisi, periyodik bakım ve yedek parça.",
+      "en": "Independent Toyota service, maintenance and spare parts.",
+      "sr": "Nezavisni Toyota servis, održavanje i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://srcdn.sakaryarehberim.net/file/all/toykar-oto-galeri-is-yeri-6-mix-41167.jpg"
+  },
+  {
+    "name": "Görgülü Kardeşler",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Etimesgut",
+    "location": "Bahçekapı Mah. Sanayi Blv. No:34, Etimesgut, Ankara",
+    "phone": "+90 312 278 37 57",
+    "email": "info@gorgulukardesler.com.tr",
+    "website": "https://gorgulukardesler.com.tr/",
+    "services": {
+      "tr": "Renault ve Dacia özel servisi, mekanik bakım ve onarım.",
+      "en": "Independent Renault and Dacia service, mechanical maintenance and repairs.",
+      "sr": "Nezavisni Renault i Dacia servis, mehaničko održavanje i popravke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gorgulukardesler.com.tr/Uploads/Large/servisimiz-snZymbs5jiUD.jpeg"
+  },
+  {
+    "name": "Aktif Premium Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Mah. Milas Cad. No:7/29 Tem34, Başakşehir, İstanbul",
+    "phone": "+90 850 840 52 56",
+    "email": "info@aktifotoservis.com",
+    "website": "https://aktifotoservis.com/",
+    "services": {
+      "tr": "Motor tamiri, mekanik bakım, kaporta ve boya hizmetleri.",
+      "en": "Engine repair, mechanical maintenance, bodywork and painting.",
+      "sr": "Popravka motora, mehaničko održavanje, limarija i lakiranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aktifotoservis.com/assets/img/vitrin.jpg"
+  },
+  {
+    "name": "Tambursan",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ostim Sanayi Sitesi 1200 Sok. No:84, Yenimahalle, Ankara",
+    "phone": "+90 312 385 85 58",
+    "email": "info@tambursan.com.tr",
+    "website": "https://tambursan.com.tr/",
+    "services": {
+      "tr": "Konveyör tamburu üretimi ve kauçuk kaplama.",
+      "en": "Conveyor drum manufacturing and rubber coating.",
+      "sr": "Proizvodnja transportnih bubnjeva i gumiranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tambursan.com.tr/tema/firma/uploads/fotogaleri/kapak/0ea3287b-c3d1-4a9d-9971-53e45e35d60c.jpg"
   }
 ]

@@ -56779,5 +56779,135 @@
         "source": "https://gulertransport.com/"
       }
     ]
+  },
+  "dexxon medical|dexxonmedical.com": {
+    "kind": "product",
+    "source": "https://dexxonmedical.com/",
+    "photos": [
+      {
+        "src": "https://dexxonmedical.com/Content/images/WhatsApp%20Image%202021-10-08%20at%2011.49.36_220cb4167975402e85d5a9e61811f64a.jpeg",
+        "source": "https://dexxonmedical.com/"
+      },
+      {
+        "src": "https://dexxonmedical.com/Content/images/WhatsApp%20Image%202021-10-08%20at%2011.49.36%20%281%29_f8591c1c6afe4854919f09644e7ceb39.jpeg",
+        "source": "https://dexxonmedical.com/"
+      },
+      {
+        "src": "https://dexxonmedical.com/Content/images/WhatsApp%20Image%202021-10-08%20at%2011.50.46_05eb4514030f4c5ab15862bb35d43a49.jpeg",
+        "source": "https://dexxonmedical.com/"
+      }
+    ]
+  },
+  "asik teknoloji|asikteknoloji.com": {
+    "kind": "product",
+    "source": "https://asikteknoloji.com/",
+    "photos": [
+      {
+        "src": "https://asikteknoloji.com/img/galeri/lenovo-loq-laptop-600.webp",
+        "source": "https://asikteknoloji.com/"
+      },
+      {
+        "src": "https://asikteknoloji.com/img/galeri/hp-yazicilar-600.webp",
+        "source": "https://asikteknoloji.com/"
+      },
+      {
+        "src": "https://asikteknoloji.com/img/galeri/konsollar-ps5-xbox-600.webp",
+        "source": "https://asikteknoloji.com/"
+      }
+    ]
+  },
+  "tekin medikal|tekinmedikal.com.tr": {
+    "kind": "product",
+    "source": "https://www.tekinmedikal.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://www.tekinmedikal.com.tr/images/photos/WhatsApp_Image_2026-05-09_at_15.18.50.jpeg",
+        "source": "https://www.tekinmedikal.com.tr/#galeri"
+      },
+      {
+        "src": "https://www.tekinmedikal.com.tr/images/photos/WhatsApp_Image_2026-05-09_at_15.13.19.jpeg",
+        "source": "https://www.tekinmedikal.com.tr/#galeri"
+      }
+    ]
+  },
+  "toykar otomotiv|toykaroto.com.tr": {
+    "kind": "project",
+    "source": "https://www.toykaroto.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://srcdn.sakaryarehberim.net/file/all/toykar-oto-galeri-is-yeri-6-mix-41167.jpg",
+        "source": "https://www.toykaroto.com.tr/galeri/"
+      },
+      {
+        "src": "https://srcdn.sakaryarehberim.net/file/all/toykar-oto-galeri-is-yeri-5-mix-46268.jpg",
+        "source": "https://www.toykaroto.com.tr/galeri/"
+      },
+      {
+        "src": "https://srcdn.sakaryarehberim.net/file/all/toykar-oto-galeri-is-yeri-1-mix-63860.jpg",
+        "source": "https://www.toykaroto.com.tr/galeri/"
+      },
+      {
+        "src": "https://srcdn.sakaryarehberim.net/file/all/toykar-oto-galeri-is-yeri-3-mix-44810.jpg",
+        "source": "https://www.toykaroto.com.tr/galeri/"
+      },
+      {
+        "src": "https://srcdn.sakaryarehberim.net/file/all/toykar-oto-galeri-is-yeri-4-mix-43956.jpg",
+        "source": "https://www.toykaroto.com.tr/galeri/"
+      },
+      {
+        "src": "https://srcdn.sakaryarehberim.net/file/all/toykar-oto-galeri-is-yeri-8-mix-69370.jpg",
+        "source": "https://www.toykaroto.com.tr/galeri/"
+      }
+    ]
+  },
+  "gorgulu kardesler|gorgulukardesler.com.tr": {
+    "kind": "project",
+    "source": "https://gorgulukardesler.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://gorgulukardesler.com.tr/Uploads/Large/servisimiz-snZymbs5jiUD.jpeg",
+        "source": "https://gorgulukardesler.com.tr/galeri/"
+      },
+      {
+        "src": "https://gorgulukardesler.com.tr/Uploads/Large/servisimiz-jwqPh4RphV7H.jpeg",
+        "source": "https://gorgulukardesler.com.tr/galeri/"
+      },
+      {
+        "src": "https://gorgulukardesler.com.tr/Uploads/Large/servisimiz-zTkcJy1Px3JV.jpeg",
+        "source": "https://gorgulukardesler.com.tr/galeri/"
+      },
+      {
+        "src": "https://gorgulukardesler.com.tr/Uploads/Large/servisimiz-1VibxuLkE61E.jpeg",
+        "source": "https://gorgulukardesler.com.tr/galeri/"
+      },
+      {
+        "src": "https://gorgulukardesler.com.tr/Uploads/Large/servisimiz-tAaMXztSU8Vb.jpeg",
+        "source": "https://gorgulukardesler.com.tr/galeri/"
+      },
+      {
+        "src": "https://gorgulukardesler.com.tr/Uploads/Large/servisimiz-LHi9cieswDdf.jpeg",
+        "source": "https://gorgulukardesler.com.tr/galeri/"
+      }
+    ]
+  },
+  "aktif premium servis|aktifotoservis.com": {
+    "kind": "project",
+    "source": "https://aktifotoservis.com/",
+    "photos": [
+      {
+        "src": "https://aktifotoservis.com/assets/img/vitrin.jpg",
+        "source": "https://aktifotoservis.com/"
+      }
+    ]
+  },
+  "tambursan|tambursan.com.tr": {
+    "kind": "project",
+    "source": "https://tambursan.com.tr/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://tambursan.com.tr/tema/firma/uploads/fotogaleri/kapak/0ea3287b-c3d1-4a9d-9971-53e45e35d60c.jpg",
+        "source": "https://tambursan.com.tr/foto-galeri.html"
+      }
+    ]
   }
 }
