@@ -44469,5 +44469,205 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.provisbilisim.com/uploads/cms/1783168502528-b3144cf340.jpg"
+  },
+  {
+    "name": "Koçdeniz Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Gazicelal Mah. Akçay Cad. No:81/C, Edremit, Balıkesir",
+    "phone": "+90 266 374 27 26",
+    "email": "",
+    "website": "https://edremitotokiralama.com/",
+    "services": {
+      "tr": "Günlük, haftalık, aylık ve filo araç kiralama; şoförlü transfer.",
+      "en": "Daily, weekly, monthly and fleet car rental; chauffeured transfers.",
+      "sr": "Dnevno, nedeljno i mesečno iznajmljivanje vozila, zakup flote i transfer sa vozačem."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://edremitotokiralama.com/wp-content/uploads/2025/03/01-KOCASEYIT-HAVA-ALANI.webp"
+  },
+  {
+    "name": "Hisar Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Diyarbakır",
+    "district": "Bağlar",
+    "location": "Selahattin Eyyubi Mah. 334. Sk. No:4/E, Ninova AVM Arkası, Bağlar, Diyarbakır",
+    "phone": "+90 505 939 16 46",
+    "email": "info@hisarbilgisayar.com.tr",
+    "website": "https://hisarbilgisayar.com.tr/",
+    "services": {
+      "tr": "Bilgisayar teknik servisi, sunucu ve ağ altyapısı kurulumu.",
+      "en": "Computer technical service, server and network infrastructure installation.",
+      "sr": "Servis računara, instalacija serverske i mrežne infrastrukture."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hisarbilgisayar.com.tr/uploaded_files/galeri//3e2822b88a3e1c07de126a4e4a021b73.jpg"
+  },
+  {
+    "name": "Babacan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Malatya",
+    "district": "Yeşilyurt",
+    "location": "1. Organize Sanayi Bölgesi 2. Cadde, Yeşilyurt, Malatya",
+    "phone": "+90 212 637 65 44",
+    "email": "istanbul@babacantekstil.com",
+    "website": "https://babacantekstil.com/",
+    "services": {
+      "tr": "Örme kumaş, boyama ve apre üretimi.",
+      "en": "Knitted fabric manufacturing, dyeing and finishing.",
+      "sr": "Proizvodnja pletenih tkanina, bojenje i završna obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://babacantekstil.com/images/gallery/2169252162325-32-001.jpg"
+  },
+  {
+    "name": "ASM Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Ferhatpaşa Mah. 38. Sok. No:1, Ataşehir, İstanbul",
+    "phone": "+90 530 882 44 27",
+    "email": "info@asmford.com",
+    "website": "https://asmotoservis.com.tr/",
+    "services": {
+      "tr": "Ford araçlarına bağımsız özel servis, mekanik ve elektronik bakım, şanzıman onarımı.",
+      "en": "Independent Ford vehicle service, mechanical and electronic maintenance, transmission repair.",
+      "sr": "Nezavisni servis Ford vozila, mehaničko i elektronsko održavanje i popravka menjača."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asmotoservis.com.tr/wp-content/uploads/2026/12/atolye-genel-gorunum.jpg"
+  },
+  {
+    "name": "Çetin Oto Özel Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Gaziosmanpaşa",
+    "location": "Merkez Mah. Halit Paşa Cad. Necati Bey Sok. No:8, Gaziosmanpaşa, İstanbul",
+    "phone": "+90 212 578 22 43",
+    "email": "",
+    "website": "https://cetinotoservis.com/",
+    "services": {
+      "tr": "Periyodik bakım, motor, şanzıman, elektrik ve klima onarımı.",
+      "en": "Routine maintenance, engine, transmission, electrical and air conditioning repairs.",
+      "sr": "Redovno održavanje, popravka motora, menjača, elektrike i klime."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cetinotoservis.com/resim/servis-ici.jpg"
+  },
+  {
+    "name": "Çamlıkaya Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İzmir",
+    "district": "Buca",
+    "location": "Seyhan Mah. 718. Sok. No:11A, Buca, İzmir",
+    "phone": "+90 555 498 66 21",
+    "email": "",
+    "website": "https://camlikayamobilya.com.tr/",
+    "services": {
+      "tr": "Ölçüye özel gardırop, mutfak ve iç kapı üretimi.",
+      "en": "Custom wardrobes, kitchen furniture and interior doors.",
+      "sr": "Izrada plakara, kuhinjskog nameštaja i unutrašnjih vrata po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://camlikayamobilya.com.tr/assets/surgulu-beyaz-1.jpg"
+  },
+  {
+    "name": "Adaport Palet",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Bursa",
+    "district": "Orhangazi",
+    "location": "Muradiye Mah. Göl Yolu Cad. Blok No:51, Dindar Demircan, Orhangazi, Bursa",
+    "phone": "+90 542 597 65 85",
+    "email": "info@adaportpalet.com.tr",
+    "website": "https://adaportpalet.com.tr/",
+    "services": {
+      "tr": "Ahşap palet, katlanır kasa ve nakliye sandığı üretimi.",
+      "en": "Manufacturing of wooden pallets, collapsible crates and shipping boxes.",
+      "sr": "Proizvodnja drvenih paleta, sklopivih sanduka i transportnih kutija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adaportpalet.com.tr/_next/image?url=%2Fimages%2Furetim-sahasi-sevkiyat.jpg&w=3840&q=75"
+  },
+  {
+    "name": "Code Elektronik Makina",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Esenler Mah. Revzen Sk. No:30/A, Pendik, İstanbul",
+    "phone": "+90 216 373 26 33",
+    "email": "",
+    "website": "https://codeelektronik.com/",
+    "services": {
+      "tr": "Endüstriyel elektronik kart, servo motor ve sürücü tamiri.",
+      "en": "Industrial electronic board, servo motor and drive repair.",
+      "sr": "Popravka industrijskih elektronskih ploča, servo motora i pogona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://codeelektronik.com/wp-content/uploads/2023/03/Code-Elektronik-11.jpg"
+  },
+  {
+    "name": "FS Otomasyon",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Yakuplu Mah. Mermeciler Sanayi Sitesi 228. Sk. Yavuz İş Merkezi No:8, Beylikdüzü, İstanbul",
+    "phone": "+90 545 729 49 11",
+    "email": "info@fsotomasyon.com",
+    "website": "https://fsotomasyon.com/",
+    "services": {
+      "tr": "Endüstriyel elektronik onarımı, servo motor ve sürücü bakımı.",
+      "en": "Industrial electronics repair, servo motor and drive maintenance.",
+      "sr": "Popravka industrijske elektronike, održavanje servo motora i pogona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fsotomasyon.com/Public/Tema/Default/Site/assets/img/galeri/g22.webp?v=1794514871"
+  },
+  {
+    "name": "Motech Motosiklet Servisi",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Ardıçlı Mah. Doğan Araslı Bulvarı B9 Blok No:48, Esenyurt, İstanbul",
+    "phone": "+90 545 827 17 37",
+    "email": "info@motechpro.com.tr",
+    "website": "https://motechpro.com.tr/",
+    "services": {
+      "tr": "Motosiklet bakım ve tamir, lastik değişimi, elektronik ve elektromekanik onarım.",
+      "en": "Motorcycle maintenance and repair, tire replacement, electronic and electromechanical repair.",
+      "sr": "Održavanje i popravka motocikala, zamena guma, elektronske i elektromehaničke popravke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://motechpro.com.tr/images/galeri/motor-servisi.jpg"
   }
 ]

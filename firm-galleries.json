@@ -53803,5 +53803,205 @@
         "source": "https://www.provisbilisim.com/galeri"
       }
     ]
+  },
+  "kocdeniz rent a car|edremitotokiralama.com": {
+    "kind": "project",
+    "source": "https://edremitotokiralama.com/araclarimiz-galeri/",
+    "photos": [
+      {
+        "src": "https://edremitotokiralama.com/wp-content/uploads/2025/03/01-KOCASEYIT-HAVA-ALANI.webp",
+        "source": "https://edremitotokiralama.com/araclarimiz-galeri/"
+      },
+      {
+        "src": "https://edremitotokiralama.com/wp-content/uploads/2025/03/01-KOCASEYIT-HAVA-ALANI.jpg",
+        "source": "https://edremitotokiralama.com/araclarimiz-galeri/"
+      },
+      {
+        "src": "https://edremitotokiralama.com/wp-content/uploads/2025/03/6-kiralik-toyota-corolla-dizel-otomatik.webp",
+        "source": "https://edremitotokiralama.com/araclarimiz-galeri/"
+      }
+    ]
+  },
+  "hisar bilgisayar|hisarbilgisayar.com.tr": {
+    "kind": "project",
+    "source": "https://hisarbilgisayar.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://hisarbilgisayar.com.tr/uploaded_files/galeri//3e2822b88a3e1c07de126a4e4a021b73.jpg",
+        "source": "https://hisarbilgisayar.com.tr/galeri"
+      },
+      {
+        "src": "https://hisarbilgisayar.com.tr/uploaded_files/galeri//8818da3956ba4be362d2b4426127f9eb.jpg",
+        "source": "https://hisarbilgisayar.com.tr/galeri"
+      },
+      {
+        "src": "https://hisarbilgisayar.com.tr/uploaded_files/galeri//f2f1653c6a371cf1462f26927013295a.jpg",
+        "source": "https://hisarbilgisayar.com.tr/galeri"
+      }
+    ]
+  },
+  "babacan tekstil|babacantekstil.com": {
+    "kind": "product",
+    "source": "https://babacantekstil.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://babacantekstil.com/images/gallery/2169252162325-32-001.jpg",
+        "source": "https://babacantekstil.com/foto-galeri"
+      },
+      {
+        "src": "https://babacantekstil.com/images/services/2507913708334-499-11.jpg",
+        "source": "https://babacantekstil.com/"
+      },
+      {
+        "src": "https://babacantekstil.com/images/services/1169361335610-856-3.jpg",
+        "source": "https://babacantekstil.com/"
+      },
+      {
+        "src": "https://babacantekstil.com/images/services/3750336421281-654-2.jpg",
+        "source": "https://babacantekstil.com/"
+      },
+      {
+        "src": "https://babacantekstil.com/images/services/9577524245537-873-21.jpg",
+        "source": "https://babacantekstil.com/"
+      }
+    ]
+  },
+  "asm otomotiv|asmotoservis.com.tr": {
+    "kind": "project",
+    "source": "https://asmotoservis.com.tr/iletisim",
+    "photos": [
+      {
+        "src": "https://asmotoservis.com.tr/wp-content/uploads/2026/12/atolye-genel-gorunum.jpg",
+        "source": "https://asmotoservis.com.tr/iletisim"
+      },
+      {
+        "src": "https://asmotoservis.com.tr/wp-content/uploads/2026/12/atolye-iki-ford-liftte.jpg",
+        "source": "https://asmotoservis.com.tr/galeri"
+      }
+    ]
+  },
+  "cetin oto ozel servis|cetinotoservis.com": {
+    "kind": "project",
+    "source": "https://cetinotoservis.com/",
+    "photos": [
+      {
+        "src": "https://cetinotoservis.com/resim/servis-ici.jpg",
+        "source": "https://cetinotoservis.com/"
+      },
+      {
+        "src": "https://cetinotoservis.com/resim/lift-servis.jpg",
+        "source": "https://cetinotoservis.com/"
+      }
+    ]
+  },
+  "camlikaya mobilya|camlikayamobilya.com.tr": {
+    "kind": "project",
+    "source": "https://camlikayamobilya.com.tr/",
+    "photos": [
+      {
+        "src": "https://camlikayamobilya.com.tr/assets/surgulu-beyaz-1.jpg",
+        "source": "https://camlikayamobilya.com.tr/"
+      },
+      {
+        "src": "https://camlikayamobilya.com.tr/assets/surgulu-beyaz-2.jpg",
+        "source": "https://camlikayamobilya.com.tr/"
+      }
+    ]
+  },
+  "adaport palet|adaportpalet.com.tr": {
+    "kind": "product",
+    "source": "https://adaportpalet.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://adaportpalet.com.tr/_next/image?url=%2Fimages%2Furetim-sahasi-sevkiyat.jpg&w=3840&q=75",
+        "source": "https://adaportpalet.com.tr/galeri"
+      },
+      {
+        "src": "https://adaportpalet.com.tr/_next/image?url=%2Fimages%2Fkatlanir-kasa-montaj.jpg&w=3840&q=75",
+        "source": "https://adaportpalet.com.tr/galeri"
+      },
+      {
+        "src": "https://adaportpalet.com.tr/_next/image?url=%2Fimages%2Fpalet-yuklu-kamyon.jpg&w=3840&q=75",
+        "source": "https://adaportpalet.com.tr/galeri"
+      },
+      {
+        "src": "https://adaportpalet.com.tr/_next/image?url=%2Fimages%2Fpalet-stok-sahasi.jpg&w=3840&q=75",
+        "source": "https://adaportpalet.com.tr/galeri"
+      },
+      {
+        "src": "https://adaportpalet.com.tr/_next/image?url=%2Fimages%2Fkatlanir-kasa-cerceve-istif.jpg&w=3840&q=75",
+        "source": "https://adaportpalet.com.tr/galeri"
+      },
+      {
+        "src": "https://adaportpalet.com.tr/_next/image?url=%2Fimages%2Fkatlanir-kasa-cerceve.jpg&w=3840&q=75",
+        "source": "https://adaportpalet.com.tr/galeri"
+      }
+    ]
+  },
+  "code elektronik makina|codeelektronik.com": {
+    "kind": "project",
+    "source": "https://codeelektronik.com/index.php/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://codeelektronik.com/wp-content/uploads/2023/03/Code-Elektronik-11.jpg",
+        "source": "https://codeelektronik.com/index.php/foto-galeri/"
+      },
+      {
+        "src": "https://codeelektronik.com/wp-content/uploads/2023/03/YASKAWA.jpg",
+        "source": "https://codeelektronik.com/index.php/foto-galeri/"
+      },
+      {
+        "src": "https://codeelektronik.com/wp-content/uploads/2023/03/Slayt3.jpg",
+        "source": "https://codeelektronik.com/index.php/foto-galeri/"
+      },
+      {
+        "src": "https://codeelektronik.com/wp-content/uploads/2023/03/Slayt2.jpg",
+        "source": "https://codeelektronik.com/index.php/foto-galeri/"
+      },
+      {
+        "src": "https://codeelektronik.com/wp-content/uploads/2023/03/Slayt1.jpg",
+        "source": "https://codeelektronik.com/index.php/foto-galeri/"
+      }
+    ]
+  },
+  "fs otomasyon|fsotomasyon.com": {
+    "kind": "project",
+    "source": "https://fsotomasyon.com/galeri",
+    "photos": [
+      {
+        "src": "https://fsotomasyon.com/Public/Tema/Default/Site/assets/img/galeri/g22.webp?v=1794514871",
+        "source": "https://fsotomasyon.com/galeri"
+      },
+      {
+        "src": "https://fsotomasyon.com/Public/Tema/Default/Site/assets/img/galeri/g23.webp?v=1794514871",
+        "source": "https://fsotomasyon.com/hakkimizda"
+      },
+      {
+        "src": "https://fsotomasyon.com/Public/Tema/Default/Site/assets/img/galeri/g16.webp?v=1794514869",
+        "source": "https://fsotomasyon.com/hakkimizda"
+      }
+    ]
+  },
+  "motech motosiklet servisi|motechpro.com.tr": {
+    "kind": "project",
+    "source": "https://motechpro.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://motechpro.com.tr/images/galeri/motor-servisi.jpg",
+        "source": "https://motechpro.com.tr/galeri/"
+      },
+      {
+        "src": "https://motechpro.com.tr/images/galeri/motech-motosiklet-servisi.jpg",
+        "source": "https://motechpro.com.tr/galeri/"
+      },
+      {
+        "src": "https://motechpro.com.tr/images/galeri/motech-pro-2.jpg",
+        "source": "https://motechpro.com.tr/galeri/"
+      },
+      {
+        "src": "https://motechpro.com.tr/images/galeri/motosiklet-aku-degisimi.jpg",
+        "source": "https://motechpro.com.tr/galeri/"
+      }
+    ]
   }
 }
