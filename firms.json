@@ -45989,5 +45989,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ncelektronik.com.tr/assets/foto-giris.jpg"
+  },
+  {
+    "name": "Tente İstanbul · Kartal",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Kartal",
+    "location": "Orta Mah. Kaptan-ı Derya Cad. No:35/1A, Kartal, İstanbul",
+    "phone": "+90 542 386 02 02",
+    "email": "bilgi@tenteistanbul.com",
+    "website": "https://www.tenteistanbul.com/",
+    "services": {
+      "tr": "Hareketli tavan, pergola, tente ve kış bahçesi sistemleri.",
+      "en": "Retractable roof, pergola, awning and winter garden systems.",
+      "sr": "Pokretni krovovi, pergole, tende i zimske bašte."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tenteistanbul.com/wp-content/uploads/2025/04/HAPPY-MOONS-1024x575.jpg"
+  },
+  {
+    "name": "Efece Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "İstanbul Deri OSB, Vakum Cad. No:10A, Tuzla, İstanbul",
+    "phone": "+90 216 771 13 30",
+    "email": "info@efeceplastik.com",
+    "website": "https://efeceplastik.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon, fason baskı ve kalıp imalatı.",
+      "en": "Plastic injection molding, contract molding and mold manufacturing.",
+      "sr": "Brizganje plastike, uslužna proizvodnja i izrada kalupa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://efeceplastik.com/wp-content/uploads/2023/09/bDSC01490-scaled.jpg"
+  },
+  {
+    "name": "KalkanMed",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Çilek Mah. Tırmıl Sanayi Sitesi 63127. Sok. No:6/A, Akdeniz, Mersin",
+    "phone": "+90 324 231 84 96",
+    "email": "info@kalkanmed.com",
+    "website": "https://kalkanmed.com/tr/",
+    "services": {
+      "tr": "Hastane yatakları, sedye, muayene masası ve medikal koltuk üretimi.",
+      "en": "Manufacturing hospital beds, stretchers, examination couches and medical chairs.",
+      "sr": "Proizvodnja bolničkih kreveta, nosila, stolova za pregled i medicinskih stolica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kalkanmed.com/files/images/l61202653358200.jpg"
+  },
+  {
+    "name": "Ze-Ta Otomatik Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Şanlıurfa",
+    "district": "Haliliye",
+    "location": "Aşağı Sanayi Sitesi, Shell Petrol arkası, Haliliye, Şanlıurfa",
+    "phone": "+90 530 522 27 60",
+    "email": "info@sanliurfaotomatikkepenksistemleri.com.tr",
+    "website": "https://sanliurfaotomatikkepenksistemleri.com.tr/",
+    "services": {
+      "tr": "Otomatik kepenk, garaj kapısı ve fotoselli kapı sistemleri.",
+      "en": "Automatic shutters, garage doors and sensor-operated doors.",
+      "sr": "Automatske roletne, garažna vrata i senzorska vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sanliurfaotomatikkepenksistemleri.com.tr/sitepad-data/uploads/sanliurfa-otomatik-kepemk-sistemleri-firmalari-15.jpeg"
+  },
+  {
+    "name": "Cadde Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Isparta",
+    "district": "Merkez",
+    "location": "İstiklal Mah. 101. Cad. Ak Ekmek Pasajı No:88, Merkez, Isparta",
+    "phone": "+90 553 444 44 54",
+    "email": "cadderentacar32@hotmail.com",
+    "website": "https://cadderentacar32.com/",
+    "services": {
+      "tr": "Günlük ve uzun dönem araç kiralama hizmeti.",
+      "en": "Daily and long-term car rental services.",
+      "sr": "Dnevno i dugoročno iznajmljivanje automobila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cadderentacar32.com/admin/resimler/hakkimizda/9853702314188796877985f318d40-7c29-41a4-8ca2-ca100e8da3f3.webp"
+  },
+  {
+    "name": "METS Mühendislik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Kütükçü Mah. 2971 Sok. No:33 Kat:1 D:3, Kepez, Antalya",
+    "phone": "+90 537 470 14 56",
+    "email": "info@metsmuhendislik.com",
+    "website": "https://www.metsmuhendislik.com/tr",
+    "services": {
+      "tr": "Elektrik panoları, elektrik mühendisliği ve yat elektrik sistemleri.",
+      "en": "Electrical panels, electrical engineering and yacht electrical systems.",
+      "sr": "Električni razvodni ormari, elektrotehnički inženjering i električni sistemi jahti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.metsmuhendislik.com/Upload/Dosya/2024/12/2/g41280x960.jpg"
+  },
+  {
+    "name": "Er Palet",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık OSB Mevkii, 1. Cad. No:4, Merkez, Bolu",
+    "phone": "+90 374 243 81 50",
+    "email": "info@erpalet.com.tr",
+    "website": "https://erpalet.com.tr/",
+    "services": {
+      "tr": "Ahşap palet, sandık ve endüstriyel ahşap ambalaj üretimi.",
+      "en": "Manufacturing wooden pallets, crates and industrial wooden packaging.",
+      "sr": "Proizvodnja drvenih paleta, sanduka i industrijske drvene ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erpalet.com.tr/_next/image?url=%2Fimages%2Ffacility-1.jpg&w=3840&q=75"
+  },
+  {
+    "name": "Ayset Tıbbi Ürünler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Sarıhamzalı Mah. 47007 Sok. No:36/A, Seyhan, Adana",
+    "phone": "+90 322 441 12 99",
+    "email": "info@ayset.com",
+    "website": "https://ayset.com.tr/",
+    "services": {
+      "tr": "Tek kullanımlık tıbbi sarf malzemeleri, şırıngalar ve numune tüpleri üretimi.",
+      "en": "Manufacturing disposable medical supplies, syringes and sample tubes.",
+      "sr": "Proizvodnja jednokratnog medicinskog materijala, špriceva i epruveta za uzorke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ayset.com.tr/img/slideshow/slide/big/2_152.jpg"
   }
 ]
