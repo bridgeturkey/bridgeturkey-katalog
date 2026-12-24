@@ -47389,5 +47389,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.eskimutfak.com/resim/icerik/ikinci-el-cafe-malzemeleri-%287%29.jpeg"
+  },
+  {
+    "name": "Ayvaz Aksesuar",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Sakarya",
+    "district": "Serdivan",
+    "location": "Arabacıalanı Mah. Doğramacı Sok. No:22, Serdivan, Sakarya",
+    "phone": "+90 264 274 02 86",
+    "email": "info@ayvazaksesuar.com",
+    "website": "https://www.ayvazaksesuar.com/",
+    "services": {
+      "tr": "Mobilya aksesuarları, marangoz hırdavatı ve bağlantı elemanları tedariği.",
+      "en": "Furniture accessories, woodworking hardware and fittings supply.",
+      "sr": "Oprema za nameštaj, stolarski okov i spojni elementi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ayvazaksesuar.com/uploads/slider/IcBvUNAm91AnF60j-HzbDU-Njuz6uyXK.jpg"
+  },
+  {
+    "name": "Gubuzzi Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Horozluhan Mah. Mobilyacılar Sanayi Sitesi Saraycık Sok. No:55, 42/A–42/B, Selçuklu, Konya",
+    "phone": "+90 555 880 26 85",
+    "email": "export@gubuzzi.com",
+    "website": "https://www.gubuzzi.com/",
+    "services": {
+      "tr": "Masa, sandalye ve koltuk üretimi ve toptan tedarik.",
+      "en": "Manufacture and wholesale supply of tables, chairs and armchairs.",
+      "sr": "Proizvodnja i veleprodaja stolova, stolica i fotelja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gubuzzi.com/wp-content/uploads/2022/11/1558429150.jpg"
+  },
+  {
+    "name": "Beta Plas Teknik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Yeşiloba Mah. 46167 Sok. Efer 2 Sanayi Sitesi C Blok No:37 AO, Seyhan, Adana",
+    "phone": "+90 322 429 44 43",
+    "email": "info@betaplas.com.tr",
+    "website": "https://betaplas.com.tr/",
+    "services": {
+      "tr": "Plastik işleme hatları için kontrol, dozajlama ve shrink film sistemleri.",
+      "en": "Control, dosing and shrink-film systems for plastics processing lines.",
+      "sr": "Kontrolni i dozirni sistemi i sistemi skupljajuće folije za preradu plastike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://betaplas.com.tr/img/urunlerimiz/aba-hat-kontrol-sistemi.png"
+  },
+  {
+    "name": "Rimaş",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Adana",
+    "district": "Sarıçam",
+    "location": "Acıdere OSB Mah. Oğuz Kağan Köksal Cad. No:4/1, Sarıçam, Adana",
+    "phone": "",
+    "email": "sales@rimas.com.tr",
+    "website": "https://rimas.com.tr/",
+    "services": {
+      "tr": "Sakatat, doğal sucuk-sosis kılıfı, dondurulmuş hayvansal gıda ve evcil hayvan çiğneme ürünleri.",
+      "en": "Offal, natural sausage casings, frozen animal foods and pet chew products.",
+      "sr": "Iznutrice, prirodni omotači za kobasice, smrznuta hrana životinjskog porekla i proizvodi za žvakanje kućnih ljubimaca."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rimas.com.tr/images/Sayfa_Images/73515235rimas-tarsus-en.jpg"
+  },
+  {
+    "name": "Çobanoğlu Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Manisa",
+    "district": "Akhisar",
+    "location": "Ulucami Mah. 374 Sok. No:80, Akhisar, Manisa",
+    "phone": "+90 236 414 68 66",
+    "email": "info@cobanoglunakliyat.com.tr",
+    "website": "https://cobanoglunakliyat.com.tr/",
+    "services": {
+      "tr": "Parsiyel, dedike ve butik karayolu taşımacılığı.",
+      "en": "Partial-load, dedicated and tailored road transport.",
+      "sr": "Zbirni, namenski i prilagođeni drumski transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cobanoglunakliyat.com.tr/img/gallery/cobanoglu-nakliyat-akhisar-tasimacilik.png"
+  },
+  {
+    "name": "Deniz Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Susuz, İstanbul Yolu üzeri, Dempa Sanayi Sitesi yanı, Yenimahalle, Ankara",
+    "phone": "+90 533 780 83 83",
+    "email": "info@denizlojistik.com.tr",
+    "website": "https://denizlojistik.com.tr/",
+    "services": {
+      "tr": "Komple, parsiyel ve soğuk zincir taşımacılık; depolama.",
+      "en": "Full-load, partial-load and cold-chain transport; warehousing.",
+      "sr": "Kompletni, zbirni i hladnjački transport; skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://denizlojistik.com.tr/media/deniz-merkez-hava.webp"
+  },
+  {
+    "name": "Çağlar Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Zonguldak",
+    "district": "Alaplı",
+    "location": "Merkez Mah. Konak Sok. Konak İş Merkezi No:1/42, Alaplı, Zonguldak",
+    "phone": "+90 535 878 70 74",
+    "email": "info@caglarlojistik.com",
+    "website": "https://caglarlojistik.com/",
+    "services": {
+      "tr": "Ağır ekipman ve parsiyel karayolu taşımacılığı.",
+      "en": "Road transport of heavy equipment and partial loads.",
+      "sr": "Drumski transport teške opreme i zbirnih tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://caglarlojistik.com/uploads/image-gallery/1826043736.jpg"
+  },
+  {
+    "name": "İkargo Express",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "15 Temmuz Mah. Gülbahar Cad. 1486 Sok. No:71/A, Bağcılar, İstanbul",
+    "phone": "+90 212 515 21 15",
+    "email": "info@ikargoexpress.com",
+    "website": "https://ikargoexpress.com/",
+    "services": {
+      "tr": "Yurt içi kargo, koli ve butik taşımacılık.",
+      "en": "Domestic cargo, parcel and tailored transport.",
+      "sr": "Domaći teretni i paketni prevoz, prilagođene usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ikargoexpress.com/tema/nakliyat/uploads/fotogaleri/kapak/kucuk/1032015171858.jpg"
   }
 ]
