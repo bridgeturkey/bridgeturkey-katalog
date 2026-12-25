@@ -49309,5 +49309,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.dada.com.tr/imagecache/medium/dada-ifa-2025-d3aec30.jpg"
+  },
+  {
+    "name": "Onur Yapı Bursa",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Yeşilova Mah. Kahraman Sok. No:11/A, Osmangazi, Bursa",
+    "phone": "+90 553 839 03 51",
+    "email": "info@onuryapibursa.com",
+    "website": "https://www.onuryapibursa.com/",
+    "services": {
+      "tr": "Otomatik kapı, garaj kapısı, kepenk ve ferforje üretim ve montajı.",
+      "en": "Manufacturing and installation of automatic doors, garage doors, shutters and wrought iron.",
+      "sr": "Proizvodnja i montaža automatskih i garažnih vrata, roletni i kovanog gvožđa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.onuryapibursa.com/wp-content/uploads/2021/08/slider-4.jpg"
+  },
+  {
+    "name": "Nerez Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Şükraniye Mah. 6. Akın Sok. No:13/1, Yıldırım, Bursa",
+    "phone": "+90 532 422 25 16",
+    "email": "info@nerezotomatikkapi.com",
+    "website": "https://www.nerezotomatikkapi.com/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk, garaj kapısı ve bakım hizmetleri.",
+      "en": "Automatic doors, shutters, garage doors and maintenance.",
+      "sr": "Automatska vrata, roletne, garažna vrata i održavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nerezotomatikkapi.com/images/local-4.webp"
+  },
+  {
+    "name": "Master Kepenk",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Çamlıca Mah. Anadolu Blv., TİMKO İş Merkezi J Blok No:20/6, Yenimahalle, Ankara",
+    "phone": "+90 530 655 38 85",
+    "email": "info@masterkepenk.com.tr",
+    "website": "https://www.masterkepenk.com.tr/",
+    "services": {
+      "tr": "Sanayi ve garaj kapıları, kepenk ve otomatik kapı sistemleri.",
+      "en": "Industrial and garage doors, shutters and automatic door systems.",
+      "sr": "Industrijska i garažna vrata, roletne i automatski sistemi vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.masterkepenk.com.tr/wp-content/uploads/Seksiyonel-Sanayi-Kapilari-1.jpg"
+  },
+  {
+    "name": "Flexi Doors",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik Mah. 1501. Sok., Teknik İşyerleri Sitesi No:41, İvogsan, Yenimahalle, Ankara",
+    "phone": "+90 544 691 51 07",
+    "email": "info@flexidoors.com",
+    "website": "https://flexidoors.com/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk, garaj ve endüstriyel kapı sistemleri.",
+      "en": "Automatic doors, shutters, garage and industrial door systems.",
+      "sr": "Automatska vrata, roletne, garažna i industrijska vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://flexidoors.com/image/flexi-doors_1.jpg"
+  },
+  {
+    "name": "Medbar Tıbbi Malzemeler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Fatih Mah. 1142 Sok. No:35, Gaziemir, İzmir",
+    "phone": "+90 232 281 60 03",
+    "email": "info@medbar.com.tr",
+    "website": "https://medbar.com.tr/",
+    "services": {
+      "tr": "Tek kullanımlık tıbbi sarf malzemeleri, infüzyon ve endoskopi ürünleri üretimi.",
+      "en": "Manufacturing of disposable medical supplies, infusion and endoscopy products.",
+      "sr": "Proizvodnja potrošnog medicinskog materijala za jednokratnu upotrebu, infuziju i endoskopiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medbar.com.tr/wp-content/uploads/elementor/thumbs/DSC03180-copy-scaled-qiqf0423uyagupt79pi1keg5km3ykgdu8x04z9uz00.jpg"
+  },
+  {
+    "name": "Hekasan Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Egemenlik Mah. 6106/133 Sok. No:3/2, Bornova, İzmir",
+    "phone": "+90 541 569 36 94",
+    "email": "info@hekasan.com",
+    "website": "https://hekasan.com/",
+    "services": {
+      "tr": "Medikal ürünler, kalıp imalatı ve plastik enjeksiyon.",
+      "en": "Medical products, mould manufacturing and plastic injection moulding.",
+      "sr": "Medicinski proizvodi, izrada kalupa i brizganje plastike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hekasan.com/wp-content/uploads/2023/03/392b65fe-755a-43ec-b7d2-27435f511162.jpg"
+  },
+  {
+    "name": "Momentum Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Kadıköy",
+    "location": "Acıbadem Mah. Acıbadem Cad. Sakarya Apt. No:45 B Blok D:4, Kadıköy, İstanbul",
+    "phone": "+90 212 327 21 20",
+    "email": "info@momentum-mimarlik.com",
+    "website": "https://www.momentum-mimarlik.com/",
+    "services": {
+      "tr": "Mimari ve iç mimari tasarım, proje uygulama ve danışmanlık.",
+      "en": "Architectural and interior design, project implementation and consultancy.",
+      "sr": "Arhitektonsko i unutrašnje projektovanje, realizacija projekata i konsultacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.momentum-mimarlik.com/wp-content/uploads/TRENDYOL-IZMIR-REENFIELD-ANTREPO-2.webp"
+  },
+  {
+    "name": "Evo Isı · 312 Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ostim OSB Mah. 1202/1 Cad. No:57, Yenimahalle, Ankara",
+    "phone": "+90 312 387 33 12",
+    "email": "info@312makina.com.tr",
+    "website": "https://www.evoisi.com/",
+    "services": {
+      "tr": "Elektrikli, mazotlu, infrared ve kanal tipi endüstriyel ısıtıcılar.",
+      "en": "Electric, diesel, infrared and duct-type industrial heaters.",
+      "sr": "Električni, dizel, infracrveni i kanalski industrijski grejači."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.evoisi.com/content/upload/settings/evoisiyenibina.jpg"
   }
 ]
