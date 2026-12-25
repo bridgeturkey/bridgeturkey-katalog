@@ -60185,5 +60185,147 @@
         "source": "https://www.eskisehirvolkswagenservisim.com/"
       }
     ]
+  },
+  "develi cadir tente|develitente.com.tr": {
+    "kind": "project",
+    "source": "https://develitente.com.tr/",
+    "photos": [
+      {
+        "src": "https://develitente.com.tr/sliderresim/1760380509-.jpg",
+        "source": "https://develitente.com.tr/"
+      },
+      {
+        "src": "https://develitente.com.tr/hizmetler/1760899463-Develi-Cadir-Tente.png",
+        "source": "https://develitente.com.tr/hizmetlerimiz/fabrika-ara-bolme-brandasi"
+      },
+      {
+        "src": "https://develitente.com.tr/web/assets/images/kurumsal/8.png",
+        "source": "https://develitente.com.tr/"
+      },
+      {
+        "src": "https://develitente.com.tr/web/assets/images/kurumsal/9.png",
+        "source": "https://develitente.com.tr/"
+      },
+      {
+        "src": "https://develitente.com.tr/hizmetler/1760385949-Develi-Cadir-Tente.png",
+        "source": "https://develitente.com.tr/"
+      }
+    ]
+  },
+  "titiz branda|titizbranda.com": {
+    "kind": "project",
+    "source": "https://www.titizbranda.com/",
+    "photos": [
+      {
+        "src": "https://www.titizbranda.com/assets/img/g/seffaf-07.webp",
+        "source": "https://www.titizbranda.com/"
+      },
+      {
+        "src": "https://www.titizbranda.com/assets/img/g/calisma-01.webp",
+        "source": "https://www.titizbranda.com/galeri/calismalarimiz/"
+      },
+      {
+        "src": "https://www.titizbranda.com/assets/img/g/calisma-03.webp",
+        "source": "https://www.titizbranda.com/galeri/calismalarimiz/"
+      },
+      {
+        "src": "https://www.titizbranda.com/assets/img/g/calisma-10.webp",
+        "source": "https://www.titizbranda.com/galeri/calismalarimiz/"
+      },
+      {
+        "src": "https://www.titizbranda.com/assets/img/g/calisma-12.webp",
+        "source": "https://www.titizbranda.com/galeri/calismalarimiz/"
+      },
+      {
+        "src": "https://www.titizbranda.com/assets/img/g/ig-2.webp",
+        "source": "https://www.titizbranda.com/"
+      }
+    ]
+  },
+  "boz tibbi malzemeler|boztibbi.com": {
+    "kind": "product",
+    "source": "https://www.boztibbi.com/bilgi/cerrahi-mesh-yama-nedir-ve-kullanim-alanlari-nerelerdir/",
+    "photos": [
+      {
+        "src": "https://www.boztibbi.com/wp-content/uploads/2021/12/monoprolen-mesh-cerrahi-yama-nedir-1024x683.jpg",
+        "source": "https://www.boztibbi.com/bilgi/cerrahi-mesh-yama-nedir-ve-kullanim-alanlari-nerelerdir/"
+      },
+      {
+        "src": "https://www.boztibbi.com/wp-content/uploads/2021/12/caprolen-mesh-cerrahi-yama-nedir-1024x683.jpg",
+        "source": "https://www.boztibbi.com/bilgi/cerrahi-mesh-yama-nedir-ve-kullanim-alanlari-nerelerdir/"
+      },
+      {
+        "src": "https://www.boztibbi.com/wp-content/uploads/2021/12/gliko-mesh-cerrahi-yama-nedir-1024x683.jpg",
+        "source": "https://www.boztibbi.com/bilgi/cerrahi-mesh-yama-nedir-ve-kullanim-alanlari-nerelerdir/"
+      }
+    ]
+  },
+  "maccore medikal|maccoremedical.com": {
+    "kind": "product",
+    "source": "https://maccoremedical.com/maccore-radial-kol-bandi",
+    "photos": [
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=513%2Cfit=crop/mk34p68VPeUDprXJ/img_9115-YyvDpg2nwZu4r50a.png",
+        "source": "https://maccoremedical.com/maccore-radial-kol-bandi"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=653%2Cfit=crop/mk34p68VPeUDprXJ/dsc01183.jpg-A1azvqr85xt64rRe.png",
+        "source": "https://maccoremedical.com/inflator-device"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=653%2Cfit=crop/mk34p68VPeUDprXJ/img_9109-A3Qlq6rN3bTbEVWg.png",
+        "source": "https://maccoremedical.com/maccore-manifold-kit-set"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=325%2Cfit=crop/mk34p68VPeUDprXJ/img_9118-A3Qlq6Pzx3h5GEqL.png",
+        "source": "https://maccoremedical.com/manifold"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=325%2Cfit=crop/mk34p68VPeUDprXJ/dsc01190-mv0PprlQajSpn6DW.png",
+        "source": "https://maccoremedical.com/koroner-enjektor"
+      },
+      {
+        "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=354%2Cfit=crop/mk34p68VPeUDprXJ/img_9098-YZ9EwBXnR9hMly9z.png",
+        "source": "https://maccoremedical.com/cilt-stapler"
+      }
+    ]
+  },
+  "teletek elektronik|teletek.com.tr": {
+    "kind": "project",
+    "source": "https://teletek.com.tr/",
+    "photos": [
+      {
+        "src": "https://teletek.com.tr/uploads/news/18102024190957_6.jpg",
+        "source": "https://teletek.com.tr/"
+      },
+      {
+        "src": "https://teletek.com.tr/uploads/main/26022023173452_main-corporate.jpg",
+        "source": "https://teletek.com.tr/"
+      }
+    ]
+  },
+  "elips bilisim teknolojileri|elips.com": {
+    "kind": "project",
+    "source": "https://elips.com/hakkimizda/vizyon-misyon",
+    "photos": [
+      {
+        "src": "https://elips.com/img/d3ceba7a3e5d65f3.jpg",
+        "source": "https://elips.com/hakkimizda/vizyon-misyon"
+      },
+      {
+        "src": "https://elips.com/img/2beb8a6f4d758f68.webp",
+        "source": "https://elips.com/iletisim"
+      }
+    ]
+  },
+  "zaza tour · arac kiralama|zazatour.com": {
+    "kind": "project",
+    "source": "https://zazatour.com/galeri",
+    "photos": [
+      {
+        "src": "https://zazatour.com/uploads/gallery/20261216-b71199f1.jpg",
+        "source": "https://zazatour.com/galeri"
+      }
+    ]
   }
 }

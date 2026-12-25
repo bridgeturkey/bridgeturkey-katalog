@@ -50369,5 +50369,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.eskisehirvolkswagenservisim.com/images/soner-ozel-servis.jpg"
+  },
+  {
+    "name": "Develi Çadır Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Ulu Cami Mah. Ulu Cami Cad. Sandalyeciler Sok. No:21/B, Seyhan, Adana",
+    "phone": "+90 535 951 32 47",
+    "email": "",
+    "website": "https://develitente.com.tr/",
+    "services": {
+      "tr": "Tente, çadır ve endüstriyel branda uygulamaları.",
+      "en": "Awnings, tents and industrial tarpaulin installations.",
+      "sr": "Tende, šatori i industrijske cerade."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://develitente.com.tr/sliderresim/1760380509-.jpg"
+  },
+  {
+    "name": "Titiz Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Dörtyol Sanayi Çarşısı 49 Nolu Sok. No:10, Arifiye, Sakarya",
+    "phone": "+90 264 275 06 01",
+    "email": "",
+    "website": "https://www.titizbranda.com/",
+    "services": {
+      "tr": "Ölçüye özel tente, balkon ve araç brandası imalatı.",
+      "en": "Custom awnings, balcony enclosures and vehicle tarpaulins.",
+      "sr": "Izrada tendi, balkonskih i automobilskih cerada po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.titizbranda.com/assets/img/g/seffaf-07.webp"
+  },
+  {
+    "name": "Boz Tıbbi Malzemeler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Sağlık Mah. Sağlık-1 Sok. No:33/5, Sıhhiye, Çankaya, Ankara",
+    "phone": "+90 312 640 16 90",
+    "email": "boz@boztibbi.com",
+    "website": "https://www.boztibbi.com/",
+    "services": {
+      "tr": "Cerrahi sütür, mesh ve hemostatik ürün imalatı.",
+      "en": "Manufacture of surgical sutures, meshes and haemostatic products.",
+      "sr": "Proizvodnja hirurških konaca, mrežica i hemostatskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.boztibbi.com/wp-content/uploads/2021/12/monoprolen-mesh-cerrahi-yama-nedir-1024x683.jpg"
+  },
+  {
+    "name": "Maccore Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Konutkent Mah. 3035. Cad. No:74 B-28, Çankaya, Ankara",
+    "phone": "+90 312 394 43 28",
+    "email": "info@maccoremedical.com",
+    "website": "https://maccoremedical.com/",
+    "services": {
+      "tr": "Girişimsel kardiyoloji ve ortopedi için medikal ürünler.",
+      "en": "Medical products for interventional cardiology and orthopaedics.",
+      "sr": "Medicinski proizvodi za interventnu kardiologiju i ortopediju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=513%2Cfit=crop/mk34p68VPeUDprXJ/img_9115-YyvDpg2nwZu4r50a.png"
+  },
+  {
+    "name": "Teletek Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Merkez Mah. Ayazma Cad. Demet İş Merkezi No:55 Kat:1, Kağıthane, İstanbul",
+    "phone": "+90 212 295 97 00",
+    "email": "teletek@teletek.com.tr",
+    "website": "https://www.teletek.com.tr/",
+    "services": {
+      "tr": "TV sinyal dağıtım, ağ ürünleri ve elektronik ekipman imalatı.",
+      "en": "Manufacture of TV signal distribution, network and electronic equipment.",
+      "sr": "Proizvodnja opreme za TV distribuciju signala, mreže i elektroniku."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://teletek.com.tr/uploads/news/18102024190957_6.jpg"
+  },
+  {
+    "name": "Elips Bilişim Teknolojileri",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Esentepe Mah. Mithat Ulu Ünlü Sok. No:1/C, Şişli, İstanbul",
+    "phone": "+90 212 337 02 00",
+    "email": "elips@elips.com",
+    "website": "https://www.elips.com/",
+    "services": {
+      "tr": "Kurumsal BT altyapısı, ağ, bulut ve teknik destek.",
+      "en": "Corporate IT infrastructure, networking, cloud and technical support.",
+      "sr": "Poslovna IT infrastruktura, mreže, oblak i tehnička podrška."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elips.com/img/d3ceba7a3e5d65f3.jpg"
+  },
+  {
+    "name": "Zaza Tour · Araç Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Aydın",
+    "district": "Didim",
+    "location": "Çamlık Mah. Aytepe Cad. Karakaş Villa No:9/5, Didim, Aydın",
+    "phone": "+90 538 636 69 12",
+    "email": "info@zazatour.com",
+    "website": "https://zazatour.com/",
+    "services": {
+      "tr": "Didim’de en az üç günlük binek ve hafif ticari araç kiralama.",
+      "en": "Passenger car and light commercial vehicle rental in Didim, minimum three days.",
+      "sr": "Iznajmljivanje putničkih i lakih komercijalnih vozila u Didimu, najmanje tri dana."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zazatour.com/uploads/gallery/20261216-b71199f1.jpg"
   }
 ]
