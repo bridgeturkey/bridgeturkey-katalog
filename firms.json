@@ -47949,5 +47949,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.mastericmimarlik.com/img/karisik-projeler/01-1img-20210912-wa0001-copy-copy.webp"
+  },
+  {
+    "name": "Ber Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Malatya",
+    "district": "Yeşilyurt",
+    "location": "1. Organize Sanayi Bölgesi 6. Cad. No:20, Yeşilyurt, Malatya",
+    "phone": "+90 422 237 50 28",
+    "email": "info@bergida.com.tr",
+    "website": "https://www.bergida.com.tr/",
+    "services": {
+      "tr": "Kuru kayısı, kuru meyve, kuruyemiş ve bakliyat.",
+      "en": "Dried apricots, dried fruits, nuts and pulses.",
+      "sr": "Suve kajsije, suvo voće, orašasti plodovi i mahunarke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bergida.com.tr/site/sized/56351/2016/01/776994a005512e760d3e780bf8b1fc52-698x9000.jpg"
+  },
+  {
+    "name": "Kaizen Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Gaziantep",
+    "district": "Şahinbey",
+    "location": "Eyüpoğlu Mah. Kastelbaşı Cad. No:12, Şahinbey, Gaziantep",
+    "phone": "+90 533 032 03 96",
+    "email": "info@kaizenmedikal.com",
+    "website": "https://kaizenmedikal.com/",
+    "services": {
+      "tr": "Hijyen kitleri ve ilk yardım setleri tedariki.",
+      "en": "Supply of hygiene kits and first-aid kits.",
+      "sr": "Snabdevanje higijenskim kompletima i kompletima prve pomoći."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaizenmedikal.com/pictures/resim_x1200w/kaizen-medikal-galeri-2-428520.jpg"
+  },
+  {
+    "name": "Minisan",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Kayseri OSB 14. Cad. No:19, Melikgazi, Kayseri",
+    "phone": "+90 352 321 12 70",
+    "email": "minisan@minisan.com.tr",
+    "website": "https://minisan.com.tr/",
+    "services": {
+      "tr": "Ankastre, ocak, fırın, ısıtıcı, yayık ve vantilatör üretimi.",
+      "en": "Built-in appliances, cookers, ovens, heaters, churns and fans.",
+      "sr": "Proizvodnja ugradnih uređaja, šporeta, rerni, grejalica, bućkalica i ventilatora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.minisan.com.tr/wp-content/uploads/2017/08/WhatsApp-Image-2017-06-15-at-14.33.04.jpeg"
+  },
+  {
+    "name": "Naz-Aş Yemek",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Mahmutbey Mah. Kültür Cad. No:25/A, Bağcılar, İstanbul",
+    "phone": "+90 212 470 16 29",
+    "email": "info@nazasyemek.com",
+    "website": "https://nazasyemek.com/",
+    "services": {
+      "tr": "Kurumsal toplu yemek, tabldot ve kumanya üretimi.",
+      "en": "Corporate catering, daily meals and packed meal production.",
+      "sr": "Korporativni ketering, dnevni obroci i proizvodnja pakovanih obroka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nazasyemek.com/gorseller/galeri/thumb/img_7778.webp"
+  },
+  {
+    "name": "Öz Ovaçin Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Hürriyet Mah. Atatürk Bulv. devamı, Bahçe Evleri Küme Evleri No:4, Akdeniz, Mersin",
+    "phone": "+90 324 646 22 33",
+    "email": "info@ozovacin.com.tr",
+    "website": "https://ozovacin.com.tr/",
+    "services": {
+      "tr": "Sebze, meyve ve narenciye üretimi ve tedariki.",
+      "en": "Production and supply of vegetables, fruit and citrus.",
+      "sr": "Proizvodnja i snabdevanje povrćem, voćem i citrusima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozovacin.com.tr/wp-content/uploads/2024/08/ozovacin-12.jpeg"
+  },
+  {
+    "name": "Yeşilce Zeytinyağı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "İzmir",
+    "district": "Menderes",
+    "location": "Cüneytbey Mah. 621. Sok. No:15, Menderes, İzmir",
+    "phone": "+90 232 782 15 15",
+    "email": "info@yesilce.com.tr",
+    "website": "https://yesilce.com.tr/",
+    "services": {
+      "tr": "Zeytinyağı ve zeytin üretimi, zeytin sıkımı.",
+      "en": "Olive oil and olive production, olive pressing.",
+      "sr": "Proizvodnja maslinovog ulja i maslina, ceđenje maslina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yesilce.com.tr/wp-content/uploads/2024/03/ef8e2998-ef9f-4614-bfd0-91c2d32ce7b6.jpg"
   }
 ]

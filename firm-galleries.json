@@ -57671,5 +57671,133 @@
         "source": "https://www.mastericmimarlik.com/projeler/beykoz-pasabahce"
       }
     ]
+  },
+  "ber gida|bergida.com.tr": {
+    "kind": "project",
+    "source": "https://www.bergida.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bergida.com.tr/site/sized/56351/2016/01/776994a005512e760d3e780bf8b1fc52-698x9000.jpg",
+        "source": "https://www.bergida.com.tr/"
+      },
+      {
+        "src": "https://www.bergida.com.tr/site/sized/56351/2016/01/7047291f7095bb07b8949dce6272f701-698x9000.jpg",
+        "source": "https://www.bergida.com.tr/"
+      },
+      {
+        "src": "https://www.bergida.com.tr/site/sized/56351/2018/03/cd9a69b8a783edbb8b636c1d65889df2-698x9000.jpg",
+        "source": "https://www.bergida.com.tr/"
+      },
+      {
+        "src": "https://www.bergida.com.tr/site/sized/56351/2018/03/3900dc230491ac4f987f6fa7ccfb1276-698x9000.jpg",
+        "source": "https://www.bergida.com.tr/"
+      }
+    ]
+  },
+  "kaizen medikal|kaizenmedikal.com": {
+    "kind": "project",
+    "source": "https://kaizenmedikal.com/icerik/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://kaizenmedikal.com/pictures/resim_x1200w/kaizen-medikal-galeri-2-428520.jpg",
+        "source": "https://kaizenmedikal.com/icerik/foto-galeri.html"
+      },
+      {
+        "src": "https://kaizenmedikal.com/pictures/resim_x1200w/kaizen-medikal-galeri-7-119696.jpg",
+        "source": "https://kaizenmedikal.com/icerik/foto-galeri.html"
+      },
+      {
+        "src": "https://kaizenmedikal.com/pictures/resim_x1200w/kaizen-medikal-bayan-kitleri-3-kopya331711.jpg",
+        "source": "https://kaizenmedikal.com/"
+      },
+      {
+        "src": "https://kaizenmedikal.com/pictures/resim_x1200w/kaizen-medikal-bayan-kitleri-8-390152.jpg",
+        "source": "https://kaizenmedikal.com/"
+      }
+    ]
+  },
+  "minisan|minisan.com.tr": {
+    "kind": "project",
+    "source": "https://minisan.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.minisan.com.tr/wp-content/uploads/2017/08/WhatsApp-Image-2017-06-15-at-14.33.04.jpeg",
+        "source": "https://minisan.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.minisan.com.tr/wp-content/uploads/2017/08/WhatsApp-Image-2017-06-15-at-13.36.09.jpeg",
+        "source": "https://minisan.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "naz-as yemek|nazasyemek.com": {
+    "kind": "project",
+    "source": "https://nazasyemek.com/uretim/",
+    "photos": [
+      {
+        "src": "https://nazasyemek.com/gorseller/galeri/thumb/img_7778.webp",
+        "source": "https://nazasyemek.com/uretim/"
+      },
+      {
+        "src": "https://nazasyemek.com/gorseller/galeri/thumb/img_7785.webp",
+        "source": "https://nazasyemek.com/uretim/"
+      },
+      {
+        "src": "https://nazasyemek.com/gorseller/galeri/thumb/img_7782.webp",
+        "source": "https://nazasyemek.com/uretim/"
+      },
+      {
+        "src": "https://nazasyemek.com/gorseller/galeri/thumb/gallery6.webp",
+        "source": "https://nazasyemek.com/galeri/"
+      },
+      {
+        "src": "https://nazasyemek.com/gorseller/galeri/thumb/img_7689.webp",
+        "source": "https://nazasyemek.com/galeri/"
+      },
+      {
+        "src": "https://nazasyemek.com/gorseller/galeri/thumb/img_7715.webp",
+        "source": "https://nazasyemek.com/galeri/"
+      }
+    ]
+  },
+  "oz ovacin gida|ozovacin.com.tr": {
+    "kind": "product",
+    "source": "https://ozovacin.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://ozovacin.com.tr/wp-content/uploads/2024/08/ozovacin-12.jpeg",
+        "source": "https://ozovacin.com.tr/galeri/"
+      },
+      {
+        "src": "https://ozovacin.com.tr/wp-content/uploads/2024/08/ozovacin-18.jpeg",
+        "source": "https://ozovacin.com.tr/galeri/"
+      }
+    ]
+  },
+  "yesilce zeytinyagi|yesilce.com.tr": {
+    "kind": "project",
+    "source": "https://yesilce.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://yesilce.com.tr/wp-content/uploads/2024/03/ef8e2998-ef9f-4614-bfd0-91c2d32ce7b6.jpg",
+        "source": "https://yesilce.com.tr/galeri/"
+      },
+      {
+        "src": "https://yesilce.com.tr/wp-content/uploads/2024/03/c1c455fd-45a6-4b51-80a1-100b966a67ad.jpg",
+        "source": "https://yesilce.com.tr/galeri/"
+      },
+      {
+        "src": "https://yesilce.com.tr/wp-content/uploads/2024/03/g11.jpg",
+        "source": "https://yesilce.com.tr/galeri/"
+      },
+      {
+        "src": "https://yesilce.com.tr/wp-content/uploads/2024/03/2339e99e-a582-4bb6-be0b-74fe8703d952.jpg",
+        "source": "https://yesilce.com.tr/galeri/"
+      },
+      {
+        "src": "https://yesilce.com.tr/wp-content/uploads/2024/03/8fa0ed2e-ff5d-4603-bdd3-6a97b41e671c.jpg",
+        "source": "https://yesilce.com.tr/galeri/"
+      }
+    ]
   }
 }
