@@ -58487,5 +58487,135 @@
         "source": "https://kapriss.com.tr/hakkimizda.html"
       }
     ]
+  },
+  "sp medikal|spmedikal.com": {
+    "kind": "product",
+    "source": "https://www.spmedikal.com/urun-kategori/paket-ici-izleme/",
+    "photos": [
+      {
+        "src": "https://www.spmedikal.com/wp-content/uploads/2026/12/sterintech-sta-8442-768x512.jpg",
+        "source": "https://www.spmedikal.com/urun-kategori/paket-ici-izleme/"
+      },
+      {
+        "src": "https://www.spmedikal.com/wp-content/uploads/2026/12/sterintech-sta-8440-768x512.jpg",
+        "source": "https://www.spmedikal.com/urun-kategori/paket-ici-izleme/"
+      },
+      {
+        "src": "https://www.spmedikal.com/wp-content/uploads/2026/12/sterintech-sta-8443-768x512.jpg",
+        "source": "https://www.spmedikal.com/urun-kategori/paket-ici-izleme/"
+      },
+      {
+        "src": "https://www.spmedikal.com/wp-content/uploads/2026/12/sterintech-sta-8444-768x512.jpg",
+        "source": "https://www.spmedikal.com/urun-kategori/paket-ici-izleme/"
+      },
+      {
+        "src": "https://www.spmedikal.com/wp-content/uploads/2026/12/sterintech-sta-8436-768x512.jpg",
+        "source": "https://www.spmedikal.com/urun-kategori/paket-ici-izleme/"
+      }
+    ]
+  },
+  "inoksbay endustriyel mutfak|inoksbay.com.tr": {
+    "kind": "project",
+    "source": "https://inoksbay.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://inoksbay.com.tr/wp-content/uploads/2025/03/WhatsApp-Image-2020-09-13.jpeg",
+        "source": "https://inoksbay.com.tr/galeri/"
+      },
+      {
+        "src": "https://inoksbay.com.tr/wp-content/uploads/2025/03/IMALAT-3.jpeg",
+        "source": "https://inoksbay.com.tr/galeri/"
+      },
+      {
+        "src": "https://inoksbay.com.tr/wp-content/uploads/2025/03/ekonomik-boy-fritozler.jpg",
+        "source": "https://inoksbay.com.tr/galeri/"
+      },
+      {
+        "src": "https://inoksbay.com.tr/wp-content/uploads/2025/03/yemekhane.jpg",
+        "source": "https://inoksbay.com.tr/galeri/"
+      },
+      {
+        "src": "https://inoksbay.com.tr/wp-content/uploads/2025/03/SULTANAHMET-CORBACISI-3.jpeg",
+        "source": "https://inoksbay.com.tr/galeri/"
+      }
+    ]
+  },
+  "erler plastik · medikal|erlerplastik.com": {
+    "kind": "project",
+    "source": "https://www.erlerplastik.com/",
+    "photos": [
+      {
+        "src": "https://www.erlerplastik.com/wp-content/uploads/2020/03/HK2A8052.jpg",
+        "source": "https://www.erlerplastik.com/"
+      },
+      {
+        "src": "https://www.erlerplastik.com/wp-content/uploads/2020/03/HK2A8125.jpg",
+        "source": "https://www.erlerplastik.com/"
+      },
+      {
+        "src": "https://www.erlerplastik.com/wp-content/uploads/2020/03/HK2A8154.jpg",
+        "source": "https://www.erlerplastik.com/"
+      },
+      {
+        "src": "https://www.erlerplastik.com/wp-content/uploads/2018/02/medikal-kalip-uretimi-3.jpg",
+        "source": "https://www.erlerplastik.com/hakkimizda/"
+      }
+    ]
+  },
+  "bilsa bilisim|bilsabilisim.com": {
+    "kind": "project",
+    "source": "https://bilsabilisim.com/",
+    "photos": [
+      {
+        "src": "https://bilsabilisim.com/assets/img/fuar-1.webp?v=1796727416",
+        "source": "https://bilsabilisim.com/"
+      },
+      {
+        "src": "https://bilsabilisim.com/assets/img/foto-4.webp?v=1796727415",
+        "source": "https://bilsabilisim.com/"
+      },
+      {
+        "src": "https://bilsabilisim.com/assets/img/fuar-2.webp?v=1796727416",
+        "source": "https://bilsabilisim.com/hakkimizda"
+      }
+    ]
+  },
+  "gulfa teknoloji|gulfateknoloji.com": {
+    "kind": "project",
+    "source": "https://gulfateknoloji.com/Hakkimizda",
+    "photos": [
+      {
+        "src": "https://gulfateknoloji.com/images/hakkimizda1.jpeg",
+        "source": "https://gulfateknoloji.com/Hakkimizda"
+      }
+    ]
+  },
+  "eyup dagdas yapi malzemeleri|edyapimalzemeleri.com": {
+    "kind": "project",
+    "source": "https://edyapimalzemeleri.com/",
+    "photos": [
+      {
+        "src": "https://edyapimalzemeleri.com/uploads/slider/large/MTY4ODEwNWQ4NTNmNzE.jpg",
+        "source": "https://edyapimalzemeleri.com/"
+      },
+      {
+        "src": "https://edyapimalzemeleri.com/uploads/slider/large/MTY4ODEwNDM0YWIwOGU.jpg",
+        "source": "https://edyapimalzemeleri.com/"
+      },
+      {
+        "src": "https://edyapimalzemeleri.com/uploads/slider/large/MTY4ODEwNTA1NjViZWE.jpg",
+        "source": "https://edyapimalzemeleri.com/"
+      }
+    ]
+  },
+  "eker transport|ekertransport.com.tr": {
+    "kind": "project",
+    "source": "https://ekertransport.com.tr/",
+    "photos": [
+      {
+        "src": "https://ekertransport.com.tr/wp-content/uploads/2023/05/Slayt5-3s.jpg",
+        "source": "https://ekertransport.com.tr/"
+      }
+    ]
   }
 }

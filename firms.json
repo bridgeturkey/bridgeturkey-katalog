@@ -48749,5 +48749,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://kapriss.com.tr/img/kurumsal/fuarlar/fuar-2021.jpg?v=20261239"
+  },
+  {
+    "name": "SP Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Deliklikaya Mah. Çubuklu Cad. No:39, Arnavutköy, İstanbul",
+    "phone": "+90 212 613 80 55",
+    "email": "marketing@spmedikal.com",
+    "website": "https://www.spmedikal.com/",
+    "services": {
+      "tr": "Sterilizasyon izleme, kimyasal indikatörler ve steril bariyer ürünleri üretimi.",
+      "en": "Manufacturer of sterilization monitoring, chemical indicators and sterile barrier products.",
+      "sr": "Proizvodnja proizvoda za praćenje sterilizacije, hemijskih indikatora i sterilnih barijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.spmedikal.com/wp-content/uploads/2026/12/sterintech-sta-8442-768x512.jpg"
+  },
+  {
+    "name": "İnoksbay Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Merkez Mah. Osmanpaşa Cad. No:31, Kağıthane, İstanbul",
+    "phone": "+90 212 823 31 79",
+    "email": "info@inoksbay.com.tr",
+    "website": "https://inoksbay.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, paslanmaz tezgâhlar, pişirme ve teşhir üniteleri imalatı.",
+      "en": "Industrial kitchen equipment, stainless steel counters, cooking and display units.",
+      "sr": "Proizvodnja industrijske kuhinjske opreme, inox stolova, uređaja za kuvanje i izlaganje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://inoksbay.com.tr/wp-content/uploads/2025/03/WhatsApp-Image-2020-09-13.jpeg"
+  },
+  {
+    "name": "Erler Plastik · Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Yukarı Dudullu, OSB 3. Cad. Saraçoğlu İş Merkezi No:5/4, Ümraniye, İstanbul",
+    "phone": "+90 216 499 92 99",
+    "email": "info@erlerplastik.com",
+    "website": "https://www.erlerplastik.com/",
+    "services": {
+      "tr": "Medikal plastik yarı mamul, enjeksiyon üretimi ve kalıp hizmetleri.",
+      "en": "Medical plastic semi-finished components, injection moulding and mould services.",
+      "sr": "Medicinski plastični poluproizvodi, brizganje plastike i usluge izrade kalupa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erlerplastik.com/wp-content/uploads/2020/03/HK2A8052.jpg"
+  },
+  {
+    "name": "Bilsa Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Turgut Özal Mah. 67. Sok. No:30/A, Esenyurt, İstanbul",
+    "phone": "+90 212 916 27 28",
+    "email": "info@bilsabilisim.com",
+    "website": "https://bilsabilisim.com/",
+    "services": {
+      "tr": "Yazıcı ve baskı çözümleri, teknik servis, sistem, ağ ve bulut hizmetleri.",
+      "en": "Printer and printing solutions, technical service, systems, network and cloud services.",
+      "sr": "Rešenja za štampanje, tehnički servis, sistemske, mrežne i cloud usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bilsabilisim.com/assets/img/fuar-1.webp?v=1796727416"
+  },
+  {
+    "name": "Gülfa Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Tekirdağ",
+    "district": "Çerkezköy",
+    "location": "Gazi Mustafa Kemalpaşa Mah. Öztrak Cad. No:96/A, Çerkezköy, Tekirdağ",
+    "phone": "+90 282 726 00 01",
+    "email": "info@gulfateknoloji.com",
+    "website": "https://gulfateknoloji.com/",
+    "services": {
+      "tr": "Yazılım çözümleri, otomasyon, kurumsal BT danışmanlığı ve ağ altyapısı.",
+      "en": "Software solutions, automation, corporate IT consultancy and network infrastructure.",
+      "sr": "Softverska rešenja, automatizacija, IT konsalting i mrežna infrastruktura."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulfateknoloji.com/images/hakkimizda1.jpeg"
+  },
+  {
+    "name": "Eyüp Dağdaş Yapı Malzemeleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Hacılar Harmanı Mah., Merkez, Aksaray",
+    "phone": "+90 382 215 11 54",
+    "email": "info@edyapimalzemeleri.com",
+    "website": "https://edyapimalzemeleri.com/",
+    "services": {
+      "tr": "Demir, hazır beton, bims, kereste, tuğla ve diğer yapı malzemelerinin tedariği.",
+      "en": "Supply of steel, ready-mix concrete, pumice blocks, timber, bricks and other building materials.",
+      "sr": "Snabdevanje čelikom, gotovim betonom, blokovima od plovućca, drvetom, ciglom i drugim građevinskim materijalima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://edyapimalzemeleri.com/uploads/slider/large/MTY4ODEwNWQ4NTNmNzE.jpg"
+  },
+  {
+    "name": "Eker Transport",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Anbar Mah. 2972. Cad. No:40, Melikgazi, Kayseri",
+    "phone": "+90 352 231 62 24",
+    "email": "operasyon@ekertransport.com.tr",
+    "website": "https://ekertransport.com.tr/",
+    "services": {
+      "tr": "Uluslararası karayolu, denizyolu, havayolu ve gabari yük taşımacılığı.",
+      "en": "International road, sea and air freight, and oversized cargo transport.",
+      "sr": "Međunarodni drumski, pomorski i avionski transport i prevoz vangabaritnog tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ekertransport.com.tr/wp-content/uploads/2023/05/Slayt5-3s.jpg"
   }
 ]
