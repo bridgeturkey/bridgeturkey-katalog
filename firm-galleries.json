@@ -58883,5 +58883,153 @@
         "source": "https://toyer.com.tr/galeri/"
       }
     ]
+  },
+  "a-plas|a-plasltd.com.tr": {
+    "kind": "product",
+    "source": "https://www.a-plasltd.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.a-plasltd.com.tr/images/teknolojiler/plastik.png",
+        "source": "https://www.a-plasltd.com.tr/"
+      },
+      {
+        "src": "https://www.a-plasltd.com.tr/images/teknolojiler/krom.jpg",
+        "source": "https://www.a-plasltd.com.tr/"
+      },
+      {
+        "src": "https://www.a-plasltd.com.tr/images/teknolojiler/jit.jpg",
+        "source": "https://www.a-plasltd.com.tr/"
+      },
+      {
+        "src": "https://www.a-plasltd.com.tr/images/hakkimizda/tesis3.jpg",
+        "source": "https://www.a-plasltd.com.tr/"
+      }
+    ]
+  },
+  "akka kalip enjeksiyon|akkaplas.com": {
+    "kind": "product",
+    "source": "https://www.akkaplas.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.akkaplas.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-17-at-11.50.53-1-1024x771.jpeg",
+        "source": "https://www.akkaplas.com/galeri/"
+      },
+      {
+        "src": "https://www.akkaplas.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-17-at-11.50.53-1024x771.jpeg",
+        "source": "https://www.akkaplas.com/galeri/"
+      },
+      {
+        "src": "https://www.akkaplas.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-17-at-13.31.27-1024x768.jpeg",
+        "source": "https://www.akkaplas.com/galeri/"
+      },
+      {
+        "src": "https://www.akkaplas.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-17-at-13.31.32-2-1024x768.jpeg",
+        "source": "https://www.akkaplas.com/galeri/"
+      }
+    ]
+  },
+  "yilmaz plastik · denizli|yilmazplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.yilmazplastik.com.tr/kurumsal/galeri/",
+    "photos": [
+      {
+        "src": "https://www.yilmazplastik.com.tr/wp-content/uploads/2024/08/galeri_6.jpg",
+        "source": "https://www.yilmazplastik.com.tr/kurumsal/galeri/"
+      },
+      {
+        "src": "https://www.yilmazplastik.com.tr/wp-content/uploads/2024/08/galeri_2.jpg",
+        "source": "https://www.yilmazplastik.com.tr/kurumsal/galeri/"
+      },
+      {
+        "src": "https://www.yilmazplastik.com.tr/wp-content/uploads/2024/08/galeri_3.jpg",
+        "source": "https://www.yilmazplastik.com.tr/kurumsal/galeri/"
+      },
+      {
+        "src": "https://www.yilmazplastik.com.tr/wp-content/uploads/2024/08/galeri_8.jpg",
+        "source": "https://www.yilmazplastik.com.tr/kurumsal/galeri/"
+      },
+      {
+        "src": "https://www.yilmazplastik.com.tr/wp-content/uploads/2024/08/galeri_14.jpg",
+        "source": "https://www.yilmazplastik.com.tr/kurumsal/galeri/"
+      },
+      {
+        "src": "https://www.yilmazplastik.com.tr/wp-content/uploads/2024/08/galeri_16.jpg",
+        "source": "https://www.yilmazplastik.com.tr/kurumsal/galeri/"
+      }
+    ]
+  },
+  "badem reklam|bademreklam.com": {
+    "kind": "project",
+    "source": "https://bademreklam.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://bademreklam.com/api/index.php?action=file&collection=media&id=732308e627e62b5&name=d0e4b68710625674a2b8e14f43030cdd.jpg",
+        "source": "https://bademreklam.com/projelerimiz"
+      }
+    ]
+  },
+  "ayd reklam|aydreklam.com": {
+    "kind": "project",
+    "source": "https://www.aydreklam.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.aydreklam.com/uploads/2026/12/0a118a49c3fe-95909-2000.jpg",
+        "source": "https://www.aydreklam.com/galeri/"
+      },
+      {
+        "src": "https://www.aydreklam.com/uploads/2026/12/1439e0678277-95912-2000.jpg",
+        "source": "https://www.aydreklam.com/galeri/"
+      },
+      {
+        "src": "https://www.aydreklam.com/uploads/2026/12/f2b472165a5f-95915-2000.jpg",
+        "source": "https://www.aydreklam.com/galeri/"
+      }
+    ]
+  },
+  "sistem reklam · civril|sistemreklam.com.tr": {
+    "kind": "project",
+    "source": "https://sistemreklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://sistemreklam.com.tr/isler/ergul-pide.webp",
+        "source": "https://sistemreklam.com.tr/"
+      },
+      {
+        "src": "https://sistemreklam.com.tr/isler/gurkanlar.webp",
+        "source": "https://sistemreklam.com.tr/"
+      },
+      {
+        "src": "https://sistemreklam.com.tr/isler/gunes.webp",
+        "source": "https://sistemreklam.com.tr/"
+      },
+      {
+        "src": "https://sistemreklam.com.tr/isler/valens.webp",
+        "source": "https://sistemreklam.com.tr/"
+      }
+    ]
+  },
+  "tum elektronik muhendislik|tumelektronik.com": {
+    "kind": "product",
+    "source": "https://tumelektronik.com/hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://tumelektronik.com/images/hakk%C4%B1m%C4%B1zda/t%C3%BCm-elektronik-m%C3%BChendislik.jpg",
+        "source": "https://tumelektronik.com/hakkimizda.html"
+      }
+    ]
+  },
+  "dada ev aletleri|dada.com.tr": {
+    "kind": "product",
+    "source": "https://www.dada.com.tr/tr",
+    "photos": [
+      {
+        "src": "https://www.dada.com.tr/imagecache/medium/dada-ifa-2025-d3aec30.jpg",
+        "source": "https://www.dada.com.tr/tr"
+      },
+      {
+        "src": "https://www.dada.com.tr/imagecache/medium/dada-137-canton-katilimi-7d8f8c4.jpg",
+        "source": "https://www.dada.com.tr/tr"
+      }
+    ]
   }
 }
