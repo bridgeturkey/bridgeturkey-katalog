@@ -49769,5 +49769,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.esoendustriyel.com/wp-content/uploads/2017/09/Banbury-Stock-Feeder-Kesim-Makinesi.jpg"
+  },
+  {
+    "name": "FMK Tech Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Saray Mah. 666. Cad. No:6/B, Kahramankazan, Ankara",
+    "phone": "+90 536 948 78 99",
+    "email": "info@fmktechpano.com.tr",
+    "website": "https://www.fmktechpano.com.tr/",
+    "services": {
+      "tr": "Elektrik panosu imalatı ve mühendislik hizmetleri.",
+      "en": "Electrical panel manufacturing and engineering services.",
+      "sr": "Proizvodnja električnih ormara i inženjerske usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fmktechpano.com.tr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-25-at-16.14.37.jpeg"
+  },
+  {
+    "name": "İstanbullular Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "",
+    "location": "İstanbul",
+    "phone": "+90 535 275 05 83",
+    "email": "",
+    "website": "https://www.istanbullularnakliyat.com/",
+    "services": {
+      "tr": "Evden eve ve kurumsal taşımacılık.",
+      "en": "Household moving and corporate relocation.",
+      "sr": "Selidbe domaćinstava i poslovnih prostora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://d25tea7qfcsjlw.cloudfront.net/10396/link/189678/253196.jpg"
+  },
+  {
+    "name": "Esra Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Bozburun Mah. Bozburun Cad. No:17, Merkezefendi, Denizli",
+    "phone": "+90 258 372 20 26",
+    "email": "info@esratekstil.com",
+    "website": "https://esratekstil.com/",
+    "services": {
+      "tr": "Örme ve dokuma, otel ve ev tekstili, dış giyim üretimi.",
+      "en": "Knitting and weaving, hotel and home textiles, outerwear manufacturing.",
+      "sr": "Pletenje i tkanje, hotelski i kućni tekstil, proizvodnja odeće."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://esratekstil.com/media/2023/02/WhatsApp-Image-2023-01-24-at-18-09-11.jpeg"
+  },
+  {
+    "name": "Caranlar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Karahallı",
+    "location": "Konak OSB Mah. 105. Cad. No:12, Karahallı, Uşak",
+    "phone": "+90 533 655 72 01",
+    "email": "info@caranlartekstil.com",
+    "website": "https://caranlartekstil.com/",
+    "services": {
+      "tr": "Fason dokuma ve kumaş üretimi.",
+      "en": "Contract weaving and fabric manufacturing.",
+      "sr": "Uslužno tkanje i proizvodnja tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://caranlartekstil.com/caranlar-tekstil-iplik-hazirlik.jpg"
+  },
+  {
+    "name": "Marangoz Ali",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Eski Sanayi, 6019 Sok. No:90, Kocasinan, Kayseri",
+    "phone": "+90 542 772 37 71",
+    "email": "",
+    "website": "https://marangozali.com.tr/",
+    "services": {
+      "tr": "El yapımı ahşap beşik, sandalye ve özel mobilya imalatı.",
+      "en": "Handmade wooden cradles, chairs and custom furniture.",
+      "sr": "Ručno izrađene drvene kolevke, stolice i nameštaj po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://marangozali.com.tr/img/marangozali-anasayfa-slider-gorseli.webp"
+  },
+  {
+    "name": "Erkul İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Balıkesir",
+    "district": "Altıeylül",
+    "location": "Gaziosman Paşa OSB Mah. 8. Cad. No:7, Altıeylül, Balıkesir",
+    "phone": "+90 536 629 30 97",
+    "email": "erkul-a@hotmail.de",
+    "website": "https://www.erkulinsaat.com/",
+    "services": {
+      "tr": "Konut ve ticari yapı inşaatı.",
+      "en": "Residential and commercial building construction.",
+      "sr": "Izgradnja stambenih i poslovnih objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erkulinsaat.com/img/devam-eden/gonca/1.jpeg"
+  },
+  {
+    "name": "Özcan İnşaat · Balıkesir",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Toygar Mah. Şehit Mustafa Dinçer Cad. No:29, Karesi, Balıkesir",
+    "phone": "+90 530 880 87 48",
+    "email": "info@ozcaninsaat.net",
+    "website": "https://ozcaninsaat.net/",
+    "services": {
+      "tr": "Konut projeleri ve bina inşaatı.",
+      "en": "Housing projects and building construction.",
+      "sr": "Stambeni projekti i izgradnja objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozcaninsaat.net/images/tamamlanan-projeler/devlet-hastanesi-ucpinar-sokak/01.jpeg"
+  },
+  {
+    "name": "H & N Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Çanakkale",
+    "district": "Merkez",
+    "location": "Barbaros Mah. İzmir Cad. No:807, Merkez, Çanakkale",
+    "phone": "+90 544 259 84 30",
+    "email": "hnyapi23@gmail.com",
+    "website": "https://www.hnyapi.com/",
+    "services": {
+      "tr": "Konut inşaatı, altyapı ve yol yapım hizmetleri.",
+      "en": "Housing construction, infrastructure and roadworks.",
+      "sr": "Stambena izgradnja, infrastruktura i izgradnja puteva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hnyapi.com/img/lapseki/3.png"
   }
 ]
