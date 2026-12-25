@@ -59673,5 +59673,223 @@
         "source": "https://www.hnyapi.com/project.html"
       }
     ]
+  },
+  "ayes mobilya|ayesmobilya.com": {
+    "kind": "project",
+    "source": "https://www.ayesmobilya.com/#gallery",
+    "photos": [
+      {
+        "src": "https://www.ayesmobilya.com/images/gallery/img_18.26.17_4.jpg",
+        "source": "https://www.ayesmobilya.com/#gallery"
+      },
+      {
+        "src": "https://www.ayesmobilya.com/images/gallery/img_18.26.16.jpg",
+        "source": "https://www.ayesmobilya.com/#gallery"
+      },
+      {
+        "src": "https://www.ayesmobilya.com/images/gallery/img_18.26.17_3.jpg",
+        "source": "https://www.ayesmobilya.com/#gallery"
+      },
+      {
+        "src": "https://www.ayesmobilya.com/images/gallery/img_18.26.17.jpg",
+        "source": "https://www.ayesmobilya.com/#gallery"
+      },
+      {
+        "src": "https://www.ayesmobilya.com/images/gallery/img_18.26.18.jpg",
+        "source": "https://www.ayesmobilya.com/#gallery"
+      },
+      {
+        "src": "https://www.ayesmobilya.com/images/gallery/img_18.28.08_1.jpg",
+        "source": "https://www.ayesmobilya.com/#gallery"
+      }
+    ]
+  },
+  "picasso marnero|picassomarnero.com.tr": {
+    "kind": "project",
+    "source": "https://www.picassomarnero.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.picassomarnero.com.tr/theme/assets/img/uploads/2026/10/konak-salon-l.webp",
+        "source": "https://www.picassomarnero.com.tr/"
+      },
+      {
+        "src": "https://www.picassomarnero.com.tr/theme/assets/img/yemek-genis-l.webp",
+        "source": "https://www.picassomarnero.com.tr/"
+      }
+    ]
+  },
+  "livni peyzaj|livnipeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.livnipeyzaj.com/",
+    "photos": [
+      {
+        "src": "https://www.livnipeyzaj.com/_next/image?url=%2Fsite-fotolar%2Flivnipeyzaj_50.jpg&w=3840&q=75&dpl=dpl_HRnmeXx3TpfnAhipSEbuczNtFpRK",
+        "source": "https://www.livnipeyzaj.com/"
+      },
+      {
+        "src": "https://www.livnipeyzaj.com/_next/image?url=%2Fsite-fotolar%2Fhero-ana-3.png&w=3840&q=75&dpl=dpl_HRnmeXx3TpfnAhipSEbuczNtFpRK",
+        "source": "https://www.livnipeyzaj.com/"
+      },
+      {
+        "src": "https://www.livnipeyzaj.com/_next/image?url=%2Fsite-fotolar%2Flivnipeyzaj_10.jpg&w=3840&q=75&dpl=dpl_HRnmeXx3TpfnAhipSEbuczNtFpRK",
+        "source": "https://www.livnipeyzaj.com/"
+      },
+      {
+        "src": "https://www.livnipeyzaj.com/_next/image?url=%2Fsite-fotolar%2Flivnipeyzaj_7.jpg&w=3840&q=75&dpl=dpl_HRnmeXx3TpfnAhipSEbuczNtFpRK",
+        "source": "https://www.livnipeyzaj.com/"
+      },
+      {
+        "src": "https://www.livnipeyzaj.com/_next/image?url=%2Fsite-fotolar%2Flivnipeyzaj_43.jpg&w=3840&q=75&dpl=dpl_HRnmeXx3TpfnAhipSEbuczNtFpRK",
+        "source": "https://www.livnipeyzaj.com/"
+      },
+      {
+        "src": "https://www.livnipeyzaj.com/_next/image?url=%2Fsite-fotolar%2Flivnipeyzaj_23.jpg&w=3840&q=75&dpl=dpl_HRnmeXx3TpfnAhipSEbuczNtFpRK",
+        "source": "https://www.livnipeyzaj.com/"
+      }
+    ]
+  },
+  "yurtalan peyzaj|yurtalanpeyzaj.com": {
+    "kind": "project",
+    "source": "https://www.yurtalanpeyzaj.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.yurtalanpeyzaj.com/upload/fotogaleri/1-w13v.jpg",
+        "source": "https://www.yurtalanpeyzaj.com/galeri"
+      },
+      {
+        "src": "https://www.yurtalanpeyzaj.com/upload/fotogaleri/1-w14v.jpg",
+        "source": "https://www.yurtalanpeyzaj.com/galeri"
+      },
+      {
+        "src": "https://www.yurtalanpeyzaj.com/upload/sliderlar/whatsapp-cmage-2024-10-05-at-17-49-01.jpg",
+        "source": "https://www.yurtalanpeyzaj.com/"
+      },
+      {
+        "src": "https://www.yurtalanpeyzaj.com/upload/resim_galerisi/lavanta-w1v.jpg",
+        "source": "https://www.yurtalanpeyzaj.com/galeri"
+      }
+    ]
+  },
+  "peyzajiz|peyzajiz.com": {
+    "kind": "project",
+    "source": "https://peyzajiz.com/galeri/",
+    "photos": [
+      {
+        "src": "https://peyzajiz.com/peyzaj-calismasi-yapilmis-villa.jpg",
+        "source": "https://peyzajiz.com/galeri/"
+      },
+      {
+        "src": "https://peyzajiz.com/peyzaj-calismasi-yapiliyor.jpg",
+        "source": "https://peyzajiz.com/galeri/"
+      },
+      {
+        "src": "https://peyzajiz.com/devam-eden-peyzaj-projesi.webp",
+        "source": "https://peyzajiz.com/galeri/"
+      }
+    ]
+  },
+  "noas aydinlatma|noas.com.tr": {
+    "kind": "product",
+    "source": "https://noas.com.tr/kurumsal/uretim-ve-arge",
+    "photos": [
+      {
+        "src": "https://noas.com.tr/uploads/image/b2b6b6f3746279437c85ab731620d6a8-1674642021758.jpg",
+        "source": "https://noas.com.tr/kurumsal/uretim-ve-arge"
+      },
+      {
+        "src": "https://noas.com.tr/uploads/image/89386a07000b7355c268d94c99399bd7-1674642022188.jpg",
+        "source": "https://noas.com.tr/kurumsal/uretim-ve-arge"
+      },
+      {
+        "src": "https://noas.com.tr/uploads/image/4e0b9844f43cf668547d7936ab560714-1674642022597.jpg",
+        "source": "https://noas.com.tr/kurumsal/uretim-ve-arge"
+      },
+      {
+        "src": "https://noas.com.tr/uploads/image/12a58cc0c1a0418729a35f18228b935c-1674642022900.jpg",
+        "source": "https://noas.com.tr/kurumsal/uretim-ve-arge"
+      },
+      {
+        "src": "https://noas.com.tr/uploads/image/087f1642486e8150d69f6ae4139be6dd-1674642022944.jpg",
+        "source": "https://noas.com.tr/kurumsal/uretim-ve-arge"
+      },
+      {
+        "src": "https://noas.com.tr/uploads/image/e986de40810e95f0f43168c83e74fbb6-1674642023561.jpg",
+        "source": "https://noas.com.tr/kurumsal/uretim-ve-arge"
+      }
+    ]
+  },
+  "proneo · dmb elektronik|dmb-elektronik.com": {
+    "kind": "project",
+    "source": "https://dmb-elektronik.com/tr/uygulamalar-2",
+    "photos": [
+      {
+        "src": "https://dmb-elektronik.com/images/urun_foto/Uygulamalar/Magic_Life-Bodrum/magic_life-kml_2055-450x300.jpg",
+        "source": "https://dmb-elektronik.com/tr/uygulamalar-2"
+      },
+      {
+        "src": "https://dmb-elektronik.com/images/urun_foto/Uygulamalar/Magic_Life-Bodrum/magic_life-kml_2041-450x300.jpg",
+        "source": "https://dmb-elektronik.com/tr/uygulamalar-2"
+      },
+      {
+        "src": "https://dmb-elektronik.com/images/urun_foto/Uygulamalar/Dalyan/dalyan-3-480x360.JPG",
+        "source": "https://dmb-elektronik.com/tr/uygulamalar-2"
+      },
+      {
+        "src": "https://dmb-elektronik.com/images/urun_foto/Uygulamalar/Narky_Bar/barrisol-8-purple-500x251.JPG",
+        "source": "https://dmb-elektronik.com/tr/uygulamalar-2"
+      }
+    ]
+  },
+  "zlux aydinlatma|zlux.com": {
+    "kind": "project",
+    "source": "https://www.zlux.com/yurt-ici-projeler/",
+    "photos": [
+      {
+        "src": "https://www.zlux.com/wp-content/uploads/2021/08/rixos-eskisehir2-705x556.jpg",
+        "source": "https://www.zlux.com/yurt-ici-projeler/"
+      },
+      {
+        "src": "https://www.zlux.com/wp-content/uploads/2020/03/2-Kopya-705x603.jpg",
+        "source": "https://www.zlux.com/yurt-ici-projeler/"
+      },
+      {
+        "src": "https://www.zlux.com/wp-content/uploads/2021/05/Family-Mall-1-2-705x470.jpg",
+        "source": "https://www.zlux.com/yurt-disi-projeler/"
+      },
+      {
+        "src": "https://www.zlux.com/wp-content/uploads/2021/05/DWR_7282-1-705x470.jpg",
+        "source": "https://www.zlux.com/yurt-disi-projeler/"
+      },
+      {
+        "src": "https://www.zlux.com/wp-content/uploads/2026/01/kuzminki-giris-705x529.jpg",
+        "source": "https://www.zlux.com/yurt-disi-projeler/"
+      }
+    ]
+  },
+  "teknoay bilgisayar|teknoay.com": {
+    "kind": "project",
+    "source": "https://www.teknoay.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.teknoay.com/uploads/galeri/large/20160501_111231.jpg",
+        "source": "https://www.teknoay.com/galeri.html"
+      },
+      {
+        "src": "https://www.teknoay.com/uploads/galeri/large/IMG_20220112_185747_1.jpg",
+        "source": "https://www.teknoay.com/galeri.html"
+      },
+      {
+        "src": "https://www.teknoay.com/uploads/galeri/large/IMG_20220409_123313_1.jpg",
+        "source": "https://www.teknoay.com/galeri.html"
+      },
+      {
+        "src": "https://www.teknoay.com/uploads/galeri/large/IMG_20220112_144126_1.jpg",
+        "source": "https://www.teknoay.com/galeri.html"
+      },
+      {
+        "src": "https://www.teknoay.com/uploads/galeri/large/IMG_20240601_111922.jpg",
+        "source": "https://www.teknoay.com/galeri.html"
+      }
+    ]
   }
 }

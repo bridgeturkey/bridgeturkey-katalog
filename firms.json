@@ -49929,5 +49929,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.hnyapi.com/img/lapseki/3.png"
+  },
+  {
+    "name": "Ayes Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Samsun",
+    "district": "Vezirköprü",
+    "location": "Vezirköprü, Samsun",
+    "phone": "+90 541 647 07 83",
+    "email": "",
+    "website": "https://www.ayesmobilya.com/",
+    "services": {
+      "tr": "Özel ölçü mutfak, yatak odası, TV ünitesi ve mobilya üretimi.",
+      "en": "Custom kitchens, bedroom furniture, TV units and furniture manufacturing.",
+      "sr": "Izrada kuhinja po meri, nameštaja za spavaće sobe i TV komoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ayesmobilya.com/images/gallery/img_18.26.17_4.jpg"
+  },
+  {
+    "name": "Picasso Marnero",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Kirazlık Mah. Atatürk Blv. No:69/2/1, Tekkeköy, Samsun",
+    "phone": "+90 532 632 50 42",
+    "email": "info@picassomarnero.com.tr",
+    "website": "https://www.picassomarnero.com.tr/",
+    "services": {
+      "tr": "Masif ahşap ve özel tasarım mobilya üretimi, iç mekân uygulaması.",
+      "en": "Solid wood and custom furniture manufacturing, interior fit-out.",
+      "sr": "Izrada nameštaja od punog drveta po meri i uređenje enterijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.picassomarnero.com.tr/theme/assets/img/uploads/2026/10/konak-salon-l.webp"
+  },
+  {
+    "name": "Livni Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Esatoğlu Mah. Küçükesat, Hacıyolu Sok. No:22/A, Çankaya, Ankara",
+    "phone": "+90 312 431 78 72",
+    "email": "info@livnipeyzaj.com",
+    "website": "https://www.livnipeyzaj.com/",
+    "services": {
+      "tr": "Peyzaj tasarımı, bahçe düzenleme ve sulama sistemleri.",
+      "en": "Landscape design, garden landscaping and irrigation systems.",
+      "sr": "Pejzažno projektovanje, uređenje vrtova i sistemi za navodnjavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.livnipeyzaj.com/_next/image?url=%2Fsite-fotolar%2Flivnipeyzaj_50.jpg&w=3840&q=75&dpl=dpl_HRnmeXx3TpfnAhipSEbuczNtFpRK"
+  },
+  {
+    "name": "Yurtalan Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ankara",
+    "district": "Çubuk",
+    "location": "Atatürk Mah. Leylak Sok. 2/1 A Blok, Çubuk Ticaret Merkezi Kat:2 No:16, Çubuk, Ankara",
+    "phone": "+90 538 307 87 66",
+    "email": "info@yurtalanpeyzaj.com",
+    "website": "https://www.yurtalanpeyzaj.com/",
+    "services": {
+      "tr": "Peyzaj proje ve uygulama, bakım, çim ve bitki dikimi.",
+      "en": "Landscape design and implementation, maintenance and planting.",
+      "sr": "Projektovanje i uređenje zelenih površina, održavanje i sadnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yurtalanpeyzaj.com/upload/fotogaleri/1-w13v.jpg"
+  },
+  {
+    "name": "Peyzajiz",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Manisa",
+    "district": "Akhisar",
+    "location": "Akhisar, Manisa",
+    "phone": "+90 545 842 53 92",
+    "email": "info@peyzajiz.com",
+    "website": "https://peyzajiz.com/",
+    "services": {
+      "tr": "Bahçe düzenleme ve peyzaj uygulaması.",
+      "en": "Garden landscaping and landscape implementation.",
+      "sr": "Uređenje vrtova i pejzažno uređenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://peyzajiz.com/peyzaj-calismasi-yapilmis-villa.jpg"
+  },
+  {
+    "name": "NOAS Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Beylikdüzü OSB Mah. Mustafa Kurtoğlu Cad. No:23, Bakırcılar Pirinçciler Sanayi Sitesi, Beylikdüzü, İstanbul",
+    "phone": "+90 212 879 03 53",
+    "email": "info@noas.com.tr",
+    "website": "https://noas.com.tr/",
+    "services": {
+      "tr": "LED iç ve dış mekân aydınlatma ürünleri üretimi.",
+      "en": "LED indoor and outdoor lighting manufacturing.",
+      "sr": "Proizvodnja LED rasvete za unutrašnje i spoljne prostore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://noas.com.tr/uploads/image/b2b6b6f3746279437c85ab731620d6a8-1674642021758.jpg"
+  },
+  {
+    "name": "ProNEO · DMB Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Davutpaşa Cad. Serçekale Sok. No:10/1, Topkapı, Zeytinburnu, İstanbul",
+    "phone": "+90 212 482 86 06",
+    "email": "",
+    "website": "https://dmb-elektronik.com/",
+    "services": {
+      "tr": "LED armatür, projektör ve aydınlatma kontrol ürünleri.",
+      "en": "LED luminaires, floodlights and lighting control products.",
+      "sr": "LED svetiljke, reflektori i sistemi upravljanja rasvetom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dmb-elektronik.com/images/urun_foto/Uygulamalar/Magic_Life-Bodrum/magic_life-kml_2055-450x300.jpg"
+  },
+  {
+    "name": "Zlux Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Orhangazi Mah. Mimsan Sanayi Sitesi 1725 Sok. 36. Blok No:57-59, Esenyurt, İstanbul",
+    "phone": "+90 212 438 11 16",
+    "email": "zlux.office@zlux.com",
+    "website": "https://www.zlux.com/",
+    "services": {
+      "tr": "İç, dış ve endüstriyel LED aydınlatma; özel proje çözümleri.",
+      "en": "Indoor, outdoor and industrial LED lighting; custom project solutions.",
+      "sr": "Unutrašnja, spoljašnja i industrijska LED rasveta; projektna rešenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zlux.com/wp-content/uploads/2021/08/rixos-eskisehir2-705x556.jpg"
+  },
+  {
+    "name": "Teknoay Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Adnan Kahveci Mah. Erenler Cad. Eylül Sok. No:4, Çaykara Apt., Beylikdüzü, İstanbul",
+    "phone": "+90 212 855 45 65",
+    "email": "info@teknoay.com",
+    "website": "https://www.teknoay.com/",
+    "services": {
+      "tr": "Bilgisayar teknik servisi, ağ altyapısı ve güvenlik kamera kurulumu.",
+      "en": "Computer servicing, network infrastructure and security camera installation.",
+      "sr": "Servis računara, mrežna infrastruktura i instalacija sigurnosnih kamera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teknoay.com/uploads/galeri/large/20160501_111231.jpg"
   }
 ]
