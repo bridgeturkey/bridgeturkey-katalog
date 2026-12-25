@@ -50109,5 +50109,265 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.teknoay.com/uploads/galeri/large/20160501_111231.jpg"
+  },
+  {
+    "name": "Sakarya Ambalaj Geri Dönüşüm",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Sakarya",
+    "district": "Hendek",
+    "location": "Yeni Mah. 117. Cad. 2113. Sok. No:25, Hendek, Sakarya",
+    "phone": "+90 264 614 76 76",
+    "email": "info@sakaryaambalaj.com.tr",
+    "website": "https://sakaryaambalaj.com.tr/",
+    "services": {
+      "tr": "Plastik atıklardan granül ve çapak üretimi, geri dönüşüm.",
+      "en": "Plastic recycling, granules and flakes.",
+      "sr": "Reciklaža plastike, proizvodnja granulata i pahuljica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sakaryaambalaj.com.tr/upload/IMG_3214.JPG"
+  },
+  {
+    "name": "Öz-Plas Plastik Boru",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 16. Cad. No:46, Melikgazi, Kayseri",
+    "phone": "+90 352 321 13 39",
+    "email": "info@ozplas.com.tr",
+    "website": "https://ozplas.com.tr/",
+    "services": {
+      "tr": "PE, PVC ve koruge boru sistemleri üretimi.",
+      "en": "PE, PVC and corrugated pipe manufacturing.",
+      "sr": "Proizvodnja PE, PVC i korugovanih cevi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozplas.com.tr/assets/img/foto-08.jpg"
+  },
+  {
+    "name": "Ulucan Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Yeşiloba Mah. 46239 Sok. No:12/A, Seyhan, Adana",
+    "phone": "+90 322 428 81 36",
+    "email": "info@ulucanplastik.com.tr",
+    "website": "https://www.ulucanplastik.com.tr/",
+    "services": {
+      "tr": "Plastik poşet, çöp torbası ve geri dönüşüm granülü üretimi.",
+      "en": "Plastic bags, refuse sacks and recycled granules.",
+      "sr": "Proizvodnja plastičnih kesa, vreća za otpad i recikliranih granulata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ulucanplastik.com.tr/wp-content/uploads/2026/02/Ulucan_Plastik_Ambalaj-44.jpg"
+  },
+  {
+    "name": "Özmüşler",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Fatih Mah. 1187 Sok. No:7, Sarnıç, Gaziemir, İzmir",
+    "phone": "+90 232 281 55 56",
+    "email": "sarnic@ozmusler.com.tr",
+    "website": "https://ozmusler.com.tr/",
+    "services": {
+      "tr": "Plastik granül ve endüstriyel çöp poşeti üretimi, geri dönüşüm.",
+      "en": "Plastic granules, industrial refuse bags and recycling.",
+      "sr": "Proizvodnja plastičnih granulata i industrijskih vreća za otpad, reciklaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozmusler.com.tr/wp-content/uploads/2024/11/BFF05249-1200x675-1.jpg"
+  },
+  {
+    "name": "Uğur Teneke",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Dilovası OSB 2. Kısım D-2006 Sok. No:4, Dilovası, Kocaeli",
+    "phone": "+90 262 754 01 10",
+    "email": "info@ugurteneke.com.tr",
+    "website": "https://ugurteneke.com.tr/tr",
+    "services": {
+      "tr": "Teneke kutu, plastik kova ve ambalaj üretimi.",
+      "en": "Tin containers, plastic pails and packaging manufacturing.",
+      "sr": "Proizvodnja metalnih kutija, plastičnih kanti i ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ugurteneke.com.tr/storage/gallery/ugur-teneke-galeri-3.webp"
+  },
+  {
+    "name": "Didim Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Aydın",
+    "district": "Didim",
+    "location": "Yeni Mah. 821 Sok. No:17/B, Didim, Aydın",
+    "phone": "+90 256 811 34 56",
+    "email": "info@didimreklam.com.tr",
+    "website": "https://www.didimreklam.com.tr/",
+    "services": {
+      "tr": "Tabela, baskı, promosyon ve reklam uygulamaları.",
+      "en": "Signage, printing, promotional items and advertising installations.",
+      "sr": "Reklamne table, štampa, promotivni proizvodi i montaža reklama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.didimreklam.com.tr/upload/didim-tabela-reklam.jpg"
+  },
+  {
+    "name": "Urban Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Ferhatpaşa Mah. Gazipaşa Cad. 61. Sok. No:16, Ataşehir, İstanbul",
+    "phone": "+90 216 669 10 90",
+    "email": "info@urbanreklam.com.tr",
+    "website": "https://urbanreklam.com.tr/tr",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, fuar standı ve araç giydirme.",
+      "en": "Illuminated signs, channel letters, exhibition stands and vehicle branding.",
+      "sr": "Svetleće reklame, 3D slova, sajamski štandovi i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://urbanreklam.com.tr/storage/30/conversions/d7502d47-76d8-47a4-bf25-c8b890f7028f-thumb.jpg"
+  },
+  {
+    "name": "Alpay Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB 1443. Cad. No:7, Yenimahalle, Ankara",
+    "phone": "+90 312 345 14 22",
+    "email": "alpayreklam@gmail.com",
+    "website": "https://www.alpayreklam.com.tr/",
+    "services": {
+      "tr": "Tabela ve dijital baskı, CNC ve lazer kesim uygulamaları.",
+      "en": "Signage, digital printing, CNC and laser cutting.",
+      "sr": "Reklamne table, digitalna štampa, CNC i lasersko sečenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alpayreklam.com.tr/resimler/ankara-tabela-hizmetleri-alpay-reklam-ile-kaliteli-ve-etkili-coz-9f03.webp"
+  },
+  {
+    "name": "Uda Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Hatay",
+    "district": "Antakya",
+    "location": "Akasya Mah. 166. Sok. No:17, Prefabrik işyerleri No:21, Antakya, Hatay",
+    "phone": "+90 530 371 48 46",
+    "email": "destek@udabilisim.com",
+    "website": "https://udabilisim.com/",
+    "services": {
+      "tr": "Bilgisayar teknik servis, ağ kurulumu ve güvenlik sistemleri.",
+      "en": "Computer service, network installations and security systems.",
+      "sr": "Servis računara, mrežne instalacije i sistemi bezbednosti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://udabilisim.com/gallery/uda-bilisim-1.jpeg"
+  },
+  {
+    "name": "Rasih Çelik Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Kestel",
+    "location": "Kestel OSB Acar Sok. No:2, Kestel, Bursa",
+    "phone": "444 0 255",
+    "email": "rasihcelik@rasihcelik.com",
+    "website": "https://www.rasihcelik.com/",
+    "services": {
+      "tr": "Kumaş boyama ve apre hizmetleri.",
+      "en": "Fabric dyeing and finishing services.",
+      "sr": "Bojenje i završna obrada tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rasihcelik.com/usr/gallery/rasihcelik-03.jpg"
+  },
+  {
+    "name": "Atlas Denim",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Adana",
+    "district": "Sarıçam",
+    "location": "Hacı Sabancı OSB, Acıdere OSB Mah. Misis Cad. No:11, Sarıçam, Adana",
+    "phone": "+90 322 550 05 00",
+    "email": "info@atlasdenim.com.tr",
+    "website": "https://atlasdenim.com.tr/",
+    "services": {
+      "tr": "Entegre denim kumaş ve iplik üretimi.",
+      "en": "Integrated denim fabric and yarn manufacturing.",
+      "sr": "Integrisana proizvodnja teksas tkanine i prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atlasdenim.com.tr/images/atlas/22.png"
+  },
+  {
+    "name": "Akademi Otomotiv · Balıkesir",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Paşa Alanı Mah. 12 Ekim Cad. Yeni Sanayi Sitesi No:87, Karesi, Balıkesir",
+    "phone": "+90 532 614 80 34",
+    "email": "akademiotohyundai@gmail.com",
+    "website": "https://balikesirakademiotomotiv.com.tr/",
+    "services": {
+      "tr": "Otomobil bakım, mekanik tamir ve motor revizyonu.",
+      "en": "Vehicle maintenance, mechanical repairs and engine overhaul.",
+      "sr": "Održavanje vozila, mehaničke popravke i remont motora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://balikesirakademiotomotiv.com.tr/images/about-900.webp"
+  },
+  {
+    "name": "Soner Oto Özel Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Sanayi Çarşısı Teknik Sok. No:16, Odunpazarı, Eskişehir",
+    "phone": "+90 531 490 23 04",
+    "email": "",
+    "website": "https://www.eskisehirvolkswagenservisim.com/",
+    "services": {
+      "tr": "Oto bakım, motor onarımı ve yedek parça hizmetleri.",
+      "en": "Vehicle maintenance, engine repairs and spare parts.",
+      "sr": "Održavanje vozila, popravka motora i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eskisehirvolkswagenservisim.com/images/soner-ozel-servis.jpg"
   }
 ]
