@@ -49609,5 +49609,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://nova-tr.com/site/assets/img/projects/5b6846727521d.jpg"
+  },
+  {
+    "name": "Şenkaya Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Çamdibi, 5454 Sok. No:37, Bornova, İzmir",
+    "phone": "+90 232 461 46 96",
+    "email": "senkayanakliye@gmail.com",
+    "website": "https://sehirlerarasiasansorlutasima.com/",
+    "services": {
+      "tr": "Evden eve, ofis ve şehirlerarası asansörlü taşımacılık.",
+      "en": "Residential, office and intercity moving with lift services.",
+      "sr": "Selidbe domaćinstava i kancelarija, međugradski prevoz uz lift."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sehirlerarasiasansorlutasima.com/images/ban.jpg"
+  },
+  {
+    "name": "Soner Evden Eve Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Kılınçarslan Mah. İdris Sok. No:4/F, Selçuklu, Konya",
+    "phone": "+90 534 521 33 48",
+    "email": "info@konyaevdenevenakliye.com",
+    "website": "https://konyaevdenevenakliye.com/",
+    "services": {
+      "tr": "Evden eve, asansörlü taşımacılık ve eşya paketleme.",
+      "en": "Home moving, lift-assisted moving and packing.",
+      "sr": "Selidbe domaćinstava uz lift i pakovanje stvari."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konyaevdenevenakliye.com/images/galeri/galeri20.jpg"
+  },
+  {
+    "name": "Kasva Uluslararası Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Düzce",
+    "district": "Kaynaşlı",
+    "location": "Karaçalı Mah. 23. Sok. No:13, Kaynaşlı, Düzce",
+    "phone": "+90 380 544 80 88",
+    "email": "info@kasvauluslararasitasimacilik.com.tr",
+    "website": "https://www.kasvauluslararasitasimacilik.com.tr/",
+    "services": {
+      "tr": "Uluslararası kara yolu, komple, parsiyel ve minivan taşımacılığı.",
+      "en": "International road freight, full and partial loads and minivan transport.",
+      "sr": "Međunarodni drumski teretni transport, puni i zbirni tereti i minivan prevoz."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kasvauluslararasitasimacilik.com.tr/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-13-at-21.41.165-1.jpeg"
+  },
+  {
+    "name": "Elit Tente · Konya",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. Menemen Cad. No:48, Karatay, Konya",
+    "phone": "+90 541 392 42 41",
+    "email": "elittente042@gmail.com",
+    "website": "https://elittente.gen.tr/",
+    "services": {
+      "tr": "Mafsallı, kasetli, makaslı ve pergola tente sistemleri imalat ve montajı.",
+      "en": "Manufacture and installation of folding, cassette, scissor and pergola awnings.",
+      "sr": "Izrada i ugradnja zglobnih, kasetnih, makazastih i pergola tendi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elittente.gen.tr/images/elit/makas/makasli-tente1.jpg"
+  },
+  {
+    "name": "Fevilini",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Gaziosmanpaşa",
+    "location": "Karadeniz Mah. Ertuğrul Gazi Cad. No:14, Gaziosmanpaşa, İstanbul",
+    "phone": "+90 532 351 63 40",
+    "email": "info@fevilini.com.tr",
+    "website": "https://fevilini.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak, teşhir, servis üniteleri ve soğutma sistemleri.",
+      "en": "Commercial kitchens, display and serving units and refrigeration systems.",
+      "sr": "Profesionalne kuhinje, izložbene i servisne jedinice i rashladni sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fevilini.com.tr/assets/medya/mutfak-kirman-belazur-resort-spa-1.jpg"
+  },
+  {
+    "name": "Medel Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Deri OSB, Kösele Cad. (7. Yol) P3-2, Orhanlı, Tuzla, İstanbul",
+    "phone": "+90 216 510 77 10",
+    "email": "info@medelelektronik.com",
+    "website": "https://medelelektronik.com/",
+    "services": {
+      "tr": "Endüstriyel motor sürücüleri, otomasyon ve güç elektroniği.",
+      "en": "Industrial motor drives, automation and power electronics.",
+      "sr": "Industrijski motorni pogoni, automatizacija i energetska elektronika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medelelektronik.com/wp-content/uploads/2024/08/history-3.jpg"
+  },
+  {
+    "name": "Entes Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Dudullu OSB, 1. Cad. No:23, Ümraniye, İstanbul",
+    "phone": "+90 216 313 01 10",
+    "email": "iletisim@entes.com.tr",
+    "website": "https://www.entes.com.tr/",
+    "services": {
+      "tr": "Enerji ölçüm, kompanzasyon ve kontrol cihazları üretimi.",
+      "en": "Manufacture of energy metering, compensation and control devices.",
+      "sr": "Proizvodnja uređaja za merenje energije, kompenzaciju i upravljanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.entes.com.tr/uploads/contents/thumb/2013-history-entes-5-7.jpg"
+  },
+  {
+    "name": "ESO Endüstriyel · Erdemtaş Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Başiskele",
+    "location": "Karadenizliler Mah. Ordulu Cad. No:36, Başiskele, Kocaeli",
+    "phone": "+90 262 335 07 16",
+    "email": "eso@esoendustriyel.com",
+    "website": "https://www.esoendustriyel.com/",
+    "services": {
+      "tr": "Endüstriyel otomasyon, lastik ve kauçuk üretim makineleri.",
+      "en": "Industrial automation and tire and rubber production machinery.",
+      "sr": "Industrijska automatizacija i mašine za proizvodnju pneumatika i gume."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.esoendustriyel.com/wp-content/uploads/2017/09/Banbury-Stock-Feeder-Kesim-Makinesi.jpg"
   }
 ]
