@@ -47849,5 +47849,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.dogalgazlitasfirin.com.tr/panel/uploads/galleries_v/images/resim-galerisi/851x606/2790c4fa-a600-488c-9222-4044c7592909.jfif"
+  },
+  {
+    "name": "Kadirli Oto Kiralama · Gökdeniz",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Osmaniye",
+    "district": "Kadirli",
+    "location": "Şehit Halis Şişman Mah. Kamil Kara Bulv. No:260/B, Kadirli, Osmaniye",
+    "phone": "+90 541 767 85 00",
+    "email": "",
+    "website": "https://www.kadirliotokiralama.com/",
+    "services": {
+      "tr": "Binek ve hafif ticari araç kiralama.",
+      "en": "Passenger car and light commercial vehicle rental.",
+      "sr": "Iznajmljivanje putničkih i lakih komercijalnih vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kadirliotokiralama.com/oto-slider/oto-slider/1.jpeg"
+  },
+  {
+    "name": "Alfa4N Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Çanakkale",
+    "district": "Biga",
+    "location": "Hamdibey Mah. İstiklal Cad. No:143/1, Biga, Çanakkale",
+    "phone": "+90 286 316 90 01",
+    "email": "bilgi@alfa4n.com",
+    "website": "https://alfa4n.com/",
+    "services": {
+      "tr": "Mimarlık, mühendislik, proje ve müşavirlik.",
+      "en": "Architecture, engineering, project design and consultancy.",
+      "sr": "Arhitektura, inženjerstvo, projektovanje i konsultantske usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alfa4n.com/img/projects/hatipler-camii/p0.webp"
+  },
+  {
+    "name": "Oto Tahsin",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Muğla",
+    "district": "Fethiye",
+    "location": "Taşyaka Mah. 267. Sok. Sanayi Sitesi No:3/4, Fethiye, Muğla",
+    "phone": "+90 252 614 72 85",
+    "email": "",
+    "website": "https://www.tahsinototamir.com.tr/",
+    "services": {
+      "tr": "Oto bakım, mekanik onarım, klima servisi ve yol yardım.",
+      "en": "Vehicle maintenance, mechanical repair, air conditioning service and roadside assistance.",
+      "sr": "Održavanje vozila, mehaničke popravke, servis klime i pomoć na putu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tahsinototamir.com.tr/img/galeri-1-1448.webp"
+  },
+  {
+    "name": "Studio EG Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Beykoz",
+    "location": "Acarlar Mah. Acarkent Sitesi Polonez Cad. No:19 İç Kapı No:124, Acarblue Shop 6, Beykoz, İstanbul",
+    "phone": "+90 216 485 07 97",
+    "email": "info@studioegmimarlik.com",
+    "website": "https://studioegmimarlik.com/",
+    "services": {
+      "tr": "Mimari ve iç mimari proje ve uygulama.",
+      "en": "Architectural and interior design and implementation.",
+      "sr": "Arhitektonsko i enterijersko projektovanje i izvođenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://studioegmimarlik.com/uploads/2026/07/mrqdc01h-altkat-mimari-fotogtaf_studio-eg-mimarlik_outdoor-factory-ofisi_ek-fotograflar_1.avif"
+  },
+  {
+    "name": "Master İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Üsküdar",
+    "location": "Akasya A Kule, Çeçen Sok. No:25/A, Acıbadem, Üsküdar, İstanbul",
+    "phone": "+90 533 039 15 65",
+    "email": "mastericmimarlik@gmail.com",
+    "website": "https://www.mastericmimarlik.com/",
+    "services": {
+      "tr": "İç mimarlık, dekorasyon ve anahtar teslim yenileme.",
+      "en": "Interior design, decoration and turnkey renovation.",
+      "sr": "Dizajn enterijera, dekoracija i renoviranje po sistemu ključ u ruke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mastericmimarlik.com/img/karisik-projeler/01-1img-20210912-wa0001-copy-copy.webp"
   }
 ]

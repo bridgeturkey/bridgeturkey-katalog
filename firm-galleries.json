@@ -57573,5 +57573,103 @@
         "source": "https://www.dogalgazlitasfirin.com.tr/foto-galeri"
       }
     ]
+  },
+  "kadirli oto kiralama · gokdeniz|kadirliotokiralama.com": {
+    "kind": "project",
+    "source": "https://www.kadirliotokiralama.com/#arac-filomuz",
+    "photos": [
+      {
+        "src": "https://www.kadirliotokiralama.com/oto-slider/oto-slider/1.jpeg",
+        "source": "https://www.kadirliotokiralama.com/#arac-filomuz"
+      },
+      {
+        "src": "https://www.kadirliotokiralama.com/oto-slider/oto-slider/2.jpeg",
+        "source": "https://www.kadirliotokiralama.com/#arac-filomuz"
+      },
+      {
+        "src": "https://www.kadirliotokiralama.com/oto-slider/oto-slider/3.jpeg",
+        "source": "https://www.kadirliotokiralama.com/#arac-filomuz"
+      }
+    ]
+  },
+  "alfa4n mimarlik|alfa4n.com": {
+    "kind": "project",
+    "source": "https://alfa4n.com/#satistaki-projeler",
+    "photos": [
+      {
+        "src": "https://alfa4n.com/img/projects/hatipler-camii/p0.webp",
+        "source": "https://alfa4n.com/#satistaki-projeler"
+      },
+      {
+        "src": "https://alfa4n.com/img/projects/alfa-tepe/ATP-S-2026-11-05.webp",
+        "source": "https://alfa4n.com/projeler"
+      },
+      {
+        "src": "https://alfa4n.com/img/projects/ticaret-borsasi/p0t.webp",
+        "source": "https://alfa4n.com/proje-biga-ticaret-park"
+      },
+      {
+        "src": "https://alfa4n.com/img/projects/alfa-dogankent/p0t.webp",
+        "source": "https://alfa4n.com/proje-biga-ticaret-park"
+      }
+    ]
+  },
+  "oto tahsin|tahsinototamir.com.tr": {
+    "kind": "project",
+    "source": "https://www.tahsinototamir.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://www.tahsinototamir.com.tr/img/galeri-1-1448.webp",
+        "source": "https://www.tahsinototamir.com.tr/#galeri"
+      },
+      {
+        "src": "https://www.tahsinototamir.com.tr/img/galeri-2-1448.webp",
+        "source": "https://www.tahsinototamir.com.tr/#galeri"
+      },
+      {
+        "src": "https://www.tahsinototamir.com.tr/img/galeri-3-1448.webp",
+        "source": "https://www.tahsinototamir.com.tr/#galeri"
+      }
+    ]
+  },
+  "studio eg mimarlik|studioegmimarlik.com": {
+    "kind": "project",
+    "source": "https://studioegmimarlik.com/projelerimiz",
+    "photos": [
+      {
+        "src": "https://studioegmimarlik.com/uploads/2026/07/mrqdc01h-altkat-mimari-fotogtaf_studio-eg-mimarlik_outdoor-factory-ofisi_ek-fotograflar_1.avif",
+        "source": "https://studioegmimarlik.com/projelerimiz"
+      },
+      {
+        "src": "https://studioegmimarlik.com/uploads/2024/05/Altkat-Mimari-Fotograf_Studio-EG-Mimarlik_B245_48-1-scaled.avif",
+        "source": "https://studioegmimarlik.com/projelerimiz"
+      },
+      {
+        "src": "https://studioegmimarlik.com/uploads/2020/09/Altkat-Mimari-Fotograf_Studio-EG-Mimarlik_Acarkent-C15_67-scaled.avif",
+        "source": "https://studioegmimarlik.com/projelerimiz"
+      },
+      {
+        "src": "https://studioegmimarlik.com/uploads/2016/09/studio-eg-ofis-9.avif",
+        "source": "https://studioegmimarlik.com/projelerimiz"
+      }
+    ]
+  },
+  "master ic mimarlik|mastericmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.mastericmimarlik.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.mastericmimarlik.com/img/karisik-projeler/01-1img-20210912-wa0001-copy-copy.webp",
+        "source": "https://www.mastericmimarlik.com/projeler"
+      },
+      {
+        "src": "https://www.mastericmimarlik.com/img/nurol-park/01-1img-20211124-wa0008.webp",
+        "source": "https://www.mastericmimarlik.com/projeler"
+      },
+      {
+        "src": "https://www.mastericmimarlik.com/img/beykoz-pasabahce/59-z.webp",
+        "source": "https://www.mastericmimarlik.com/projeler/beykoz-pasabahce"
+      }
+    ]
   }
 }
