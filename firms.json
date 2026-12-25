@@ -48439,7 +48439,7 @@
     "district": "Osmangazi",
     "location": "Demirtaş OSB Papatya Sok. No:24/A, Osmangazi, Bursa",
     "phone": "+90 224 215 39 40",
-    "email": "",
+    "email": "bilgi@ozzumrut.com.tr",
     "website": "https://ozzumrut.com.tr/",
     "services": {
       "tr": "Konfeksiyon ve kurumsal iş elbiseleri imalatı.",
@@ -48489,5 +48489,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sancakyapiinsaat.com/img/images/sancakyapi/078064e0-6c9b-41b1-b706-884eb13858e0.JPG"
+  },
+  {
+    "name": "Hemels Global",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Tavşanlı Mah. Pelitli Yolu No:137, Gebze, Kocaeli",
+    "phone": "+90 532 229 96 85",
+    "email": "info@hemelsglobal.com",
+    "website": "https://www.hemelsglobal.com/",
+    "services": {
+      "tr": "Pergola, bioklimatik sistemler, kış bahçesi ve giyotin cam üretimi.",
+      "en": "Manufacture of pergolas, bioclimatic systems, winter gardens and guillotine glazing.",
+      "sr": "Proizvodnja pergola, bioklimatskih sistema, zimskih bašti i vertikalnih kliznih stakala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hemelsglobal.com/img/gallery/free-standing-pergola-guillotine.jpeg"
+  },
+  {
+    "name": "Anıl Mühendislik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Karacabey",
+    "location": "Emirsultan Mah. Kemal Çeltik Sok. Sezayi Aydın Apt. No:18/A, Karacabey, Bursa",
+    "phone": "+90 224 676 68 44",
+    "email": "anil@anilmuhendislik.net",
+    "website": "https://anilmuhendislik.net/",
+    "services": {
+      "tr": "Elektrik proje ve taahhüt, güneş enerjisi ve aydınlatma sistemleri.",
+      "en": "Electrical project contracting, solar energy and lighting systems.",
+      "sr": "Elektroprojektovanje i izvođenje, solarna energija i sistemi rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://anilmuhendislik.net/galeri/k/2.jpg"
+  },
+  {
+    "name": "Güvenal Profil Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. Ankara Cad. Global San. Sit. No:274/D, Karatay, Konya",
+    "phone": "+90 332 248 36 65",
+    "email": "info@guvenalprofil.com",
+    "website": "https://guvenalprofil.com/",
+    "services": {
+      "tr": "Lazer kesim, abkant büküm ve kaynaklı sac metal imalatı.",
+      "en": "Laser cutting, press brake bending and welded sheet metal fabrication.",
+      "sr": "Lasersko sečenje, savijanje i zavarena izrada od lima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guvenalprofil.com/assets/img/about.jpg?v=1781756875"
+  },
+  {
+    "name": "Altınel Pano Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Sanayi Cad. Ortak Han No:31/17, Ulus, Altındağ, Ankara",
+    "phone": "+90 312 312 79 80",
+    "email": "info@altinelpanoelektrik.com",
+    "website": "https://altinelpanoelektrik.com/",
+    "services": {
+      "tr": "Modüler elektrik panoları, harici ve özel üretim panolar.",
+      "en": "Modular electrical panels, outdoor and custom enclosures.",
+      "sr": "Modularni elektro ormari, spoljašnji i namenski ormari."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://altinelpanoelektrik.com/assets/images/backgrounds/faq-one-bg.jpg"
+  },
+  {
+    "name": "Meshan Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Gesi Fatih Mah. Alparslan Türkeş Blv. No:56/A, Melikgazi, Kayseri",
+    "phone": "+90 534 073 97 95",
+    "email": "meshancamsistemleri@gmail.com",
+    "website": "https://www.meshanyapi.com/",
+    "services": {
+      "tr": "Cam balkon, PVC pencere, alüminyum yapı sistemleri ve pergola uygulamaları.",
+      "en": "Glazed balconies, PVC windows, aluminium building systems and pergola installations.",
+      "sr": "Zastakljivanje balkona, PVC prozori, aluminijumski građevinski sistemi i pergole."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.meshanyapi.com/_next/image?url=%2Fbanner-2.avif&w=3840&q=70"
+  },
+  {
+    "name": "Konya Kepenk · Meramlı Metal",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Horozluhan Mah. İsfehan Sok. No:7, Selçuklu, Konya",
+    "phone": "+90 542 511 09 73",
+    "email": "bilgi@konyakepenk.com",
+    "website": "https://konyakepenk.com/",
+    "services": {
+      "tr": "Otomatik kepenk, garaj kapısı, endüstriyel ve yana kayar kapı imalatı ve montajı.",
+      "en": "Manufacture and installation of automatic shutters, garage, industrial and sliding doors.",
+      "sr": "Izrada i montaža automatskih roletni, garažnih, industrijskih i kliznih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konyakepenk.com/solidmedya/assets/uploads/galeri/img_69ba9eb150e2f-480.webp"
+  },
+  {
+    "name": "Sırma Metal Alüminyum",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Sırma Cad. No:41, Siteler, Altındağ, Ankara",
+    "phone": "+90 312 348 22 11",
+    "email": "info@sirmametal.com.tr",
+    "website": "https://www.sirmametal.com.tr/",
+    "services": {
+      "tr": "Alüminyum profil, kapı-pencere sistemleri ve giydirme cephe malzemeleri.",
+      "en": "Aluminium profiles, door and window systems and curtain wall materials.",
+      "sr": "Aluminijumski profili, sistemi vrata i prozora i materijali za fasade."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sirmametal.com.tr/assets/images/gallery/DSC_8481.jpg"
   }
 ]

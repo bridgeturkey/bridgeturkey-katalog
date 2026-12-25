@@ -58217,5 +58217,143 @@
         "source": "https://www.sancakyapiinsaat.com/index/galeri"
       }
     ]
+  },
+  "hemels global|hemelsglobal.com": {
+    "kind": "project",
+    "source": "https://www.hemelsglobal.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.hemelsglobal.com/img/gallery/free-standing-pergola-guillotine.jpeg",
+        "source": "https://www.hemelsglobal.com/galeri.html"
+      },
+      {
+        "src": "https://www.hemelsglobal.com/img/gallery/bio-rolling-1.jpeg",
+        "source": "https://www.hemelsglobal.com/galeri.html"
+      },
+      {
+        "src": "https://www.hemelsglobal.com/img/gallery/car-port-1.jpeg",
+        "source": "https://www.hemelsglobal.com/galeri.html"
+      }
+    ]
+  },
+  "anil muhendislik|anilmuhendislik.net": {
+    "kind": "project",
+    "source": "https://anilmuhendislik.net/fotogaleri.html",
+    "photos": [
+      {
+        "src": "https://anilmuhendislik.net/galeri/k/2.jpg",
+        "source": "https://anilmuhendislik.net/fotogaleri.html"
+      },
+      {
+        "src": "https://anilmuhendislik.net/galeri/k/9.jpg",
+        "source": "https://anilmuhendislik.net/fotogaleri.html"
+      },
+      {
+        "src": "https://anilmuhendislik.net/galeri/k/10.jpg",
+        "source": "https://anilmuhendislik.net/fotogaleri.html"
+      },
+      {
+        "src": "https://anilmuhendislik.net/galeri/k/26.jpg",
+        "source": "https://anilmuhendislik.net/fotogaleri.html"
+      }
+    ]
+  },
+  "guvenal profil metal|guvenalprofil.com": {
+    "kind": "project",
+    "source": "https://guvenalprofil.com/galeri",
+    "photos": [
+      {
+        "src": "https://guvenalprofil.com/assets/img/about.jpg?v=1781756875",
+        "source": "https://guvenalprofil.com/galeri"
+      },
+      {
+        "src": "https://guvenalprofil.com/assets/img/gallery/cnc-lazer.webp?v=1794515143",
+        "source": "https://guvenalprofil.com/galeri"
+      },
+      {
+        "src": "https://guvenalprofil.com/assets/img/gallery/sac-bukum.webp?v=1794515143",
+        "source": "https://guvenalprofil.com/galeri"
+      }
+    ]
+  },
+  "altinel pano elektrik|altinelpanoelektrik.com": {
+    "kind": "product",
+    "source": "https://altinelpanoelektrik.com/",
+    "photos": [
+      {
+        "src": "https://altinelpanoelektrik.com/assets/images/backgrounds/faq-one-bg.jpg",
+        "source": "https://altinelpanoelektrik.com/"
+      }
+    ]
+  },
+  "meshan yapi|meshanyapi.com": {
+    "kind": "project",
+    "source": "https://www.meshanyapi.com/#projeler",
+    "photos": [
+      {
+        "src": "https://www.meshanyapi.com/_next/image?url=%2Fbanner-2.avif&w=3840&q=70",
+        "source": "https://www.meshanyapi.com/#projeler"
+      },
+      {
+        "src": "https://www.meshanyapi.com/_next/image?url=%2Fbanner-3.avif&w=3840&q=70",
+        "source": "https://www.meshanyapi.com/#projeler"
+      },
+      {
+        "src": "https://www.meshanyapi.com/_next/image?url=https%3A%2F%2Fdvrvusustndttcstvgky.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproject-images%2Faluminyum-korkuluk%2F1775248662955-dfrl8w.jpeg&w=3840&q=70",
+        "source": "https://www.meshanyapi.com/#projeler"
+      },
+      {
+        "src": "https://i.hizliresim.com/m1gxgcz.jpeg",
+        "source": "https://www.meshanyapi.com/#projeler"
+      }
+    ]
+  },
+  "konya kepenk · meramli metal|konyakepenk.com": {
+    "kind": "project",
+    "source": "https://konyakepenk.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://konyakepenk.com/solidmedya/assets/uploads/galeri/img_69ba9eb150e2f-480.webp",
+        "source": "https://konyakepenk.com/foto-galeri"
+      },
+      {
+        "src": "https://konyakepenk.com/solidmedya/assets/uploads/galeri/img_69baa0fa98622-480.webp",
+        "source": "https://konyakepenk.com/foto-galeri"
+      },
+      {
+        "src": "https://konyakepenk.com/solidmedya/assets/uploads/galeri/img_69ba9f42660e4-480.webp",
+        "source": "https://konyakepenk.com/foto-galeri"
+      },
+      {
+        "src": "https://konyakepenk.com/solidmedya/assets/uploads/galeri/img_69ba9d370a787-480.webp",
+        "source": "https://konyakepenk.com/foto-galeri"
+      },
+      {
+        "src": "https://konyakepenk.com/solidmedya/assets/uploads/galeri/img_69b6693b47419.webp",
+        "source": "https://konyakepenk.com/foto-galeri"
+      }
+    ]
+  },
+  "sirma metal aluminyum|sirmametal.com.tr": {
+    "kind": "project",
+    "source": "https://www.sirmametal.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.sirmametal.com.tr/assets/images/gallery/DSC_8481.jpg",
+        "source": "https://www.sirmametal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.sirmametal.com.tr/assets/images/gallery/DSC_7916.jpg",
+        "source": "https://www.sirmametal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.sirmametal.com.tr/assets/images/gallery/DSC_8214.jpg",
+        "source": "https://www.sirmametal.com.tr/galeri"
+      },
+      {
+        "src": "https://www.sirmametal.com.tr/assets/images/gallery/dis-cekim.jpg",
+        "source": "https://www.sirmametal.com.tr/galeri"
+      }
+    ]
   }
 }
