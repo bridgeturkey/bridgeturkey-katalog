@@ -47458,7 +47458,7 @@
     "province": "Adana",
     "district": "Sarıçam",
     "location": "Acıdere OSB Mah. Oğuz Kağan Köksal Cad. No:4/1, Sarıçam, Adana",
-    "phone": "",
+    "phone": "+90 549 599 51 05",
     "email": "sales@rimas.com.tr",
     "website": "https://rimas.com.tr/",
     "services": {
@@ -49029,5 +49029,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://mavili.com.tr/wp-content/uploads/2023/02/SMT_Genel_3-scaled-e1677668255479-1024x577.jpg"
+  },
+  {
+    "name": "Ülkü Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "OSB 75. Yıl Cad. Demirciler Sitesi B Blok No:1, Nilüfer, Bursa",
+    "phone": "+90 224 242 11 96",
+    "email": "info@ulkuelektrik.com.tr",
+    "website": "https://www.ulkuelektrik.com.tr/",
+    "services": {
+      "tr": "Elektrik kablo gruplama ve otomasyon sistemleri imalatı.",
+      "en": "Manufacture of wiring harnesses and electrical automation systems.",
+      "sr": "Proizvodnja kablovskih snopova i sistema električne automatizacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ulkuelektrik.com.tr/wp-content/uploads/2023/02/WhatsApp-Image-2023-02-15-at-16.27.26-1-e1702880324679.jpeg"
+  },
+  {
+    "name": "İşimiz Paslanmaz",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Kavakpınar Mah. Semaver Sok. No:9, Pendik, İstanbul",
+    "phone": "+90 216 375 00 65",
+    "email": "info@isimizpaslanmaz.com.tr",
+    "website": "https://isimizpaslanmaz.com.tr/",
+    "services": {
+      "tr": "Paslanmaz çelik sanayi, mimari ve özel imalat uygulamaları.",
+      "en": "Stainless steel industrial, architectural and custom fabrication solutions.",
+      "sr": "Industrijska, arhitektonska i namenski izrađena rešenja od nerđajućeg čelika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://isimizpaslanmaz.com.tr/wp-content/uploads/2026/01/pazlanmaz_sanayi1-2.webp"
+  },
+  {
+    "name": "Mavi Detay İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Kadıköy",
+    "location": "Merdivenköy Mah. Business İstanbul B Blok No:40, Kadıköy, İstanbul",
+    "phone": "+90 216 606 44 09",
+    "email": "info@mavidetay.com",
+    "website": "https://mavidetay.com/",
+    "services": {
+      "tr": "Konut, ofis ve ticari mekân iç mimari tasarım ve uygulama.",
+      "en": "Interior design and implementation for residences, offices and commercial spaces.",
+      "sr": "Projektovanje i realizacija enterijera stanova, kancelarija i poslovnih prostora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mavidetay.com/assets/projects/p09-03.jpg"
+  },
+  {
+    "name": "WPM Medikal Plastik",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Modesa Sanayi Sitesi 10740 Sok. No:8/1, Karatay, Konya",
+    "phone": "+90 332 346 46 34",
+    "email": "info@wpmplas.com",
+    "website": "https://wpmplas.com/",
+    "services": {
+      "tr": "Tıbbi plastik ürünler ve nazal aspiratör üretimi.",
+      "en": "Manufacture of medical plastic products and nasal aspirators.",
+      "sr": "Proizvodnja medicinskih plastičnih proizvoda i nazalnih aspiratora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://wpmplas.com/images/products/babynose-yumusak-uclu-nazal-aspirator-1.jpeg"
+  },
+  {
+    "name": "Öner Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Fatih Mah. Durak Sok. No:24, Sancaktepe, İstanbul",
+    "phone": "+90 850 446 04 04",
+    "email": "info@onerlojistik.com.tr",
+    "website": "https://onerlojistik.com/",
+    "services": {
+      "tr": "Karayolu, denizyolu, havayolu, demiryolu taşımacılığı ve depolama.",
+      "en": "Road, sea, air and rail transport and warehousing.",
+      "sr": "Drumski, pomorski, vazdušni i železnički transport i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://onerlojistik.com/wp-content/uploads/2026/11/galeri-01-filo-1-1024x768.jpg"
+  },
+  {
+    "name": "Toyer Makine Teknolojileri · ATM Isı Transfer",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "İnönü Mah. Gebze Güzeller OSB, Nursultan Nazarbayev Sok. No:17, Gebze, Kocaeli",
+    "phone": "+90 262 751 47 61",
+    "email": "info@toyer.com.tr",
+    "website": "https://toyer.com.tr/",
+    "services": {
+      "tr": "Özel makine imalatı, endüstriyel otomasyon, kalıp ve fikstürler.",
+      "en": "Custom machinery, industrial automation, molds and fixtures.",
+      "sr": "Namenske mašine, industrijska automatizacija, kalupi i pribor."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://toyer.com.tr/_astro/makine-montaj-alani.BvdGZDqU_2d6lDL.webp"
   }
 ]

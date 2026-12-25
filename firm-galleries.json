@@ -58739,5 +58739,149 @@
         "source": "https://mavili.com.tr/hakkimizda/"
       }
     ]
+  },
+  "ulku elektrik|ulkuelektrik.com.tr": {
+    "kind": "product",
+    "source": "https://www.ulkuelektrik.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.ulkuelektrik.com.tr/wp-content/uploads/2023/02/WhatsApp-Image-2023-02-15-at-16.27.26-1-e1702880324679.jpeg",
+        "source": "https://www.ulkuelektrik.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ulkuelektrik.com.tr/wp-content/uploads/2023/02/DSC_4890-min-1-scaled.jpg",
+        "source": "https://www.ulkuelektrik.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ulkuelektrik.com.tr/wp-content/uploads/2023/12/firma-imalat-resimleri-003-scaled.jpg",
+        "source": "https://www.ulkuelektrik.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ulkuelektrik.com.tr/wp-content/uploads/2023/12/firma-imalat-resimleri-002-scaled.jpg",
+        "source": "https://www.ulkuelektrik.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.ulkuelektrik.com.tr/wp-content/uploads/2023/12/hazir-elektrik-kablo-gruplama-urunleri.jpeg",
+        "source": "https://www.ulkuelektrik.com.tr/"
+      }
+    ]
+  },
+  "isimiz paslanmaz|isimizpaslanmaz.com.tr": {
+    "kind": "project",
+    "source": "https://isimizpaslanmaz.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://isimizpaslanmaz.com.tr/wp-content/uploads/2026/01/pazlanmaz_sanayi1-2.webp",
+        "source": "https://isimizpaslanmaz.com.tr/galeri/"
+      },
+      {
+        "src": "https://isimizpaslanmaz.com.tr/wp-content/uploads/2026/01/paslanmaz_sanayi2-1.webp",
+        "source": "https://isimizpaslanmaz.com.tr/galeri/"
+      },
+      {
+        "src": "https://isimizpaslanmaz.com.tr/wp-content/uploads/2026/01/pazlanmaz_sanayi2.webp",
+        "source": "https://isimizpaslanmaz.com.tr/galeri/"
+      },
+      {
+        "src": "https://isimizpaslanmaz.com.tr/wp-content/uploads/2026/01/paslanmaz_korkuluk-1.webp",
+        "source": "https://isimizpaslanmaz.com.tr/galeri/"
+      }
+    ]
+  },
+  "mavi detay ic mimarlik|mavidetay.com": {
+    "kind": "project",
+    "source": "https://mavidetay.com/",
+    "photos": [
+      {
+        "src": "https://mavidetay.com/assets/projects/p09-03.jpg",
+        "source": "https://mavidetay.com/"
+      },
+      {
+        "src": "https://mavidetay.com/assets/projects/p09-11.jpg",
+        "source": "https://mavidetay.com/"
+      },
+      {
+        "src": "https://mavidetay.com/assets/projects/p10-06.jpg",
+        "source": "https://mavidetay.com/"
+      },
+      {
+        "src": "https://mavidetay.com/assets/projects/p01-01.jpg",
+        "source": "https://mavidetay.com/"
+      }
+    ]
+  },
+  "wpm medikal plastik|wpmplas.com": {
+    "kind": "product",
+    "source": "https://wpmplas.com/wpm-plastik-urunleri.html",
+    "photos": [
+      {
+        "src": "https://wpmplas.com/images/products/babynose-yumusak-uclu-nazal-aspirator-1.jpeg",
+        "source": "https://wpmplas.com/wpm-plastik-urunleri.html"
+      },
+      {
+        "src": "https://wpmplas.com/images/products/babyfor-yumusak-uclu-nazal-aspirator-1.jpeg",
+        "source": "https://wpmplas.com/wpm-plastik-urunleri.html"
+      }
+    ]
+  },
+  "oner lojistik|onerlojistik.com": {
+    "kind": "project",
+    "source": "https://onerlojistik.com/",
+    "photos": [
+      {
+        "src": "https://onerlojistik.com/wp-content/uploads/2026/11/galeri-01-filo-1-1024x768.jpg",
+        "source": "https://onerlojistik.com/"
+      },
+      {
+        "src": "https://onerlojistik.com/wp-content/uploads/2026/11/galeri-07-merkez-bina-1024x768.jpg",
+        "source": "https://onerlojistik.com/"
+      },
+      {
+        "src": "https://onerlojistik.com/wp-content/uploads/2026/11/galeri-10-depo-ici-1024x768.jpg",
+        "source": "https://onerlojistik.com/"
+      },
+      {
+        "src": "https://onerlojistik.com/wp-content/uploads/2026/11/galeri-08-forklift-ekibi-1024x768.jpg",
+        "source": "https://onerlojistik.com/"
+      },
+      {
+        "src": "https://onerlojistik.com/wp-content/uploads/2026/11/galeri-03-rampa-yukleme-1024x768.jpg",
+        "source": "https://onerlojistik.com/"
+      },
+      {
+        "src": "https://onerlojistik.com/wp-content/uploads/2026/11/galeri-05-tesis-filo-1024x768.jpg",
+        "source": "https://onerlojistik.com/"
+      }
+    ]
+  },
+  "toyer makine teknolojileri · atm isi transfer|toyer.com.tr": {
+    "kind": "project",
+    "source": "https://toyer.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://toyer.com.tr/_astro/makine-montaj-alani.BvdGZDqU_2d6lDL.webp",
+        "source": "https://toyer.com.tr/galeri/"
+      },
+      {
+        "src": "https://toyer.com.tr/_astro/makine.BvNP3nzZ_tnXJX.webp",
+        "source": "https://toyer.com.tr/galeri/"
+      },
+      {
+        "src": "https://toyer.com.tr/_astro/imalatdaki-kaynak-makineleri.Je3apIYK_GldBp.webp",
+        "source": "https://toyer.com.tr/galeri/"
+      },
+      {
+        "src": "https://toyer.com.tr/_astro/makine-govdesi-imalatda.DbZ6NG85_ZbgI0K.webp",
+        "source": "https://toyer.com.tr/galeri/"
+      },
+      {
+        "src": "https://toyer.com.tr/_astro/kangal-cozucu.DIB82byP_1pFG9w.webp",
+        "source": "https://toyer.com.tr/galeri/"
+      },
+      {
+        "src": "https://toyer.com.tr/_astro/kondanser-braket-kaynak-makinesi.BviS31h__ZuCUXm.webp",
+        "source": "https://toyer.com.tr/galeri/"
+      }
+    ]
   }
 }
