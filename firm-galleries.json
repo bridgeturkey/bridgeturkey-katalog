@@ -58355,5 +58355,137 @@
         "source": "https://www.sirmametal.com.tr/galeri"
       }
     ]
+  },
+  "oto pratik servis|otopratikservis.com": {
+    "kind": "facility",
+    "source": "https://otopratikservis.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://otopratikservis.com/sites/default/files/2024-02/otopratik2_0.jpeg",
+        "source": "https://otopratikservis.com/foto-galeri"
+      },
+      {
+        "src": "https://otopratikservis.com/sites/default/files/2024-02/otop13.jpeg",
+        "source": "https://otopratikservis.com/foto-galeri"
+      },
+      {
+        "src": "https://otopratikservis.com/sites/default/files/2024-02/otopratik18.jpeg",
+        "source": "https://otopratikservis.com/foto-galeri"
+      },
+      {
+        "src": "https://otopratikservis.com/sites/default/files/2024-02/otopratik25.jpeg",
+        "source": "https://otopratikservis.com/foto-galeri"
+      }
+    ]
+  },
+  "seckar otomotiv|seckar-otomotiv.com.tr": {
+    "kind": "facility",
+    "source": "https://seckar-otomotiv.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://seckar-otomotiv.com.tr/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-06-at-17.57.25.jpeg",
+        "source": "https://seckar-otomotiv.com.tr/galeri/"
+      },
+      {
+        "src": "https://seckar-otomotiv.com.tr/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-06-at-17.48.39-5.jpeg",
+        "source": "https://seckar-otomotiv.com.tr/galeri/"
+      },
+      {
+        "src": "https://seckar-otomotiv.com.tr/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-06-at-17.48.39-1.jpeg",
+        "source": "https://seckar-otomotiv.com.tr/galeri/"
+      },
+      {
+        "src": "https://seckar-otomotiv.com.tr/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-06-at-17.48.39.jpeg",
+        "source": "https://seckar-otomotiv.com.tr/galeri/"
+      }
+    ]
+  },
+  "subaru home ozel servis|ankarasubaruservisi.com": {
+    "kind": "facility",
+    "source": "https://ankarasubaruservisi.com/resim-galerisi",
+    "photos": [
+      {
+        "src": "https://ankarasubaruservisi.com/trex/assets/img/galeri/3034329170.jpg",
+        "source": "https://ankarasubaruservisi.com/resim-galerisi"
+      },
+      {
+        "src": "https://ankarasubaruservisi.com/trex/assets/img/galeri/2784223902.jpg",
+        "source": "https://ankarasubaruservisi.com/resim-galerisi"
+      },
+      {
+        "src": "https://ankarasubaruservisi.com/trex/assets/img/galeri/2600525978.jpg",
+        "source": "https://ankarasubaruservisi.com/resim-galerisi"
+      },
+      {
+        "src": "https://ankarasubaruservisi.com/trex/assets/img/galeri/2662320089.jpg",
+        "source": "https://ankarasubaruservisi.com/resim-galerisi"
+      }
+    ]
+  },
+  "aksu peugeot citroen ozel servis|peugeotozelservisi.com": {
+    "kind": "facility",
+    "source": "https://peugeotozelservisi.com/",
+    "photos": [
+      {
+        "src": "https://peugeotozelservisi.com/13aug2020-aksu800/aksu-peugeot-citroen-ozel-servis%20%283%29.jpg",
+        "source": "https://peugeotozelservisi.com/"
+      },
+      {
+        "src": "https://peugeotozelservisi.com/13aug2020-aksu800/aksu-peugeot-citroen-ozel-servis%20%2810%29.jpg",
+        "source": "https://peugeotozelservisi.com/"
+      },
+      {
+        "src": "https://peugeotozelservisi.com/13aug2020-aksu800/aksu-peugeot-citroen-ozel-servis%20%2811%29.jpg",
+        "source": "https://peugeotozelservisi.com/"
+      },
+      {
+        "src": "https://peugeotozelservisi.com/aksu-peugeot-17jul/peugeot-206-torsiyon-degisimi%20%281%29.jpg",
+        "source": "https://peugeotozelservisi.com/"
+      }
+    ]
+  },
+  "maslak peugeot|maslakpeugeot.com": {
+    "kind": "facility",
+    "source": "https://maslakpeugeot.com/galeri",
+    "photos": [
+      {
+        "src": "https://maslakpeugeot.com/images/1725799629img_8606.jpg",
+        "source": "https://maslakpeugeot.com/galeri"
+      },
+      {
+        "src": "https://maslakpeugeot.com/images/1725799371img_8610.jpg",
+        "source": "https://maslakpeugeot.com/galeri"
+      },
+      {
+        "src": "https://maslakpeugeot.com/images/1725799638img_8612.jpg",
+        "source": "https://maslakpeugeot.com/galeri"
+      },
+      {
+        "src": "https://maslakpeugeot.com/images/17258010293.jpg",
+        "source": "https://maslakpeugeot.com/galeri"
+      }
+    ]
+  },
+  "kapriss mobilya|kapriss.com.tr": {
+    "kind": "facility",
+    "source": "https://kapriss.com.tr/hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://kapriss.com.tr/img/kurumsal/fuarlar/fuar-2021.jpg?v=20261239",
+        "source": "https://kapriss.com.tr/hakkimizda.html"
+      },
+      {
+        "src": "https://kapriss.com.tr/img/kurumsal/fuarlar/fuar-2023.jpg?v=20261239",
+        "source": "https://kapriss.com.tr/hakkimizda.html"
+      },
+      {
+        "src": "https://kapriss.com.tr/img/kurumsal/fuarlar/fuar-2020.jpg?v=20261239",
+        "source": "https://kapriss.com.tr/hakkimizda.html"
+      },
+      {
+        "src": "https://kapriss.com.tr/img/kurumsal/fuarlar/fuar-2025.jpg?v=20261239",
+        "source": "https://kapriss.com.tr/hakkimizda.html"
+      }
+    ]
   }
 }

@@ -48629,5 +48629,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sirmametal.com.tr/assets/images/gallery/DSC_8481.jpg"
+  },
+  {
+    "name": "Oto Pratik Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Serhat Mah., İvedik OSB Merkez Sanayi 1342. Cad. No:54, Yenimahalle, Ankara",
+    "phone": "+90 541 679 39 14",
+    "email": "otopratikservisim@gmail.com",
+    "website": "https://otopratikservis.com/",
+    "services": {
+      "tr": "Oto mekanik ve elektrik onarımı, periyodik bakım, yedek parça.",
+      "en": "Automotive mechanical and electrical repairs, regular maintenance and spare parts.",
+      "sr": "Mehaničke i električne popravke vozila, redovno održavanje i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://otopratikservis.com/sites/default/files/2024-02/otopratik2_0.jpeg"
+  },
+  {
+    "name": "Seçkar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İzmir",
+    "district": "Çiğli",
+    "location": "Küçük Çiğli Mah. 8780/35. Sok. No:9, AOSB, Çiğli, İzmir",
+    "phone": "+90 532 139 29 85",
+    "email": "",
+    "website": "https://seckar-otomotiv.com.tr/",
+    "services": {
+      "tr": "Oto bakım ve tamir, kaporta boya, lastik ve yol yardım hizmetleri.",
+      "en": "Vehicle maintenance and repair, bodywork, painting, tyres and roadside assistance.",
+      "sr": "Održavanje i popravka vozila, limarija, farbanje, gume i pomoć na putu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://seckar-otomotiv.com.tr/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-06-at-17.57.25.jpeg"
+  },
+  {
+    "name": "Subaru Home Özel Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Etimesgut",
+    "location": "Şaşmaz Oto Sanayi Sitesi 2564. Sok. No:6, Etimesgut, Ankara",
+    "phone": "+90 312 278 34 62",
+    "email": "info@ankarasubaruservisi.com",
+    "website": "https://ankarasubaruservisi.com/",
+    "services": {
+      "tr": "Subaru araçları için özel bakım, onarım ve yedek parça.",
+      "en": "Independent maintenance, repair and spare parts for Subaru vehicles.",
+      "sr": "Nezavisni servis, popravke i rezervni delovi za Subaru vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ankarasubaruservisi.com/trex/assets/img/galeri/3034329170.jpg"
+  },
+  {
+    "name": "Aksu Peugeot Citroen Özel Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Etimesgut",
+    "location": "Bahçekapı Mah. Şaşmaz Oto Sanayi Sitesi 2513. Sok. No:6, Etimesgut, Ankara",
+    "phone": "+90 312 278 04 01",
+    "email": "",
+    "website": "https://peugeotozelservisi.com/",
+    "services": {
+      "tr": "Peugeot ve Citroën araçları için özel servis, bakım, elektrik ve kaporta onarımı.",
+      "en": "Independent Peugeot and Citroën servicing, maintenance, electrical and body repairs.",
+      "sr": "Nezavisni servis Peugeot i Citroën vozila, održavanje, električne i limarske popravke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://peugeotozelservisi.com/13aug2020-aksu800/aksu-peugeot-citroen-ozel-servis%20%283%29.jpg"
+  },
+  {
+    "name": "Maslak Peugeot",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Sarıyer",
+    "location": "Atatürk Oto Sanayi Sitesi 2. Kısım 32. Sok. No:1308–1309, Maslak, Sarıyer, İstanbul",
+    "phone": "+90 212 286 77 77",
+    "email": "info@maslakpeugeot.com",
+    "website": "https://maslakpeugeot.com/",
+    "services": {
+      "tr": "Peugeot ve Citroën araç bakım, mekanik servis, kaporta boya ve yedek parça.",
+      "en": "Peugeot and Citroën maintenance, mechanical service, bodywork and spare parts.",
+      "sr": "Održavanje Peugeot i Citroën vozila, mehanički servis, limarija i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://maslakpeugeot.com/images/1725799629img_8606.jpg"
+  },
+  {
+    "name": "Kapriss Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Isparta",
+    "district": "Merkez",
+    "location": "Isparta Deri İhtisas ve Karma OSB 308. Cad. No:16, Merkez, Isparta",
+    "phone": "+90 246 223 52 42",
+    "email": "info@kapriss.com.tr",
+    "website": "https://kapriss.com.tr/",
+    "services": {
+      "tr": "Oturma grubu, koltuk takımı, baza, başlık ve yatak üretimi.",
+      "en": "Manufacturer of seating sets, sofas, bed bases, headboards and mattresses.",
+      "sr": "Proizvodnja garnitura za sedenje, sofa, podnica, uzglavlja i dušeka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kapriss.com.tr/img/kurumsal/fuarlar/fuar-2021.jpg?v=20261239"
   }
 ]
