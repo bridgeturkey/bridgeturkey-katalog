@@ -60701,5 +60701,135 @@
         "source": "https://mnsotoservisi.com.tr/#gallery"
       }
     ]
+  },
+  "candar yapi|candaryapi.com.tr": {
+    "kind": "product",
+    "source": "https://candaryapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://candaryapi.com.tr/img/yaslanmalipiknik.png",
+        "source": "https://candaryapi.com.tr/"
+      }
+    ]
+  },
+  "hastel gida|hastelgida.com": {
+    "kind": "product",
+    "source": "https://hastelgida.com/",
+    "photos": [
+      {
+        "src": "https://www.hastelgida.com/images/urunler/dokme-tatli-kurabiyeler-3-kg-1556113495.jpg",
+        "source": "https://hastelgida.com/"
+      },
+      {
+        "src": "https://www.hastelgida.com/images/urunler/boreklik-yufka-600-g-1555680891.jpg",
+        "source": "https://hastelgida.com/"
+      },
+      {
+        "src": "https://www.hastelgida.com/images/urunler/lavas-tortilla-15-cm-300-g.jpg",
+        "source": "https://hastelgida.com/"
+      },
+      {
+        "src": "https://www.hastelgida.com/images/urunler/vakumlu-cig-kadayif-500-g-1555670005.jpg",
+        "source": "https://hastelgida.com/"
+      },
+      {
+        "src": "https://www.hastelgida.com/images/urunler/dokme-manti-10-kg.jpg",
+        "source": "https://hastelgida.com/"
+      },
+      {
+        "src": "https://www.hastelgida.com/images/urunler/dokme-eriste-10-kg-1555941115.jpg",
+        "source": "https://hastelgida.com/"
+      }
+    ]
+  },
+  "ozeller mermer|ozellermarble.com": {
+    "kind": "project",
+    "source": "https://ozellermarble.com/",
+    "photos": [
+      {
+        "src": "https://ozellermarble.com/images/19%20kopya.jpg?crc=3800967207",
+        "source": "https://ozellermarble.com/"
+      },
+      {
+        "src": "https://ozellermarble.com/images/syc_5720%20kopya.jpg?crc=3909611383",
+        "source": "https://ozellermarble.com/"
+      }
+    ]
+  },
+  "ozenir oto servis|ozenirotoservis.com": {
+    "kind": "project",
+    "source": "https://ozenirotoservis.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://ozenirotoservis.com/wp-content/uploads/2026/02/ozenir-01.webp",
+        "source": "https://ozenirotoservis.com/kurumsal/"
+      },
+      {
+        "src": "https://ozenirotoservis.com/wp-content/uploads/2026/02/ozenir-oto-servis-kutahya-1.webp",
+        "source": "https://ozenirotoservis.com/kurumsal/"
+      },
+      {
+        "src": "https://ozenirotoservis.com/wp-content/uploads/2026/02/ozenir-oto-servis-kutahya-2.webp",
+        "source": "https://ozenirotoservis.com/kurumsal/"
+      }
+    ]
+  },
+  "ugurum mutfak mobilya|ugurummutfak.com": {
+    "kind": "project",
+    "source": "https://ugurummutfak.com/",
+    "photos": [
+      {
+        "src": "https://ugurummutfak.com/modules/piscesslider/slides/slide_02.jpg",
+        "source": "https://ugurummutfak.com/"
+      },
+      {
+        "src": "https://ugurummutfak.com/modules/piscesslider/slides/slide_03.jpg",
+        "source": "https://ugurummutfak.com/"
+      }
+    ]
+  },
+  "kmk paper|kmkpaper.com": {
+    "kind": "project",
+    "source": "https://kmkpaper.com/",
+    "photos": [
+      {
+        "src": "https://kmkpaper.com/Video/kmkpaperimage266.jpeg",
+        "source": "https://kmkpaper.com/"
+      },
+      {
+        "src": "https://kmkpaper.com/Video/DJI_0546.jpg",
+        "source": "https://kmkpaper.com/"
+      },
+      {
+        "src": "https://kmkpaper.com/Video/529A2346.jpg",
+        "source": "https://kmkpaper.com/"
+      }
+    ]
+  },
+  "komsa muhendislik insaat|komsa.com.tr": {
+    "kind": "project",
+    "source": "https://komsa.com.tr/",
+    "photos": [
+      {
+        "src": "https://komsa.com.tr/wp-content/uploads/2023/09/komsa-3-768x485.webp",
+        "source": "https://komsa.com.tr/"
+      },
+      {
+        "src": "https://komsa.com.tr/wp-content/uploads/2024/07/GA-Denzi-2-768x582.jpg",
+        "source": "https://komsa.com.tr/"
+      },
+      {
+        "src": "https://komsa.com.tr/wp-content/uploads/2024/07/10-768x439.png",
+        "source": "https://komsa.com.tr/"
+      },
+      {
+        "src": "https://komsa.com.tr/wp-content/uploads/2024/07/Resim2-2-1536x836.png",
+        "source": "https://komsa.com.tr/"
+      },
+      {
+        "src": "https://komsa.com.tr/wp-content/uploads/2023/09/modifiye-butim-copy-1024x683.webp",
+        "source": "https://komsa.com.tr/"
+      }
+    ]
   }
 }

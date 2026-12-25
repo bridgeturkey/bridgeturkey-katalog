@@ -50809,5 +50809,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://mnsotoservisi.com.tr/wp-content/themes/mns-oto-servis/images/service-motor2.jpg"
+  },
+  {
+    "name": "Candar Yapı",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kastamonu",
+    "district": "Devrekani",
+    "location": "Doğuörcünler Köyü, Bayramoğlu Mah., Devrekani, Kastamonu",
+    "phone": "+90 366 220 00 77",
+    "email": "candaryapi@gmail.com",
+    "website": "https://candaryapi.com.tr/",
+    "services": {
+      "tr": "Ahşap kamelya, piknik masası ve bahçe mobilyası imalatı.",
+      "en": "Wooden gazebos, picnic tables and garden furniture manufacturing.",
+      "sr": "Proizvodnja drvenih senica, piknik stolova i baštenskog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://candaryapi.com.tr/img/yaslanmalipiknik.png"
+  },
+  {
+    "name": "Hastel Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Burdur",
+    "district": "Merkez",
+    "location": "OSB, Milli Egemenlik Cad., 40. Sok. No:17–48, Merkez, Burdur",
+    "phone": "+90 248 252 91 61",
+    "email": "info@hastelgida.com",
+    "website": "https://www.hastelgida.com/",
+    "services": {
+      "tr": "Kadayıf, yufka, mantı ve erişte üretimi.",
+      "en": "Manufacture of kadayif, pastry sheets, dumplings and noodles.",
+      "sr": "Proizvodnja kadaifa, kora za pite, mantija i testenine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hastelgida.com/images/urunler/dokme-tatli-kurabiyeler-3-kg-1556113495.jpg"
+  },
+  {
+    "name": "Özeller Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Çamlıca Mah. 1763. Sok. No:3, Bucak, Burdur",
+    "phone": "+90 248 317 12 80",
+    "email": "info@ozellermarble.com",
+    "website": "https://ozellermarble.com/",
+    "services": {
+      "tr": "Doğal taş ocağı işletmeciliği, mermer blok ve işlenmiş mermer üretimi.",
+      "en": "Natural stone quarrying and production of marble blocks and processed marble.",
+      "sr": "Eksploatacija prirodnog kamena i proizvodnja mermernih blokova i obrađenog mermera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozellermarble.com/images/19%20kopya.jpg?crc=3800967207"
+  },
+  {
+    "name": "Özenir Oto Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Berekek Sanayi Sitesi, Büyük Sanayi Cad., Galericiler Sitesi No:2, Merkez, Kütahya",
+    "phone": "+90 274 231 63 83",
+    "email": "bilgi@ozenirotoservis.com",
+    "website": "https://ozenirotoservis.com/",
+    "services": {
+      "tr": "Oto bakım, mekanik onarım, kaporta ve boya hizmetleri.",
+      "en": "Vehicle maintenance, mechanical repair, bodywork and painting services.",
+      "sr": "Održavanje vozila, mehaničke popravke, limarija i farbanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozenirotoservis.com/wp-content/uploads/2026/02/ozenir-01.webp"
+  },
+  {
+    "name": "Uğurum Mutfak Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Kurtköy, Lise Cad. No:26E, Pendik, İstanbul",
+    "phone": "+90 530 135 51 37",
+    "email": "info@ugurummutfak.com",
+    "website": "https://ugurummutfak.com/",
+    "services": {
+      "tr": "Mutfak ve banyo dolapları, oda mobilyası ve ahşap doğrama üretimi.",
+      "en": "Kitchen and bathroom cabinets, room furniture and wood joinery manufacturing.",
+      "sr": "Proizvodnja kuhinjskih i kupatilskih ormarića, sobnog nameštaja i drvene stolarije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ugurummutfak.com/modules/piscesslider/slides/slide_02.jpg"
+  },
+  {
+    "name": "KMK Paper",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Çalca OSB Mah. 2. Cad. No:6/16/2, 30 Ağustos OSB, Merkez, Kütahya",
+    "phone": "+90 274 220 00 05",
+    "email": "info@kmkpaper.com",
+    "website": "https://kmkpaper.com/",
+    "services": {
+      "tr": "Geri dönüştürülmüş kağıt, karton ve oluklu mukavva üretimi.",
+      "en": "Recycled paper, cardboard and corrugated board production.",
+      "sr": "Proizvodnja recikliranog papira, kartona i valovitog kartona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kmkpaper.com/Video/kmkpaperimage266.jpeg"
+  },
+  {
+    "name": "Komsa Mühendislik İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Ümit Mah. 2510. Cad. No:16, Çankaya, Ankara",
+    "phone": "+90 312 440 30 92",
+    "email": "komsa@komsa.com.tr",
+    "website": "https://komsa.com.tr/",
+    "services": {
+      "tr": "Deniz yapıları, rıhtım inşaatı, endüstriyel yapı güçlendirme ve yol üstyapı hizmetleri.",
+      "en": "Marine structures, quay construction, industrial structural strengthening and road pavement services.",
+      "sr": "Izgradnja pomorskih objekata i pristaništa, ojačanje industrijskih konstrukcija i radovi na kolovozu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://komsa.com.tr/wp-content/uploads/2023/09/komsa-3-768x485.webp"
   }
 ]
