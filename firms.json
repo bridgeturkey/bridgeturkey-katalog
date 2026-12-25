@@ -49469,5 +49469,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.evoisi.com/content/upload/settings/evoisiyenibina.jpg"
+  },
+  {
+    "name": "Ergün Çikolata",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "3. OSB Kamil Şerbetçi Blv. No:6, Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 96 21",
+    "email": "info@erguncikolata.com.tr",
+    "website": "https://erguncikolata.com.tr/",
+    "services": {
+      "tr": "Çikolata, gofret, kek ve şekerleme üretimi.",
+      "en": "Manufacture of chocolate, wafers, cakes and confectionery.",
+      "sr": "Proizvodnja čokolade, vafla, kolača i konditorskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erguncikolata.com.tr/assets/images/erguncikolata/urunler/0VJkd6ow_1604569048.png"
+  },
+  {
+    "name": "TGT Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Gaziantep",
+    "district": "Nizip",
+    "location": "Nizip OSB 2. Bölge 201. Cad. No:1, Nizip, Gaziantep",
+    "phone": "+90 342 513 09 09",
+    "email": "info@tgtco.net",
+    "website": "https://tgtco.net/",
+    "services": {
+      "tr": "Bulgur, bakliyat, kuruyemiş ve baharat üretimi ve paketleme.",
+      "en": "Production and packing of bulgur, pulses, nuts and spices.",
+      "sr": "Proizvodnja i pakovanje bulgura, mahunarki, orašastih plodova i začina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tgtco.net/assets/image/banner/bina2.jpg"
+  },
+  {
+    "name": "Yetkin Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "2. OSB 83221 No’lu Cad. No:26, Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 28 00",
+    "email": "info@yetkingida.com.tr",
+    "website": "https://www.yetkingida.com.tr/",
+    "services": {
+      "tr": "Mercimek, bulgur, bakliyat ve bakliyat unu üretimi.",
+      "en": "Production of lentils, bulgur, pulses and pulse flours.",
+      "sr": "Proizvodnja sočiva, bulgura, mahunarki i brašna od mahunarki."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yetkingida.com.tr/resimler/slayt/3.jpg"
+  },
+  {
+    "name": "Gurup Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Barış Mah. İzmir Yolu Cad. No:140/C, Nilüfer, Bursa",
+    "phone": "+90 224 451 72 72",
+    "email": "info@gurupaydinlatma.com.tr",
+    "website": "https://www.gurupaydinlatma.com.tr/",
+    "services": {
+      "tr": "İç ve dış mekân aydınlatma ürünleri, özel imalat ve projeler.",
+      "en": "Indoor and outdoor lighting, custom manufacturing and projects.",
+      "sr": "Unutrašnja i spoljašnja rasveta, izrada po meri i projekti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gurupaydinlatma.com.tr/assets/uploads/slider/alpis-foresta-balat.jpg"
+  },
+  {
+    "name": "Konfor Mühendislik ve Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Aydın",
+    "district": "Nazilli",
+    "location": "Kurtuluş Mah. Atatürk Blv. No:61/A, Nazilli, Aydın",
+    "phone": "+90 539 917 24 18",
+    "email": "konformuhendislik09@gmail.com",
+    "website": "https://www.konformuh.com.tr/",
+    "services": {
+      "tr": "Mimari proje, tadilat, iç dekorasyon ve mekanik tesisat uygulamaları.",
+      "en": "Architectural projects, renovation, interiors and mechanical installations.",
+      "sr": "Arhitektonski projekti, renoviranje, uređenje enterijera i mašinske instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konformuh.com.tr/uploads/img_6a6b79b019d60.jpg"
+  },
+  {
+    "name": "Azizbey Gıda Makineleri",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Kavaklıdere, Abay Kunanbay Cad. No:20/2, Çankaya, Ankara",
+    "phone": "+90 312 468 50 55",
+    "email": "info@azizbey.com.tr",
+    "website": "https://azizbey.com.tr/",
+    "services": {
+      "tr": "Dondurma üretim hatları, proses tankları ve gıda makineleri.",
+      "en": "Ice cream production lines, process tanks and food machinery.",
+      "sr": "Linije za proizvodnju sladoleda, procesni tankovi i prehrambene mašine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://azizbey.com.tr/images/190-.webp"
+  },
+  {
+    "name": "Nova Reklamcılık Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Pelitli Mah. Pelitli Yolu Cad. No:191, Gebze, Kocaeli",
+    "phone": "+90 262 677 70 00",
+    "email": "info@nova-tr.com",
+    "website": "https://nova-tr.com/",
+    "services": {
+      "tr": "Mağaza ve otel mobilyaları, ürün teşhir üniteleri ve kurumsal dekorasyon.",
+      "en": "Retail and hotel furniture, display units and corporate decoration.",
+      "sr": "Nameštaj za prodavnice i hotele, izložbeni elementi i poslovna dekoracija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nova-tr.com/site/assets/img/projects/5b6846727521d.jpg"
   }
 ]

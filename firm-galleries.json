@@ -59191,5 +59191,159 @@
         "source": "https://www.evoisi.com/"
       }
     ]
+  },
+  "ergun cikolata|erguncikolata.com.tr": {
+    "kind": "product",
+    "source": "https://erguncikolata.com.tr/urunler/mozaik-kek",
+    "photos": [
+      {
+        "src": "https://erguncikolata.com.tr/assets/images/erguncikolata/urunler/0VJkd6ow_1604569048.png",
+        "source": "https://erguncikolata.com.tr/urunler/mozaik-kek"
+      },
+      {
+        "src": "https://erguncikolata.com.tr/assets/images/erguncikolata/urunler/7pOzRfWv_1604562745.png",
+        "source": "https://erguncikolata.com.tr/urunler/mozaik-kek"
+      },
+      {
+        "src": "https://erguncikolata.com.tr/assets/images/erguncikolata/urunler/1vAwaVQ5_1604571331.png",
+        "source": "https://erguncikolata.com.tr/urunler/mozaik-kek"
+      },
+      {
+        "src": "https://erguncikolata.com.tr/assets/images/erguncikolata/urunler/CF6QCyM0_1604571215.png",
+        "source": "https://erguncikolata.com.tr/urunler/kaplamali-kek"
+      },
+      {
+        "src": "https://erguncikolata.com.tr/assets/images/erguncikolata/urunler/W6S8W78q_1604563207.png",
+        "source": "https://erguncikolata.com.tr/urunler/soslu-kek"
+      },
+      {
+        "src": "https://erguncikolata.com.tr/assets/images/erguncikolata/urunler/CIYEu6B6_1604563104.png",
+        "source": "https://erguncikolata.com.tr/urunler/donut-kek"
+      }
+    ]
+  },
+  "tgt gida|tgtco.net": {
+    "kind": "project",
+    "source": "https://tgtco.net/en",
+    "photos": [
+      {
+        "src": "https://tgtco.net/assets/image/banner/bina2.jpg",
+        "source": "https://tgtco.net/en"
+      }
+    ]
+  },
+  "yetkin gida|yetkingida.com.tr": {
+    "kind": "project",
+    "source": "https://www.yetkingida.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.yetkingida.com.tr/resimler/slayt/3.jpg",
+        "source": "https://www.yetkingida.com.tr/"
+      },
+      {
+        "src": "https://www.yetkingida.com.tr/resimler/anasayfa-cuvallar.png",
+        "source": "https://www.yetkingida.com.tr/"
+      }
+    ]
+  },
+  "gurup aydinlatma|gurupaydinlatma.com.tr": {
+    "kind": "project",
+    "source": "https://gurupaydinlatma.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.gurupaydinlatma.com.tr/assets/uploads/slider/alpis-foresta-balat.jpg",
+        "source": "https://gurupaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.gurupaydinlatma.com.tr/assets/uploads/slider/turkuaz-balat.jpg",
+        "source": "https://gurupaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.gurupaydinlatma.com.tr/assets/uploads/slider/baku-state-guest-house1.jpg",
+        "source": "https://gurupaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.gurupaydinlatma.com.tr/assets/uploads/slider/qebele-park.jpg",
+        "source": "https://gurupaydinlatma.com.tr/"
+      },
+      {
+        "src": "https://www.gurupaydinlatma.com.tr/assets/uploads/slider/panula.jpg",
+        "source": "https://gurupaydinlatma.com.tr/"
+      }
+    ]
+  },
+  "konfor muhendislik ve mimarlik|konformuh.com.tr": {
+    "kind": "project",
+    "source": "https://konformuh.com.tr/projeler.php",
+    "photos": [
+      {
+        "src": "https://konformuh.com.tr/uploads/img_6a6b79b019d60.jpg",
+        "source": "https://konformuh.com.tr/projeler.php"
+      },
+      {
+        "src": "https://konformuh.com.tr/uploads/img_6a8ef1c93a062.jpg",
+        "source": "https://konformuh.com.tr/projeler.php"
+      }
+    ]
+  },
+  "azizbey gida makineleri|azizbey.com.tr": {
+    "kind": "project",
+    "source": "https://azizbey.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://azizbey.com.tr/images/190-.webp",
+        "source": "https://azizbey.com.tr/galeri"
+      },
+      {
+        "src": "https://azizbey.com.tr/images/112-.webp",
+        "source": "https://azizbey.com.tr/galeri"
+      },
+      {
+        "src": "https://azizbey.com.tr/images/873-.webp",
+        "source": "https://azizbey.com.tr/galeri"
+      },
+      {
+        "src": "https://azizbey.com.tr/images/553-.webp",
+        "source": "https://azizbey.com.tr/galeri"
+      },
+      {
+        "src": "https://azizbey.com.tr/images/857-.webp",
+        "source": "https://azizbey.com.tr/galeri"
+      },
+      {
+        "src": "https://azizbey.com.tr/images/409-.webp",
+        "source": "https://azizbey.com.tr/galeri"
+      }
+    ]
+  },
+  "nova reklamcilik dekorasyon|nova-tr.com": {
+    "kind": "project",
+    "source": "https://nova-tr.com/projects",
+    "photos": [
+      {
+        "src": "https://nova-tr.com/site/assets/img/projects/5b6846727521d.jpg",
+        "source": "https://nova-tr.com/projects"
+      },
+      {
+        "src": "https://nova-tr.com/site/assets/img/projects/5b320fe7026b5.jpg",
+        "source": "https://nova-tr.com/projects"
+      },
+      {
+        "src": "https://nova-tr.com/site/assets/img/projects/5b32331eab76c.jpg",
+        "source": "https://nova-tr.com/projects"
+      },
+      {
+        "src": "https://nova-tr.com/site/assets/img/projects/5b684f4fa848f.jpg",
+        "source": "https://nova-tr.com/projects"
+      },
+      {
+        "src": "https://nova-tr.com/site/assets/img/projects/5b32389298ba2.jpg",
+        "source": "https://nova-tr.com/projects"
+      },
+      {
+        "src": "https://nova-tr.com/site/assets/img/facility.jpg",
+        "source": "https://nova-tr.com/fabrika"
+      }
+    ]
   }
 }
