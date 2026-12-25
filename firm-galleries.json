@@ -60543,5 +60543,155 @@
         "source": "https://onerpen.com/gallery"
       }
     ]
+  },
+  "akkas gida|akkasgida.com.tr": {
+    "kind": "project",
+    "source": "https://akkasgida.com.tr/galeri.php",
+    "photos": [
+      {
+        "src": "https://akkasgida.com.tr/Images/galeri/2.jpg",
+        "source": "https://akkasgida.com.tr/galeri.php"
+      },
+      {
+        "src": "https://akkasgida.com.tr/Images/galeri/1.jpg",
+        "source": "https://akkasgida.com.tr/galeri.php"
+      },
+      {
+        "src": "https://akkasgida.com.tr/Images/galeri/4.jpg",
+        "source": "https://akkasgida.com.tr/galeri.php"
+      },
+      {
+        "src": "https://akkasgida.com.tr/Images/galeri/5.jpg",
+        "source": "https://akkasgida.com.tr/galeri.php"
+      },
+      {
+        "src": "https://akkasgida.com.tr/Images/galeri/6.jpg",
+        "source": "https://akkasgida.com.tr/galeri.php"
+      },
+      {
+        "src": "https://akkasgida.com.tr/Images/galeri/9.jpg",
+        "source": "https://akkasgida.com.tr/galeri.php"
+      }
+    ]
+  },
+  "uluatalar ahsap|uluatalar.com.tr": {
+    "kind": "project",
+    "source": "https://uluatalar.com.tr/referanslar",
+    "photos": [
+      {
+        "src": "https://uluatalar.com.tr/uploads/file/8FAK9OZ9-NJX6-CPJX-G3LZ-T7K7139T1O7R/570/418/1",
+        "source": "https://uluatalar.com.tr/referanslar"
+      },
+      {
+        "src": "https://uluatalar.com.tr/uploads/file/UBKBX20E-J395-8TT9-N1DH-UJPH7BOG7NNV.jpg",
+        "source": "https://uluatalar.com.tr/"
+      },
+      {
+        "src": "https://uluatalar.com.tr/uploads/file/P4D6GFX3-DKNV-MEO4-F0HZ-IZVVIZB4M50D.jpg",
+        "source": "https://uluatalar.com.tr/"
+      },
+      {
+        "src": "https://uluatalar.com.tr/uploads/file/7L2Z1MX4-HOID-Z8RJ-5JYO-S35TSPRQXI5X.jpg",
+        "source": "https://uluatalar.com.tr/"
+      },
+      {
+        "src": "https://uluatalar.com.tr/uploads/file/PM7P7H46-A4WX-ADCF-KM3M-N2IRNYMF0T0Y.jpg",
+        "source": "https://uluatalar.com.tr/"
+      }
+    ]
+  },
+  "oge makina|ogemakina.com": {
+    "kind": "product",
+    "source": "https://ogemakina.com/urunler",
+    "photos": [
+      {
+        "src": "https://ogemakina.com/wp-content/uploads/2019/05/Oge-Makina-Gorsel-001-960x750.jpg",
+        "source": "https://ogemakina.com/urunler"
+      },
+      {
+        "src": "https://ogemakina.com/wp-content/uploads/2019/05/Oge-Makina-Gorsel-002-e1557915406104-960x750.jpg",
+        "source": "https://ogemakina.com/urunler"
+      },
+      {
+        "src": "https://ogemakina.com/wp-content/uploads/2019/05/celik-hucre-tekeri-960x724.jpg",
+        "source": "https://ogemakina.com/urunler"
+      },
+      {
+        "src": "https://ogemakina.com/wp-content/uploads/2019/08/WhatsApp-Image-2019-08-17-at-16.25.08-960x750.jpeg",
+        "source": "https://ogemakina.com/urunler"
+      },
+      {
+        "src": "https://ogemakina.com/wp-content/uploads/2019/08/WhatsApp-Image-2019-08-07-at-11.05.24-960x750.jpeg",
+        "source": "https://ogemakina.com/urunler"
+      },
+      {
+        "src": "https://ogemakina.com/wp-content/uploads/2019/08/WhatsApp-Image-2019-08-07-at-11.05.25-3-960x750.jpeg",
+        "source": "https://ogemakina.com/urunler"
+      }
+    ]
+  },
+  "vita tasarim ve mimarlik|vitatasarim.com": {
+    "kind": "project",
+    "source": "https://vitatasarim.com/proje/bo-evi",
+    "photos": [
+      {
+        "src": "https://vitatasarim.com/project-images/B.O%20EV%C4%B0%20%C4%B0%C3%87%20M%C4%B0MAR%C4%B0%20TAAHH%C3%9CT%20PROJES%C4%B0%20%282%29.jpeg",
+        "source": "https://vitatasarim.com/proje/bo-evi"
+      },
+      {
+        "src": "https://vitatasarim.com/project-images/B.O%20EV%C4%B0%20%C4%B0%C3%87%20M%C4%B0MAR%C4%B0%20TAAHH%C3%9CT%20PROJES%C4%B0%20%286%29.jpeg",
+        "source": "https://vitatasarim.com/proje/bo-evi"
+      },
+      {
+        "src": "https://vitatasarim.com/project-images/osmangazi%20mah%20konut%20projesi%20-%20%284%29.jpeg",
+        "source": "https://vitatasarim.com/proje"
+      },
+      {
+        "src": "https://vitatasarim.com/project-images/YEN%C4%B0BA%C4%9ELAR%20MAH%20SEYLAP%20CD%20KONUT%20VE%20%C4%B0%C5%9E%20YER%C4%B0%20PROJES%C4%B0%20%2812%29.JPG",
+        "source": "https://vitatasarim.com/proje/yenibaglar-seylap"
+      },
+      {
+        "src": "https://vitatasarim.com/project-images/YEN%C4%B0BA%C4%9ELAR%20MAH%20SEYLAP%20CD%20KONUT%20VE%20%C4%B0%C5%9E%20YER%C4%B0%20PROJES%C4%B0%20%2813%29.JPG",
+        "source": "https://vitatasarim.com/proje/yenibaglar-seylap"
+      }
+    ]
+  },
+  "haskap elektronik|haskapelektronik.com": {
+    "kind": "product",
+    "source": "https://www.haskapelektronik.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/96704b_09de131a786d46d8a0dea57aad6c0106~mv2.png/v1/fill/w_459%2Ch_358%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/anadevre.png",
+        "source": "https://www.haskapelektronik.com/"
+      }
+    ]
+  },
+  "ozerdogmuslar gida|ozerdogmuslar.com.tr": {
+    "kind": "project",
+    "source": "https://ozerdogmuslar.com.tr/iletisim",
+    "photos": [
+      {
+        "src": "https://ozerdogmuslar.com.tr/assets/img/kurumsal.png",
+        "source": "https://ozerdogmuslar.com.tr/iletisim"
+      }
+    ]
+  },
+  "mns oto servis|mnsotoservisi.com.tr": {
+    "kind": "project",
+    "source": "https://mnsotoservisi.com.tr/#gallery",
+    "photos": [
+      {
+        "src": "https://mnsotoservisi.com.tr/wp-content/themes/mns-oto-servis/images/service-motor2.jpg",
+        "source": "https://mnsotoservisi.com.tr/#gallery"
+      },
+      {
+        "src": "https://mnsotoservisi.com.tr/wp-content/themes/mns-oto-servis/images/service-workshop1.jpg",
+        "source": "https://mnsotoservisi.com.tr/#gallery"
+      },
+      {
+        "src": "https://mnsotoservisi.com.tr/wp-content/themes/mns-oto-servis/images/gallery8.jpg",
+        "source": "https://mnsotoservisi.com.tr/#gallery"
+      }
+    ]
   }
 }

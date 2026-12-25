@@ -50669,5 +50669,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://onerpen.com/images/1_files/cam_balkon/cambalkon1.jpeg"
+  },
+  {
+    "name": "Akkaş Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kütahya",
+    "district": "Tavşanlı",
+    "location": "Çukurköy Mah. Menderes Blv. No:92, Tavşanlı, Kütahya",
+    "phone": "+90 274 616 10 00",
+    "email": "bilgi@akkasgida.com.tr",
+    "website": "https://akkasgida.com.tr/",
+    "services": {
+      "tr": "Piliç eti ve işlenmiş tavuk ürünleri üretimi ve satışı.",
+      "en": "Poultry meat and processed chicken product production and sales.",
+      "sr": "Proizvodnja i prodaja pilećeg mesa i prerađenih pilećih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akkasgida.com.tr/Images/galeri/2.jpg"
+  },
+  {
+    "name": "Uluatalar Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Malatya",
+    "district": "Yeşilyurt",
+    "location": "Yeni Sanayi Sitesi 5. Cad. 1. Sok. No:5, Yeşilyurt, Malatya",
+    "phone": "+90 422 336 16 51",
+    "email": "bilgi@uluatalar.com.tr",
+    "website": "https://uluatalar.com.tr/",
+    "services": {
+      "tr": "Ahşap mobilya, doğrama, cami iç mekânı ve ahşap dekorasyon üretimi.",
+      "en": "Wooden furniture, joinery, mosque interiors and wood decoration.",
+      "sr": "Proizvodnja drvenog nameštaja, stolarije, enterijera džamija i drvenih dekoracija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uluatalar.com.tr/uploads/file/8FAK9OZ9-NJX6-CPJX-G3LZ-T7K7139T1O7R/570/418/1"
+  },
+  {
+    "name": "Öge Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Pınarçay OSB 3. Cad. No:16/1, Merkez, Çorum",
+    "phone": "+90 535 397 70 18",
+    "email": "ogemakina@gmail.com",
+    "website": "https://ogemakina.com/",
+    "services": {
+      "tr": "CNC torna, freze, kalıp ve özel makine parçası imalatı.",
+      "en": "CNC turning, milling, moulds and custom machine part manufacturing.",
+      "sr": "CNC struganje, glodanje, izrada kalupa i delova mašina po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ogemakina.com/wp-content/uploads/2019/05/Oge-Makina-Gorsel-001-960x750.jpg"
+  },
+  {
+    "name": "Vita Tasarım ve Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Eskişehir",
+    "district": "Tepebaşı",
+    "location": "Hoşnudiye Mah. 781. Sok. No:6/18, Tepebaşı, Eskişehir",
+    "phone": "+90 532 466 99 13",
+    "email": "vitatasarimmimarlik@gmail.com",
+    "website": "https://vitatasarim.com/",
+    "services": {
+      "tr": "Mimarlık, iç mimari, uygulama ve kentsel tasarım hizmetleri.",
+      "en": "Architecture, interior design, implementation and urban design services.",
+      "sr": "Arhitektura, dizajn enterijera, izvođenje i urbanističko projektovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vitatasarim.com/project-images/B.O%20EV%C4%B0%20%C4%B0%C3%87%20M%C4%B0MAR%C4%B0%20TAAHH%C3%9CT%20PROJES%C4%B0%20%282%29.jpeg"
+  },
+  {
+    "name": "Haskap Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "15 Temmuz Mah. Şehit Cengiz Karcıoğlu Sok. No:2/31, Bağcılar, İstanbul",
+    "phone": "+90 212 407 02 22",
+    "email": "info@haskap.com.tr",
+    "website": "https://www.haskapelektronik.com/",
+    "services": {
+      "tr": "Elektronik devre üretimi, kart dizgi ve küçük ev aletleri için elektronik tasarım.",
+      "en": "Electronic circuit production, PCB assembly and electronics design for small appliances.",
+      "sr": "Proizvodnja elektronskih kola, montaža PCB ploča i dizajn elektronike za male kućne aparate."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/96704b_09de131a786d46d8a0dea57aad6c0106~mv2.png/v1/fill/w_459%2Ch_358%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/anadevre.png"
+  },
+  {
+    "name": "Özerdoğmuşlar Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Zafertepe Mah. Selçuklu Cad. No:14, Merkez, Kütahya",
+    "phone": "+90 274 227 04 04",
+    "email": "info@ozerdogmuslar.com.tr",
+    "website": "https://ozerdogmuslar.com.tr/",
+    "services": {
+      "tr": "Gıda üretimi, mağazacılık ve dağıtım hizmetleri.",
+      "en": "Food production, retail and distribution services.",
+      "sr": "Proizvodnja hrane, maloprodaja i distribucija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozerdogmuslar.com.tr/assets/img/kurumsal.png"
+  },
+  {
+    "name": "MNS Oto Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Merkez, Kütahya",
+    "phone": "+90 507 331 22 45",
+    "email": "",
+    "website": "https://mnsotoservisi.com.tr/",
+    "services": {
+      "tr": "Motor, fren, ön takım bakım ve onarım hizmetleri.",
+      "en": "Engine, brake and suspension maintenance and repair.",
+      "sr": "Održavanje i popravka motora, kočnica i ogibljenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mnsotoservisi.com.tr/wp-content/themes/mns-oto-servis/images/service-motor2.jpg"
   }
 ]
