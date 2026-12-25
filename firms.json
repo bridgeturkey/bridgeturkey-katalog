@@ -47729,5 +47729,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://baglicareklam.com/wp-content/uploads/2022/10/www.baglicareklam.com-wp-reklam-8-680x380.jpeg"
+  },
+  {
+    "name": "Enka Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kayseri",
+    "district": "Hacılar",
+    "location": "Organize Sanayi Bölgesi 49. Cad. No:9, Hacılar, Kayseri",
+    "phone": "+90 352 322 02 45",
+    "email": "info@enkaplastik.net",
+    "website": "https://enkaplastik.net/",
+    "services": {
+      "tr": "Gıda ambalajı, plastik kova ve tepsi üretimi.",
+      "en": "Food packaging, plastic buckets and tray manufacturing.",
+      "sr": "Proizvodnja ambalaže za hranu, plastičnih kanti i posuda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://enkaplastik.net/images/menus/3839960419985300.jpg"
+  },
+  {
+    "name": "Feha Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Tatlıcak Mah. Kekçınar Sok. No:44, Vatan Sanayi Sitesi, Karatay, Konya",
+    "phone": "+90 542 530 60 42",
+    "email": "fehaplastik00@gmail.com",
+    "website": "https://fehaplastik.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon, fason baskı ve kalıp çözümleri.",
+      "en": "Plastic injection moulding, contract moulding and tooling.",
+      "sr": "Brizganje plastike, uslužno brizganje i izrada alata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fehaplastik.com/images/galeri/Feha-Plastik-Gorseller_2.jpg"
+  },
+  {
+    "name": "Ekinci Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Kızılarık Mah. Kızılırmak Cad. Selime Apt. No:84/B, Muratpaşa, Antalya",
+    "phone": "+90 545 541 34 92",
+    "email": "info@ekincitente.com",
+    "website": "https://www.ekincitente.com/",
+    "services": {
+      "tr": "Tente, pergola, branda ve gölgelendirme sistemleri.",
+      "en": "Awnings, pergolas, tarpaulins and shading systems.",
+      "sr": "Tende, pergole, cerade i sistemi zasenčenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekincitente.com/files/1562586643.jpg"
+  },
+  {
+    "name": "Oğul Battaniye",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Tekstil OSB Mah. 104. Cad. No:144, Merkez, Uşak",
+    "phone": "+90 276 266 84 15",
+    "email": "ogul@ogulbattaniye.com",
+    "website": "https://www.ogulbattaniye.com/",
+    "services": {
+      "tr": "Rejenere iplik, battaniye, kilim ve koltuk örtüsü üretimi.",
+      "en": "Recycled yarn, blanket, rug and sofa cover manufacturing.",
+      "sr": "Proizvodnja recikliranog prediva, ćebadi, ćilima i prekrivača."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ogulbattaniye.com/wp-content/uploads/2022/09/hakkinda-yazisi-gorsel-1024x868.jpg"
+  },
+  {
+    "name": "Deep & Pure Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Bozburun Mah. Ahmet Nuri Erikoğlu Cad. 7110 Sok. No:5, Merkezefendi, Denizli",
+    "phone": "+90 258 372 07 00",
+    "email": "info@deepandpure.com",
+    "website": "https://www.deepandpure.com/",
+    "services": {
+      "tr": "Pamuklu havlu, bornoz ve ev tekstili üretimi.",
+      "en": "Cotton towels, bathrobes and home textile manufacturing.",
+      "sr": "Proizvodnja pamučnih peškira, bade-mantila i kućnog tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.deepandpure.com/resimler/baslik/1-1605788919.746381.jpg"
+  },
+  {
+    "name": "Erol Mutfak · Fırıntek",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Ateşbazveli Mah. Yazıcı Sok. No:35, Meram, Konya",
+    "phone": "+90 532 600 97 04",
+    "email": "info@firintek.com",
+    "website": "https://www.dogalgazlitasfirin.com.tr/",
+    "services": {
+      "tr": "Pide fırınları ve endüstriyel mutfak ekipmanları üretimi ve projelendirme.",
+      "en": "Pide ovens and industrial kitchen equipment manufacturing and planning.",
+      "sr": "Proizvodnja i projektovanje peći za pide i opreme za industrijske kuhinje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dogalgazlitasfirin.com.tr/panel/uploads/galleries_v/images/resim-galerisi/851x606/2790c4fa-a600-488c-9222-4044c7592909.jfif"
   }
 ]

@@ -57485,5 +57485,93 @@
         "source": "https://baglicareklam.com/kutu-harf-tabela-uygulamalari/"
       }
     ]
+  },
+  "enka plastik|enkaplastik.net": {
+    "kind": "project",
+    "source": "https://enkaplastik.net/enka/kurumsal/2",
+    "photos": [
+      {
+        "src": "https://enkaplastik.net/images/menus/3839960419985300.jpg",
+        "source": "https://enkaplastik.net/enka/kurumsal/2"
+      },
+      {
+        "src": "https://enkaplastik.net/images/menus/3839624329746300.jpg",
+        "source": "https://enkaplastik.net/enka/uretim-tesisimiz/3"
+      },
+      {
+        "src": "https://enkaplastik.net/images/menus/3839666506731600.jpg",
+        "source": "https://enkaplastik.net/enka/uretim-tesisimiz/3"
+      },
+      {
+        "src": "https://enkaplastik.net/images/menus/3839683518983000.jpg",
+        "source": "https://enkaplastik.net/enka/uretim-tesisimiz/3"
+      },
+      {
+        "src": "https://enkaplastik.net/images/menus/3840976073040500.jpg",
+        "source": "https://enkaplastik.net/enka/kurumsal/2"
+      }
+    ]
+  },
+  "feha plastik|fehaplastik.com": {
+    "kind": "product",
+    "source": "https://fehaplastik.com/galeri",
+    "photos": [
+      {
+        "src": "https://fehaplastik.com/images/galeri/Feha-Plastik-Gorseller_2.jpg",
+        "source": "https://fehaplastik.com/galeri"
+      }
+    ]
+  },
+  "ekinci tente|ekincitente.com": {
+    "kind": "project",
+    "source": "https://www.ekincitente.com/",
+    "photos": [
+      {
+        "src": "https://www.ekincitente.com/files/1562586643.jpg",
+        "source": "https://www.ekincitente.com/"
+      },
+      {
+        "src": "https://www.ekincitente.com/files/1593283187.jpg",
+        "source": "https://www.ekincitente.com/"
+      },
+      {
+        "src": "https://www.ekincitente.com/files/1562586601.jpg",
+        "source": "https://www.ekincitente.com/"
+      },
+      {
+        "src": "https://www.ekincitente.com/files/mini-klup-kapatma_76_1562412230.jpg",
+        "source": "https://www.ekincitente.com/"
+      }
+    ]
+  },
+  "ogul battaniye|ogulbattaniye.com": {
+    "kind": "project",
+    "source": "https://www.ogulbattaniye.com/hakkinda/",
+    "photos": [
+      {
+        "src": "https://www.ogulbattaniye.com/wp-content/uploads/2022/09/hakkinda-yazisi-gorsel-1024x868.jpg",
+        "source": "https://www.ogulbattaniye.com/hakkinda/"
+      }
+    ]
+  },
+  "deep & pure tekstil|deepandpure.com": {
+    "kind": "product",
+    "source": "https://www.deepandpure.com/",
+    "photos": [
+      {
+        "src": "https://www.deepandpure.com/resimler/baslik/1-1605788919.746381.jpg",
+        "source": "https://www.deepandpure.com/"
+      }
+    ]
+  },
+  "erol mutfak · firintek|dogalgazlitasfirin.com.tr": {
+    "kind": "project",
+    "source": "https://www.dogalgazlitasfirin.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.dogalgazlitasfirin.com.tr/panel/uploads/galleries_v/images/resim-galerisi/851x606/2790c4fa-a600-488c-9222-4044c7592909.jfif",
+        "source": "https://www.dogalgazlitasfirin.com.tr/foto-galeri"
+      }
+    ]
   }
 }
