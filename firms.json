@@ -47549,5 +47549,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ikargoexpress.com/tema/nakliyat/uploads/fotogaleri/kapak/kucuk/1032015171858.jpg"
+  },
+  {
+    "name": "Yıl-San",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Büsan Özel OSB Kenitra Cad. No:11/A, Karatay, Konya",
+    "phone": "+90 332 238 42 72",
+    "email": "yilsan@yil-san.com",
+    "website": "https://www.yil-san.com/",
+    "services": {
+      "tr": "Manuel ve akülü tekerlekli sandalye, yürüme yardımcıları ve hasta yatağı ekipmanları.",
+      "en": "Manual and powered wheelchairs, walking aids and patient bed equipment.",
+      "sr": "Ručna i električna invalidska kolica, pomagala za hodanje i oprema za bolničke krevete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yil-san.com/upload/galeri/buyuk/resim_30.jpg"
+  },
+  {
+    "name": "Karaefe Door",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. 10726 Sok. No:25, Karatay, Konya",
+    "phone": "+90 507 875 47 43",
+    "email": "karaefedoor@gmail.com",
+    "website": "https://karaefedoor.com/",
+    "services": {
+      "tr": "Melamin, lake, PVC ve panel iç kapı imalatı.",
+      "en": "Manufacture of melamine, lacquered, PVC and panel interior doors.",
+      "sr": "Proizvodnja unutrašnjih vrata od melamina, lakiranih, PVC i panel vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karaefedoor.com/upload/glr/karaefedoor_kapak.webp"
+  },
+  {
+    "name": "Yiğit Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Çınar Mah. 6/2C Sok. No:6B, Bağcılar, İstanbul",
+    "phone": "+90 537 416 22 38",
+    "email": "cinarkapi350@gmail.com",
+    "website": "https://yigitkapi.com.tr/",
+    "services": {
+      "tr": "Amerikan, lake, melamin ve çelik kapı imalatı ve montajı.",
+      "en": "Manufacture and installation of American-panel, lacquered, melamine and steel doors.",
+      "sr": "Proizvodnja i ugradnja panel, lakiranih, melaminskih i čeličnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yigitkapi.com.tr/assets/images/uploads/gallery/gallery_1784561158_808693e7fa06255ef3e15a91daed9714.jpeg"
+  },
+  {
+    "name": "Kaba Mühendislik · Otomatik Kapı Dünyası",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Parseller Mah. Karadeniz Cad. No:110/A, Ümraniye, İstanbul",
+    "phone": "+90 216 425 54 05",
+    "email": "info@kaba.com.tr",
+    "website": "https://otomatikkapidunyasi.com/",
+    "services": {
+      "tr": "Otomatik kayar, döner ve kanatlı kapı sistemleri satış, montaj ve servisi.",
+      "en": "Sales, installation and service of automatic sliding, revolving and swing doors.",
+      "sr": "Prodaja, montaža i servis automatskih kliznih, rotirajućih i krilnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://otomatikkapidunyasi.com/foto-galeri/fotolar/Teleskopik-Kayar-Kapi_2.jpg"
+  },
+  {
+    "name": "Çiğdemler Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB Mah. 1468 Cad. 2239 Sok. No:11, Yenimahalle, Ankara",
+    "phone": "+90 312 394 78 71",
+    "email": "info@cigdemler.com.tr",
+    "website": "https://www.cigdemler.com.tr/",
+    "services": {
+      "tr": "Alçak gerilim dağıtım, kompanzasyon ve özel üretim elektrik panoları.",
+      "en": "Low-voltage distribution, power-factor correction and custom electrical panels.",
+      "sr": "Niskonaponski razvodni, kompenzacioni i namenski elektro ormari."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cigdemler.com.tr/wp-content/uploads/2023/03/SIVA-USTU-SAC-TABLOLAR.png"
+  },
+  {
+    "name": "Şahmer Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Madenler Mah. Fetih Sok., Ümraniye, İstanbul",
+    "phone": "+90 216 672 46 37",
+    "email": "info@sahmerahsap.com",
+    "website": "https://sahmerahsap.com/",
+    "services": {
+      "tr": "Ahşap mobilya imalatı, panel ebatlama ve CNC işleme.",
+      "en": "Wooden furniture manufacturing, panel sizing and CNC processing.",
+      "sr": "Proizvodnja drvenog nameštaja, krojenje ploča i CNC obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sahmerahsap.com/wp-content/uploads/2024/06/vektor5.pdf-6.png"
+  },
+  {
+    "name": "Özbek Metal",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Kaynarca Mah. Bahattin Veled Cad. No:15A, Pendik, İstanbul",
+    "phone": "+90 532 725 38 42",
+    "email": "teklif@ozbekmetal.com",
+    "website": "https://ozbekmetal.com/",
+    "services": {
+      "tr": "Demir doğrama, bahçe kapısı, korkuluk ve çelik konstrüksiyon imalatı.",
+      "en": "Ironwork, garden gates, railings and steel construction.",
+      "sr": "Bravarski radovi, dvorišne kapije, ograde i čelične konstrukcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozbekmetal.com/img/bahce-kapisi.jpg"
+  },
+  {
+    "name": "Baydağ Demir",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Tekirdağ",
+    "district": "Süleymanpaşa",
+    "location": "Karadeniz Mah. Dumansız Sok., Süleymanpaşa, Tekirdağ",
+    "phone": "+90 534 874 87 13",
+    "email": "",
+    "website": "https://baydagdemir.com.tr/",
+    "services": {
+      "tr": "Çelik konstrüksiyon, çatı, ferforje ve demir doğrama işleri.",
+      "en": "Steel structures, roofing, wrought-iron and metal fabrication.",
+      "sr": "Čelične konstrukcije, krovovi, kovano gvožđe i bravarski radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baydagdemir.com.tr/_next/image?url=%2Fprojects%2Fafter%2Fcelik-konstruksiyon.jpg&w=3840&q=75"
+  },
+  {
+    "name": "Bağlıca Reklam · Huzur Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Ankara",
+    "district": "Etimesgut",
+    "location": "Elvan Mah. İstasyon Cad. No:247/8, Etimesgut, Ankara",
+    "phone": "+90 312 226 56 75",
+    "email": "",
+    "website": "https://baglicareklam.com/",
+    "services": {
+      "tr": "Kutu harf tabela, dijital baskı, totem ve vinil reklam uygulamaları.",
+      "en": "Channel-letter signs, digital printing, totem and vinyl advertising.",
+      "sr": "Reljefna reklamna slova, digitalna štampa, totemi i vinil reklame."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baglicareklam.com/wp-content/uploads/2022/10/www.baglicareklam.com-wp-reklam-8-680x380.jpeg"
   }
 ]

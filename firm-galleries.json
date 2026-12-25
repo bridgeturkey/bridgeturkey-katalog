@@ -57323,5 +57323,167 @@
         "source": "https://ikargoexpress.com/foto-galeri.html"
       }
     ]
+  },
+  "yil-san|yil-san.com": {
+    "kind": "product",
+    "source": "https://www.yil-san.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.yil-san.com/upload/galeri/buyuk/resim_30.jpg",
+        "source": "https://www.yil-san.com/foto-galeri"
+      },
+      {
+        "src": "https://www.yil-san.com/upload/galeri/buyuk/resim_37.jpg",
+        "source": "https://www.yil-san.com/foto-galeri"
+      },
+      {
+        "src": "https://www.yil-san.com/upload/galeri/buyuk/resim_35.jpg",
+        "source": "https://www.yil-san.com/foto-galeri"
+      }
+    ]
+  },
+  "karaefe door|karaefedoor.com": {
+    "kind": "project",
+    "source": "https://karaefedoor.com/galeri",
+    "photos": [
+      {
+        "src": "https://karaefedoor.com/upload/glr/karaefedoor_kapak.webp",
+        "source": "https://karaefedoor.com/galeri"
+      },
+      {
+        "src": "https://karaefedoor.com/upload/glr/karaefedoor1.jpg",
+        "source": "https://karaefedoor.com/galeri"
+      },
+      {
+        "src": "https://karaefedoor.com/upload/glr/karaefedoor5.jpg",
+        "source": "https://karaefedoor.com/galeri"
+      },
+      {
+        "src": "https://karaefedoor.com/upload/glr/karaefedoor10.jpg",
+        "source": "https://karaefedoor.com/galeri"
+      }
+    ]
+  },
+  "yigit kapi|yigitkapi.com.tr": {
+    "kind": "product",
+    "source": "https://yigitkapi.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://yigitkapi.com.tr/assets/images/uploads/gallery/gallery_1784561158_808693e7fa06255ef3e15a91daed9714.jpeg",
+        "source": "https://yigitkapi.com.tr/galeri"
+      }
+    ]
+  },
+  "kaba muhendislik · otomatik kapi dunyasi|otomatikkapidunyasi.com": {
+    "kind": "project",
+    "source": "https://otomatikkapidunyasi.com/video-galerisi.php",
+    "photos": [
+      {
+        "src": "https://otomatikkapidunyasi.com/foto-galeri/fotolar/Teleskopik-Kayar-Kapi_2.jpg",
+        "source": "https://otomatikkapidunyasi.com/video-galerisi.php"
+      },
+      {
+        "src": "https://otomatikkapidunyasi.com/foto-galeri/fotolar/Yana-kayar-fotoselli-cam-kapi-75.jpg",
+        "source": "https://otomatikkapidunyasi.com/video-galerisi.php"
+      },
+      {
+        "src": "https://otomatikkapidunyasi.com/foto-galeri/fotolar/Yana-kayar-fotoselli-cam-kapi-120.jpg",
+        "source": "https://otomatikkapidunyasi.com/video-galerisi.php"
+      },
+      {
+        "src": "https://otomatikkapidunyasi.com/foto-galeri/fotolar/i-Motion-1301-Otomatik-Kanat-Acma-Mekanizmasi-27.jpg",
+        "source": "https://otomatikkapidunyasi.com/video-galerisi.php"
+      },
+      {
+        "src": "https://otomatikkapidunyasi.com/foto-galeri/fotolar/ince-profilli-doner-kapi-5.jpg",
+        "source": "https://otomatikkapidunyasi.com/video-galerisi.php"
+      },
+      {
+        "src": "https://otomatikkapidunyasi.com/foto-galeri/fotolar/Kucuk-capli-klasik-doner-kapi-48.jpg",
+        "source": "https://otomatikkapidunyasi.com/video-galerisi.php"
+      }
+    ]
+  },
+  "cigdemler enerji|cigdemler.com.tr": {
+    "kind": "product",
+    "source": "https://www.cigdemler.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.cigdemler.com.tr/wp-content/uploads/2023/03/SIVA-USTU-SAC-TABLOLAR.png",
+        "source": "https://www.cigdemler.com.tr/"
+      }
+    ]
+  },
+  "sahmer ahsap|sahmerahsap.com": {
+    "kind": "project",
+    "source": "https://sahmerahsap.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://sahmerahsap.com/wp-content/uploads/2024/06/vektor5.pdf-6.png",
+        "source": "https://sahmerahsap.com/hakkimizda/"
+      },
+      {
+        "src": "https://sahmerahsap.com/wp-content/uploads/2024/06/vektor5.pdf-7.png",
+        "source": "https://sahmerahsap.com/hakkimizda/"
+      }
+    ]
+  },
+  "ozbek metal|ozbekmetal.com": {
+    "kind": "project",
+    "source": "https://ozbekmetal.com/#galeri",
+    "photos": [
+      {
+        "src": "https://ozbekmetal.com/img/bahce-kapisi.jpg",
+        "source": "https://ozbekmetal.com/#galeri"
+      },
+      {
+        "src": "https://ozbekmetal.com/img/celik-konstruksiyon.jpg",
+        "source": "https://ozbekmetal.com/#galeri"
+      },
+      {
+        "src": "https://ozbekmetal.com/img/korkuluk.jpg",
+        "source": "https://ozbekmetal.com/#galeri"
+      },
+      {
+        "src": "https://ozbekmetal.com/img/merdiven.jpg",
+        "source": "https://ozbekmetal.com/#galeri"
+      }
+    ]
+  },
+  "baydag demir|baydagdemir.com.tr": {
+    "kind": "project",
+    "source": "https://baydagdemir.com.tr/#projects",
+    "photos": [
+      {
+        "src": "https://baydagdemir.com.tr/_next/image?url=%2Fprojects%2Fafter%2Fcelik-konstruksiyon.jpg&w=3840&q=75",
+        "source": "https://baydagdemir.com.tr/#projects"
+      },
+      {
+        "src": "https://baydagdemir.com.tr/_next/image?url=%2Fprojects%2Fafter%2Fcelik-konstruksiyon-iskelet.jpg&w=3840&q=75",
+        "source": "https://baydagdemir.com.tr/#projects"
+      },
+      {
+        "src": "https://baydagdemir.com.tr/_next/image?url=%2Fprojects%2Fafter%2Fbahce-kapisi.jpg&w=3840&q=75",
+        "source": "https://baydagdemir.com.tr/#projects"
+      }
+    ]
+  },
+  "baglica reklam · huzur reklam|baglicareklam.com": {
+    "kind": "project",
+    "source": "https://baglicareklam.com/kutu-harf-tabela-uygulamalari/",
+    "photos": [
+      {
+        "src": "https://baglicareklam.com/wp-content/uploads/2022/10/www.baglicareklam.com-wp-reklam-8-680x380.jpeg",
+        "source": "https://baglicareklam.com/kutu-harf-tabela-uygulamalari/"
+      },
+      {
+        "src": "https://baglicareklam.com/wp-content/uploads/2018/06/20180516_184230-845x684-680x380.jpg",
+        "source": "https://baglicareklam.com/kutu-harf-tabela-uygulamalari/"
+      },
+      {
+        "src": "https://baglicareklam.com/wp-content/uploads/2019/07/WhatsApp-Image-2019-07-12-at-20.10.19-e1665074338115-680x380.jpeg",
+        "source": "https://baglicareklam.com/kutu-harf-tabela-uygulamalari/"
+      }
+    ]
   }
 }
