@@ -58617,5 +58617,127 @@
         "source": "https://ekertransport.com.tr/"
       }
     ]
+  },
+  "kapp mutfak|kapp.com.tr": {
+    "kind": "project",
+    "source": "https://kapp.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://kapp.com.tr/uploads/images/editor/be2c31a992fd00cc34fd2fe474dfe9411737363875.jpg",
+        "source": "https://kapp.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://kapp.com.tr/uploads/images/editor/7b7566341a6a7ec47cc7fe97764839c31737364387.jpg",
+        "source": "https://kapp.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "garden yapi|gardenyapi.com": {
+    "kind": "project",
+    "source": "https://www.gardenyapi.com/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://www.gardenyapi.com/uploads/thumb/kayseri--cam-tavan-kis-bahcesi.jpg",
+        "source": "https://www.gardenyapi.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://www.gardenyapi.com/uploads/thumb/sultanahmet-otomatik-pergola.jpeg",
+        "source": "https://www.gardenyapi.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://www.gardenyapi.com/uploads/thumb/kayseri-cam-tavan-ve-zip-perde.jpg",
+        "source": "https://www.gardenyapi.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://www.gardenyapi.com/uploads/thumb/rolling-roof-sistem-acilir-kapanir-aluminyum-cati.jpg",
+        "source": "https://www.gardenyapi.com/tamamlanan-projeler"
+      }
+    ]
+  },
+  "ozbek pergola|ozbekpergola.com.tr": {
+    "kind": "project",
+    "source": "https://www.ozbekpergola.com.tr/referanslar/",
+    "photos": [
+      {
+        "src": "https://www.ozbekpergola.com.tr/wp-content/uploads/2025/12/1-5-1.webp",
+        "source": "https://www.ozbekpergola.com.tr/referanslar/"
+      },
+      {
+        "src": "https://www.ozbekpergola.com.tr/wp-content/uploads/2025/12/1-7-1.webp",
+        "source": "https://www.ozbekpergola.com.tr/referanslar/"
+      },
+      {
+        "src": "https://www.ozbekpergola.com.tr/wp-content/uploads/2025/12/1-11-scaled.webp",
+        "source": "https://www.ozbekpergola.com.tr/referanslar/"
+      },
+      {
+        "src": "https://www.ozbekpergola.com.tr/wp-content/uploads/2025/12/1-13-scaled.webp",
+        "source": "https://www.ozbekpergola.com.tr/referanslar/"
+      }
+    ]
+  },
+  "ozisik cadir ve branda|ozisikcadir.com": {
+    "kind": "project",
+    "source": "https://www.ozisikcadir.com/",
+    "photos": [
+      {
+        "src": "https://www.ozisikcadir.com/_dir/site_web/resimler/min_2024-11-08_17-20-25.webp",
+        "source": "https://www.ozisikcadir.com/"
+      },
+      {
+        "src": "https://www.ozisikcadir.com/_dir/site_web/resimler/min_2024-11-08_17-09-01.webp",
+        "source": "https://www.ozisikcadir.com/"
+      },
+      {
+        "src": "https://www.ozisikcadir.com/_dir/site_web/resimler/min_tunel-kalip-perdesi-2024-11-08-043423-39.jpg",
+        "source": "https://www.ozisikcadir.com/"
+      }
+    ]
+  },
+  "mms mobilya|mmsmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://www.mmsmobilya.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.mmsmobilya.com.tr/media/nxadehrh/magaza.webp",
+        "source": "https://www.mmsmobilya.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "karakalem reklam|karakalemreklam.com": {
+    "kind": "project",
+    "source": "https://karakalemreklam.com/",
+    "photos": [
+      {
+        "src": "https://karakalemreklam.com/trex/assets/img/hizmetler/2131024545.jpg",
+        "source": "https://karakalemreklam.com/"
+      },
+      {
+        "src": "https://karakalemreklam.com/trex/assets/img/genel/paralax.webp",
+        "source": "https://karakalemreklam.com/"
+      }
+    ]
+  },
+  "mavili elektronik|mavili.com.tr": {
+    "kind": "project",
+    "source": "https://mavili.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://mavili.com.tr/wp-content/uploads/2023/02/SMT_Genel_3-scaled-e1677668255479-1024x577.jpg",
+        "source": "https://mavili.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://mavili.com.tr/wp-content/uploads/2023/02/SMT-Yatay_1-scaled-e1677662758757-1024x593.jpg",
+        "source": "https://mavili.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://mavili.com.tr/wp-content/uploads/2023/02/Ruzgar-Tuneli_Genis-Aci-scaled-e1677662747229-1024x654.jpg",
+        "source": "https://mavili.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://mavili.com.tr/wp-content/uploads/2023/02/EMC-Odasi_Acik-Kapi-scaled-e1677662697457-1024x581.jpg",
+        "source": "https://mavili.com.tr/hakkimizda/"
+      }
+    ]
   }
 }

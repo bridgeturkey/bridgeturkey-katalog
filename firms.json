@@ -48889,5 +48889,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ekertransport.com.tr/wp-content/uploads/2023/05/Slayt5-3s.jpg"
+  },
+  {
+    "name": "Kapp Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "29 Ekim Mah. Kuşçu Cad. No:11, Yazıbaşı, Torbalı, İzmir",
+    "phone": "+90 850 441 52 77",
+    "email": "kapp@kapp.com.tr",
+    "website": "https://kapp.com.tr/",
+    "services": {
+      "tr": "Profesyonel mutfak, pişirme, hazırlık ve servis ekipmanları imalatı.",
+      "en": "Manufacture of professional cooking, preparation and serving equipment.",
+      "sr": "Proizvodnja profesionalne opreme za kuvanje, pripremu i serviranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kapp.com.tr/uploads/images/editor/be2c31a992fd00cc34fd2fe474dfe9411737363875.jpg"
+  },
+  {
+    "name": "Garden Yapı",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "Marmara Sanayi Sitesi, İkitelli, Küçükçekmece, İstanbul",
+    "phone": "+90 533 359 34 66",
+    "email": "info@gardenyapi.com",
+    "website": "https://www.gardenyapi.com/",
+    "services": {
+      "tr": "Kış bahçesi, pergola, açılır tavan ve cam sistemleri.",
+      "en": "Winter gardens, pergolas, retractable roofs and glazing systems.",
+      "sr": "Zimske bašte, pergole, pokretni krovovi i stakleni sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gardenyapi.com/uploads/thumb/kayseri--cam-tavan-kis-bahcesi.jpg"
+  },
+  {
+    "name": "Özbek Pergola",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Karşıyaka Mah. Gazi Blv. No:175, Kepez, Antalya",
+    "phone": "+90 543 917 23 65",
+    "email": "ozbekpergolaoffice1453@gmail.com",
+    "website": "https://www.ozbekpergola.com.tr/",
+    "services": {
+      "tr": "Bioklimatik pergola, tente ve giyotin cam sistemleri imalatı ve montajı.",
+      "en": "Manufacture and installation of bioclimatic pergolas, awnings and vertical glazing.",
+      "sr": "Proizvodnja i montaža bioklimatskih pergola, tendi i vertikalnih staklenih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozbekpergola.com.tr/wp-content/uploads/2025/12/1-5-1.webp"
+  },
+  {
+    "name": "Özışık Çadır ve Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB Mah. 21. Cad. 1391. Sok. No:10, Yenimahalle, Ankara",
+    "phone": "+90 312 354 78 05",
+    "email": "ozisikcadir@hotmail.com",
+    "website": "https://www.ozisikcadir.com/",
+    "services": {
+      "tr": "Çadır, tente, makine brandası ve özel branda imalatı.",
+      "en": "Manufacture of tents, awnings, machinery covers and custom tarpaulins.",
+      "sr": "Proizvodnja šatora, tendi, cerada za mašine i cerada po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozisikcadir.com/_dir/site_web/resimler/min_2024-11-08_17-20-25.webp"
+  },
+  {
+    "name": "MMS Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "100. Yıl Mah., Merkez, Kütahya",
+    "phone": "+90 274 300 00 73",
+    "email": "mmsmobilya@hotmail.com",
+    "website": "https://www.mmsmobilya.com.tr/",
+    "services": {
+      "tr": "Genç odası, çocuk odası ve yatak-baza-başlık mobilyaları.",
+      "en": "Youth and children’s room furniture, beds, bases and headboards.",
+      "sr": "Nameštaj za omladinske i dečje sobe, kreveti, baze i uzglavlja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mmsmobilya.com.tr/media/nxadehrh/magaza.webp"
+  },
+  {
+    "name": "Karakalem Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Burmalı Mah. Millet Cad. No:50/2A, Uzun Çarşı Turunç Han İçi, Merkez, Afyonkarahisar",
+    "phone": "+90 545 545 45 15",
+    "email": "reklamkarakalem@hotmail.com",
+    "website": "https://karakalemreklam.com/",
+    "services": {
+      "tr": "Tabela, folyo ve dijital baskı, lazer kesim ve kutu harf uygulamaları.",
+      "en": "Signs, vinyl and digital printing, laser cutting and channel lettering.",
+      "sr": "Reklamne table, folije i digitalna štampa, lasersko sečenje i reljefna slova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karakalemreklam.com/trex/assets/img/hizmetler/2131024545.jpg"
+  },
+  {
+    "name": "Mavili Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "İnönü Mah. Gebze Plastikçiler OSB, Cumhuriyet Cad. No:68, Gebze, Kocaeli",
+    "phone": "+90 262 502 21 80",
+    "email": "mavili@mavili.com.tr",
+    "website": "https://mavili.com.tr/",
+    "services": {
+      "tr": "Yangın algılama ve alarm sistemleri üretimi.",
+      "en": "Manufacture of fire detection and alarm systems.",
+      "sr": "Proizvodnja sistema za detekciju požara i alarmiranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mavili.com.tr/wp-content/uploads/2023/02/SMT_Genel_3-scaled-e1677668255479-1024x577.jpg"
   }
 ]
