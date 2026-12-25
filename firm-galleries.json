@@ -57799,5 +57799,109 @@
         "source": "https://yesilce.com.tr/galeri/"
       }
     ]
+  },
+  "makea bilisim|makeabilisim.com": {
+    "kind": "project",
+    "source": "https://makeabilisim.com/about-us/",
+    "photos": [
+      {
+        "src": "https://makeabilisim.com/wp-content/mu-plugins/makea-r22/assets/781becd0a6826a95/bench-1440.webp",
+        "source": "https://makeabilisim.com/about-us/"
+      },
+      {
+        "src": "https://makeabilisim.com/wp-content/mu-plugins/makea-r22/assets/781becd0a6826a95/poster-1280.webp",
+        "source": "https://makeabilisim.com/about-us/"
+      }
+    ]
+  },
+  "computer life bilisim|computerlifebilisim.com": {
+    "kind": "project",
+    "source": "https://www.computerlifebilisim.com/",
+    "photos": [
+      {
+        "src": "https://www.computerlifebilisim.com/images/bakim.jpg",
+        "source": "https://www.computerlifebilisim.com/"
+      },
+      {
+        "src": "https://www.computerlifebilisim.com/_next/image?url=%2Fimages%2Fbga_reballing_stansil_kalip.webp&w=3840&q=75",
+        "source": "https://www.computerlifebilisim.com/"
+      },
+      {
+        "src": "https://www.computerlifebilisim.com/_next/image?url=%2Fimages%2Flaptop_fan_temizligi_ve_heatsink.webp&w=3840&q=75",
+        "source": "https://www.computerlifebilisim.com/"
+      }
+    ]
+  },
+  "numlook bilisim|numlook.com.tr": {
+    "kind": "project",
+    "source": "https://numlook.com.tr/iletisim.php",
+    "photos": [
+      {
+        "src": "https://numlook.com.tr/assets/images/dukkan-cephe.avif",
+        "source": "https://numlook.com.tr/iletisim.php"
+      },
+      {
+        "src": "https://numlook.com.tr/assets/sahadan/fanli-rack-kabinet.webp",
+        "source": "https://numlook.com.tr/"
+      }
+    ]
+  },
+  "sos teknoloji|sosyazilim.com.tr": {
+    "kind": "project",
+    "source": "https://www.sosyazilim.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://www.sosyazilim.com.tr/uploads/projeler/9d483405019cdf9b.webp",
+        "source": "https://www.sosyazilim.com.tr/projeler"
+      },
+      {
+        "src": "https://www.sosyazilim.com.tr/uploads/projeler/741917e96a54a9f5.webp",
+        "source": "https://www.sosyazilim.com.tr/projeler"
+      },
+      {
+        "src": "https://www.sosyazilim.com.tr/uploads/projeler/2643746d1ba3385b.webp",
+        "source": "https://www.sosyazilim.com.tr/projeler"
+      },
+      {
+        "src": "https://www.sosyazilim.com.tr/uploads/projeler/b185f6513e4cf007.webp",
+        "source": "https://www.sosyazilim.com.tr/projeler"
+      }
+    ]
+  },
+  "ak reklam · trabzon|akreklam.com": {
+    "kind": "project",
+    "source": "https://www.akreklam.com/",
+    "photos": [
+      {
+        "src": "https://www.akreklam.com/upload/slider55.jpg",
+        "source": "https://www.akreklam.com/"
+      },
+      {
+        "src": "https://www.akreklam.com/upload/resimler/h3.jpg",
+        "source": "https://www.akreklam.com/projeler"
+      },
+      {
+        "src": "https://www.akreklam.com/upload/resimler/h2.jpg",
+        "source": "https://www.akreklam.com/galeri"
+      },
+      {
+        "src": "https://www.akreklam.com/upload/resimler/h1.jpg",
+        "source": "https://www.akreklam.com/"
+      }
+    ]
+  },
+  "araz reklam|arazreklam.com": {
+    "kind": "project",
+    "source": "https://www.arazreklam.com/referanslar",
+    "photos": [
+      {
+        "src": "https://www.arazreklam.com/wp-content/uploads/1-4.jpeg",
+        "source": "https://www.arazreklam.com/referanslar"
+      },
+      {
+        "src": "https://www.arazreklam.com/wp-content/uploads/3.jpeg",
+        "source": "https://www.arazreklam.com/referanslar"
+      }
+    ]
   }
 }

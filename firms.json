@@ -48069,5 +48069,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://yesilce.com.tr/wp-content/uploads/2024/03/ef8e2998-ef9f-4614-bfd0-91c2d32ce7b6.jpg"
+  },
+  {
+    "name": "Makea Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Namık Kemal Mah. Tonguç Baba Cad. No:29C, Esenyurt, İstanbul",
+    "phone": "+90 531 367 31 50",
+    "email": "",
+    "website": "https://makeabilisim.com/",
+    "services": {
+      "tr": "Laptop ve bilgisayar teknik servis ve donanım desteği.",
+      "en": "Laptop and computer technical service and hardware support.",
+      "sr": "Servis laptopova i računara i tehnička podrška."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://makeabilisim.com/wp-content/mu-plugins/makea-r22/assets/781becd0a6826a95/bench-1440.webp"
+  },
+  {
+    "name": "Computer Life Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Soğuksu Mah. Toroslar Cad. No:8/B, Muratpaşa, Antalya",
+    "phone": "+90 242 410 60 99",
+    "email": "",
+    "website": "https://www.computerlifebilisim.com/",
+    "services": {
+      "tr": "Bilgisayar ve elektronik teknik servis, web ve yazılım çözümleri.",
+      "en": "Computer and electronics technical service, web and software solutions.",
+      "sr": "Servis računara i elektronike, veb i softverska rešenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.computerlifebilisim.com/images/bakim.jpg"
+  },
+  {
+    "name": "Numlook Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Fatih Mah. 1761 Sok. No:30/A, Bağcılar, İstanbul",
+    "phone": "+90 212 909 32 83",
+    "email": "info@numlook.com.tr",
+    "website": "https://numlook.com.tr/",
+    "services": {
+      "tr": "Bilgisayar teknik destek, ağ kurulumu ve güvenlik sistemleri.",
+      "en": "Computer technical support, network installation and security systems.",
+      "sr": "Tehnička podrška za računare, instalacija mreže i bezbednosni sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://numlook.com.tr/assets/images/dukkan-cephe.avif"
+  },
+  {
+    "name": "SOS Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Mehmet Akif Mah. 45016. Sok. No:3/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 538 227 97 00",
+    "email": "info@sosyazilim.com.tr",
+    "website": "https://www.sosyazilim.com.tr/",
+    "services": {
+      "tr": "Barkodlu satış ve stok yazılımı, ağ altyapısı, kamera ve güvenlik sistemleri.",
+      "en": "Barcode sales and inventory software, network infrastructure, cameras and security systems.",
+      "sr": "Softver za prodaju i zalihe, mrežna infrastruktura, kamere i bezbednosni sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sosyazilim.com.tr/uploads/projeler/9d483405019cdf9b.webp"
+  },
+  {
+    "name": "Ak Reklam · Trabzon",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Trabzon",
+    "district": "Ortahisar",
+    "location": "Ortahisar, Trabzon",
+    "phone": "+90 530 132 74 77",
+    "email": "bilgi@akreklam.com",
+    "website": "https://www.akreklam.com/",
+    "services": {
+      "tr": "Açık hava reklamcılığı, tabela, dijital baskı ve reklam uygulamaları.",
+      "en": "Outdoor advertising, signage, digital printing and advertising installations.",
+      "sr": "Spoljno oglašavanje, reklame, digitalna štampa i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akreklam.com/upload/slider55.jpg"
+  },
+  {
+    "name": "Araz Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Meydan Mah. 39033 Sok. No:3/A, Seyhan, Adana",
+    "phone": "+90 322 432 91 90",
+    "email": "info@arazreklam.com",
+    "website": "https://www.arazreklam.com/",
+    "services": {
+      "tr": "Tabela, dijital baskı, araç ve cephe reklam uygulamaları.",
+      "en": "Signage, digital printing, vehicle and facade advertising installations.",
+      "sr": "Reklamne table, digitalna štampa, reklame na vozilima i fasadama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.arazreklam.com/wp-content/uploads/1-4.jpeg"
   }
 ]
