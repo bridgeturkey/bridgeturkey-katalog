@@ -50509,5 +50509,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://zazatour.com/uploads/gallery/20261216-b71199f1.jpg"
+  },
+  {
+    "name": "Hanedan Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Yakuplu Mah. Beysan Sanayi Sitesi Birlik Cad. Emek Sok. Yayıncılar İş Merkezi No:32 İç Kapı No:16, Beylikdüzü, İstanbul",
+    "phone": "+90 212 567 88 03",
+    "email": "info@hanedanendustriyel.com",
+    "website": "https://www.hanedanendustriyel.com/",
+    "services": {
+      "tr": "Bakır ocakbaşı, çay kazanı ve endüstriyel mutfak ekipmanları imalatı.",
+      "en": "Manufacture of copper grills, tea boilers and commercial kitchen equipment.",
+      "sr": "Proizvodnja bakarnih roštilja, aparata za čaj i profesionalne kuhinjske opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hanedanendustriyel.com/wp-content/uploads/2026/09/hanedan-endustriyel-kurumsal-1.webp"
+  },
+  {
+    "name": "Anka Bakır ve Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İOSB Mah. Çevre Sanayi Sitesi 6. Blok No:22-24, Başakşehir, İstanbul",
+    "phone": "+90 212 302 54 55",
+    "email": "info@ankamutfak.com",
+    "website": "https://ankamutfak.com/",
+    "services": {
+      "tr": "Bakır mutfak ürünleri, çay kazanları ve profesyonel servis ekipmanları.",
+      "en": "Copper cookware, tea boilers and commercial serving equipment.",
+      "sr": "Bakarno posuđe, aparati za čaj i profesionalna oprema za serviranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ankamutfak.com/Dosyalar/UrunResim/bakir-pro-plus-hibrit-smart-4-demlikli_17051.jpg"
+  },
+  {
+    "name": "Chromer Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Zeytinburnu, İstanbul",
+    "phone": "+90 212 483 00 51",
+    "email": "info@chromermutfak.com",
+    "website": "https://chromermutfak.com/",
+    "services": {
+      "tr": "Paslanmaz mutfak ekipmanları ve endüstriyel mutfak projeleri.",
+      "en": "Stainless steel equipment and commercial kitchen installations.",
+      "sr": "Oprema od nerđajućeg čelika i profesionalne kuhinjske instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://chromermutfak.com/wp-content/uploads/2022/03/endustriyel-mutfak-urunleri-13.jpg"
+  },
+  {
+    "name": "Nursal Çelik",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Beyoğlu",
+    "location": "Bahriye Cad. No:123/A, Kasımpaşa, Beyoğlu, İstanbul",
+    "phone": "+90 212 361 63 33",
+    "email": "info@nursal.com.tr",
+    "website": "https://www.nursal.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak, teşhir üniteleri ve soğuk oda sistemleri.",
+      "en": "Commercial kitchens, display units and cold room systems.",
+      "sr": "Profesionalne kuhinje, vitrine i rashladne komore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nursal.com.tr/wp-content/uploads/2017/01/slider01.jpg"
+  },
+  {
+    "name": "Haktanlar Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Ulus Mah. Vatan Cad. No:61/A, Gebze, Kocaeli",
+    "phone": "+90 542 552 11 52",
+    "email": "info@haktanlar.com.tr",
+    "website": "https://haktanlar.com.tr/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk, garaj ve panjur sistemleri.",
+      "en": "Automatic doors, shutters, garage doors and roller shutters.",
+      "sr": "Automatska vrata, rolo i garažna vrata i roletne."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://haktanlar.com.tr/images/urunler/kepenk-4.png"
+  },
+  {
+    "name": "Batı Metal Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "1. Oruçgazi Mah. Altay Cad. No:41, Karesi, Balıkesir",
+    "phone": "+90 533 335 09 50",
+    "email": "",
+    "website": "https://batimetal.com/",
+    "services": {
+      "tr": "Otomatik kepenk, geçiş sistemleri ve garaj kapısı uygulamaları.",
+      "en": "Automatic shutters, access systems and garage door installations.",
+      "sr": "Ugradnja automatskih rolo vrata, prolaznih sistema i garažnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://firma.balikesir.com/batimetal/Images/Loop/loop-3036.jpg"
+  },
+  {
+    "name": "Cenap PVC ve Panjur",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İzmir",
+    "district": "Karşıyaka",
+    "location": "16620 Sok. No:82/A, Karşıyaka, İzmir",
+    "phone": "+90 552 345 85 23",
+    "email": "cenapvc@gmail.com",
+    "website": "https://www.izmirpanjursistemleri.com/",
+    "services": {
+      "tr": "PVC pencere, alüminyum doğrama, panjur ve cam balkon imalat ve montajı.",
+      "en": "Manufacture and installation of PVC windows, aluminium frames, shutters and balcony glazing.",
+      "sr": "Izrada i montaža PVC prozora, aluminijumskih profila, roletni i zastakljivanja balkona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.izmirpanjursistemleri.com/wp-content/gallery/projelerimiz/otomatik-panjur-izmir.jpg"
+  },
+  {
+    "name": "Önerpen Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Giresun",
+    "district": "Görele",
+    "location": "Sayfiye Mah. Fevzi Çakmak Cad. No:77/B, Görele, Giresun",
+    "phone": "+90 543 805 00 35",
+    "email": "onerpenyapi@gmail.com",
+    "website": "https://onerpen.com/",
+    "services": {
+      "tr": "PVC doğrama, cam balkon ve alüminyum sistemleri uygulamaları.",
+      "en": "PVC frames, balcony glazing and aluminium system installations.",
+      "sr": "Ugradnja PVC stolarije, zastakljivanja balkona i aluminijumskih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://onerpen.com/images/1_files/cam_balkon/cambalkon1.jpeg"
   }
 ]
