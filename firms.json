@@ -53449,5 +53449,25 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/ordu-7_sayfa_g25_1599x890_n7kf72kC.jpg"
+  },
+  {
+    "name": "Alioğlu Catering",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "İstanbul",
+    "district": "Avcılar",
+    "location": "Cihangir Mah. Sanayi Sok. No:6, Avcılar, İstanbul",
+    "phone": "+90 212 422 20 20",
+    "email": "info@alioglugida.com",
+    "website": "https://alioglucatering.com/",
+    "services": {
+      "tr": "Kurumsal yemek üretimi, taşıma yemek ve organizasyon catering hizmetleri.",
+      "en": "Corporate meal production, delivered meals and event catering.",
+      "sr": "Priprema obroka za kompanije, dostava hrane i ketering za događaje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alioglucatering.com/assets/organizasyon/acik-bufe.jpg"
   }
 ]

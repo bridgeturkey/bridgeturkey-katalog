@@ -63705,5 +63705,35 @@
         "source": "https://www.silalaboratuvar.com/foto-galeri"
       }
     ]
+  },
+  "alioglu catering|alioglucatering.com": {
+    "kind": "project",
+    "source": "https://alioglucatering.com/galeri/",
+    "photos": [
+      {
+        "src": "https://alioglucatering.com/assets/organizasyon/acik-bufe.jpg",
+        "source": "https://alioglucatering.com/galeri/"
+      },
+      {
+        "src": "https://alioglucatering.com/assets/gallery/photo-042.jpg",
+        "source": "https://alioglucatering.com/galeri/"
+      },
+      {
+        "src": "https://alioglucatering.com/assets/gallery/photo-179.jpg",
+        "source": "https://alioglucatering.com/galeri/"
+      },
+      {
+        "src": "https://alioglucatering.com/assets/gallery/photo-180.jpg",
+        "source": "https://alioglucatering.com/galeri/"
+      },
+      {
+        "src": "https://alioglucatering.com/assets/gallery/photo-182.jpg",
+        "source": "https://alioglucatering.com/galeri/"
+      },
+      {
+        "src": "https://alioglucatering.com/assets/organizasyon/kanepe-sunumu.jpg",
+        "source": "https://alioglucatering.com/galeri/"
+      }
+    ]
   }
 }
