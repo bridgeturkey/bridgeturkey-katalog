@@ -50949,5 +50949,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://komsa.com.tr/wp-content/uploads/2023/09/komsa-3-768x485.webp"
+  },
+  {
+    "name": "Biltekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bilecik",
+    "district": "Merkez",
+    "location": "Hürriyet 2. OSB Mah. 1. Cad. No:4, Merkez, Bilecik",
+    "phone": "+90 228 202 40 00",
+    "email": "info@biltekstil.com.tr",
+    "website": "https://biltekstil.com.tr/",
+    "services": {
+      "tr": "Perdelik ve döşemelik kumaş, dokuma, örme ve tekstil boyama üretimi.",
+      "en": "Curtain and upholstery fabrics, weaving, knitting and textile dyeing.",
+      "sr": "Proizvodnja tkanina za zavese i presvlake, tkanje, pletenje i bojenje tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://biltekstil.com.tr/images/hakkimizda.jpg"
+  },
+  {
+    "name": "Gül Krom",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Küçük Sanayi Sitesi 23. Cad. No:104, Merkez, Çorum",
+    "phone": "+90 364 234 57 85",
+    "email": "info@gulkrom.com",
+    "website": "https://gulkrom.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, açık büfe ve paslanmaz çelik mutfak ürünleri.",
+      "en": "Industrial kitchen equipment, buffet counters and stainless steel kitchen products.",
+      "sr": "Profesionalna kuhinjska oprema, bife pultovi i proizvodi od nerđajućeg čelika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulkrom.com/wp-content/uploads/adenya-otel-a%C3%A7%C4%B1k-b%C3%BCfe1.jpg"
+  },
+  {
+    "name": "Karaman Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Yeniyol Mah. Gazi Cad., Mahmut Akaydın İş Merkezi No:17 Kat:3/11, Merkez, Çorum",
+    "phone": "+90 364 213 42 13",
+    "email": "info@karamanlojistik.com.tr",
+    "website": "https://www.karamanlojistik.com.tr/",
+    "services": {
+      "tr": "Uluslararası karayolu, grupaj ve komple yük taşımacılığı.",
+      "en": "International road freight, groupage and full-load transport.",
+      "sr": "Međunarodni drumski, zbirni i kompletni teretni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karamanlojistik.com.tr/wp-content/uploads/2020/04/tir2.jpg"
+  },
+  {
+    "name": "Sebat Paslanmaz Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Küçük Sanayi 5. Cad., Merkez, Çorum",
+    "phone": "+90 364 666 19 66",
+    "email": "bilgi@sebatpaslanmaz.com",
+    "website": "https://sebatpaslanmaz.com/",
+    "services": {
+      "tr": "Paslanmaz çelik boru, profil, çubuk, sac ve alüminyum ürünlerin toptan tedariki.",
+      "en": "Wholesale supply of stainless steel pipes, profiles, bars, sheets and aluminium products.",
+      "sr": "Veleprodaja cevi, profila, šipki i limova od nerđajućeg čelika i aluminijumskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sebatpaslanmaz.com/images/galeri/magaza-otel-ev-urunleri-02.jpg"
+  },
+  {
+    "name": "Doğkar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Amasya",
+    "district": "Suluova",
+    "location": "Suluova OSB 6. Sok. No:2, Suluova, Amasya",
+    "phone": "+90 216 311 73 33",
+    "email": "info@dogkartextile.com",
+    "website": "https://dogkartextile.com/",
+    "services": {
+      "tr": "Hazır giyim dokuma ürünleri ve koleksiyon tasarımı; Suluova fabrikası.",
+      "en": "Woven ready-to-wear garment production and collection design; Suluova factory.",
+      "sr": "Proizvodnja tkane konfekcije i dizajn kolekcija; fabrika Suluova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dogkartextile.com/wp-content/uploads/2020/03/IMG_4693-1.jpg"
+  },
+  {
+    "name": "Ceylin Gül Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Amasya",
+    "district": "Merzifon",
+    "location": "Kümbet Hatun OSB Mah. 2. Bulvar, Merzifon, Amasya",
+    "phone": "+90 358 502 55 02",
+    "email": "",
+    "website": "https://ceylingul.com/",
+    "services": {
+      "tr": "Dokuma ve örme hazır giyim üretimi.",
+      "en": "Woven and knitted ready-to-wear garment manufacturing.",
+      "sr": "Proizvodnja tkane i pletene konfekcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ceylingul.com/wp-content/uploads/2021/11/amastatesis-scaled.jpg"
+  },
+  {
+    "name": "Üçpınar Elektrik Mühendislik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Gülistan Cad., Bayır Sanayi Sitesi No:120/1F, Karatay, Konya",
+    "phone": "+90 332 237 83 89",
+    "email": "satis@ucpinarmuhendislik.com.tr",
+    "website": "https://ucpinarmuhendislik.com.tr/",
+    "services": {
+      "tr": "Elektrik taahhüt, dağıtım panoları ve güneş enerjisi sistemleri projeleri.",
+      "en": "Electrical contracting, distribution panels and solar energy system projects.",
+      "sr": "Elektroinstalacije, distributivni paneli i projekti solarnih energetskih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ucpinarmuhendislik.com.tr/storage/referanslars/3LYW60MD2V_kurkar-dokum.webp"
+  },
+  {
+    "name": "Aksiyon Elektromekanik Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Rami Kışla Cad., Erciyes Emintaş Sanayi Sitesi Kat:1 No:166, Bayrampaşa, İstanbul",
+    "phone": "+90 212 493 22 42",
+    "email": "aksiyon@aksiyonpano.com.tr",
+    "website": "https://aksiyonpano.com.tr/",
+    "services": {
+      "tr": "Elektrik panosu imalatı ve montajı, dikili tip, duvar tipi ve paslanmaz pano çözümleri.",
+      "en": "Electrical panel manufacture and installation, floor-standing, wall-mounted and stainless steel panels.",
+      "sr": "Proizvodnja i montaža električnih ormara, podnih, zidnih i ormara od nerđajućeg čelika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aksiyonpano.com.tr/assets/images/galeri/20140614_161016.jpg"
+  },
+  {
+    "name": "Bilim Teknik Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Bahçelievler Mah. 100. Yıl Bulvarı No:293/1, İlkadım, Samsun",
+    "phone": "+90 362 230 01 84",
+    "email": "info@bilimteknikmedikal.com.tr",
+    "website": "https://www.bilimteknikmedikal.com.tr/",
+    "services": {
+      "tr": "Tıbbi gaz tesisatları, ameliyathane ve yoğun bakım donanımları; projelendirme ve kurulum.",
+      "en": "Medical gas installations, operating theatre and intensive care equipment; design and installation.",
+      "sr": "Instalacije medicinskih gasova, oprema operacionih sala i intenzivne nege; projektovanje i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bilimteknikmedikal.com.tr/Banner/www.bilimteknikmedikal.com.tr_6_CT9Z33TTCIHH_bakim.jpg"
   }
 ]

@@ -60831,5 +60831,211 @@
         "source": "https://komsa.com.tr/"
       }
     ]
+  },
+  "biltekstil|biltekstil.com.tr": {
+    "kind": "project",
+    "source": "https://biltekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://biltekstil.com.tr/images/hakkimizda.jpg",
+        "source": "https://biltekstil.com.tr/"
+      },
+      {
+        "src": "https://biltekstil.com.tr/images/tekstil/tekstil%201.jpg",
+        "source": "https://biltekstil.com.tr/uretim.html"
+      },
+      {
+        "src": "https://biltekstil.com.tr/images/dosemelik-kumas.jpg",
+        "source": "https://biltekstil.com.tr/uretim.html"
+      },
+      {
+        "src": "https://biltekstil.com.tr/images/dokuma.jpg",
+        "source": "https://biltekstil.com.tr/uretim.html"
+      },
+      {
+        "src": "https://biltekstil.com.tr/images/orme/orme.jpg",
+        "source": "https://biltekstil.com.tr/uretim.html"
+      },
+      {
+        "src": "https://biltekstil.com.tr/images/boya&apre/boya_apre.jpg",
+        "source": "https://biltekstil.com.tr/uretim.html"
+      }
+    ]
+  },
+  "gul krom|gulkrom.com": {
+    "kind": "project",
+    "source": "https://gulkrom.com/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://gulkrom.com/wp-content/uploads/adenya-otel-a%C3%A7%C4%B1k-b%C3%BCfe1.jpg",
+        "source": "https://gulkrom.com/urunlerimiz/"
+      },
+      {
+        "src": "https://gulkrom.com/wp-content/uploads/Untitled-2.jpg",
+        "source": "https://gulkrom.com/urunlerimiz/"
+      },
+      {
+        "src": "https://gulkrom.com/wp-content/uploads/resim_1418650765_21.jpg",
+        "source": "https://gulkrom.com/urunlerimiz/"
+      }
+    ]
+  },
+  "karaman lojistik|karamanlojistik.com.tr": {
+    "kind": "project",
+    "source": "https://www.karamanlojistik.com.tr/kurumsal/",
+    "photos": [
+      {
+        "src": "https://www.karamanlojistik.com.tr/wp-content/uploads/2020/04/tir2.jpg",
+        "source": "https://www.karamanlojistik.com.tr/kurumsal/"
+      },
+      {
+        "src": "https://www.karamanlojistik.com.tr/wp-content/uploads/2020/04/kamyon2.jpg",
+        "source": "https://www.karamanlojistik.com.tr/"
+      }
+    ]
+  },
+  "sebat paslanmaz metal|sebatpaslanmaz.com": {
+    "kind": "project",
+    "source": "https://sebatpaslanmaz.com/#fotogaleri",
+    "photos": [
+      {
+        "src": "https://sebatpaslanmaz.com/images/galeri/magaza-otel-ev-urunleri-02.jpg",
+        "source": "https://sebatpaslanmaz.com/#fotogaleri"
+      },
+      {
+        "src": "https://sebatpaslanmaz.com/images/galeri/magaza-otel-ev-urunleri-05.jpg",
+        "source": "https://sebatpaslanmaz.com/#fotogaleri"
+      },
+      {
+        "src": "https://sebatpaslanmaz.com/images/galeri/magaza-otel-ev-urunleri-11.jpg",
+        "source": "https://sebatpaslanmaz.com/#fotogaleri"
+      }
+    ]
+  },
+  "dogkar tekstil|dogkartextile.com": {
+    "kind": "project",
+    "source": "https://dogkartextile.com/#referanslar",
+    "photos": [
+      {
+        "src": "https://dogkartextile.com/wp-content/uploads/2020/03/IMG_4693-1.jpg",
+        "source": "https://dogkartextile.com/#referanslar"
+      },
+      {
+        "src": "https://dogkartextile.com/wp-content/uploads/2020/03/IMG_4591.jpg",
+        "source": "https://dogkartextile.com/#referanslar"
+      },
+      {
+        "src": "https://dogkartextile.com/wp-content/uploads/2020/03/IMG_4456-Orta.jpg",
+        "source": "https://dogkartextile.com/#referanslar"
+      },
+      {
+        "src": "https://dogkartextile.com/wp-content/uploads/2020/03/IMG_4671.jpg",
+        "source": "https://dogkartextile.com/#referanslar"
+      }
+    ]
+  },
+  "ceylin gul tekstil|ceylingul.com": {
+    "kind": "project",
+    "source": "https://ceylingul.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://ceylingul.com/wp-content/uploads/2021/11/amastatesis-scaled.jpg",
+        "source": "https://ceylingul.com/hakkimizda/"
+      },
+      {
+        "src": "https://ceylingul.com/wp-content/uploads/2023/12/IMG_8647-min-scaled.jpg",
+        "source": "https://ceylingul.com/fabrikalarimiz/"
+      },
+      {
+        "src": "https://ceylingul.com/wp-content/uploads/2021/11/tesis-scaled.jpg",
+        "source": "https://ceylingul.com/fabrikalarimiz/"
+      }
+    ]
+  },
+  "ucpinar elektrik muhendislik|ucpinarmuhendislik.com.tr": {
+    "kind": "project",
+    "source": "https://ucpinarmuhendislik.com.tr/tr/referanslarimiz",
+    "photos": [
+      {
+        "src": "https://ucpinarmuhendislik.com.tr/storage/referanslars/3LYW60MD2V_kurkar-dokum.webp",
+        "source": "https://ucpinarmuhendislik.com.tr/tr/referanslarimiz"
+      },
+      {
+        "src": "https://ucpinarmuhendislik.com.tr/storage/referanslarsimages/6wDzopHAAO_kurkar-dokum-2.webp",
+        "source": "https://ucpinarmuhendislik.com.tr/tr/referanslarimiz"
+      },
+      {
+        "src": "https://ucpinarmuhendislik.com.tr/storage/referanslarsimages/iVboO4NWT9_kurkar-dokum-3.webp",
+        "source": "https://ucpinarmuhendislik.com.tr/tr/referanslarimiz"
+      },
+      {
+        "src": "https://ucpinarmuhendislik.com.tr/storage/referanslarsimages/7n1MCO4eiB_kurkar-dokum-4.webp",
+        "source": "https://ucpinarmuhendislik.com.tr/tr/referanslarimiz"
+      },
+      {
+        "src": "https://ucpinarmuhendislik.com.tr/storage/referanslars/QQCZ5MYQJT_as-san-madeni-esya-2.webp",
+        "source": "https://ucpinarmuhendislik.com.tr/tr/referanslarimiz"
+      }
+    ]
+  },
+  "aksiyon elektromekanik pano|aksiyonpano.com.tr": {
+    "kind": "project",
+    "source": "https://aksiyonpano.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://aksiyonpano.com.tr/assets/images/galeri/20140614_161016.jpg",
+        "source": "https://aksiyonpano.com.tr/galeri"
+      },
+      {
+        "src": "https://aksiyonpano.com.tr/assets/images/galeri/20150909_194044.jpg",
+        "source": "https://aksiyonpano.com.tr/galeri"
+      },
+      {
+        "src": "https://aksiyonpano.com.tr/assets/images/galeri/20160309_195241.jpg",
+        "source": "https://aksiyonpano.com.tr/galeri"
+      },
+      {
+        "src": "https://aksiyonpano.com.tr/assets/images/galeri/20160909_153103.jpg",
+        "source": "https://aksiyonpano.com.tr/galeri"
+      },
+      {
+        "src": "https://aksiyonpano.com.tr/assets/images/galeri/IMG-5175.jpg",
+        "source": "https://aksiyonpano.com.tr/galeri"
+      },
+      {
+        "src": "https://aksiyonpano.com.tr/assets/images/galeri/IMG_1057.jpg",
+        "source": "https://aksiyonpano.com.tr/galeri"
+      }
+    ]
+  },
+  "bilim teknik medikal|bilimteknikmedikal.com.tr": {
+    "kind": "project",
+    "source": "https://www.bilimteknikmedikal.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bilimteknikmedikal.com.tr/Banner/www.bilimteknikmedikal.com.tr_6_CT9Z33TTCIHH_bakim.jpg",
+        "source": "https://www.bilimteknikmedikal.com.tr/"
+      },
+      {
+        "src": "https://www.bilimteknikmedikal.com.tr/Icerik/Large/www.bilimteknikmedikal.com.tr_27_GL8Y41HPDPEJ.jpg",
+        "source": "https://www.bilimteknikmedikal.com.tr/"
+      },
+      {
+        "src": "https://www.bilimteknikmedikal.com.tr/Icerik/Large/www.bilimteknikmedikal.com.tr_29_PG0B70ERBRDB.jpg",
+        "source": "https://www.bilimteknikmedikal.com.tr/"
+      },
+      {
+        "src": "https://www.bilimteknikmedikal.com.tr/Icerik/Large/www.bilimteknikmedikal.com.tr_27__45_PX1V72BKFADB.jpg",
+        "source": "https://www.bilimteknikmedikal.com.tr/kategori/urunler/"
+      },
+      {
+        "src": "https://www.bilimteknikmedikal.com.tr/Icerik/Large/www.bilimteknikmedikal.com.tr_27__46_BF4B06PLJLCI.jpg",
+        "source": "https://www.bilimteknikmedikal.com.tr/kategori/urunler/"
+      },
+      {
+        "src": "https://www.bilimteknikmedikal.com.tr/Icerik/Large/www.bilimteknikmedikal.com.tr_27__47_VJ2P16RJJXBC.jpg",
+        "source": "https://www.bilimteknikmedikal.com.tr/kategori/urunler/"
+      }
+    ]
   }
 }
