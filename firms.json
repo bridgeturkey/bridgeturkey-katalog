@@ -52769,5 +52769,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ucgenmutfak.com/?r=image&file=dfa436c3b50449d0dde72da29d93fd35.jpg"
+  },
+  {
+    "name": "VRL Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 102. Cad. No:97/1, Merkez, Uşak",
+    "phone": "+90 276 266 88 88",
+    "email": "info@vrlmobilya.com.tr",
+    "website": "https://www.vrlmobilya.com.tr/",
+    "services": {
+      "tr": "Ev ve HoReCa için masa, sandalye ve mobilya üretimi.",
+      "en": "Table, chair and furniture manufacturing for homes and hospitality.",
+      "sr": "Proizvodnja stolova, stolica i nameštaja za domove i ugostiteljstvo."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vrlmobilya.com.tr/class/INNOVAEditor/assets/FABRIKA/PROJE/GOUERMET/gourmet3.jpg"
+  },
+  {
+    "name": "Valerm Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Çayırova",
+    "location": "İnönü Mah. 153. Sok. No:54/A, Çayırova, Kocaeli",
+    "phone": "+90 545 588 01 50",
+    "email": "info@valerm.com.tr",
+    "website": "https://www.valerm.com.tr/",
+    "services": {
+      "tr": "Endüstriyel otomasyon, makine imalatı ve kontrol sistemleri.",
+      "en": "Industrial automation, machinery manufacturing and control systems.",
+      "sr": "Industrijska automatizacija, proizvodnja mašina i upravljački sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.valerm.com.tr/wp-content/uploads/2021/06/8112020161517-scaled.jpg"
+  },
+  {
+    "name": "Sivas Anka PVC Pencere",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Paşabey Mah. Katip Sok. Baha Apt. No:9/A, Merkez, Sivas",
+    "phone": "+90 346 223 33 35",
+    "email": "info@sivasanka.com.tr",
+    "website": "https://www.sivasanka.com.tr/",
+    "services": {
+      "tr": "PVC pencere, alüminyum doğrama, cam balkon ve kepenk sistemleri.",
+      "en": "PVC windows, aluminium joinery, balcony glazing and shutter systems.",
+      "sr": "PVC prozori, aluminijumska stolarija, zastakljivanje balkona i roletne."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sivasanka.com.tr/userFiles/upload/galeri5.jpg"
+  },
+  {
+    "name": "Allspeed",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedikköy OSB, 3826. Cad. No:4 E-F, Yenimahalle, Ankara",
+    "phone": "+90 312 394 07 64",
+    "email": "info@allspeed.com.tr",
+    "website": "https://allspeed.com.tr/",
+    "services": {
+      "tr": "Endüstriyel kapı, seksiyonel kapı ve kepenk üretimi.",
+      "en": "Industrial doors, sectional doors and shutter manufacturing.",
+      "sr": "Proizvodnja industrijskih i sekcijskih vrata i roletni."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://allspeed.com.tr/assets/img/77lik-celik-kepenk-uygulamasi.webp"
   }
 ]

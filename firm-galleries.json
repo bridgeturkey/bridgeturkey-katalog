@@ -62981,5 +62981,85 @@
         "source": "https://ucgenmutfak.com/"
       }
     ]
+  },
+  "vrl mobilya|vrlmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://www.vrlmobilya.com.tr/sayfa/projelerimiz",
+    "photos": [
+      {
+        "src": "https://www.vrlmobilya.com.tr/class/INNOVAEditor/assets/FABRIKA/PROJE/GOUERMET/gourmet3.jpg",
+        "source": "https://www.vrlmobilya.com.tr/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.vrlmobilya.com.tr/class/INNOVAEditor/assets/FABRIKA/PROJE/FLUFFY/WhatsAppImage2025-01-06at12_42_02PM.jpeg",
+        "source": "https://www.vrlmobilya.com.tr/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.vrlmobilya.com.tr/class/INNOVAEditor/assets/FABRIKA/PROJE/BOOMERS/WhatsAppImage2025-01-06at12_42_08PM3.jpeg",
+        "source": "https://www.vrlmobilya.com.tr/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.vrlmobilya.com.tr/class/INNOVAEditor/assets/FABRIKA/PROJE/KOMSUKAHVE/1696052662486.jpeg",
+        "source": "https://www.vrlmobilya.com.tr/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.vrlmobilya.com.tr/class/INNOVAEditor/assets/FABRIKA/PROJE/OZSUT/HoReCaProjemizUsakOzsutTanitimFilmi10.jpeg",
+        "source": "https://www.vrlmobilya.com.tr/sayfa/projelerimiz"
+      },
+      {
+        "src": "https://www.vrlmobilya.com.tr/class/INNOVAEditor/assets/FABRIKA/PROJE/KUZGUN/KUZGUNKAFE4.png",
+        "source": "https://www.vrlmobilya.com.tr/sayfa/projelerimiz"
+      }
+    ]
+  },
+  "valerm muhendislik|valerm.com.tr": {
+    "kind": "project",
+    "source": "https://www.valerm.com.tr/resim-galerisi/",
+    "photos": [
+      {
+        "src": "https://www.valerm.com.tr/wp-content/uploads/2021/06/8112020161517-scaled.jpg",
+        "source": "https://www.valerm.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.valerm.com.tr/wp-content/uploads/2021/06/8112020161351.jpg",
+        "source": "https://www.valerm.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.valerm.com.tr/wp-content/uploads/2021/06/8112020161414.jpg",
+        "source": "https://www.valerm.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.valerm.com.tr/wp-content/uploads/2021/06/8112020161450.jpg",
+        "source": "https://www.valerm.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.valerm.com.tr/wp-content/uploads/2021/06/8112020162002.jpg",
+        "source": "https://www.valerm.com.tr/resim-galerisi/"
+      },
+      {
+        "src": "https://www.valerm.com.tr/wp-content/uploads/2021/06/8112020162122-scaled.jpg",
+        "source": "https://www.valerm.com.tr/resim-galerisi/"
+      }
+    ]
+  },
+  "sivas anka pvc pencere|sivasanka.com.tr": {
+    "kind": "project",
+    "source": "https://www.sivasanka.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.sivasanka.com.tr/userFiles/upload/galeri5.jpg",
+        "source": "https://www.sivasanka.com.tr/galeri"
+      }
+    ]
+  },
+  "allspeed|allspeed.com.tr": {
+    "kind": "project",
+    "source": "https://allspeed.com.tr/",
+    "photos": [
+      {
+        "src": "https://allspeed.com.tr/assets/img/77lik-celik-kepenk-uygulamasi.webp",
+        "source": "https://allspeed.com.tr/"
+      }
+    ]
   }
 }
