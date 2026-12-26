@@ -61540,20 +61540,6 @@
       }
     ]
   },
-  "petsan ambalaj|petsanambalaj.com": {
-    "kind": "product",
-    "source": "https://petsanambalaj.com/",
-    "photos": [
-      {
-        "src": "https://petsanambalaj.com/tr/imgs/0x0x2/kapak_1.png",
-        "source": "https://petsanambalaj.com/"
-      },
-      {
-        "src": "https://petsanambalaj.com/tr/imgs/0x0x2/blog3.jpg",
-        "source": "https://petsanambalaj.com/tr/detaylar/pet-hammaddesi-ve-preform-uretimi"
-      }
-    ]
-  },
   "topcuoglu biyoenerji makina|topcuoglumakina.com.tr": {
     "kind": "project",
     "source": "https://topcuoglumakina.com.tr/projelerimiz/",
