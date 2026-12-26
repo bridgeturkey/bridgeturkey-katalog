@@ -52249,5 +52249,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ersankablo.com.tr/ersan-factory63.webp"
+  },
+  {
+    "name": "Calx · Balkanoğlu Ayakkabı",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Altınova Mah. Sarıyer Cad. Seymen Çıkmazı No:3, Osmangazi, Bursa",
+    "phone": "+90 224 251 30 22",
+    "email": "info@calx.tr",
+    "website": "https://www.calx.com.tr/",
+    "services": {
+      "tr": "Toptan terlik ve ayakkabı üretimi.",
+      "en": "Wholesale slippers and footwear manufacturing.",
+      "sr": "Veleprodaja i proizvodnja papuča i obuće."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.calx.com.tr/_next/image?url=%2Fimg%2Fteenagers%2Fef-7170-blonde.jpg&w=3840&q=75"
+  },
+  {
+    "name": "Blowair · Özdemir Havalandırma",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "2. Organize Sanayi Bölgesi Celal Doğan No:32/C, Şehitkamil, Gaziantep",
+    "phone": "+90 530 695 90 90",
+    "email": "info@ozdemirhavalandirma.com",
+    "website": "https://www.blowair.com.tr/",
+    "services": {
+      "tr": "Endüstriyel evaporatif soğutma ve havalandırma sistemleri.",
+      "en": "Industrial evaporative cooling and ventilation systems.",
+      "sr": "Industrijski evaporativni sistemi hlađenja i ventilacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.blowair.com.tr/Uploads/Slider/slider_image_1.jpg"
+  },
+  {
+    "name": "Depack Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Üçevler Mah. Erenler Sok. No:12 O/P, Nilüfer, Bursa",
+    "phone": "+90 224 211 37 00",
+    "email": "info@depack.com.tr",
+    "website": "https://depack.com.tr/",
+    "services": {
+      "tr": "Meyve ve sebze için kağıt viyol ve bantlı file ambalaj üretimi.",
+      "en": "Paper trays and banded net packaging for fruit and vegetables.",
+      "sr": "Proizvodnja papirnih podložaka i mrežaste ambalaže za voće i povrće."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://depack.com.tr/images/gallery/depack-gallery-paper-tray-6.jpg"
+  },
+  {
+    "name": "SYT Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Batman",
+    "district": "Merkez",
+    "location": "Siirt Yolu Cad., Kösetarla Köyü, Mega Üretim Tesisi No:4, Merkez, Batman",
+    "phone": "+90 533 091 72 47",
+    "email": "info@sytambalaj.com",
+    "website": "https://sytambalaj.com/",
+    "services": {
+      "tr": "Kese kağıdı, seka kağıdı ve baskılı çatal-kaşık kılıfı üretimi.",
+      "en": "Paper bags, kraft serving paper and printed cutlery sleeves.",
+      "sr": "Proizvodnja papirnih kesa, papira za posluživanje i štampanih omota za pribor."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sytambalaj.com/wp-content/uploads/2026/06/8801-2048x1153.jpg"
+  },
+  {
+    "name": "Eren Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "Yazıbaşı Mah. 9211 Sok. No:10/1, Torbalı, İzmir",
+    "phone": "+90 850 227 37 36",
+    "email": "info@erenambalaj.com.tr",
+    "website": "https://erenambalaj.com.tr/",
+    "services": {
+      "tr": "Karton köşe koruyucu, kraft slip sheet ve palet ambalaj çözümleri üretimi.",
+      "en": "Cardboard edge protectors, kraft slip sheets and pallet packaging solutions.",
+      "sr": "Proizvodnja kartonskih ugaonih zaštitnika, kraft slip sheet podloga i ambalaže za palete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erenambalaj.com.tr/uploads/summernote/j7YuSg2Srsht6scRGls41681768733.jpg"
+  },
+  {
+    "name": "Propanel Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Perpa Ticaret Merkezi A Blok Kat:11 No:1564, Okmeydanı, Şişli, İstanbul",
+    "phone": "+90 212 210 82 00",
+    "email": "info@propanel.com.tr",
+    "website": "https://www.propanel.com.tr/",
+    "services": {
+      "tr": "Veri merkezi, fiber optik ağ ve yapısal kablolama çözümleri.",
+      "en": "Data centre, fibre-optic networks and structured cabling solutions.",
+      "sr": "Rešenja za data centre, optičke mreže i strukturno kabliranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.propanel.com.tr/images/sayfa_resim_ekle/buyuk/proje9954.jpeg"
   }
 ]
