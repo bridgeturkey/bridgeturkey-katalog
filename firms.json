@@ -53729,5 +53729,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://turkoglubaharat.com/wp-content/uploads/2026/12/yatay-fabrika-70.webp"
+  },
+  {
+    "name": "Alp Cengiz Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Ferhatpaşa Mah. Ferhatpaşa Yolu Sok. No:127, Ataşehir, İstanbul",
+    "phone": "+90 216 471 71 27",
+    "email": "info@alpcengizlojistik.com",
+    "website": "https://alpcengizlojistik.com/",
+    "services": {
+      "tr": "Uluslararası karayolu yük taşımacılığı ve lojistik hizmetleri.",
+      "en": "International road freight and logistics services.",
+      "sr": "Međunarodni drumski teretni transport i logistika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alpcengizlojistik.com/images/alp_cengiz_%20truck1.jpeg"
+  },
+  {
+    "name": "Gökar Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Samanlı Mah. Kocaeli Cad. No:13, Yıldırım, Bursa",
+    "phone": "+90 224 351 00 45",
+    "email": "info@gokarlojistik.com",
+    "website": "https://gokarlojistik.com/",
+    "services": {
+      "tr": "Yurt içi ve uluslararası yük taşımacılığı.",
+      "en": "Domestic and international freight transport.",
+      "sr": "Domaći i međunarodni teretni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gokarlojistik.com/images/portfolio/1.jpg"
+  },
+  {
+    "name": "Mayapaz Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Kavaklı Mah. Kavaklı Cad. No:17, Yakuplu, Beylikdüzü, İstanbul",
+    "phone": "+90 212 238 63 63",
+    "email": "info@mayapaz.com.tr",
+    "website": "https://mayapaz.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları üretimi.",
+      "en": "Industrial kitchen equipment manufacturing.",
+      "sr": "Proizvodnja opreme za industrijske kuhinje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mayapaz.com.tr/uploads/0--uretim4.jpg"
+  },
+  {
+    "name": "Doğankaya Mühendislik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "Ömerağa Mah. Akçacami Cad. Türhan Apartmanı No:20 Kat:2 Daire:7, İzmit, Kocaeli",
+    "phone": "+90 262 325 38 24",
+    "email": "info@dogankayainsaat.com",
+    "website": "https://dogankayainsaat.com/",
+    "services": {
+      "tr": "Konut, endüstriyel tesis, baraj, tünel, köprü ve altyapı inşaatı.",
+      "en": "Residential, industrial, dam, tunnel, bridge and infrastructure construction.",
+      "sr": "Izgradnja stambenih i industrijskih objekata, brana, tunela, mostova i infrastrukture."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dogankayainsaat.com/wp-content/uploads/2024/11/27-1.png"
+  },
+  {
+    "name": "Cİ&EM Yangın Kapıları",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "Tınaztepe Mah. Rakım Elkutlu Cad. No:36/B, Konak, İzmir",
+    "phone": "",
+    "email": "info@ciemyanginkapilari.com.tr",
+    "website": "https://www.ciemyanginkapilari.com.tr/",
+    "services": {
+      "tr": "Yangın kapıları, ahşap kapılar ve montaj hizmetleri.",
+      "en": "Fire doors, wooden doors and installation services.",
+      "sr": "Protivpožarna i drvena vrata, usluge montaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ciemyanginkapilari.com.tr/images/1.jpg"
+  },
+  {
+    "name": "Özlem Profesyonel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Terazidere Mah. Karamam Sok. No:25/1, Bayrampaşa, İstanbul",
+    "phone": "+90 212 549 64 62",
+    "email": "ozlemmadeniesya@gmail.com",
+    "website": "https://ozlemprof.com.tr/",
+    "services": {
+      "tr": "İçecek soğutma, doğrama ve şekillendirme makineleri ile profesyonel mutfak ekipmanları.",
+      "en": "Beverage coolers, cutting and forming machines and professional kitchen equipment.",
+      "sr": "Rashladni uređaji za piće, mašine za sečenje i oblikovanje i profesionalna kuhinjska oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozlemprof.com.tr/up/img/2026/05/18/n1b24.jpeg"
   }
 ]

@@ -64049,5 +64049,149 @@
         "source": "https://turkoglubaharat.com/galeri/"
       }
     ]
+  },
+  "alp cengiz lojistik|alpcengizlojistik.com": {
+    "kind": "fleet",
+    "source": "https://alpcengizlojistik.com/gallery",
+    "photos": [
+      {
+        "src": "https://alpcengizlojistik.com/images/alp_cengiz_%20truck1.jpeg",
+        "source": "https://alpcengizlojistik.com/gallery"
+      },
+      {
+        "src": "https://alpcengizlojistik.com/images/alp_cengiz_%20truck3.jpeg",
+        "source": "https://alpcengizlojistik.com/gallery"
+      },
+      {
+        "src": "https://alpcengizlojistik.com/images/alp_cengiz_%20truck4.jpeg",
+        "source": "https://alpcengizlojistik.com/gallery"
+      },
+      {
+        "src": "https://alpcengizlojistik.com/images/alp_cengiz_%20truck9.jpeg",
+        "source": "https://alpcengizlojistik.com/gallery"
+      },
+      {
+        "src": "https://alpcengizlojistik.com/images/alp_cengiz_%20truck11.jpeg",
+        "source": "https://alpcengizlojistik.com/gallery"
+      },
+      {
+        "src": "https://alpcengizlojistik.com/images/alp_cengiz_%20truck13.jpeg",
+        "source": "https://alpcengizlojistik.com/gallery"
+      }
+    ]
+  },
+  "gokar lojistik|gokarlojistik.com": {
+    "kind": "fleet",
+    "source": "https://gokarlojistik.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://gokarlojistik.com/images/portfolio/1.jpg",
+        "source": "https://gokarlojistik.com/galeri.html"
+      },
+      {
+        "src": "https://gokarlojistik.com/images/portfolio/2.jpg",
+        "source": "https://gokarlojistik.com/galeri.html"
+      },
+      {
+        "src": "https://gokarlojistik.com/images/portfolio/3.jpg",
+        "source": "https://gokarlojistik.com/galeri.html"
+      },
+      {
+        "src": "https://gokarlojistik.com/images/portfolio/9.jpg",
+        "source": "https://gokarlojistik.com/galeri.html"
+      },
+      {
+        "src": "https://gokarlojistik.com/images/portfolio/11.jpg",
+        "source": "https://gokarlojistik.com/galeri.html"
+      },
+      {
+        "src": "https://gokarlojistik.com/images/portfolio/18.jpg",
+        "source": "https://gokarlojistik.com/galeri.html"
+      }
+    ]
+  },
+  "mayapaz endustriyel mutfak|mayapaz.com.tr": {
+    "kind": "factory",
+    "source": "https://mayapaz.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://mayapaz.com.tr/uploads/0--uretim4.jpg",
+        "source": "https://mayapaz.com.tr/uretim"
+      },
+      {
+        "src": "https://mayapaz.com.tr/uploads/1--uretim3.jpg",
+        "source": "https://mayapaz.com.tr/uretim"
+      },
+      {
+        "src": "https://mayapaz.com.tr/uploads/2--uretim2.jpg",
+        "source": "https://mayapaz.com.tr/uretim"
+      },
+      {
+        "src": "https://mayapaz.com.tr/uploads/3--uretim1.jpg",
+        "source": "https://mayapaz.com.tr/uretim"
+      },
+      {
+        "src": "https://mayapaz.com.tr/uploads/0--uretim-5.jpg",
+        "source": "https://mayapaz.com.tr/uretim"
+      },
+      {
+        "src": "https://mayapaz.com.tr/uploads/0--img_8197-copy.jpg",
+        "source": "https://mayapaz.com.tr/uretim"
+      }
+    ]
+  },
+  "dogankaya muhendislik|dogankayainsaat.com": {
+    "kind": "project",
+    "source": "https://dogankayainsaat.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://dogankayainsaat.com/wp-content/uploads/2024/11/27-1.png",
+        "source": "https://dogankayainsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://dogankayainsaat.com/wp-content/uploads/2024/11/21-2.png",
+        "source": "https://dogankayainsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://dogankayainsaat.com/wp-content/uploads/2024/11/17-1.png",
+        "source": "https://dogankayainsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://dogankayainsaat.com/wp-content/uploads/2024/11/19-1.png",
+        "source": "https://dogankayainsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://dogankayainsaat.com/wp-content/uploads/2024/11/26-1.png",
+        "source": "https://dogankayainsaat.com/projelerimiz/"
+      },
+      {
+        "src": "https://dogankayainsaat.com/wp-content/uploads/2024/11/viyaduk-kopru-5.png",
+        "source": "https://dogankayainsaat.com/projelerimiz/"
+      }
+    ]
+  },
+  "ci&em yangin kapilari|ciemyanginkapilari.com.tr": {
+    "kind": "project",
+    "source": "https://www.ciemyanginkapilari.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.ciemyanginkapilari.com.tr/images/1.jpg",
+        "source": "https://www.ciemyanginkapilari.com.tr/galeri/"
+      }
+    ]
+  },
+  "ozlem profesyonel mutfak|ozlemprof.com.tr": {
+    "kind": "product",
+    "source": "https://ozlemprof.com.tr/",
+    "photos": [
+      {
+        "src": "https://ozlemprof.com.tr/up/img/2026/05/18/n1b24.jpeg",
+        "source": "https://ozlemprof.com.tr/"
+      },
+      {
+        "src": "https://ozlemprof.com.tr/up/img/2026/05/18/uz7hb.jpeg",
+        "source": "https://ozlemprof.com.tr/"
+      }
+    ]
   }
 }
