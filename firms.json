@@ -53469,5 +53469,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://alioglucatering.com/assets/organizasyon/acik-bufe.jpg"
+  },
+  {
+    "name": "Sanel Sanayi Elektroniği",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Orta Mah. Yetkin Sok. No:4, Tuzla, İstanbul",
+    "phone": "+90 216 427 26 50",
+    "email": "sanel@sanel.com.tr",
+    "website": "https://sanel.com.tr/",
+    "services": {
+      "tr": "Otomotiv aydınlatması, elektronik kartlar ve araç iç mekân uygulamaları.",
+      "en": "Automotive lighting, electronic boards and vehicle interior applications.",
+      "sr": "Automobilska rasveta, elektronske ploče i oprema unutrašnjosti vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sanel.com.tr/wp-content/uploads/2021/03/Company-Photo-New-666.jpg"
+  },
+  {
+    "name": "Netelsan",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "1. Organize Sanayi Bölgesi Karakoyunlu Cad. No:4, Sincan, Ankara",
+    "phone": "+90 312 257 11 64",
+    "email": "info@netelsan.com.tr",
+    "website": "https://netelsan.com.tr/",
+    "services": {
+      "tr": "Bina iletişim, görüntülü diafon, akıllı ev ve alarm sistemleri üretimi.",
+      "en": "Manufacturing of building communication, video intercom, smart home and alarm systems.",
+      "sr": "Proizvodnja sistema komunikacije zgrada, video interfona, pametnih kuća i alarma."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://netelsan.com.tr/flmngr/files/uretim/IMG-20230316-WA0007.jpg"
+  },
+  {
+    "name": "Multitek",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Meclis Mah. Atatürk Cad. No:47, Sancaktepe, İstanbul",
+    "phone": "+90 216 420 38 38",
+    "email": "info@multitek.com.tr",
+    "website": "https://multitek.com.tr/",
+    "services": {
+      "tr": "İnterkom, akıllı ev, alarm ve telefon santralı sistemleri üretimi.",
+      "en": "Manufacturing of intercom, smart home, alarm and telephone exchange systems.",
+      "sr": "Proizvodnja interfona, sistema pametnih kuća, alarma i telefonskih centrala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://multitek.com.tr/uploads/pages/bina-on-gorunum_1-2-2.jpg"
+  },
+  {
+    "name": "Lotec Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Üniversiteler Mah. 1596. Cad. Hacettepe Teknokent 6. AR-GE C Blok Bina No:6C, Kat:3, Ofis No:36, Beytepe, Çankaya, Ankara",
+    "phone": "+90 312 227 03 06",
+    "email": "info@lotec.com.tr",
+    "website": "https://lotec.com.tr/",
+    "services": {
+      "tr": "Akıllı şehir, bina otomasyonu, IoT ve yazılım sistemleri geliştirme.",
+      "en": "Smart city, building automation, IoT and software development.",
+      "sr": "Razvoj pametnih gradova, automatizacije zgrada, IoT i softverskih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lotec.com.tr/wp-content/uploads/2023/09/Lotec_001.jpg"
+  },
+  {
+    "name": "Elektrotel",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Ferhatpaşa Mah. Akdeniz Cad. No:59, Ataşehir, İstanbul",
+    "phone": "+90 216 420 90 92",
+    "email": "info@elektrotel.com",
+    "website": "https://elektrotel.com/",
+    "services": {
+      "tr": "Telekomünikasyon ürünleri, endüstriyel elektronik, elektronik kart üretimi ve sistem entegrasyonu.",
+      "en": "Telecommunications products, industrial electronics, electronic board manufacturing and systems integration.",
+      "sr": "Telekomunikacioni proizvodi, industrijska elektronika, proizvodnja elektronskih ploča i integracija sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elektrotel.com/resimler/galeri/nm/IMG_20230620_120611_1339.jpg"
+  },
+  {
+    "name": "ERA Elektronik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Dudullu OSB, 4. Cad. No:11, Ümraniye, İstanbul",
+    "phone": "+90 216 466 88 07",
+    "email": "era@era-electronic.com",
+    "website": "https://www.era-electronic.com/",
+    "services": {
+      "tr": "Otomotiv ve raylı sistemler için aydınlatma, yolcu bilgilendirme ve elektronik donanım.",
+      "en": "Lighting, passenger information and electronic equipment for automotive and rail systems.",
+      "sr": "Rasveta, informisanje putnika i elektronska oprema za automobile i železničke sisteme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.era-electronic.com/wp-content/uploads/2025/06/ERA-BINA2-scaled.jpg"
   }
 ]

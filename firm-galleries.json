@@ -63735,5 +63735,137 @@
         "source": "https://alioglucatering.com/galeri/"
       }
     ]
+  },
+  "sanel sanayi elektronigi|sanel.com.tr": {
+    "kind": "project",
+    "source": "https://sanel.com.tr/sirket/",
+    "photos": [
+      {
+        "src": "https://sanel.com.tr/wp-content/uploads/2021/03/Company-Photo-New-666.jpg",
+        "source": "https://sanel.com.tr/sirket/"
+      },
+      {
+        "src": "https://sanel.com.tr/wp-content/uploads/2021/02/Logistic-R2.jpg",
+        "source": "https://sanel.com.tr/sirket/"
+      },
+      {
+        "src": "https://sanel.com.tr/wp-content/uploads/2021/03/Logistic-R112.jpg",
+        "source": "https://sanel.com.tr/sirket/"
+      },
+      {
+        "src": "https://sanel.com.tr/wp-content/uploads/2021/02/Logistic-R3.jpg",
+        "source": "https://sanel.com.tr/sirket/"
+      },
+      {
+        "src": "https://sanel.com.tr/wp-content/uploads/2021/02/Logistic-R4.jpg",
+        "source": "https://sanel.com.tr/sirket/"
+      },
+      {
+        "src": "https://sanel.com.tr/wp-content/uploads/2021/02/Logistic-R11.jpg",
+        "source": "https://sanel.com.tr/sirket/"
+      }
+    ]
+  },
+  "netelsan|netelsan.com.tr": {
+    "kind": "project",
+    "source": "https://netelsan.com.tr/page/uretim",
+    "photos": [
+      {
+        "src": "https://netelsan.com.tr/flmngr/files/uretim/IMG-20230316-WA0007.jpg",
+        "source": "https://netelsan.com.tr/page/uretim"
+      },
+      {
+        "src": "https://netelsan.com.tr/flmngr/files/uretim/IMG-20230316-WA0008.jpg",
+        "source": "https://netelsan.com.tr/page/uretim"
+      }
+    ]
+  },
+  "multitek|multitek.com.tr": {
+    "kind": "project",
+    "source": "https://multitek.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://multitek.com.tr/uploads/pages/bina-on-gorunum_1-2-2.jpg",
+        "source": "https://multitek.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "lotec teknoloji|lotec.com.tr": {
+    "kind": "project",
+    "source": "https://lotec.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://lotec.com.tr/wp-content/uploads/2023/09/Lotec_001.jpg",
+        "source": "https://lotec.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://lotec.com.tr/wp-content/uploads/2023/09/Lotec_002.jpg",
+        "source": "https://lotec.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://lotec.com.tr/wp-content/uploads/2023/09/Lotec_004.jpg",
+        "source": "https://lotec.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://lotec.com.tr/wp-content/uploads/2023/09/Lotec_003.jpg",
+        "source": "https://lotec.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://lotec.com.tr/wp-content/uploads/2023/09/Lotec_005.jpg",
+        "source": "https://lotec.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "elektrotel|elektrotel.com": {
+    "kind": "project",
+    "source": "https://elektrotel.com/galeri.php",
+    "photos": [
+      {
+        "src": "https://elektrotel.com/resimler/galeri/nm/IMG_20230620_120611_1339.jpg",
+        "source": "https://elektrotel.com/galeri.php"
+      },
+      {
+        "src": "https://elektrotel.com/resimler/galeri/nm/IMG_20190430_WA0011_1115.jpg",
+        "source": "https://elektrotel.com/galeri.php"
+      },
+      {
+        "src": "https://elektrotel.com/dosya/galeri/nm/R0284818a_1312.jpg",
+        "source": "https://elektrotel.com/galeri.php"
+      },
+      {
+        "src": "https://elektrotel.com/resimler/galeri/nm/IMG_5519_1129.jpg",
+        "source": "https://elektrotel.com/galeri.php"
+      },
+      {
+        "src": "https://elektrotel.com/dosya/galeri/nm/IMG_5508a_1253.jpg",
+        "source": "https://elektrotel.com/galeri.php"
+      },
+      {
+        "src": "https://elektrotel.com/dosya/galeri/nm/PB064774a_1223.jpg",
+        "source": "https://elektrotel.com/galeri.php"
+      }
+    ]
+  },
+  "era elektronik|era-electronic.com": {
+    "kind": "project",
+    "source": "https://www.era-electronic.com/",
+    "photos": [
+      {
+        "src": "https://www.era-electronic.com/wp-content/uploads/2025/06/ERA-BINA2-scaled.jpg",
+        "source": "https://www.era-electronic.com/"
+      },
+      {
+        "src": "https://www.era-electronic.com/wp-content/uploads/2025/06/URETIM-scaled.png",
+        "source": "https://www.era-electronic.com/"
+      },
+      {
+        "src": "https://www.era-electronic.com/wp-content/uploads/2025/06/ARGE2-1-scaled.jpg",
+        "source": "https://www.era-electronic.com/"
+      },
+      {
+        "src": "https://www.era-electronic.com/wp-content/uploads/2025/06/IMG_6325.jpeg",
+        "source": "https://www.era-electronic.com/"
+      }
+    ]
   }
 }
