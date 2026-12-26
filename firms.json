@@ -53589,5 +53589,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.era-electronic.com/wp-content/uploads/2025/06/ERA-BINA2-scaled.jpg"
+  },
+  {
+    "name": "Diamond Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Ziya Gökalp Mah. Süleyman Demirel Blv., Sinpaş İş Modern İş Merkezi, Kat:3, E Blok No:63, İkitelli, Başakşehir, İstanbul",
+    "phone": "+90 212 448 71 41",
+    "email": "info@diamondtente.com",
+    "website": "https://www.diamondtente.com/",
+    "services": {
+      "tr": "Pergola tente, kış bahçesi, cam ve rolling roof sistemleri tasarım, üretim ve montajı.",
+      "en": "Design, manufacture and installation of pergolas, winter gardens, glass and rolling roof systems.",
+      "sr": "Projektovanje, proizvodnja i montaža pergola, zimskih vrtova, staklenih i pokretnih krovnih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.diamondtente.com/wp-content/uploads/2023/05/rolling_roof_sistemi_system.jpeg"
+  },
+  {
+    "name": "Kardiyo Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Yukarı Dudullu Mah. Kartalbaba Sk. No:10/3, Ümraniye, İstanbul",
+    "phone": "+90 216 314 12 88",
+    "email": "info@kardiyomedikal.com",
+    "website": "https://kardiyomedikal.com/",
+    "services": {
+      "tr": "Tıbbi gaz ve steril alan sistemleri, medikal cihaz ve hastane tesisatı projelendirme, imalat ve montajı.",
+      "en": "Medical gas and sterile area systems, medical equipment and hospital installation design, fabrication and installation.",
+      "sr": "Projektovanje, proizvodnja i montaža sistema medicinskih gasova, sterilnih prostora i bolničke opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kardiyomedikal.com/img/urunlerimiz/medikal-vakum-uretim-merkezi.jpg"
+  },
+  {
+    "name": "Koparan Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl Mah. Oto Esnaflar Sanayi Sitesi 11252. Sok. F Blok No:37-38, Odunpazarı, Eskişehir",
+    "phone": "+90 222 228 00 81",
+    "email": "info@koparanmakina.com.tr",
+    "website": "https://koparanmakina.com.tr/",
+    "services": {
+      "tr": "Özel makine, talaşlı imalat, kalıp, dişli ve metal parça üretimi.",
+      "en": "Custom machinery, machining, die, gear and metal component manufacturing.",
+      "sr": "Proizvodnja specijalnih mašina, mašinska obrada, alati, zupčanici i metalni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://koparanmakina.com.tr/Images/urun/Portfolio-grid-img5.jpg"
+  },
+  {
+    "name": "General Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "29 Ekim Mah. Yazıbaşı Sanayi Bölgesi, Balkan Cad. 322. Sok., Torbalı, İzmir",
+    "phone": "+90 232 853 72 10",
+    "email": "info@general-makina.com.tr",
+    "website": "https://www.general-makina.com.tr/",
+    "services": {
+      "tr": "Kırma, eleme, yıkama tesisleri ve beton santralleri üretimi.",
+      "en": "Manufacturing of crushing, screening, washing plants and concrete batching plants.",
+      "sr": "Proizvodnja postrojenja za drobljenje, prosejavanje i pranje i betonara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.general-makina.com.tr/content/images/cta-1.jpg"
+  },
+  {
+    "name": "Gültekin Endüstriyel Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl (Sultandere) Mah. 11231 Sok. No:75, Odunpazarı, Eskişehir",
+    "phone": "+90 222 246 00 47",
+    "email": "info@gultekinmaksan.com",
+    "website": "https://www.gultekinmaksan.com/",
+    "services": {
+      "tr": "Talaşlı imalat, çelik konstrüksiyon, yedek parça, bakım ve montaj.",
+      "en": "Machining, steel construction, spare parts, maintenance and installation.",
+      "sr": "Mašinska obrada, čelične konstrukcije, rezervni delovi, održavanje i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gultekinmaksan.com/uploads/05638d3aaa263eefd41d744bef644092.jpg"
+  },
+  {
+    "name": "Seyrek Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Organize Sanayi Bölgesi Teksan Sanayi Sitesi C6 Blok No:6, Odunpazarı, Eskişehir",
+    "phone": "+90 222 228 00 01",
+    "email": "seyrek@seyrekmakina.com",
+    "website": "https://www.seyrekmakina.com/",
+    "services": {
+      "tr": "CNC talaşlı imalat, özel makine, konveyör, kalıp ve mekanik parça üretimi.",
+      "en": "CNC machining, custom machinery, conveyors, dies and mechanical components.",
+      "sr": "CNC mašinska obrada, specijalne mašine, transporteri, alati i mehanički delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.seyrekmakina.com/upload/galeri/isletmemiz_4.jpg"
+  },
+  {
+    "name": "Türkoğlu Agro Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Kayapa Mah. Kadıpınarı Sok. No:10/A, Nilüfer, Bursa",
+    "phone": "+90 224 452 56 65",
+    "email": "info@turkoglubaharat.com",
+    "website": "https://turkoglubaharat.com/",
+    "services": {
+      "tr": "Nar ekşisi ve soslar, pekmez, baharat, bakliyat ve kuru gıda üretimi.",
+      "en": "Production of pomegranate sauces, molasses, spices, pulses and dry foods.",
+      "sr": "Proizvodnja sosova od nara, melase, začina, mahunarki i suve hrane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://turkoglubaharat.com/wp-content/uploads/2026/12/yatay-fabrika-70.webp"
   }
 ]
