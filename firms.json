@@ -53049,5 +53049,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://assosdogalahsap.com/assets/img/yapi/gurel-kopru.jpg"
+  },
+  {
+    "name": "Arslan Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Dudullu OSB 1. Cad. No:1 İsmet Tarman İş Merkezi Kat:3 Dükkan:39, Ümraniye, İstanbul",
+    "phone": "+90 216 312 76 10",
+    "email": "info@arslanelektronik.com.tr",
+    "website": "https://www.arslanelektronik.com.tr/",
+    "services": {
+      "tr": "Elektronik kart dizgi, montaj, SMD ve THT seri üretim.",
+      "en": "Electronic board assembly, SMD and THT serial production.",
+      "sr": "Sklapanje elektronskih ploča, SMD i THT serijska proizvodnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.arslanelektronik.com.tr/uploads/slider/SMD_DIZGI_HATTI.jpg"
+  },
+  {
+    "name": "Özkula İnternet",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Kültür Mah. Çakmaklar Cad. Bolu Teknokent No:2/44, Merkez, Bolu",
+    "phone": "+90 850 885 56 57",
+    "email": "mail@ozkula.com.tr",
+    "website": "https://ozkula.com.tr/",
+    "services": {
+      "tr": "Web barındırma, bulut ve fiziksel sunucu hizmetleri.",
+      "en": "Web hosting, cloud and dedicated server services.",
+      "sr": "Veb hosting, usluge u oblaku i namenski serveri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozkula.com.tr/images/dc/dc-01.jpg"
+  },
+  {
+    "name": "Özaylar Uluslararası Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Sultanbeyli",
+    "location": "Abdurrahmangazi Mah. Atatürk Cad. No:30 Kat:3, Sultanbeyli, İstanbul",
+    "phone": "+90 216 660 16 57",
+    "email": "info@ozaylarnakliyat.com",
+    "website": "https://ozaylarnakliyat.com/",
+    "services": {
+      "tr": "Uluslararası karayolu, komple ve parsiyel yük, proje taşımacılığı.",
+      "en": "International road transport, full and partial loads and project cargo.",
+      "sr": "Međunarodni drumski prevoz, puni i zbirni teret i projektni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozaylarnakliyat.com/assets/img/galeri/ozaylar-22.jpg"
+  },
+  {
+    "name": "EPM Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Kartal",
+    "location": "Orta Mah. Alparslan Sok. Yek Tower Rezidans No:8/87 Kat:11, Kartal, İstanbul",
+    "phone": "+90 532 399 09 46",
+    "email": "info@epmenerji.com.tr",
+    "website": "https://www.epmenerji.com.tr/",
+    "services": {
+      "tr": "Endüstriyel elektrik, pano, elektromekanik montaj ve otomasyon projeleri.",
+      "en": "Industrial electrification, panels, electromechanical installation and automation projects.",
+      "sr": "Industrijska elektrifikacija, elektro ormari, elektromehanička montaža i automatizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.epmenerji.com.tr/upload/slider/2000x2000/20130723-151451-1280x960-20201125121236-20201204184248.jpg"
+  },
+  {
+    "name": "Aynart Ayna",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Yukarı Dudullu Mah. Göztepe Cad. Narin Sok. No:46/A, Ümraniye, İstanbul",
+    "phone": "+90 532 540 71 23",
+    "email": "info@aynartayna.com",
+    "website": "https://aynartayna.com/",
+    "services": {
+      "tr": "Dekoratif ayna, cam kaplama, konsol ve aynalı mobilya üretimi.",
+      "en": "Decorative mirrors, glass cladding, consoles and mirrored furniture.",
+      "sr": "Dekorativna ogledala, staklene obloge, konzole i nameštaj sa ogledalima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aynartayna.com/site_files/images/gallery/3.jpg"
+  },
+  {
+    "name": "Aktek Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Esenler",
+    "location": "Çiftehavuzlar Mah. Eski Londra Asfaltı Cad. No:151/1E, YTÜ Davutpaşa Teknoloji Geliştirme Bölgesi D2 Blok Ofis:1B-10, Esenler, İstanbul",
+    "phone": "+90 212 393 00 90",
+    "email": "satis@aktekbilisim.com",
+    "website": "https://aktekbilisim.com/",
+    "services": {
+      "tr": "Kurumsal ERP, yazılım geliştirme, veri yönetimi ve bilgi teknolojileri altyapısı.",
+      "en": "Enterprise ERP, software development, data management and IT infrastructure.",
+      "sr": "Poslovni ERP, razvoj softvera, upravljanje podacima i IT infrastruktura."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aktekbilisim.com/wp-content/uploads/2025/09/DSC07851_P.jpg"
+  },
+  {
+    "name": "Ersöz Kardeşler",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. 10776. Sok. No:5/J B4 Blok, Karatay, Konya",
+    "phone": "+90 554 880 35 04",
+    "email": "info@ersozkardesler.com.tr",
+    "website": "https://ersozkardesler.com.tr/",
+    "services": {
+      "tr": "Otomotiv yedek parçaları ve CNC talaşlı imalat.",
+      "en": "Automotive spare parts and CNC machining.",
+      "sr": "Automobilski rezervni delovi i CNC obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ersozkardesler.com.tr/image/tesis.webp"
   }
 ]

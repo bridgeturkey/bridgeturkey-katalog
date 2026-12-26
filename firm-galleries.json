@@ -63301,5 +63301,127 @@
         "source": "https://assosdogalahsap.com/"
       }
     ]
+  },
+  "arslan elektronik|arslanelektronik.com.tr": {
+    "kind": "project",
+    "source": "https://www.arslanelektronik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.arslanelektronik.com.tr/uploads/slider/SMD_DIZGI_HATTI.jpg",
+        "source": "https://www.arslanelektronik.com.tr/"
+      },
+      {
+        "src": "https://www.arslanelektronik.com.tr/uploads/slider/DSC_0106.jpg",
+        "source": "https://www.arslanelektronik.com.tr/"
+      },
+      {
+        "src": "https://www.arslanelektronik.com.tr/uploads/slider/THT_DIZGI_HATTI.jpg",
+        "source": "https://www.arslanelektronik.com.tr/"
+      }
+    ]
+  },
+  "ozkula internet|ozkula.com.tr": {
+    "kind": "project",
+    "source": "https://ozkula.com.tr/",
+    "photos": [
+      {
+        "src": "https://ozkula.com.tr/images/dc/dc-01.jpg",
+        "source": "https://ozkula.com.tr/"
+      },
+      {
+        "src": "https://ozkula.com.tr/images/dc/dc-04.jpg",
+        "source": "https://ozkula.com.tr/"
+      }
+    ]
+  },
+  "ozaylar uluslararasi tasimacilik|ozaylarnakliyat.com": {
+    "kind": "project",
+    "source": "https://ozaylarnakliyat.com/filo.html",
+    "photos": [
+      {
+        "src": "https://ozaylarnakliyat.com/assets/img/galeri/ozaylar-22.jpg",
+        "source": "https://ozaylarnakliyat.com/filo.html"
+      },
+      {
+        "src": "https://ozaylarnakliyat.com/assets/img/galeri/ozaylar-10.jpg",
+        "source": "https://ozaylarnakliyat.com/filo.html"
+      },
+      {
+        "src": "https://ozaylarnakliyat.com/assets/img/galeri/ozaylar-09.jpg",
+        "source": "https://ozaylarnakliyat.com/filo.html"
+      },
+      {
+        "src": "https://ozaylarnakliyat.com/assets/img/galeri/ozaylar-27.jpg",
+        "source": "https://ozaylarnakliyat.com/hizmetlerimiz.html#proje"
+      },
+      {
+        "src": "https://ozaylarnakliyat.com/assets/img/galeri/ozaylar-14.jpg",
+        "source": "https://ozaylarnakliyat.com/hizmetlerimiz.html#proje"
+      }
+    ]
+  },
+  "epm enerji|epmenerji.com.tr": {
+    "kind": "project",
+    "source": "https://www.epmenerji.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.epmenerji.com.tr/upload/slider/2000x2000/20130723-151451-1280x960-20201125121236-20201204184248.jpg",
+        "source": "https://www.epmenerji.com.tr/galeri"
+      },
+      {
+        "src": "https://www.epmenerji.com.tr/upload/slider/2000x2000/mem-fabrika-pano-034-1280x960-20201125121300-20201204184229.jpg",
+        "source": "https://www.epmenerji.com.tr/galeri"
+      },
+      {
+        "src": "https://www.epmenerji.com.tr/upload/slider/2000x2000/20130812-163104-1280x960-20201125121237-20201204184249.jpg",
+        "source": "https://www.epmenerji.com.tr/galeri"
+      },
+      {
+        "src": "https://www.epmenerji.com.tr/upload/slider/2000x2000/gemciler-harmonikli-1363-20201216212625.jpg",
+        "source": "https://www.epmenerji.com.tr/galeri"
+      },
+      {
+        "src": "https://www.epmenerji.com.tr/upload/slider/2000x2000/karasu-5-0315-9-1280x859-20201125121258-20201204184313.jpg",
+        "source": "https://www.epmenerji.com.tr/galeri"
+      },
+      {
+        "src": "https://www.epmenerji.com.tr/upload/slider/2000x2000/karasu-5-0295-1280x859-1092x960-20201204184311.jpg",
+        "source": "https://www.epmenerji.com.tr/galeri"
+      }
+    ]
+  },
+  "aynart ayna|aynartayna.com": {
+    "kind": "project",
+    "source": "https://aynartayna.com/galeri",
+    "photos": [
+      {
+        "src": "https://aynartayna.com/site_files/images/gallery/3.jpg",
+        "source": "https://aynartayna.com/galeri"
+      },
+      {
+        "src": "https://aynartayna.com/site_files/images/gallery/4.jpg",
+        "source": "https://aynartayna.com/galeri"
+      }
+    ]
+  },
+  "aktek bilisim|aktekbilisim.com": {
+    "kind": "project",
+    "source": "https://aktekbilisim.com/",
+    "photos": [
+      {
+        "src": "https://aktekbilisim.com/wp-content/uploads/2025/09/DSC07851_P.jpg",
+        "source": "https://aktekbilisim.com/"
+      }
+    ]
+  },
+  "ersoz kardesler|ersozkardesler.com.tr": {
+    "kind": "project",
+    "source": "https://ersozkardesler.com.tr/",
+    "photos": [
+      {
+        "src": "https://ersozkardesler.com.tr/image/tesis.webp",
+        "source": "https://ersozkardesler.com.tr/"
+      }
+    ]
   }
 }
