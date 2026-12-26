@@ -51969,5 +51969,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://doganbranda.com/wp-content/uploads/2025/08/WhatsApp-Image-2025-07-21-at-19.05.00.jpeg"
+  },
+  {
+    "name": "Sinan Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Dumlupınar Mah. Anafartalar Cad. No:28 Daire:12-13-14, Karesi, Balıkesir",
+    "phone": "+90 266 244 67 00",
+    "email": "info@sinanmimarlik.com",
+    "website": "https://www.sinanmimarlik.com/",
+    "services": {
+      "tr": "Mimari proje, iç mekân ve kentsel tasarım.",
+      "en": "Architectural design, interiors and urban design.",
+      "sr": "Arhitektonsko projektovanje, enterijeri i urbanistički dizajn."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sinanmimarlik.com/wp-content/uploads/2020/08/syal_1-1.jpg"
+  },
+  {
+    "name": "SA&SA Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Kadıköy",
+    "location": "Rasimpaşa Mah. Bayramyeri Sok. Kurçeli Han No:3/3, Kadıköy, İstanbul",
+    "phone": "+90 507 027 48 96",
+    "email": "info@sasamuhendislik.com",
+    "website": "https://sasamuhendislik.com/",
+    "services": {
+      "tr": "Mimarlık, mühendislik ve inşaat taahhüt.",
+      "en": "Architecture, engineering and construction contracting.",
+      "sr": "Arhitektura, inženjering i izvođenje građevinskih radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sasamuhendislik.com/img/biten1.jpg"
+  },
+  {
+    "name": "NİArchitects",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Beyoğlu",
+    "location": "Meclis-i Mebusan Cad. No:49 Kat:3, Fındıklı, Beyoğlu, İstanbul",
+    "phone": "+90 534 661 01 23",
+    "email": "",
+    "website": "https://www.niarchitects.com.tr/",
+    "services": {
+      "tr": "Restorasyon, rölöve, mimari ve iç mekân projeleri.",
+      "en": "Restoration, measured surveys, architecture and interior design.",
+      "sr": "Restauracija, arhitektonsko snimanje, arhitektura i enterijeri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.niarchitects.com.tr/_next/image?url=%2Fimages%2Fprojects%2Fayvansaray-restorasyon-projesi%2F03.jpg&w=3840&q=75"
+  },
+  {
+    "name": "Mimari Grafik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kocaeli",
+    "district": "Karamürsel",
+    "location": "4 Temmuz Mah. Fatih Sultan Mehmet Blv. PTT karşısı No:5, Karamürsel, Kocaeli",
+    "phone": "+90 262 452 26 46",
+    "email": "mimarigrafik@gmail.com",
+    "website": "https://mimarigrafik.com/",
+    "services": {
+      "tr": "Mimari tasarım, iç mimarlık ve inşaat uygulamaları.",
+      "en": "Architectural design, interior architecture and construction.",
+      "sr": "Arhitektonsko projektovanje, enterijeri i građevinski radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://crm.mimarigrafik.com/web-projeler-paneli/storage/projects/gallery/a02cd6df-87fa-483d-8675-b2daf292ceb2.webp"
+  },
+  {
+    "name": "Dört-Er Telekomünikasyon",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Güzelyurt Mah. 5734. Sok. No:19/A, Ayakkabıcılar Sitesi, Yunusemre, Manisa",
+    "phone": "+90 236 233 99 04",
+    "email": "info@dort-er.com",
+    "website": "https://dort-er.com/",
+    "services": {
+      "tr": "Fiber optik altyapı, ağ kurulumu ve teknik destek.",
+      "en": "Fiber optic infrastructure, network installation and technical support.",
+      "sr": "Optička infrastruktura, instalacija mreža i tehnička podrška."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dort-er.com/resim/21.jpeg"
+  },
+  {
+    "name": "FDS Metal",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Murat Mah. Baltaş Kilimci Sanayi Sitesi No:1/127, Bayrampaşa, İstanbul",
+    "phone": "+90 533 404 59 55",
+    "email": "info@fdsmetal.com",
+    "website": "https://www.fdsmetal.com/",
+    "services": {
+      "tr": "PVC kapı ve pencere aksesuarları, kilit ve bağlantı parçaları imalatı.",
+      "en": "Manufacture of PVC door and window fittings, locks and connecting parts.",
+      "sr": "Proizvodnja okova za PVC vrata i prozore, brava i spojnih elemenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fdsmetal.com/panel/Sayfalar/urunler/16-155.jpg"
   }
 ]
