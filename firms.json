@@ -51769,5 +51769,205 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.propak.com.tr/wp-content/uploads/2020/09/Laminasyon1.jpg"
+  },
+  {
+    "name": "Lider Beton Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 40. Cad. No:6, Merkez, Karaman",
+    "phone": "+90 533 618 87 92",
+    "email": "info@liderbetonprefabrik.com",
+    "website": "https://www.liderbetonprefabrik.com/",
+    "services": {
+      "tr": "Prefabrik betonarme yapı elemanları, hazır beton ve beton blok sistemleri.",
+      "en": "Precast reinforced-concrete building elements, ready-mix concrete and concrete block systems.",
+      "sr": "Prefabrikovani armiranobetonski građevinski elementi, gotovi beton i sistemi betonskih blokova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.liderbetonprefabrik.com/wp-content/uploads/2025/01/IMG_20250109_141746-1-scaled.jpg"
+  },
+  {
+    "name": "Gümüş Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Niğde",
+    "district": "Merkez",
+    "location": "Yeni Mah. Sanayi Cad. No:13, Aktaş, Merkez, Niğde",
+    "phone": "+90 533 373 29 92",
+    "email": "bilgi@gumusprefabrik.com.tr",
+    "website": "https://gumusprefabrik.com.tr/",
+    "services": {
+      "tr": "Prefabrik betonarme ürünler, sanayi yapıları, özel prekastlar, köprü kirişleri ve beton bariyerler.",
+      "en": "Precast reinforced-concrete products, industrial structures, custom precast elements, bridge beams and concrete barriers.",
+      "sr": "Prefabrikovani armiranobetonski proizvodi, industrijske zgrade, specijalni elementi, mostovske grede i betonske barijere."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gumusprefabrik.com.tr/wp-content/uploads/2026/02/dfyk-1024x576.jpg"
+  },
+  {
+    "name": "Talaşlılar Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Aksaray",
+    "district": "Eskil",
+    "location": "Konya-Aksaray Yolu 70. km, Eğrikuyu Mevkii, Eskil, Aksaray",
+    "phone": "+90 532 203 56 96",
+    "email": "info@talaslilarprefabrik.com.tr",
+    "website": "https://www.talaslilarprefabrik.com.tr/",
+    "services": {
+      "tr": "Prefabrik betonarme alt ve üst yapı elemanları ve çevre düzenleme ürünleri.",
+      "en": "Precast reinforced-concrete infrastructure and superstructure elements and landscaping products.",
+      "sr": "Prefabrikovani armiranobetonski elementi infrastrukture i nadgradnje i proizvodi za uređenje okoline."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.talaslilarprefabrik.com.tr/upload/banner/prefabrik-betonarme-9dcc7.jpg"
+  },
+  {
+    "name": "Sun Gölge",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Serik",
+    "location": "Kozağacı Mah. Alamersin Sok. No:37, Serik, Antalya",
+    "phone": "+90 532 524 96 84",
+    "email": "info@sungolge.com",
+    "website": "https://sungolge.com/",
+    "services": {
+      "tr": "Tente, branda, hangar çadırı, şemsiye ve gölgelendirme sistemleri imalat ve montajı.",
+      "en": "Manufacture and installation of awnings, tarpaulins, hangar tents, parasols and shading systems.",
+      "sr": "Proizvodnja i montaža tendi, cerada, hangarskih šatora, suncobrana i sistema za senčenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sungolge.com/images/referanslar/buyuk_resim/15f85cab53ecbc_thump.jpg"
+  },
+  {
+    "name": "Coşkun Branda · Bodrum",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Muğla",
+    "district": "Bodrum",
+    "location": "Gümbet, Bodrum, Muğla",
+    "phone": "+90 546 893 13 12",
+    "email": "",
+    "website": "https://www.bodrumbranda.com/",
+    "services": {
+      "tr": "Branda, kasetli ve mafsallı tente, pergola ve şemsiye uygulamaları.",
+      "en": "Tarpaulins, cassette and articulated awnings, pergolas and parasols.",
+      "sr": "Cerade, kasetne i zglobne tende, pergole i suncobrani."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bodrumbranda.com/wp-content/gallery/kasetli-tente/WhatsApp-Image-2021-09-29-at-23.19.16.jpeg"
+  },
+  {
+    "name": "Kaşkar Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Ardahan",
+    "district": "Göle",
+    "location": "Göle-Ardahan Yolu 6. km, Göle, Ardahan",
+    "phone": "+90 478 411 34 00",
+    "email": "info@kaskarsut.com.tr",
+    "website": "https://www.kaskarsut.com.tr/",
+    "services": {
+      "tr": "Taze ve eski kaşar, gravyer, peynir çeşitleri ve tereyağı üretimi.",
+      "en": "Production of fresh and aged kashar, gruyère, cheese varieties and butter.",
+      "sr": "Proizvodnja svežeg i zrelog kašara, grujera, raznih sireva i maslaca."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kaskarsut.com.tr/files/2026/09/kaskar-blok-kasar-1000g-.jpeg"
+  },
+  {
+    "name": "Er-Ahi Group Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Erzincan",
+    "district": "Merkez",
+    "location": "Gülabibey Mah. 965. Sok. No:31, Merkez, Erzincan",
+    "phone": "+90 446 214 75 88",
+    "email": "ahi.otokar@gmail.com",
+    "website": "https://erahiotomotiv.com/",
+    "services": {
+      "tr": "Mekanik bakım, kaporta ve boya onarımı, mini onarım ve oto cam hizmetleri.",
+      "en": "Mechanical servicing, body and paint repairs, minor repairs and vehicle glazing services.",
+      "sr": "Mehaničko održavanje, popravka karoserije i laka, sitne popravke i auto stakla."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erahiotomotiv.com/wp-content/uploads/2024/06/WhatsApp-Gorsel-2024-06-21-saat-21.30.51_290ed9df.jpg"
+  },
+  {
+    "name": "Ballar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Gültepe Mah. 23. Sok. 44B Blok D:23-25, Merkez, Sivas",
+    "phone": "+90 346 226 28 67",
+    "email": "iletisim@ballaroto.com",
+    "website": "https://www.ballaroto.com/",
+    "services": {
+      "tr": "Kaporta, boya, mekanik bakım, göçük ve tampon onarımı, oto ekspertiz.",
+      "en": "Bodywork, paint, mechanical maintenance, dent and bumper repairs, and vehicle inspection.",
+      "sr": "Limarija, lakiranje, mehaničko održavanje, popravke udubljenja i branika i pregled vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ballaroto.com/assets/img/gallery/gallery-1-full.jpg"
+  },
+  {
+    "name": "Çağlar Mobilya Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Çorum",
+    "district": "Osmancık",
+    "location": "Esentepe Mah. Ulus Cad. No:45, Osmancık, Çorum",
+    "phone": "+90 539 837 43 70",
+    "email": "",
+    "website": "https://caglarmobilyadekorasyon.com.tr/",
+    "services": {
+      "tr": "Özel ölçü mobilya tasarımı, mutfak ve ev mobilyası üretimi ve satışı.",
+      "en": "Custom furniture design, kitchen and home furniture manufacturing and sales.",
+      "sr": "Dizajn nameštaja po meri, proizvodnja i prodaja kuhinjskog i kućnog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://panel.venio.com.tr/_dir/v1/resimler/2023-03-01_14-41-03.jpg"
+  },
+  {
+    "name": "Doğan Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Horozluhan Mah. Çakırlı Cad. No:21, Selçuklu, Konya",
+    "phone": "+90 534 298 05 55",
+    "email": "info@doganbranda.com",
+    "website": "https://doganbranda.com/",
+    "services": {
+      "tr": "Dekoratif ve mafsallı tente, pergola, branda ve teleskopik şemsiye sistemleri.",
+      "en": "Decorative and articulated awnings, pergolas, tarpaulins and telescopic parasol systems.",
+      "sr": "Dekorativne i zglobne tende, pergole, cerade i teleskopski suncobrani."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://doganbranda.com/wp-content/uploads/2025/08/WhatsApp-Image-2025-07-21-at-19.05.00.jpeg"
   }
 ]
