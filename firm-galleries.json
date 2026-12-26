@@ -63551,5 +63551,57 @@
         "source": "https://turhancelik.com.tr/newsdetail/20/yeni-fabrikamizda-hizmetindeyiz"
       }
     ]
+  },
+  "ucel elektrik pano|ucelpano.com.tr": {
+    "kind": "product",
+    "source": "https://www.ucelpano.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ucelpano.com.tr/wp-content/themes/ucelpano-industrial/assets/ucel-fabrika.jpg",
+        "source": "https://www.ucelpano.com.tr/"
+      },
+      {
+        "src": "https://www.ucelpano.com.tr/wp-content/uploads/Imalathane-6.jpg",
+        "source": "https://www.ucelpano.com.tr/"
+      },
+      {
+        "src": "https://www.ucelpano.com.tr/wp-content/uploads/Imalathane-9-1024x768.jpg",
+        "source": "https://www.ucelpano.com.tr/portfolio/urunlerimiz/"
+      },
+      {
+        "src": "https://www.ucelpano.com.tr/wp-content/uploads/Kontrol-Unitesi-1024x819.jpg",
+        "source": "https://www.ucelpano.com.tr/portfolio/urunlerimiz/"
+      },
+      {
+        "src": "https://www.ucelpano.com.tr/wp-content/uploads/Makine-Aksamlari-1.jpg",
+        "source": "https://www.ucelpano.com.tr/portfolio/urunlerimiz/"
+      },
+      {
+        "src": "https://www.ucelpano.com.tr/wp-content/uploads/Makine-Aksamlari-2.jpg",
+        "source": "https://www.ucelpano.com.tr/portfolio/urunlerimiz/"
+      }
+    ]
+  },
+  "cmg dizayn|cmgdizayn.com": {
+    "kind": "project",
+    "source": "https://cmgdizayn.com/projeler",
+    "photos": [
+      {
+        "src": "https://cmgdizayn.com/storage/cms/2026/06/sL7wBFyof303GzWzn15dzec8VYHeOxkL1qHwex1t.webp",
+        "source": "https://cmgdizayn.com/projeler"
+      },
+      {
+        "src": "https://cmgdizayn.com/storage/cms/2026/06/MFtDlgk49EbiON8O34gzKaA59q1viJTIwV4S52Vd.webp",
+        "source": "https://cmgdizayn.com/projeler"
+      },
+      {
+        "src": "https://cmgdizayn.com/storage/cms/2026/06/f2YA60Fo71XtlpEgEfmQqtnyiqsMQ6MuePefWxLy.webp",
+        "source": "https://cmgdizayn.com/projeler"
+      },
+      {
+        "src": "https://cmgdizayn.com/storage/cms/2026/06/DpVTSXfjlDG79a2CvuaIYjGSNdRppnvqDlUYEtHV.webp",
+        "source": "https://cmgdizayn.com/projeler"
+      }
+    ]
   }
 }

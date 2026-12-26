@@ -53309,5 +53309,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://turhancelik.com.tr/haberler/Fabrika-Gorsel.jpg"
+  },
+  {
+    "name": "Üçel Elektrik Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Çerkeşli OSB Mah. İMES-17 Cad. No:11, 6. İMES Makine İhtisas OSB, Dilovası, Kocaeli",
+    "phone": "+90 262 644 44 61",
+    "email": "info@ucelpano.com.tr",
+    "website": "https://www.ucelpano.com.tr/",
+    "services": {
+      "tr": "Elektrik panoları, jeneratör kabinleri, makine gövdeleri ve özel sac imalatı.",
+      "en": "Manufacturing electrical panels, generator cabinets, machine housings and custom sheet metal.",
+      "sr": "Proizvodnja električnih ormara, kućišta generatora i mašina i limenih delova po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ucelpano.com.tr/wp-content/themes/ucelpano-industrial/assets/ucel-fabrika.jpg"
+  },
+  {
+    "name": "CMG Dizayn",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Aşağı Dudullu Mah. Hürrem Sok. No:3C, Ümraniye, İstanbul",
+    "phone": "+90 532 434 67 51",
+    "email": "iletisim@cmgdizayn.com",
+    "website": "https://cmgdizayn.com/",
+    "services": {
+      "tr": "İç mimari ve dekorasyon, ticari mekân uygulamaları ve özel ölçü mobilya imalatı.",
+      "en": "Interior architecture and decoration, commercial fit-outs and custom furniture manufacturing.",
+      "sr": "Unutrašnja arhitektura i dekoracija, uređenje poslovnih prostora i izrada nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cmgdizayn.com/storage/cms/2026/06/sL7wBFyof303GzWzn15dzec8VYHeOxkL1qHwex1t.webp"
   }
 ]
