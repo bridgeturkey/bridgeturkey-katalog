@@ -52089,5 +52089,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.fdsmetal.com/panel/Sayfalar/urunler/16-155.jpg"
+  },
+  {
+    "name": "Ali Kozan Fırın Makineleri",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Ahmetturangazi OSB Mah. OSB 18. Sok. No:16/1, Merkez, Sivas",
+    "phone": "+90 346 218 12 56",
+    "email": "info@alikozan.com",
+    "website": "https://alikozan.com/",
+    "services": {
+      "tr": "Fırın makineleri, hamur mikserleri ve yardımcı ekipman üretimi.",
+      "en": "Bakery ovens, dough mixers and auxiliary equipment manufacturing.",
+      "sr": "Proizvodnja pekarskih peći, mešalica za testo i pomoćne opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alikozan.com/assets/images/wp.jpg"
+  },
+  {
+    "name": "Yalın Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "Halkapınar Mah. 1526. Sok. No:2-1B/1B, Ulubey İş Merkezi, Konak, İzmir",
+    "phone": "+90 232 433 39 96",
+    "email": "info@yalinmutfak.com.tr",
+    "website": "https://yalinmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ve çamaşırhane projelendirme, ekipman ve kurulum.",
+      "en": "Commercial kitchen and laundry design, equipment and installation.",
+      "sr": "Projektovanje i opremanje profesionalnih kuhinja i perionica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yalinmutfak.com/wp-content/uploads/2024/01/Snapinsta.app_419991008_1867887073614503_8942570287186624150_n_1080-1024x768.jpg"
+  },
+  {
+    "name": "Elbirler Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Karabağlar",
+    "location": "Aydın Mah. Yeşillik Cad. No:564, Karabağlar, İzmir",
+    "phone": "+90 537 788 22 74",
+    "email": "elbirlerendustriyel@gmail.com",
+    "website": "https://elbirlerendustriyel.com/",
+    "services": {
+      "tr": "Yeni ve ikinci el endüstriyel mutfak ekipmanları, soğutma ve montaj.",
+      "en": "New and used commercial kitchen equipment, refrigeration and installation.",
+      "sr": "Nova i polovna profesionalna kuhinjska oprema, hlađenje i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elbirlerendustriyel.com/tema/genel/uploads/slider/slider.jpg"
+  },
+  {
+    "name": "Nalçacılar Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Ferhatpaşa Mah. Gazi Paşa Cad. No:77, Ataşehir, İstanbul",
+    "phone": "+90 216 471 30 40",
+    "email": "info@nalcacilar.com",
+    "website": "https://nalcacilar.com/",
+    "services": {
+      "tr": "Uluslararası kara taşımacılığı, parsiyel yük, antrepo ve dağıtım.",
+      "en": "International road freight, groupage, bonded warehousing and distribution.",
+      "sr": "Međunarodni drumski transport, zbirni teret, carinsko skladištenje i distribucija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nalcacilar.com/uploads/nalcacilarfilo2.jpg"
+  },
+  {
+    "name": "BSK Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Biksan Sanayi Sitesi Yönetim Plaza D Blok No:78-79, Başakşehir, İstanbul",
+    "phone": "+90 212 671 38 45",
+    "email": "bilgi@bsklojistik.com",
+    "website": "https://bsklojistik.com/",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası dağıtım, konteyner ve tekstil taşımacılığı.",
+      "en": "Urban and domestic distribution, container and textile transport.",
+      "sr": "Gradska i međugradska distribucija, prevoz kontejnera i tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bsklojistik.com/storage/images/pages/filo-9-0947787001597955177.jpg"
+  },
+  {
+    "name": "Nacaroğlu Evden Eve Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Gaziantep",
+    "district": "Şahinbey",
+    "location": "Güneykent Mah. 102237 No’lu Cad. No:9/A, Şahinbey, Gaziantep",
+    "phone": "+90 342 339 96 26",
+    "email": "info@nacarogluevdeneve.com",
+    "website": "https://www.nacarogluevdeneve.com/",
+    "services": {
+      "tr": "Evden eve ve ofis taşımacılığı, asansörlü nakliye.",
+      "en": "Household and office removals, lift-assisted moving services.",
+      "sr": "Selidbe stanova i kancelarija, selidbe uz pomoć spoljnog lifta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nacarogluevdeneve.com/images/gaziantep-evden-eve-tasimacilik.jpg"
+  },
+  {
+    "name": "SMS Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Şirinevler Mah. Oktay 1 Sok. No:6/B, Bahçelievler, İstanbul",
+    "phone": "+90 542 548 06 01",
+    "email": "info@smsreklam.com.tr",
+    "website": "https://www.smsreklam.com.tr/",
+    "services": {
+      "tr": "Dijital baskı, tabela, fuar standı ve araç giydirme.",
+      "en": "Digital printing, signage, exhibition stands and vehicle wrapping.",
+      "sr": "Digitalna štampa, reklamne table, sajamski štandovi i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.smsreklam.com.tr/wp-content/uploads/2022/12/sms-reklam-92.jpg"
+  },
+  {
+    "name": "Ersan Kablo",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Akçaburgaz Mah. 3132. Sok. No:7/1, Esenyurt, İstanbul",
+    "phone": "+90 212 482 70 02",
+    "email": "info@onli.com.tr",
+    "website": "https://ersankablo.com.tr/",
+    "services": {
+      "tr": "Veri, haberleşme, sinyal, kontrol ve yangın alarm kabloları üretimi.",
+      "en": "Manufacture of data, communications, signal, control and fire alarm cables.",
+      "sr": "Proizvodnja kablova za prenos podataka, komunikacije, signalizaciju, kontrolu i požarne alarme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ersankablo.com.tr/ersan-factory63.webp"
   }
 ]
