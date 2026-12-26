@@ -31668,19 +31668,19 @@
   },
   "polat endustriyel mutfak|polatmutfak.com": {
     "kind": "project",
-    "source": "https://polatmutfak.com/referanslar.html",
+    "source": "https://www.polatmutfak.com/Referanslar",
     "photos": [
       {
-        "src": "https://polatmutfak.com/images/restaurant_01.jpg",
-        "source": "https://polatmutfak.com/referanslar.html"
+        "src": "https://www.polatmutfak.com/images/restoran-mutfagi-projesi.webp",
+        "source": "https://www.polatmutfak.com/Referanslar"
       },
       {
-        "src": "https://polatmutfak.com/images/pattiserie_01.jpg",
-        "source": "https://polatmutfak.com/referanslar.html"
+        "src": "https://www.polatmutfak.com/images/patiseri-mutfagi-projesi.webp",
+        "source": "https://www.polatmutfak.com/Referanslar"
       },
       {
-        "src": "https://polatmutfak.com/images/fabrika_01.jpg",
-        "source": "https://polatmutfak.com/referanslar.html"
+        "src": "https://www.polatmutfak.com/images/endustriyel-mutfak-fabrika-mutfagi-projesi.webp",
+        "source": "https://www.polatmutfak.com/Referanslar"
       }
     ]
   },
@@ -33718,19 +33718,23 @@
   },
   "eslem plastik|eslemplastik.com": {
     "kind": "product",
-    "source": "https://eslemplastik.com/",
+    "source": "https://eslemplastik.com/urunler/zirai-ilac-bidonu/100-ml-yuvarlak/",
     "photos": [
       {
-        "src": "https://eslemplastik.com/assets/categories/kapak-grubu.png",
-        "source": "https://eslemplastik.com/"
+        "src": "https://eslemplastik.com/assets/zirai/50ml-yuvarlak.webp",
+        "source": "https://eslemplastik.com/urunler/zirai-ilac-bidonu/100-ml-yuvarlak/"
       },
       {
-        "src": "https://eslemplastik.com/assets/categories/temizlik-ambalajlari.png",
-        "source": "https://eslemplastik.com/"
+        "src": "https://eslemplastik.com/assets/zirai/200ml-yuvarlak.webp",
+        "source": "https://eslemplastik.com/urunler/zirai-ilac-bidonu/100-ml-yuvarlak/"
       },
       {
-        "src": "https://eslemplastik.com/assets/categories/gida-ambalajlari.png",
-        "source": "https://eslemplastik.com/"
+        "src": "https://eslemplastik.com/assets/zirai/250ml-koseli.webp",
+        "source": "https://eslemplastik.com/urunler/zirai-ilac-bidonu/100-ml-yuvarlak/"
+      },
+      {
+        "src": "https://eslemplastik.com/assets/zirai/500ml-koseli.webp",
+        "source": "https://eslemplastik.com/urunler/zirai-ilac-bidonu/500-ml-yuvarlak/"
       }
     ]
   },
@@ -35468,19 +35472,15 @@
   },
   "kaya yapisal celik|kayayapisalcelik.com": {
     "kind": "project",
-    "source": "https://kayayapisalcelik.com/projeler/",
+    "source": "https://kayayapisalcelik.com/",
     "photos": [
       {
-        "src": "https://kayayapisalcelik.com/wp-content/uploads/2023/01/IMG_6775.jpg",
-        "source": "https://kayayapisalcelik.com/projeler/"
+        "src": "https://kayayapisalcelik.com/assets/img/seyh-edebali.jpg",
+        "source": "https://kayayapisalcelik.com/"
       },
       {
-        "src": "https://kayayapisalcelik.com/wp-content/uploads/2026/11/2db08fd0-5754-4232-967a-fe1c10a7544d.jpg",
-        "source": "https://kayayapisalcelik.com/projeler/"
-      },
-      {
-        "src": "https://kayayapisalcelik.com/wp-content/uploads/2026/11/IMG_7399-1-1024x768.jpeg",
-        "source": "https://kayayapisalcelik.com/projeler/"
+        "src": "https://kayayapisalcelik.com/assets/img/anatolia-seramik.jpg",
+        "source": "https://kayayapisalcelik.com/"
       }
     ]
   },
