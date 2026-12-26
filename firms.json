@@ -52849,5 +52849,205 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://allspeed.com.tr/assets/img/77lik-celik-kepenk-uygulamasi.webp"
+  },
+  {
+    "name": "Hoşver Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Kestel",
+    "location": "Ahmet Vefik Paşa OSB, Karapınar Cad. No:14, Kestel, Bursa",
+    "phone": "+90 224 331 62 62",
+    "email": "info@hosvertekstil.com.tr",
+    "website": "https://www.hosvertekstil.com.tr/",
+    "services": {
+      "tr": "Jakarlı ve düz dokuma, brode, örme, iplik, boya ve apre.",
+      "en": "Jacquard and plain weaving, embroidery, knitting, yarn, dyeing and finishing.",
+      "sr": "Žakarsko i ravno tkanje, vez, pletenje, predivo, bojenje i dorada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hosvertekstil.com.tr/assets/img/DJI_20261023102124_0001_D.webp"
+  },
+  {
+    "name": "Nipaş Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Onikişubat",
+    "location": "Organize Sanayi Bölgesi 1. Cad. No:17, Onikişubat, Kahramanmaraş",
+    "phone": "+90 344 257 93 80",
+    "email": "info@nipastextile.com",
+    "website": "https://nipastextile.com/",
+    "services": {
+      "tr": "Open-end, ring compact ve melanj iplik üretimi.",
+      "en": "Open-end, ring compact and melange yarn manufacturing.",
+      "sr": "Proizvodnja open-end, ring kompakt i melanž prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nipastextile.com/media/editorial/m0149-2400.webp"
+  },
+  {
+    "name": "Esgin Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş OSB, Fulya Sok. No:8, Osmangazi, Bursa",
+    "phone": "+90 224 261 24 70",
+    "email": "info@esgintekstil.com",
+    "website": "https://esgintekstil.com/",
+    "services": {
+      "tr": "Dokuma kumaş, haşıl ve çözgü hazırlama süreçleri.",
+      "en": "Woven fabrics, sizing and warp preparation.",
+      "sr": "Tkane tkanine, šlihtovanje i priprema osnove."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://esgintekstil.com/images/galeri-07.jpg"
+  },
+  {
+    "name": "Teymur Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar OSB Mah. 2. OSB H. Sani Konukoğlu Blv. No:10, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 46 46",
+    "email": "info@teymurtekstil.com.tr",
+    "website": "https://teymurtekstil.com.tr/",
+    "services": {
+      "tr": "Open-end ve ring iplik, spunbond dokusuz kumaş ve laminasyon.",
+      "en": "Open-end and ring yarn, spunbond nonwoven fabrics and lamination.",
+      "sr": "Open-end i ring predivo, spunbond netkane tkanine i laminacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://teymurtekstil.com.tr/uploads/1796031958_ring-kompak-iplik-uretimi.jpg"
+  },
+  {
+    "name": "Makel Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Heskoop Sanayi Sitesi No:116-118, Başakşehir, İstanbul",
+    "phone": "+90 553 336 94 54",
+    "email": "info@makelelektrik.com.tr",
+    "website": "https://makelelektrik.com.tr/",
+    "services": {
+      "tr": "Endüstriyel elektrik panoları, makine otomasyonu ve pano revizyonu.",
+      "en": "Industrial electrical panels, machine automation and panel refurbishment.",
+      "sr": "Industrijski elektro ormari, automatizacija mašina i obnova ormara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://makelelektrik.com.tr/assets/images/projeler/pano_14.27.30.jpeg"
+  },
+  {
+    "name": "Demireller Kardan",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Hanlı Merkez Mah. Hanlı 1 Nolu Sok. No:80/A, Arifiye, Sakarya",
+    "phone": "+90 264 666 19 11",
+    "email": "info@demirellerkardan.com.tr",
+    "website": "https://demirellerkardan.com.tr/",
+    "services": {
+      "tr": "Kardan milleri, traktör ve ticari araç yedek parçaları üretimi.",
+      "en": "Manufacture of cardan shafts and tractor and commercial vehicle spare parts.",
+      "sr": "Proizvodnja kardanskih vratila i delova za traktore i komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demirellerkardan.com.tr/assets/images/about/Slider1.png"
+  },
+  {
+    "name": "PoverPlast",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Çerkeşli İMES OSB 4. Cad. No:2, Dilovası, Kocaeli",
+    "phone": "+90 262 502 08 91",
+    "email": "info@poverplast.com",
+    "website": "https://www.poverplast.com/",
+    "services": {
+      "tr": "Otomotiv yedek parçaları, plastik, metal şekillendirme ve elektronik kart imalatı.",
+      "en": "Automotive spare parts, plastics, metal forming and electronic board production.",
+      "sr": "Auto delovi, plastika, oblikovanje metala i proizvodnja elektronskih ploča."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.poverplast.com/wp-content/uploads/2025/04/poverelektronik-urun.jpg"
+  },
+  {
+    "name": "Gürman Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Hanlı Merkez Mah. 49. Sok. No:43, Arifiye, Sakarya",
+    "phone": "+90 264 275 80 90",
+    "email": "info@gurmanmakina.com",
+    "website": "https://www.gurmanmakina.com/",
+    "services": {
+      "tr": "CNC işleme, fikstür, kalıp ve hassas metal parça imalatı.",
+      "en": "CNC machining, fixture, mould and precision metal part manufacture.",
+      "sr": "CNC obrada, proizvodnja steznih naprava, kalupa i preciznih metalnih delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mobicoo.com/rsmlr/firma/gurman/upload-modul/gurmanmakina.com/galeri/isletmemiz.jpg"
+  },
+  {
+    "name": "MotiveX Intelligence",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Muradiye Mah. Celal Bayar Üniversitesi Kampüsü Küme Evleri Teknokent No:22 Ofis Z-27, Yunusemre, Manisa",
+    "phone": "+90 546 515 27 45",
+    "email": "info@motivexintelligence.com",
+    "website": "https://motivexintelligence.com/",
+    "services": {
+      "tr": "Kurumsal web yazılımı, mobil uygulama ve yapay zekâ araçları geliştirme.",
+      "en": "Enterprise web software, mobile applications and AI tool development.",
+      "sr": "Razvoj poslovnog veb softvera, mobilnih aplikacija i alata veštačke inteligencije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cdn-web.motivexintelligence.com/site/office/calisma-alani.webp"
+  },
+  {
+    "name": "Assos Doğal Ahşap",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Çanakkale",
+    "district": "Ayvacık",
+    "location": "Ayvacık, Çanakkale",
+    "phone": "+90 542 332 25 93",
+    "email": "assosdogalahsap@gmail.com",
+    "website": "https://assosdogalahsap.com/",
+    "services": {
+      "tr": "Geri kazanılmış ahşap duvar panoları, ahşap yapılar ve mobilya imalatı.",
+      "en": "Reclaimed wood wall panels, timber structures and furniture production.",
+      "sr": "Zidne obloge od obnovljenog drveta, drvene konstrukcije i proizvodnja nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assosdogalahsap.com/assets/img/yapi/gurel-kopru.jpg"
   }
 ]

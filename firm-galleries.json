@@ -63061,5 +63061,245 @@
         "source": "https://allspeed.com.tr/"
       }
     ]
+  },
+  "hosver tekstil|hosvertekstil.com.tr": {
+    "kind": "project",
+    "source": "https://www.hosvertekstil.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.hosvertekstil.com.tr/assets/img/DJI_20261023102124_0001_D.webp",
+        "source": "https://www.hosvertekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.hosvertekstil.com.tr/assets/img/DJI_20261023102842_0012_D.webp",
+        "source": "https://www.hosvertekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.hosvertekstil.com.tr/assets/img/DJI_20261023124518_0027_D.webp",
+        "source": "https://www.hosvertekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.hosvertekstil.com.tr/assets/img/DJI_20261023155907_0037_D.webp",
+        "source": "https://www.hosvertekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.hosvertekstil.com.tr/assets/img/DSCF0007.webp",
+        "source": "https://www.hosvertekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.hosvertekstil.com.tr/assets/img/DSCF0243.webp",
+        "source": "https://www.hosvertekstil.com.tr/uretim/"
+      }
+    ]
+  },
+  "nipas tekstil|nipastextile.com": {
+    "kind": "project",
+    "source": "https://nipastextile.com/tr/uretim-ve-teknoloji/",
+    "photos": [
+      {
+        "src": "https://nipastextile.com/media/editorial/m0149-2400.webp",
+        "source": "https://nipastextile.com/tr/uretim-ve-teknoloji/"
+      },
+      {
+        "src": "https://nipastextile.com/media/editorial/m0146-2400.webp",
+        "source": "https://nipastextile.com/tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://nipastextile.com/media/editorial/m0143-2400.webp",
+        "source": "https://nipastextile.com/tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://nipastextile.com/media/editorial/m0136-2400.webp",
+        "source": "https://nipastextile.com/tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://nipastextile.com/media/editorial/m0128-2400.webp",
+        "source": "https://nipastextile.com/tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://nipastextile.com/media/editorial/m0135-2400.webp",
+        "source": "https://nipastextile.com/tr/fotograf-galerisi/"
+      }
+    ]
+  },
+  "esgin tekstil|esgintekstil.com": {
+    "kind": "project",
+    "source": "https://esgintekstil.com/#gallery",
+    "photos": [
+      {
+        "src": "https://esgintekstil.com/images/galeri-07.jpg",
+        "source": "https://esgintekstil.com/#gallery"
+      },
+      {
+        "src": "https://esgintekstil.com/images/seri-cozgu.jpg",
+        "source": "https://esgintekstil.com/#gallery"
+      },
+      {
+        "src": "https://esgintekstil.com/images/hasil.jpg",
+        "source": "https://esgintekstil.com/#gallery"
+      },
+      {
+        "src": "https://esgintekstil.com/images/dokuma.jpg",
+        "source": "https://esgintekstil.com/#gallery"
+      },
+      {
+        "src": "https://esgintekstil.com/images/galeri-06.jpg",
+        "source": "https://esgintekstil.com/#gallery"
+      },
+      {
+        "src": "https://esgintekstil.com/images/galeri-09.jpg",
+        "source": "https://esgintekstil.com/#gallery"
+      }
+    ]
+  },
+  "teymur tekstil|teymurtekstil.com.tr": {
+    "kind": "project",
+    "source": "https://teymurtekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://teymurtekstil.com.tr/uploads/1796031958_ring-kompak-iplik-uretimi.jpg",
+        "source": "https://teymurtekstil.com.tr/"
+      },
+      {
+        "src": "https://teymurtekstil.com.tr/uploads/1796734561_ring_isl.jpg",
+        "source": "https://teymurtekstil.com.tr/"
+      }
+    ]
+  },
+  "makel elektrik|makelelektrik.com.tr": {
+    "kind": "project",
+    "source": "https://makelelektrik.com.tr/projeler.html",
+    "photos": [
+      {
+        "src": "https://makelelektrik.com.tr/assets/images/projeler/pano_14.27.30.jpeg",
+        "source": "https://makelelektrik.com.tr/projeler.html"
+      },
+      {
+        "src": "https://makelelektrik.com.tr/assets/images/projeler/pano_14.52.53_2.jpeg",
+        "source": "https://makelelektrik.com.tr/projeler.html"
+      },
+      {
+        "src": "https://makelelektrik.com.tr/assets/images/projeler/pano_15.09.48_1.jpeg",
+        "source": "https://makelelektrik.com.tr/projeler.html"
+      }
+    ]
+  },
+  "demireller kardan|demirellerkardan.com.tr": {
+    "kind": "product",
+    "source": "https://demirellerkardan.com.tr/about.html",
+    "photos": [
+      {
+        "src": "https://demirellerkardan.com.tr/assets/images/about/Slider1.png",
+        "source": "https://demirellerkardan.com.tr/about.html"
+      },
+      {
+        "src": "https://demirellerkardan.com.tr/assets/images/about/Slider2.png",
+        "source": "https://demirellerkardan.com.tr/about.html"
+      },
+      {
+        "src": "https://demirellerkardan.com.tr/assets/images/homepage/sSlider1.jpg",
+        "source": "https://demirellerkardan.com.tr/"
+      },
+      {
+        "src": "https://demirellerkardan.com.tr/assets/images/homepage/sSlider2.jpg",
+        "source": "https://demirellerkardan.com.tr/"
+      },
+      {
+        "src": "https://demirellerkardan.com.tr/assets/images/homepage/sSlider4.jpg",
+        "source": "https://demirellerkardan.com.tr/"
+      },
+      {
+        "src": "https://demirellerkardan.com.tr/assets/images/about/Slider4.png",
+        "source": "https://demirellerkardan.com.tr/about.html"
+      }
+    ]
+  },
+  "poverplast|poverplast.com": {
+    "kind": "product",
+    "source": "https://www.poverplast.com/",
+    "photos": [
+      {
+        "src": "https://www.poverplast.com/wp-content/uploads/2025/04/poverelektronik-urun.jpg",
+        "source": "https://www.poverplast.com/"
+      },
+      {
+        "src": "https://www.poverplast.com/wp-content/uploads/2025/04/poverplast-1024x680.jpg",
+        "source": "https://www.poverplast.com/uretim-alanlarimiz/"
+      },
+      {
+        "src": "https://www.poverplast.com/wp-content/uploads/2025/04/poveraluminyum-1024x671.jpg",
+        "source": "https://www.poverplast.com/uretim-alanlarimiz/"
+      }
+    ]
+  },
+  "gurman makina|gurmanmakina.com": {
+    "kind": "product",
+    "source": "https://www.gurmanmakina.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.mobicoo.com/rsmlr/firma/gurman/upload-modul/gurmanmakina.com/galeri/isletmemiz.jpg",
+        "source": "https://www.gurmanmakina.com/galeri/"
+      },
+      {
+        "src": "https://www.mobicoo.com/rsmlr/firma/gurman/upload-modul/gurmanmakina.com/galeri/aliminyum-parcalar.jpg",
+        "source": "https://www.gurmanmakina.com/galeri/"
+      },
+      {
+        "src": "https://www.mobicoo.com/rsmlr/firma/gurman/upload-modul/gurmanmakina.com/galeri/fikstur-imalati.jpg",
+        "source": "https://www.gurmanmakina.com/galeri/"
+      },
+      {
+        "src": "https://www.mobicoo.com/rsmlr/firma/gurman/upload-modul/gurmanmakina.com/galeri/olcum-fiksturu.jpg",
+        "source": "https://www.gurmanmakina.com/galeri/"
+      },
+      {
+        "src": "https://www.mobicoo.com/rsmlr/firma/gurman/upload-modul/gurmanmakina.com/galeri/paslanmaz-parca-imalati.jpg",
+        "source": "https://www.gurmanmakina.com/galeri/"
+      },
+      {
+        "src": "https://www.mobicoo.com/rsmlr/firma/gurman/upload-modul/gurmanmakina.com/galeri/sac-kalip-imalati.jpg",
+        "source": "https://www.gurmanmakina.com/galeri/"
+      }
+    ]
+  },
+  "motivex intelligence|motivexintelligence.com": {
+    "kind": "project",
+    "source": "https://motivexintelligence.com/",
+    "photos": [
+      {
+        "src": "https://cdn-web.motivexintelligence.com/site/office/calisma-alani.webp",
+        "source": "https://motivexintelligence.com/"
+      },
+      {
+        "src": "https://cdn-web.motivexintelligence.com/site/office/toplanti.webp",
+        "source": "https://motivexintelligence.com/"
+      }
+    ]
+  },
+  "assos dogal ahsap|assosdogalahsap.com": {
+    "kind": "project",
+    "source": "https://assosdogalahsap.com/",
+    "photos": [
+      {
+        "src": "https://assosdogalahsap.com/assets/img/yapi/gurel-kopru.jpg",
+        "source": "https://assosdogalahsap.com/"
+      },
+      {
+        "src": "https://assosdogalahsap.com/assets/img/atolye/saha-kurulum.jpg",
+        "source": "https://assosdogalahsap.com/"
+      },
+      {
+        "src": "https://assosdogalahsap.com/assets/img/atolye/atolye-merdiven.jpg",
+        "source": "https://assosdogalahsap.com/"
+      },
+      {
+        "src": "https://assosdogalahsap.com/assets/img/atolye/tasima.jpg",
+        "source": "https://assosdogalahsap.com/"
+      },
+      {
+        "src": "https://assosdogalahsap.com/assets/img/atolye/sokum-iskelet.jpg",
+        "source": "https://assosdogalahsap.com/"
+      }
+    ]
   }
 }
