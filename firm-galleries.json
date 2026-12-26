@@ -45413,16 +45413,32 @@
     ]
   },
   "atlas boya tekstil|atlasboyatekstil.com": {
-    "kind": "product",
-    "source": "https://www.atlasboyatekstil.com/galeri",
+    "kind": "project",
+    "source": "https://atlasboyatekstil.com/uretim",
     "photos": [
       {
-        "src": "https://www.atlasboyatekstil.com/resimler/baslik/1-6-1653890736.253831.jpg",
-        "source": "https://www.atlasboyatekstil.com/galeri"
+        "src": "https://d53d480twn6f2.cloudfront.net/atlas-boya-tekstil-santicas/optimized/b47b25a682aeed5198ca5aa39ebfce17a93a398c.webp",
+        "source": "https://atlasboyatekstil.com/uretim"
       },
       {
-        "src": "https://www.atlasboyatekstil.com/resimler/baslik/1-12-1653890722.986001.jpg",
-        "source": "https://www.atlasboyatekstil.com/galeri"
+        "src": "https://d53d480twn6f2.cloudfront.net/atlas-boya-tekstil-santicas/site-packages/media/uretim/boyama-05.jpg",
+        "source": "https://atlasboyatekstil.com/uretim"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atlas-boya-tekstil-santicas/optimized/94c8ad0b917a346bdf0a0544d529cb969ad6c7ef.webp",
+        "source": "https://atlasboyatekstil.com/uretim"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atlas-boya-tekstil-santicas/site-packages/media/uretim/rotasyon-baski-01.jpg",
+        "source": "https://atlasboyatekstil.com/uretim"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atlas-boya-tekstil-santicas/optimized/e7729c98343a93edcd1e81e5fba1fb6a0f88789f.webp",
+        "source": "https://atlasboyatekstil.com/uretim"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atlas-boya-tekstil-santicas/optimized/4afc8a7bcfbfe680d5c04158b765f19525730242.webp",
+        "source": "https://atlasboyatekstil.com/uretim"
       }
     ]
   },
@@ -49403,16 +49419,32 @@
     ]
   },
   "atanur enerji|atanurenerji.com.tr": {
-    "kind": "product",
-    "source": "https://www.atanurenerji.com.tr/",
+    "kind": "project",
+    "source": "https://atanurenerji.com.tr/uretim-hatti",
     "photos": [
       {
-        "src": "https://www.atanurenerji.com.tr/thumb/resimler/baslik/img-20250514-wa0035-jpg1747645366.76098.webp/w900/h600/zc1",
-        "source": "https://www.atanurenerji.com.tr/"
+        "src": "https://d53d480twn6f2.cloudfront.net/atanur-enerji/site-packages/media/resimler/baslik/3-1758290283.022271.webp",
+        "source": "https://atanurenerji.com.tr/uretim-hatti"
       },
       {
-        "src": "https://www.atanurenerji.com.tr/resimler/baslik/0608-1-1-jpg1783210083783210.webp",
-        "source": "https://www.atanurenerji.com.tr/"
+        "src": "https://d53d480twn6f2.cloudfront.net/atanur-enerji/site-packages/media/resimler/baslik/1-1758290282.543831.webp",
+        "source": "https://atanurenerji.com.tr/uretim-hatti"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atanur-enerji/site-packages/media/resimler/baslik/2-4-1747808061.665981.webp",
+        "source": "https://atanurenerji.com.tr/uretim-hatti"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atanur-enerji/site-packages/media/resimler/baslik/2-2-1747808059.715671.webp",
+        "source": "https://atanurenerji.com.tr/uretim-hatti"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atanur-enerji/site-packages/media/resimler/slayt/bg-2-jpg1747386173.61324.webp",
+        "source": "https://atanurenerji.com.tr/"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/atanur-enerji/site-packages/media/resimler/slayt/bg-y4-jpg1747319919.27867.webp",
+        "source": "https://atanurenerji.com.tr/"
       }
     ]
   },
@@ -57568,11 +57600,11 @@
   },
   "deep & pure tekstil|deepandpure.com": {
     "kind": "product",
-    "source": "https://www.deepandpure.com/",
+    "source": "https://deepandpure.com/",
     "photos": [
       {
-        "src": "https://www.deepandpure.com/resimler/baslik/1-1605788919.746381.jpg",
-        "source": "https://www.deepandpure.com/"
+        "src": "https://d53d480twn6f2.cloudfront.net/deep-and-puredeep-and-pure-textiledenizli-textileturkey-textile/site-packages/media/resimler/baslik/1-1605788919.746381.jpg",
+        "source": "https://deepandpure.com/"
       }
     ]
   },
