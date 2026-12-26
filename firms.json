@@ -51409,5 +51409,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.nicetrakya.com/wp-content/uploads/2019/09/galeriresim_B2BF8E59-33EA-428B-9979-8C22C1B857DB.jpg"
+  },
+  {
+    "name": "Artavcı Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İzmir",
+    "district": "Bayraklı",
+    "location": "Adalet Mah. Manas Blv. No:47/B Kat:26 Daire:2601 Folkart Towers A Kule, Bayraklı, İzmir",
+    "phone": "+90 532 644 30 24",
+    "email": "artavci@gmail.com",
+    "website": "https://artavci.com/",
+    "services": {
+      "tr": "Mimari tasarım, proje yönetimi, uygulama ve danışmanlık.",
+      "en": "Architectural design, project management, implementation and consultancy.",
+      "sr": "Arhitektonsko projektovanje, upravljanje projektima, izvođenje i savetovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://artavci.com/wp-content/uploads/2026/07/Afitap-Meyhanesi.png"
+  },
+  {
+    "name": "Üretir Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İzmir",
+    "district": "Güzelbahçe",
+    "location": "Yalı Mah. Mithatpaşa Cad. No:409/B, Güzelbahçe, İzmir",
+    "phone": "+90 532 442 09 64",
+    "email": "hello@uretirmimarlik.com",
+    "website": "https://uretirmimarlik.com/",
+    "services": {
+      "tr": "İç mimari tasarım, proje ve uygulama.",
+      "en": "Interior design, planning and implementation.",
+      "sr": "Dizajn enterijera, projektovanje i izvođenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uretirmimarlik.com/wp-content/uploads/2024/06/373-scaled-1-1024x768.jpeg"
+  },
+  {
+    "name": "Eliar Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Esentepe Mah. Sağlam Fikir Sok. No:1, Şişli, İstanbul",
+    "phone": "+90 212 274 30 31",
+    "email": "info@eliar.com.tr",
+    "website": "https://www.eliar.com/",
+    "services": {
+      "tr": "Endüstriyel elektronik kontrol cihazları, sensörler ve otomasyon sistemleri.",
+      "en": "Industrial electronic controllers, sensors and automation systems.",
+      "sr": "Industrijski elektronski kontroleri, senzori i sistemi automatizacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eliar.com/wp-content/uploads/2023/03/DSC00519-1024x577.jpg"
+  },
+  {
+    "name": "Novega Kiosk",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Esenler Sanayi Sitesi, Ortaklar İş Merkezi B Blok No:71, Başakşehir, İstanbul",
+    "phone": "+90 850 466 01 27",
+    "email": "info@novegakiosk.com",
+    "website": "https://novegakiosk.com/",
+    "services": {
+      "tr": "İç ve dış mekân kioskları, ödeme ve bilgi terminalleri tasarımı ve üretimi.",
+      "en": "Design and manufacture of indoor and outdoor kiosks, payment and information terminals.",
+      "sr": "Projektovanje i proizvodnja unutrašnjih i spoljašnjih kioska, terminala za plaćanje i informacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://novegakiosk.com/wp-content/uploads/2021/10/20201227_143959-scaled.jpg"
+  },
+  {
+    "name": "Savransis Elektronik ve Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Erzene Mah. Ankara Cad. Teknopark Ege TGB, EBİLTEM No:172/14, Bornova, İzmir",
+    "phone": "+90 533 342 21 16",
+    "email": "savranposta@gmail.com",
+    "website": "https://savransis.com/",
+    "services": {
+      "tr": "Yapay zekâ destekli kestirimci bakım yazılımı ve kablosuz ölçüm sistemleri.",
+      "en": "AI-supported predictive maintenance software and wireless measurement systems.",
+      "sr": "Softver za prediktivno održavanje uz AI i bežični sistemi merenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://savransis.com/solutions.jpg"
+  },
+  {
+    "name": "Sistemevi Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Akşemsettin Mah. Pehlivan Sok. No:22/5, Sincan, Ankara",
+    "phone": "+90 312 911 64 87",
+    "email": "sistemevi@sistemevi.com",
+    "website": "https://www.sistemevi.com/",
+    "services": {
+      "tr": "Sunucu ve ağ altyapısı, sistem odası kurulumu, bilişim teknik desteği ve kamera sistemleri.",
+      "en": "Server and network infrastructure, server-room installation, IT support and camera systems.",
+      "sr": "Serverska i mrežna infrastruktura, instalacija serverskih prostorija, IT podrška i kamere."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sistemevi.com/img/camera/fiseye/IMG_20230128_192358.jpg"
   }
 ]

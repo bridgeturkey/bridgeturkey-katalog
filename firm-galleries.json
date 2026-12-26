@@ -61357,5 +61357,129 @@
         "source": "https://www.nicetrakya.com/foto-galeri/"
       }
     ]
+  },
+  "artavci mimarlik|artavci.com": {
+    "kind": "project",
+    "source": "https://artavci.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://artavci.com/wp-content/uploads/2026/07/Afitap-Meyhanesi.png",
+        "source": "https://artavci.com/projelerimiz/"
+      },
+      {
+        "src": "https://artavci.com/wp-content/uploads/2026/07/Yasemin-Evi.png",
+        "source": "https://artavci.com/projelerimiz/"
+      },
+      {
+        "src": "https://artavci.com/wp-content/uploads/2026/07/Asuman-Evi.png",
+        "source": "https://artavci.com/projelerimiz/"
+      },
+      {
+        "src": "https://artavci.com/wp-content/uploads/2026/07/CK-Showroom.png",
+        "source": "https://artavci.com/projelerimiz/"
+      },
+      {
+        "src": "https://artavci.com/wp-content/uploads/2026/07/My-Hotel.png",
+        "source": "https://artavci.com/projelerimiz/"
+      }
+    ]
+  },
+  "uretir mimarlik|uretirmimarlik.com": {
+    "kind": "project",
+    "source": "https://uretirmimarlik.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://uretirmimarlik.com/wp-content/uploads/2024/06/373-scaled-1-1024x768.jpeg",
+        "source": "https://uretirmimarlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://uretirmimarlik.com/wp-content/uploads/2024/06/zippy2-1024x768.jpeg",
+        "source": "https://uretirmimarlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://uretirmimarlik.com/wp-content/uploads/2024/06/koc5-1024x768.jpg",
+        "source": "https://uretirmimarlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://uretirmimarlik.com/wp-content/uploads/2024/06/sahilevleri17-1024x768.jpg",
+        "source": "https://uretirmimarlik.com/projelerimiz/"
+      }
+    ]
+  },
+  "eliar elektronik|eliar.com": {
+    "kind": "project",
+    "source": "https://www.eliar.com/tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.eliar.com/wp-content/uploads/2023/03/DSC00519-1024x577.jpg",
+        "source": "https://www.eliar.com/tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.eliar.com/wp-content/uploads/2023/03/DSC00511-1024x577.jpg",
+        "source": "https://www.eliar.com/tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.eliar.com/wp-content/uploads/2023/03/DSC00471-1024x577.jpg",
+        "source": "https://www.eliar.com/tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.eliar.com/wp-content/uploads/2023/03/DSC00460-1024x577.jpg",
+        "source": "https://www.eliar.com/tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.eliar.com/wp-content/uploads/2023/03/DSC00457-1024x577.jpg",
+        "source": "https://www.eliar.com/tr/hakkimizda/"
+      },
+      {
+        "src": "https://www.eliar.com/wp-content/uploads/2023/03/DSC00452-2-1024x576.jpg",
+        "source": "https://www.eliar.com/tr/hakkimizda/"
+      }
+    ]
+  },
+  "novega kiosk|novegakiosk.com": {
+    "kind": "product",
+    "source": "https://novegakiosk.com/kiosk-galeri/",
+    "photos": [
+      {
+        "src": "https://novegakiosk.com/wp-content/uploads/2021/10/20201227_143959-scaled.jpg",
+        "source": "https://novegakiosk.com/kiosk-galeri/"
+      },
+      {
+        "src": "https://novegakiosk.com/wp-content/uploads/2021/10/20201112_172507-scaled.jpg",
+        "source": "https://novegakiosk.com/kiosk-galeri/"
+      },
+      {
+        "src": "https://novegakiosk.com/wp-content/uploads/2021/10/novega-kiosk-izmir-scaled.jpg",
+        "source": "https://novegakiosk.com/kiosk-galeri/"
+      },
+      {
+        "src": "https://novegakiosk.com/wp-content/uploads/2021/10/20210926_170149-scaled.jpg",
+        "source": "https://novegakiosk.com/kiosk-galeri/"
+      },
+      {
+        "src": "https://novegakiosk.com/wp-content/uploads/2021/10/20210926_170503-scaled.jpg",
+        "source": "https://novegakiosk.com/kiosk-galeri/"
+      }
+    ]
+  },
+  "savransis elektronik ve bilisim|savransis.com": {
+    "kind": "product",
+    "source": "https://savransis.com/#gallery",
+    "photos": [
+      {
+        "src": "https://savransis.com/solutions.jpg",
+        "source": "https://savransis.com/#gallery"
+      }
+    ]
+  },
+  "sistemevi bilisim|sistemevi.com": {
+    "kind": "project",
+    "source": "https://www.sistemevi.com/",
+    "photos": [
+      {
+        "src": "https://www.sistemevi.com/img/camera/fiseye/IMG_20230128_192358.jpg",
+        "source": "https://www.sistemevi.com/"
+      }
+    ]
   }
 }
