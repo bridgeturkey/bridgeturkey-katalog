@@ -52369,5 +52369,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.propanel.com.tr/images/sayfa_resim_ekle/buyuk/proje9954.jpeg"
+  },
+  {
+    "name": "KCM Teknoloji",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Erciyes Üniversitesi Teknoloji Geliştirme Bölgesi 4. Bina No:24, Melikgazi, Kayseri",
+    "phone": "+90 352 232 31 33",
+    "email": "info@kcmteknoloji.com.tr",
+    "website": "https://kcmteknoloji.com.tr/",
+    "services": {
+      "tr": "Elektronik kontrol sistemleri, uzaktan kumanda ve alıcı modülleri.",
+      "en": "Electronic control systems, remote controls and receiver modules.",
+      "sr": "Elektronski upravljački sistemi, daljinske komande i prijemni moduli."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kcmteknoloji.com.tr/uploads/products/wp/2021-11-6knl-1.png"
+  },
+  {
+    "name": "Zenmira Bilgi Teknolojileri",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Kınıklı Mah. Hüseyin Yılmaz Cad., Pamukkale Üniversitesi Teknokent No:67 B Blok Z-12, Pamukkale, Denizli",
+    "phone": "+90 258 911 02 76",
+    "email": "info@zenmira.com",
+    "website": "https://zenmira.com/",
+    "services": {
+      "tr": "Özel kurumsal yazılım, mobil uygulama, CRM/ERP ve sistem entegrasyonu.",
+      "en": "Custom enterprise software, mobile apps, CRM/ERP and system integration.",
+      "sr": "Prilagođeni poslovni softver, mobilne aplikacije, CRM/ERP i integracija sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zenmira.com/ofis/zenmira-ofis-3.webp"
+  },
+  {
+    "name": "YSR İpek Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Samanlı Mah. 4. Çamlıca Sok. No:28, Yıldırım, Bursa",
+    "phone": "",
+    "email": "yesr@ysrtextile.com",
+    "website": "https://ysrtextile.com/",
+    "services": {
+      "tr": "Döşemelik kumaş üretimi ve desen tasarımı.",
+      "en": "Upholstery fabric manufacturing and pattern design.",
+      "sr": "Proizvodnja tkanina za tapaciranje i dizajn dezena."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ysrtextile.com/images/galeri/25226218811.jpg"
+  },
+  {
+    "name": "Kartepe Group Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kocaeli",
+    "district": "Kartepe",
+    "location": "Köseköy Mah. Nazım Demirci Cad. No:4 D:2-3, Kartepe, Kocaeli",
+    "phone": "+90 850 302 63 18",
+    "email": "info@kartepegroup.com",
+    "website": "https://kartepegroup.com/",
+    "services": {
+      "tr": "Ofis, makam ve eğitim kurumları mobilyalarının imalat ve satışı.",
+      "en": "Manufacture and sale of office, executive and educational furniture.",
+      "sr": "Proizvodnja i prodaja kancelarijskog, direktorskog i školskog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kartepegroup.com/wp-content/uploads/2022/05/215242794_2921952848052450_7879633432212361921_n.jpg"
+  },
+  {
+    "name": "Yıldız Metal Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kocaeli",
+    "district": "Çayırova",
+    "location": "Özgürlük Mah. 242 Sok. No:14, Çayırova, Kocaeli",
+    "phone": "+90 532 497 79 89",
+    "email": "info@yildizlarmetalyapi.com",
+    "website": "https://www.yildizlarmetalyapi.com/",
+    "services": {
+      "tr": "Çelik konstrüksiyon, çelik çatı, asma kat ve metal yapı uygulamaları.",
+      "en": "Steel structures, steel roofing, mezzanines and metal construction.",
+      "sr": "Čelične konstrukcije, čelični krovovi, međuspratovi i metalne konstrukcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yildizlarmetalyapi.com/wp-content/uploads/2022/01/celik-cati.png"
+  },
+  {
+    "name": "Pak Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Esenler Mah. Kahramanlar Cad. No:35, Dolayoba, Pendik, İstanbul",
+    "phone": "+90 216 307 50 53",
+    "email": "info@pakambalaj.com",
+    "website": "https://pakambalaj.com/",
+    "services": {
+      "tr": "Oluklu mukavva, karton kutu ve farklı dalga tiplerinde koli üretimi.",
+      "en": "Corrugated cardboard, cardboard boxes and cartons in various flute profiles.",
+      "sr": "Proizvodnja valovitog kartona, kartonskih kutija i ambalaže različitih profila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pakambalaj.com/resimler/r3.webp"
+  },
+  {
+    "name": "Vera Cam Sistemleri",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Hürriyet Mah. Eğitim Sok. No:16/A, Çağlayan, Kağıthane, İstanbul",
+    "phone": "+90 212 399 20 00",
+    "email": "info@veracam.com",
+    "website": "https://veracam.com/",
+    "services": {
+      "tr": "Açılır cam tavan, kış bahçesi, giyotin cam ve pergola sistemleri.",
+      "en": "Retractable glass roofs, winter gardens, vertical sliding glazing and pergola systems.",
+      "sr": "Pokretni stakleni krovovi, zimske bašte, vertikalno klizni stakleni sistemi i pergole."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://veracam.com/assets/uploads/2024/08/hareketli-cam-tavan-sistemi-teras-uygulamasi-asagidan-gorunum-cam-panel-cati-aluminyum-profil.jpg"
   }
 ]

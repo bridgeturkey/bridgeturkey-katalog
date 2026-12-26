@@ -62509,5 +62509,151 @@
         "source": "https://www.propanel.com.tr/proje8/TR/"
       }
     ]
+  },
+  "kcm teknoloji|kcmteknoloji.com.tr": {
+    "kind": "product",
+    "source": "https://kcmteknoloji.com.tr/",
+    "photos": [
+      {
+        "src": "https://kcmteknoloji.com.tr/uploads/products/wp/2021-11-6knl-1.png",
+        "source": "https://kcmteknoloji.com.tr/"
+      },
+      {
+        "src": "https://kcmteknoloji.com.tr/uploads/products/wp/2020-12-2knl-ya-1.png",
+        "source": "https://kcmteknoloji.com.tr/"
+      },
+      {
+        "src": "https://kcmteknoloji.com.tr/uploads/products/wp/2020-01-img-20211115-154051-removebg-preview.png",
+        "source": "https://kcmteknoloji.com.tr/"
+      }
+    ]
+  },
+  "zenmira bilgi teknolojileri|zenmira.com": {
+    "kind": "project",
+    "source": "https://zenmira.com/iletisim",
+    "photos": [
+      {
+        "src": "https://zenmira.com/ofis/zenmira-ofis-3.webp",
+        "source": "https://zenmira.com/iletisim"
+      },
+      {
+        "src": "https://zenmira.com/ofis/zenmira-ofis-1.webp",
+        "source": "https://zenmira.com/hakkimizda"
+      },
+      {
+        "src": "https://zenmira.com/ofis/zenmira-ofis-2.webp",
+        "source": "https://zenmira.com/hakkimizda"
+      },
+      {
+        "src": "https://zenmira.com/ofis/zenmira-ofis-4.webp",
+        "source": "https://zenmira.com/hakkimizda"
+      }
+    ]
+  },
+  "ysr ipek tekstil|ysrtextile.com": {
+    "kind": "project",
+    "source": "https://ysrtextile.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://ysrtextile.com/images/galeri/25226218811.jpg",
+        "source": "https://ysrtextile.com/foto-galeri"
+      },
+      {
+        "src": "https://ysrtextile.com/images/galeri/30728254854.jpg",
+        "source": "https://ysrtextile.com/foto-galeri"
+      },
+      {
+        "src": "https://ysrtextile.com/images/galeri/24941207165.jpg",
+        "source": "https://ysrtextile.com/foto-galeri"
+      },
+      {
+        "src": "https://ysrtextile.com/images/galeri/28588245167.jpg",
+        "source": "https://ysrtextile.com/foto-galeri"
+      },
+      {
+        "src": "https://ysrtextile.com/images/galeri/29004217146.jpg",
+        "source": "https://ysrtextile.com/foto-galeri"
+      },
+      {
+        "src": "https://ysrtextile.com/images/galeri/28567242344.jpeg",
+        "source": "https://ysrtextile.com/foto-galeri"
+      }
+    ]
+  },
+  "kartepe group mobilya|kartepegroup.com": {
+    "kind": "project",
+    "source": "https://kartepegroup.com/galeri/",
+    "photos": [
+      {
+        "src": "https://kartepegroup.com/wp-content/uploads/2022/05/215242794_2921952848052450_7879633432212361921_n.jpg",
+        "source": "https://kartepegroup.com/galeri/"
+      }
+    ]
+  },
+  "yildiz metal yapi|yildizlarmetalyapi.com": {
+    "kind": "project",
+    "source": "https://www.yildizlarmetalyapi.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.yildizlarmetalyapi.com/wp-content/uploads/2022/01/celik-cati.png",
+        "source": "https://www.yildizlarmetalyapi.com/foto-galeri/"
+      }
+    ]
+  },
+  "pak ambalaj|pakambalaj.com": {
+    "kind": "project",
+    "source": "https://pakambalaj.com/foto-galeri.php",
+    "photos": [
+      {
+        "src": "https://pakambalaj.com/resimler/r3.webp",
+        "source": "https://pakambalaj.com/foto-galeri.php"
+      },
+      {
+        "src": "https://pakambalaj.com/resimler/r4.webp",
+        "source": "https://pakambalaj.com/foto-galeri.php"
+      },
+      {
+        "src": "https://pakambalaj.com/resimler/r7.webp",
+        "source": "https://pakambalaj.com/foto-galeri.php"
+      },
+      {
+        "src": "https://pakambalaj.com/resimler/r9.webp",
+        "source": "https://pakambalaj.com/foto-galeri.php"
+      },
+      {
+        "src": "https://pakambalaj.com/resimler/r11.webp",
+        "source": "https://pakambalaj.com/foto-galeri.php"
+      },
+      {
+        "src": "https://pakambalaj.com/resimler/r12.webp",
+        "source": "https://pakambalaj.com/foto-galeri.php"
+      }
+    ]
+  },
+  "vera cam sistemleri|veracam.com": {
+    "kind": "project",
+    "source": "https://veracam.com/uretim",
+    "photos": [
+      {
+        "src": "https://veracam.com/assets/uploads/2024/08/hareketli-cam-tavan-sistemi-teras-uygulamasi-asagidan-gorunum-cam-panel-cati-aluminyum-profil.jpg",
+        "source": "https://veracam.com/uretim"
+      },
+      {
+        "src": "https://veracam.com/assets/uploads/2021/06/acilir-cam-tavan-villa-uygulamasi-bahce-ustu-motorlu-cam-cati-sistemi-veracam-projesi.jpg",
+        "source": "https://veracam.com/uretim"
+      },
+      {
+        "src": "https://veracam.com/assets/uploads/2019/06/0137-vera-cam-fabrika33-g.jpg",
+        "source": "https://veracam.com/uretim"
+      },
+      {
+        "src": "https://veracam.com/assets/uploads/2019/06/0138_vera-cam-fabrika333_g.jpg",
+        "source": "https://veracam.com/uretim"
+      },
+      {
+        "src": "https://veracam.com/assets/uploads/2019/06/0136-vera-cam-fabrika-g.jpg",
+        "source": "https://veracam.com/uretim"
+      }
+    ]
   }
 }
