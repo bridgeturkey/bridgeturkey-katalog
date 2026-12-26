@@ -62903,5 +62903,83 @@
         "source": "https://www.tabela-reklam.net/resim-galerisi"
       }
     ]
+  },
+  "sutili|sutili.com.tr": {
+    "kind": "project",
+    "source": "https://www.sutili.com.tr/kurumsal/uretimtesisimiz/",
+    "photos": [
+      {
+        "src": "https://www.sutili.com.tr/cdn/uretimtesisimiz_1761222280.jpg",
+        "source": "https://www.sutili.com.tr/kurumsal/uretimtesisimiz/"
+      },
+      {
+        "src": "https://www.sutili.com.tr/cdn/uretimtesisimiz_1761222288.jpg",
+        "source": "https://www.sutili.com.tr/kurumsal/uretimtesisimiz/"
+      }
+    ]
+  },
+  "duranlar sut|duranlarsut.com": {
+    "kind": "project",
+    "source": "https://duranlarsut.com/",
+    "photos": [
+      {
+        "src": "https://duranlarsut.com/wp-content/uploads/2026/08/DURALAR16-scaled-1536x644.webp",
+        "source": "https://duranlarsut.com/"
+      }
+    ]
+  },
+  "turkter elektronik tarti|turkter.com": {
+    "kind": "product",
+    "source": "https://turkter.com/urunler/aks-baskl",
+    "photos": [
+      {
+        "src": "https://turkter.com/assets/uploads/media-uploader/large-big-68832474-20200213161853ahb-ax-baskul-11659624732.jpeg",
+        "source": "https://turkter.com/urunler/aks-baskl"
+      },
+      {
+        "src": "https://turkter.com/assets/uploads/media-uploader/large-big-19315005-tr-oprijweegschaal-rs1659624270.jpeg",
+        "source": "https://turkter.com/urunler/harici-rampali-bozkurt"
+      },
+      {
+        "src": "https://turkter.com/assets/uploads/media-uploader/large-big-69884005-ahb8881659624774.jpeg",
+        "source": "https://turkter.com/urunler/balkin"
+      },
+      {
+        "src": "https://turkter.com/assets/uploads/media-uploader/large-big-81934424-tr1659624892.jpeg",
+        "source": "https://turkter.com/urunler/arat-paslanmaz"
+      }
+    ]
+  },
+  "md elektrik|mdelektrikk.com": {
+    "kind": "project",
+    "source": "https://mdelektrikk.com/fabrika-elektrik-tesisati/",
+    "photos": [
+      {
+        "src": "https://mdelektrikk.com/assets/images/projects/gebze-osb-fabrika-aydinlatma/gebze-osb-fabrika-aydinlatma-panel-aydinlatma-genel.webp",
+        "source": "https://mdelektrikk.com/fabrika-elektrik-tesisati/"
+      },
+      {
+        "src": "https://mdelektrikk.com/assets/images/projects/gebze-osb-fabrika-aydinlatma/gebze-osb-fabrika-aydinlatma-genel-tavan-aydinlatma.webp",
+        "source": "https://mdelektrikk.com/fabrika-elektrik-tesisati/"
+      },
+      {
+        "src": "https://mdelektrikk.com/assets/images/projects/gebze-ofis-elektrik/gebze-ofis-elektrik-dekoratif-tavan-aydinlatma.webp",
+        "source": "https://mdelektrikk.com/projeler/"
+      }
+    ]
+  },
+  "ucgen mutfak|ucgenmutfak.com": {
+    "kind": "product",
+    "source": "https://ucgenmutfak.com/",
+    "photos": [
+      {
+        "src": "https://ucgenmutfak.com/?r=image&file=dfa436c3b50449d0dde72da29d93fd35.jpg",
+        "source": "https://ucgenmutfak.com/"
+      },
+      {
+        "src": "https://ucgenmutfak.com/?r=image&file=9e119f6772940207b816423e5e3795d1.jpg",
+        "source": "https://ucgenmutfak.com/"
+      }
+    ]
   }
 }

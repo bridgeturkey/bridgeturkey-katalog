@@ -52669,5 +52669,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.tabela-reklam.net/yonetim/galeri/20220511185206-3013116718.jpg"
+  },
+  {
+    "name": "Sütili",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Afyonkarahisar",
+    "district": "Evciler",
+    "location": "Camikebir Mah. Serin Sok. No:20, Evciler, Afyonkarahisar",
+    "phone": "+90 272 431 31 47",
+    "email": "info@sutili.com.tr",
+    "website": "https://www.sutili.com.tr/",
+    "services": {
+      "tr": "Süt ve süt ürünleri üretimi.",
+      "en": "Manufactures milk and dairy products.",
+      "sr": "Proizvodnja mleka i mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sutili.com.tr/cdn/uretimtesisimiz_1761222280.jpg"
+  },
+  {
+    "name": "Duranlar Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Burdur",
+    "district": "Bucak",
+    "location": "Çamlıca OSB Mah. Kadir Koçdemir Cad. No:7/1, Bucak, Burdur",
+    "phone": "444 66 15",
+    "email": "info@duranlarsut.com.tr",
+    "website": "https://duranlarsut.com/",
+    "services": {
+      "tr": "Peynir, kaymak ve süt ürünleri üretimi.",
+      "en": "Manufactures cheese, cream and dairy products.",
+      "sr": "Proizvodnja sira, kajmaka i mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://duranlarsut.com/wp-content/uploads/2026/08/DURALAR16-scaled-1536x644.webp"
+  },
+  {
+    "name": "Türkter Elektronik Tartı",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Eyüpsultan",
+    "location": "Defterdar Marangozlar Sitesi Tunalıgil Sok. No:43, Eyüpsultan, İstanbul",
+    "phone": "+90 532 484 10 97",
+    "email": "info@turkter.com",
+    "website": "https://turkter.com/",
+    "services": {
+      "tr": "Elektronik terazi, baskül ve endüstriyel tartım sistemleri.",
+      "en": "Electronic scales and industrial weighing systems.",
+      "sr": "Elektronske vage i industrijski sistemi za merenje težine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://turkter.com/assets/uploads/media-uploader/large-big-68832474-20200213161853ahb-ax-baskul-11659624732.jpeg"
+  },
+  {
+    "name": "MD Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kocaeli",
+    "district": "Çayırova",
+    "location": "Özgürlük Mah. 207. Sok. No:19, Çayırova, Kocaeli",
+    "phone": "+90 538 332 41 74",
+    "email": "info@mdelektrikk.com",
+    "website": "https://mdelektrikk.com/",
+    "services": {
+      "tr": "Endüstriyel elektrik tesisatı, pano, aydınlatma ve fabrika bakım hizmetleri.",
+      "en": "Industrial electrical installations, switchboards, lighting and factory maintenance services.",
+      "sr": "Industrijske elektroinstalacije, razvodni ormari, rasveta i održavanje fabrika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mdelektrikk.com/assets/images/projects/gebze-osb-fabrika-aydinlatma/gebze-osb-fabrika-aydinlatma-panel-aydinlatma-genel.webp"
+  },
+  {
+    "name": "Üçgen Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Altınova Sinan Mah. Anso Sok. No:77, Kepez, Antalya",
+    "phone": "+90 242 244 01 52",
+    "email": "info@ucgenmutfak.com.tr",
+    "website": "https://ucgenmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, soğutma, pişirme ve paslanmaz imalat.",
+      "en": "Commercial kitchen equipment, refrigeration, cooking and stainless steel fabrication.",
+      "sr": "Oprema za industrijske kuhinje, hlađenje, kuvanje i izrada od nerđajućeg čelika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ucgenmutfak.com/?r=image&file=dfa436c3b50449d0dde72da29d93fd35.jpg"
   }
 ]
