@@ -51529,5 +51529,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sistemevi.com/img/camera/fiseye/IMG_20230128_192358.jpg"
+  },
+  {
+    "name": "Güçlü Grup Otomotiv · Kütahya",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Fuat Paşa Mah. Yeni Sanayi Sitesi 19. Sok. No:4, Merkez, Kütahya",
+    "phone": "+90 274 231 47 44",
+    "email": "guclugrupkutahya@gmail.com",
+    "website": "https://kutahyaguclugrupotomotiv.com/",
+    "services": {
+      "tr": "Araç bakım ve onarımı, otomatik şanzıman, yağ değişimi ve yedek parça.",
+      "en": "Vehicle maintenance and repair, automatic transmissions, oil changes and spare parts.",
+      "sr": "Održavanje i popravka vozila, automatski menjači, zamena ulja i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto%2Cw=768%2Ch=626%2Cfit=crop%2Ctrim=0%3B31.569892473118284%3B0%3B0/YX4y2KrJb7UXLj6z/adsa--z-YX4y2DqQ5Nfp2D1N.jpg"
+  },
+  {
+    "name": "İlk-Ser Oto Bakım Servisi",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Fuatpaşa Mah. Yeni Sanayi Sitesi 12. Sok. No:45, Merkez, Kütahya",
+    "phone": "+90 274 232 14 14",
+    "email": "iletisim@ilkseroto.com",
+    "website": "https://www.ilkseroto.com/",
+    "services": {
+      "tr": "Oto kaporta, boya, mekanik, elektrik ve periyodik bakım hizmetleri.",
+      "en": "Vehicle bodywork, painting, mechanical and electrical repairs, and periodic maintenance.",
+      "sr": "Limarski, lakirerski, mehaničarski i električarski radovi i periodično održavanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ilkseroto.com/wp-content/uploads/2021/09/ILK-SER-Oto-Bakim-Hakkinda.jpg"
+  },
+  {
+    "name": "Ongun Tekstil · Ilgaz",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Merve Mah. Necip Fazıl Cad. No:10/A, Sancaktepe, İstanbul",
+    "phone": "+90 212 494 46 92",
+    "email": "info@onguntekstil.com.tr",
+    "website": "https://onguntekstil.com.tr/",
+    "services": {
+      "tr": "Kastamonu tesisinde gazlı bez, sargı bezi, gaz kompres ve tıbbi pamuklu ürünler üretimi.",
+      "en": "Production of gauze, bandages, gauze compresses and medical cotton products at its Kastamonu plant.",
+      "sr": "Proizvodnja gaze, zavoja, kompresi i medicinskih pamučnih proizvoda u pogonu u Kastamonuu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://onguntekstil.com.tr/csbstorage/15e01bf1d31d45e0af14931fb61f7d4b.webp"
+  },
+  {
+    "name": "Petsan Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "5. OSB 83528 No’lu Cad. No:23, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 33 88",
+    "email": "info@petsanambalaj.com",
+    "website": "https://petsanambalaj.com/",
+    "services": {
+      "tr": "PET preform, damacana, plastik kapak ve kulp üretimi.",
+      "en": "Production of PET preforms, water bottles, plastic caps and handles.",
+      "sr": "Proizvodnja PET predformi, balona za vodu, plastičnih čepova i ručki."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://petsanambalaj.com/tr/imgs/0x0x2/kapak_1.png"
+  },
+  {
+    "name": "Topcuoğlu Biyoenerji Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Teksan Sanayi Sitesi Muğla Sok. No:3, Odunpazarı, Eskişehir",
+    "phone": "+90 222 338 00 26",
+    "email": "satis@topcuoglumakina.com.tr",
+    "website": "https://topcuoglumakina.com.tr/",
+    "services": {
+      "tr": "Balya parçalama, yem karma ve kırma, ağaç dalı yongalama ve talaş makineleri üretimi.",
+      "en": "Production of bale shredders, feed mixers and crushers, wood chippers and sawdust machines.",
+      "sr": "Proizvodnja drobilica bala, mešalica i drobilica stočne hrane, seckalica drveta i mašina za piljevinu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://topcuoglumakina.com.tr/uploads/proje-elektrikli-hat-800.webp"
+  },
+  {
+    "name": "Demaf Endüstriyel Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl Mah. OSB 2002. Cad. No:11, Odunpazarı, Eskişehir",
+    "phone": "+90 533 489 85 27",
+    "email": "info@demaf.com.tr",
+    "website": "https://demaf.com.tr/",
+    "services": {
+      "tr": "Endüstriyel tesis, proses ekipmanı, makine imalatı ve montaj projeleri.",
+      "en": "Industrial plants, process equipment, machine manufacturing and installation projects.",
+      "sr": "Industrijska postrojenja, procesna oprema, proizvodnja mašina i projekti montaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demaf.com.tr/wp-content/uploads/2024/06/demaf-web-3.jpg"
   }
 ]
