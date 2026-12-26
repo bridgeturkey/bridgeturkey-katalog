@@ -53349,5 +53349,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cmgdizayn.com/storage/cms/2026/06/sL7wBFyof303GzWzn15dzec8VYHeOxkL1qHwex1t.webp"
+  },
+  {
+    "name": "Fimaks Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Tekirdağ",
+    "district": "Ergene",
+    "location": "Velimeşe OSB Mah. 226. Sok. No:3/1, Ergene, Tekirdağ",
+    "phone": "+90 282 674 52 94",
+    "email": "info@fimaks.com.tr",
+    "website": "https://fimaksplastik.com/",
+    "services": {
+      "tr": "PET levha, kap ve kapak üretimi.",
+      "en": "Manufacturing of PET sheets, containers and lids.",
+      "sr": "Proizvodnja PET ploča, posuda i poklopaca."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fimaksplastik.com/images/fabrika/fabrika-1.jpg"
+  },
+  {
+    "name": "ARS Yapı Metal",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Şanlıurfa",
+    "district": "",
+    "location": "Organize Sanayi Bölgesi, Şanlıurfa",
+    "phone": "+90 539 624 83 63",
+    "email": "info@mertyapimetal.com.tr",
+    "website": "https://mertyapimetal.com.tr/",
+    "services": {
+      "tr": "Demir doğrama, çelik çatı ve metal yapı uygulamaları.",
+      "en": "Ironwork, steel roofs and metal construction installations.",
+      "sr": "Bravarski radovi, čelični krovovi i metalne konstrukcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mertyapimetal.com.tr/sitepad-data/uploads/mertyapimetal01-26.jpeg"
+  },
+  {
+    "name": "Şekercioğlu Alüminyum",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Nevşehir",
+    "district": "Merkez",
+    "location": "Aksaray Yolu 6. Km, Boğaz Köyü Kavşağı, Merkez, Nevşehir",
+    "phone": "+90 384 212 61 26",
+    "email": "info@sekercioglualuminyum.com",
+    "website": "https://www.sekercioglualuminyum.com/",
+    "services": {
+      "tr": "Alüminyum cephe, PVC kapı ve pencere, cam ve korkuluk sistemleri.",
+      "en": "Aluminum facades, PVC doors and windows, glazing and railing systems.",
+      "sr": "Aluminijumske fasade, PVC vrata i prozori, stakleni sistemi i ograde."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sekercioglualuminyum.com/resim/icerik/alt%C4%B1ny%C4%B1ld%C4%B1z-koleji.jpeg"
+  },
+  {
+    "name": "Yağmur Orman Ürünleri",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Kayseri OSB 3. Cad. No:6, Melikgazi, Kayseri",
+    "phone": "+90 532 714 03 15",
+    "email": "yagmursunta@hotmail.com",
+    "website": "https://yagmursunta.com/tr/",
+    "services": {
+      "tr": "Çelik kapı, kapı yüzeyi, MDF dijital baskı ve melamin kaplama üretimi.",
+      "en": "Manufacturing of steel doors, door skins, digital MDF printing and melamine coatings.",
+      "sr": "Proizvodnja čeličnih vrata, obloga za vrata, digitalne štampe na MDF-u i melaminskih obloga."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yagmursunta.com/img/brand/fabrika.webp"
+  },
+  {
+    "name": "Sıla Laboratuvar",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Ali Ersoy Mah. Hurma Sok. No:33/2, Siteler, Altındağ, Ankara",
+    "phone": "+90 312 321 15 65",
+    "email": "info@silalaboratuvar.com",
+    "website": "https://www.silalaboratuvar.com/",
+    "services": {
+      "tr": "Laboratuvar tezgâhları, okul ve eğitim mobilyaları, sınıf donanımı üretimi.",
+      "en": "Manufacturing of laboratory benches, educational furniture and classroom fittings.",
+      "sr": "Proizvodnja laboratorijskih stolova, školskog nameštaja i opreme za učionice."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/ordu-7_sayfa_g25_1599x890_n7kf72kC.jpg"
   }
 ]

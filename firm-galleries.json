@@ -63603,5 +63603,107 @@
         "source": "https://cmgdizayn.com/projeler"
       }
     ]
+  },
+  "fimaks plastik|fimaksplastik.com": {
+    "kind": "project",
+    "source": "https://fimaksplastik.com/fabrikamiz.html",
+    "photos": [
+      {
+        "src": "https://fimaksplastik.com/images/fabrika/fabrika-1.jpg",
+        "source": "https://fimaksplastik.com/fabrikamiz.html"
+      },
+      {
+        "src": "https://fimaksplastik.com/images/fabrika/fabrika-3.jpg",
+        "source": "https://fimaksplastik.com/fabrikamiz.html"
+      },
+      {
+        "src": "https://fimaksplastik.com/images/fabrika/fabrika-4.jpg",
+        "source": "https://fimaksplastik.com/fabrikamiz.html"
+      }
+    ]
+  },
+  "ars yapi metal|mertyapimetal.com.tr": {
+    "kind": "project",
+    "source": "https://mertyapimetal.com.tr/referanslarimiz/",
+    "photos": [
+      {
+        "src": "https://mertyapimetal.com.tr/sitepad-data/uploads/mertyapimetal01-26.jpeg",
+        "source": "https://mertyapimetal.com.tr/referanslarimiz/"
+      },
+      {
+        "src": "https://mertyapimetal.com.tr/sitepad-data/uploads/mertyapimetal01-17.jpeg",
+        "source": "https://mertyapimetal.com.tr/referanslarimiz/"
+      },
+      {
+        "src": "https://mertyapimetal.com.tr/sitepad-data/uploads/mertyapimetal01-14.jpeg",
+        "source": "https://mertyapimetal.com.tr/referanslarimiz/"
+      },
+      {
+        "src": "https://mertyapimetal.com.tr/sitepad-data/uploads/mertyapimetal-31.jpeg",
+        "source": "https://mertyapimetal.com.tr/referanslarimiz/"
+      },
+      {
+        "src": "https://mertyapimetal.com.tr/sitepad-data/uploads/mertyapimetal01-4.jpeg",
+        "source": "https://mertyapimetal.com.tr/referanslarimiz/"
+      },
+      {
+        "src": "https://mertyapimetal.com.tr/sitepad-data/uploads/mertyapimetal01-20.jpeg",
+        "source": "https://mertyapimetal.com.tr/referanslarimiz/"
+      }
+    ]
+  },
+  "sekercioglu aluminyum|sekercioglualuminyum.com": {
+    "kind": "project",
+    "source": "https://www.sekercioglualuminyum.com/referanslarimiz/altinyildiz-koleji",
+    "photos": [
+      {
+        "src": "https://www.sekercioglualuminyum.com/resim/icerik/alt%C4%B1ny%C4%B1ld%C4%B1z-koleji.jpeg",
+        "source": "https://www.sekercioglualuminyum.com/referanslarimiz/altinyildiz-koleji"
+      },
+      {
+        "src": "https://www.sekercioglualuminyum.com/resim/icerik/WhatsApp-Image-2024-08-24-at-14.48.54.jpeg",
+        "source": "https://www.sekercioglualuminyum.com/referanslarimiz/flora-cappadocia"
+      }
+    ]
+  },
+  "yagmur orman urunleri|yagmursunta.com": {
+    "kind": "project",
+    "source": "https://yagmursunta.com/tr/about",
+    "photos": [
+      {
+        "src": "https://yagmursunta.com/img/brand/fabrika.webp",
+        "source": "https://yagmursunta.com/tr/about"
+      }
+    ]
+  },
+  "sila laboratuvar|silalaboratuvar.com": {
+    "kind": "project",
+    "source": "https://www.silalaboratuvar.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/ordu-7_sayfa_g25_1599x890_n7kf72kC.jpg",
+        "source": "https://www.silalaboratuvar.com/foto-galeri"
+      },
+      {
+        "src": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/afsin-fizik-3_sayfa_g25_1599x890_ekeZnEXz.jpg",
+        "source": "https://www.silalaboratuvar.com/foto-galeri"
+      },
+      {
+        "src": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/kimya-6_sayfa_g25_1599x890_o1wGOk4h.jpg",
+        "source": "https://www.silalaboratuvar.com/foto-galeri"
+      },
+      {
+        "src": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/fizik-6_sayfa_g25_1599x890_VCJvgNlD.jpg",
+        "source": "https://www.silalaboratuvar.com/foto-galeri"
+      },
+      {
+        "src": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/resim-sinifi-13_sayfa_g25_1599x890_LalnjvpZ.jpg",
+        "source": "https://www.silalaboratuvar.com/foto-galeri"
+      },
+      {
+        "src": "https://www.silalaboratuvar.com/Webkontrol/SayfaYonetimi/GaleriResim/BuyukResim/laboratuvar-3_sayfa_g25_1599x890_tdgFcLiK.jpg",
+        "source": "https://www.silalaboratuvar.com/foto-galeri"
+      }
+    ]
   }
 }
