@@ -39288,15 +39288,31 @@
   },
   "uzel plastik|uzelplastik.com.tr": {
     "kind": "project",
-    "source": "https://uzelplastik.com.tr/tr/hakkimizda/",
+    "source": "https://uzelplastik.com.tr/",
     "photos": [
       {
-        "src": "https://uzelplastik.com.tr/wp-content/uploads/2022/06/DSC_3337-1-1024x683-1.jpeg",
-        "source": "https://uzelplastik.com.tr/tr/hakkimizda/"
+        "src": "https://uzelplastik.com.tr/assets/img/slide2.webp",
+        "source": "https://uzelplastik.com.tr/"
       },
       {
-        "src": "https://uzelplastik.com.tr/wp-content/uploads/2022/06/DSC_3374.jpg",
-        "source": "https://uzelplastik.com.tr/tr/hakkimizda/"
+        "src": "https://uzelplastik.com.tr/assets/img/prod-2.webp",
+        "source": "https://uzelplastik.com.tr/uretim/"
+      },
+      {
+        "src": "https://uzelplastik.com.tr/assets/img/prod-3.webp",
+        "source": "https://uzelplastik.com.tr/uretim/"
+      },
+      {
+        "src": "https://uzelplastik.com.tr/assets/img/prod-4a.webp",
+        "source": "https://uzelplastik.com.tr/uretim/"
+      },
+      {
+        "src": "https://uzelplastik.com.tr/assets/img/prod-4b.webp",
+        "source": "https://uzelplastik.com.tr/uretim/"
+      },
+      {
+        "src": "https://uzelplastik.com.tr/assets/img/slide3.webp",
+        "source": "https://uzelplastik.com.tr/"
       }
     ]
   },
@@ -44376,23 +44392,15 @@
   },
   "kanat mobilya|kanatmobilya.com": {
     "kind": "project",
-    "source": "https://kanatmobilya.com/foto-galeri/",
+    "source": "https://kanatmobilya.com/Home/Projeler?kategori=Mutfak",
     "photos": [
       {
-        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/IMG-20200417-WA0084.jpg",
-        "source": "https://kanatmobilya.com/foto-galeri/"
+        "src": "https://kanatmobilya.com/atelier/0f252aca2e7e4f84956a279b936e3ace-1700.webp",
+        "source": "https://kanatmobilya.com/Home/Projeler?kategori=Mutfak"
       },
       {
-        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/20200729_134605-1-scaled.jpg",
-        "source": "https://kanatmobilya.com/foto-galeri/"
-      },
-      {
-        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/20220402_122330-1-scaled.jpg",
-        "source": "https://kanatmobilya.com/foto-galeri/"
-      },
-      {
-        "src": "https://kanatmobilya.com/wp-content/uploads/2024/02/IMG-20200417-WA0025.jpg",
-        "source": "https://kanatmobilya.com/foto-galeri/"
+        "src": "https://kanatmobilya.com/atelier/8cc811b77046465cb80015a7722684f4-1700.webp",
+        "source": "https://kanatmobilya.com/Home/Projeler?kategori=Mutfak"
       }
     ]
   },
@@ -45128,11 +45136,15 @@
   },
   "abm ozkan plastik ve kalip|abmozkan.com.tr": {
     "kind": "project",
-    "source": "https://www.abmozkan.com.tr/",
+    "source": "https://abmozkan.com.tr/",
     "photos": [
       {
-        "src": "https://www.abmozkan.com.tr/img/kalip4.png",
-        "source": "https://www.abmozkan.com.tr/"
+        "src": "https://abmozkan.com.tr/tenancy/assets/01M002ZGVX549CNETTKCF488XD.webp",
+        "source": "https://abmozkan.com.tr/"
+      },
+      {
+        "src": "https://abmozkan.com.tr/tenancy/assets/01M0030TPX94YBSJS4T8JXXKZV.webp",
+        "source": "https://abmozkan.com.tr/"
       }
     ]
   },
@@ -49231,15 +49243,27 @@
     "source": "https://www.afyonreklam.com/",
     "photos": [
       {
-        "src": "https://www.afyonreklam.com/wp-content/uploads/elementor/thumbs/Afyon_Reklam_Kutahya_Seramik_Vitra-qjes75naz3hutcdtuwloh0xi0f86lw000a35ydvjbc.jpg",
+        "src": "https://www.afyonreklam.com/wp-content/uploads/gorsel/afyon-kutu-1.webp",
         "source": "https://www.afyonreklam.com/"
       },
       {
-        "src": "https://www.afyonreklam.com/wp-content/uploads/elementor/thumbs/Afyon_Reklam_Siemens-qjes72tseldzuihxbddsrjn489m2ysoszw4pijzpu0.jpg",
+        "src": "https://www.afyonreklam.com/wp-content/uploads/gorsel/afyon-arac-1.webp",
         "source": "https://www.afyonreklam.com/"
       },
       {
-        "src": "https://www.afyonreklam.com/wp-content/uploads/elementor/thumbs/K-S-qjes75naz3hutcdtuwloh0xi0f86lw000a35ydvjbc.jpg",
+        "src": "https://www.afyonreklam.com/wp-content/uploads/gorsel/afyon-site-2.webp",
+        "source": "https://www.afyonreklam.com/"
+      },
+      {
+        "src": "https://www.afyonreklam.com/wp-content/uploads/gorsel/afyon-kutu-2.webp",
+        "source": "https://www.afyonreklam.com/"
+      },
+      {
+        "src": "https://www.afyonreklam.com/wp-content/uploads/gorsel/afyon-isiksiz-1.webp",
+        "source": "https://www.afyonreklam.com/"
+      },
+      {
+        "src": "https://www.afyonreklam.com/wp-content/uploads/gorsel/afyon-montaj-1.webp",
         "source": "https://www.afyonreklam.com/"
       }
     ]
