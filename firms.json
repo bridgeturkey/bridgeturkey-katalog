@@ -53189,5 +53189,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ersozkardesler.com.tr/image/tesis.webp"
+  },
+  {
+    "name": "Met House Ahşap Yapılar",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Sivas OSB 2. Kısım 5. Cad. 7. Sok. No:3, Merkez, Sivas",
+    "phone": "+90 544 894 44 58",
+    "email": "info@methouse.com.tr",
+    "website": "https://methouse.com.tr/",
+    "services": {
+      "tr": "Ahşap ev, bungalov, tiny house ve taşınabilir prefabrik yapı imalatı ve montajı.",
+      "en": "Manufacturing and installation of timber houses, bungalows, tiny houses and portable prefabricated buildings.",
+      "sr": "Proizvodnja i montaža drvenih kuća, bungalova, malih kuća i prenosivih montažnih objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://methouse.com.tr/assets/images/methouse/model-sakli-kosk.webp"
+  },
+  {
+    "name": "Pan Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Sakarya",
+    "district": "Adapazarı",
+    "location": "Yahyalar Mah. Turan Cad. No:77/B, Adapazarı, Sakarya",
+    "phone": "+90 537 870 19 19",
+    "email": "panreklamiletisim@gmail.com",
+    "website": "https://www.sakaryareklam.tr/",
+    "services": {
+      "tr": "Işıklı tabela, totem, kutu harf, araç giydirme ve dijital baskı.",
+      "en": "Illuminated signs, pylons, channel letters, vehicle wraps and digital printing.",
+      "sr": "Svetleće reklame, piloni, reljefna slova, oblepljivanje vozila i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sakaryareklam.tr/_next/image?url=%2Fuploads%2Fwm%2Fgenel-reklam-uygulamasi-1778045266154-a64688fc-wm.jpg&w=3840&q=75"
+  },
+  {
+    "name": "Aylar Hasır Dekorasyon",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Fener Mah., Altınoluk, Edremit, Balıkesir",
+    "phone": "+90 530 337 41 38",
+    "email": "aylarbambu@gmail.com",
+    "website": "https://aylarhasirdekorasyon.com/",
+    "services": {
+      "tr": "Hasır çatı, şemsiye, gazebo ve bambu dış mekân uygulamaları.",
+      "en": "Thatch roofing, umbrellas, gazebos and outdoor bamboo applications.",
+      "sr": "Krovovi od trske, suncobrani, paviljoni i bambus za spoljne prostore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aylarhasirdekorasyon.com/_next/image?url=%2Fimages%2Fproducts%2Fhasir-semsiye-3.jpg&w=3840&q=75"
+  },
+  {
+    "name": "İdea Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Yenigöl Mah. İzzet Uzun Filiz Sok. No:75, Muratpaşa, Antalya",
+    "phone": "+90 242 252 00 08",
+    "email": "idea@ideatente.com",
+    "website": "https://www.ideatente.com/",
+    "services": {
+      "tr": "Bioklimatik ve motorlu pergola, giyotin cam, cam tavan ve kış bahçesi sistemleri.",
+      "en": "Bioclimatic and motorised pergolas, guillotine glazing, glass roofs and winter gardens.",
+      "sr": "Bioklimatske i motorne pergole, vertikalno klizno staklo, stakleni krovovi i zimske bašte."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ideatente.com/assets/gallery/idea-galeri-23.webp"
+  },
+  {
+    "name": "Ankara Tabela Merkezi",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Zübeyde Hanım Mah. Kazım Karabekir Cad., Sütçüoğlu İşhanı No:37/2G, Altındağ, Ankara",
+    "phone": "+90 312 384 58 64",
+    "email": "info@ankaratabelamerkezi.com.tr",
+    "website": "https://www.ankaratabelamerkezi.com.tr/",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela, totem, kutu harf, araç ve vitrin kaplama.",
+      "en": "Illuminated and non-illuminated signs, pylons, channel letters, vehicle and storefront graphics.",
+      "sr": "Svetleće i nesvetleće reklame, piloni, reljefna slova, oblepljivanje vozila i izloga."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ankaratabelamerkezi.com.tr/images/fotogaleri/1151010921-giyimpark%2C%20ankara%20tabela%20merkezi.jpg"
+  },
+  {
+    "name": "Turhan Çelik",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Deliklikaya Mah. Kitabe Cad. No:11, Deliklikaya Sanayi Bölgesi, Arnavutköy, İstanbul",
+    "phone": "+90 212 577 09 46",
+    "email": "info@turhancelik.com.tr",
+    "website": "https://turhancelik.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak ocakları, fritözler, ızgaralar, fırınlar ve soğutma ekipmanları üretimi.",
+      "en": "Manufacturing commercial ranges, fryers, grills, ovens and refrigeration equipment.",
+      "sr": "Proizvodnja profesionalnih šporeta, friteza, roštilja, peći i rashladne opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://turhancelik.com.tr/haberler/Fabrika-Gorsel.jpg"
   }
 ]

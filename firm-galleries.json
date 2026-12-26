@@ -63423,5 +63423,133 @@
         "source": "https://ersozkardesler.com.tr/"
       }
     ]
+  },
+  "met house ahsap yapilar|methouse.com.tr": {
+    "kind": "project",
+    "source": "https://methouse.com.tr/",
+    "photos": [
+      {
+        "src": "https://methouse.com.tr/assets/images/methouse/model-sakli-kosk.webp",
+        "source": "https://methouse.com.tr/"
+      },
+      {
+        "src": "https://methouse.com.tr/uploads/sayfalar/sayfa-tasinabilir-prefabrik-yapilarin-yapimi-ve-satisi.webp",
+        "source": "https://methouse.com.tr/"
+      },
+      {
+        "src": "https://methouse.com.tr/uploads/sayfalar/sayfa-tasinabilir-ve-yerinde-kurulum-hizmeti.webp",
+        "source": "https://methouse.com.tr/"
+      },
+      {
+        "src": "https://methouse.com.tr/assets/images/methouse/model-yesil-kosk.webp",
+        "source": "https://methouse.com.tr/"
+      },
+      {
+        "src": "https://methouse.com.tr/assets/images/methouse/tiny-house-urun.webp",
+        "source": "https://methouse.com.tr/"
+      }
+    ]
+  },
+  "pan reklam|sakaryareklam.tr": {
+    "kind": "project",
+    "source": "https://www.sakaryareklam.tr/",
+    "photos": [
+      {
+        "src": "https://www.sakaryareklam.tr/_next/image?url=%2Fuploads%2Fwm%2Fgenel-reklam-uygulamasi-1778045266154-a64688fc-wm.jpg&w=3840&q=75",
+        "source": "https://www.sakaryareklam.tr/"
+      },
+      {
+        "src": "https://www.sakaryareklam.tr/_next/image?url=%2Fuploads%2Fwm%2Fgenel-reklam-uygulamasi-1778045270893-cde57de4-wm.jpg&w=3840&q=75",
+        "source": "https://www.sakaryareklam.tr/"
+      },
+      {
+        "src": "https://www.sakaryareklam.tr/_next/image?url=%2Fuploads%2Fwm%2Fgenel-reklam-uygulamasi-1778045272175-8f34b8d3-wm.jpg&w=3840&q=75",
+        "source": "https://www.sakaryareklam.tr/"
+      }
+    ]
+  },
+  "aylar hasir dekorasyon|aylarhasirdekorasyon.com": {
+    "kind": "project",
+    "source": "https://aylarhasirdekorasyon.com/",
+    "photos": [
+      {
+        "src": "https://aylarhasirdekorasyon.com/_next/image?url=%2Fimages%2Fproducts%2Fhasir-semsiye-3.jpg&w=3840&q=75",
+        "source": "https://aylarhasirdekorasyon.com/"
+      },
+      {
+        "src": "https://aylarhasirdekorasyon.com/_next/image?url=%2Fimages%2Fproducts%2Fsaz-bambu-1.jpg&w=3840&q=75",
+        "source": "https://aylarhasirdekorasyon.com/"
+      },
+      {
+        "src": "https://aylarhasirdekorasyon.com/_next/image?url=%2Fimages%2Fproducts%2Fsaz-bambu-2.jpg&w=3840&q=75",
+        "source": "https://aylarhasirdekorasyon.com/"
+      },
+      {
+        "src": "https://aylarhasirdekorasyon.com/_next/image?url=%2Fimages%2Fproducts%2Fsaz-semsiye-1.jpg&w=3840&q=75",
+        "source": "https://aylarhasirdekorasyon.com/"
+      },
+      {
+        "src": "https://aylarhasirdekorasyon.com/_next/image?url=%2Fimages%2Fproducts%2Fsaz-semsiye-2.jpg&w=3840&q=75",
+        "source": "https://aylarhasirdekorasyon.com/"
+      }
+    ]
+  },
+  "idea tente|ideatente.com": {
+    "kind": "project",
+    "source": "https://www.ideatente.com/tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.ideatente.com/assets/gallery/idea-galeri-23.webp",
+        "source": "https://www.ideatente.com/tr/galeri.html"
+      },
+      {
+        "src": "https://www.ideatente.com/assets/gallery/idea-galeri-17.webp",
+        "source": "https://www.ideatente.com/tr/galeri.html"
+      },
+      {
+        "src": "https://www.ideatente.com/assets/gallery/idea-galeri-25.webp",
+        "source": "https://www.ideatente.com/tr/galeri.html"
+      },
+      {
+        "src": "https://www.ideatente.com/assets/gallery/idea-galeri-36.webp",
+        "source": "https://www.ideatente.com/tr/galeri.html"
+      }
+    ]
+  },
+  "ankara tabela merkezi|ankaratabelamerkezi.com.tr": {
+    "kind": "project",
+    "source": "https://www.ankaratabelamerkezi.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.ankaratabelamerkezi.com.tr/images/fotogaleri/1151010921-giyimpark%2C%20ankara%20tabela%20merkezi.jpg",
+        "source": "https://www.ankaratabelamerkezi.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ankaratabelamerkezi.com.tr/images/fotogaleri/1800222159-alt%C4%B1n%C5%9Fi%C5%9F%20ankara%20tabela%20merkezi.jpg",
+        "source": "https://www.ankaratabelamerkezi.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ankaratabelamerkezi.com.tr/images/fotogaleri/1215324521-incek%20ankara%20tabela%20merkezi.jpg",
+        "source": "https://www.ankaratabelamerkezi.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ankaratabelamerkezi.com.tr/images/fotogaleri/2307311457-tcdd%20ankara%20tabela%20merkezi.jpg",
+        "source": "https://www.ankaratabelamerkezi.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.ankaratabelamerkezi.com.tr/images/fotogaleri/2695224186-gayrimenkul%20ankara%20tabela%20merkezi.jpg",
+        "source": "https://www.ankaratabelamerkezi.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "turhan celik|turhancelik.com.tr": {
+    "kind": "facility",
+    "source": "https://turhancelik.com.tr/newsdetail/20/yeni-fabrikamizda-hizmetindeyiz",
+    "photos": [
+      {
+        "src": "https://turhancelik.com.tr/haberler/Fabrika-Gorsel.jpg",
+        "source": "https://turhancelik.com.tr/newsdetail/20/yeni-fabrikamizda-hizmetindeyiz"
+      }
+    ]
   }
 }
