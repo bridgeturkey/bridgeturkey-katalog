@@ -61217,5 +61217,145 @@
         "source": "https://uzaycadir.com/"
       }
     ]
+  },
+  "totem reklam · corlu|totemreklam.com.tr": {
+    "kind": "product",
+    "source": "https://totemreklam.com.tr/hizmetlerimiz/display-urunleri.html",
+    "photos": [
+      {
+        "src": "https://totemreklam.com.tr/img/resimler/service_totem_tabela_64.jpg",
+        "source": "https://totemreklam.com.tr/hizmetlerimiz/display-urunleri.html"
+      },
+      {
+        "src": "https://totemreklam.com.tr/img/resimler/service_totem_tabela_65.jpg",
+        "source": "https://totemreklam.com.tr/hizmetlerimiz/display-urunleri.html"
+      },
+      {
+        "src": "https://totemreklam.com.tr/img/resimler/service_totem_tabela_67.jpg",
+        "source": "https://totemreklam.com.tr/hizmetlerimiz/display-urunleri.html"
+      },
+      {
+        "src": "https://totemreklam.com.tr/img/resimler/service_totem_tabela_72.jpg",
+        "source": "https://totemreklam.com.tr/hizmetlerimiz/display-urunleri.html"
+      }
+    ]
+  },
+  "hayat reklam · corlu|corluhayatreklam.com": {
+    "kind": "project",
+    "source": "https://corluhayatreklam.com/",
+    "photos": [
+      {
+        "src": "https://corluhayatreklam.com/images/index/hayat-reklam-3.jpg",
+        "source": "https://corluhayatreklam.com/"
+      }
+    ]
+  },
+  "ne-ka elektronik|ne-ka.com.tr": {
+    "kind": "product",
+    "source": "https://ne-ka.com.tr/product.html",
+    "photos": [
+      {
+        "src": "https://ne-ka.com.tr/static/images/kt08dc9i.png",
+        "source": "https://ne-ka.com.tr/product.html"
+      },
+      {
+        "src": "https://ne-ka.com.tr/static/images/pvc_05b.png",
+        "source": "https://ne-ka.com.tr/product.html"
+      },
+      {
+        "src": "https://ne-ka.com.tr/static/images/st_08dc.png",
+        "source": "https://ne-ka.com.tr/product.html"
+      },
+      {
+        "src": "https://ne-ka.com.tr/static/images/ft10a-800x800.jpeg",
+        "source": "https://ne-ka.com.tr/product.html"
+      },
+      {
+        "src": "https://ne-ka.com.tr/static/images/4izo-800x800.jpeg",
+        "source": "https://ne-ka.com.tr/product.html"
+      }
+    ]
+  },
+  "grg otomasyon|grgotomasyon.com": {
+    "kind": "project",
+    "source": "https://grgotomasyon.com/referanslar",
+    "photos": [
+      {
+        "src": "https://grgotomasyon.com/tema/genel/uploads/projeler/WhatsApp-Image-2026-03-10-at-13.30.36-4.jpeg",
+        "source": "https://grgotomasyon.com/referanslar"
+      },
+      {
+        "src": "https://grgotomasyon.com/tema/genel/uploads/projeler/WhatsApp-Image-2026-03-10-at-13.30.36-3.jpeg",
+        "source": "https://grgotomasyon.com/referanslar"
+      },
+      {
+        "src": "https://grgotomasyon.com/tema/genel/uploads/projeler/WhatsApp-Image-2026-05-07-at-10.33.10.jpeg",
+        "source": "https://grgotomasyon.com/referanslar"
+      },
+      {
+        "src": "https://grgotomasyon.com/tema/genel/uploads/haberler/WhatsApp-Image-2026-05-07-at-10.48.14-5.jpeg",
+        "source": "https://grgotomasyon.com/referanslar"
+      },
+      {
+        "src": "https://grgotomasyon.com/tema/genel/uploads/haberler/WhatsApp-Image-2026-05-07-at-10.48.15-2.jpeg",
+        "source": "https://grgotomasyon.com/referanslar"
+      }
+    ]
+  },
+  "power tabela reklam|powerreklam.com": {
+    "kind": "project",
+    "source": "https://www.powerreklam.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.powerreklam.com/wp-content/uploads/2019/02/galeri6-powerreklam.jpg",
+        "source": "https://www.powerreklam.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.powerreklam.com/wp-content/uploads/2019/02/galeri2-powerreklam.jpg",
+        "source": "https://www.powerreklam.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.powerreklam.com/wp-content/uploads/2019/02/galeri3-powerreklam.jpg",
+        "source": "https://www.powerreklam.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.powerreklam.com/wp-content/uploads/2019/02/galeri5-powerreklam.jpg",
+        "source": "https://www.powerreklam.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.powerreklam.com/wp-content/uploads/2019/02/galeri7-powerreklam.jpg",
+        "source": "https://www.powerreklam.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.powerreklam.com/wp-content/uploads/2019/02/galeri-powerreklam.jpg",
+        "source": "https://www.powerreklam.com/foto-galeri/"
+      }
+    ]
+  },
+  "nice trakya|nicetrakya.com": {
+    "kind": "project",
+    "source": "https://www.nicetrakya.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.nicetrakya.com/wp-content/uploads/2019/09/galeriresim_B2BF8E59-33EA-428B-9979-8C22C1B857DB.jpg",
+        "source": "https://www.nicetrakya.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.nicetrakya.com/wp-content/uploads/2019/09/galeriresim_303C1786-3212-40DE-B3D4-444EC1D431D6.jpg",
+        "source": "https://www.nicetrakya.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.nicetrakya.com/wp-content/uploads/2019/09/galeriresim_5576C6D2-758C-44D4-883E-0150BCA35976.jpg",
+        "source": "https://www.nicetrakya.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.nicetrakya.com/wp-content/uploads/2019/09/galeriresim_5BC1FD0C-EDCB-4B35-855B-29B2AFBCFD9C.jpg",
+        "source": "https://www.nicetrakya.com/foto-galeri/"
+      },
+      {
+        "src": "https://www.nicetrakya.com/wp-content/uploads/2019/09/galeriresim_94F77BC0-32A7-4689-8F50-628A11A3DB68.jpg",
+        "source": "https://www.nicetrakya.com/foto-galeri/"
+      }
+    ]
   }
 }

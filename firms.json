@@ -51289,5 +51289,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://uzaycadir.com/wp-content/uploads/2019/11/11D%C3%BCz-Pergola-768x576.jpg"
+  },
+  {
+    "name": "Totem Reklam · Çorlu",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Türkgücü OSB Mah. Yılmaz Alparslan Cad. Demirekosan Sitesi D9 Blok No:24-26, Çorlu, Tekirdağ",
+    "phone": "+90 282 651 19 50",
+    "email": "info@totemreklam.com.tr",
+    "website": "https://totemreklam.com.tr/",
+    "services": {
+      "tr": "Tabela, dijital baskı ve display ürünleri.",
+      "en": "Signage, digital printing and display products.",
+      "sr": "Reklamne table, digitalna štampa i displeji."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://totemreklam.com.tr/img/resimler/service_totem_tabela_64.jpg"
+  },
+  {
+    "name": "Hayat Reklam · Çorlu",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Şeyhsinan Mah. Kumyol Cad. No:88/2, Çorlu, Tekirdağ",
+    "phone": "+90 282 654 00 11",
+    "email": "info@corluhayatreklam.com",
+    "website": "https://corluhayatreklam.com/",
+    "services": {
+      "tr": "Dijital baskı, tabela imalatı ve montajı.",
+      "en": "Digital printing, sign manufacture and installation.",
+      "sr": "Digitalna štampa, izrada i montaža reklamnih tabli."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://corluhayatreklam.com/images/index/hayat-reklam-3.jpg"
+  },
+  {
+    "name": "Ne-Ka Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Nilüfer Ticaret Merkezi 67. Sok. No:30, Nilüfer, Bursa",
+    "phone": "+90 224 443 75 75",
+    "email": "info@ne-ka.com.tr",
+    "website": "https://ne-ka.com.tr/",
+    "services": {
+      "tr": "Elektronik kart ve makine kontrol ünitesi tasarımı ve üretimi.",
+      "en": "Design and manufacture of electronic boards and machine control units.",
+      "sr": "Projektovanje i proizvodnja elektronskih ploča i upravljačkih jedinica mašina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ne-ka.com.tr/static/images/kt08dc9i.png"
+  },
+  {
+    "name": "GRG Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kahramanmaraş",
+    "district": "Onikişubat",
+    "location": "Akif İnan Mah. Sancaktar Halil Cad. No:21/C, Onikişubat, Kahramanmaraş",
+    "phone": "+90 532 224 56 89",
+    "email": "info@grgotomasyon.com",
+    "website": "https://grgotomasyon.com/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk ve bariyer sistemleri kurulumu.",
+      "en": "Automatic door, shutter and barrier installation.",
+      "sr": "Ugradnja automatskih vrata, roletni i rampi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://grgotomasyon.com/tema/genel/uploads/projeler/WhatsApp-Image-2026-03-10-at-13.30.36-4.jpeg"
+  },
+  {
+    "name": "Power Tabela Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Soğanlı Mah. M. Kemal Paşa Cad. No:160, Bahçelievler, İstanbul",
+    "phone": "+90 212 447 80 80",
+    "email": "info@powerreklam.com",
+    "website": "https://www.powerreklam.com/",
+    "services": {
+      "tr": "Tabela, araç giydirme, stand ve dijital baskı.",
+      "en": "Signage, vehicle wraps, stands and digital printing.",
+      "sr": "Reklamne table, oblepljivanje vozila, štandovi i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.powerreklam.com/wp-content/uploads/2019/02/galeri6-powerreklam.jpg"
+  },
+  {
+    "name": "Nice Trakya",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Tekirdağ",
+    "district": "Süleymanpaşa",
+    "location": "100. Yıl Mah. Tevfik Kaptan Sok. 100. Yıl Sanayi Sitesi No:12/1, Süleymanpaşa, Tekirdağ",
+    "phone": "+90 282 261 65 67",
+    "email": "info@nicetrakya.com",
+    "website": "https://www.nicetrakya.com/",
+    "services": {
+      "tr": "Otomatik kepenk, kapı sistemleri ve montaj.",
+      "en": "Automatic shutters and door systems, installation.",
+      "sr": "Automatske roletne, sistemi vrata i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nicetrakya.com/wp-content/uploads/2019/09/galeriresim_B2BF8E59-33EA-428B-9979-8C22C1B857DB.jpg"
   }
 ]
