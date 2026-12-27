@@ -65411,5 +65411,91 @@
         "source": "http://operamutfak.com.tr/s38/medya-galeri"
       }
     ]
+  },
+  "invita medical|invitamedical.com": {
+    "kind": "product",
+    "source": "https://invitamedical.com/",
+    "photos": [
+      {
+        "src": "https://invitamedical.com/uploads/posts/2020-10/1601886449_4004-mito-01.jpg",
+        "source": "https://invitamedical.com/"
+      },
+      {
+        "src": "https://invitamedical.com/uploads/posts/2020-10/1601728282_dsc_4579.jpg",
+        "source": "https://invitamedical.com/"
+      },
+      {
+        "src": "https://invitamedical.com/uploads/posts/2020-10/1601882825_dsc_4500.jpg",
+        "source": "https://invitamedical.com/"
+      },
+      {
+        "src": "https://invitamedical.com/uploads/posts/2020-10/1601732363_dsc_4601-silte-duze.jpg",
+        "source": "https://invitamedical.com/"
+      }
+    ]
+  },
+  "dh moda tekstil|dhmodatekstil.com": {
+    "kind": "project",
+    "source": "https://www.dhmodatekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.dhmodatekstil.com/wp-content/uploads/2025/01/03c818_1ef55dd5f6e1467faf9a845394adb12amv2.avif",
+        "source": "https://www.dhmodatekstil.com/"
+      }
+    ]
+  },
+  "empo otomotiv|empo.com.tr": {
+    "kind": "project",
+    "source": "https://www.empo.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.empo.com.tr/assets/pics/sliders/pics_sliderPics_1.jpg",
+        "source": "https://www.empo.com.tr/"
+      },
+      {
+        "src": "https://www.empo.com.tr/assets/pics/sliders/slid.webp",
+        "source": "https://www.empo.com.tr/"
+      },
+      {
+        "src": "https://www.empo.com.tr/assets/pics/sliders/pics_sliderPics_2.jpg",
+        "source": "https://www.empo.com.tr/"
+      },
+      {
+        "src": "https://www.empo.com.tr/assets/pics/sliders/pics_sliderPics_3.jpg",
+        "source": "https://www.empo.com.tr/"
+      },
+      {
+        "src": "https://www.empo.com.tr/assets/pics/content/4_plastik-enjeksiyon-teknolojisi.jpg",
+        "source": "https://www.empo.com.tr/"
+      }
+    ]
+  },
+  "dasci celik mutfak|dascicelikmutfak.com": {
+    "kind": "project",
+    "source": "https://dascicelikmutfak.com/tr/page/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://dascicelikmutfak.com/icerikResimler/35_038d230153b27c327d7ce1a84d1b8f7d201910394547.jpg",
+        "source": "https://dascicelikmutfak.com/tr/page/foto-galeri.html"
+      },
+      {
+        "src": "https://dascicelikmutfak.com/icerikResimler/35_f5cbe5d39f5774910c91fd5c6be6565b201910394547.jpg",
+        "source": "https://dascicelikmutfak.com/tr/page/foto-galeri.html"
+      },
+      {
+        "src": "https://dascicelikmutfak.com/icerikResimler/35_45c435f8de13bdfd2c0a247b5dc1b634201910394547.jpg",
+        "source": "https://dascicelikmutfak.com/tr/page/foto-galeri.html"
+      }
+    ]
+  },
+  "kahyaoglu paslanmaz|kahyaoglupaslanmaz.com": {
+    "kind": "product",
+    "source": "https://kahyaoglupaslanmaz.com/urun/paslanmaz-celikten-imal-mini-36-filtre-sasisi",
+    "photos": [
+      {
+        "src": "https://kahyaoglupaslanmaz.com/site/media/p/e53071c6-1155-4d6d-987e-4076e62dcb40.webp",
+        "source": "https://kahyaoglupaslanmaz.com/urun/paslanmaz-celikten-imal-mini-36-filtre-sasisi"
+      }
+    ]
   }
 }

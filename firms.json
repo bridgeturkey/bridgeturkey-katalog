@@ -55029,5 +55029,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.operamutfak.com.tr/assets/uploads/img-20190117-wa0063-min.jpg"
+  },
+  {
+    "name": "Invita Medical",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB, 1518. Sok. No:4 Daire:6-8, Yenimahalle, Ankara",
+    "phone": "+90 312 394 72 21",
+    "email": "info@invitamedical.com",
+    "website": "https://invitamedical.com/",
+    "services": {
+      "tr": "Hasta yatakları, hastane sedyeleri ve medikal donanım.",
+      "en": "Hospital beds, stretchers and medical furnishings.",
+      "sr": "Bolnički kreveti, nosila i medicinska oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://invitamedical.com/uploads/posts/2020-10/1601886449_4004-mito-01.jpg"
+  },
+  {
+    "name": "DH Moda Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Tokat",
+    "district": "Niksar",
+    "location": "Organize Sanayi Bölgesi Melikgazi Cad. No:1, Niksar, Tokat",
+    "phone": "+90 356 532 51 62",
+    "email": "santral@dhmodatekstil.com",
+    "website": "https://www.dhmodatekstil.com/",
+    "services": {
+      "tr": "Hazır giyim ve konfeksiyon üretimi.",
+      "en": "Garment and ready-to-wear manufacturing.",
+      "sr": "Proizvodnja konfekcije i gotove odeće."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dhmodatekstil.com/wp-content/uploads/2025/01/03c818_1ef55dd5f6e1467faf9a845394adb12amv2.avif"
+  },
+  {
+    "name": "Empo Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Nilüfer OSB 111. Sok. No:5, Nilüfer, Bursa",
+    "phone": "+90 224 411 13 61",
+    "email": "info@empootomotiv.com",
+    "website": "https://www.empo.com.tr/",
+    "services": {
+      "tr": "Otomotiv metal ve plastik parça üretimi.",
+      "en": "Manufacturing automotive metal and plastic parts.",
+      "sr": "Proizvodnja metalnih i plastičnih delova za automobile."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.empo.com.tr/assets/pics/sliders/pics_sliderPics_1.jpg"
+  },
+  {
+    "name": "Daşçı Çelik Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Sümer Mah. Çal Cad. No:28, Merkezefendi, Denizli",
+    "phone": "+90 258 251 25 00",
+    "email": "info@dascicelikmutfak.com",
+    "website": "https://dascicelikmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, çalışma tezgâhları ve pişirme üniteleri.",
+      "en": "Commercial kitchen equipment, worktops and cooking units.",
+      "sr": "Profesionalna kuhinjska oprema, radne površine i uređaji za kuvanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dascicelikmutfak.com/icerikResimler/35_038d230153b27c327d7ce1a84d1b8f7d201910394547.jpg"
+  },
+  {
+    "name": "Kahyaoğlu Paslanmaz",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Balıkesir",
+    "district": "Ayvalık",
+    "location": "İzmir Yolu Tellikavak Mevkii No:16, Ayvalık, Balıkesir",
+    "phone": "+90 266 312 73 74",
+    "email": "info@kahyaoglupaslanmaz.com",
+    "website": "https://kahyaoglupaslanmaz.com/",
+    "services": {
+      "tr": "Gıda üretimi için paslanmaz çelik tank, pompa ve filtre ekipmanları.",
+      "en": "Stainless steel tanks, pumps and filtration equipment for food production.",
+      "sr": "Rezervoari, pumpe i oprema za filtraciju od nerđajućeg čelika za proizvodnju hrane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kahyaoglupaslanmaz.com/site/media/p/e53071c6-1155-4d6d-987e-4076e62dcb40.webp"
   }
 ]
