@@ -57509,5 +57509,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cinarmetalsanayi.com/wp-content/uploads/2024/07/maxresdefault.jpg"
+  },
+  {
+    "name": "OBH Enerji Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Kemal İbni Hümam Cad. No:41, Merkez, Sivas",
+    "phone": "+90 346 221 11 17",
+    "email": "info@obhelektrik.com.tr",
+    "website": "https://www.obhelektrik.com.tr/",
+    "services": {
+      "tr": "Elektrik malzemeleri satışı, aydınlatma, enerji nakil ve trafo tesis işleri.",
+      "en": "Electrical supplies, lighting, power transmission and transformer installation services.",
+      "sr": "Prodaja elektromaterijala, rasveta, prenos energije i ugradnja transformatorskih postrojenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.obhelektrik.com.tr/uploads/b/is2-261107-c6e5f4f032.webp"
+  },
+  {
+    "name": "İnci Kamelya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Erzincan",
+    "district": "Merkez",
+    "location": "Keresteciler Sitesi, İl Özel İdare karşısı, Merkez, Erzincan",
+    "phone": "+90 446 224 28 83",
+    "email": "",
+    "website": "https://incikamelya.com.tr/",
+    "services": {
+      "tr": "Kamelya, oturma bankı, piknik masası ve dış mekân mobilyası üretimi.",
+      "en": "Gazebo, bench, picnic table and outdoor furniture manufacturing.",
+      "sr": "Proizvodnja paviljona, klupa, stolova za piknik i baštenskog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://incikamelya.com.tr/file/2017/10/20160403_151202.jpg"
+  },
+  {
+    "name": "Bintem Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Bilecik",
+    "district": "Merkez",
+    "location": "İstiklal Mah. Akmescit Cad. No:10/A, Merkez, Bilecik",
+    "phone": "+90 228 212 17 97",
+    "email": "info@bintemmuhendislik.com",
+    "website": "https://www.bintemmuhendislik.com/",
+    "services": {
+      "tr": "Mekanik tesisat ve doğalgaz projelendirme, ısıtma-soğutma ve ısı pompası uygulamaları.",
+      "en": "Mechanical and natural gas installation engineering, heating, cooling and heat pump installations.",
+      "sr": "Projektovanje mašinskih i gasnih instalacija, grejanje, hlađenje i ugradnja toplotnih pumpi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bintemmuhendislik.com/uploads/Gallery/760694b0-deea-4f30-a701-9914f4aeea17.jpg"
+  },
+  {
+    "name": "Kurt Reklamcılık",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "İhsaniye Mah. 4904 Sok. Kurt Apt. No:4, Akdeniz, Mersin",
+    "phone": "+90 324 337 46 46",
+    "email": "info@kurtreklamcilik.com",
+    "website": "https://kurtreklamcilik.com/",
+    "services": {
+      "tr": "Tabela, dijital baskı, serigrafi ve araç giydirme uygulamaları.",
+      "en": "Signage, digital printing, screen printing and vehicle wraps.",
+      "sr": "Izrada natpisa, digitalna i sito štampa i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kurtreklamcilik.com/wp-content/uploads/2018/10/A-9.jpeg"
+  },
+  {
+    "name": "Formas Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Mersin",
+    "district": "Toroslar",
+    "location": "Korukent Mah. 96070 Sok. 6-A E Blok 4, Toroslar, Mersin",
+    "phone": "+90 324 324 31 61",
+    "email": "",
+    "website": "https://formasreklam.com/",
+    "services": {
+      "tr": "Tabela, totem, dijital baskı, cephe ve araç giydirme.",
+      "en": "Signage, totems, digital printing, facade and vehicle wraps.",
+      "sr": "Reklamni natpisi, totemi, digitalna štampa, oblaganje fasada i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://formasreklam.com/proje-medya/video-04-kapak.webp"
   }
 ]
