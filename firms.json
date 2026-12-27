@@ -57169,5 +57169,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.meclinea.com/storage/services/ymQ1Sm7GwP8QPSj671ENefX0LoiiidsE2ThfNOlZ.webp"
+  },
+  {
+    "name": "An-El Elektroteknik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "5. Organize Sanayi Bölgesi 83533 No’lu Cad. No:13, Şehitkamil, Gaziantep",
+    "phone": "+90 342 220 54 60",
+    "email": "info@anelelektroteknik.com",
+    "website": "https://www.anelelektroteknik.com/",
+    "services": {
+      "tr": "Elektrik, pano, şalt ve aydınlatma malzemeleri tedariki.",
+      "en": "Supply of electrical, panel, switchgear and lighting materials.",
+      "sr": "Snabdevanje električnim, razvodnim, sklopnim i rasvetnim materijalom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.anelelektroteknik.com/storage/media/galeri/galeri-1-24c9c65e.webp"
+  },
+  {
+    "name": "İlknur Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Gaziantep",
+    "district": "Şahinbey",
+    "location": "Akkent Mah. 400 No’lu Cad. No:52 AH GTA Towers Altı, Şahinbey, Gaziantep",
+    "phone": "+90 342 321 07 96",
+    "email": "info@ilknurelektrik.com",
+    "website": "https://ilknurelektrik.com/",
+    "services": {
+      "tr": "Aydınlatma ve elektrik malzeme satışı, montaj ve tesisat hizmetleri.",
+      "en": "Lighting and electrical supplies, installation and electrical works.",
+      "sr": "Prodaja rasvete i elektromaterijala, montaža i elektroinstalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ilknurelektrik.com/images/galeri/01.jpg"
   }
 ]

@@ -67885,5 +67885,45 @@
         "source": "https://meclinea.com/"
       }
     ]
+  },
+  "an-el elektroteknik|anelelektroteknik.com": {
+    "kind": "project",
+    "source": "https://www.anelelektroteknik.com/referanslar.html",
+    "photos": [
+      {
+        "src": "https://www.anelelektroteknik.com/storage/media/galeri/galeri-1-24c9c65e.webp",
+        "source": "https://www.anelelektroteknik.com/referanslar.html"
+      },
+      {
+        "src": "https://www.anelelektroteknik.com/storage/media/galeri/galeri-3-f66133e4.webp",
+        "source": "https://www.anelelektroteknik.com/referanslar.html"
+      },
+      {
+        "src": "https://www.anelelektroteknik.com/storage/media/galeri/galeri-5-0032d1a8.webp",
+        "source": "https://www.anelelektroteknik.com/referanslar.html"
+      },
+      {
+        "src": "https://www.anelelektroteknik.com/storage/media/galeri/galeri-6-3efaa065.webp",
+        "source": "https://www.anelelektroteknik.com/referanslar.html"
+      },
+      {
+        "src": "https://www.anelelektroteknik.com/storage/media/galeri/galeri-8-40cc12ac.webp",
+        "source": "https://www.anelelektroteknik.com/referanslar.html"
+      },
+      {
+        "src": "https://www.anelelektroteknik.com/storage/media/galeri/galeri-11-da770226.webp",
+        "source": "https://www.anelelektroteknik.com/referanslar.html"
+      }
+    ]
+  },
+  "ilknur elektrik|ilknurelektrik.com": {
+    "kind": "project",
+    "source": "https://ilknurelektrik.com/",
+    "photos": [
+      {
+        "src": "https://ilknurelektrik.com/images/galeri/01.jpg",
+        "source": "https://ilknurelektrik.com/"
+      }
+    ]
   }
 }
