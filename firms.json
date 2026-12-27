@@ -56689,5 +56689,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.imrensekerleme.com/fotolar/buyuk/2010424092653-9010-bugun.jpg"
+  },
+  {
+    "name": "Infranet",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Mimar Sinan Mah. Üsküdar Cad. No:1, YEDPA Ticaret Merkezi H2 P1 İç Kapı No:36, Ataşehir, İstanbul",
+    "phone": "+90 539 301 49 53",
+    "email": "info@infranet.com.tr",
+    "website": "https://www.infranet.com.tr/",
+    "services": {
+      "tr": "Veri merkezi, sistem odası, fiber optik ve kurumsal ağ altyapısı projeleri.",
+      "en": "Data center, server room, fiber optic and corporate network infrastructure projects.",
+      "sr": "Projekti data centara, serverskih prostorija, optičke i poslovne mrežne infrastrukture."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.infranet.com.tr/img/saha/soguk-koridor-1200.webp"
+  },
+  {
+    "name": "Akmerkez Audio",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Sarıyer",
+    "location": "Sarıyer, İstanbul",
+    "phone": "+90 212 282 02 70",
+    "email": "",
+    "website": "https://akmerkezaudio.com/",
+    "services": {
+      "tr": "Ses ve görüntü sistemleri satışı, ev sineması, projeksiyon ve ticari seslendirme uygulamaları.",
+      "en": "Audio and video equipment sales, home cinema, projection and commercial sound installations.",
+      "sr": "Prodaja audio i video opreme, kućni bioskopi, projekcije i komercijalno ozvučenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akmerkezaudio.com/wp-content/uploads/2026/11/wpst-site-82e879579a7d6c25e413.webp"
   }
 ]

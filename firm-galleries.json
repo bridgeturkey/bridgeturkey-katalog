@@ -67309,5 +67309,53 @@
         "source": "https://www.imrensekerleme.com/kurumsal.php"
       }
     ]
+  },
+  "infranet|infranet.com.tr": {
+    "kind": "project",
+    "source": "https://www.infranet.com.tr/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.infranet.com.tr/img/saha/soguk-koridor-1200.webp",
+        "source": "https://www.infranet.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://www.infranet.com.tr/img/saha/gri-kablo-demeti-1200.webp",
+        "source": "https://www.infranet.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://www.infranet.com.tr/img/saha/renkli-sunucu-kablolari-1200.webp",
+        "source": "https://www.infranet.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://www.infranet.com.tr/img/saha/yesil-kablo-panel-1200.webp",
+        "source": "https://www.infranet.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://www.infranet.com.tr/img/saha/patch-panel-montaji-1200.webp",
+        "source": "https://www.infranet.com.tr/projelerimiz/"
+      },
+      {
+        "src": "https://www.infranet.com.tr/img/saha/yukseltilmis-doseme-1200.webp",
+        "source": "https://www.infranet.com.tr/projelerimiz/"
+      }
+    ]
+  },
+  "akmerkez audio|akmerkezaudio.com": {
+    "kind": "project",
+    "source": "https://akmerkezaudio.com/projeksiyon-sistemi-kurulumu/",
+    "photos": [
+      {
+        "src": "https://akmerkezaudio.com/wp-content/uploads/2026/11/wpst-site-82e879579a7d6c25e413.webp",
+        "source": "https://akmerkezaudio.com/projeksiyon-sistemi-kurulumu/"
+      },
+      {
+        "src": "https://akmerkezaudio.com/wp-content/uploads/2026/11/wpst-site-9f0b379bce47b96c84fa.webp",
+        "source": "https://akmerkezaudio.com/foto-galeri/"
+      },
+      {
+        "src": "https://akmerkezaudio.com/wp-content/uploads/2026/11/wpst-site-c611ff90ef4d7871999c.webp",
+        "source": "https://akmerkezaudio.com/foto-galeri/"
+      }
+    ]
   }
 }
