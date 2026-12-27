@@ -66859,5 +66859,95 @@
         "source": "https://www.fercomreklam.com/yaptigimiz-isler"
       }
     ]
+  },
+  "sahil reklam tanitim|sahilreklamtanitim.com": {
+    "kind": "project",
+    "source": "https://www.sahilreklamtanitim.com/tabela-imalati",
+    "photos": [
+      {
+        "src": "https://www.sahilreklamtanitim.com/kullanici/icerik/icerik_resimleri/tabela-21-d83b6.webp",
+        "source": "https://www.sahilreklamtanitim.com/tabela-imalati"
+      },
+      {
+        "src": "https://www.sahilreklamtanitim.com/kullanici/icerik/icerik_resimleri/tabela-14-6e985.webp",
+        "source": "https://www.sahilreklamtanitim.com/tabela-imalati"
+      },
+      {
+        "src": "https://www.sahilreklamtanitim.com/kullanici/icerik/icerik_resimleri/tabela-33-f601d.webp",
+        "source": "https://www.sahilreklamtanitim.com/tabela-imalati"
+      },
+      {
+        "src": "https://www.sahilreklamtanitim.com/kullanici/icerik/icerik_resimleri/tabela-39-38c60.webp",
+        "source": "https://www.sahilreklamtanitim.com/tabela-imalati"
+      },
+      {
+        "src": "https://www.sahilreklamtanitim.com/kullanici/icerik/icerik_resimleri/tabela-13-a8a9a.webp",
+        "source": "https://www.sahilreklamtanitim.com/tabela-imalati"
+      },
+      {
+        "src": "https://www.sahilreklamtanitim.com/kullanici/icerik/icerik_resimleri/tabela-55-4ace9.webp",
+        "source": "https://www.sahilreklamtanitim.com/tabela-imalati"
+      }
+    ]
+  },
+  "elpo bilisim|elpo.com.tr": {
+    "kind": "project",
+    "source": "https://elpo.com.tr/kurumsal/biz-kimiz/",
+    "photos": [
+      {
+        "src": "https://elpo.com.tr/img/kurumsal/google-business/elpo-konya-032-4822a374b7.jpg",
+        "source": "https://elpo.com.tr/kurumsal/biz-kimiz/"
+      },
+      {
+        "src": "https://elpo.com.tr/img/kurumsal/google-business/elpo-konya-008-6f51a849a4.jpg",
+        "source": "https://elpo.com.tr/kurumsal/biz-kimiz/"
+      },
+      {
+        "src": "https://elpo.com.tr/img/kurumsal/google-business/elpo-konya-014-2fbcee86fd.jpg",
+        "source": "https://elpo.com.tr/kurumsal/biz-kimiz/"
+      },
+      {
+        "src": "https://elpo.com.tr/img/kurumsal/google-business/elpo-konya-028-8571be2ca9.jpg",
+        "source": "https://elpo.com.tr/kurumsal/biz-kimiz/"
+      },
+      {
+        "src": "https://elpo.com.tr/img/kurumsal/google-business/elpo-konya-005-bc207c79eb.jpg",
+        "source": "https://elpo.com.tr/kurumsal/biz-kimiz/"
+      },
+      {
+        "src": "https://elpo.com.tr/img/kurumsal/google-business/elpo-konya-012-0a1cf2c526.jpg",
+        "source": "https://elpo.com.tr/kurumsal/biz-kimiz/"
+      }
+    ]
+  },
+  "massa metal|massametal.com": {
+    "kind": "project",
+    "source": "https://massametal.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://massametal.com/images/galeri/konveyor-4.jpg",
+        "source": "https://massametal.com/galeri.html"
+      },
+      {
+        "src": "https://massametal.com/images/galeri/konveyor-5.jpg",
+        "source": "https://massametal.com/galeri.html"
+      },
+      {
+        "src": "https://massametal.com/images/galeri/konveyor-7.jpg",
+        "source": "https://massametal.com/galeri.html"
+      },
+      {
+        "src": "https://massametal.com/images/galeri/konveyor-8.jpg",
+        "source": "https://massametal.com/galeri.html"
+      },
+      {
+        "src": "https://massametal.com/images/galeri/masa-2.jpg",
+        "source": "https://massametal.com/galeri.html"
+      },
+      {
+        "src": "https://massametal.com/images/slider/Caka.png",
+        "source": "https://massametal.com/"
+      }
+    ]
   }
 }

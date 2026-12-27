@@ -56349,5 +56349,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.fercomreklam.com/upload/fercomreklam-maxit-001-960x611.webp"
+  },
+  {
+    "name": "Sahil Reklam Tanıtım",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "İstasyon Mah. Cumhuriyet Cad. No:95, İlkadım, Samsun",
+    "phone": "+90 362 230 57 03",
+    "email": "",
+    "website": "https://www.sahilreklamtanitim.com/",
+    "services": {
+      "tr": "Tabela, kutu harf, araç giydirme, dijital baskı ve cephe kaplama imalat ve montajı.",
+      "en": "Signage, channel letters, vehicle graphics, digital printing and facade branding.",
+      "sr": "Izrada i montaža reklama, 3D slova, grafika vozila, digitalna štampa i brendiranje fasada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sahilreklamtanitim.com/kullanici/icerik/icerik_resimleri/tabela-21-d83b6.webp"
+  },
+  {
+    "name": "ELPO Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Kosova Mah. Çağlayan Sok. No:5/6, Selçuklu, Konya",
+    "phone": "+90 332 262 00 25",
+    "email": "elpo@elpo.com.tr",
+    "website": "https://elpo.com.tr/",
+    "services": {
+      "tr": "Kurumsal otomasyon yazılımı, e-belge entegrasyonu ve iş yönetimi çözümleri.",
+      "en": "Enterprise automation software, e-document integration and business management solutions.",
+      "sr": "Softver za automatizaciju preduzeća, integracija e-dokumenata i poslovno upravljanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elpo.com.tr/img/kurumsal/google-business/elpo-konya-032-4822a374b7.jpg"
+  },
+  {
+    "name": "Massa Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Orhangazi Mah. İSİSO Sanayi Sitesi B Blok 1. Yol Sok. No:1, Esenyurt, İstanbul",
+    "phone": "+90 543 684 32 36",
+    "email": "info@massametal.com",
+    "website": "https://massametal.com/",
+    "services": {
+      "tr": "Metal lazer kesim, büküm, konveyör ve endüstriyel paslanmaz imalat.",
+      "en": "Metal laser cutting, bending, conveyor and industrial stainless fabrication.",
+      "sr": "Lasersko sečenje metala, savijanje, izrada transportera i industrijskih proizvoda od nerđajućeg čelika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://massametal.com/images/galeri/konveyor-4.jpg"
   }
 ]
