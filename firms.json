@@ -57129,5 +57129,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.tanilac.com/img/dpp260.webp"
+  },
+  {
+    "name": "Sistem Elektronik · Antalya",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Yeşiltepe Mah. Rasih Kaplan Cad. No:92/C, Kepez, Antalya",
+    "phone": "+90 532 437 82 23",
+    "email": "sunny_servisi@gmail.com",
+    "website": "https://antalyatelevizyontamircisi.com/",
+    "services": {
+      "tr": "Televizyon ve uydu cihazı tamiri, panel değişimi ve teknik servis.",
+      "en": "Television and satellite receiver repairs, panel replacement and technical service.",
+      "sr": "Popravka televizora i satelitskih prijemnika, zamena panela i tehnički servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://antalyatelevizyontamircisi.com/assets/media/hero/sistem-hero-20260930-poster.webp"
+  },
+  {
+    "name": "Meclinea Diş Protez Laboratuvarı",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Mustafapaşa Mah. 717. Sok. No:25, Gebze, Kocaeli",
+    "phone": "+90 505 243 41 07",
+    "email": "info@meclinea.com",
+    "website": "https://meclinea.com/",
+    "services": {
+      "tr": "Diş hekimlerine yönelik CAD/CAM destekli kron, köprü, sabit ve hareketli protez üretimi.",
+      "en": "CAD/CAM crowns, bridges and fixed and removable dental prostheses for dentists.",
+      "sr": "CAD/CAM izrada krunica, mostova, fiksnih i mobilnih proteza za stomatologe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.meclinea.com/storage/services/ymQ1Sm7GwP8QPSj671ENefX0LoiiidsE2ThfNOlZ.webp"
   }
 ]
