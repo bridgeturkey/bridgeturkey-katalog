@@ -66133,5 +66133,113 @@
         "source": "https://nurloglojistik.com/"
       }
     ]
+  },
+  "adt otomotiv|adtservis.com": {
+    "kind": "project",
+    "source": "https://www.adtservis.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.adtservis.com/uploads/16b5e761c236d8dcbdeaa5e6d8140292.jpg",
+        "source": "https://www.adtservis.com/foto-galeri"
+      },
+      {
+        "src": "https://www.adtservis.com/uploads/facbf651e7fa75323f3a1a3e67f7c59b.jpg",
+        "source": "https://www.adtservis.com/foto-galeri"
+      },
+      {
+        "src": "https://www.adtservis.com/uploads/d4ccf7d22a91cb6dc3dd575328411c15.jpg",
+        "source": "https://www.adtservis.com/foto-galeri"
+      },
+      {
+        "src": "https://www.adtservis.com/uploads/829046d4207a1062dec95999ff146080.jpg",
+        "source": "https://www.adtservis.com/foto-galeri"
+      },
+      {
+        "src": "https://www.adtservis.com/uploads/5f646c4017d3596a610c5d79d4c4fe75.jpg",
+        "source": "https://www.adtservis.com/foto-galeri"
+      },
+      {
+        "src": "https://www.adtservis.com/uploads/3fb82e1e3967b3950fe987f079061c79.jpg",
+        "source": "https://www.adtservis.com/foto-galeri"
+      }
+    ]
+  },
+  "doga otomotiv · pendik|dogaoto.com": {
+    "kind": "project",
+    "source": "https://www.dogaoto.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.dogaoto.com/wp-content/themes/dogaoto-premium/assets/images/servis-tabela.webp",
+        "source": "https://www.dogaoto.com/foto-galeri/"
+      }
+    ]
+  },
+  "girginler otomotiv|girginler.com": {
+    "kind": "project",
+    "source": "https://www.girginler.com/kurumsal",
+    "photos": [
+      {
+        "src": "https://www.girginler.com/resimler/kurumsal.jpg",
+        "source": "https://www.girginler.com/kurumsal"
+      }
+    ]
+  },
+  "dizayn mobilya ahsap · koycegiz|dizaynmobilya.com.tr": {
+    "kind": "project",
+    "source": "https://dizaynmobilya.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://dizaynmobilya.com.tr/images/mutfak-11.jpg",
+        "source": "https://dizaynmobilya.com.tr/#galeri"
+      },
+      {
+        "src": "https://dizaynmobilya.com.tr/images/ozel-02-tvunitesi.jpg",
+        "source": "https://dizaynmobilya.com.tr/#galeri"
+      }
+    ]
+  },
+  "salih oto servis|salihotoservis.com": {
+    "kind": "project",
+    "source": "https://www.salihotoservis.com/salih-oto-servis-hakkinda",
+    "photos": [
+      {
+        "src": "https://www.salihotoservis.com/uploads/6badc6e4af603025b8af284228b0c8fd.jpeg",
+        "source": "https://www.salihotoservis.com/salih-oto-servis-hakkinda"
+      },
+      {
+        "src": "https://www.salihotoservis.com/uploads/0d24c5f23a8f376f61f6fc508869aa3a.jpeg",
+        "source": "https://www.salihotoservis.com/salih-oto-servis-hakkinda"
+      }
+    ]
+  },
+  "kurtoglu group oto servis|kurtoglugroupsanziman.com": {
+    "kind": "project",
+    "source": "https://kurtoglugroupsanziman.com/",
+    "photos": [
+      {
+        "src": "https://kurtoglugroupsanziman.com/images/foto_galeri/001_kurtoglu_group_oto_servis.jpg",
+        "source": "https://kurtoglugroupsanziman.com/"
+      },
+      {
+        "src": "https://kurtoglugroupsanziman.com/images/foto_galeri/002_kurtoglu_group_oto_servis.jpg",
+        "source": "https://kurtoglugroupsanziman.com/"
+      },
+      {
+        "src": "https://kurtoglugroupsanziman.com/images/foto_galeri/003_kurtoglu_group_oto_servis.jpg",
+        "source": "https://kurtoglugroupsanziman.com/"
+      },
+      {
+        "src": "https://kurtoglugroupsanziman.com/images/foto_galeri/006_kurtoglu_group_oto_servis.jpg",
+        "source": "https://kurtoglugroupsanziman.com/"
+      },
+      {
+        "src": "https://kurtoglugroupsanziman.com/images/foto_galeri/007_kurtoglu_group_oto_servis.jpg",
+        "source": "https://kurtoglugroupsanziman.com/"
+      },
+      {
+        "src": "https://kurtoglugroupsanziman.com/images/foto_galeri/008_kurtoglu_group_oto_servis.jpg",
+        "source": "https://kurtoglugroupsanziman.com/"
+      }
+    ]
   }
 }

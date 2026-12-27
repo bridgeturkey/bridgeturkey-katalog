@@ -55729,5 +55729,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://nurloglojistik.com/images/istanbul-ankara-nakliyee.webp"
+  },
+  {
+    "name": "ADT Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Yakuplu Mah. Haramidere Sanayi Sitesi, Pırlanta Sk. E Blok No:201-202, Beylikdüzü, İstanbul",
+    "phone": "+90 212 884 30 30",
+    "email": "info@adt.com.tr",
+    "website": "https://www.adtservis.com/",
+    "services": {
+      "tr": "Otomobil özel servisi, bakım, mekanik onarım ve yedek parça.",
+      "en": "Independent automotive service, maintenance, mechanical repairs and spare parts.",
+      "sr": "Nezavisni auto servis, održavanje, mehaničke popravke i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.adtservis.com/uploads/16b5e761c236d8dcbdeaa5e6d8140292.jpg"
+  },
+  {
+    "name": "Doğa Otomotiv · Pendik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Yeni Mah. Abdülhalik Renda Cad. No:36/A, Pendik, İstanbul",
+    "phone": "+90 216 354 38 58",
+    "email": "info@dogaoto.com",
+    "website": "https://www.dogaoto.com/",
+    "services": {
+      "tr": "Ford binek ve hafif ticari araçlar için bağımsız bakım ve onarım servisi.",
+      "en": "Independent maintenance and repair for Ford passenger and light commercial vehicles.",
+      "sr": "Nezavisni servis za održavanje i popravku Ford putničkih i lakih komercijalnih vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dogaoto.com/wp-content/themes/dogaoto-premium/assets/images/servis-tabela.webp"
+  },
+  {
+    "name": "Girginler Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Balıkesir",
+    "district": "Merkez",
+    "location": "Yeni Sanayi Sitesi 12 Ekim Cad. No:209/A, Merkez, Balıkesir",
+    "phone": "+90 266 246 28 18",
+    "email": "info@girginler.com",
+    "website": "https://www.girginler.com/",
+    "services": {
+      "tr": "Ticari araç bakım ve onarım servisi, yedek parça.",
+      "en": "Commercial vehicle maintenance and repair, spare parts.",
+      "sr": "Održavanje i popravka komercijalnih vozila, rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.girginler.com/resimler/kurumsal.jpg"
+  },
+  {
+    "name": "Dizayn Mobilya Ahşap · Köyceğiz",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Muğla",
+    "district": "Köyceğiz",
+    "location": "Beyobaşı Mah. 3. Sok. No:3/A, Köyceğiz, Muğla",
+    "phone": "+90 541 224 51 39",
+    "email": "",
+    "website": "https://dizaynmobilya.com.tr/",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, gardırop, ahşap mobilya ve montaj.",
+      "en": "Custom kitchen cabinets, wardrobes, wooden furniture and installation.",
+      "sr": "Kuhinjski elementi po meri, garderoberi, drveni nameštaj i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dizaynmobilya.com.tr/images/mutfak-11.jpg"
+  },
+  {
+    "name": "Salih Oto Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ergazi Mah. Yeni Başkent Sanayi Sitesi 1808 Cad. No:33, Batıkent, Yenimahalle, Ankara",
+    "phone": "+90 312 278 24 29",
+    "email": "salihotoservis06@gmail.com",
+    "website": "https://www.salihotoservis.com/",
+    "services": {
+      "tr": "Otomobil bakım, mekanik onarım ve klima servisi.",
+      "en": "Automotive maintenance, mechanical repairs and air conditioning service.",
+      "sr": "Održavanje vozila, mehaničke popravke i servis klima uređaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.salihotoservis.com/uploads/6badc6e4af603025b8af284228b0c8fd.jpeg"
+  },
+  {
+    "name": "Kurtoğlu Group Oto Servis",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Kepez Mah. Akdeniz Sanayi Sitesi 5063 Sok. No:3, Kepez, Antalya",
+    "phone": "+90 532 499 38 07",
+    "email": "info@kurtoglugroup.com",
+    "website": "https://kurtoglugroupsanziman.com/",
+    "services": {
+      "tr": "Manuel şanzıman, araç bakım ve mekanik onarım hizmetleri.",
+      "en": "Manual transmission, vehicle maintenance and mechanical repair services.",
+      "sr": "Servis manuelnih menjača, održavanje vozila i mehaničke popravke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kurtoglugroupsanziman.com/images/foto_galeri/001_kurtoglu_group_oto_servis.jpg"
   }
 ]
