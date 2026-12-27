@@ -56989,5 +56989,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ozenlerotoservis.com/uploads/files/whatsapp-image-2024-03-19-at-10-00-46-1.jpg"
+  },
+  {
+    "name": "Zeyrek Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Hadımköy Mah. Haraççı-Hadımköy Yolu Cad. Minyatür Sok. No:13/A, Arnavutköy, İstanbul",
+    "phone": "+90 532 612 35 50",
+    "email": "info@zeyreklojistik.com.tr",
+    "website": "https://zeyreklojistik.com.tr/",
+    "services": {
+      "tr": "Yurt içi nakliye, dağıtım, parsiyel yük taşımacılığı ve özmal filo hizmetleri.",
+      "en": "Domestic freight, distribution, partial-load transport and own-fleet services.",
+      "sr": "Domaći transport tereta, distribucija, zbirni prevoz i usluge sopstvene flote."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zeyreklojistik.com.tr/galeri/01.jpg"
+  },
+  {
+    "name": "Erdoğan Nakliyat ve Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Abdurrahmangazi Mah. Şems Cad. Hayati Sok. No:1, Sarıgazi, Sancaktepe, İstanbul",
+    "phone": "+90 535 222 50 72",
+    "email": "info@erdogannakliyat.com.tr",
+    "website": "https://erdogannakliyat.com.tr/",
+    "services": {
+      "tr": "Şehir içi dağıtım, şehirlerarası ve parsiyel yük taşımacılığı, depolama ve ticari araç kiralama.",
+      "en": "Urban distribution, intercity and partial freight, warehousing and commercial vehicle hire.",
+      "sr": "Gradska distribucija, međugradski i zbirni transport, skladištenje i najam komercijalnih vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erdogannakliyat.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-10-at-15.08.47.jpeg"
   }
 ]

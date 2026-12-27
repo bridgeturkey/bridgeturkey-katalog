@@ -67691,5 +67691,61 @@
         "source": "https://ozenlerotoservis.com/tr/galeri"
       }
     ]
+  },
+  "zeyrek lojistik|zeyreklojistik.com.tr": {
+    "kind": "facility",
+    "source": "https://zeyreklojistik.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://zeyreklojistik.com.tr/galeri/01.jpg",
+        "source": "https://zeyreklojistik.com.tr/#galeri"
+      },
+      {
+        "src": "https://zeyreklojistik.com.tr/galeri/02.jpg",
+        "source": "https://zeyreklojistik.com.tr/#galeri"
+      },
+      {
+        "src": "https://zeyreklojistik.com.tr/galeri/05.jpg",
+        "source": "https://zeyreklojistik.com.tr/#galeri"
+      },
+      {
+        "src": "https://zeyreklojistik.com.tr/galeri/11.jpg",
+        "source": "https://zeyreklojistik.com.tr/#galeri"
+      },
+      {
+        "src": "https://zeyreklojistik.com.tr/galeri/13.jpg",
+        "source": "https://zeyreklojistik.com.tr/#galeri"
+      },
+      {
+        "src": "https://zeyreklojistik.com.tr/galeri/18.jpg",
+        "source": "https://zeyreklojistik.com.tr/#galeri"
+      }
+    ]
+  },
+  "erdogan nakliyat ve lojistik|erdogannakliyat.com.tr": {
+    "kind": "facility",
+    "source": "https://erdogannakliyat.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://erdogannakliyat.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-10-at-15.08.47.jpeg",
+        "source": "https://erdogannakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://erdogannakliyat.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-10-at-15.08.42.jpeg",
+        "source": "https://erdogannakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://erdogannakliyat.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-10-at-15.08.46.jpeg",
+        "source": "https://erdogannakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://erdogannakliyat.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-10-at-15.09.08.jpeg",
+        "source": "https://erdogannakliyat.com.tr/galeri/"
+      },
+      {
+        "src": "https://erdogannakliyat.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-10-at-15.09.09.jpeg",
+        "source": "https://erdogannakliyat.com.tr/galeri/"
+      }
+    ]
   }
 }
