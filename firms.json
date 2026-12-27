@@ -54929,5 +54929,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://generaltech.net/storage/2026/04/WhatsApp-Image-2026-04-01-at-16.55.29.jpeg"
+  },
+  {
+    "name": "Metdoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "İzmir Yolu 20. km, Görükle Sanayi Bölgesi, Nilüfer, Bursa",
+    "phone": "+90 444 6 716",
+    "email": "bilgi@metdoor.com.tr",
+    "website": "https://www.metdoor.com.tr/",
+    "services": {
+      "tr": "Ahşap, lake, laminat ve yangına dayanımlı kapı üretimi.",
+      "en": "Wood, lacquered, laminate and fire-resistant door manufacturing.",
+      "sr": "Proizvodnja drvenih, lakiranih, laminatnih i protivpožarnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.metdoor.com.tr/wp-content/uploads/2025/08/bg.jpg"
+  },
+  {
+    "name": "Asel Çelik Kapı ve Mobilya",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Erikli Mah. Ankara Yolu Cad. No:460, Yıldırım, Bursa",
+    "phone": "+90 537 404 25 16",
+    "email": "",
+    "website": "https://www.bursaaselcelikkapi.com.tr/",
+    "services": {
+      "tr": "Çelik ve ahşap kapı, mobilya imalatı ve montajı.",
+      "en": "Steel and wooden doors, furniture manufacturing and installation.",
+      "sr": "Proizvodnja i montaža čeličnih i drvenih vrata i nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bursaaselcelikkapi.com.tr/_dir/site_web/resimler/apartman-kapisi-2026-01-15-044547-87.jpg"
+  },
+  {
+    "name": "Lizetta Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Çanakkale",
+    "district": "Yenice",
+    "location": "Hamdibey Köyü, Yenice, Çanakkale",
+    "phone": "+90 286 489 05 55",
+    "email": "info@lizetta.com.tr",
+    "website": "https://lizetta.com.tr/",
+    "services": {
+      "tr": "Süt ürünleri ve peynir üretimi.",
+      "en": "Dairy products and cheese manufacturing.",
+      "sr": "Proizvodnja mlečnih proizvoda i sira."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lizetta.com.tr/wp-content/uploads/2020/08/DSC09737-scaled.jpg"
+  },
+  {
+    "name": "Geryap Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Bolu",
+    "district": "Gerede",
+    "location": "Demirciler Mah. Hacı Emin Efendi Cad. No:44/A, Gerede, Bolu",
+    "phone": "+90 532 656 88 76",
+    "email": "geryap@geryap.com.tr",
+    "website": "https://www.geryapmimarlik.com/",
+    "services": {
+      "tr": "Mimarlık, iç mimarlık ve villa projeleri.",
+      "en": "Architecture, interior design and villa projects.",
+      "sr": "Arhitektura, enterijer i projekti vila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/0ba19a_e82d8480d3ab4238b869fff1f74055df~mv2_d_4000_3000_s_4_2.jpg"
+  },
+  {
+    "name": "Opera Mutfak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Malatya",
+    "district": "Yeşilyurt",
+    "location": "Çarmuzu Mah. Boncuk Sok. Anka Sanayi Sitesi No:28 3/A, Yeşilyurt, Malatya",
+    "phone": "+90 422 326 44 16",
+    "email": "info@operamutfak.com.tr",
+    "website": "https://www.operamutfak.com.tr/",
+    "services": {
+      "tr": "Mutfak mobilyaları ve özel mutfak uygulamaları.",
+      "en": "Kitchen furniture and custom kitchen installations.",
+      "sr": "Kuhinjski nameštaj i izrada kuhinja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.operamutfak.com.tr/assets/uploads/img-20190117-wa0063-min.jpg"
   }
 ]

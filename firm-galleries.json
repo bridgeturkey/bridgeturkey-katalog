@@ -65357,5 +65357,59 @@
         "source": "https://generaltech.net/"
       }
     ]
+  },
+  "metdoor|metdoor.com.tr": {
+    "kind": "project",
+    "source": "https://www.metdoor.com.tr/referanslar/",
+    "photos": [
+      {
+        "src": "https://www.metdoor.com.tr/wp-content/uploads/2025/08/bg.jpg",
+        "source": "https://www.metdoor.com.tr/referanslar/"
+      }
+    ]
+  },
+  "asel celik kapi ve mobilya|bursaaselcelikkapi.com.tr": {
+    "kind": "project",
+    "source": "https://www.bursaaselcelikkapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bursaaselcelikkapi.com.tr/_dir/site_web/resimler/apartman-kapisi-2026-01-15-044547-87.jpg",
+        "source": "https://www.bursaaselcelikkapi.com.tr/"
+      }
+    ]
+  },
+  "lizetta gida|lizetta.com.tr": {
+    "kind": "product",
+    "source": "https://lizetta.com.tr/urun/labne-lizetta/",
+    "photos": [
+      {
+        "src": "https://lizetta.com.tr/wp-content/uploads/2020/08/DSC09737-scaled.jpg",
+        "source": "https://lizetta.com.tr/urun/labne-lizetta/"
+      }
+    ]
+  },
+  "geryap mimarlik|geryapmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.geryapmimarlik.com/",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/0ba19a_e82d8480d3ab4238b869fff1f74055df~mv2_d_4000_3000_s_4_2.jpg",
+        "source": "https://www.geryapmimarlik.com/"
+      }
+    ]
+  },
+  "opera mutfak|operamutfak.com.tr": {
+    "kind": "project",
+    "source": "http://operamutfak.com.tr/s38/medya-galeri",
+    "photos": [
+      {
+        "src": "https://www.operamutfak.com.tr/assets/uploads/img-20190117-wa0063-min.jpg",
+        "source": "http://operamutfak.com.tr/s38/medya-galeri"
+      },
+      {
+        "src": "https://www.operamutfak.com.tr/assets/uploads/thumbnail_20190817_155314.jpg",
+        "source": "http://operamutfak.com.tr/s38/medya-galeri"
+      }
+    ]
   }
 }
