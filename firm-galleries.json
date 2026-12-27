@@ -66095,5 +66095,43 @@
         "source": "https://eczfashion.com/fabrikamiz/"
       }
     ]
+  },
+  "exprim logistics|exprimlog.com": {
+    "kind": "project",
+    "source": "https://exprimlog.com/",
+    "photos": [
+      {
+        "src": "https://exprimlog.com/assets/uploads/banner/exprim-logistics.jpg",
+        "source": "https://exprimlog.com/"
+      }
+    ]
+  },
+  "rehber tasimacilik|rehbertasimacilik.com": {
+    "kind": "project",
+    "source": "https://rehbertasimacilik.com/hizmet/fuar-depo-fabrika-tasima-hizmetleri",
+    "photos": [
+      {
+        "src": "https://rehbertasimacilik.com/uploads/hizmet/komple-yuk-tasima.jpg",
+        "source": "https://rehbertasimacilik.com/hizmet/fuar-depo-fabrika-tasima-hizmetleri"
+      },
+      {
+        "src": "https://rehbertasimacilik.com/uploads/hizmet/fuar-depo-fabrika-tasima-hizmetleri.jpg",
+        "source": "https://rehbertasimacilik.com/hizmet/fuar-depo-fabrika-tasima-hizmetleri"
+      }
+    ]
+  },
+  "nurlog lojistik|nurloglojistik.com": {
+    "kind": "project",
+    "source": "https://nurloglojistik.com/",
+    "photos": [
+      {
+        "src": "https://nurloglojistik.com/images/istanbul-ankara-nakliyee.webp",
+        "source": "https://nurloglojistik.com/"
+      },
+      {
+        "src": "https://nurloglojistik.com/images/istanbul-hadimkoy-nakliye.webp",
+        "source": "https://nurloglojistik.com/"
+      }
+    ]
   }
 }

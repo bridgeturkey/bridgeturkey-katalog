@@ -55669,5 +55669,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://eczfashion.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-25-at-22.01.08-1.jpeg"
+  },
+  {
+    "name": "Exprim Logistics",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Sarıyer",
+    "location": "Maslak Mah. AOS 55 Sok. 42 Maslak A Blok No:2/25, Sarıyer, İstanbul",
+    "phone": "+90 212 295 19 84",
+    "email": "info@exprimlog.com",
+    "website": "https://exprimlog.com/",
+    "services": {
+      "tr": "Uluslararası karayolu taşımacılığı, parsiyel ve komple yük, frigorifik taşıma.",
+      "en": "International road freight, partial and full loads, refrigerated transport.",
+      "sr": "Međunarodni drumski prevoz, zbirni i kompletni tereti, hladnjače."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://exprimlog.com/assets/uploads/banner/exprim-logistics.jpg"
+  },
+  {
+    "name": "Rehber Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Mahmutbey, İSTOÇ 23 Ada No:43, Bağcılar, İstanbul",
+    "phone": "+90 545 634 21 13",
+    "email": "info@rehbertasimacilik.com",
+    "website": "https://rehbertasimacilik.com/",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası ticari yük, parsiyel ve komple taşıma.",
+      "en": "Local and intercity commercial freight, partial and full loads.",
+      "sr": "Lokalni i međugradski komercijalni prevoz, zbirni i kompletni tereti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rehbertasimacilik.com/uploads/hizmet/komple-yuk-tasima.jpg"
+  },
+  {
+    "name": "Nurlog Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Avcılar",
+    "location": "Ispartakule, Tahtakale Mah. Pınarbaşı Sok. No:24/3, Avcılar, İstanbul",
+    "phone": "+90 536 653 14 80",
+    "email": "",
+    "website": "https://nurloglojistik.com/",
+    "services": {
+      "tr": "Şehir içi ve şehirler arası parsiyel ve komple ticari yük taşımacılığı.",
+      "en": "Local and intercity partial and full commercial freight.",
+      "sr": "Lokalni i međugradski zbirni i kompletni komercijalni tereti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nurloglojistik.com/images/istanbul-ankara-nakliyee.webp"
   }
 ]
