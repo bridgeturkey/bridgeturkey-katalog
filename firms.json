@@ -55989,5 +55989,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://moodygroup.com.tr/wp-content/uploads/uploads/endustriyel-sogutma-sistemleri-fabrikasi-uretim-hatti.webp"
+  },
+  {
+    "name": "Yıldırım İnşaat · Denizli",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Kervansaray Mah. Acıpayam Blv. No:100/A, Pamukkale, Denizli",
+    "phone": "+90 258 266 52 66",
+    "email": "info@yildiriminsaatdenizli.com",
+    "website": "https://www.yildiriminsaatdenizli.com/",
+    "services": {
+      "tr": "Konut, kamu ve ticari yapı inşaatı, onarım ve güçlendirme.",
+      "en": "Residential, public and commercial construction, renovation and strengthening.",
+      "sr": "Izgradnja stambenih, javnih i poslovnih objekata, obnova i ojačavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yildiriminsaatdenizli.com/resimler/slayt/bg-1-jpg1529496125.70088.jpg"
+  },
+  {
+    "name": "Ayral Yapı",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Trabzon",
+    "district": "Ortahisar",
+    "location": "Sanayi Mah. Marangoz Sok. No:2 Daire No:11, Ortahisar, Trabzon",
+    "phone": "+90 507 451 37 76",
+    "email": "info@ayralyapi.com",
+    "website": "https://ayralyapi.com/",
+    "services": {
+      "tr": "Mimari tasarım, projelendirme ve yapı uygulamaları.",
+      "en": "Architectural design, project development and construction implementation.",
+      "sr": "Arhitektonsko projektovanje, razvoj projekata i izvođenje radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ayralyapi.com/assets/images/home-01/img-3.png"
+  },
+  {
+    "name": "Işıklar Mühendislik · Balıkesir",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Paşa Alanı Mah. Atatürk Blv. No:35/A, Karesi, Balıkesir",
+    "phone": "+90 536 618 86 74",
+    "email": "info@isiklarmuhendislik.com",
+    "website": "https://www.isiklarmuhendislik.com/",
+    "services": {
+      "tr": "İnşaat mühendisliği, statik proje, yapı kontrolü ve müteahhitlik.",
+      "en": "Civil engineering, structural design, construction supervision and contracting.",
+      "sr": "Građevinsko inženjerstvo, statički projekti, nadzor i izvođenje radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.isiklarmuhendislik.com/images/bitenprojeler/akdede.jpg"
+  },
+  {
+    "name": "YapıSentez",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Samsun",
+    "district": "Atakum",
+    "location": "Esenevler Mah. Serdar Dağ Cad. No:5/A, Atakum, Samsun",
+    "phone": "+90 362 432 03 33",
+    "email": "iletisim@yapisentez.com",
+    "website": "https://www.yapisentez.com/",
+    "services": {
+      "tr": "Mimari ve mühendislik projeleri, ruhsat projeleri ve anahtar teslim uygulama.",
+      "en": "Architecture and engineering projects, permit designs and turnkey implementation.",
+      "sr": "Arhitektonski i inženjerski projekti, projekti za dozvole i izvođenje po principu ključ u ruke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yapisentez.com/wp-content/uploads/2026/12/carsamba-tek-katli-ev-dis-cephe.webp"
+  },
+  {
+    "name": "Cesur Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Karabağlar",
+    "location": "Cennetoğlu Mah. 5647 Sok. No:Z/3-Z/4, Karabağlar, İzmir",
+    "phone": "+90 542 721 54 08",
+    "email": "info@cesurmutfak.com",
+    "website": "https://cesurmutfak.com/",
+    "services": {
+      "tr": "Otel ve restoran endüstriyel mutfak ekipmanları, paslanmaz tezgâhlar ve servis hatları.",
+      "en": "Industrial kitchen equipment for hotels and restaurants, stainless worktops and service lines.",
+      "sr": "Oprema profesionalnih kuhinja za hotele i restorane, inox radne površine i servisne linije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cesurmutfak.com/dosyalar/Instagram/3_16031.webp"
   }
 ]
