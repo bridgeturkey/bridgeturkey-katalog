@@ -68175,5 +68175,77 @@
         "source": "https://aul.com.tr/galeri.html"
       }
     ]
+  },
+  "pamir plastik|pamirplastik.com": {
+    "kind": "product",
+    "source": "https://pamirplastik.com/",
+    "photos": [
+      {
+        "src": "https://pamirplastik.com/images/homepagesetting/1463e750-0e0f-4891-af66-b7455c7b2549.jpeg",
+        "source": "https://pamirplastik.com/"
+      },
+      {
+        "src": "https://pamirplastik.com/images/products/c0651a6c-d160-4841-9e25-ba2d6e7068af.jpeg",
+        "source": "https://pamirplastik.com/urun/galaxy-askı-6'lı"
+      },
+      {
+        "src": "https://pamirplastik.com/images/products/a3335ad3-1ce8-4b00-add0-3d233a1b20e6.jpg",
+        "source": "https://pamirplastik.com/urun/smart-kayar-kaşıklık"
+      },
+      {
+        "src": "https://pamirplastik.com/images/products/b0923225-9217-4a53-96eb-a8eaf2da3fb3.jpg",
+        "source": "https://pamirplastik.com/urun/flex'y-kesim-matı"
+      },
+      {
+        "src": "https://pamirplastik.com/images/products/c799ad88-1606-4b7d-81d2-53b95148aabc.jpg",
+        "source": "https://pamirplastik.com/urun/kelebek-tepsi"
+      },
+      {
+        "src": "https://pamirplastik.com/images/products/e1d4958a-79e2-41c5-9d30-df3c02fdb1a4.jpg",
+        "source": "https://pamirplastik.com/"
+      }
+    ]
+  },
+  "cankutsan ambalaj|cankutsan.com": {
+    "kind": "project",
+    "source": "https://cankutsan.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://cankutsan.com/wp-content/uploads/2024/12/Ekran-goruntusu-2024-12-08-005757.png",
+        "source": "https://cankutsan.com/hakkimizda/"
+      },
+      {
+        "src": "https://cankutsan.com/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-11-at-08.-1.jpg",
+        "source": "https://cankutsan.com/hakkimizda/"
+      }
+    ]
+  },
+  "enpaksan ambalaj|enpaksan.com.tr": {
+    "kind": "project",
+    "source": "https://www.enpaksan.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.enpaksan.com.tr/cms-uploads/2024/09/slider-1.jpg",
+        "source": "https://www.enpaksan.com.tr/"
+      },
+      {
+        "src": "https://www.enpaksan.com.tr/cms-uploads/2024/10/enpaksan-uretim-img-1.jpg",
+        "source": "https://www.enpaksan.com.tr/uretim"
+      },
+      {
+        "src": "https://www.enpaksan.com.tr/cms-uploads/2024/10/hakkimizda-img-2.jpg",
+        "source": "https://www.enpaksan.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "cinar metal sanayi|cinarmetalsanayi.com": {
+    "kind": "product",
+    "source": "https://cinarmetalsanayi.com/",
+    "photos": [
+      {
+        "src": "https://cinarmetalsanayi.com/wp-content/uploads/2024/07/maxresdefault.jpg",
+        "source": "https://cinarmetalsanayi.com/"
+      }
+    ]
   }
 }

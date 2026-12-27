@@ -57429,5 +57429,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://aul.com.tr/assets/galeri/1.jpg"
+  },
+  {
+    "name": "Pamir Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Çankırı",
+    "district": "Çerkeş",
+    "location": "Çerkeş OSB, OSB Cad. No:10/1, Çerkeş, Çankırı",
+    "phone": "+90 543 939 33 76",
+    "email": "info@pamirplastik.com",
+    "website": "https://pamirplastik.com/",
+    "services": {
+      "tr": "Plastik mutfak, banyo, temizlik ve ev gereçleri üretimi.",
+      "en": "Plastic kitchen, bathroom, cleaning and household goods manufacturing.",
+      "sr": "Proizvodnja plastičnih kuhinjskih, kupatilskih, kućnih i pribora za čišćenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pamirplastik.com/images/homepagesetting/1463e750-0e0f-4891-af66-b7455c7b2549.jpeg"
+  },
+  {
+    "name": "Çankutsan Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Çankırı",
+    "district": "Şabanözü",
+    "location": "Yeni OSB Mah. İlhan Gürsel Cad. Çankutsan Sitesi No:13/A, Şabanözü, Çankırı",
+    "phone": "+90 376 518 15 98",
+    "email": "info@cankutsan.com",
+    "website": "https://cankutsan.com/",
+    "services": {
+      "tr": "Ofset baskılı kutu ve oluklu mukavva ambalaj üretimi.",
+      "en": "Offset-printed cartons and corrugated cardboard packaging manufacturing.",
+      "sr": "Proizvodnja ofset štampanih kutija i ambalaže od talasastog kartona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cankutsan.com/wp-content/uploads/2024/12/Ekran-goruntusu-2024-12-08-005757.png"
+  },
+  {
+    "name": "Enpaksan Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Çankırı",
+    "district": "Şabanözü",
+    "location": "Yeni OSB Mah. İlhan Gürsel Cad. Şentürk Ertonga Sit. No:3-1, Şabanözü, Çankırı",
+    "phone": "+90 376 518 19 19",
+    "email": "info@enpaksan.com.tr",
+    "website": "https://www.enpaksan.com.tr/",
+    "services": {
+      "tr": "Baskılı, baskısız ve laminasyonlu esnek ambalaj üretimi.",
+      "en": "Printed, unprinted and laminated flexible packaging manufacturing.",
+      "sr": "Proizvodnja štampane, neštampane i laminirane fleksibilne ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.enpaksan.com.tr/cms-uploads/2024/09/slider-1.jpg"
+  },
+  {
+    "name": "Çınar Metal Sanayi",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Bahçesaray Mah. 209. Cad. Kapı:5/C, Merkez, Aksaray",
+    "phone": "+90 535 075 32 92",
+    "email": "info@cinarmetalsanayi.com",
+    "website": "https://cinarmetalsanayi.com/",
+    "services": {
+      "tr": "Transmikser katlanır ve ilave oluk üretimi; fason kaynak hizmeti.",
+      "en": "Folding and extension chutes for concrete mixer trucks; contract welding.",
+      "sr": "Proizvodnja sklopivih i produžnih oluka za miksere za beton; uslužno zavarivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cinarmetalsanayi.com/wp-content/uploads/2024/07/maxresdefault.jpg"
   }
 ]
