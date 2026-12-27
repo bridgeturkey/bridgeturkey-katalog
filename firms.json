@@ -56089,5 +56089,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://cesurmutfak.com/dosyalar/Instagram/3_16031.webp"
+  },
+  {
+    "name": "Latifoğlu Turizm · Filo Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Zonguldak",
+    "district": "Ereğli",
+    "location": "Ören Mah. Hüseyin İzmirlioğlu Cad. No:110, Karadeniz Ereğli, Zonguldak",
+    "phone": "+90 372 323 51 59",
+    "email": "info@latifogluturizm.com.tr",
+    "website": "https://latifogluturizm.com.tr/",
+    "services": {
+      "tr": "Kısa ve uzun dönem bireysel ve kurumsal araç filo kiralama.",
+      "en": "Short- and long-term individual and corporate fleet vehicle rental.",
+      "sr": "Kratkoročno i dugoročno iznajmljivanje vozila za fizička i pravna lica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://latifogluturizm.com.tr/assets/img/merkez.webp"
+  },
+  {
+    "name": "Nizip Reklam ve Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Gaziantep",
+    "district": "Nizip",
+    "location": "Fatih Sultan Mah. Cevdet San Cad. No:1B, Nizip, Gaziantep",
+    "phone": "+90 507 900 18 20",
+    "email": "",
+    "website": "https://nizipreklam.com.tr/",
+    "services": {
+      "tr": "Tabela, dijital baskı, kutu harf, araç ve cam giydirme.",
+      "en": "Signs, digital printing, channel letters, vehicle and window graphics.",
+      "sr": "Reklame, digitalna štampa, 3D slova, grafika za vozila i izloge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nizipreklam.com.tr/resim/cam-kaplama.webp"
+  },
+  {
+    "name": "Ozan Alüminyum · Üsküdar",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Üsküdar",
+    "location": "Çengelköy, Prof. Dr. Beynun Akyavaş Cad. No:38/B, Üsküdar, İstanbul",
+    "phone": "+90 216 318 66 66",
+    "email": "info@ozanaluminyum.com",
+    "website": "https://ozanaluminyum.com.tr/",
+    "services": {
+      "tr": "PVC ve alüminyum kapı-pencere, cam balkon, küpeşte ve panjur uygulamaları.",
+      "en": "PVC and aluminium doors and windows, balcony glazing, railings and shutters.",
+      "sr": "PVC i aluminijumska vrata i prozori, zastakljivanje balkona, ograde i roletne."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozanaluminyum.com.tr/public/uploads/slider-6.jpg"
   }
 ]

@@ -66565,5 +66565,63 @@
         "source": "https://cesurmutfak.com/"
       }
     ]
+  },
+  "latifoglu turizm · filo kiralama|latifogluturizm.com.tr": {
+    "kind": "project",
+    "source": "https://latifogluturizm.com.tr/",
+    "photos": [
+      {
+        "src": "https://latifogluturizm.com.tr/assets/img/merkez.webp",
+        "source": "https://latifogluturizm.com.tr/"
+      }
+    ]
+  },
+  "nizip reklam ve tabela|nizipreklam.com.tr": {
+    "kind": "project",
+    "source": "https://nizipreklam.com.tr/#referans",
+    "photos": [
+      {
+        "src": "https://nizipreklam.com.tr/resim/cam-kaplama.webp",
+        "source": "https://nizipreklam.com.tr/#referans"
+      },
+      {
+        "src": "https://nizipreklam.com.tr/resim/dijital-baski.webp",
+        "source": "https://nizipreklam.com.tr/#referans"
+      },
+      {
+        "src": "https://nizipreklam.com.tr/resim/cam-film.webp",
+        "source": "https://nizipreklam.com.tr/#referans"
+      }
+    ]
+  },
+  "ozan aluminyum · uskudar|ozanaluminyum.com.tr": {
+    "kind": "project",
+    "source": "https://ozanaluminyum.com.tr/",
+    "photos": [
+      {
+        "src": "https://ozanaluminyum.com.tr/public/uploads/slider-6.jpg",
+        "source": "https://ozanaluminyum.com.tr/"
+      },
+      {
+        "src": "https://ozanaluminyum.com.tr/public/uploads/slider-20.jpg",
+        "source": "https://ozanaluminyum.com.tr/"
+      },
+      {
+        "src": "https://ozanaluminyum.com.tr/public/uploads/slider-24.jpg",
+        "source": "https://ozanaluminyum.com.tr/"
+      },
+      {
+        "src": "https://ozanaluminyum.com.tr/public/uploads/service-4.png",
+        "source": "https://ozanaluminyum.com.tr/"
+      },
+      {
+        "src": "https://ozanaluminyum.com.tr/public/uploads/service-6.jpg",
+        "source": "https://ozanaluminyum.com.tr/"
+      },
+      {
+        "src": "https://ozanaluminyum.com.tr/public/uploads/service-7.jpg",
+        "source": "https://ozanaluminyum.com.tr/"
+      }
+    ]
   }
 }
