@@ -57329,5 +57329,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.pimes.com.tr/upload/galeri-abb03.jpg"
+  },
+  {
+    "name": "Bizim Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Avcılar",
+    "location": "Üniversite Mah. Çimli Sok. No:11/A, Avcılar, İstanbul",
+    "phone": "+90 549 650 20 23",
+    "email": "info@bizimendustriyelmutfak.com.tr",
+    "website": "https://bizimendustriyelmutfak.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanı satışı, bakım, teknik servis ve yedek parçalar.",
+      "en": "Commercial kitchen equipment sales, maintenance, repairs and spare parts.",
+      "sr": "Prodaja opreme za profesionalne kuhinje, održavanje, servis i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bizimendustriyelmutfak.com.tr/assets/uploads/img_69fce815859a66.72319426.jpg"
+  },
+  {
+    "name": "Nota Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Çekmeköy",
+    "location": "Hamidiye Mah. Taşkın Sok. No:1/A, Çekmeköy, İstanbul",
+    "phone": "+90 850 840 12 71",
+    "email": "info@notaelektronik.com",
+    "website": "https://www.notaelektronik.com/",
+    "services": {
+      "tr": "Profesyonel ses ve görüntü sistemleri kurulumu ve teknik servis.",
+      "en": "Professional audio and video system installation and technical service.",
+      "sr": "Instalacija i servis profesionalnih audio i video sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.notaelektronik.com/wp-content/uploads/2021/06/projeksiyon-montaji.jpg"
+  },
+  {
+    "name": "Erbim Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Fulya Mah. Garaj Sok. No:4 Kat:4 Daire:8, Andsoy Apt., Şişli, İstanbul",
+    "phone": "+90 212 571 61 30",
+    "email": "proje@erbimelektronik.com",
+    "website": "https://www.erbimelektronik.com/",
+    "services": {
+      "tr": "Cami ses sistemi projelendirme, ekipman satışı ve montaj.",
+      "en": "Design, supply and installation of mosque audio systems.",
+      "sr": "Projektovanje, prodaja i instalacija ozvučenja za džamije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erbimelektronik.com/wp-content/uploads/2018/08/20121213_180709-768x576.jpg"
   }
 ]

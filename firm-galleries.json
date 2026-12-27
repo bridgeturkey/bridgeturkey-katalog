@@ -68073,5 +68073,55 @@
         "source": "https://www.pimes.com.tr/galeri_tr.html"
       }
     ]
+  },
+  "bizim endustriyel mutfak|bizimendustriyelmutfak.com.tr": {
+    "kind": "project",
+    "source": "https://bizimendustriyelmutfak.com.tr/gallery.php",
+    "photos": [
+      {
+        "src": "https://bizimendustriyelmutfak.com.tr/assets/uploads/img_69fce815859a66.72319426.jpg",
+        "source": "https://bizimendustriyelmutfak.com.tr/gallery.php"
+      },
+      {
+        "src": "https://bizimendustriyelmutfak.com.tr/assets/uploads/img_69fce8a6432ed5.37341487.jpg",
+        "source": "https://bizimendustriyelmutfak.com.tr/gallery.php"
+      }
+    ]
+  },
+  "nota elektronik|notaelektronik.com": {
+    "kind": "project",
+    "source": "https://www.notaelektronik.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://www.notaelektronik.com/wp-content/uploads/2021/06/projeksiyon-montaji.jpg",
+        "source": "https://www.notaelektronik.com/projelerimiz/"
+      }
+    ]
+  },
+  "erbim elektronik|erbimelektronik.com": {
+    "kind": "project",
+    "source": "https://www.erbimelektronik.com/category/uygulamalar/fotografli-uygulamalarimiz",
+    "photos": [
+      {
+        "src": "https://www.erbimelektronik.com/wp-content/uploads/2018/08/20121213_180709-768x576.jpg",
+        "source": "https://www.erbimelektronik.com/category/uygulamalar/fotografli-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.erbimelektronik.com/wp-content/uploads/2018/07/FB_IMG_1509396020001-768x576.jpg",
+        "source": "https://www.erbimelektronik.com/category/uygulamalar/fotografli-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.erbimelektronik.com/wp-content/uploads/2016/10/RACK-KASA_5.jpg",
+        "source": "https://www.erbimelektronik.com/category/uygulamalar/fotografli-uygulamalarimiz"
+      },
+      {
+        "src": "https://www.erbimelektronik.com/wp-content/uploads/2018/12/cami-ici-hoparlor-45-768x576.jpeg",
+        "source": "https://www.erbimelektronik.com/kullandigimiz-urunler-ve-uygulamalari.html"
+      },
+      {
+        "src": "https://www.erbimelektronik.com/wp-content/uploads/2018/12/WhatsApp-Image-2018-12-04-at-20.43.47-768x576.jpeg",
+        "source": "https://www.erbimelektronik.com/kullandigimiz-urunler-ve-uygulamalari.html"
+      }
+    ]
   }
 }
