@@ -67925,5 +67925,63 @@
         "source": "https://ilknurelektrik.com/"
       }
     ]
+  },
+  "ege deck|egedeck.com": {
+    "kind": "project",
+    "source": "https://egedeck.com/uygulamalar.html",
+    "photos": [
+      {
+        "src": "https://egedeck.com/uygulamalar/19.jpg",
+        "source": "https://egedeck.com/uygulamalar.html"
+      },
+      {
+        "src": "https://egedeck.com/uygulamalar/12.jpg",
+        "source": "https://egedeck.com/uygulamalar.html"
+      },
+      {
+        "src": "https://egedeck.com/uygulamalar/16.jpg",
+        "source": "https://egedeck.com/uygulamalar.html"
+      },
+      {
+        "src": "https://egedeck.com/uygulamalar/15.jpg",
+        "source": "https://egedeck.com/uygulamalar.html"
+      },
+      {
+        "src": "https://egedeck.com/uygulamalar/07.jpg",
+        "source": "https://egedeck.com/uygulamalar.html"
+      },
+      {
+        "src": "https://egedeck.com/uygulamalar/26.jpg",
+        "source": "https://egedeck.com/uygulamalar.html"
+      }
+    ]
+  },
+  "fitekno|fitekno.com": {
+    "kind": "project",
+    "source": "https://fitekno.com/projeler/",
+    "photos": [
+      {
+        "src": "https://fitekno.com/wp-content/uploads/2022/12/fitekno-kargomat-kargodrop.jpg",
+        "source": "https://fitekno.com/projeler/"
+      }
+    ]
+  },
+  "konzek teknoloji|konzek.com": {
+    "kind": "project",
+    "source": "https://www.konzek.com/bizden-haberler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/4af6a9_7691f1d258b7477298d9ff057d6d02dc~mv2.webp",
+        "source": "https://www.konzek.com/bizden-haberler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/4af6a9_e07fe190aea54b728d228a6f1c8cf56b~mv2.webp",
+        "source": "https://www.konzek.com/bizden-haberler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/4af6a9_1dffd6627d754f0d9216c3beaf40248a~mv2.webp",
+        "source": "https://www.konzek.com/bizden-haberler"
+      }
+    ]
   }
 }

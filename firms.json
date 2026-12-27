@@ -57209,5 +57209,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ilknurelektrik.com/images/galeri/01.jpg"
+  },
+  {
+    "name": "Ege Deck",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Tuna Mah. Sanat Cad. No:1/1H Çamdibi İş Merkezi, Bornova, İzmir",
+    "phone": "+90 232 449 69 09",
+    "email": "info@egedeck.com",
+    "website": "https://egedeck.com/",
+    "services": {
+      "tr": "Kompozit pergola, kamelya, dış mekân deck, çit ve korkuluk uygulamaları.",
+      "en": "Composite pergolas, gazebos, outdoor decking, fences and railings.",
+      "sr": "Kompozitne pergole, senici, spoljne podne obloge, ograde i rukohvati."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egedeck.com/uygulamalar/19.jpg"
+  },
+  {
+    "name": "Fitekno",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Esenler",
+    "location": "Çifte Havuzlar Mah. Yıldız Teknopark, YTÜ Davutpaşa Kampüsü A1 Blok No:1B25, Esenler, İstanbul",
+    "phone": "+90 850 309 33 45",
+    "email": "info@fitekno.com",
+    "website": "https://fitekno.com/",
+    "services": {
+      "tr": "Kurumsal web ve mobil yazılım, kiosk ve akıllı dolap çözümleri.",
+      "en": "Enterprise web and mobile software, kiosk and smart locker solutions.",
+      "sr": "Poslovni veb i mobilni softver, kiosci i pametni ormarići."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fitekno.com/wp-content/uploads/2022/12/fitekno-kargomat-kargodrop.jpg"
+  },
+  {
+    "name": "Konzek Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Maltepe",
+    "location": "Aydınevler Mah. Sanayi Cad. No:3 Centrum Plaza A Blok Kat:5, Maltepe, İstanbul",
+    "phone": "+90 216 392 16 42",
+    "email": "info@konzek.com",
+    "website": "https://www.konzek.com/",
+    "services": {
+      "tr": "Üretim yönetimi (MES), enerji yönetimi ve endüstriyel IoT yazılımları.",
+      "en": "Manufacturing execution (MES), energy management and industrial IoT software.",
+      "sr": "Softver za upravljanje proizvodnjom (MES), energijom i industrijski IoT."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/4af6a9_7691f1d258b7477298d9ff057d6d02dc~mv2.webp"
   }
 ]
