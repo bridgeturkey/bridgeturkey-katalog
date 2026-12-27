@@ -56409,5 +56409,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://massametal.com/images/galeri/konveyor-4.jpg"
+  },
+  {
+    "name": "ProtonLED Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Yeşilova Mah. 46257 Sok. Adana Oto Sanayi Sitesi D Blok 7/4, Seyhan, Adana",
+    "phone": "+90 322 429 33 23",
+    "email": "satis@protonaydinlatma.com",
+    "website": "https://protonaydinlatma.com/",
+    "services": {
+      "tr": "LED iç, dış mekân ve endüstriyel armatürler, aydınlatma uygulamaları.",
+      "en": "Indoor, outdoor and industrial LED fixtures and lighting projects.",
+      "sr": "Unutrašnja, spoljašnja i industrijska LED rasveta i projekti osvetljenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://protonaydinlatma.com/images/img7.jpg"
+  },
+  {
+    "name": "Baran Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Sarıgüllük Mah. Milli Egemenlik Cad. No:29, Şehitkamil, Gaziantep",
+    "phone": "+90 342 321 96 50",
+    "email": "baran@baranmutfak.com",
+    "website": "https://baranmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanı, pişirme, yıkama, soğutma ve servis ürünleri tedariki.",
+      "en": "Supply of industrial kitchen cooking, washing, refrigeration and serving equipment.",
+      "sr": "Nabavka profesionalne kuhinjske opreme za kuvanje, pranje, hlađenje i serviranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baranmutfak.com/upload/temp/foto-galeri-806827_h600.jpg"
+  },
+  {
+    "name": "İntermat Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Yeşilbayır Mah. Yapı Cad. No:37, Hadımköy, Arnavutköy, İstanbul",
+    "phone": "+90 212 771 46 50",
+    "email": "satis@intermatambalaj.com",
+    "website": "https://intermatambalaj.com/",
+    "services": {
+      "tr": "Gıda, hijyen ve endüstriyel ürünler için esnek ambalaj, baskı ve laminasyon üretimi.",
+      "en": "Flexible packaging, printing and lamination for food, hygiene and industrial products.",
+      "sr": "Fleksibilna ambalaža, štampa i laminacija za prehrambene, higijenske i industrijske proizvode."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://intermatambalaj.com/wp-content/uploads/2021/02/anasayfa-slider-03-jpg.webp"
+  },
+  {
+    "name": "CLK Car Rentals · Aksu",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Antalya",
+    "district": "Aksu",
+    "location": "Cihadiye Mah. Serik Cad. No:69, Aksu, Antalya",
+    "phone": "+90 531 354 23 96",
+    "email": "rezervasyon@clkcarrentals.com",
+    "website": "https://www.clkcarrentals.com/",
+    "services": {
+      "tr": "Antalya Aksu ve Konyaaltı ofislerinden günlük araç kiralama ve filo hizmetleri.",
+      "en": "Car rental and fleet services at Aksu and Konyaaltı offices in Antalya.",
+      "sr": "Iznajmljivanje vozila i usluge flote iz poslovnica Aksu i Konyaaltı u Antaliji."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.clkcarrentals.com/wp-content/uploads/2022/02/clk-car-rentals-antalya2.jpeg"
   }
 ]
