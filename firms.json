@@ -54569,5 +54569,225 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://tacbakliyat.com.tr/assets/img/home-hakkimizda.jpg"
+  },
+  {
+    "name": "DMY Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Kocaeli",
+    "district": "Körfez",
+    "location": "Mimar Sinan Mah. Parlak Sok. No:9, Yarımca, Körfez, Kocaeli",
+    "phone": "+90 262 529 00 36",
+    "email": "dmy@dmy.com.tr",
+    "website": "https://dmy.com.tr/",
+    "services": {
+      "tr": "Endüstriyel tesislerde elektrik ve mekanik taahhüt, projelendirme.",
+      "en": "Electrical and mechanical contracting and engineering for industrial facilities.",
+      "sr": "Elektro i mašinsko projektovanje i izvođenje radova za industrijske objekte."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dmy.com.tr/files/27/cargill.jpg"
+  },
+  {
+    "name": "Aksu Alüminyum · Edremit",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Yolören Mah. İzmir Çanakkale Yolu No:96, Edremit, Balıkesir",
+    "phone": "+90 266 392 16 36",
+    "email": "info@aksualuminyum.com",
+    "website": "https://aksualuminyum.com/",
+    "services": {
+      "tr": "Alüminyum doğrama, cam balkon, cephe ve panjur sistemleri.",
+      "en": "Aluminium joinery, glass balconies, facade and shutter systems.",
+      "sr": "Aluminijumska stolarija, zastakljivanje balkona, fasadni sistemi i roletne."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aksualuminyum.com/assets/i/referans-tumyapi-bandirma/16.webp"
+  },
+  {
+    "name": "Karagöz Mobilya · Gölhisar",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Burdur",
+    "district": "Gölhisar",
+    "location": "Çeşme Mah. 701. Sok. No:01A, Gölhisar, Burdur",
+    "phone": "+90 544 411 43 00",
+    "email": "karagozmobilyabilgi@gmail.com",
+    "website": "https://karagozmobilya.com/",
+    "services": {
+      "tr": "Ölçüye özel mutfak dolabı, giyinme odası ve mobilya üretimi.",
+      "en": "Custom kitchen cabinets, dressing rooms and furniture production.",
+      "sr": "Izrada kuhinjskih elemenata, garderobera i nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karagozmobilya.com/foto2.webp"
+  },
+  {
+    "name": "Özkan Silindir",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Kemalpaşa OSB, 600. Sok. No:24, Kemalpaşa, İzmir",
+    "phone": "+90 232 375 08 16",
+    "email": "info@ozkansilindir.com.tr",
+    "website": "https://ozkansilindir.com.tr/",
+    "services": {
+      "tr": "İş makineleri ve sanayi için hidrolik silindir imalatı, revizyon ve bakım.",
+      "en": "Hydraulic cylinder manufacturing, overhaul and maintenance for construction and industrial machinery.",
+      "sr": "Izrada, remont i održavanje hidrauličnih cilindara za građevinske i industrijske mašine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://comsuitewebsite.com/storage/tenant-d95851d4-6195-4ab0-9fb8-bd26d6a3a167/site/_rs/ozkan-g-cnc-atolyesi-800-2601878b.webp"
+  },
+  {
+    "name": "Set Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Osmangazi Mah. Mareşal Fevzi Çakmak Cad. No:18, Kıraç, Esenyurt, İstanbul",
+    "phone": "+90 212 622 04 00",
+    "email": "info@setmedikal.com.tr",
+    "website": "https://www.setmedikal.com.tr/",
+    "services": {
+      "tr": "Tek kullanımlık steril şırınga, kateter ve infüzyon ürünleri üretimi.",
+      "en": "Single-use sterile syringe, catheter and infusion product manufacturing.",
+      "sr": "Proizvodnja sterilnih špriceva, katetera i infuzionih proizvoda za jednokratnu upotrebu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.setmedikal.com.tr/uploads/2022/05/uretim-duzenlenen-gorsel-copy.jpg"
+  },
+  {
+    "name": "KAF Grup",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "Atakent Mah. 221. Sok. No:3A Rota Office A Blok Kat:14 D:83, Küçükçekmece, İstanbul",
+    "phone": "+90 212 471 42 00",
+    "email": "info@kafgrup.com",
+    "website": "https://kafgrup.com/",
+    "services": {
+      "tr": "Medikal ve hijyen ürünleri, dezenfeksiyon ve hasta bakım çözümleri.",
+      "en": "Medical and hygiene products, disinfection and patient care solutions.",
+      "sr": "Medicinski i higijenski proizvodi, dezinfekcija i rešenja za negu pacijenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kafgrup.com/images/factory/catalog-2026/03-fabrika-genel-web-20261116.webp"
+  },
+  {
+    "name": "Sevilen Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Sakarya",
+    "district": "Adapazarı",
+    "location": "Tekeler Mah. Karasu Cad. No:134/B, Adapazarı, Sakarya",
+    "phone": "+90 264 274 56 83",
+    "email": "",
+    "website": "https://sevilenbranda.com/",
+    "services": {
+      "tr": "Branda, tente, kış bahçesi ve araç giydirme uygulamaları.",
+      "en": "Tarpaulin, awning, winter garden and vehicle wrapping services.",
+      "sr": "Izrada cerada, tendi, zimskih bašti i oblaganje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sevilenbranda.com/upload/images/sevilenisyeri.jpg"
+  },
+  {
+    "name": "Zen Cam Balkon",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İzmir",
+    "district": "Bayraklı",
+    "location": "Adalet Mah. Manas Blv. No:47/B, Bayraklı, İzmir",
+    "phone": "+90 553 112 34 56",
+    "email": "zencambalkon@outlook.com",
+    "website": "https://zencambalkon.com/",
+    "services": {
+      "tr": "Kış bahçesi, cam balkon, pergola ve teras kapatma uygulamaları.",
+      "en": "Winter garden, glass balcony, pergola and terrace enclosure installations.",
+      "sr": "Zimske bašte, zastakljivanje balkona, pergole i zatvaranje terasa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://zencambalkon.com/gorseller/kis-bahcesi/izmir-kis-bahcesi-teras-ustu-kapatma.jpg"
+  },
+  {
+    "name": "Yıldırım Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "HAB OSB Mah. B14 Sok. No:4, Kahramankazan, Ankara",
+    "phone": "+90 312 221 10 00",
+    "email": "yildirim@yildirimelektronik.com",
+    "website": "https://yildirimelektronik.com/",
+    "services": {
+      "tr": "Elektronik ölçüm cihazları, laboratuvar çalışma masaları ve teknik eğitim ekipmanları.",
+      "en": "Electronic measurement instruments, laboratory workbenches and technical training equipment.",
+      "sr": "Elektronski merni instrumenti, laboratorijski radni stolovi i oprema za tehničko obrazovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yildirimelektronik.com/yukleme/icerik/buyuk/cde2.jpeg"
+  },
+  {
+    "name": "Vizyon Rent A Car · Düzce",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Düzce",
+    "district": "Merkez",
+    "location": "Kültür Mah. Mehmet Akif Cad. No:3, Merkez, Düzce",
+    "phone": "+90 380 514 14 64",
+    "email": "info@vizyonrentacar.com",
+    "website": "https://www.vizyonrentacar.com/",
+    "services": {
+      "tr": "Günlük araç kiralama, filo ve VIP minibüs kiralama.",
+      "en": "Daily car rental, fleet and VIP minibus rental.",
+      "sr": "Dnevni najam automobila, najam flote i VIP minibuseva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vizyonrentacar.com/wp-content/uploads/2020/01/dac%C4%B1a.jpg"
+  },
+  {
+    "name": "Canel Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Perpa Ticaret Merkezi A Blok Kat:5 No:204, Okmeydanı, Şişli, İstanbul",
+    "phone": "+90 212 220 52 56",
+    "email": "info@can-el.com",
+    "website": "https://www.can-el.com/",
+    "services": {
+      "tr": "Elektrik taahhüt, endüstriyel tesis ve altyapı uygulamaları.",
+      "en": "Electrical contracting, industrial facility and infrastructure installations.",
+      "sr": "Elektroinstalacije, industrijski objekti i infrastrukturni radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.can-el.com/images/abdi-ibrahim-depo-7b10fed062fd-1600w.webp"
   }
 ]
