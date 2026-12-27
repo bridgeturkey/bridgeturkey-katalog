@@ -55849,5 +55849,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://kurtoglugroupsanziman.com/images/foto_galeri/001_kurtoglu_group_oto_servis.jpg"
+  },
+  {
+    "name": "Ardendoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Diyarbakır",
+    "district": "Eğil",
+    "location": "Oyalı OSB Mah. 28. Cad. No:1 İç Kapı No:1, Eğil, Diyarbakır",
+    "phone": "444 3 824",
+    "email": "info@ardendoor.com",
+    "website": "https://ardendoor.com/",
+    "services": {
+      "tr": "Lake ve ahşap kaplamalı iç mekân kapıları üretimi.",
+      "en": "Manufacture of lacquered and wood-veneered interior doors.",
+      "sr": "Proizvodnja lakiranih i furniranih unutrašnjih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ardendoor.com/icerikresmi/16ac8a076b733a.webp"
+  },
+  {
+    "name": "54 Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Yeşiltepe Mah. Modern Sanayi 8020. Sok. No:14, Erenler, Sakarya",
+    "phone": "+90 549 554 41 01",
+    "email": "info@54reklam.com",
+    "website": "https://54reklam.com/",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, totem, dijital baskı ve araç giydirme.",
+      "en": "Illuminated signs, channel letters, totem signs, digital printing and vehicle wraps.",
+      "sr": "Svetleće reklame, 3D slova, totemi, digitalna štampa i oblepljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://54reklam.com/assets/isler/024-l.webp"
+  },
+  {
+    "name": "Silivri Dijital",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Silivri",
+    "location": "Alibey Mah. Özkan Taşkın Sok. No:5, Silivri, İstanbul",
+    "phone": "+90 532 260 63 52",
+    "email": "info@silivridijital.com",
+    "website": "https://silivridijital.com/",
+    "services": {
+      "tr": "Dijital baskı, tabela üretimi ve montajı, vitrin giydirme.",
+      "en": "Digital printing, sign manufacture and installation, window graphics.",
+      "sr": "Digitalna štampa, izrada i montaža reklama, grafika za izloge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://silivridijital.com/img/is/gallery-crystal.webp"
+  },
+  {
+    "name": "Enes Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Yeşilova Mah. 4139. Sok. No:42/A, Bornova, İzmir",
+    "phone": "+90 543 577 32 51",
+    "email": "info@enesbranda.com",
+    "website": "https://www.enesbranda.com/",
+    "services": {
+      "tr": "Tente, pergola, branda, araç ve forklift koruyucu brandaları imalatı.",
+      "en": "Manufacture of awnings, pergolas, tarpaulins and vehicle and forklift covers.",
+      "sr": "Izrada tendi, pergola, cerada i zaštitnih navlaka za vozila i viljuškare."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.enesbranda.com/image/cache/catalog/forklift-brandasi/forklift-brandasi-00-500x400w.jpeg"
+  },
+  {
+    "name": "Sistem Tente Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İzmir",
+    "district": "Karabağlar",
+    "location": "Aydın Mah. 4329. Sok. No:1/A, Karabağlar, İzmir",
+    "phone": "+90 232 264 60 32",
+    "email": "info@sistemtentebranda.com",
+    "website": "https://sistemtentebranda.com/",
+    "services": {
+      "tr": "Mafsallı ve körüklü tente, pergola, şeffaf kapama ve branda üretimi ve montajı.",
+      "en": "Manufacture and installation of folding awnings, pergolas, clear enclosures and tarpaulins.",
+      "sr": "Izrada i montaža sklopivih tendi, pergola, prozirnih zatvaranja i cerada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sistemtentebranda.com/admin/sld/buyuk/23122016013537_20161130_155910.jpg"
+  },
+  {
+    "name": "Sensonic Ses Sistemleri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "Çankaya, 1369. Sok. No:17/A, Konak, İzmir",
+    "phone": "+90 232 441 63 55",
+    "email": "sensonicses@hotmail.com",
+    "website": "https://sensonic.com.tr/",
+    "services": {
+      "tr": "Profesyonel ses sistemleri, hoparlör, amfi ve kurulum hizmetleri.",
+      "en": "Professional sound systems, loudspeakers, amplifiers and installation services.",
+      "sr": "Profesionalni zvučni sistemi, zvučnici, pojačala i usluge instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sensonic.com.tr/cdn/shop/files/fabrika-ses-sistemi-tetrapak-sensonic-2_1500x1500.jpg?v=1692209484"
+  },
+  {
+    "name": "Moody Group Soğutma",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Dudullu OSB, 2. Cadde, Ümraniye, İstanbul",
+    "phone": "+90 507 404 10 88",
+    "email": "info@moodygroup.com.tr",
+    "website": "https://moodygroup.com.tr/",
+    "services": {
+      "tr": "Endüstriyel soğutma sistemleri, soğuk oda panelleri ve kapıları üretimi.",
+      "en": "Industrial refrigeration systems, cold-room panels and doors.",
+      "sr": "Industrijski rashladni sistemi, paneli i vrata hladnjača."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://moodygroup.com.tr/wp-content/uploads/uploads/endustriyel-sogutma-sistemleri-fabrikasi-uretim-hatti.webp"
   }
 ]
