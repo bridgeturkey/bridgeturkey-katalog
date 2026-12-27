@@ -54209,5 +54209,245 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://res.cloudinary.com/osgt7obm/image/upload/mufat/projects/mehmet-sanli-binasi/04-ic-mekan-2.jpg"
+  },
+  {
+    "name": "Nobel Endüstriyel Mutfak · Çorlu",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Şeyh Sinan Mah. Atatürk Blv. No:74/A, Çorlu, Tekirdağ",
+    "phone": "+90 282 652 35 45",
+    "email": "info@nobelmutfak.com",
+    "website": "https://nobelmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak projeleri, ekipman ve teşhir reyonları.",
+      "en": "Industrial kitchen projects, equipment and display counters.",
+      "sr": "Projekti industrijskih kuhinja, oprema i izložbene vitrine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nobelmutfak.com/Dosyalar/Animasyon/slide-1_16350.jpg"
+  },
+  {
+    "name": "Maksan Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Fatih Mah. 1181 Sok. No:1, Sarnıç, Gaziemir, İzmir",
+    "phone": "+90 232 254 29 17",
+    "email": "info@maksanmutfak.com.tr",
+    "website": "https://www.maksanmutfak.com.tr/",
+    "services": {
+      "tr": "Endüstriyel bulaşık makineleri ve konveksiyonlu fırın üretimi.",
+      "en": "Manufacture of commercial dishwashers and convection ovens.",
+      "sr": "Proizvodnja profesionalnih mašina za pranje posuđa i konvekcijskih peći."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.maksanmutfak.com.tr/images/maksan-uretim.jpg"
+  },
+  {
+    "name": "C4 Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Yeni Mah. Kalkan Sok. No:5 Kat:7 Daire:54, Hayma Center, Merkez, Elazığ",
+    "phone": "+90 536 746 53 66",
+    "email": "info@c4reklam.com",
+    "website": "https://www.c4reklam.com/",
+    "services": {
+      "tr": "Tabela, cephe kaplama, araç giydirme ve kurumsal görsel uygulamalar.",
+      "en": "Signage, facade cladding, vehicle wraps and corporate visual applications.",
+      "sr": "Reklamne table, oblaganje fasada, brendiranje vozila i korporativne vizuelne aplikacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.c4reklam.com/assets/project-new-61.webp"
+  },
+  {
+    "name": "Detay Reklam · Elazığ",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Rızaiye Mah. Şehit Mehmet Güçlü Cad. No:66/B, Merkez, Elazığ",
+    "phone": "+90 424 233 87 77",
+    "email": "detayreklam23@gmail.com",
+    "website": "https://www.detayreklam.tr/",
+    "services": {
+      "tr": "Işıklı ve krom harf tabela, reklam ve matbaa uygulamaları.",
+      "en": "Illuminated and chrome-letter signage, advertising and printing.",
+      "sr": "Svetleće i hromirane reklamne table, oglašavanje i štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.detayreklam.tr/uploads/galeri/86a3672a-f2ec-43fc-9275-88c6674587c5.png"
+  },
+  {
+    "name": "İnci Reklam · Elazığ",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Doğukent Mah. Itri Cad. No:3C, Merkez, Elazığ",
+    "phone": "+90 424 237 47 12",
+    "email": "incireklam23@hotmail.com",
+    "website": "https://incireklam23.com/",
+    "services": {
+      "tr": "Tabela, araç giydirme ve reklam uygulamaları.",
+      "en": "Signage, vehicle graphics and advertising applications.",
+      "sr": "Reklamne table, grafika na vozilima i oglašavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://incireklam23.com/uploads/67874bd425.jpeg"
+  },
+  {
+    "name": "Nev Trans Taşıma",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Karşıyaka Mah. 515. Sok. No:23/A, Yenimahalle, Ankara",
+    "phone": "+90 535 666 28 57",
+    "email": "",
+    "website": "https://nevtranstasima.com/",
+    "services": {
+      "tr": "Uluslararası taşımacılık ve lojistik.",
+      "en": "International transport and logistics.",
+      "sr": "Međunarodni transport i logistika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nevtranstasima.com/wp-content/uploads/2025/12/nevtranstasima-31-768x576.jpeg"
+  },
+  {
+    "name": "Mustafa Can Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. Aslım Cad. Delta 1 San. Sit. 10803 Sok. No:2G, Karatay, Konya",
+    "phone": "+90 332 251 39 60",
+    "email": "mustafacanlojistik@gmail.com",
+    "website": "https://www.mustafacanlojistik.com/",
+    "services": {
+      "tr": "Konya–İstanbul nakliye, parsiyel taşımacılık ve depolama.",
+      "en": "Konya–Istanbul freight, part-load shipping and warehousing.",
+      "sr": "Prevoz robe Konya–Istanbul, zbirni transport i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mustafacanlojistik.com/img/galeri/01.jpg"
+  },
+  {
+    "name": "Dağdaş Kalıp ve Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 27. Sok. No:3, Merkez, Aksaray",
+    "phone": "+90 382 215 83 12",
+    "email": "info@dagdaskalipmakina.com",
+    "website": "https://www.dagdaskalipmakina.com/",
+    "services": {
+      "tr": "Özel makine, kalıp ve fikstür imalatı.",
+      "en": "Custom machinery, dies, molds and fixture manufacturing.",
+      "sr": "Proizvodnja specijalnih mašina, kalupa i montažnih naprava."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dagdaskalipmakina.com/upload/manset/8632f705-a030-4367-8b20-49e62cb7c9bf.jpeg"
+  },
+  {
+    "name": "Kendor Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 3. Cad. No:7/A, Merkez, Aksaray",
+    "phone": "+90 382 266 21 50",
+    "email": "bilgi@kendor.com.tr",
+    "website": "https://www.kendor.com.tr/",
+    "services": {
+      "tr": "Kırıcı, değirmen, separatör, filtre ve dolum makineleri.",
+      "en": "Crushers, mills, separators, filters and filling machines.",
+      "sr": "Drobilice, mlinovi, separatori, filteri i mašine za punjenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kendor.com.tr/wp-content/uploads/IMG_20161010_171323-1024x596.jpg"
+  },
+  {
+    "name": "Mete Elektromekanik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Kurtköy Mah. Ankara Cad. No:329 D:3, Pendik, İstanbul",
+    "phone": "+90 530 495 69 23",
+    "email": "iletisim@meteelektromekanik.com.tr",
+    "website": "https://meteelektromekanik.com.tr/",
+    "services": {
+      "tr": "Elektrik tesisatı, pano, aydınlatma ve veri ağları kurulumu.",
+      "en": "Electrical installation, panels, lighting and data networks.",
+      "sr": "Elektroinstalacije, razvodni ormari, rasveta i mreže za prenos podataka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://meteelektromekanik.com.tr/resimler/580-metro-istanbul-yenikapi-ofisler.webp"
+  },
+  {
+    "name": "Peksan Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Serhat Mah. 1436. Cad. No:36, Yenimahalle, Ankara",
+    "phone": "+90 312 348 89 99",
+    "email": "info@peksanpano.com",
+    "website": "https://www.peksanpano.com/",
+    "services": {
+      "tr": "Elektrik dağıtım, sayaç, kumanda ve kompanzasyon panoları.",
+      "en": "Electrical distribution, meter, control and compensation panels.",
+      "sr": "Razvodni, merni, upravljački i kompenzacioni električni ormari."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.peksanpano.com/wp-content/uploads/2026/06/Ostim-Fabrika-Sayac-Panosu-6-768x576-jpeg.webp"
+  },
+  {
+    "name": "Efe Mühendislik · Tavşanlı",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kütahya",
+    "district": "Tavşanlı",
+    "location": "Kavaklı Mah. Şekerlik Cad. No:9/A, Tavşanlı, Kütahya",
+    "phone": "+90 274 614 55 40",
+    "email": "bilgi@efemuhendislik.com.tr",
+    "website": "https://efemuhendislik.com.tr/",
+    "services": {
+      "tr": "Güneş enerjisi sistemleri, elektrik tesisleri ve pano montajı.",
+      "en": "Solar energy systems, electrical installations and panel assembly.",
+      "sr": "Solarni energetski sistemi, elektroinstalacije i montaža razvodnih ormara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://efemuhendislik.com.tr/wp-content/uploads/2024/06/Ekran-goruntusu-2024-05-18-144145-1024x574.jpg"
   }
 ]
