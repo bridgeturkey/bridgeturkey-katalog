@@ -56769,5 +56769,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.natusmedikal.com/img/idex-fuari/1.jpeg"
+  },
+  {
+    "name": "Bertech Mühendislik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "NİLTİM 614. Sok. No:5, Ofis:18, Koyuncu İş Merkezi, Nilüfer, Bursa",
+    "phone": "+90 224 443 33 60",
+    "email": "info@bertech.com.tr",
+    "website": "https://www.bertech.com.tr/",
+    "services": {
+      "tr": "Elektrik proje ve taahhüt işleri, alçak gerilim panoları imalatı, endüstriyel elektrik tesisatı ve aydınlatma uygulamaları.",
+      "en": "Electrical contracting and design, low-voltage panel manufacturing, industrial electrical installations and lighting projects.",
+      "sr": "Elektroprojektovanje, proizvodnja niskonaponskih razvodnih ormara, industrijske elektroinstalacije i rasveta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bertech.com.tr/wp-content/uploads/2021/09/rasel-2.jpg"
+  },
+  {
+    "name": "NS Essentials Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Kocasinan Merkez Mah. Mimar Sinan Cad. No:6, Bahçelievler, İstanbul",
+    "phone": "+90 546 568 70 74",
+    "email": "info@nstekstil.com.tr",
+    "website": "https://nstekstil.com.tr/",
+    "services": {
+      "tr": "Özel marka hazır giyim üretimi, numune hazırlama, sweatshirt, eşofman ve moda koleksiyonları.",
+      "en": "Private-label apparel manufacturing, sampling, sweatshirts, sweatpants and fashion collections.",
+      "sr": "Proizvodnja odeće za privatne robne marke, izrada uzoraka, duksevi, trenerke i modne kolekcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nstekstil.com.tr/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-21.40.06.jpeg"
   }
 ]

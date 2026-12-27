@@ -67397,5 +67397,45 @@
         "source": "https://www.natusmedikal.com/"
       }
     ]
+  },
+  "bertech muhendislik|bertech.com.tr": {
+    "kind": "project",
+    "source": "https://www.bertech.com.tr/projeler/sanayi-projeleri/",
+    "photos": [
+      {
+        "src": "https://www.bertech.com.tr/wp-content/uploads/2021/09/rasel-2.jpg",
+        "source": "https://www.bertech.com.tr/projeler/sanayi-projeleri/"
+      },
+      {
+        "src": "https://www.bertech.com.tr/wp-content/uploads/2021/09/rasel-3.jpg",
+        "source": "https://www.bertech.com.tr/projeler/sanayi-projeleri/"
+      },
+      {
+        "src": "https://www.bertech.com.tr/wp-content/uploads/2021/09/rasel-4.jpg",
+        "source": "https://www.bertech.com.tr/projeler/sanayi-projeleri/"
+      },
+      {
+        "src": "https://www.bertech.com.tr/wp-content/uploads/2021/09/rasel-5.jpg",
+        "source": "https://www.bertech.com.tr/projeler/sanayi-projeleri/"
+      },
+      {
+        "src": "https://www.bertech.com.tr/wp-content/uploads/2021/09/zafer-1.jpg",
+        "source": "https://www.bertech.com.tr/projeler/sanayi-projeleri/"
+      },
+      {
+        "src": "https://www.bertech.com.tr/wp-content/uploads/2021/09/zafer-3.jpg",
+        "source": "https://www.bertech.com.tr/projeler/sanayi-projeleri/"
+      }
+    ]
+  },
+  "ns essentials tekstil|nstekstil.com.tr": {
+    "kind": "product",
+    "source": "https://nstekstil.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://nstekstil.com.tr/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-09-at-21.40.06.jpeg",
+        "source": "https://nstekstil.com.tr/galeri/"
+      }
+    ]
   }
 }
