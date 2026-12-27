@@ -67983,5 +67983,95 @@
         "source": "https://www.konzek.com/bizden-haberler"
       }
     ]
+  },
+  "hzr hizir otomatik kapi|hzrkapi.com.tr": {
+    "kind": "project",
+    "source": "https://www.hzrkapi.com.tr/uygulamalar/",
+    "photos": [
+      {
+        "src": "https://www.hzrkapi.com.tr/assets/img/is/seksiyonel-kapi-sanayi.webp",
+        "source": "https://www.hzrkapi.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://www.hzrkapi.com.tr/assets/img/is/seksiyonel-kapi-pencereli.webp",
+        "source": "https://www.hzrkapi.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://www.hzrkapi.com.tr/assets/img/is/kepenk-ofis-girisi.webp",
+        "source": "https://www.hzrkapi.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://www.hzrkapi.com.tr/assets/img/is/kepenk-seffaf-otopark.webp",
+        "source": "https://www.hzrkapi.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://www.hzrkapi.com.tr/assets/img/is/cam-kapi-giris.webp",
+        "source": "https://www.hzrkapi.com.tr/uygulamalar/"
+      },
+      {
+        "src": "https://www.hzrkapi.com.tr/assets/img/is/cam-cephe-montaj.webp",
+        "source": "https://www.hzrkapi.com.tr/uygulamalar/"
+      }
+    ]
+  },
+  "cool mobilya|coolmobilya.com": {
+    "kind": "product",
+    "source": "https://coolmobilya.com/urunler?kategori=koltuk",
+    "photos": [
+      {
+        "src": "https://coolmobilya.com/api/urun-gorsel/5f9649b1-233d-4b6b-9d68-90b5bf375848.jpg",
+        "source": "https://coolmobilya.com/urunler?kategori=koltuk"
+      },
+      {
+        "src": "https://coolmobilya.com/api/urun-gorsel/55b163b1-4128-48e2-8b6b-896d0dbb33f7.jpg",
+        "source": "https://coolmobilya.com/urunler?kategori=koltuk"
+      },
+      {
+        "src": "https://coolmobilya.com/api/urun-gorsel/f401d196-8432-4bf5-9fb1-fd07e4bc8fe3.jpg",
+        "source": "https://coolmobilya.com/urunler?kategori=koltuk"
+      },
+      {
+        "src": "https://coolmobilya.com/api/urun-gorsel/fc3012c8-db93-4867-93e5-5e4a14d1d7c1.jpg",
+        "source": "https://coolmobilya.com/urunler?kategori=yatak"
+      },
+      {
+        "src": "https://coolmobilya.com/api/urun-gorsel/2b8c3871-c353-488a-a982-a57ac9704351.jpg",
+        "source": "https://coolmobilya.com/urunler?kategori=yatak"
+      },
+      {
+        "src": "https://coolmobilya.com/api/urun-gorsel/926f5351-be7f-4797-bf78-785163d8a99e.jpg",
+        "source": "https://coolmobilya.com/urunler?kategori=yemek"
+      }
+    ]
+  },
+  "pimes · temiz plastik|pimes.com.tr": {
+    "kind": "product",
+    "source": "https://www.pimes.com.tr/galeri_tr.html",
+    "photos": [
+      {
+        "src": "https://www.pimes.com.tr/upload/galeri-abb03.jpg",
+        "source": "https://www.pimes.com.tr/galeri_tr.html"
+      },
+      {
+        "src": "https://www.pimes.com.tr/upload/galeri-2c2b4.jpg",
+        "source": "https://www.pimes.com.tr/galeri_tr.html"
+      },
+      {
+        "src": "https://www.pimes.com.tr/upload/galeri-21ed5.jpg",
+        "source": "https://www.pimes.com.tr/galeri_tr.html"
+      },
+      {
+        "src": "https://www.pimes.com.tr/upload/galeri-816d2.jpg",
+        "source": "https://www.pimes.com.tr/galeri_tr.html"
+      },
+      {
+        "src": "https://www.pimes.com.tr/upload/galeri-6edc9.jpg",
+        "source": "https://www.pimes.com.tr/galeri_tr.html"
+      },
+      {
+        "src": "https://www.pimes.com.tr/upload/galeri-42f09.jpg",
+        "source": "https://www.pimes.com.tr/galeri_tr.html"
+      }
+    ]
   }
 }

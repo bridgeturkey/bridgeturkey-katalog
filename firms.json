@@ -57269,5 +57269,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://static.wixstatic.com/media/4af6a9_7691f1d258b7477298d9ff057d6d02dc~mv2.webp"
+  },
+  {
+    "name": "HZR Hızır Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Hürriyet Mah. Malazgirt Cad. 136. Sok. No:2/2, Bağcılar, İstanbul",
+    "phone": "+90 212 655 61 03",
+    "email": "info@hzrkapi.com.tr",
+    "website": "https://www.hzrkapi.com.tr/",
+    "services": {
+      "tr": "Otomatik kepenk, seksiyonel, fotoselli ve yana kayar kapı sistemleri, montaj ve servis.",
+      "en": "Automatic shutters, sectional, sensor-operated and sliding door systems, installation and service.",
+      "sr": "Automatske roletne, sekciona, senzorska i klizna vrata, montaža i servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hzrkapi.com.tr/assets/img/is/seksiyonel-kapi-sanayi.webp"
+  },
+  {
+    "name": "Cool Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Oymaağaç Mah. 5082. Sok., Kocasinan, Kayseri",
+    "phone": "+90 545 579 61 68",
+    "email": "",
+    "website": "https://coolmobilya.com/",
+    "services": {
+      "tr": "Koltuk takımları, yatak odası ve yemek odası mobilyaları.",
+      "en": "Sofa sets, bedroom and dining room furniture.",
+      "sr": "Garniture za sedenje, nameštaj za spavaće i trpezarijske sobe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://coolmobilya.com/api/urun-gorsel/5f9649b1-233d-4b6b-9d68-90b5bf375848.jpg"
+  },
+  {
+    "name": "Pimes · Temiz Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. 10576. Sok. No:38 Kottim San. Sit., Karatay, Konya",
+    "phone": "+90 332 342 18 77",
+    "email": "marketing@pimes.com.tr",
+    "website": "https://www.pimes.com.tr/",
+    "services": {
+      "tr": "Plastik mutfak gereçleri, dekoratif duvar saati, hediyelik eşya üretimi ve metalize kaplama.",
+      "en": "Plastic kitchenware, decorative wall clocks, gifts and metallized coating.",
+      "sr": "Proizvodnja plastičnog kuhinjskog pribora, dekorativnih zidnih satova, poklona i metalizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pimes.com.tr/upload/galeri-abb03.jpg"
   }
 ]
