@@ -57029,5 +57029,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://erdogannakliyat.com.tr/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-10-at-15.08.47.jpeg"
+  },
+  {
+    "name": "Barse Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İzmir",
+    "district": "Buca",
+    "location": "Buca OSB Mah. 2/22 Sok. BEGOS Sitesi No:19, Buca, İzmir",
+    "phone": "+90 232 431 11 86",
+    "email": "info@barsetekstil.com",
+    "website": "https://barsetekstil.com/",
+    "services": {
+      "tr": "Hazır giyim üretimi, koleksiyon geliştirme ve konfeksiyon ihracatı.",
+      "en": "Ready-to-wear manufacturing, collection development and apparel export.",
+      "sr": "Proizvodnja konfekcije, razvoj kolekcija i izvoz odeće."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://barsetekstil.com/slide1.jpg"
+  },
+  {
+    "name": "AS Otomotiv · Ankara",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İnönü Mah. 1753. Cad. Başkent Sanayi Sitesi No:16, Yenimahalle, Ankara",
+    "phone": "+90 536 949 56 80",
+    "email": "",
+    "website": "https://www.asotomotivv.com.tr/",
+    "services": {
+      "tr": "Oto mekanik bakım, arıza tespit, elektrik ve yedek parça hizmetleri.",
+      "en": "Vehicle mechanical maintenance, diagnostics, electrical repair and spare parts.",
+      "sr": "Mehaničko održavanje vozila, dijagnostika, popravka elektrike i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.asotomotivv.com.tr/images/galeri1.jpg"
+  },
+  {
+    "name": "Aytaş Fermuar",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Yenidoğan Mah. Polat Sok. Kavafoğlu İş Hanı No:13, Topçular, Bayrampaşa, İstanbul",
+    "phone": "+90 212 539 05 05",
+    "email": "info@aytaszipper.com",
+    "website": "https://www.aytaszipper.com/",
+    "services": {
+      "tr": "Metal, naylon ve kemik fermuar imalatı, toptan tekstil aksesuarı tedariki.",
+      "en": "Metal, nylon and molded zipper manufacturing and wholesale textile accessories.",
+      "sr": "Proizvodnja metalnih, najlonskih i plastičnih rajsferšlusa i veleprodaja tekstilnih dodataka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aytaszipper.com/assets/images/basinda-biz-5-960x643-800x536.jpg"
+  },
+  {
+    "name": "Manifesto Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Bedrettin Dalan Blv. Metro 34 Plaza No:23 İç Kapı No:30, Başakşehir, İstanbul",
+    "phone": "+90 212 465 01 00",
+    "email": "info@manifesto.com.tr",
+    "website": "https://manifesto.com.tr/",
+    "services": {
+      "tr": "Mimari tasarım, iç mekân uygulaması, mağaza, ofis, otel projeleri ve restorasyon.",
+      "en": "Architectural design, interior fit-outs, retail, office and hotel projects and restoration.",
+      "sr": "Arhitektonsko projektovanje, uređenje enterijera, projekti prodavnica, kancelarija i hotela i restauracija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://manifesto.com.tr/wp-content/uploads/2026/08/seapearl-atakoy-satis-ofisi-03.jpg"
+  },
+  {
+    "name": "Tan İlaç ve Kozmetik",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Yusuf Demiral İş Merkezi, Deliklikaya Altınşehir Yolu No:25 Kat:2, Arnavutköy, İstanbul",
+    "phone": "+90 539 926 38 79",
+    "email": "info@tanilac.com",
+    "website": "https://www.tanilac.com/",
+    "services": {
+      "tr": "Fason kozmetik ve takviye edici gıda üretimi, ürün geliştirme ve paketleme.",
+      "en": "Contract cosmetics and food supplement manufacturing, product development and packaging.",
+      "sr": "Ugovorna proizvodnja kozmetike i dodataka ishrani, razvoj proizvoda i pakovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tanilac.com/img/dpp260.webp"
   }
 ]

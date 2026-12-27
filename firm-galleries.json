@@ -67747,5 +67747,87 @@
         "source": "https://erdogannakliyat.com.tr/galeri/"
       }
     ]
+  },
+  "barse tekstil|barsetekstil.com": {
+    "kind": "facility",
+    "source": "https://barsetekstil.com/#galeri",
+    "photos": [
+      {
+        "src": "https://barsetekstil.com/slide1.jpg",
+        "source": "https://barsetekstil.com/#galeri"
+      }
+    ]
+  },
+  "as otomotiv · ankara|asotomotivv.com.tr": {
+    "kind": "facility",
+    "source": "https://www.asotomotivv.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://www.asotomotivv.com.tr/images/galeri1.jpg",
+        "source": "https://www.asotomotivv.com.tr/#galeri"
+      },
+      {
+        "src": "https://www.asotomotivv.com.tr/images/galeri2.jpg",
+        "source": "https://www.asotomotivv.com.tr/#galeri"
+      }
+    ]
+  },
+  "aytas fermuar|aytaszipper.com": {
+    "kind": "project",
+    "source": "https://aytaszipper.com/#lb-gallery4-1s",
+    "photos": [
+      {
+        "src": "https://aytaszipper.com/assets/images/basinda-biz-5-960x643-800x536.jpg",
+        "source": "https://aytaszipper.com/#lb-gallery4-1s"
+      },
+      {
+        "src": "https://aytaszipper.com/assets/images/basinda-biz-11-960x643-800x536.jpg",
+        "source": "https://aytaszipper.com/#lb-gallery4-1s"
+      }
+    ]
+  },
+  "manifesto mimarlik|manifesto.com.tr": {
+    "kind": "project",
+    "source": "https://manifesto.com.tr/referanslar/",
+    "photos": [
+      {
+        "src": "https://manifesto.com.tr/wp-content/uploads/2026/08/seapearl-atakoy-satis-ofisi-03.jpg",
+        "source": "https://manifesto.com.tr/referanslar/"
+      },
+      {
+        "src": "https://manifesto.com.tr/wp-content/uploads/2026/08/moncler-havalimani-yeni-magaza-01.jpg",
+        "source": "https://manifesto.com.tr/referanslar/"
+      },
+      {
+        "src": "https://manifesto.com.tr/wp-content/uploads/2026/08/harry-winston-emaar-square-08.jpg",
+        "source": "https://manifesto.com.tr/referanslar/"
+      },
+      {
+        "src": "https://manifesto.com.tr/wp-content/uploads/2026/09/hublot-istinye-park-01.jpg",
+        "source": "https://manifesto.com.tr/referanslar/"
+      },
+      {
+        "src": "https://manifesto.com.tr/wp-content/uploads/2026/08/mirrors-otel-beyoglu-01-1024x714.jpg",
+        "source": "https://manifesto.com.tr/en/projects/"
+      },
+      {
+        "src": "https://manifesto.com.tr/wp-content/uploads/2026/09/besiktas-rum-okulu-restorasyon-kapak-1024x576.jpg",
+        "source": "https://manifesto.com.tr/en/projects/"
+      }
+    ]
+  },
+  "tan ilac ve kozmetik|tanilac.com": {
+    "kind": "facility",
+    "source": "https://www.tanilac.com/uretim-hattimiz/",
+    "photos": [
+      {
+        "src": "https://www.tanilac.com/img/dpp260.webp",
+        "source": "https://www.tanilac.com/uretim-hattimiz/"
+      },
+      {
+        "src": "https://www.tanilac.com/img/kapsul-oto.webp",
+        "source": "https://www.tanilac.com/uretim-hattimiz/"
+      }
+    ]
   }
 }
