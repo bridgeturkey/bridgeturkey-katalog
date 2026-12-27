@@ -66103,5 +66103,23 @@
         "source": "https://www.makfen.com/galeri"
       }
     ]
+  },
+  "ecz fashion|eczfashion.com": {
+    "kind": "project",
+    "source": "https://eczfashion.com/fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://eczfashion.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-25-at-22.01.08-1.jpeg",
+        "source": "https://eczfashion.com/fabrikamiz/"
+      },
+      {
+        "src": "https://eczfashion.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-25-at-22.00.58-1.jpeg",
+        "source": "https://eczfashion.com/fabrikamiz/"
+      },
+      {
+        "src": "https://eczfashion.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-25-at-22.00.58.jpeg",
+        "source": "https://eczfashion.com/fabrikamiz/"
+      }
+    ]
   }
 }

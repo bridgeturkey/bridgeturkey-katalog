@@ -55669,5 +55669,25 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.makfen.com/images/galeri/galeri_3889.png?v=2"
+  },
+  {
+    "name": "ECZ Fashion",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Kirazlı Mah. Mahmutbey Cad. No:126 Conoğlu Plaza Kat:9, Güneşli, Bağcılar, İstanbul",
+    "phone": "+90 212 812 73 49",
+    "email": "info@eczacioglu.com.tr",
+    "website": "https://eczfashion.com/",
+    "services": {
+      "tr": "Hazır giyim ve özel koleksiyonlar için tekstil üretimi.",
+      "en": "Garment and textile manufacturing for custom fashion collections.",
+      "sr": "Proizvodnja odeće i tekstila za posebne modne kolekcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eczfashion.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-25-at-22.01.08-1.jpeg"
   }
 ]
