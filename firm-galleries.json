@@ -65977,5 +65977,131 @@
         "source": "https://www.casmuhendislik.com/tamamlanan-projeler"
       }
     ]
+  },
+  "tezcan ticaret|tezcanticaret.com": {
+    "kind": "project",
+    "source": "https://tezcanticaret.com/",
+    "photos": [
+      {
+        "src": "https://tezcanticaret.com/wp-content/uploads/2021/01/mutfak-7.jpeg",
+        "source": "https://tezcanticaret.com/"
+      },
+      {
+        "src": "https://tezcanticaret.com/wp-content/uploads/2021/01/WhatsApp-Image-2021-01-14-at-20.58.40.jpeg",
+        "source": "https://tezcanticaret.com/"
+      },
+      {
+        "src": "https://tezcanticaret.com/wp-content/uploads/2021/01/cardak-737x500.jpeg",
+        "source": "https://tezcanticaret.com/"
+      },
+      {
+        "src": "https://tezcanticaret.com/wp-content/uploads/2021/01/mutfak-3-750x500.jpeg",
+        "source": "https://tezcanticaret.com/"
+      }
+    ]
+  },
+  "by katik gida|bykatik.com": {
+    "kind": "project",
+    "source": "https://bykatik.com/#galeri",
+    "photos": [
+      {
+        "src": "https://bykatik.com/images/pickles.jpg",
+        "source": "https://bykatik.com/#galeri"
+      },
+      {
+        "src": "https://bykatik.com/images/dried.jpg",
+        "source": "https://bykatik.com/#galeri"
+      },
+      {
+        "src": "https://bykatik.com/images/galeri/g7.jpg",
+        "source": "https://bykatik.com/#galeri"
+      },
+      {
+        "src": "https://bykatik.com/images/galeri/g1.jpg",
+        "source": "https://bykatik.com/#galeri"
+      },
+      {
+        "src": "https://bykatik.com/images/galeri/g2.jpg",
+        "source": "https://bykatik.com/#galeri"
+      }
+    ]
+  },
+  "bilen sut yoresel urunler|hatayyoreselurunler.tr": {
+    "kind": "project",
+    "source": "https://hatayyoreselurunler.tr/",
+    "photos": [
+      {
+        "src": "https://hatayyoreselurunler.tr/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-09-at-22.15.59-1-1024x768.jpeg",
+        "source": "https://hatayyoreselurunler.tr/"
+      }
+    ]
+  },
+  "evnova gida|evnova.com.tr": {
+    "kind": "project",
+    "source": "https://www.evnova.com.tr/tesisimiz.html",
+    "photos": [
+      {
+        "src": "https://www.evnova.com.tr/uploads/5b59c8f7205d3dffab2e846015f87997.jpeg",
+        "source": "https://www.evnova.com.tr/tesisimiz.html"
+      },
+      {
+        "src": "https://www.evnova.com.tr/uploads/f32ea9b6b4a0369deca6ec4297cdfcdd_1.jpeg",
+        "source": "https://www.evnova.com.tr/tesisimiz.html"
+      },
+      {
+        "src": "https://www.evnova.com.tr/uploads/dee123d0ef98d538ead01f19aec40a48.jpeg",
+        "source": "https://www.evnova.com.tr/tesisimiz.html"
+      }
+    ]
+  },
+  "nova un|novaun.com.tr": {
+    "kind": "project",
+    "source": "https://novaun.com.tr/",
+    "photos": [
+      {
+        "src": "https://novaun.com.tr/wp-content/uploads/2023/08/Ekran-goruntusu-2023-08-24-225748.png",
+        "source": "https://novaun.com.tr/"
+      }
+    ]
+  },
+  "polical compound · ktks|erciyeskirec.com": {
+    "kind": "project",
+    "source": "https://erciyeskirec.com/fabrikalarimiz/",
+    "photos": [
+      {
+        "src": "https://erciyeskirec.com/media/ag5ny1zy/fabrika-polical-compound-07.jpg",
+        "source": "https://erciyeskirec.com/fabrikalarimiz/"
+      }
+    ]
+  },
+  "makfen makine|makfen.com": {
+    "kind": "project",
+    "source": "https://www.makfen.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.makfen.com/images/galeri/galeri_3889.png?v=2",
+        "source": "https://www.makfen.com/galeri"
+      },
+      {
+        "src": "https://www.makfen.com/images/galeri/galeri_7309.png?v=2",
+        "source": "https://www.makfen.com/galeri"
+      },
+      {
+        "src": "https://www.makfen.com/images/galeri/galeri_9000.png?v=2",
+        "source": "https://www.makfen.com/galeri"
+      },
+      {
+        "src": "https://www.makfen.com/images/galeri/galeri_7696.png?v=2",
+        "source": "https://www.makfen.com/galeri"
+      },
+      {
+        "src": "https://www.makfen.com/images/galeri/galeri_7321.png?v=2",
+        "source": "https://www.makfen.com/galeri"
+      },
+      {
+        "src": "https://www.makfen.com/images/galeri/galeri_6085.png?v=2",
+        "source": "https://www.makfen.com/galeri"
+      }
+    ]
   }
 }
