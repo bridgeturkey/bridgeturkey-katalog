@@ -55309,5 +55309,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ayener.com.tr/assets/img/2.JPG"
+  },
+  {
+    "name": "Edremit Deniz Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Yolören Mah. 34. Sok. No:40, Organize Sanayi Sitesi, Kuruçay Mevkii, Edremit, Balıkesir",
+    "phone": "+90 543 324 22 43",
+    "email": "",
+    "website": "https://edremitdenizmobilya.com/",
+    "services": {
+      "tr": "Ölçüye özel mutfak, vestiyer, kitaplık ve yaşam alanı mobilyaları.",
+      "en": "Custom kitchens, wardrobes, bookcases and living area furniture.",
+      "sr": "Kuhinje po meri, garderoberi, police i nameštaj za dnevni prostor."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://edremitdenizmobilya.com/assets/img/projelerimiz-03.jpg"
+  },
+  {
+    "name": "Saçlı Teknik Hırdavat",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Hatay",
+    "district": "Payas",
+    "location": "Karacami Mah. Şehit Yüzbaşı Ali Oğuz Blv. No:67/A, Payas, Hatay",
+    "phone": "+90 533 634 31 77",
+    "email": "info@sacliteknik.com.tr",
+    "website": "https://sacliteknik.com.tr/",
+    "services": {
+      "tr": "Endüstriyel teknik hırdavat ve atölye ekipmanları tedariki.",
+      "en": "Industrial hardware and workshop equipment supply.",
+      "sr": "Snabdevanje industrijskim alatima i opremom za radionice."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sacliteknik.com.tr/uploads/giris-mt212et7e5jw2.jpg"
+  },
+  {
+    "name": "NZ Proje",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Eskişehir",
+    "district": "Tepebaşı",
+    "location": "Yenibağlar Mah. Güzide Hanım Sok. No:10/A, Tepebaşı, Eskişehir",
+    "phone": "+90 545 257 90 33",
+    "email": "nzprojetasarim@gmail.com",
+    "website": "https://nzproje.com/",
+    "services": {
+      "tr": "Mimari proje tasarımı, iç mekân uygulaması ve konut projeleri.",
+      "en": "Architectural design, interior fit-outs and residential projects.",
+      "sr": "Arhitektonsko projektovanje, uređenje enterijera i stambeni projekti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nzproje.com/storage/proje-kategorileri/December2024/a8BPj6QlBGJghxy4eJB6.jpg"
+  },
+  {
+    "name": "Kodak İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Arifiye Mah. Bilir Sok. Huzur Apt. No:22/2, Odunpazarı, Eskişehir",
+    "phone": "+90 534 949 45 64",
+    "email": "kodakinsaat@gmail.com",
+    "website": "https://kodakinsaat.com/",
+    "services": {
+      "tr": "Konut ve yapı inşaat projeleri.",
+      "en": "Residential and building construction projects.",
+      "sr": "Projekti stambene izgradnje i gradnje objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kodakinsaat.com/storage/projeler/March2026/qe5kp3nSQuXYEjYBoiQS.jpg"
+  },
+  {
+    "name": "Özgülen Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Mahmutbey Mah. Bağlar Cad. No:1 Türkhan İş Merkezi Kat:6 İç Kapı No:62, Bağcılar, İstanbul",
+    "phone": "+90 539 572 74 48",
+    "email": "bilgi@ozgulenlojistik.com",
+    "website": "https://ozgulenlojistik.com/",
+    "services": {
+      "tr": "Yurt içi yük ve konteyner taşımacılığı, depolama.",
+      "en": "Domestic freight and container transport, warehousing.",
+      "sr": "Domaći prevoz tereta i kontejnera, skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozgulenlojistik.com/img/galeri/27.jpg"
+  },
+  {
+    "name": "Fermanoğlu Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Maltepe",
+    "location": "Maltepe, İstanbul",
+    "phone": "+90 533 509 63 04",
+    "email": "",
+    "website": "https://www.fermanoglunakliyat.com.tr/",
+    "services": {
+      "tr": "Evden eve, ofis ve şehirler arası taşımacılık, eşya depolama.",
+      "en": "Household, office and intercity removals, storage.",
+      "sr": "Selidbe domaćinstava i kancelarija, međugradski transport i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fermanoglunakliyat.com.tr/wp-content/uploads/2024/04/1.jpg"
+  },
+  {
+    "name": "Aydın Yapı · Bursa",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Yunuseli Mah. 2. Çemen Sok. No:1C, Osmangazi, Bursa",
+    "phone": "+90 532 247 92 16",
+    "email": "info@aydinyapibursa.com",
+    "website": "https://aydinyapibursa.com/",
+    "services": {
+      "tr": "Pergola, kış bahçesi, cam ve gölgelendirme sistemleri.",
+      "en": "Pergolas, winter gardens, glazing and shading systems.",
+      "sr": "Pergole, zimske bašte, stakleni sistemi i sistemi zasenčenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aydinyapibursa.com/images/archive/1778.webp"
   }
 ]
