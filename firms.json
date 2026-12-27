@@ -55129,5 +55129,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://kahyaoglupaslanmaz.com/site/media/p/e53071c6-1155-4d6d-987e-4076e62dcb40.webp"
+  },
+  {
+    "name": "BNT Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Saray Mah. Keresteciler Sanayi Sitesi 3. Cad. No:47, Kahramankazan, Ankara",
+    "phone": "+90 505 645 63 75",
+    "email": "info@bntcom.com",
+    "website": "https://bntcom.com/",
+    "services": {
+      "tr": "Paslanmaz çelik hastane, morg ve anatomi ekipmanları üretimi.",
+      "en": "Stainless steel hospital, mortuary and anatomy equipment manufacturing.",
+      "sr": "Proizvodnja opreme od nerđajućeg čelika za bolnice, mrtvačnice i anatomiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bntcom.com/uploads/photos/2/6851556dd6973.jpeg"
+  },
+  {
+    "name": "Latzan Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İzmir",
+    "district": "Bayraklı",
+    "location": "Adalet Mah. Manas Blv. Folkart Towers No:39/3201, Bayraklı, İzmir",
+    "phone": "+90 533 483 35 90",
+    "email": "info@latzanmedikal.com",
+    "website": "https://www.latzanmedikal.com/",
+    "services": {
+      "tr": "Medikal sarf malzemeleri ve cerrahi örtü, önlük tedariki.",
+      "en": "Supply of medical consumables, surgical drapes and gowns.",
+      "sr": "Snabdevanje medicinskim potrošnim materijalom, hirurškim prekrivkama i mantilima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/644c6a_441f4277b45f40edac90eeeaab1f5415~mv2.jpg"
   }
 ]

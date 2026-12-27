@@ -65497,5 +65497,37 @@
         "source": "https://kahyaoglupaslanmaz.com/urun/paslanmaz-celikten-imal-mini-36-filtre-sasisi"
       }
     ]
+  },
+  "bnt medikal|bntcom.com": {
+    "kind": "project",
+    "source": "https://bntcom.com/kurumsal",
+    "photos": [
+      {
+        "src": "https://bntcom.com/uploads/photos/2/6851556dd6973.jpeg",
+        "source": "https://bntcom.com/kurumsal"
+      },
+      {
+        "src": "https://bntcom.com/uploads/photos/2/6862f7d5c8bb2.jpg",
+        "source": "https://bntcom.com/"
+      },
+      {
+        "src": "https://bntcom.com/uploads/photos/2/6862f7d5ab46f.jpg",
+        "source": "https://bntcom.com/"
+      },
+      {
+        "src": "https://bntcom.com/uploads/photos/2/6862f7d6a7948.jpg",
+        "source": "https://bntcom.com/"
+      }
+    ]
+  },
+  "latzan medikal|latzanmedikal.com": {
+    "kind": "project",
+    "source": "https://www.latzanmedikal.com/contact-10",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/644c6a_441f4277b45f40edac90eeeaab1f5415~mv2.jpg",
+        "source": "https://www.latzanmedikal.com/contact-10"
+      }
+    ]
   }
 }
