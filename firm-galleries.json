@@ -67149,5 +67149,65 @@
         "source": "https://senkaynak.com/referanslar/ferforje-bahce-kapisi"
       }
     ]
+  },
+  "erc mutfak banyo|ercmutfakbanyo.com": {
+    "kind": "project",
+    "source": "https://ercmutfakbanyo.com/projeler",
+    "photos": [
+      {
+        "src": "https://ercmutfakbanyo.com/assets/img/projects/modern-villa-mutfagi-2021.webp",
+        "source": "https://ercmutfakbanyo.com/projeler"
+      },
+      {
+        "src": "https://ercmutfakbanyo.com/assets/img/projects/erc-magaza-showroom.webp",
+        "source": "https://ercmutfakbanyo.com/fabrikamiz"
+      },
+      {
+        "src": "https://ercmutfakbanyo.com/assets/img/factory/02.webp",
+        "source": "https://ercmutfakbanyo.com/fabrikamiz"
+      },
+      {
+        "src": "https://ercmutfakbanyo.com/assets/img/factory/04.webp",
+        "source": "https://ercmutfakbanyo.com/fabrikamiz"
+      },
+      {
+        "src": "https://ercmutfakbanyo.com/assets/img/factory/13.webp",
+        "source": "https://ercmutfakbanyo.com/fabrikamiz"
+      },
+      {
+        "src": "https://ercmutfakbanyo.com/assets/img/projects/modern-yatak-basi-2020.webp",
+        "source": "https://ercmutfakbanyo.com/proje/ozel-yatak-odasi-gardirobu"
+      }
+    ]
+  },
+  "bora semsiye tente|borasemsiye.com": {
+    "kind": "project",
+    "source": "https://borasemsiye.com/galeri/",
+    "photos": [
+      {
+        "src": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-3-600x540.jpg",
+        "source": "https://borasemsiye.com/galeri/"
+      },
+      {
+        "src": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-6-600x540.jpg",
+        "source": "https://borasemsiye.com/galeri/"
+      },
+      {
+        "src": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-7-600x540.jpg",
+        "source": "https://borasemsiye.com/galeri/"
+      },
+      {
+        "src": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-8-600x540.jpg",
+        "source": "https://borasemsiye.com/galeri/"
+      },
+      {
+        "src": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-10-600x540.jpg",
+        "source": "https://borasemsiye.com/galeri/"
+      },
+      {
+        "src": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-11-600x540.jpg",
+        "source": "https://borasemsiye.com/galeri/"
+      }
+    ]
   }
 }

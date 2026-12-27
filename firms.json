@@ -56569,5 +56569,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://senkaynak.com/_ipx/w_1280&f_webp&q_80/uploads/1778973666928-balkesir-sera-yapimi.jpg"
+  },
+  {
+    "name": "ERC Mutfak Banyo",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Muğla",
+    "district": "Bodrum",
+    "location": "İslamhaneleri Mah. Cumhuriyet Blv. No:4, Bodrum, Muğla",
+    "phone": "+90 532 675 99 22",
+    "email": "info@ercmutfakbanyo.com",
+    "website": "https://ercmutfakbanyo.com/",
+    "services": {
+      "tr": "Özel ölçü mutfak ve banyo mobilyaları, gardırop, kapı ve villa mobilya projeleri.",
+      "en": "Custom kitchen and bathroom furniture, wardrobes, doors and villa furnishing projects.",
+      "sr": "Kuhinjski i kupatilski nameštaj po meri, garderoberi, vrata i opremanje vila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ercmutfakbanyo.com/assets/img/projects/modern-villa-mutfagi-2021.webp"
+  },
+  {
+    "name": "Bora Şemsiye Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İzmir",
+    "district": "Buca",
+    "location": "Mustafa Kemal Mah. 694/2 Sok. No:31, Buca, İzmir",
+    "phone": "+90 530 157 69 87",
+    "email": "info@borasemsiye.com",
+    "website": "https://borasemsiye.com/",
+    "services": {
+      "tr": "Bahçe ve teleskopik şemsiye, pergola, tente montaj ve bakım hizmeti.",
+      "en": "Garden and telescopic umbrellas, pergolas, awning installation and maintenance.",
+      "sr": "Baštenski i teleskopski suncobrani, pergole, montaža i održavanje tendi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-3-600x540.jpg"
   }
 ]
