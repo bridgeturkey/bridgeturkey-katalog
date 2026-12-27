@@ -56289,5 +56289,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://celiktekstil.com.tr/uploads/sayfa/large/php4Mej90.jpg"
+  },
+  {
+    "name": "Sier Sağlık · Soly Care",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Beylikdüzü OSB, Mustafa Kurdoğlu Cad. Bakır ve Pirinç Sanayi Sitesi No:21/8, Beylikdüzü, İstanbul",
+    "phone": "+90 212 876 20 12",
+    "email": "info@siersaglik.com",
+    "website": "https://siersaglik.com/",
+    "services": {
+      "tr": "Cerrahi maske, medikal sarf ve hijyen ürünleri üretimi ile toptan tedarik.",
+      "en": "Manufacture and wholesale supply of surgical masks, medical consumables and hygiene products.",
+      "sr": "Proizvodnja i veleprodaja hirurških maski, medicinskog potrošnog i higijenskog materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://siersaglik.com/wp-content/uploads/2026/10/4ad8728333589a42-1024x682.jpg"
+  },
+  {
+    "name": "Antalya AVS Fan",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Gaziler Mah. 249. Sok. Antalya Küçük Esnaf Sanayi Sitesi No:1/C, Kepez, Antalya",
+    "phone": "+90 543 695 64 13",
+    "email": "info@antalyaavsfan.com",
+    "website": "https://antalyaavsfan.com/",
+    "services": {
+      "tr": "Fan, filtre ve spiro havalandırma kanalı imalatı; endüstriyel havalandırma projeleri.",
+      "en": "Fan, filter and spiral duct manufacturing; industrial ventilation installation.",
+      "sr": "Proizvodnja ventilatora, filtera i spiralnih kanala; industrijska ventilacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://antalyaavsfan.com/veri/yuklemeler/uygulama-saha-078.jpg?v=1791753580"
+  },
+  {
+    "name": "Fercom Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Tekirdağ",
+    "district": "Kapaklı",
+    "location": "Cumhuriyet Mah. Deniz Sok. No:8-10/A, Kapaklı, Tekirdağ",
+    "phone": "+90 282 717 02 00",
+    "email": "",
+    "website": "https://www.fercomreklam.com/",
+    "services": {
+      "tr": "Açık hava reklamcılığı, totem ve kutu harf tabelalar, yönlendirme, dijital baskı.",
+      "en": "Outdoor advertising, pylon and channel-letter signs, wayfinding and digital printing.",
+      "sr": "Spoljno oglašavanje, totemi i 3D natpisi, signalizacija i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fercomreklam.com/upload/fercomreklam-maxit-001-960x611.webp"
   }
 ]

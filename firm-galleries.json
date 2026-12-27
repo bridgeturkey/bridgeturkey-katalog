@@ -66789,5 +66789,75 @@
         "source": "https://celiktekstil.com.tr/"
       }
     ]
+  },
+  "sier saglik · soly care|siersaglik.com": {
+    "kind": "project",
+    "source": "https://siersaglik.com/",
+    "photos": [
+      {
+        "src": "https://siersaglik.com/wp-content/uploads/2026/10/4ad8728333589a42-1024x682.jpg",
+        "source": "https://siersaglik.com/"
+      }
+    ]
+  },
+  "antalya avs fan|antalyaavsfan.com": {
+    "kind": "project",
+    "source": "https://antalyaavsfan.com/uygulamalar/uretim-holu-spiro-kanal-ve-hava-dagitimi",
+    "photos": [
+      {
+        "src": "https://antalyaavsfan.com/veri/yuklemeler/uygulama-saha-078.jpg?v=1791753580",
+        "source": "https://antalyaavsfan.com/uygulamalar/uretim-holu-spiro-kanal-ve-hava-dagitimi"
+      },
+      {
+        "src": "https://antalyaavsfan.com/veri/yuklemeler/uygulama-saha-034.jpg?v=1791753580",
+        "source": "https://antalyaavsfan.com/uygulamalar/uretim-holu-spiro-kanal-ve-hava-dagitimi"
+      },
+      {
+        "src": "https://antalyaavsfan.com/veri/yuklemeler/uygulama-saha-090.jpg?v=1791753580",
+        "source": "https://antalyaavsfan.com/uygulamalar/uretim-hatti-havalandirma-montaji"
+      },
+      {
+        "src": "https://antalyaavsfan.com/veri/yuklemeler/uygulama-saha-086.jpg?v=1791753580",
+        "source": "https://antalyaavsfan.com/uygulamalar"
+      },
+      {
+        "src": "https://antalyaavsfan.com/veri/yuklemeler/uygulama-saha-094.jpg?v=1791753580",
+        "source": "https://antalyaavsfan.com/uygulamalar"
+      },
+      {
+        "src": "https://antalyaavsfan.com/veri/yuklemeler/uygulama-saha-051.jpg?v=1791753580",
+        "source": "https://antalyaavsfan.com/uygulamalar"
+      }
+    ]
+  },
+  "fercom reklam|fercomreklam.com": {
+    "kind": "project",
+    "source": "https://www.fercomreklam.com/yaptigimiz-isler",
+    "photos": [
+      {
+        "src": "https://www.fercomreklam.com/upload/fercomreklam-maxit-001-960x611.webp",
+        "source": "https://www.fercomreklam.com/yaptigimiz-isler"
+      },
+      {
+        "src": "https://www.fercomreklam.com/upload/fercomreklam-kapakli-001-960x611.webp",
+        "source": "https://www.fercomreklam.com/yaptigimiz-isler"
+      },
+      {
+        "src": "https://www.fercomreklam.com/upload/fercomreklam-narin-001-960x611.webp",
+        "source": "https://www.fercomreklam.com/yaptigimiz-isler"
+      },
+      {
+        "src": "https://www.fercomreklam.com/upload/fercomreklam-cosb-001-960x611.webp",
+        "source": "https://www.fercomreklam.com/yaptigimiz-isler"
+      },
+      {
+        "src": "https://www.fercomreklam.com/upload/fercomreklam-basaksehir-001-960x611.webp",
+        "source": "https://www.fercomreklam.com/yaptigimiz-isler"
+      },
+      {
+        "src": "https://www.fercomreklam.com/upload/fercomreklam-kutahya-001-960x611.webp",
+        "source": "https://www.fercomreklam.com/yaptigimiz-isler"
+      }
+    ]
   }
 }
