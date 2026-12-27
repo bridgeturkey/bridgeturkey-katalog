@@ -54849,5 +54849,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://static.wixstatic.com/media/a83ec5_c780ab401f3d4cacb7714e39c4f8de30~mv2.jpg"
+  },
+  {
+    "name": "Karaca Geri Dönüşüm",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Eskihisar Mah. 8017 Sok. No:14, Pamukkale, Denizli",
+    "phone": "+90 258 371 51 56",
+    "email": "bilgi@karacageridonusum.com",
+    "website": "https://www.karacageridonusum.com/",
+    "services": {
+      "tr": "Plastik atık geri dönüşümü ve granül üretimi.",
+      "en": "Plastic waste recycling and granule production.",
+      "sr": "Reciklaža plastičnog otpada i proizvodnja granulata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karacageridonusum.com/uploads/slider/slayt-banner_2.jpg"
+  },
+  {
+    "name": "Karsan Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Denizli",
+    "district": "Acıpayam",
+    "location": "Uçarı Mah. No:138, Acıpayam, Denizli",
+    "phone": "+90 258 536 81 41",
+    "email": "info@karsanplastik.com.tr",
+    "website": "https://www.karsanplastik.com.tr/",
+    "services": {
+      "tr": "Plastik poşet, streç film ve ambalaj üretimi.",
+      "en": "Plastic bags, stretch film and packaging manufacturing.",
+      "sr": "Proizvodnja plastičnih kesa, streč folije i ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karsanplastik.com.tr/thumb/resimler/kategori/-1671804920.14964.jpg/w600/h420/zc1"
+  },
+  {
+    "name": "Haskon Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. 10726 Sok. No:35, Konsan Sanayi Sitesi, Karatay, Konya",
+    "phone": "+90 544 216 32 01",
+    "email": "haskonbaglanti@gmail.com",
+    "website": "https://www.haskonotomotiv.com/",
+    "services": {
+      "tr": "Ticari araçlar için metal yedek parça üretimi.",
+      "en": "Manufacturing metal spare parts for commercial vehicles.",
+      "sr": "Proizvodnja metalnih rezervnih delova za komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.haskonotomotiv.com/upload_image/thumb/kovan-somunu-m10sp006-M10SP006.png"
+  },
+  {
+    "name": "Generaltech Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Zafer SB Mah. Ayhan Sok. No:12B İç Kapı No:8, Gaziemir, İzmir",
+    "phone": "+90 850 224 35 73",
+    "email": "info@generaltech.net",
+    "website": "https://generaltech.net/",
+    "services": {
+      "tr": "Endüstriyel elektronik kart üretimi ve montajı.",
+      "en": "Industrial electronic board production and assembly.",
+      "sr": "Proizvodnja i montaža industrijskih elektronskih ploča."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://generaltech.net/storage/2026/04/WhatsApp-Image-2026-04-01-at-16.55.29.jpeg"
   }
 ]

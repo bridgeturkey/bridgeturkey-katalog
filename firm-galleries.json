@@ -65297,5 +65297,65 @@
         "source": "https://www.altinkozatekstil.com/"
       }
     ]
+  },
+  "karaca geri donusum|karacageridonusum.com": {
+    "kind": "project",
+    "source": "https://www.karacageridonusum.com/",
+    "photos": [
+      {
+        "src": "https://www.karacageridonusum.com/uploads/slider/slayt-banner_2.jpg",
+        "source": "https://www.karacageridonusum.com/"
+      },
+      {
+        "src": "https://www.karacageridonusum.com/uploads/slider/slayt-banner.jpg",
+        "source": "https://www.karacageridonusum.com/"
+      }
+    ]
+  },
+  "karsan plastik ambalaj|karsanplastik.com.tr": {
+    "kind": "product",
+    "source": "https://www.karsanplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.karsanplastik.com.tr/thumb/resimler/kategori/-1671804920.14964.jpg/w600/h420/zc1",
+        "source": "https://www.karsanplastik.com.tr/"
+      }
+    ]
+  },
+  "haskon otomotiv|haskonotomotiv.com": {
+    "kind": "product",
+    "source": "https://www.haskonotomotiv.com/",
+    "photos": [
+      {
+        "src": "https://www.haskonotomotiv.com/upload_image/thumb/kovan-somunu-m10sp006-M10SP006.png",
+        "source": "https://www.haskonotomotiv.com/"
+      },
+      {
+        "src": "https://www.haskonotomotiv.com/upload_image/thumb/yan-ayar-somunu-9423500143__8135150040_.png",
+        "source": "https://www.haskonotomotiv.com/"
+      },
+      {
+        "src": "https://www.haskonotomotiv.com/upload_image/thumb/ayar-somunu-9423530925__81351250048__81351250037__81351250047_.png",
+        "source": "https://www.haskonotomotiv.com/"
+      },
+      {
+        "src": "https://www.haskonotomotiv.com/upload_image/thumb/aks-somunu-3553530225__81351250007_.png",
+        "source": "https://www.haskonotomotiv.com/"
+      }
+    ]
+  },
+  "generaltech elektronik|generaltech.net": {
+    "kind": "project",
+    "source": "https://generaltech.net/",
+    "photos": [
+      {
+        "src": "https://generaltech.net/storage/2026/04/WhatsApp-Image-2026-04-01-at-16.55.29.jpeg",
+        "source": "https://generaltech.net/"
+      },
+      {
+        "src": "https://generaltech.net/storage/2026/04/WhatsApp-Image-2026-04-02-at-15.04.01-1024x768.jpeg",
+        "source": "https://generaltech.net/"
+      }
+    ]
   }
 }
