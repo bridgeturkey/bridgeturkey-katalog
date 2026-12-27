@@ -55249,5 +55249,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://elisagold.com.tr/fotos/un.jpg"
+  },
+  {
+    "name": "Lider Teflon Kaplama",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Çekmeköy",
+    "location": "Nişantepe Mah. Akgül Sok. No:10/A/3, Çekmeköy, İstanbul",
+    "phone": "+90 545 936 83 29",
+    "email": "info@liderteflonkaplama.com",
+    "website": "https://liderteflonkaplama.com/",
+    "services": {
+      "tr": "Endüstriyel kalıp, makine parçaları ve mutfak ekipmanları için yüzey kaplama ve yenileme.",
+      "en": "Surface coating and refurbishment for industrial moulds, machine parts and kitchen equipment.",
+      "sr": "Površinsko premazivanje i obnova industrijskih kalupa, delova mašina i kuhinjske opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://liderteflonkaplama.com/wp-content/uploads/2024/02/kalip-kaplama-600x540.png"
+  },
+  {
+    "name": "Furmaks Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Silivri",
+    "location": "Kavaklı Mah. Çizgi Sok. No:4/B Kotil İş Merkezi, Selimpaşa, Silivri, İstanbul",
+    "phone": "+90 212 674 50 39",
+    "email": "info@furmaksmutfak.com.tr",
+    "website": "https://furmaksmutfak.com.tr/",
+    "services": {
+      "tr": "Pastane teşhir dolapları, endüstriyel fırınlar, soğutma ve mutfak ekipmanları.",
+      "en": "Bakery display cabinets, industrial ovens, refrigeration and kitchen equipment.",
+      "sr": "Vitrine za pekare, industrijske peći, rashladna i kuhinjska oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.furmaksmutfak.com.tr/upload/page/iscanlar-borek-umraniye_1530328cc275e7.jpg"
+  },
+  {
+    "name": "Ayener Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Tokat",
+    "district": "Erbaa",
+    "location": "Kelkit Mah. Boğaz Kesen Cad. OSB No:12, Erbaa, Tokat",
+    "phone": "+90 356 715 17 64",
+    "email": "ayener@ayener.com.tr",
+    "website": "https://ayener.com.tr/",
+    "services": {
+      "tr": "Hazır giyim ve tekstil üretimi.",
+      "en": "Apparel and textile manufacturing.",
+      "sr": "Proizvodnja odeće i tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ayener.com.tr/assets/img/2.JPG"
   }
 ]
