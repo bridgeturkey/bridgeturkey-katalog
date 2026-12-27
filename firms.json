@@ -56609,5 +56609,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://borasemsiye.com/wp-content/uploads/2023/03/bora-semsiye-galeri-3-600x540.jpg"
+  },
+  {
+    "name": "Aytekin Tavukçuluk",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Balıkesir",
+    "district": "Bandırma",
+    "location": "Çinge Mah. Yolu 2. km, Bandırma, Balıkesir",
+    "phone": "+90 266 727 13 47",
+    "email": "yumurta@aytekintavukculuk.com",
+    "website": "https://www.aytekintavukculuk.com/",
+    "services": {
+      "tr": "Sofralık yumurta üretimi, tavuk yetiştiriciliği ve yem üretimi.",
+      "en": "Table egg production, poultry farming and animal feed manufacturing.",
+      "sr": "Proizvodnja konzumnih jaja, uzgoj živine i proizvodnja stočne hrane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aytekintavukculuk.com/images/hero1.webp"
+  },
+  {
+    "name": "YSA Soğutma Sistemleri",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Ovacık Mah. Gülben Cad. No:6/2, Gebze, Kocaeli",
+    "phone": "+90 532 057 82 53",
+    "email": "info@ysasogutma.com",
+    "website": "https://ysasogutma.com/",
+    "services": {
+      "tr": "Endüstriyel soğuk oda, market ve şarküteri soğutma sistemleri kurulumu ve servisi.",
+      "en": "Installation and servicing of industrial cold rooms, supermarket and deli refrigeration.",
+      "sr": "Montaža i servis industrijskih hladnjača i rashladnih sistema za markete i delikatesne radnje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ysasogutma.com/img/proje18.jpg"
+  },
+  {
+    "name": "Kaplankaya Kuruyemiş",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "E-5 üzeri Haramidere Sanayi Sitesi G Blok No:201, Beylikdüzü, İstanbul",
+    "phone": "+90 212 422 15 15",
+    "email": "info@kaplankaya.com.tr",
+    "website": "https://kaplankaya.com.tr/",
+    "services": {
+      "tr": "Kuruyemiş, kuru meyve, lokum ve şekerleme ürünleri.",
+      "en": "Nuts, dried fruits, Turkish delight and confectionery.",
+      "sr": "Orašasti plodovi, suvo voće, ratluk i konditorski proizvodi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaplankaya.com.tr/panel/Sayfalar/Galeri/b17324b1ebd9ef3c83d82c580f6c4c.jpg"
+  },
+  {
+    "name": "İmren Çikolata ve Şekerleme",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "İzzet Baysal Cad. No:112/B, Merkez, Bolu",
+    "phone": "+90 374 215 10 86",
+    "email": "",
+    "website": "https://www.imrensekerleme.com/",
+    "services": {
+      "tr": "Çikolata ve şekerleme üretimi ve satışı.",
+      "en": "Chocolate and confectionery production and sales.",
+      "sr": "Proizvodnja i prodaja čokolade i konditorskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.imrensekerleme.com/fotolar/buyuk/2010424092653-9010-bugun.jpg"
   }
 ]

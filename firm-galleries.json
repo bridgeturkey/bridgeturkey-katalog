@@ -67209,5 +67209,105 @@
         "source": "https://borasemsiye.com/galeri/"
       }
     ]
+  },
+  "aytekin tavukculuk|aytekintavukculuk.com": {
+    "kind": "company",
+    "source": "https://www.aytekintavukculuk.com/sektorler/tesisler/yem-fabrikasi",
+    "photos": [
+      {
+        "src": "https://www.aytekintavukculuk.com/images/hero1.webp",
+        "source": "https://www.aytekintavukculuk.com/sektorler/tesisler/yem-fabrikasi"
+      },
+      {
+        "src": "https://www.aytekintavukculuk.com/images/corporate/yumurta.webp",
+        "source": "https://www.aytekintavukculuk.com/"
+      },
+      {
+        "src": "https://www.aytekintavukculuk.com/images/tavukculuk.webp",
+        "source": "https://www.aytekintavukculuk.com/"
+      },
+      {
+        "src": "https://www.aytekintavukculuk.com/images/logistics.webp",
+        "source": "https://www.aytekintavukculuk.com/"
+      },
+      {
+        "src": "https://www.aytekintavukculuk.com/images/other/7.webp",
+        "source": "https://www.aytekintavukculuk.com/sektorler/tesisler"
+      },
+      {
+        "src": "https://www.aytekintavukculuk.com/images/other/8.webp",
+        "source": "https://www.aytekintavukculuk.com/sektorler/tesisler"
+      }
+    ]
+  },
+  "ysa sogutma sistemleri|ysasogutma.com": {
+    "kind": "project",
+    "source": "https://ysasogutma.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://ysasogutma.com/img/proje18.jpg",
+        "source": "https://ysasogutma.com/galeri.html"
+      },
+      {
+        "src": "https://ysasogutma.com/img/proje4.jpg",
+        "source": "https://ysasogutma.com/galeri.html"
+      },
+      {
+        "src": "https://ysasogutma.com/img/proje8.jpg",
+        "source": "https://ysasogutma.com/galeri.html"
+      },
+      {
+        "src": "https://ysasogutma.com/img/proje11.jpg",
+        "source": "https://ysasogutma.com/galeri.html"
+      },
+      {
+        "src": "https://ysasogutma.com/img/proje16.jpg",
+        "source": "https://ysasogutma.com/galeri.html"
+      },
+      {
+        "src": "https://ysasogutma.com/img/proje17.jpg",
+        "source": "https://ysasogutma.com/galeri.html"
+      }
+    ]
+  },
+  "kaplankaya kuruyemis|kaplankaya.com.tr": {
+    "kind": "company",
+    "source": "https://kaplankaya.com.tr/gorsel-galeri",
+    "photos": [
+      {
+        "src": "https://kaplankaya.com.tr/panel/Sayfalar/Galeri/b17324b1ebd9ef3c83d82c580f6c4c.jpg",
+        "source": "https://kaplankaya.com.tr/gorsel-galeri"
+      },
+      {
+        "src": "https://kaplankaya.com.tr/panel/Sayfalar/Galeri/ba8213b97f70ba0002823b50bc3c18.jpg",
+        "source": "https://kaplankaya.com.tr/gorsel-galeri"
+      },
+      {
+        "src": "https://kaplankaya.com.tr/panel/Sayfalar/Galeri/2247895eb9ce650c76e5ddbda1b5b0.jpg",
+        "source": "https://kaplankaya.com.tr/gorsel-galeri"
+      },
+      {
+        "src": "https://kaplankaya.com.tr/panel/Sayfalar/Galeri/d14698834aa4ec0520893e22317a68.jpg",
+        "source": "https://kaplankaya.com.tr/gorsel-galeri"
+      },
+      {
+        "src": "https://kaplankaya.com.tr/panel/Sayfalar/Galeri/b587bc6132a9f7a20d832f4025e03a.jpg",
+        "source": "https://kaplankaya.com.tr/gorsel-galeri"
+      },
+      {
+        "src": "https://kaplankaya.com.tr/panel/Sayfalar/Galeri/6860ba1311ca378fef2f6adc93cc10.jpg",
+        "source": "https://kaplankaya.com.tr/gorsel-galeri"
+      }
+    ]
+  },
+  "imren cikolata ve sekerleme|imrensekerleme.com": {
+    "kind": "product",
+    "source": "https://www.imrensekerleme.com/kurumsal.php",
+    "photos": [
+      {
+        "src": "https://www.imrensekerleme.com/fotolar/buyuk/2010424092653-9010-bugun.jpg",
+        "source": "https://www.imrensekerleme.com/kurumsal.php"
+      }
+    ]
   }
 }
