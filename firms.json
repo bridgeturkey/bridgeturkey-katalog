@@ -56149,5 +56149,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ozanaluminyum.com.tr/public/uploads/slider-6.jpg"
+  },
+  {
+    "name": "Altun Elektronik · Kayseri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Alpaslan Mah. Mustafa Şimşek Cad. Avcıl Apt. Altı No:75/A, Melikgazi, Kayseri",
+    "phone": "+90 533 707 13 23",
+    "email": "",
+    "website": "https://kayseritvtamircisi.com/",
+    "services": {
+      "tr": "Marka bağımsız özel televizyon teknik servisi, panel ve elektronik onarımı.",
+      "en": "Independent TV service, display and electronics repair.",
+      "sr": "Nezavisni TV servis, popravka ekrana i elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayseritvtamircisi.com/wp-content/uploads/2026/06/WhatsApp-Image-2021-03-18-at-12.30.19.jpeg"
+  },
+  {
+    "name": "Şeref Elektronik · Kayseri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Örnekevler Mah. Salih Avgun Paşa Cad. No:16, Kocasinan, Kayseri",
+    "phone": "+90 352 222 22 10",
+    "email": "",
+    "website": "https://www.kayseritelevizyontamircisi.com/",
+    "services": {
+      "tr": "Televizyon ve uydu sistemleri teknik servisi, LCD ve LED televizyon onarımı.",
+      "en": "TV and satellite system servicing, LCD and LED TV repair.",
+      "sr": "Servis TV i satelitskih sistema, popravka LCD i LED televizora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kayseritelevizyontamircisi.com/wp/wp-content/uploads/2017/11/%C5%9Eeref-elektronik-mercedes-benz-2.jpg"
+  },
+  {
+    "name": "Karlıdağ Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Talatpaşa Cad. No:318/B, Kağıthane, İstanbul",
+    "phone": "+90 212 269 43 98",
+    "email": "info@karlidagelektronik.com",
+    "website": "https://karlidagelektronik.com/",
+    "services": {
+      "tr": "Merkezi uydu ve televizyon sistemleri, kamera ve ses sistemleri kurulum ve onarımı.",
+      "en": "Installation and repair of central satellite, TV, camera and audio systems.",
+      "sr": "Ugradnja i popravka centralnih satelitskih, TV, kamera i audio sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karlidagelektronik.com/assets/images/gallery/5.jpg"
+  },
+  {
+    "name": "Üçler Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Tekirdağ",
+    "district": "Ergene",
+    "location": "Ulaş OSB Mah. D-100 Cad. No:60/1, Ergene 2 OSB, Ergene, Tekirdağ",
+    "phone": "+90 282 672 26 46",
+    "email": "info@uclertekstil.com.tr",
+    "website": "https://uclertekstil.com.tr/",
+    "services": {
+      "tr": "Örme kumaş, iplik ve kumaş boyama üretimi.",
+      "en": "Knitted fabric and yarn production, fabric dyeing.",
+      "sr": "Proizvodnja pletenih tkanina i prediva, bojenje tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uclertekstil.com.tr/uploads/images/baski---boyahane%281%29.jpg"
+  },
+  {
+    "name": "İdol Door Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Fatih Mah. 2. Sayduk Sok. No:53, Osmangazi, Bursa",
+    "phone": "+90 542 520 16 24",
+    "email": "info@idolotomatikkapi.com",
+    "website": "https://idolotomatikkapi.com/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk ve bariyer sistemleri keşif, montaj ve servis.",
+      "en": "Automatic door, shutter and barrier systems, installation and servicing.",
+      "sr": "Automatska vrata, roletne i rampe, montaža i servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://idolotomatikkapi.com/images/proje/38.jpeg"
+  },
+  {
+    "name": "Ferhat Demir Doğrama",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Yakuplu Mah. 228. Sok. No:20/B, Beylikdüzü, İstanbul",
+    "phone": "+90 545 936 98 18",
+    "email": "info@ferhatdemirdograma.com.tr",
+    "website": "https://ferhatdemirdograma.com.tr/",
+    "services": {
+      "tr": "Özel demir doğrama, ferforje bahçe kapısı, korkuluk ve teras kapatma.",
+      "en": "Custom metalwork, wrought iron garden gates, railings and terrace enclosures.",
+      "sr": "Metalne konstrukcije po meri, kovane baštenske kapije, ograde i zatvaranje terasa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ferhatdemirdograma.com.tr/wp-content/uploads/2025/08/Proje-Gorseli6.jpg"
   }
 ]
