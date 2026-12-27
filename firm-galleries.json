@@ -68123,5 +68123,57 @@
         "source": "https://www.erbimelektronik.com/kullandigimiz-urunler-ve-uygulamalari.html"
       }
     ]
+  },
+  "astkay elektronik servis|astkayvestelyetkiliservis.com.tr": {
+    "kind": "project",
+    "source": "https://www.astkayvestelyetkiliservis.com.tr/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.astkayvestelyetkiliservis.com.tr/images/sayfalar/20251129191014_0.JPG",
+        "source": "https://www.astkayvestelyetkiliservis.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.astkayvestelyetkiliservis.com.tr/images/sayfalar/20251126231317_0.jpeg",
+        "source": "https://www.astkayvestelyetkiliservis.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.astkayvestelyetkiliservis.com.tr/images/sayfalar/20251129191016_1.JPG",
+        "source": "https://www.astkayvestelyetkiliservis.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://www.astkayvestelyetkiliservis.com.tr/images/sayfalar/20251126230911_1.jpeg",
+        "source": "https://www.astkayvestelyetkiliservis.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "avrupa uluslararasi lojistik · aul|aul.com.tr": {
+    "kind": "project",
+    "source": "https://aul.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://aul.com.tr/assets/galeri/1.jpg",
+        "source": "https://aul.com.tr/galeri.html"
+      },
+      {
+        "src": "https://aul.com.tr/assets/galeri/2.jpg",
+        "source": "https://aul.com.tr/galeri.html"
+      },
+      {
+        "src": "https://aul.com.tr/assets/galeri/4.jpg",
+        "source": "https://aul.com.tr/galeri.html"
+      },
+      {
+        "src": "https://aul.com.tr/assets/galeri/7.jpg",
+        "source": "https://aul.com.tr/galeri.html"
+      },
+      {
+        "src": "https://aul.com.tr/assets/galeri/13.jpg",
+        "source": "https://aul.com.tr/galeri.html"
+      },
+      {
+        "src": "https://aul.com.tr/assets/galeri/16.jpg",
+        "source": "https://aul.com.tr/galeri.html"
+      }
+    ]
   }
 }

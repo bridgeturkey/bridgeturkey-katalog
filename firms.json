@@ -57389,5 +57389,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.erbimelektronik.com/wp-content/uploads/2018/08/20121213_180709-768x576.jpg"
+  },
+  {
+    "name": "ASTKAY Elektronik Servis",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Gülük Mah. Güvenç Sok. No:9/B, Kemeraltı Konağı, Melikgazi, Kayseri",
+    "phone": "+90 352 999 54 71",
+    "email": "info@astkayvestelyetkiliservis.com.tr",
+    "website": "https://www.astkayvestelyetkiliservis.com.tr/",
+    "services": {
+      "tr": "Beyaz eşya, klima ve elektronik cihazların bakım ve onarım servisi.",
+      "en": "Home appliance, air conditioning and electronics maintenance and repair.",
+      "sr": "Održavanje i popravka kućnih aparata, klima uređaja i elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.astkayvestelyetkiliservis.com.tr/images/sayfalar/20251129191014_0.JPG"
+  },
+  {
+    "name": "Avrupa Uluslararası Lojistik · AUL",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Eyüpsultan Mah. Kızılay Cad. No:52, Sancaktepe, İstanbul",
+    "phone": "+90 533 071 71 71",
+    "email": "info@aul.com.tr",
+    "website": "https://aul.com.tr/",
+    "services": {
+      "tr": "Uluslararası evden eve, ofis ve parça eşya taşımacılığı; depolama.",
+      "en": "International household, office and part-load personal goods removals; storage.",
+      "sr": "Međunarodne selidbe domaćinstava, kancelarija i delimičnih pošiljki ličnih stvari; skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aul.com.tr/assets/galeri/1.jpg"
   }
 ]
