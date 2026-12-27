@@ -54789,5 +54789,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.can-el.com/images/abdi-ibrahim-depo-7b10fed062fd-1600w.webp"
+  },
+  {
+    "name": "Kervan Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Hacı Eyüplü Mah. 3215 Sok. No:3, Merkezefendi, Denizli",
+    "phone": "+90 258 372 05 42",
+    "email": "info@kervantekstil.com",
+    "website": "https://www.kervanplastikambalaj.com/",
+    "services": {
+      "tr": "Ev tekstili için plastik ambalaj üretimi.",
+      "en": "Plastic packaging manufacturing for home textiles.",
+      "sr": "Proizvodnja plastične ambalaže za kućni tekstil."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kervanplastikambalaj.com/thumb/resimler/baslik/frekans-4-1560852335.87548.jpg/w605/h400/zc1"
+  },
+  {
+    "name": "BSE Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Hacıeyüplü Mah. 3133 Sok. No:58, Merkezefendi, Denizli",
+    "phone": "+90 258 268 50 96",
+    "email": "info@bseplastik.com.tr",
+    "website": "https://bseplastik.com.tr/",
+    "services": {
+      "tr": "Bantlı jelatin, naylon ve plastik ambalaj üretimi.",
+      "en": "Manufacture of adhesive-seal plastic bags and packaging.",
+      "sr": "Proizvodnja plastičnih kesa sa lepljivom trakom i ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://d53d480twn6f2.cloudfront.net/bse-plastik-ambalaj-tekstil-san-tic-ltd-sti/site-packages/media/resimler/kategori/img-0027-21526541817.61878.jpg"
+  },
+  {
+    "name": "Altınkoza Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Tekstil OSB Mah. 103. Cad. No:173, Merkez, Uşak",
+    "phone": "+90 276 223 42 08",
+    "email": "bilgi@altinkozatekstil.com",
+    "website": "https://www.altinkozatekstil.com/",
+    "services": {
+      "tr": "Open-end iplik ve battaniye üretimi.",
+      "en": "Open-end yarn and blanket manufacturing.",
+      "sr": "Proizvodnja open-end pređe i ćebadi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/a83ec5_c780ab401f3d4cacb7714e39c4f8de30~mv2.jpg"
   }
 ]

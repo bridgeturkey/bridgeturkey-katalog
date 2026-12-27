@@ -65235,5 +65235,67 @@
         "source": "https://www.can-el.com/projects"
       }
     ]
+  },
+  "kervan plastik ambalaj|kervanplastikambalaj.com": {
+    "kind": "project",
+    "source": "https://www.kervanplastikambalaj.com/",
+    "photos": [
+      {
+        "src": "https://www.kervanplastikambalaj.com/thumb/resimler/baslik/frekans-4-1560852335.87548.jpg/w605/h400/zc1",
+        "source": "https://www.kervanplastikambalaj.com/"
+      },
+      {
+        "src": "https://www.kervanplastikambalaj.com/thumb/resimler/baslik/frekans-5-1560852335.73106.jpg/w605/h400/zc1",
+        "source": "https://www.kervanplastikambalaj.com/"
+      },
+      {
+        "src": "https://www.kervanplastikambalaj.com/thumb/resimler/baslik/fitil-2-1560852334.66908.jpg/w605/h400/zc1",
+        "source": "https://www.kervanplastikambalaj.com/"
+      },
+      {
+        "src": "https://www.kervanplastikambalaj.com/thumb/resimler/baslik/frekans-2-1560852334.85344.jpg/w605/h400/zc1",
+        "source": "https://www.kervanplastikambalaj.com/"
+      }
+    ]
+  },
+  "bse plastik ambalaj|bseplastik.com.tr": {
+    "kind": "product",
+    "source": "https://bseplastik.com.tr/urunler/bantli-jelatinler",
+    "photos": [
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/bse-plastik-ambalaj-tekstil-san-tic-ltd-sti/site-packages/media/resimler/kategori/img-0027-21526541817.61878.jpg",
+        "source": "https://bseplastik.com.tr/urunler/bantli-jelatinler"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/bse-plastik-ambalaj-tekstil-san-tic-ltd-sti/site-packages/media/resimler/kategori/img-0039-21526541818.68997.jpg",
+        "source": "https://bseplastik.com.tr/urunler/bantli-jelatinler"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/bse-plastik-ambalaj-tekstil-san-tic-ltd-sti/site-packages/media/resimler/kategori/img-0041-21526541819.01069.jpg",
+        "source": "https://bseplastik.com.tr/urunler/bantli-jelatinler"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/bse-plastik-ambalaj-tekstil-san-tic-ltd-sti/site-packages/media/resimler/kategori/img-0050-21526541820.25267.jpg",
+        "source": "https://bseplastik.com.tr/urunler/bantli-jelatinler"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/bse-plastik-ambalaj-tekstil-san-tic-ltd-sti/site-packages/media/resimler/kategori/img-00371525856685.20494.jpg",
+        "source": "https://bseplastik.com.tr/urunler/bantli-naylonlar"
+      }
+    ]
+  },
+  "altinkoza tekstil|altinkozatekstil.com": {
+    "kind": "project",
+    "source": "https://www.altinkozatekstil.com/hakkımızda",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/a83ec5_c780ab401f3d4cacb7714e39c4f8de30~mv2.jpg",
+        "source": "https://www.altinkozatekstil.com/hakkımızda"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/a83ec5_72bb6a8563cd4a2f842cc3a1cd04397d~mv2.jpg",
+        "source": "https://www.altinkozatekstil.com/"
+      }
+    ]
   }
 }
