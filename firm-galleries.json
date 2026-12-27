@@ -67437,5 +67437,95 @@
         "source": "https://nstekstil.com.tr/galeri/"
       }
     ]
+  },
+  "sunroll golgelendirme sistemleri|sunroll.com.tr": {
+    "kind": "project",
+    "source": "https://sunroll.com.tr/#referanslar",
+    "photos": [
+      {
+        "src": "https://sunroll.com.tr/resimler/proje/denizli-restoran-projesi-cift-hareketli-pergola-ve-giyotin-cam-1.webp",
+        "source": "https://sunroll.com.tr/#referanslar"
+      },
+      {
+        "src": "https://sunroll.com.tr/resimler/proje/denizli-restoran-projesi-kumas-pergola-ve-giyotin-cam-1.webp",
+        "source": "https://sunroll.com.tr/#referanslar"
+      },
+      {
+        "src": "https://sunroll.com.tr/resimler/proje/usak-konut-projesi-giyotin-cam-ve-geri-toplanabilir-pergola-1.webp",
+        "source": "https://sunroll.com.tr/#referanslar"
+      },
+      {
+        "src": "https://sunroll.com.tr/resimler/proje/umag-hirvatistan-projesi-kumas-pergola-ve-zip-perde-1.webp",
+        "source": "https://sunroll.com.tr/#referanslar"
+      },
+      {
+        "src": "https://sunroll.com.tr/resimler/proje/tiran-arnavutluk-projesi-eksenel-donuslu-pergola-1.webp",
+        "source": "https://sunroll.com.tr/#referanslar"
+      },
+      {
+        "src": "https://sunroll.com.tr/resimler/proje/leskovac-sirbistan-projesi-eksenel-donuslu-pergola-ve-giyotin-cam-1.webp",
+        "source": "https://sunroll.com.tr/#referanslar"
+      }
+    ]
+  },
+  "besel foil|beselfoil.com": {
+    "kind": "facility",
+    "source": "https://www.beselfoil.com/",
+    "photos": [
+      {
+        "src": "https://www.beselfoil.com/wp-content/uploads/2022/12/DJI_0067-scaled.jpg",
+        "source": "https://www.beselfoil.com/"
+      },
+      {
+        "src": "https://www.beselfoil.com/wp-content/uploads/2022/12/DJI_0003-scaled.jpg",
+        "source": "https://www.beselfoil.com/"
+      },
+      {
+        "src": "https://www.beselfoil.com/wp-content/uploads/2022/12/DJI_0011-scaled.jpg",
+        "source": "https://www.beselfoil.com/"
+      },
+      {
+        "src": "https://www.beselfoil.com/wp-content/uploads/2022/12/DJI_0020-scaled.jpg",
+        "source": "https://www.beselfoil.com/"
+      },
+      {
+        "src": "https://www.beselfoil.com/wp-content/uploads/2022/12/DJI_0075-scaled.jpg",
+        "source": "https://www.beselfoil.com/"
+      },
+      {
+        "src": "https://www.beselfoil.com/wp-content/uploads/2022/12/DJI_0082-scaled.jpg",
+        "source": "https://www.beselfoil.com/"
+      }
+    ]
+  },
+  "berra koltuk tasarim|berrakoltuk.com": {
+    "kind": "project",
+    "source": "https://www.berrakoltuk.com/otel-cafe-urunleri",
+    "photos": [
+      {
+        "src": "https://www.berrakoltuk.com/images/otel-cafe/otel-cafe-17.jpg",
+        "source": "https://www.berrakoltuk.com/otel-cafe-urunleri"
+      },
+      {
+        "src": "https://www.berrakoltuk.com/images/otel-cafe/otel-cafe-12.jpg",
+        "source": "https://www.berrakoltuk.com/otel-cafe-urunleri"
+      },
+      {
+        "src": "https://www.berrakoltuk.com/images/otel-cafe/otel-cafe-9.jpg",
+        "source": "https://www.berrakoltuk.com/otel-cafe-urunleri"
+      },
+      {
+        "src": "https://www.berrakoltuk.com/images/otel-cafe/otel-cafe-15.jpg",
+        "source": "https://www.berrakoltuk.com/otel-cafe-urunleri"
+      },
+      {
+        "src": "https://www.berrakoltuk.com/images/otel-cafe/otel-cafe-16.jpg",
+        "source": "https://www.berrakoltuk.com/otel-cafe-urunleri"
+      },
+      {
+        "src": "https://www.berrakoltuk.com/images/otel-cafe/otel-cafe-18.jpg",
+        "source": "https://www.berrakoltuk.com/otel-cafe-urunleri"
+      }
+    ]
   }
 }
