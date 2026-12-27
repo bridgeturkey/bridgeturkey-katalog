@@ -67357,5 +67357,45 @@
         "source": "https://akmerkezaudio.com/foto-galeri/"
       }
     ]
+  },
+  "kocaelim teknik servis|kocaelitvtamiri.com": {
+    "kind": "company",
+    "source": "https://kocaelitvtamiri.com/galeri/galeri",
+    "photos": [
+      {
+        "src": "https://kocaelitvtamiri.com/uploads/gallery/images/galeri/galeri-8906075.webp",
+        "source": "https://kocaelitvtamiri.com/galeri/galeri"
+      },
+      {
+        "src": "https://kocaelitvtamiri.com/uploads/slider/-7266378.webp",
+        "source": "https://kocaelitvtamiri.com/"
+      },
+      {
+        "src": "https://kocaelitvtamiri.com/uploads/slider/-6200623.webp",
+        "source": "https://kocaelitvtamiri.com/"
+      },
+      {
+        "src": "https://kocaelitvtamiri.com/uploads/gallery/images/galeri/thumbs/galeri-6464457.webp",
+        "source": "https://kocaelitvtamiri.com/"
+      }
+    ]
+  },
+  "natus medikal|natusmedikal.com": {
+    "kind": "company",
+    "source": "https://www.natusmedikal.com/",
+    "photos": [
+      {
+        "src": "https://www.natusmedikal.com/img/idex-fuari/1.jpeg",
+        "source": "https://www.natusmedikal.com/"
+      },
+      {
+        "src": "https://www.natusmedikal.com/img/hero2.jpg",
+        "source": "https://www.natusmedikal.com/"
+      },
+      {
+        "src": "https://www.natusmedikal.com/img/sirbistan/1.jpeg",
+        "source": "https://www.natusmedikal.com/"
+      }
+    ]
   }
 }

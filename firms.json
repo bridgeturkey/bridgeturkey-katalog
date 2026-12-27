@@ -56729,5 +56729,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://akmerkezaudio.com/wp-content/uploads/2026/11/wpst-site-82e879579a7d6c25e413.webp"
+  },
+  {
+    "name": "Kocaelim Teknik Servis",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "Kadıköy Mah. Turan Güneş Cad. No:150/B, İzmit, Kocaeli",
+    "phone": "+90 546 229 45 46",
+    "email": "info@kocaelitvtamiri.com",
+    "website": "https://kocaelitvtamiri.com/",
+    "services": {
+      "tr": "Televizyon tamiri, bakım ve montaj hizmetleri.",
+      "en": "Television repair, maintenance and installation services.",
+      "sr": "Popravka televizora, održavanje i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kocaelitvtamiri.com/uploads/gallery/images/galeri/galeri-8906075.webp"
+  },
+  {
+    "name": "Natus Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Maltepe Mah. Eski Çırpıcı Yolu Sok. No:3B/63, NEF 12, Zeytinburnu, İstanbul",
+    "phone": "+90 537 054 12 13",
+    "email": "info@natusmedikal.com",
+    "website": "https://www.natusmedikal.com/",
+    "services": {
+      "tr": "Dental implant sistemleri ve diş hekimliğine yönelik tıbbi malzeme tedariği.",
+      "en": "Dental implant systems and medical supplies for dentistry.",
+      "sr": "Sistemi zubnih implantata i medicinski materijal za stomatologiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.natusmedikal.com/img/idex-fuari/1.jpeg"
   }
 ]
