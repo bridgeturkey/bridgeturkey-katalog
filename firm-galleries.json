@@ -66759,5 +66759,35 @@
         "source": "https://ferhatdemirdograma.com.tr/projeler/"
       }
     ]
+  },
+  "celik tekstil · istanbul|celiktekstil.com.tr": {
+    "kind": "project",
+    "source": "https://celiktekstil.com.tr/tr/sayfa/uretim-Mukemmelligi",
+    "photos": [
+      {
+        "src": "https://celiktekstil.com.tr/uploads/sayfa/large/php4Mej90.jpg",
+        "source": "https://celiktekstil.com.tr/tr/sayfa/uretim-Mukemmelligi"
+      },
+      {
+        "src": "https://celiktekstil.com.tr/uploads/onkapak/kurumsal/kurumsal.jpg",
+        "source": "https://celiktekstil.com.tr/tr/referanslar"
+      },
+      {
+        "src": "https://celiktekstil.com.tr/uploads/sayfa/large/phpXFbFzX.jpg",
+        "source": "https://celiktekstil.com.tr/tr/sayfa/uretim-Mukemmelligi"
+      },
+      {
+        "src": "https://celiktekstil.com.tr/uploads/sayfa/large/phpVLLYMF.jpg",
+        "source": "https://celiktekstil.com.tr/tr/sayfa/uretim-Mukemmelligi"
+      },
+      {
+        "src": "https://celiktekstil.com.tr/uploads/extra/kresim1.jpg",
+        "source": "https://celiktekstil.com.tr/"
+      },
+      {
+        "src": "https://celiktekstil.com.tr/uploads/haberler/large/phpfocJ4W.jpg",
+        "source": "https://celiktekstil.com.tr/"
+      }
+    ]
   }
 }
