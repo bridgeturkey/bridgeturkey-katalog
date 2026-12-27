@@ -65529,5 +65529,105 @@
         "source": "https://www.latzanmedikal.com/contact-10"
       }
     ]
+  },
+  "miva yapi|mivayapi.com.tr": {
+    "kind": "project",
+    "source": "https://mivayapi.com.tr/projeler/tamamlananlar",
+    "photos": [
+      {
+        "src": "https://mivayapi.com.tr/uploads/projects/20260928102443-842d9d456a97.jpg",
+        "source": "https://mivayapi.com.tr/projeler/tamamlananlar"
+      }
+    ]
+  },
+  "buzcular enerji|buzcularenerji.com.tr": {
+    "kind": "project",
+    "source": "https://buzcularenerji.com.tr/projelerimiz",
+    "photos": [
+      {
+        "src": "https://buzcularenerji.com.tr/images/projects/sivas-osb-fabrika-ges/sivas-osb-fabrika-ges-01-0e6d1625-1200.jpg",
+        "source": "https://buzcularenerji.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://buzcularenerji.com.tr/images/projects/hafik-tarimsal-sulama-ges/hafik-tarimsal-sulama-ges-01-626c1b79-1200.jpg",
+        "source": "https://buzcularenerji.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://buzcularenerji.com.tr/images/projects/sivas-merkez-konut-ges/sivas-merkez-konut-ges-01-c149a705-1600.jpg",
+        "source": "https://buzcularenerji.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://buzcularenerji.com.tr/images/projects/kangal-ciftlik-cati-ges/kangal-ciftlik-cati-ges-01-ff70fc8f-1600.jpg",
+        "source": "https://buzcularenerji.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://buzcularenerji.com.tr/images/projects/sivas-merkez-cati-ges/sivas-merkez-cati-ges-01-050f8c94-1200.jpg",
+        "source": "https://buzcularenerji.com.tr/projelerimiz"
+      },
+      {
+        "src": "https://buzcularenerji.com.tr/images/projects/yildizeli-ticari-cati-ges/yildizeli-ticari-cati-ges-01-a3b246e1-1600.jpg",
+        "source": "https://buzcularenerji.com.tr/projelerimiz"
+      }
+    ]
+  },
+  "mondo uluslararasi nakliyat|mondonakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://mondonakliyat.com.tr/fotograf-galerisi/",
+    "photos": [
+      {
+        "src": "https://mondonakliyat.com.tr/MONDO/wp-content/uploads/2015/07/mondotir.jpg",
+        "source": "https://mondonakliyat.com.tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://mondonakliyat.com.tr/MONDO/wp-content/uploads/2016/01/3_2_15_201109_08_373006995-1024x683.jpg",
+        "source": "https://mondonakliyat.com.tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://mondonakliyat.com.tr/MONDO/wp-content/uploads/2016/01/IMG_5476-1024x683.jpg",
+        "source": "https://mondonakliyat.com.tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://mondonakliyat.com.tr/MONDO/wp-content/uploads/2016/01/IMG_5477-1024x683.jpg",
+        "source": "https://mondonakliyat.com.tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://mondonakliyat.com.tr/MONDO/wp-content/uploads/2016/01/IMG_5485-1024x683.jpg",
+        "source": "https://mondonakliyat.com.tr/fotograf-galerisi/"
+      },
+      {
+        "src": "https://mondonakliyat.com.tr/MONDO/wp-content/uploads/2020/10/mondotirslide101.jpg",
+        "source": "https://mondonakliyat.com.tr/"
+      }
+    ]
+  },
+  "elisa gold|elisagold.com.tr": {
+    "kind": "product",
+    "source": "https://elisagold.com.tr/misir-nisastasi-fabrikasi-misir-unu-fabrikasi.htm",
+    "photos": [
+      {
+        "src": "https://elisagold.com.tr/fotos/un.jpg",
+        "source": "https://elisagold.com.tr/misir-nisastasi-fabrikasi-misir-unu-fabrikasi.htm"
+      },
+      {
+        "src": "https://elisagold.com.tr/fotos/lavaslik-un1.jpg",
+        "source": "https://elisagold.com.tr/lavaslik-un-fabrikasi-toptan-lavaslik-un-satisi.htm"
+      },
+      {
+        "src": "https://elisagold.com.tr/fotos/misir-nisastasi1.jpg",
+        "source": "https://elisagold.com.tr/misir-nisastasi-fabrikasi-toptan-nisasta-satisi.htm"
+      },
+      {
+        "src": "https://elisagold.com.tr/fotos/kara-bugday-unu1.jpg",
+        "source": "https://elisagold.com.tr/kara-bugday-unu-fabrikasi-toptan-kara-bugday-unu-satisi.htm"
+      },
+      {
+        "src": "https://elisagold.com.tr/fotos/pirinc-unu1.jpg",
+        "source": "https://elisagold.com.tr/pirinc-unu-fabrikasi-toptan-pirinc-unu-satisi.htm"
+      },
+      {
+        "src": "https://elisagold.com.tr/fotos/misir-unu1.jpg",
+        "source": "https://elisagold.com.tr/misir-unu-fabrikasi-toptan-misir-unu-satisi.htm"
+      }
+    ]
   }
 }

@@ -55169,5 +55169,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://static.wixstatic.com/media/644c6a_441f4277b45f40edac90eeeaab1f5415~mv2.jpg"
+  },
+  {
+    "name": "Miva Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Tokat",
+    "district": "Merkez",
+    "location": "Alipaşa Mah. Dr. Remzi Topçam Cad. Samsaroğlu İş Merkezi No:15/16, Merkez, Tokat",
+    "phone": "+90 850 305 64 82",
+    "email": "info@mivayapi.com.tr",
+    "website": "https://mivayapi.com.tr/",
+    "services": {
+      "tr": "Konut inşaatı, anahtar teslim yapı ve kentsel dönüşüm.",
+      "en": "Residential construction, turnkey projects and urban renewal.",
+      "sr": "Stambena izgradnja, projekti ključ u ruke i urbana obnova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mivayapi.com.tr/uploads/projects/20260928102443-842d9d456a97.jpg"
+  },
+  {
+    "name": "Buzcular Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Yeni Mah. 2. Sk. No:17, Merkez, Sivas",
+    "phone": "+90 532 306 39 24",
+    "email": "info@buzcularenerji.com.tr",
+    "website": "https://buzcularenerji.com.tr/",
+    "services": {
+      "tr": "Güneş enerjisi, elektrik taahhüt, pano ve araç şarj kurulumları.",
+      "en": "Solar energy, electrical contracting, panels and EV charging installations.",
+      "sr": "Solarna energija, elektroinstalacije, razvodni ormari i punjači za električna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://buzcularenerji.com.tr/images/projects/sivas-osb-fabrika-ges/sivas-osb-fabrika-ges-01-0e6d1625-1200.jpg"
+  },
+  {
+    "name": "Mondo Uluslararası Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Akçaburgaz Mah. 319. Sok. No:80-82 Kat:3 D:7, Esenyurt, İstanbul",
+    "phone": "+90 212 809 28 09",
+    "email": "info@mondonakliyat.com.tr",
+    "website": "https://mondonakliyat.com.tr/",
+    "services": {
+      "tr": "Uluslararası kara, hava, deniz ve demiryolu taşımacılığı, depolama.",
+      "en": "International road, air, sea and rail freight, warehousing.",
+      "sr": "Međunarodni drumski, avionski, pomorski i železnički transport, skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mondonakliyat.com.tr/MONDO/wp-content/uploads/2015/07/mondotir.jpg"
+  },
+  {
+    "name": "Elisa Gold",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Tapduk Emre Mah. Prof. Dr. Halil Cin Cad. No:40/A, Merkez, Karaman",
+    "phone": "+90 543 522 74 33",
+    "email": "info@elisagold.com.tr",
+    "website": "https://elisagold.com.tr/",
+    "services": {
+      "tr": "Glutensiz un, nişasta, irmik karışımları ve mısır bulguru üretimi.",
+      "en": "Gluten-free flour, starch, semolina mixes and corn bulgur production.",
+      "sr": "Proizvodnja bezglutenskog brašna, skroba, mešavina griza i kukuruznog bulgura."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elisagold.com.tr/fotos/un.jpg"
   }
 ]
