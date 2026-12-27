@@ -64865,5 +64865,109 @@
         "source": "https://efemuhendislik.com.tr/project/yilmazlar-madencilik-san-tic-ltd-sti/index.html"
       }
     ]
+  },
+  "tesa teknoloji|tesateknoloji.com.tr": {
+    "kind": "project",
+    "source": "https://www.tesateknoloji.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.tesateknoloji.com.tr/uploads/b/referans2-261107-9f451f3dee.webp",
+        "source": "https://www.tesateknoloji.com.tr/galeri"
+      },
+      {
+        "src": "https://www.tesateknoloji.com.tr/uploads/b/416113233921-261107-ebac608889.webp",
+        "source": "https://www.tesateknoloji.com.tr/"
+      },
+      {
+        "src": "https://www.tesateknoloji.com.tr/uploads/b/akdenizotomatikkepenk4-261107-854f1c2872.webp",
+        "source": "https://www.tesateknoloji.com.tr/"
+      }
+    ]
+  },
+  "58 dijital bilisim|sivasdijital.com.tr": {
+    "kind": "project",
+    "source": "https://sivasdijital.com.tr/",
+    "photos": [
+      {
+        "src": "https://sivasdijital.com.tr/uploads/b/sivas-karayollari-bariyer-sistemi.webp",
+        "source": "https://sivasdijital.com.tr/"
+      },
+      {
+        "src": "https://sivasdijital.com.tr/uploads/b/cumhuriyet-universitesi-kartli-gecis-sistemi.webp",
+        "source": "https://sivasdijital.com.tr/"
+      },
+      {
+        "src": "https://sivasdijital.com.tr/uploads/b/sivas-sanayi-mektebi-muzesi-guvenlik.webp",
+        "source": "https://sivasdijital.com.tr/"
+      }
+    ]
+  },
+  "asel teknoloji|aselteknoloji.net": {
+    "kind": "project",
+    "source": "https://aselteknoloji.net/projeler",
+    "photos": [
+      {
+        "src": "https://aselteknoloji.net/uploads/portfolio/5a370ad17d1c40419bb9845db49e656c.webp",
+        "source": "https://aselteknoloji.net/projeler"
+      },
+      {
+        "src": "https://aselteknoloji.net/uploads/portfolio/af29199b633047cdb0c762c7240f5c34.webp",
+        "source": "https://aselteknoloji.net/projeler"
+      },
+      {
+        "src": "https://aselteknoloji.net/uploads/portfolio/820935f4a21146e088a119a8bfe46482.webp",
+        "source": "https://aselteknoloji.net/projeler"
+      },
+      {
+        "src": "https://aselteknoloji.net/uploads/portfolio/7355c73a61e246f9a390fd14b8924c10.webp",
+        "source": "https://aselteknoloji.net/projeler/fatih-projesi-faz4"
+      },
+      {
+        "src": "https://aselteknoloji.net/uploads/portfolio/db5875589a3b4995b35f8c4a3d5b55ef.webp",
+        "source": "https://aselteknoloji.net/projeler/fatih-projesi-faz4"
+      }
+    ]
+  },
+  "gz elektronik|gzelektronik.com": {
+    "kind": "project",
+    "source": "https://gzelektronik.com/",
+    "photos": [
+      {
+        "src": "https://gzelektronik.com/wp-content/uploads/2026/06/hikvision-ip-kamera-sistemi-test-asamasi-1024x577.jpg",
+        "source": "https://gzelektronik.com/"
+      }
+    ]
+  },
+  "ber telekomunikasyon|bertelekom.com": {
+    "kind": "project",
+    "source": "https://bertelekom.com/",
+    "photos": [
+      {
+        "src": "https://bertelekom.com/images/projeler-menu.jpg",
+        "source": "https://bertelekom.com/"
+      },
+      {
+        "src": "https://bertelekom.com/images/sarj-istasyonu/sarj-istasyonu-1.jpg",
+        "source": "https://bertelekom.com/"
+      },
+      {
+        "src": "https://bertelekom.com/images/sarj-istasyonu/sarj-istasyonu-2.jpg",
+        "source": "https://bertelekom.com/"
+      },
+      {
+        "src": "https://bertelekom.com/images/sarj-istasyonu/sarj-istasyonu-3.jpg",
+        "source": "https://bertelekom.com/"
+      }
+    ]
+  },
+  "tac bakliyat|tacbakliyat.com.tr": {
+    "kind": "project",
+    "source": "https://tacbakliyat.com.tr/",
+    "photos": [
+      {
+        "src": "https://tacbakliyat.com.tr/assets/img/home-hakkimizda.jpg",
+        "source": "https://tacbakliyat.com.tr/"
+      }
+    ]
   }
 }

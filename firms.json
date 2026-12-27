@@ -54449,5 +54449,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://efemuhendislik.com.tr/wp-content/uploads/2024/06/Ekran-goruntusu-2024-05-18-144145-1024x574.jpg"
+  },
+  {
+    "name": "Tesa Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Ece Mah. Halil Rıfat Paşa Cad. No:38/1, Merkez, Sivas",
+    "phone": "+90 346 225 27 27",
+    "email": "info@tesateknoloji.com.tr",
+    "website": "https://www.tesateknoloji.com.tr/",
+    "services": {
+      "tr": "Haberleşme, CCTV ve ses-video sistemleri kurulumu.",
+      "en": "Telecommunications, CCTV and audiovisual system installation.",
+      "sr": "Instalacija telekomunikacionih, CCTV i audio-video sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tesateknoloji.com.tr/uploads/b/referans2-261107-9f451f3dee.webp"
+  },
+  {
+    "name": "58 Dijital Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Çarşıbaşı Mah. Ziyabey Sok. No:6/A, Merkez, Sivas",
+    "phone": "+90 542 397 17 19",
+    "email": "",
+    "website": "https://sivasdijital.com.tr/",
+    "services": {
+      "tr": "Ağ altyapısı, güvenlik sistemleri ve otomasyon kurulumu.",
+      "en": "Network infrastructure, security systems and automation installation.",
+      "sr": "Mrežna infrastruktura, instalacija sigurnosnih sistema i automatizacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sivasdijital.com.tr/uploads/b/sivas-karayollari-bariyer-sistemi.webp"
+  },
+  {
+    "name": "Asel Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Yozgat",
+    "district": "Merkez",
+    "location": "Aşağı Nohutlu Mah. Yüzbaşı Bahattin Çokdeğerli Cad. Duygu Apt. Kat:4 No:10, Merkez, Yozgat",
+    "phone": "+90 553 121 03 38",
+    "email": "yozgatasel@gmail.com",
+    "website": "https://aselteknoloji.net/",
+    "services": {
+      "tr": "Ağ altyapısı, bilgisayar ve etkileşimli tahta teknik servisi.",
+      "en": "Network infrastructure, computer and interactive whiteboard technical services.",
+      "sr": "Mrežna infrastruktura, servis računara i interaktivnih tabli."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aselteknoloji.net/uploads/portfolio/5a370ad17d1c40419bb9845db49e656c.webp"
+  },
+  {
+    "name": "GZ Elektronik",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Kartal",
+    "location": "Orhantepe Mah. Gül Sok. Dragos Parkı No:2, Kartal, İstanbul",
+    "phone": "+90 541 118 03 22",
+    "email": "info@gzelektronik.com",
+    "website": "https://gzelektronik.com/",
+    "services": {
+      "tr": "Network kablolama, güvenlik kamerası ve alarm sistemleri kurulumu.",
+      "en": "Network cabling, security camera and alarm system installation.",
+      "sr": "Mrežno kabliranje, instalacija sigurnosnih kamera i alarmnih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gzelektronik.com/wp-content/uploads/2026/06/hikvision-ip-kamera-sistemi-test-asamasi-1024x577.jpg"
+  },
+  {
+    "name": "Ber Telekomünikasyon",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Çamlık Mah. Dinç Sok. Muyar Plaza No:4 Kat:3 D:27, Ümraniye, İstanbul",
+    "phone": "+90 216 594 71 57",
+    "email": "bilgi@bertelekom.com",
+    "website": "https://bertelekom.com/",
+    "services": {
+      "tr": "Telekomünikasyon altyapısı, zayıf akım sistemleri ve araç şarj istasyonu kurulumu.",
+      "en": "Telecommunications infrastructure, low-current systems and EV charging station installation.",
+      "sr": "Telekomunikaciona infrastruktura, sistemi slabe struje i instalacija punjača za električna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bertelekom.com/images/projeler-menu.jpg"
+  },
+  {
+    "name": "Taç Bakliyat",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Ağrı",
+    "district": "Doğubayazıt",
+    "location": "Hasankeyf Mah. Çevreyolu Blv. No:74, Doğubayazıt, Ağrı",
+    "phone": "+90 542 423 08 19",
+    "email": "bilgi@tacbakliyat.com.tr",
+    "website": "https://tacbakliyat.com.tr/",
+    "services": {
+      "tr": "Bakliyat, pirinç, bulgur ve tahıl paketleme.",
+      "en": "Packaging of pulses, rice, bulgur and grains.",
+      "sr": "Pakovanje mahunarki, pirinča, bulgura i žitarica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tacbakliyat.com.tr/assets/img/home-hakkimizda.jpg"
   }
 ]
