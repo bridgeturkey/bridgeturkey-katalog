@@ -65877,5 +65877,105 @@
         "source": "https://aydinyapibursa.com/"
       }
     ]
+  },
+  "balikcioglu orman urunleri|balikciogluorman.com": {
+    "kind": "project",
+    "source": "https://balikciogluorman.com/galeri/",
+    "photos": [
+      {
+        "src": "https://balikciogluorman.com/img/site/magaza-gece-erenler-sakarya.jpg",
+        "source": "https://balikciogluorman.com/galeri/"
+      },
+      {
+        "src": "https://balikciogluorman.com/img/galeri/uygulama-goruntulerimiz.jpg",
+        "source": "https://balikciogluorman.com/galeri/"
+      },
+      {
+        "src": "https://balikciogluorman.com/img/galeri/uygulama-goruntulerimiz-10.jpg",
+        "source": "https://balikciogluorman.com/"
+      },
+      {
+        "src": "https://balikciogluorman.com/img/galeri/uygulama-goruntulerimiz-15.jpg",
+        "source": "https://balikciogluorman.com/"
+      },
+      {
+        "src": "https://balikciogluorman.com/img/galeri/uygulama-goruntulerimiz-22.jpg",
+        "source": "https://balikciogluorman.com/"
+      }
+    ]
+  },
+  "analiz system bilgisayar|analizsystem.com.tr": {
+    "kind": "project",
+    "source": "https://www.analizsystem.com.tr/hizmetler/web-tasarim#referanslar",
+    "photos": [
+      {
+        "src": "https://www.analizsystem.com.tr/assets/images/isletme/slayt-dukkan.jpg",
+        "source": "https://www.analizsystem.com.tr/hizmetler/web-tasarim#referanslar"
+      },
+      {
+        "src": "https://www.analizsystem.com.tr/assets/images/isletme/calisma-alani.jpg",
+        "source": "https://www.analizsystem.com.tr/galeri"
+      },
+      {
+        "src": "https://www.analizsystem.com.tr/assets/images/isletme/dukkan-ic.jpg",
+        "source": "https://www.analizsystem.com.tr/galeri"
+      },
+      {
+        "src": "https://www.analizsystem.com.tr/assets/images/isletme/tezgah.jpg",
+        "source": "https://www.analizsystem.com.tr/galeri"
+      },
+      {
+        "src": "https://www.analizsystem.com.tr/assets/images/isletme/vitrin.jpg",
+        "source": "https://www.analizsystem.com.tr/galeri"
+      },
+      {
+        "src": "https://www.analizsystem.com.tr/assets/images/isletme/yazici-onarim.jpg",
+        "source": "https://www.analizsystem.com.tr/galeri"
+      }
+    ]
+  },
+  "erka aluminyum|erkaaluminyum.com.tr": {
+    "kind": "project",
+    "source": "https://www.erkaaluminyum.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.erkaaluminyum.com.tr/_dir/site_web/resimler/2024-10-16_12-08-04.webp",
+        "source": "https://www.erkaaluminyum.com.tr/"
+      },
+      {
+        "src": "https://www.erkaaluminyum.com.tr/_dir/site_web/resimler/2024-10-16_12-07-55.webp",
+        "source": "https://www.erkaaluminyum.com.tr/"
+      },
+      {
+        "src": "https://www.erkaaluminyum.com.tr/_dir/site_web/resimler/2024-10-16_12-07-52.webp",
+        "source": "https://www.erkaaluminyum.com.tr/"
+      },
+      {
+        "src": "https://www.erkaaluminyum.com.tr/_dir/site_web/resimler/2024-10-16_12-07-46.webp",
+        "source": "https://www.erkaaluminyum.com.tr/"
+      },
+      {
+        "src": "https://www.erkaaluminyum.com.tr/_dir/site_web/resimler/2024-10-16_12-07-49.webp",
+        "source": "https://www.erkaaluminyum.com.tr/"
+      },
+      {
+        "src": "https://www.erkaaluminyum.com.tr/_dir/site_web/resimler/2024-10-16_12-08-07.webp",
+        "source": "https://www.erkaaluminyum.com.tr/"
+      }
+    ]
+  },
+  "cas muhendislik|casmuhendislik.com": {
+    "kind": "project",
+    "source": "https://www.casmuhendislik.com/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://www.casmuhendislik.com/upload/tamamlanan-projeler_8.jpg",
+        "source": "https://www.casmuhendislik.com/tamamlanan-projeler"
+      },
+      {
+        "src": "https://www.casmuhendislik.com/upload/tamamlanan-projeler-10.jpg",
+        "source": "https://www.casmuhendislik.com/tamamlanan-projeler"
+      }
+    ]
   }
 }

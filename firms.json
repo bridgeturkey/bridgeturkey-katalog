@@ -55449,5 +55449,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://aydinyapibursa.com/images/archive/1778.webp"
+  },
+  {
+    "name": "Balıkçıoğlu Orman Ürünleri",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Erenler Mah. 1183. Sok. No:2, Erenler, Sakarya",
+    "phone": "+90 264 275 03 30",
+    "email": "bilgi@balikciogluorman.com",
+    "website": "https://balikciogluorman.com/",
+    "services": {
+      "tr": "Mobilya levhaları, aksesuarları, ebatlama, CNC kesim ve özel mobilya üretimi.",
+      "en": "Furniture boards, accessories, panel sizing, CNC cutting and custom furniture.",
+      "sr": "Ploče i pribor za nameštaj, sečenje ploča, CNC obrada i nameštaj po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://balikciogluorman.com/img/site/magaza-gece-erenler-sakarya.jpg"
+  },
+  {
+    "name": "Analiz System Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Cumhuriyet Mah. Şehitler Cad. Bulvar Evleri Pasajı, Pasaj girişi No:13 A Blok D:22, Esenyurt, İstanbul",
+    "phone": "+90 537 870 47 84",
+    "email": "info@analizsystem.com.tr",
+    "website": "https://www.analizsystem.com.tr/",
+    "services": {
+      "tr": "Bilgisayar, telefon ve yazıcı teknik servisi ile kurumsal BT desteği.",
+      "en": "Computer, phone and printer repair and corporate IT support.",
+      "sr": "Servis računara, telefona i štampača i poslovna IT podrška."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.analizsystem.com.tr/assets/images/isletme/slayt-dukkan.jpg"
+  },
+  {
+    "name": "Erka Alüminyum",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Alanya",
+    "location": "Alanya Merkez, Antalya",
+    "phone": "+90 536 958 76 86",
+    "email": "",
+    "website": "https://www.erkaaluminyum.com.tr/",
+    "services": {
+      "tr": "Alüminyum doğrama, cam balkon, otomatik pergola ve tente sistemleri.",
+      "en": "Aluminium joinery, balcony glazing, automatic pergolas and awnings.",
+      "sr": "Aluminijumska stolarija, zastakljivanje balkona, automatske pergole i tende."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erkaaluminyum.com.tr/_dir/site_web/resimler/2024-10-16_12-08-04.webp"
+  },
+  {
+    "name": "CAS Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Eskişehir",
+    "district": "Tepebaşı",
+    "location": "Kumlubel Mah. Esenli Sok. No:104/A, Tepebaşı, Eskişehir",
+    "phone": "+90 545 723 77 72",
+    "email": "",
+    "website": "https://www.casmuhendislik.com/",
+    "services": {
+      "tr": "İnşaat mühendisliği, plan proje ve taahhüt hizmetleri.",
+      "en": "Civil engineering, architectural planning and construction contracting.",
+      "sr": "Građevinsko inženjerstvo, projektovanje i izvođenje radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.casmuhendislik.com/upload/tamamlanan-projeler_8.jpg"
   }
 ]
