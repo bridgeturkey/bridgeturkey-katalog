@@ -67057,5 +67057,97 @@
         "source": "https://www.clkcarrentals.com/hakkimizda/"
       }
     ]
+  },
+  "msm ferforje|msmferforje.com": {
+    "kind": "project",
+    "source": "https://www.msmferforje.com/",
+    "photos": [
+      {
+        "src": "https://www.msmferforje.com/wp-content/uploads/kanatlibahcegiriskapisi-17.jpg",
+        "source": "https://www.msmferforje.com/"
+      },
+      {
+        "src": "https://www.msmferforje.com/wp-content/uploads/yanakayargarajkapisi-34.jpg",
+        "source": "https://www.msmferforje.com/"
+      },
+      {
+        "src": "https://www.msmferforje.com/wp-content/uploads/040-FERFORJE-KAPI-USTU-SUNDURMA.jpg",
+        "source": "https://www.msmferforje.com/"
+      },
+      {
+        "src": "https://www.msmferforje.com/wp-content/uploads/bahce-korkuluklari-88.jpg",
+        "source": "https://www.msmferforje.com/"
+      },
+      {
+        "src": "https://www.msmferforje.com/wp-content/uploads/merdivenkorkulugu-7.jpg",
+        "source": "https://www.msmferforje.com/"
+      }
+    ]
+  },
+  "maden demir dograma|madendemirdograma.com": {
+    "kind": "project",
+    "source": "https://madendemirdograma.com/referanslarimiz/",
+    "photos": [
+      {
+        "src": "https://madendemirdograma.com/images/demir-kapilar-1024x768-07a600e7.jpg",
+        "source": "https://madendemirdograma.com/referanslarimiz/"
+      },
+      {
+        "src": "https://madendemirdograma.com/images/demir-kapi-1024x768-22fc3ace.jpg",
+        "source": "https://madendemirdograma.com/referanslarimiz/"
+      }
+    ]
+  },
+  "oz is ferforje|ozisferforje.com": {
+    "kind": "project",
+    "source": "https://ozisferforje.com/galeri.asp",
+    "photos": [
+      {
+        "src": "https://ozisferforje.com/resimler/4.jpg",
+        "source": "https://ozisferforje.com/galeri.asp"
+      },
+      {
+        "src": "https://ozisferforje.com/resimler/8.jpg",
+        "source": "https://ozisferforje.com/galeri.asp"
+      },
+      {
+        "src": "https://ozisferforje.com/resimler/3.jpg",
+        "source": "https://ozisferforje.com/galeri.asp"
+      },
+      {
+        "src": "https://ozisferforje.com/resimler/10.jpg",
+        "source": "https://ozisferforje.com/galeri.asp"
+      },
+      {
+        "src": "https://ozisferforje.com/resimler/9.jpg",
+        "source": "https://ozisferforje.com/galeri.asp"
+      }
+    ]
+  },
+  "sen kaynak|senkaynak.com": {
+    "kind": "project",
+    "source": "https://senkaynak.com/referanslar",
+    "photos": [
+      {
+        "src": "https://senkaynak.com/_ipx/w_1280&f_webp&q_80/uploads/1778973666928-balkesir-sera-yapimi.jpg",
+        "source": "https://senkaynak.com/referanslar"
+      },
+      {
+        "src": "https://senkaynak.com/_ipx/w_1280&f_webp&q_80/uploads/1779739710345-celik-hayvan-barinagi.jpg",
+        "source": "https://senkaynak.com/referanslar"
+      },
+      {
+        "src": "https://senkaynak.com/_ipx/f_webp&q_75/uploads/1778973666928-balkesir-sera-yapimi-1.jpg",
+        "source": "https://senkaynak.com/referanslar/sera-yapimi"
+      },
+      {
+        "src": "https://senkaynak.com/_ipx/w_1280&f_webp&q_80/uploads/1779738533430-ferfoje-bahce-kapisi-1.jpeg",
+        "source": "https://senkaynak.com/referanslar"
+      },
+      {
+        "src": "https://senkaynak.com/_ipx/f_webp&q_75/uploads/1779738533430-ferfoje-bahce-kapisi-0.jpeg",
+        "source": "https://senkaynak.com/referanslar/ferforje-bahce-kapisi"
+      }
+    ]
   }
 }

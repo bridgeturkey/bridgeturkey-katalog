@@ -56489,5 +56489,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.clkcarrentals.com/wp-content/uploads/2022/02/clk-car-rentals-antalya2.jpeg"
+  },
+  {
+    "name": "MSM Ferforje",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Saraykent Mah. 27. Sok. No:4/A, Kahramankazan, Ankara",
+    "phone": "+90 312 395 24 94",
+    "email": "info@msmferforje.com",
+    "website": "https://www.msmferforje.com/",
+    "services": {
+      "tr": "Ferforje bina ve bahçe giriş kapıları, kayar garaj kapıları ve özel metal imalatı.",
+      "en": "Wrought iron building and garden gates, sliding garage gates and custom metalwork.",
+      "sr": "Kovane ulazne i baštenske kapije, klizne garažne kapije i metalni proizvodi po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.msmferforje.com/wp-content/uploads/kanatlibahcegiriskapisi-17.jpg"
+  },
+  {
+    "name": "Maden Demir Doğrama",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "Küçükçekmece, İstanbul",
+    "phone": "+90 533 722 18 99",
+    "email": "",
+    "website": "https://madendemirdograma.com/",
+    "services": {
+      "tr": "Demir ve ferforje kapı, korkuluk imalatı ve kaynak uygulamaları.",
+      "en": "Iron and wrought iron gates, railings and welding work.",
+      "sr": "Izrada gvozdenih i kovanih kapija, ograda i radovi zavarivanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://madendemirdograma.com/images/demir-kapilar-1024x768-07a600e7.jpg"
+  },
+  {
+    "name": "Öz İş Ferforje",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Maltepe",
+    "location": "Kılavuz Çayırı Cad. No:62/1, Küçükyalı, Maltepe, İstanbul",
+    "phone": "+90 216 366 41 89",
+    "email": "info@ozisferforje.com",
+    "website": "https://ozisferforje.com/",
+    "services": {
+      "tr": "Apartman giriş ve bahçe kapıları, ferforje korkuluklar ve özel doğrama.",
+      "en": "Building entrance and garden gates, wrought iron railings and custom fabrication.",
+      "sr": "Ulazne i baštenske kapije, kovane ograde i izrada po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozisferforje.com/resimler/4.jpg"
+  },
+  {
+    "name": "Şen Kaynak",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Paşa Alanı Mah. 14. Sok. No:13/1, Karesi, Balıkesir",
+    "phone": "+90 545 314 70 52",
+    "email": "",
+    "website": "https://senkaynak.com/",
+    "services": {
+      "tr": "Çelik çatı ve sera konstrüksiyonu, metal doğrama, ferforje ve kaynak uygulamaları.",
+      "en": "Steel roof and greenhouse structures, metal fabrication, wrought iron and welding.",
+      "sr": "Čelične krovne konstrukcije i plastenici, metalne konstrukcije, kovanje i zavarivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://senkaynak.com/_ipx/w_1280&f_webp&q_80/uploads/1778973666928-balkesir-sera-yapimi.jpg"
   }
 ]
