@@ -57909,5 +57909,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://limontekno.com/wp-content/uploads/2025/04/IMG-20250428-WA0155.jpg"
+  },
+  {
+    "name": "Taş Fırın Ustası Özkan",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Veliefendi Mah. Şehit Onbaşı Yüksel Kutlu Sok. No:14-18, Zeytinburnu, İstanbul",
+    "phone": "+90 533 045 01 37",
+    "email": "bilgi@tasfirinustasiozkan.com",
+    "website": "https://www.tasfirinustasiozkan.com/",
+    "services": {
+      "tr": "Ticari taş fırın, pide, simit ve ekmek fırını yapımı ve onarım.",
+      "en": "Commercial stone oven, pide, bagel and bread oven construction and repair.",
+      "sr": "Izrada i popravka komercijalnih kamenih peći za pide, peciva i hleb."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tasfirinustasiozkan.com/thumbs/galeri/img_0074-800x600.jpg"
+  },
+  {
+    "name": "Arif Usta Taş Fırın",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Ankara",
+    "district": "",
+    "location": "Şaşmaz Oto Sanayi Sitesi, Ankara",
+    "phone": "+90 532 545 70 46",
+    "email": "info@tasfirinimalatcisi.com",
+    "website": "https://tasfirinimalatcisi.com/",
+    "services": {
+      "tr": "Taş ve kara fırın imalatı, bakım ve yenileme.",
+      "en": "Stone and traditional oven construction, maintenance and renovation.",
+      "sr": "Izrada, održavanje i renoviranje kamenih i tradicionalnih peći."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tasfirinimalatcisi.com/uploads/urunler/large/tasfirinustasi.jpg"
+  },
+  {
+    "name": "Demsan Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Sakarya",
+    "district": "Adapazarı",
+    "location": "Bankalar Cad. No:21, Adapazarı, Sakarya",
+    "phone": "+90 264 278 95 95",
+    "email": "info@demsanelektronik.com.tr",
+    "website": "https://demsanelektronik.com.tr/",
+    "services": {
+      "tr": "Telefon, tablet ve iletişim ürünleri satışı; kurumsal iletişim çözümleri.",
+      "en": "Mobile phones, tablets and communications products; business communication solutions.",
+      "sr": "Prodaja telefona, tableta i komunikacione opreme; poslovna komunikaciona rešenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demsanelektronik.com.tr/orhan/1.jpeg"
+  },
+  {
+    "name": "Natura Otomasyon ve Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Sakarya",
+    "district": "Serdivan",
+    "location": "Sakarya Teknokent No:2 Kapı No:19, Serdivan, Sakarya",
+    "phone": "+90 212 210 72 62",
+    "email": "info@naturaotomasyon.com",
+    "website": "https://naturaotomasyon.com/",
+    "services": {
+      "tr": "Su sistemleri için SCADA yazılımı, endüstriyel otomasyon ve veri entegrasyonu.",
+      "en": "SCADA software for water systems, industrial automation and data integration.",
+      "sr": "SCADA softver za vodne sisteme, industrijska automatizacija i integracija podataka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://naturaotomasyon.com/img/pano-after-3.jpg"
+  },
+  {
+    "name": "Kalite Grup",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Cumhuriyet Mah. Mehmet Orhan Başaran Cad. No:5/A, Gebze, Kocaeli",
+    "phone": "+90 501 533 41 37",
+    "email": "info@kalitegrup.com.tr",
+    "website": "https://kalitegrup.com.tr/",
+    "services": {
+      "tr": "Konut inşaatı ve proje planlaması.",
+      "en": "Residential construction and project planning.",
+      "sr": "Stambena gradnja i planiranje projekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kalitegrup.com.tr/panel/uploads/portfolio_v/1080x426/x5-1232307833n2m.jpg"
+  },
+  {
+    "name": "Atis Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Tacettin Veli Mah. Deliklitaş Cad. Kınaş Sirius İş Merkezi No:12/18, Melikgazi, Kayseri",
+    "phone": "+90 352 222 73 02",
+    "email": "info@atistrade.com",
+    "website": "https://atismachinery.com/",
+    "services": {
+      "tr": "Sac ve metal işleme makineleri, presler ve üretim hatları.",
+      "en": "Sheet metal processing machinery, presses and production lines.",
+      "sr": "Mašine za obradu lima i metala, prese i proizvodne linije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atismachinery.com/depo/urunler/fabrika/fabrika_ici_zNzU.jpg"
   }
 ]

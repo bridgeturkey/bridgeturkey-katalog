@@ -68735,5 +68735,113 @@
         "source": "https://limontekno.com/galeri/"
       }
     ]
+  },
+  "tas firin ustasi ozkan|tasfirinustasiozkan.com": {
+    "kind": "project",
+    "source": "https://www.tasfirinustasiozkan.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.tasfirinustasiozkan.com/thumbs/galeri/img_0074-800x600.jpg",
+        "source": "https://www.tasfirinustasiozkan.com/galeri"
+      },
+      {
+        "src": "https://www.tasfirinustasiozkan.com/thumbs/galeri/bahce-firini-ustasi-800x600.jpg",
+        "source": "https://www.tasfirinustasiozkan.com/galeri"
+      },
+      {
+        "src": "https://www.tasfirinustasiozkan.com/thumbs/galeri/img_0073-800x450.jpg",
+        "source": "https://www.tasfirinustasiozkan.com/galeri"
+      },
+      {
+        "src": "https://www.tasfirinustasiozkan.com/thumbs/galeri/img_0083-800x444.jpg",
+        "source": "https://www.tasfirinustasiozkan.com/galeri"
+      },
+      {
+        "src": "https://www.tasfirinustasiozkan.com/thumbs/galeri/img_0084-800x444.jpg",
+        "source": "https://www.tasfirinustasiozkan.com/galeri"
+      }
+    ]
+  },
+  "arif usta tas firin|tasfirinimalatcisi.com": {
+    "kind": "project",
+    "source": "https://tasfirinimalatcisi.com/proje-detay-ANKARA-Tas-Firin.html",
+    "photos": [
+      {
+        "src": "https://tasfirinimalatcisi.com/uploads/urunler/large/tasfirinustasi.jpg",
+        "source": "https://tasfirinimalatcisi.com/proje-detay-ANKARA-Tas-Firin.html"
+      },
+      {
+        "src": "https://tasfirinimalatcisi.com/uploads/galeriler/large/tasfirinyapim9.jpg",
+        "source": "https://tasfirinimalatcisi.com/foto-galeri.html"
+      }
+    ]
+  },
+  "demsan elektronik|demsanelektronik.com.tr": {
+    "kind": "project",
+    "source": "https://demsanelektronik.com.tr/",
+    "photos": [
+      {
+        "src": "https://demsanelektronik.com.tr/orhan/1.jpeg",
+        "source": "https://demsanelektronik.com.tr/"
+      },
+      {
+        "src": "https://demsanelektronik.com.tr/hendek/1.jpeg",
+        "source": "https://demsanelektronik.com.tr/"
+      },
+      {
+        "src": "https://demsanelektronik.com.tr/hendek2/1.jpeg",
+        "source": "https://demsanelektronik.com.tr/"
+      },
+      {
+        "src": "https://demsanelektronik.com.tr/geyve/1.jpeg",
+        "source": "https://demsanelektronik.com.tr/"
+      }
+    ]
+  },
+  "natura otomasyon ve yazilim|naturaotomasyon.com": {
+    "kind": "project",
+    "source": "https://naturaotomasyon.com/#projeler",
+    "photos": [
+      {
+        "src": "https://naturaotomasyon.com/img/pano-after-3.jpg",
+        "source": "https://naturaotomasyon.com/#projeler"
+      }
+    ]
+  },
+  "kalite grup|kalitegrup.com.tr": {
+    "kind": "project",
+    "source": "https://kalitegrup.com.tr/projelerimiz",
+    "photos": [
+      {
+        "src": "https://kalitegrup.com.tr/panel/uploads/portfolio_v/1080x426/x5-1232307833n2m.jpg",
+        "source": "https://kalitegrup.com.tr/projelerimiz"
+      }
+    ]
+  },
+  "atis makine|atismachinery.com": {
+    "kind": "project",
+    "source": "https://atismachinery.com/galeri",
+    "photos": [
+      {
+        "src": "https://atismachinery.com/depo/urunler/fabrika/fabrika_ici_zNzU.jpg",
+        "source": "https://atismachinery.com/galeri"
+      },
+      {
+        "src": "https://atismachinery.com/depo/urunler/fabrika/fabrica_gebnel_5OCw.jpg",
+        "source": "https://atismachinery.com/galeri"
+      },
+      {
+        "src": "https://atismachinery.com/depo/urunler/fabrika/factory2_5MzA.jpg",
+        "source": "https://atismachinery.com/galeri"
+      },
+      {
+        "src": "https://atismachinery.com/depo/urunler/fabrika/20141112_103842_4NSw.jpg",
+        "source": "https://atismachinery.com/galeri"
+      },
+      {
+        "src": "https://atismachinery.com/depo/urunler/fabrika/factory3_4MTU.jpg",
+        "source": "https://atismachinery.com/galeri"
+      }
+    ]
   }
 }
