@@ -58289,5 +58289,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://canreklamtabela.net/images/projects/590841178220-11-WhatsApp%20Image%202022-06-14%20at%2015.11.45%20%281%29.jpeg"
+  },
+  {
+    "name": "Lalebahçe Peyzaj ve Botanik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Harmancık Mah. Büyükbayram Sok. No:11, Meram, Konya",
+    "phone": "+90 542 251 80 29",
+    "email": "caferozlu@hotmail.com",
+    "website": "https://lalebahcepeyzaj.com/",
+    "services": {
+      "tr": "Peyzaj danışmanlığı, bahçe düzenleme, bitki yetiştiriciliği ve çim uygulaması.",
+      "en": "Landscape consulting, garden landscaping, plant cultivation and turf installation.",
+      "sr": "Pejzažno savetovanje, uređenje vrtova, uzgoj biljaka i postavljanje travnjaka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lalebahcepeyzaj.com/uploads/galeriler/large/18222178_1601967186499760_6384434359514275651_n.jpg"
+  },
+  {
+    "name": "Türk Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "Kulmahmut Mah., İzmit, Kocaeli",
+    "phone": "+90 534 925 80 44",
+    "email": "destek@turkelektrik41.com",
+    "website": "https://turkelektrik41.com/",
+    "services": {
+      "tr": "Elektrik tesisatı, arıza ve bakım, iç ve dış aydınlatma uygulamaları.",
+      "en": "Electrical installation, repair and maintenance, indoor and outdoor lighting.",
+      "sr": "Elektroinstalacije, popravke i održavanje, unutrašnje i spoljašnje osvetljenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://turkelektrik41.com/images/gallery/3889429952314-421-izmit%20elektrikci%20%289%29.jpeg"
+  },
+  {
+    "name": "Aral Hidrolik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Üçevler Mah. Ünseven Sok. No:2/E, Nilüfer, Bursa",
+    "phone": "+90 224 441 20 20",
+    "email": "info@aralhidrolik.com",
+    "website": "https://aralhidrolik.com/",
+    "services": {
+      "tr": "Hidrolik ve pnömatik tedariki, silindir, güç ünitesi ve hortum imalatı.",
+      "en": "Hydraulic and pneumatic supplies, cylinder, power unit and hose manufacturing.",
+      "sr": "Hidraulični i pneumatski proizvodi, izrada cilindara, agregata i creva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aralhidrolik.com/img/aral-magaza.png"
+  },
+  {
+    "name": "Neco Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Alemdar Mah. 1. Güler Sok. No:24, Osmangazi, Bursa",
+    "phone": "+90 535 578 47 00",
+    "email": "info@bursafasondikim.com",
+    "website": "https://www.bursafasondikim.com/",
+    "services": {
+      "tr": "Fason giyim ve ev tekstili dikimi, kesim, ilik-düğme, ütü ve paketleme.",
+      "en": "Contract garment and home textile sewing, cutting, buttonholes, ironing and packing.",
+      "sr": "Uslužno šivenje odeće i kućnog tekstila, krojenje, rupice, peglanje i pakovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bursafasondikim.com/images/bursa-fason-dikim-atolyesi.jpeg"
   }
 ]

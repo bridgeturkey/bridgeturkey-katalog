@@ -69089,5 +69089,61 @@
         "source": "https://canreklamtabela.net/projeler"
       }
     ]
+  },
+  "lalebahce peyzaj ve botanik|lalebahcepeyzaj.com": {
+    "kind": "facility",
+    "source": "https://lalebahcepeyzaj.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://lalebahcepeyzaj.com/uploads/galeriler/large/18222178_1601967186499760_6384434359514275651_n.jpg",
+        "source": "https://lalebahcepeyzaj.com/foto-galeri.html"
+      },
+      {
+        "src": "https://lalebahcepeyzaj.com/uploads/galeriler/large/18221966_1601967859833026_4368036447045080915_n.jpg",
+        "source": "https://lalebahcepeyzaj.com/foto-galeri.html"
+      },
+      {
+        "src": "https://lalebahcepeyzaj.com/uploads/galeriler/large/unnamed.jpg",
+        "source": "https://lalebahcepeyzaj.com/foto-galeri.html"
+      },
+      {
+        "src": "https://lalebahcepeyzaj.com/uploads/galeriler/large/unnamed_1.jpg",
+        "source": "https://lalebahcepeyzaj.com/foto-galeri.html"
+      }
+    ]
+  },
+  "turk elektrik|turkelektrik41.com": {
+    "kind": "project",
+    "source": "https://turkelektrik41.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://turkelektrik41.com/images/gallery/3889429952314-421-izmit%20elektrikci%20%289%29.jpeg",
+        "source": "https://turkelektrik41.com/foto-galeri"
+      }
+    ]
+  },
+  "aral hidrolik|aralhidrolik.com": {
+    "kind": "facility",
+    "source": "https://aralhidrolik.com/",
+    "photos": [
+      {
+        "src": "https://aralhidrolik.com/img/aral-magaza.png",
+        "source": "https://aralhidrolik.com/"
+      }
+    ]
+  },
+  "neco tekstil|bursafasondikim.com": {
+    "kind": "facility",
+    "source": "https://www.bursafasondikim.com/",
+    "photos": [
+      {
+        "src": "https://www.bursafasondikim.com/images/bursa-fason-dikim-atolyesi.jpeg",
+        "source": "https://www.bursafasondikim.com/"
+      },
+      {
+        "src": "https://www.bursafasondikim.com/images/bursa-fason-is.jpeg",
+        "source": "https://www.bursafasondikim.com/"
+      }
+    ]
   }
 }
