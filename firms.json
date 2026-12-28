@@ -58109,5 +58109,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.eravcimetal.com/picture/2405202214295173319.jpg"
+  },
+  {
+    "name": "Angola LED Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Anbar Mah. Organize Sanayi Cad. 874. Sok. No:3, Melikgazi, Kayseri",
+    "phone": "+90 533 748 34 62",
+    "email": "info@angola.com.tr",
+    "website": "https://angola.com.tr/",
+    "services": {
+      "tr": "İç ve dış mekân LED aydınlatma armatürleri üretimi ve proje uygulamaları.",
+      "en": "Indoor and outdoor LED lighting fixture manufacturing and project installations.",
+      "sr": "Proizvodnja LED rasvetnih tela za unutrašnje i spoljašnje prostore i realizacija projekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://angola.com.tr/images/acilir/20180511094242_0.jpg"
+  },
+  {
+    "name": "Lampo Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Büsan OSB, KOSGEB Cad. No:20, Karatay, Konya",
+    "phone": "+90 332 345 12 38",
+    "email": "info@lampolighting.com.tr",
+    "website": "https://lampolighting.com.tr/",
+    "services": {
+      "tr": "Teknik ve dekoratif aydınlatma tasarımı, üretimi ve proje uygulamaları.",
+      "en": "Technical and decorative lighting design, manufacturing, and project installations.",
+      "sr": "Dizajn i proizvodnja tehničke i dekorativne rasvete i realizacija projekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lampolighting.com.tr/storage/project/19/_MG_6766.jpg"
+  },
+  {
+    "name": "Akkula Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Tabduk Emre Mah. 1542. Sok. No:5E, Merkez, Karaman",
+    "phone": "+90 531 646 32 07",
+    "email": "info@akkulagida.com",
+    "website": "https://akkulagida.com/",
+    "services": {
+      "tr": "Kurutulmuş meyve ve sebze ile meyve tozu ve şekerleme üretimi.",
+      "en": "Dried fruit and vegetables, fruit powders and candied fruit manufacturing.",
+      "sr": "Proizvodnja sušenog voća i povrća, voća u prahu i kandiranog voća."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akkulagida.com/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-20-at-22.56.51-scaled.jpeg"
+  },
+  {
+    "name": "Avşa Mobilya İmalat",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Balıkesir",
+    "district": "Marmara",
+    "location": "Deniz Mah. 5010. Sok. No:6, Avşa Adası, Marmara, Balıkesir",
+    "phone": "+90 538 215 16 53",
+    "email": "",
+    "website": "https://avsamobilya.com/",
+    "services": {
+      "tr": "Özel ölçü mobilya, ahşap kamelya, pergola ve dekorasyon imalatı.",
+      "en": "Custom furniture, wooden gazebos, pergolas and interior decoration production.",
+      "sr": "Izrada nameštaja po meri, drvenih letnjikovaca, pergola i dekoracije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avsamobilya.com/resim3.jpeg"
+  },
+  {
+    "name": "Fabis Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş Dumlupınar Mah. Fesleğen Sok. No:5 D:4, Osmangazi, Bursa",
+    "phone": "+90 224 261 06 66",
+    "email": "info@fabistekstil.com.tr",
+    "website": "https://fabistekstil.com.tr/",
+    "services": {
+      "tr": "İplik büküm ve katlama, iplik üretim ve işleme hizmetleri.",
+      "en": "Yarn twisting and plying, yarn manufacturing and processing services.",
+      "sr": "Uvijanje i udvajanje pređe, proizvodnja i obrada pređe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fabistekstil.com.tr/wp-content/uploads/2022/07/batch__DSF3054.jpg"
+  },
+  {
+    "name": "Ges Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Güzelyurt Mah. 5760. Sok. No:18/A, Yunusemre, Manisa",
+    "phone": "+90 236 233 11 10",
+    "email": "info@gesplast.com.tr",
+    "website": "https://gesplast.com/",
+    "services": {
+      "tr": "Mühendislik plastiklerinde enjeksiyon parça üretimi, kalıp, baskı ve montaj.",
+      "en": "Injection-moulded engineering plastic parts, moulds, printing and assembly.",
+      "sr": "Izrada brizganih delova od inženjerske plastike, kalupi, štampa i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gesplast.com/wp-content/uploads/2025/07/add00924566-1.jpg"
   }
 ]

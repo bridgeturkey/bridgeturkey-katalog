@@ -68919,5 +68919,113 @@
         "source": "https://eravcimetal.com/"
       }
     ]
+  },
+  "angola led aydinlatma|angola.com.tr": {
+    "kind": "project",
+    "source": "https://angola.com.tr/icerikler/uygulamalarimiz/",
+    "photos": [
+      {
+        "src": "https://angola.com.tr/images/acilir/20180511094242_0.jpg",
+        "source": "https://angola.com.tr/icerikler/uygulamalarimiz/"
+      }
+    ]
+  },
+  "lampo aydinlatma|lampolighting.com.tr": {
+    "kind": "project",
+    "source": "https://lampolighting.com.tr/gallery/syner-gym-spor-kompleksi-aydinlatma-projesi-3687",
+    "photos": [
+      {
+        "src": "https://lampolighting.com.tr/storage/project/19/_MG_6766.jpg",
+        "source": "https://lampolighting.com.tr/gallery/syner-gym-spor-kompleksi-aydinlatma-projesi-3687"
+      },
+      {
+        "src": "https://lampolighting.com.tr/storage/project/19/_MG_6857.jpg",
+        "source": "https://lampolighting.com.tr/gallery/syner-gym-spor-kompleksi-aydinlatma-projesi-3687"
+      },
+      {
+        "src": "https://lampolighting.com.tr/storage/project/18/_MG_9157.jpg",
+        "source": "https://lampolighting.com.tr/gallery/aat-konut-aydinlatma-projesi-3446"
+      },
+      {
+        "src": "https://lampolighting.com.tr/storage/project/18/_MG_9163.jpg",
+        "source": "https://lampolighting.com.tr/gallery/aat-konut-aydinlatma-projesi-3446"
+      },
+      {
+        "src": "https://lampolighting.com.tr/storage/project/19/_MG_6875.jpg",
+        "source": "https://lampolighting.com.tr/gallery/syner-gym-spor-kompleksi-aydinlatma-projesi-3687"
+      }
+    ]
+  },
+  "akkula gida|akkulagida.com": {
+    "kind": "product",
+    "source": "https://akkulagida.com/urunler/",
+    "photos": [
+      {
+        "src": "https://akkulagida.com/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-20-at-22.56.51-scaled.jpeg",
+        "source": "https://akkulagida.com/urunler/"
+      },
+      {
+        "src": "https://akkulagida.com/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-20-at-22.56.06-scaled-600x500.jpeg",
+        "source": "https://akkulagida.com/"
+      },
+      {
+        "src": "https://akkulagida.com/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-20-at-22.56.05-scaled-600x500.jpeg",
+        "source": "https://akkulagida.com/"
+      }
+    ]
+  },
+  "avsa mobilya imalat|avsamobilya.com": {
+    "kind": "project",
+    "source": "https://avsamobilya.com/",
+    "photos": [
+      {
+        "src": "https://avsamobilya.com/resim3.jpeg",
+        "source": "https://avsamobilya.com/"
+      },
+      {
+        "src": "https://avsamobilya.com/resim4.jpeg",
+        "source": "https://avsamobilya.com/"
+      }
+    ]
+  },
+  "fabis tekstil|fabistekstil.com.tr": {
+    "kind": "project",
+    "source": "https://fabistekstil.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://fabistekstil.com.tr/wp-content/uploads/2022/07/batch__DSF3054.jpg",
+        "source": "https://fabistekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://fabistekstil.com.tr/wp-content/uploads/2022/07/batch__DSF3066.jpg",
+        "source": "https://fabistekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://fabistekstil.com.tr/wp-content/uploads/2022/07/batch__DSF3146.jpg",
+        "source": "https://fabistekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://fabistekstil.com.tr/wp-content/uploads/2022/07/batch__DSF3164.jpg",
+        "source": "https://fabistekstil.com.tr/galeri/"
+      }
+    ]
+  },
+  "ges plastik|gesplast.com": {
+    "kind": "project",
+    "source": "https://gesplast.com/galeri/enjeksiyongaleri/",
+    "photos": [
+      {
+        "src": "https://gesplast.com/wp-content/uploads/2025/07/add00924566-1.jpg",
+        "source": "https://gesplast.com/galeri/enjeksiyongaleri/"
+      },
+      {
+        "src": "https://gesplast.com/wp-content/uploads/2025/07/dji_0154.jpg",
+        "source": "https://gesplast.com/galeri/enjeksiyongaleri/"
+      },
+      {
+        "src": "https://gesplast.com/wp-content/uploads/2025/07/a-11-1.jpg",
+        "source": "https://gesplast.com/galeri/enjeksiyongaleri/"
+      }
+    ]
   }
 }
