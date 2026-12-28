@@ -69357,5 +69357,89 @@
         "source": "https://istankol.com/"
       }
     ]
+  },
+  "durumed medikal|durumedmedikal.com": {
+    "kind": "facility",
+    "source": "https://durumedmedikal.com/",
+    "photos": [
+      {
+        "src": "https://durumedmedikal.com/uploads/slider/large/MTY4MDBhZThlNmZkNGM.jpg",
+        "source": "https://durumedmedikal.com/"
+      },
+      {
+        "src": "https://durumedmedikal.com/uploads/resim/thumb/MTY4MDM1ZDk0ZDY3MzM.webp",
+        "source": "https://durumedmedikal.com/tr/galeri/durumed-medikal-6"
+      }
+    ]
+  },
+  "ozen makine · denizli|ozen-makine.com": {
+    "kind": "product",
+    "source": "https://ozen-makine.com/",
+    "photos": [
+      {
+        "src": "https://ozen-makine.com/up/banner/banner-1517467255-13.jpg",
+        "source": "https://ozen-makine.com/"
+      },
+      {
+        "src": "https://ozen-makine.com/up/banner/banner-1517467309-21.jpg",
+        "source": "https://ozen-makine.com/"
+      },
+      {
+        "src": "https://ozen-makine.com/up/banner/banner-1517467281-17.jpg",
+        "source": "https://ozen-makine.com/"
+      },
+      {
+        "src": "https://ozen-makine.com/up/banner/banner-1517467276-16.jpg",
+        "source": "https://ozen-makine.com/"
+      },
+      {
+        "src": "https://ozen-makine.com/up/banner/banner-1595000364-2.jpg",
+        "source": "https://ozen-makine.com/"
+      },
+      {
+        "src": "https://ozen-makine.com/up/banner/banner-1517467260-14.jpg",
+        "source": "https://ozen-makine.com/"
+      }
+    ]
+  },
+  "kahyaoglu makina|kahyaoglu.com.tr": {
+    "kind": "project",
+    "source": "https://kahyaoglu.com.tr/galeri/foto-galeri",
+    "photos": [
+      {
+        "src": "https://kahyaoglu.com.tr/resimler/baslik/montaj-2-900x5061529395978-00722-1556627897.43366.JPG",
+        "source": "https://kahyaoglu.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://kahyaoglu.com.tr/resimler/baslik/montaj-4-900x6751529395977-59984-1556627897.57851.jpg",
+        "source": "https://kahyaoglu.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://kahyaoglu.com.tr/resimler/baslik/montaj-1-900x6751529395978-14704-1556627896.77487.jpg",
+        "source": "https://kahyaoglu.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://kahyaoglu.com.tr/resimler/baslik/montaj-3-900x6751529395978-31685-1556627897.76570.jpg",
+        "source": "https://kahyaoglu.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://kahyaoglu.com.tr/resimler/baslik/branda-h-1-900x5061529395990-65316-1556627894.54460.JPG",
+        "source": "https://kahyaoglu.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://kahyaoglu.com.tr/resimler/baslik/branda-h-2-900x5061529395991-27090-1556627894.68845.jpg",
+        "source": "https://kahyaoglu.com.tr/galeri/foto-galeri"
+      }
+    ]
+  },
+  "beypinar otomasyon|beypinarotomasyon.com.tr": {
+    "kind": "product",
+    "source": "https://beypinarotomasyon.com.tr/gallery",
+    "photos": [
+      {
+        "src": "https://beypinarotomasyon.com.tr/public/uploads/banner_gallery.jpg",
+        "source": "https://beypinarotomasyon.com.tr/gallery"
+      }
+    ]
   }
 }
