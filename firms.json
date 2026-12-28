@@ -59549,5 +59549,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.gurparoto.com/images/gallery/7256030319258-791-%C3%9CRET%C4%B0M.jpg"
+  },
+  {
+    "name": "Karınca Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Ali Ersoy Mah. Kına Sok. No:78/1, Siteler, Altındağ, Ankara",
+    "phone": "+90 312 351 97 61",
+    "email": "",
+    "website": "https://karincaotomasyon.com/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk ve bariyer imalatı ve montajı.",
+      "en": "Manufacture and installation of automatic doors, shutters and barriers.",
+      "sr": "Proizvodnja i montaža automatskih vrata, roletni i barijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karincaotomasyon.com/wp-content/uploads/2020/06/16114681_1245405672205492_4363095036266246152_n-1.jpg"
+  },
+  {
+    "name": "Güleç Transport",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Toroslar",
+    "location": "Arpaçsakarlar Mah. Kızılseki Cad. No:97, Toroslar, Mersin",
+    "phone": "+90 324 232 38 47",
+    "email": "info@gulectransport.com",
+    "website": "https://www.gulectransport.com/",
+    "services": {
+      "tr": "Uluslararası frigorifik karayolu taşımacılığı.",
+      "en": "International refrigerated road transport.",
+      "sr": "Međunarodni drumski transport hladnjačama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gulectransport.com/File_Uploadx/Sayfa/buyuk/frigofirik-foto-galeri-778798.JPG"
+  },
+  {
+    "name": "MCL Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Kadıköy",
+    "location": "Merdivenköy Mah. Bora Sok. No:1, Nidakule Göztepe, Kat:28, Kadıköy, İstanbul",
+    "phone": "+90 216 541 44 22",
+    "email": "info@mcl-turkey.com",
+    "website": "https://mcl-turkey.com/",
+    "services": {
+      "tr": "Denizyolu parsiyel ve komple konteyner, havayolu konsolide ve proje yük taşımacılığı.",
+      "en": "Sea LCL and FCL, consolidated air freight and project cargo transport.",
+      "sr": "Pomorski zbirni i puni kontejnerski transport, zbirni avio teret i projektni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mcl-turkey.com/Content/Media/GalleryItem/13112019063240485-8-DSC_5676-1.jpg"
+  },
+  {
+    "name": "TRM Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Çalı Sanayi Bölgesi 12. Sok. No:7, Nilüfer, Bursa",
+    "phone": "+90 224 482 46 06",
+    "email": "info@trmotomotiv.com",
+    "website": "https://www.trmotomotiv.com/",
+    "services": {
+      "tr": "Otomotiv için kauçuk, plastik enjeksiyon ve sac kalıpları imalatı.",
+      "en": "Manufacture of rubber, plastic injection and sheet metal molds for automotive applications.",
+      "sr": "Proizvodnja kalupa za gumu, brizganje plastike i lim za automobilsku industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://trmotomotiv.com/yuklenen/icerikler/23/b-galeri-172347070335809.jpg"
+  },
+  {
+    "name": "Demsay Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Sahil Mah. Marmara Cad. Çayırlı Sok. No:2/1, Beylikdüzü, İstanbul",
+    "phone": "+90 212 509 99 71",
+    "email": "info@demsay.com",
+    "website": "https://www.demsay.com/",
+    "services": {
+      "tr": "Elektronik bileşen tedariki, kart tasarımı ve PCB dizgi üretimi.",
+      "en": "Electronic component supply, circuit board design and PCB assembly.",
+      "sr": "Snabdevanje elektronskim komponentama, dizajn i montaža štampanih ploča."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.demsay.com/electron/uploads/news_v/whatsapp-image-2025-03-24-at-17_52_49.jpeg"
+  },
+  {
+    "name": "Kontal Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Çorapçılar Sanayi Sitesi A Blok No:1-2, Başakşehir, İstanbul",
+    "phone": "",
+    "email": "info@kontal.com.tr",
+    "website": "https://www.kontal.com/",
+    "services": {
+      "tr": "Kapı ve panjur için sensör, kumanda ve elektronik kontrol kartı üretimi; bayi üzerinden satış.",
+      "en": "Manufacture of sensors, remotes and electronic control boards for doors and shutters; dealer sales.",
+      "sr": "Proizvodnja senzora, daljinskih upravljača i upravljačkih ploča za vrata i roletne; prodaja preko distributera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kontal.com/wp-content/themes/kontal/assets/img/s/20-scaled.webp"
+  },
+  {
+    "name": "Torita · 4EL Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Çorum",
+    "district": "Sungurlu",
+    "location": "Yorgalı Köyü OSB Mevkii 1. Sok. No:10, Sungurlu, Çorum",
+    "phone": "+90 364 311 16 19",
+    "email": "info@torita.com.tr",
+    "website": "https://www.torita.com.tr/",
+    "services": {
+      "tr": "Tortilla ve lavaş üretimi.",
+      "en": "Manufacture of tortillas and flatbread.",
+      "sr": "Proizvodnja tortilja i tankog hleba."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.torita.com.tr/assets/images/uretim1.jpg"
+  },
+  {
+    "name": "AYT Doğal Ürünler",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Aydın",
+    "district": "Efeler",
+    "location": "Umurlu Mah. Atatürk Blv. No:45, Efeler, Aydın",
+    "phone": "+90 553 190 63 25",
+    "email": "info@aytnaturalfoods.com",
+    "website": "https://aytnaturalfoods.com/",
+    "services": {
+      "tr": "Organik zeytin, zeytinyağı, bal ve diğer doğal gıda ürünlerinin işlenmesi ve ihracatı.",
+      "en": "Processing and export of organic olives, olive oil, honey and other natural foods.",
+      "sr": "Prerada i izvoz organskih maslina, maslinovog ulja, meda i drugih prirodnih prehrambenih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aytnaturalfoods.com/Upload/Images/Page-d8b685c2-4547-4358-9774-f9f472b61019-zeytin-eleme3.jpg"
   }
 ]
