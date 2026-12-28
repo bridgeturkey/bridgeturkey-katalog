@@ -59929,5 +59929,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://alminatekstil.com.tr/assets/img/gallery/atolye-02.webp"
+  },
+  {
+    "name": "PGS Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Kemalpaşa OSB, 78. Sok. No:7, Ulucak, Kemalpaşa, İzmir",
+    "phone": "+90 232 437 33 33",
+    "email": "",
+    "website": "https://pgsplastik.com.tr/",
+    "services": {
+      "tr": "Plastik parçalar üzerine dekoratif kaplama.",
+      "en": "Decorative plating of plastic components.",
+      "sr": "Dekorativno prevlačenje plastičnih delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pgsplastik.com.tr/images/gallery/pgs-tesis-1.jpg"
+  },
+  {
+    "name": "İstanbul Makpa",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Merkez Mah. Bağlar Cad. No:14 A1 Blok Kat:5, Kağıthane, İstanbul",
+    "phone": "+90 212 256 83 50",
+    "email": "makpa@makpa.com",
+    "website": "https://makpa.com/",
+    "services": {
+      "tr": "Profesyonel mutfak ekipmanı, projelendirme ve kurulum.",
+      "en": "Professional kitchen equipment, design and installation.",
+      "sr": "Profesionalna kuhinjska oprema, projektovanje i ugradnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://makpa.com/makpa5.jpg"
+  },
+  {
+    "name": "Güneş Nakliyat · Frigorifik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "Halkalı Merkez Mah. Basın Ekspres Yolu Cad. No:9 Kat:2 Daire:21, Capital Tower Plaza, Küçükçekmece, İstanbul",
+    "phone": "+90 212 495 25 40",
+    "email": "info@gunesnakliyat.com",
+    "website": "https://frigorifiktasimacilik.com/",
+    "services": {
+      "tr": "Soğuk zincir, yurt içi nakliye ve liftli taşıma.",
+      "en": "Cold-chain logistics, domestic freight and liftgate transport.",
+      "sr": "Hladni lanac, domaći transport i prevoz sa utovarnom rampom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://frigorifiktasimacilik.com/images/galeri/gunes-nakliyat-arac-filosu-terminal.webp"
+  },
+  {
+    "name": "Bereket Pirinç",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Samsun",
+    "district": "Bafra",
+    "location": "Doğankaya Mah. OSB 1. Cad. No:25-27/1, Bafra, Samsun",
+    "phone": "+90 362 577 73 77",
+    "email": "info@bereketpirinc.com.tr",
+    "website": "https://www.bereketpirinc.com.tr/",
+    "services": {
+      "tr": "Pirinç ve bakliyat ürünleri üretimi.",
+      "en": "Rice and pulse products.",
+      "sr": "Proizvodnja pirinča i mahunarki."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bereketpirinc.com.tr/image/1752314550-775036861.jpg"
+  },
+  {
+    "name": "Argi Grup · ArgiFix",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Sağlık 1 Sok. Çakırgil Apt. No:7/5, Yenişehir, Çankaya, Ankara",
+    "phone": "+90 312 430 65 18",
+    "email": "info@argigrup.com",
+    "website": "https://argigrup.com/",
+    "services": {
+      "tr": "Beyin cerrahisi için tıbbi ürünler ve medikal sarf malzemeleri.",
+      "en": "Medical products and consumables for neurosurgery.",
+      "sr": "Medicinski proizvodi i potrošni materijal za neurohirurgiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://argigrup.com/Files/Catalog/1/1-argifix-csf-external-ventrikuler-drenaj-ve-icp-monitorizasyon-sistemi.jpg"
   }
 ]
