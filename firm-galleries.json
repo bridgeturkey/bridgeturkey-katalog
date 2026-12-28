@@ -70867,5 +70867,135 @@
         "source": "https://www.pergoletente.com.tr/galeri/"
       }
     ]
+  },
+  "afkar plastik ve kalip|afkar-tr.com": {
+    "kind": "project",
+    "source": "https://afkar-tr.com/",
+    "photos": [
+      {
+        "src": "https://afkar-tr.com/wp-content/uploads/2026/01/Afkar-Factory-Plastic-Inection-Machine-Line-1024x683.jpg",
+        "source": "https://afkar-tr.com/"
+      },
+      {
+        "src": "https://afkar-tr.com/wp-content/uploads/2026/01/DSC08410-1-1024x683.webp",
+        "source": "https://afkar-tr.com/"
+      },
+      {
+        "src": "https://afkar-tr.com/wp-content/uploads/2026/01/plastic-lotion-pumps-montage-line-in-afkar-factory.webp",
+        "source": "https://afkar-tr.com/"
+      },
+      {
+        "src": "https://afkar-tr.com/wp-content/uploads/2026/01/DSC08393-1-1536x1024.webp",
+        "source": "https://afkar-tr.com/"
+      },
+      {
+        "src": "https://afkar-tr.com/wp-content/uploads/2026/01/437257704_741878234443436_5995070892159520613_n.webp",
+        "source": "https://afkar-tr.com/"
+      },
+      {
+        "src": "https://afkar-tr.com/wp-content/uploads/2026/01/worker-preparing-plastic-pump-mold-to-montage-in-the-machine.jpg",
+        "source": "https://afkar-tr.com/"
+      }
+    ]
+  },
+  "elvanlar plastik|elvanlar.com.tr": {
+    "kind": "project",
+    "source": "https://elvanlar.com.tr/",
+    "photos": [
+      {
+        "src": "https://elvanlar.com.tr/wp-content/uploads/2024/10/turkiye_fabrika_img1.jpg",
+        "source": "https://elvanlar.com.tr/"
+      }
+    ]
+  },
+  "gorplast kalip|gorplast.com.tr": {
+    "kind": "product",
+    "source": "https://www.gorplast.com.tr/plastik-uretim",
+    "photos": [
+      {
+        "src": "https://www.gorplast.com.tr/Content/img/PlasticProduction/5_233926718.jpg",
+        "source": "https://www.gorplast.com.tr/plastik-uretim"
+      },
+      {
+        "src": "https://www.gorplast.com.tr/Content/img/PlasticProduction/6_233946796.jpg",
+        "source": "https://www.gorplast.com.tr/plastik-uretim"
+      },
+      {
+        "src": "https://www.gorplast.com.tr/Content/img/PlasticProduction/14_234020093.jpg",
+        "source": "https://www.gorplast.com.tr/plastik-uretim"
+      },
+      {
+        "src": "https://www.gorplast.com.tr/Content/img/PlasticProduction/12_234247499.jpg",
+        "source": "https://www.gorplast.com.tr/plastik-uretim"
+      },
+      {
+        "src": "https://www.gorplast.com.tr/Content/img/PlasticProduction/22_232255771.jpg",
+        "source": "https://www.gorplast.com.tr/plastik-uretim"
+      },
+      {
+        "src": "https://www.gorplast.com.tr/Content/img/Slider/2_234137514.jpg",
+        "source": "https://www.gorplast.com.tr/"
+      }
+    ]
+  },
+  "trakya makine kalip|trakyamakinakalip.com": {
+    "kind": "project",
+    "source": "https://trakyamakinakalip.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://trakyamakinakalip.com/img/g9-t.webp",
+        "source": "https://trakyamakinakalip.com/galeri.html"
+      },
+      {
+        "src": "https://trakyamakinakalip.com/img/svc-makine2.webp",
+        "source": "https://trakyamakinakalip.com/"
+      },
+      {
+        "src": "https://trakyamakinakalip.com/img/svc-kalip.webp",
+        "source": "https://trakyamakinakalip.com/"
+      },
+      {
+        "src": "https://trakyamakinakalip.com/img/svc-talasli3.webp",
+        "source": "https://trakyamakinakalip.com/"
+      },
+      {
+        "src": "https://trakyamakinakalip.com/img/svc-proje3.webp",
+        "source": "https://trakyamakinakalip.com/"
+      },
+      {
+        "src": "https://trakyamakinakalip.com/img/svc-cam.webp",
+        "source": "https://trakyamakinakalip.com/"
+      }
+    ]
+  },
+  "almina tekstil|alminatekstil.com.tr": {
+    "kind": "project",
+    "source": "https://alminatekstil.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://alminatekstil.com.tr/assets/img/gallery/atolye-02.webp",
+        "source": "https://alminatekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://alminatekstil.com.tr/assets/img/gallery/atolye-01.webp",
+        "source": "https://alminatekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://alminatekstil.com.tr/assets/img/gallery/atolye-04.webp",
+        "source": "https://alminatekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://alminatekstil.com.tr/assets/img/products/nakis-01.webp",
+        "source": "https://alminatekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://alminatekstil.com.tr/assets/img/products/nakis-07.webp",
+        "source": "https://alminatekstil.com.tr/galeri"
+      },
+      {
+        "src": "https://alminatekstil.com.tr/assets/img/patterns/desen-26.webp",
+        "source": "https://alminatekstil.com.tr/galeri"
+      }
+    ]
   }
 }

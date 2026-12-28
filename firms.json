@@ -59829,5 +59829,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.pergoletente.com.tr/wp-content/uploads/2024/06/pergola-sistemleri-1110x624.jpeg"
+  },
+  {
+    "name": "Afkar Plastik ve Kalıp",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar, 3. Organize Sanayi Bölgesi, 83326 No’lu Cad. No:3, Şehitkamil, Gaziantep",
+    "phone": "+90 342 235 47 79",
+    "email": "info@afkar-tr.com",
+    "website": "https://afkar-tr.com/",
+    "services": {
+      "tr": "Plastik pompa, kapak ve enjeksiyon kalıbı üretimi.",
+      "en": "Plastic pumps, caps and injection mould manufacturing.",
+      "sr": "Proizvodnja plastičnih pumpica, čepova i kalupa za brizganje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://afkar-tr.com/wp-content/uploads/2026/01/Afkar-Factory-Plastic-Inection-Machine-Line-1024x683.jpg"
+  },
+  {
+    "name": "Elvanlar Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kocaeli",
+    "district": "Çayırova",
+    "location": "Akse Mah. Fevzi Çakmak Cad. No:130, Çayırova, Kocaeli",
+    "phone": "+90 262 643 45 35",
+    "email": "info@elvanlar.com.tr",
+    "website": "https://elvanlar.com.tr/",
+    "services": {
+      "tr": "Plastik enjeksiyon parça ve kalıp üretimi.",
+      "en": "Plastic injection moulded parts and mould manufacturing.",
+      "sr": "Proizvodnja brizganih plastičnih delova i kalupa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elvanlar.com.tr/wp-content/uploads/2024/10/turkiye_fabrika_img1.jpg"
+  },
+  {
+    "name": "Gorplast Kalıp",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Maltepe Mah. Hastane Yolu Sok. No:1/3, Zeytinburnu, İstanbul",
+    "phone": "+90 212 544 77 44",
+    "email": "info@gorplast.com.tr",
+    "website": "https://www.gorplast.com.tr/",
+    "services": {
+      "tr": "Plastik ev gereçleri ve enjeksiyon kalıbı imalatı.",
+      "en": "Plastic household goods and injection mould production.",
+      "sr": "Proizvodnja plastičnih predmeta za domaćinstvo i kalupa za brizganje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gorplast.com.tr/Content/img/PlasticProduction/5_233926718.jpg"
+  },
+  {
+    "name": "Trakya Makine Kalıp",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Tekirdağ",
+    "district": "Muratlı",
+    "location": "İstiklal-Kurtpınar OSB Mah. Atatürk Cad. No:33/1, Muratlı, Tekirdağ",
+    "phone": "+90 545 493 87 60",
+    "email": "trakyamakinacnc@hotmail.com",
+    "website": "https://trakyamakinakalip.com/",
+    "services": {
+      "tr": "Makine ve kalıp imalatı, CNC talaşlı imalat.",
+      "en": "Machinery and mould manufacturing, CNC machining.",
+      "sr": "Proizvodnja mašina i kalupa, CNC obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://trakyamakinakalip.com/img/g9-t.webp"
+  },
+  {
+    "name": "Almina Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Kayseri OSB Mah. 15. Cad. No:7, Melikgazi, Kayseri",
+    "phone": "+90 352 235 80 90",
+    "email": "ahmet@alminatekstil.com.tr",
+    "website": "https://alminatekstil.com.tr/",
+    "services": {
+      "tr": "Kanepe, yatak ve ev tekstili kapitonesi, fason dikim.",
+      "en": "Quilting for sofas, mattresses and home textiles, contract sewing.",
+      "sr": "Prošivanje za sofe, dušeke i kućni tekstil, uslužno šivenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alminatekstil.com.tr/assets/img/gallery/atolye-02.webp"
   }
 ]
