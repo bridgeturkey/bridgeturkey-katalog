@@ -69441,5 +69441,141 @@
         "source": "https://beypinarotomasyon.com.tr/gallery"
       }
     ]
+  },
+  "duha plastik ambalaj|duhaplastikambalaj.com.tr": {
+    "kind": "product",
+    "source": "https://www.duhaplastikambalaj.com.tr/galeri/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.duhaplastikambalaj.com.tr/img/content/8dd596216f.jpg?interlace=1&fit=crop&dpr=1&s=a9025ed8918bcd3d5466d408c27dacfb",
+        "source": "https://www.duhaplastikambalaj.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://www.duhaplastikambalaj.com.tr/img/content/4b0e2defbb.jpeg?interlace=1&fit=crop&dpr=1&s=066bfee7fda83f6dc62d7b9a69f815d5",
+        "source": "https://www.duhaplastikambalaj.com.tr/galeri/foto-galeri"
+      }
+    ]
+  },
+  "aker otomatik kapi|seksiyonelkapikayseri.com.tr": {
+    "kind": "project",
+    "source": "https://seksiyonelkapikayseri.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://seksiyonelkapikayseri.com.tr/wp-content/uploads/2023/06/19.jpeg",
+        "source": "https://seksiyonelkapikayseri.com.tr/galeri/"
+      },
+      {
+        "src": "https://seksiyonelkapikayseri.com.tr/wp-content/uploads/2023/06/17.jpeg",
+        "source": "https://seksiyonelkapikayseri.com.tr/galeri/"
+      },
+      {
+        "src": "https://seksiyonelkapikayseri.com.tr/wp-content/uploads/2023/06/7.jpeg",
+        "source": "https://seksiyonelkapikayseri.com.tr/galeri/"
+      }
+    ]
+  },
+  "sym teknoloji|symkontrol.com.tr": {
+    "kind": "project",
+    "source": "https://symkontrol.com.tr/projeler.html",
+    "photos": [
+      {
+        "src": "https://symkontrol.com.tr/assets/img/projects/scada-kontrol-odasi.jpg",
+        "source": "https://symkontrol.com.tr/projeler.html"
+      },
+      {
+        "src": "https://symkontrol.com.tr/assets/img/projects/endustriyel-firin-saha.jpg",
+        "source": "https://symkontrol.com.tr/projeler.html"
+      },
+      {
+        "src": "https://symkontrol.com.tr/assets/img/projects/scada-izleme-merkezi.jpg",
+        "source": "https://symkontrol.com.tr/projeler.html"
+      },
+      {
+        "src": "https://symkontrol.com.tr/assets/img/projects/pano-devreye-alma.jpg",
+        "source": "https://symkontrol.com.tr/projeler.html"
+      },
+      {
+        "src": "https://symkontrol.com.tr/assets/img/projects/endustriyel-pano-saha.jpg",
+        "source": "https://symkontrol.com.tr/projeler.html"
+      }
+    ]
+  },
+  "saydam hali|saydamcarpet.com": {
+    "kind": "product",
+    "source": "https://saydamcarpet.com/",
+    "photos": [
+      {
+        "src": "https://saydamcarpet.com/pictures/resim/4813618.jpg",
+        "source": "https://saydamcarpet.com/"
+      },
+      {
+        "src": "https://saydamcarpet.com/pictures/resim/slider1905597.jpg",
+        "source": "https://saydamcarpet.com/"
+      },
+      {
+        "src": "https://saydamcarpet.com/pictures/resim/slider3901310.jpg",
+        "source": "https://saydamcarpet.com/"
+      },
+      {
+        "src": "https://saydamcarpet.com/pictures/resim/1248235.jpg",
+        "source": "https://saydamcarpet.com/"
+      },
+      {
+        "src": "https://saydamcarpet.com/pictures/resim/3565951.jpg",
+        "source": "https://saydamcarpet.com/"
+      },
+      {
+        "src": "https://saydamcarpet.com/pictures/resim/10356961.jpg",
+        "source": "https://saydamcarpet.com/"
+      }
+    ]
+  },
+  "diriler makina|diriler.com": {
+    "kind": "project",
+    "source": "https://diriler.com/galeri/imalat-gorselleri-1.html",
+    "photos": [
+      {
+        "src": "https://diriler.com/upload/galeri/temp/galeri-73976_h900.jpg",
+        "source": "https://diriler.com/galeri/imalat-gorselleri-1.html"
+      },
+      {
+        "src": "https://diriler.com/upload/galeri/temp/galeri-584201_h900.jpg",
+        "source": "https://diriler.com/galeri/imalat-gorselleri-1.html"
+      },
+      {
+        "src": "https://diriler.com/upload/galeri/temp/galeri-192999_h900.jpg",
+        "source": "https://diriler.com/galeri/imalat-gorselleri-1.html"
+      },
+      {
+        "src": "https://diriler.com/upload/galeri/temp/galeri-998086_h900.jpg",
+        "source": "https://diriler.com/galeri/imalat-gorselleri-1.html"
+      },
+      {
+        "src": "https://diriler.com/upload/galeri/temp/galeri-431015_h900.jpg",
+        "source": "https://diriler.com/galeri/imalat-gorselleri-1.html"
+      },
+      {
+        "src": "https://diriler.com/upload/galeri/temp/fuardan-goruntuler-135738_h900.jpg",
+        "source": "https://diriler.com/galeri/fuardan-goruntuler-2.html"
+      }
+    ]
+  },
+  "ecopipe plastik|ecopipeplast.com": {
+    "kind": "product",
+    "source": "https://ecopipeplast.com/",
+    "photos": [
+      {
+        "src": "https://ecopipeplast.com/uploads/media/2026/04/media_69e0d86341db31.64489973.jpg",
+        "source": "https://ecopipeplast.com/"
+      },
+      {
+        "src": "https://ecopipeplast.com/assets/images/s3.jpg",
+        "source": "https://ecopipeplast.com/"
+      },
+      {
+        "src": "https://ecopipeplast.com/assets/images/s6.jpg",
+        "source": "https://ecopipeplast.com/"
+      }
+    ]
   }
 }

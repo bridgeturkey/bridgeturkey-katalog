@@ -58609,5 +58609,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://beypinarotomasyon.com.tr/public/uploads/banner_gallery.jpg"
+  },
+  {
+    "name": "Duha Plastik Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Eskişehir",
+    "district": "",
+    "location": "75. Yıl Mah. Esnaflar Sitesi G Blok No:44, Eskişehir",
+    "phone": "+90 507 819 42 43",
+    "email": "duhaamb@hotmail.com",
+    "website": "https://www.duhaplastikambalaj.com.tr/",
+    "services": {
+      "tr": "Plastik ambalaj, naylon torba, koruyucu film ve palet örtüleri.",
+      "en": "Plastic packaging, bags, protective films and pallet covers.",
+      "sr": "Plastična ambalaža, kese, zaštitne folije i prekrivači za palete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.duhaplastikambalaj.com.tr/img/content/8dd596216f.jpg?interlace=1&fit=crop&dpr=1&s=a9025ed8918bcd3d5466d408c27dacfb"
+  },
+  {
+    "name": "Aker Otomatik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 12. Cad. No:10/A, Melikgazi, Kayseri",
+    "phone": "+90 553 393 73 20",
+    "email": "akerotomatikkapi@gmail.com",
+    "website": "https://seksiyonelkapikayseri.com.tr/",
+    "services": {
+      "tr": "Seksiyonel sanayi ve garaj kapıları, kepenk ve otomatik kapı sistemleri.",
+      "en": "Sectional industrial and garage doors, shutters and automatic door systems.",
+      "sr": "Segmentna industrijska i garažna vrata, roletne i automatska vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://seksiyonelkapikayseri.com.tr/wp-content/uploads/2023/06/19.jpeg"
+  },
+  {
+    "name": "SYM Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "İçmeler Mah. Verna Plaza, Yeşilyuva Sok. No:1 Kat:5 D:137, Tuzla, İstanbul",
+    "phone": "+90 530 766 60 57",
+    "email": "info@symteknoloji.com.tr",
+    "website": "https://symkontrol.com.tr/",
+    "services": {
+      "tr": "Endüstriyel yazılım, PLC, SCADA ve dijital izleme çözümleri.",
+      "en": "Industrial software, PLC, SCADA and digital monitoring solutions.",
+      "sr": "Industrijski softver, PLC, SCADA i digitalni nadzor."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://symkontrol.com.tr/assets/img/projects/scada-kontrol-odasi.jpg"
+  },
+  {
+    "name": "Saydam Halı",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Gaziantep",
+    "district": "",
+    "location": "5. Organize Sanayi Bölgesi 83532 Nolu Cad. No:7, Başpınar, Gaziantep",
+    "phone": "+90 342 337 32 99",
+    "email": "info@saydamcarpet.com",
+    "website": "https://saydamcarpet.com/",
+    "services": {
+      "tr": "Halı, yolluk, paspas ve seccade üretimi.",
+      "en": "Carpet, runner, mat and prayer rug manufacturing.",
+      "sr": "Proizvodnja tepiha, staza, otirača i molitvenih prostirki."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://saydamcarpet.com/pictures/resim/4813618.jpg"
+  },
+  {
+    "name": "Diriler Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Gaziantep",
+    "district": "",
+    "location": "Örnek Sanayi Sitesi 60012 Nolu Cad. No:11, Gaziantep",
+    "phone": "+90 342 235 15 55",
+    "email": "diriler@diriler.com.tr",
+    "website": "https://diriler.com/",
+    "services": {
+      "tr": "Halı konfeksiyon makineleri ve üretim hatları imalatı.",
+      "en": "Manufacture of carpet finishing machines and production lines.",
+      "sr": "Proizvodnja mašina za završnu obradu tepiha i proizvodnih linija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://diriler.com/upload/galeri/temp/galeri-73976_h900.jpg"
+  },
+  {
+    "name": "Ecopipe Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "İmişehir OSB, Sultan Alparslan Blv. 2002. Cad. No:22, Odunpazarı, Eskişehir",
+    "phone": "+90 532 371 75 59",
+    "email": "satis@ecopipeplast.com",
+    "website": "https://ecopipeplast.com/",
+    "services": {
+      "tr": "PE100 boru ve yatay sondaj ekipmanları imalatı.",
+      "en": "Manufacture of PE100 pipes and horizontal drilling equipment.",
+      "sr": "Proizvodnja PE100 cevi i opreme za horizontalno bušenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ecopipeplast.com/uploads/media/2026/04/media_69e0d86341db31.64489973.jpg"
   }
 ]
