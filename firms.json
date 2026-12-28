@@ -58849,5 +58849,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.mostreklam.com/mostco/uploads/most-reklam-tabela-tasarim-akcakoca-duzce-neler-yapiyoruz.webp"
+  },
+  {
+    "name": "Karaoğlu Cerrahi Aletler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "İstiklal Mah. İlkadım Sanayi Sitesi 58. Sok. No:77, Tekkeköy, Samsun",
+    "phone": "+90 362 238 61 04",
+    "email": "info@karaoglucerrahi.com.tr",
+    "website": "https://www.karaoglucerrahi.com.tr/",
+    "services": {
+      "tr": "Cerrahi el aletleri ve sterilizasyon konteynerleri üretimi.",
+      "en": "Manufacture of surgical hand instruments and sterilization containers.",
+      "sr": "Proizvodnja hirurških ručnih instrumenata i sterilizacionih kontejnera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karaoglucerrahi.com.tr/images/content/actual/Steril-Konteyner.jpg"
+  },
+  {
+    "name": "Oluşum Cerrahi Aletler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Köprübaşı Mah. Selanik Cad. No:255, Aşmek Sanayi Sitesi, Tekkeköy, Samsun",
+    "phone": "+90 362 264 81 97",
+    "email": "bilgi@olusumcerrahi.com",
+    "website": "https://www.olusumcerrahi.com/",
+    "services": {
+      "tr": "Cerrahi el aletleri, steril konteyner ve metal sepet üretimi.",
+      "en": "Manufacture of surgical hand instruments, sterile containers and metal baskets.",
+      "sr": "Proizvodnja hirurških instrumenata, sterilnih kontejnera i metalnih korpi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.olusumcerrahi.com/kullanici/tema/olusum/gorunum/assets/img/urunler/1.png"
+  },
+  {
+    "name": "Ankara Tarım · Un Fabrikası",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kırşehir",
+    "district": "",
+    "location": "Ortaköy Yolu 7. km, Kırşehir",
+    "phone": "+90 386 272 10 12",
+    "email": "mail@ankaratarim.com.tr",
+    "website": "https://ankaratarim.com.tr/",
+    "services": {
+      "tr": "Un üretimi, taş değirmen ve paketleme tesisi.",
+      "en": "Flour production, stone milling and packaging facility.",
+      "sr": "Proizvodnja brašna, mlevenje na kamenu i pakovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ankaratarim.com.tr/img/fabrika/8.jpg"
+  },
+  {
+    "name": "GN Elektroteknik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kocaeli",
+    "district": "Başiskele",
+    "location": "Barbaros Mah. Tuğra Sok. No:8/A, Başiskele, Kocaeli",
+    "phone": "+90 262 503 97 44",
+    "email": "info@gnelektroteknik.com",
+    "website": "https://www.gnelektroteknik.com/",
+    "services": {
+      "tr": "Elektrik panosu imalatı, montajı ve elektrik malzemeleri tedariği.",
+      "en": "Electrical panel manufacturing, installation and supply of electrical materials.",
+      "sr": "Proizvodnja i montaža električnih ormara i snabdevanje elektromaterijalom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gnelektroteknik.com/wp-content/uploads/2022/05/hakkimizda-8-495x400.jpeg"
+  },
+  {
+    "name": "Sistem Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Sanayi Mah. 60030 Nolu Cad. No:45/1, Şehitkamil, Gaziantep",
+    "phone": "+90 532 578 30 71",
+    "email": "info@sistem-sogutma.com",
+    "website": "https://sistem-sogutma.com/",
+    "services": {
+      "tr": "Endüstriyel soğutma ve mutfak ekipmanları, servis ve teşhir reyonları.",
+      "en": "Commercial refrigeration and kitchen equipment, service and display counters.",
+      "sr": "Industrijska rashladna i kuhinjska oprema, servisne i izložbene vitrine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sistem-sogutma.com/resimler/240-firmanizi-br-dijital-dunyaya-br-span-acin.-span.webp"
+  },
+  {
+    "name": "Cemax Endüstriyel",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Sanayi Mah. 60060 Nolu Cad. No:9, Şehitkamil, Gaziantep",
+    "phone": "+90 545 643 27 27",
+    "email": "info@cemaxendustriyel.com",
+    "website": "https://www.cemaxendustriyel.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, açık büfe, pişirme ve soğutma üniteleri.",
+      "en": "Commercial kitchen equipment, buffet, cooking and refrigeration units.",
+      "sr": "Oprema za profesionalne kuhinje, bifei, uređaji za kuvanje i hlađenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cemaxendustriyel.com/Uploads/Referans/3.jpg"
   }
 ]

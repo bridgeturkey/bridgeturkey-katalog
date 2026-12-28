@@ -69709,5 +69709,129 @@
         "source": "https://www.mostreklam.com/akcakoca-duzce/ozel-projeler-tasarim-montaj-akcakoca-duzce/"
       }
     ]
+  },
+  "karaoglu cerrahi aletler|karaoglucerrahi.com.tr": {
+    "kind": "product",
+    "source": "https://www.karaoglucerrahi.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.karaoglucerrahi.com.tr/images/content/actual/Steril-Konteyner.jpg",
+        "source": "https://www.karaoglucerrahi.com.tr/"
+      },
+      {
+        "src": "https://www.karaoglucerrahi.com.tr/images/content/actual/DSCF7698.jpg",
+        "source": "https://www.karaoglucerrahi.com.tr/"
+      },
+      {
+        "src": "https://www.karaoglucerrahi.com.tr/images/content/actual/DSCF7663.jpg",
+        "source": "https://www.karaoglucerrahi.com.tr/"
+      },
+      {
+        "src": "https://www.karaoglucerrahi.com.tr/images/content/actual/DSCF7223.jpg",
+        "source": "https://www.karaoglucerrahi.com.tr/"
+      },
+      {
+        "src": "https://www.karaoglucerrahi.com.tr/images/content/actual/DSCF8092.jpg",
+        "source": "https://www.karaoglucerrahi.com.tr/"
+      }
+    ]
+  },
+  "olusum cerrahi aletler|olusumcerrahi.com": {
+    "kind": "product",
+    "source": "https://www.olusumcerrahi.com/",
+    "photos": [
+      {
+        "src": "https://www.olusumcerrahi.com/kullanici/tema/olusum/gorunum/assets/img/urunler/1.png",
+        "source": "https://www.olusumcerrahi.com/"
+      },
+      {
+        "src": "https://www.olusumcerrahi.com/kullanici/icerik/icerik_resimleri/86980_w1000-3e1f4.png",
+        "source": "https://www.olusumcerrahi.com/"
+      },
+      {
+        "src": "https://www.olusumcerrahi.com/kullanici/icerik/icerik_resimleri/5192d_w1000-cbf47.png",
+        "source": "https://www.olusumcerrahi.com/"
+      }
+    ]
+  },
+  "ankara tarim · un fabrikasi|ankaratarim.com.tr": {
+    "kind": "project",
+    "source": "https://ankaratarim.com.tr/UnFabrika/",
+    "photos": [
+      {
+        "src": "https://ankaratarim.com.tr/img/fabrika/8.jpg",
+        "source": "https://ankaratarim.com.tr/UnFabrika/"
+      },
+      {
+        "src": "https://ankaratarim.com.tr/img/fabrika/9.jpg",
+        "source": "https://ankaratarim.com.tr/UnFabrika/"
+      },
+      {
+        "src": "https://ankaratarim.com.tr/img/fabrika/10.jpg",
+        "source": "https://ankaratarim.com.tr/UnFabrika/"
+      },
+      {
+        "src": "https://ankaratarim.com.tr/img/fabrika/11.jpg",
+        "source": "https://ankaratarim.com.tr/UnFabrika/"
+      }
+    ]
+  },
+  "gn elektroteknik|gnelektroteknik.com": {
+    "kind": "project",
+    "source": "https://www.gnelektroteknik.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.gnelektroteknik.com/wp-content/uploads/2022/05/hakkimizda-8-495x400.jpeg",
+        "source": "https://www.gnelektroteknik.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.gnelektroteknik.com/wp-content/uploads/2022/05/hakkimizda-3-495x400.jpeg",
+        "source": "https://www.gnelektroteknik.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.gnelektroteknik.com/wp-content/uploads/2022/05/hakkimizda-1-495x400.jpeg",
+        "source": "https://www.gnelektroteknik.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.gnelektroteknik.com/wp-content/uploads/2022/05/hakkimizda-5-495x400.jpeg",
+        "source": "https://www.gnelektroteknik.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.gnelektroteknik.com/wp-content/uploads/2022/05/hakkimizda-7-495x400.jpeg",
+        "source": "https://www.gnelektroteknik.com/hakkimizda/"
+      }
+    ]
+  },
+  "sistem sogutma|sistem-sogutma.com": {
+    "kind": "project",
+    "source": "https://sistem-sogutma.com/",
+    "photos": [
+      {
+        "src": "https://sistem-sogutma.com/resimler/240-firmanizi-br-dijital-dunyaya-br-span-acin.-span.webp",
+        "source": "https://sistem-sogutma.com/"
+      }
+    ]
+  },
+  "cemax endustriyel|cemaxendustriyel.com": {
+    "kind": "project",
+    "source": "https://www.cemaxendustriyel.com/referanslar",
+    "photos": [
+      {
+        "src": "https://www.cemaxendustriyel.com/Uploads/Referans/3.jpg",
+        "source": "https://www.cemaxendustriyel.com/referanslar"
+      },
+      {
+        "src": "https://www.cemaxendustriyel.com/Uploads/Referans/1.jpg",
+        "source": "https://www.cemaxendustriyel.com/referanslar"
+      },
+      {
+        "src": "https://www.cemaxendustriyel.com/Uploads/Referans/2.jpg",
+        "source": "https://www.cemaxendustriyel.com/referanslar"
+      },
+      {
+        "src": "https://www.cemaxendustriyel.com/Uploads/Referans/4.jpg",
+        "source": "https://www.cemaxendustriyel.com/referanslar"
+      }
+    ]
   }
 }
