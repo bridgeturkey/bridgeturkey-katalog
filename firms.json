@@ -57609,5 +57609,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://formasreklam.com/proje-medya/video-04-kapak.webp"
+  },
+  {
+    "name": "Eymaksan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Zeytinli Mah. Turhan Cemal Beriker Blv. No:685, Seyhan, Adana",
+    "phone": "+90 532 582 35 92",
+    "email": "info@eymaksanotomotiv.com",
+    "website": "https://eymaksanotomotiv.com/",
+    "services": {
+      "tr": "Otomotiv ve makine yedek parçaları, metal işleme ve üretim.",
+      "en": "Automotive and machinery spare parts, metal processing and manufacturing.",
+      "sr": "Rezervni delovi za vozila i mašine, obrada metala i proizvodnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eymaksanotomotiv.com/views/theme/site/images/gallery/kurumsal.jpg"
+  },
+  {
+    "name": "Tekmaksan Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Ova Mah. 44374 Sok. Modern Sanayi Sitesi B Blok No:5/L, Seyhan, Adana",
+    "phone": "+90 322 429 00 06",
+    "email": "info@tekmaksanmuhendislik.com.tr",
+    "website": "https://tekmaksanmuhendislik.com.tr/",
+    "services": {
+      "tr": "Endüstriyel türbin, yedek parça ve talaşlı imalat; bakım ve onarım.",
+      "en": "Industrial turbine and spare part machining; maintenance and repair.",
+      "sr": "Mašinska obrada industrijskih turbina i rezervnih delova; održavanje i popravka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tekmaksanmuhendislik.com.tr/media/2026/10/ce03a8c7-81f2-4086-ad85-68759f3dddb3-960.webp"
+  },
+  {
+    "name": "Mustafa Şahin Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Yeşiloba Mah. 46075 Sok., Seyhan, Adana",
+    "phone": "+90 532 209 65 01",
+    "email": "",
+    "website": "https://mustafasahinotomotiv.com/",
+    "services": {
+      "tr": "Çıkma otomotiv yedek parçaları ve kaporta aksamı tedariği.",
+      "en": "Used automotive spare parts and body component supply.",
+      "sr": "Snabdevanje polovnim rezervnim delovima i delovima karoserije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mustafasahinotomotiv.com/panel/uploads/banner_1773572247_banner1.png"
+  },
+  {
+    "name": "Genç Sırdaş Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Mardin",
+    "district": "Kızıltepe",
+    "location": "Yukarıazıklı OSB Mah. OSB 40 Sok. No:3, Kızıltepe, Mardin",
+    "phone": "+90 534 590 07 02",
+    "email": "info@gencsirdasplastik.com",
+    "website": "https://gencsirdasplastik.com/",
+    "services": {
+      "tr": "Plastik geri dönüşümü; PP, PS ve PE granül imalatı ve satışı.",
+      "en": "Plastic recycling; PP, PS and PE granule production and sales.",
+      "sr": "Reciklaža plastike; proizvodnja i prodaja PP, PS i PE granula."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gencsirdasplastik.com/upload/galeri/1.jpg"
+  },
+  {
+    "name": "Turfan Tarımsal",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Doğancı Köyü Merkez Mah. Kanal Sok. No:1, Merkez, Bolu",
+    "phone": "+90 374 253 45 45",
+    "email": "fabrika@turfantarimsal.com",
+    "website": "https://www.turfantarimsal.com/",
+    "services": {
+      "tr": "Dondurulmuş patates üretimi ve paketleme.",
+      "en": "Frozen potato production and packaging.",
+      "sr": "Proizvodnja i pakovanje smrznutog krompira."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.turfantarimsal.com/wp-content/uploads/2022/11/turfan-tarimsal-uretim-ve-pazarlama-anonim-sirketi-bolu-ili-dondurulmus-patates-fabrikasi-1024x576.jpg"
   }
 ]
