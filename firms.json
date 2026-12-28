@@ -57709,5 +57709,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.turfantarimsal.com/wp-content/uploads/2022/11/turfan-tarimsal-uretim-ve-pazarlama-anonim-sirketi-bolu-ili-dondurulmus-patates-fabrikasi-1024x576.jpg"
+  },
+  {
+    "name": "Zeplin Car · Cizre",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Şırnak",
+    "district": "Cizre",
+    "location": "Yafes Mah. Hızır Cad. No:12/D, Cizre, Şırnak",
+    "phone": "+90 544 853 00 01",
+    "email": "cizrerent@gmail.com",
+    "website": "https://www.cizrerentacar.com/",
+    "services": {
+      "tr": "Günlük, haftalık, aylık ve filo araç kiralama; Cizre ofisi.",
+      "en": "Daily, weekly, monthly and fleet car rental; Cizre office.",
+      "sr": "Dnevno, nedeljno, mesečno i flotno iznajmljivanje vozila; kancelarija u Cizreu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cizrerentacar.com/images/banner/ac09327e7abf6cc444d4410c461b15e8.jpg"
+  },
+  {
+    "name": "Vanaca Grup Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "İzmit, Kocaeli",
+    "phone": "+90 262 311 08 63",
+    "email": "info@vanacagrup.com",
+    "website": "https://vanacagrup.com/",
+    "services": {
+      "tr": "Medikal malzeme, hasta yatağı ve revir ekipmanları tedariği.",
+      "en": "Supply of medical materials, patient beds and infirmary equipment.",
+      "sr": "Snabdevanje medicinskim materijalom, bolničkim krevetima i opremom za ambulante."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vanacagrup.com/wp-content/uploads/2020/10/vanaca-hasta-yatagi-deri-kaplama1.jpeg"
+  },
+  {
+    "name": "Özdoğan Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Konya",
+    "district": "",
+    "location": "Konya",
+    "phone": "+90 537 792 14 73",
+    "email": "ozdoganbranda@hotmail.com",
+    "website": "https://ozdoganbranda.com/",
+    "services": {
+      "tr": "Tente, branda, dış mekân kapama sistemleri ve araç çadırı uygulamaları.",
+      "en": "Awning, tarpaulin, outdoor enclosure and vehicle cover installations.",
+      "sr": "Tende, cerade, sistemi zatvaranja spoljašnjih prostora i pokrivači za vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozdoganbranda.com/ozdogan/urun/pergole/tente-pergole-tente08.jpg"
+  },
+  {
+    "name": "Ahmet Polat Yapı Malzemeleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Erzurum",
+    "district": "Aziziye",
+    "location": "OSB Bölgesi Ek OSB Alanı No:2, Aziziye, Erzurum",
+    "phone": "+90 442 238 08 08",
+    "email": "",
+    "website": "https://ahmetpolat.com.tr/",
+    "services": {
+      "tr": "Seramik ve ısı yalıtım aksesuarları, yalıtım dübelleri ve elektrik buat kasaları üretimi.",
+      "en": "Manufacturing of ceramic and insulation accessories, insulation plugs and electrical junction boxes.",
+      "sr": "Proizvodnja pribora za keramiku i izolaciju, izolacionih tipli i električnih razvodnih kutija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ahmetpolat.com.tr/medya/ieqmVtVHszcY-480.webp"
+  },
+  {
+    "name": "Yakamoz Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Giresun",
+    "district": "Merkez",
+    "location": "Batlama Sanayi Cad. Yılmaz Sok. No:50/1, Merkez, Giresun",
+    "phone": "+90 454 999 16 15",
+    "email": "guneyekrem093@gmail.com",
+    "website": "https://www.yakamoznakliyat.com/",
+    "services": {
+      "tr": "Evden eve, şehirlerarası, parça eşya ve ofis taşımacılığı; depolama.",
+      "en": "Household, intercity, part-load personal goods and office removals; storage.",
+      "sr": "Selidbe domaćinstava, međugradski prevoz, delimične pošiljke i selidbe kancelarija; skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yakamoznakliyat.com/assets/kamyon-yakamoz-CtdDTev-.webp"
+  },
+  {
+    "name": "Sevnak Uluslararası Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Çatalca",
+    "location": "Çatalca, İstanbul",
+    "phone": "+90 212 853 50 40",
+    "email": "info@sevnak.com.tr",
+    "website": "https://sevnak.com.tr/",
+    "services": {
+      "tr": "Uluslararası karayolu taşımacılığı, ekspres minivan ve depolama hizmetleri.",
+      "en": "International road freight, express minivan transport and storage services.",
+      "sr": "Međunarodni drumski teretni prevoz, ekspres minivan prevoz i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sevnak.com.tr/img/sevnak-foto/sevnak_foto13.jpg"
   }
 ]

@@ -68503,5 +68503,137 @@
         "source": "https://www.turfantarimsal.com/uretim/"
       }
     ]
+  },
+  "zeplin car · cizre|cizrerentacar.com": {
+    "kind": "project",
+    "source": "https://www.cizrerentacar.com/",
+    "photos": [
+      {
+        "src": "https://www.cizrerentacar.com/images/banner/ac09327e7abf6cc444d4410c461b15e8.jpg",
+        "source": "https://www.cizrerentacar.com/"
+      },
+      {
+        "src": "https://www.cizrerentacar.com/images/banner/d00177787ebd95163c7c89d58b373bb5.jpg",
+        "source": "https://www.cizrerentacar.com/"
+      }
+    ]
+  },
+  "vanaca grup medikal|vanacagrup.com": {
+    "kind": "product",
+    "source": "https://vanacagrup.com/",
+    "photos": [
+      {
+        "src": "https://vanacagrup.com/wp-content/uploads/2020/10/vanaca-hasta-yatagi-deri-kaplama1.jpeg",
+        "source": "https://vanacagrup.com/"
+      },
+      {
+        "src": "https://vanacagrup.com/wp-content/uploads/2020/02/vanaca-revir-demirbas-urunleri-1030x580.jpg",
+        "source": "https://vanacagrup.com/"
+      }
+    ]
+  },
+  "ozdogan branda|ozdoganbranda.com": {
+    "kind": "project",
+    "source": "https://ozdoganbranda.com/",
+    "photos": [
+      {
+        "src": "https://ozdoganbranda.com/ozdogan/urun/pergole/tente-pergole-tente08.jpg",
+        "source": "https://ozdoganbranda.com/"
+      },
+      {
+        "src": "https://ozdoganbranda.com/ozdogan/urun/garden/kislik-kapatma-tente01.jpg",
+        "source": "https://ozdoganbranda.com/"
+      },
+      {
+        "src": "https://ozdoganbranda.com/ozdogan/urun/kartal/kartal-tente06.jpg",
+        "source": "https://ozdoganbranda.com/"
+      },
+      {
+        "src": "https://ozdoganbranda.com/ozdogan/urun/mafsal/mafsalli-tente10.jpg",
+        "source": "https://ozdoganbranda.com/"
+      },
+      {
+        "src": "https://ozdoganbranda.com/ozdogan/urun/kamyonet/kamyonet-tentesi04.jpg",
+        "source": "https://ozdoganbranda.com/"
+      }
+    ]
+  },
+  "ahmet polat yapi malzemeleri|ahmetpolat.com.tr": {
+    "kind": "product",
+    "source": "https://ahmetpolat.com.tr/",
+    "photos": [
+      {
+        "src": "https://ahmetpolat.com.tr/medya/ieqmVtVHszcY-480.webp",
+        "source": "https://ahmetpolat.com.tr/"
+      },
+      {
+        "src": "https://ahmetpolat.com.tr/medya/1sFQ66nEnhuv-480.webp",
+        "source": "https://ahmetpolat.com.tr/"
+      },
+      {
+        "src": "https://ahmetpolat.com.tr/medya/me0Djhm8obXA-480.webp",
+        "source": "https://ahmetpolat.com.tr/"
+      },
+      {
+        "src": "https://ahmetpolat.com.tr/medya/62-7WQ7Z_jq5-480.webp",
+        "source": "https://ahmetpolat.com.tr/"
+      },
+      {
+        "src": "https://ahmetpolat.com.tr/medya/MS9Du2ekiEPj-480.webp",
+        "source": "https://ahmetpolat.com.tr/"
+      }
+    ]
+  },
+  "yakamoz nakliyat|yakamoznakliyat.com": {
+    "kind": "project",
+    "source": "https://www.yakamoznakliyat.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.yakamoznakliyat.com/assets/kamyon-yakamoz-CtdDTev-.webp",
+        "source": "https://www.yakamoznakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.yakamoznakliyat.com/assets/asansor-sokak-D9eIvBKj.webp",
+        "source": "https://www.yakamoznakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.yakamoznakliyat.com/assets/ig25-fE2MXyLM.webp",
+        "source": "https://www.yakamoznakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.yakamoznakliyat.com/assets/ig30-BJySAXUG.webp",
+        "source": "https://www.yakamoznakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.yakamoznakliyat.com/assets/ig33-CCzcqnLb.webp",
+        "source": "https://www.yakamoznakliyat.com/galeri"
+      },
+      {
+        "src": "https://www.yakamoznakliyat.com/assets/ig57-C5GO8b47.webp",
+        "source": "https://www.yakamoznakliyat.com/galeri"
+      }
+    ]
+  },
+  "sevnak uluslararasi tasimacilik|sevnak.com.tr": {
+    "kind": "project",
+    "source": "https://sevnak.com.tr/",
+    "photos": [
+      {
+        "src": "https://sevnak.com.tr/img/sevnak-foto/sevnak_foto13.jpg",
+        "source": "https://sevnak.com.tr/"
+      },
+      {
+        "src": "https://sevnak.com.tr/img/sevnak-foto/sevnak_foto04.jpg",
+        "source": "https://sevnak.com.tr/hakkimizda/hakkimizda.html"
+      },
+      {
+        "src": "https://sevnak.com.tr/img/sevnak-foto/sevnak_foto07.jpg",
+        "source": "https://sevnak.com.tr/"
+      },
+      {
+        "src": "https://sevnak.com.tr/img/sevnak-foto/sevnak_foto12.jpg",
+        "source": "https://sevnak.com.tr/"
+      }
+    ]
   }
 }
