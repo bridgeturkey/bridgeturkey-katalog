@@ -58029,5 +58029,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://atismachinery.com/depo/urunler/fabrika/fabrika_ici_zNzU.jpg"
+  },
+  {
+    "name": "Geotek Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Eskişehir Yolu Alcı OSB 2014. Cad. No:11, Sincan, Ankara",
+    "phone": "+90 312 395 98 52",
+    "email": "info@geotekmedikal.com",
+    "website": "https://geotekmedical.com/",
+    "services": {
+      "tr": "Biyopsi ve üroloji alanlarında medikal sarf malzemesi üretimi.",
+      "en": "Medical consumables manufacturing for biopsy and urology.",
+      "sr": "Proizvodnja medicinskog potrošnog materijala za biopsiju i urologiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://geotekmedical.com/wp-content/uploads/2025/01/products-trus-biopsy-kit.webp"
+  },
+  {
+    "name": "Masel Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Duraliler Mah. 4603. Sok. No:19, Kepez, Antalya",
+    "phone": "+90 535 695 87 44",
+    "email": "info@maselotomasyon.com",
+    "website": "https://maselotomasyon.com/",
+    "services": {
+      "tr": "Otomatik fotoselli ve kayar kapı sistemleri, üretim, montaj ve bakım.",
+      "en": "Automatic sensor-operated and sliding door systems, manufacturing, installation and maintenance.",
+      "sr": "Automatska senzorska i klizna vrata, proizvodnja, montaža i održavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://maselotomasyon.com/wp-content/uploads/2025/12/Sekil-1.jpg"
+  },
+  {
+    "name": "GMT Isıtma Soğutma",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Sam Mah. 66012 No’lu Cad. No:85/4, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 51 11",
+    "email": "info@gmtisitmasogutma.com.tr",
+    "website": "https://gmtisitmasogutma.com/",
+    "services": {
+      "tr": "Endüstriyel soğutma grupları ve pano kliması üretimi, montaj ve bakım.",
+      "en": "Industrial chillers and panel cooling systems, manufacturing, installation and maintenance.",
+      "sr": "Industrijski čileri i sistemi hlađenja elektroormara, proizvodnja, montaža i održavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gmtisitmasogutma.com/uploads/images/f1036445fd20ea8d70899df09a5c35ce99ec51e9_3.jpeg"
+  },
+  {
+    "name": "Eravcı Metal ve İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Esenkent Mah. Yücesoy Sok. No:36, Dudullu, Ümraniye, İstanbul",
+    "phone": "+90 216 466 74 26",
+    "email": "info@eravcimetal.com.tr",
+    "website": "https://www.eravcimetal.com/",
+    "services": {
+      "tr": "Endüstriyel söküm, yapım, onarım ve restorasyon hizmetleri.",
+      "en": "Industrial dismantling, construction, repair and restoration services.",
+      "sr": "Industrijska demontaža, gradnja, popravka i restauracija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.eravcimetal.com/picture/2405202214295173319.jpg"
+  },
+  {
+    "name": "Aresa Kimya",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "2. OSB 83225 No’lu Cad. No:11, Şehitkamil, Gaziantep",
+    "phone": "+90 342 290 34 98",
+    "email": "info@aresakimya.com",
+    "website": "https://aresakimya.com/",
+    "services": {
+      "tr": "Gıda sanayisi için aroma ve çeşni üretimi.",
+      "en": "Flavouring and seasoning manufacturing for the food industry.",
+      "sr": "Proizvodnja aroma i začina za prehrambenu industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aresakimya.com/assets/site-img/fuar-worldfood-2025.jpg"
   }
 ]

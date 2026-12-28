@@ -68843,5 +68843,95 @@
         "source": "https://atismachinery.com/galeri"
       }
     ]
+  },
+  "geotek medikal|geotekmedical.com": {
+    "kind": "product",
+    "source": "https://geotekmedical.com/",
+    "photos": [
+      {
+        "src": "https://geotekmedical.com/wp-content/uploads/2025/01/products-trus-biopsy-kit.webp",
+        "source": "https://geotekmedical.com/"
+      },
+      {
+        "src": "https://geotekmedical.com/wp-content/uploads/2025/01/products-estacore-automatic-biopsy-needle.png",
+        "source": "https://geotekmedical.com/"
+      },
+      {
+        "src": "https://geotekmedical.com/wp-content/uploads/2026/07/products-double-j-ureteral-stent-set.webp",
+        "source": "https://geotekmedical.com/"
+      },
+      {
+        "src": "https://geotekmedical.com/wp-content/uploads/2026/07/products-percutaneous-nephrostomy-set.webp",
+        "source": "https://geotekmedical.com/"
+      }
+    ]
+  },
+  "masel otomasyon|maselotomasyon.com": {
+    "kind": "project",
+    "source": "https://maselotomasyon.com/projects/otomatik-kapi-sistemleri/",
+    "photos": [
+      {
+        "src": "https://maselotomasyon.com/wp-content/uploads/2025/12/Sekil-1.jpg",
+        "source": "https://maselotomasyon.com/projects/otomatik-kapi-sistemleri/"
+      },
+      {
+        "src": "https://maselotomasyon.com/wp-content/uploads/2025/12/Sekil-2.jpg",
+        "source": "https://maselotomasyon.com/projects/otomatik-kapi-sistemleri/"
+      },
+      {
+        "src": "https://maselotomasyon.com/wp-content/uploads/2025/12/Sekil-3.jpg",
+        "source": "https://maselotomasyon.com/projects/otomatik-kapi-sistemleri/"
+      }
+    ]
+  },
+  "gmt isitma sogutma|gmtisitmasogutma.com": {
+    "kind": "product",
+    "source": "https://gmtisitmasogutma.com/foto-galeri-detay/54/galerimiz-gmt-isitma-sogutma-chiller/",
+    "photos": [
+      {
+        "src": "https://gmtisitmasogutma.com/uploads/images/f1036445fd20ea8d70899df09a5c35ce99ec51e9_3.jpeg",
+        "source": "https://gmtisitmasogutma.com/foto-galeri-detay/54/galerimiz-gmt-isitma-sogutma-chiller/"
+      },
+      {
+        "src": "https://gmtisitmasogutma.com/uploads/images/f395cc4339e8d8d840b83a50bb208efdccddf889.jpeg",
+        "source": "https://gmtisitmasogutma.com/foto-galeri-detay/54/galerimiz-gmt-isitma-sogutma-chiller/"
+      },
+      {
+        "src": "https://gmtisitmasogutma.com/uploads/images/c3f632254cc0aa39cc369df10e74451b848ef1af_3.jpeg",
+        "source": "https://gmtisitmasogutma.com/foto-galeri-detay/54/galerimiz-gmt-isitma-sogutma-chiller/"
+      }
+    ]
+  },
+  "eravci metal ve insaat|eravcimetal.com": {
+    "kind": "project",
+    "source": "https://eravcimetal.com/",
+    "photos": [
+      {
+        "src": "https://www.eravcimetal.com/picture/2405202214295173319.jpg",
+        "source": "https://eravcimetal.com/"
+      },
+      {
+        "src": "https://www.eravcimetal.com/picture/2405202214271360750.jpg",
+        "source": "https://eravcimetal.com/"
+      },
+      {
+        "src": "https://www.eravcimetal.com/picture/2505202212240573885.jpg",
+        "source": "https://eravcimetal.com/"
+      }
+    ]
+  },
+  "aresa kimya|aresakimya.com": {
+    "kind": "project",
+    "source": "https://aresakimya.com/",
+    "photos": [
+      {
+        "src": "https://aresakimya.com/assets/site-img/fuar-worldfood-2025.jpg",
+        "source": "https://aresakimya.com/"
+      },
+      {
+        "src": "https://aresakimya.com/assets/site-img/fuar-beauty-2025.jpg",
+        "source": "https://aresakimya.com/"
+      }
+    ]
   }
 }
