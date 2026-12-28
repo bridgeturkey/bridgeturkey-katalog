@@ -57829,5 +57829,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://sevnak.com.tr/img/sevnak-foto/sevnak_foto13.jpg"
+  },
+  {
+    "name": "MEK Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB Mah. Ali Yavuzçehre Cad. No:3, Honaz, Denizli",
+    "phone": "+90 533 130 66 06",
+    "email": "info@mektekstil.com.tr",
+    "website": "https://mektekstil.com.tr/",
+    "services": {
+      "tr": "Örme kumaş üretimi, boyama ve apre.",
+      "en": "Knitted fabric production, dyeing and finishing.",
+      "sr": "Proizvodnja pletenih tkanina, bojenje i dorada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Boya-e1720546397552-465747191-e1720547960217-1024x683.jpg"
+  },
+  {
+    "name": "Nazar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Türkoğlu",
+    "location": "Adana Yolu üzeri 17. km, Türkoğlu, Kahramanmaraş",
+    "phone": "+90 344 629 24 49",
+    "email": "info@nazartextile.com",
+    "website": "https://nazartextile.com/",
+    "services": {
+      "tr": "İplik üretimi.",
+      "en": "Yarn manufacturing.",
+      "sr": "Proizvodnja prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nazartextile.com/wp-content/uploads/2021/07/yarn-1536x864.jpg"
+  },
+  {
+    "name": "Tetratek Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ostim OSB Mah. Gül 86 Sitesi 1151. Sok. No:49, Yenimahalle, Ankara",
+    "phone": "+90 312 385 78 61",
+    "email": "info@tetratekelektronik.com.tr",
+    "website": "https://tetratekelektronik.com.tr/",
+    "services": {
+      "tr": "Elektronik kart tasarımı, üretimi, onarım ve teknik servis.",
+      "en": "Electronic board design, production, repair and servicing.",
+      "sr": "Projektovanje, proizvodnja, popravka i servis elektronskih ploča."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tetratekelektronik.com.tr/wp-content/uploads/2021/12/tetrateks1.jpg"
+  },
+  {
+    "name": "İsadoor Yapı ve Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "İhsaniye Mah. D100 No:224/B, Merkez, Bolu",
+    "phone": "+90 374 215 88 02",
+    "email": "info@isadoor.com.tr",
+    "website": "https://isadoor.com.tr/",
+    "services": {
+      "tr": "Otomatik kepenk, çelik, fotoselli ve seksiyonel kapı sistemleri; imalat ve montaj.",
+      "en": "Automatic shutters, steel, sensor-operated and sectional doors; manufacturing and installation.",
+      "sr": "Automatske roletne, čelična, senzorska i sekciona vrata; proizvodnja i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://isadoor.com.tr/wp-content/uploads/2025/04/isadoor-projeler-12.jpg"
+  },
+  {
+    "name": "Limon Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Kılınçarslan Mah. Denizli Sok. No:3P, Selçuklu, Konya",
+    "phone": "+90 534 815 48 61",
+    "email": "limontekno42@gmail.com",
+    "website": "https://limontekno.com/",
+    "services": {
+      "tr": "Kurumsal BT desteği, web tasarımı, bilgisayar bakımı ve donanım servisi.",
+      "en": "Business IT support, web design, computer maintenance and hardware service.",
+      "sr": "IT podrška za firme, veb dizajn, održavanje računara i servis hardvera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://limontekno.com/wp-content/uploads/2025/04/IMG-20250428-WA0155.jpg"
   }
 ]

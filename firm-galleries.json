@@ -68635,5 +68635,123 @@
         "source": "https://sevnak.com.tr/"
       }
     ]
+  },
+  "mek tekstil|mektekstil.com.tr": {
+    "kind": "project",
+    "source": "https://mektekstil.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Boya-e1720546397552-465747191-e1720547960217-1024x683.jpg",
+        "source": "https://mektekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Apre-e1720546334663-127594736-e1720547987451-1024x683.jpg",
+        "source": "https://mektekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Orgu-e1720546367983-3697380519-e1720547982155-1024x683.jpg",
+        "source": "https://mektekstil.com.tr/uretim/"
+      }
+    ]
+  },
+  "nazar tekstil|nazartextile.com": {
+    "kind": "project",
+    "source": "https://nazartextile.com/galeri/",
+    "photos": [
+      {
+        "src": "https://nazartextile.com/wp-content/uploads/2021/07/yarn-1536x864.jpg",
+        "source": "https://nazartextile.com/galeri/"
+      },
+      {
+        "src": "https://nazartextile.com/wp-content/uploads/2021/08/IMG_6308-768x512.jpg",
+        "source": "https://nazartextile.com/galeri/"
+      },
+      {
+        "src": "https://nazartextile.com/wp-content/uploads/2021/08/IMG_6326-768x512.jpg",
+        "source": "https://nazartextile.com/galeri/"
+      },
+      {
+        "src": "https://nazartextile.com/wp-content/uploads/2021/08/IMG_6356-768x512.jpg",
+        "source": "https://nazartextile.com/galeri/"
+      },
+      {
+        "src": "https://nazartextile.com/wp-content/uploads/2021/08/IMG_6413-768x512.jpg",
+        "source": "https://nazartextile.com/galeri/"
+      }
+    ]
+  },
+  "tetratek elektronik|tetratekelektronik.com.tr": {
+    "kind": "project",
+    "source": "https://tetratekelektronik.com.tr/",
+    "photos": [
+      {
+        "src": "https://tetratekelektronik.com.tr/wp-content/uploads/2021/12/tetrateks1.jpg",
+        "source": "https://tetratekelektronik.com.tr/"
+      },
+      {
+        "src": "https://tetratekelektronik.com.tr/wp-content/uploads/2021/12/tetd.jpg1_.jpg",
+        "source": "https://tetratekelektronik.com.tr/"
+      },
+      {
+        "src": "https://tetratekelektronik.com.tr/wp-content/uploads/2021/12/tetratekser.jpg",
+        "source": "https://tetratekelektronik.com.tr/"
+      },
+      {
+        "src": "https://tetratekelektronik.com.tr/wp-content/uploads/2021/12/tet1s.jpg",
+        "source": "https://tetratekelektronik.com.tr/"
+      }
+    ]
+  },
+  "isadoor yapi ve otomasyon|isadoor.com.tr": {
+    "kind": "project",
+    "source": "https://isadoor.com.tr/",
+    "photos": [
+      {
+        "src": "https://isadoor.com.tr/wp-content/uploads/2025/04/isadoor-projeler-12.jpg",
+        "source": "https://isadoor.com.tr/"
+      },
+      {
+        "src": "https://isadoor.com.tr/wp-content/uploads/2025/04/isadoor-projeler-11.jpg",
+        "source": "https://isadoor.com.tr/"
+      },
+      {
+        "src": "https://isadoor.com.tr/wp-content/uploads/2025/04/isadoor-projeler-10.jpg",
+        "source": "https://isadoor.com.tr/"
+      },
+      {
+        "src": "https://isadoor.com.tr/wp-content/uploads/2025/04/isadoor-projeler-3.jpg",
+        "source": "https://isadoor.com.tr/"
+      },
+      {
+        "src": "https://isadoor.com.tr/wp-content/uploads/2025/04/isadoor-projeler-5.jpg",
+        "source": "https://isadoor.com.tr/"
+      }
+    ]
+  },
+  "limon bilisim|limontekno.com": {
+    "kind": "project",
+    "source": "https://limontekno.com/galeri/",
+    "photos": [
+      {
+        "src": "https://limontekno.com/wp-content/uploads/2025/04/IMG-20250428-WA0155.jpg",
+        "source": "https://limontekno.com/galeri/"
+      },
+      {
+        "src": "https://limontekno.com/wp-content/uploads/2024/02/IMG-20240226-WA0061.jpg",
+        "source": "https://limontekno.com/galeri/"
+      },
+      {
+        "src": "https://limontekno.com/wp-content/uploads/2024/02/IMG-20240226-WA0062.jpg",
+        "source": "https://limontekno.com/galeri/"
+      },
+      {
+        "src": "https://limontekno.com/wp-content/uploads/2024/02/IMG-20240125-WA0005.jpg",
+        "source": "https://limontekno.com/galeri/"
+      },
+      {
+        "src": "https://limontekno.com/wp-content/uploads/2025/04/IMG-20250428-WA0122.jpg",
+        "source": "https://limontekno.com/galeri/"
+      }
+    ]
   }
 }
