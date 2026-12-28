@@ -59509,5 +59509,45 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.baykarasogutma.com.tr/resimler/283-hakkimizda.webp"
+  },
+  {
+    "name": "Gelişim Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "OSTİM OSB Mah. 1165. Cad. No:7-9, Yenimahalle, Ankara",
+    "phone": "+90 312 385 54 33",
+    "email": "info@gelisimmedikal.com",
+    "website": "https://gelisimfabrika.com/",
+    "services": {
+      "tr": "Üroloji kateterleri ve stoma bakım ürünleri üretimi.",
+      "en": "Manufacture of urology catheters and stoma care products.",
+      "sr": "Proizvodnja uroloških katetera i proizvoda za negu stome."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gelisimfabrika.com/kurumsal/fabrika/uretim-salonu.webp"
+  },
+  {
+    "name": "Gürpar Oto",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Dolapdere Sanayi Sitesi 6. Ada No:43, Başakşehir, İstanbul",
+    "phone": "+90 212 671 52 05",
+    "email": "info@gurparoto.com",
+    "website": "https://www.gurparoto.com/",
+    "services": {
+      "tr": "Ticari araç yedek parça üretimi ve tedariki.",
+      "en": "Commercial vehicle spare part manufacture and supply.",
+      "sr": "Proizvodnja i snabdevanje rezervnim delovima za komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gurparoto.com/images/gallery/7256030319258-791-%C3%9CRET%C4%B0M.jpg"
   }
 ]

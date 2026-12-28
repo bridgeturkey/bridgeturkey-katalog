@@ -70447,5 +70447,45 @@
         "source": "https://www.baykarasogutma.com.tr/"
       }
     ]
+  },
+  "gelisim medikal|gelisimfabrika.com": {
+    "kind": "project",
+    "source": "https://gelisimfabrika.com/",
+    "photos": [
+      {
+        "src": "https://gelisimfabrika.com/kurumsal/fabrika/uretim-salonu.webp",
+        "source": "https://gelisimfabrika.com/"
+      },
+      {
+        "src": "https://gelisimfabrika.com/kurumsal/fabrika/kateter-uretimi.webp",
+        "source": "https://gelisimfabrika.com/"
+      },
+      {
+        "src": "https://gelisimfabrika.com/kurumsal/fabrika/tiboocath-konnektorler.webp",
+        "source": "https://gelisimfabrika.com/urunler/tiboocath"
+      },
+      {
+        "src": "https://gelisimfabrika.com/kurumsal/sonda.webp",
+        "source": "https://gelisimfabrika.com/"
+      },
+      {
+        "src": "https://gelisimfabrika.com/kurumsal/fabrika/karsilama.webp",
+        "source": "https://gelisimfabrika.com/"
+      }
+    ]
+  },
+  "gurpar oto|gurparoto.com": {
+    "kind": "project",
+    "source": "https://www.gurparoto.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.gurparoto.com/images/gallery/7256030319258-791-%C3%9CRET%C4%B0M.jpg",
+        "source": "https://www.gurparoto.com/foto-galeri"
+      },
+      {
+        "src": "https://www.gurparoto.com/images/gallery/9616136685945-225-FUAR..jpg",
+        "source": "https://www.gurparoto.com/foto-galeri"
+      }
+    ]
   }
 }
