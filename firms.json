@@ -58229,5 +58229,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://gesplast.com/wp-content/uploads/2025/07/add00924566-1.jpg"
+  },
+  {
+    "name": "Kanberoğlu Demir Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Hacılarharmanı Mah. 5745. Sok. No:2, Merkez, Aksaray",
+    "phone": "+90 539 924 67 40",
+    "email": "info@kanberogludemirnakliyat.com",
+    "website": "https://kanberogludemirnakliyat.com/",
+    "services": {
+      "tr": "Yurt içi ve uluslararası araç ve yük taşımacılığı, parsiyel ve komple dağıtım.",
+      "en": "Domestic and international vehicle and freight transport, partial and full loads.",
+      "sr": "Domaći i međunarodni prevoz vozila i tereta, zbirni i puni utovari."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kanberogludemirnakliyat.com/trex/assets/img/galeri/2485327720.jpg"
+  },
+  {
+    "name": "Çağlan Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Çorum",
+    "district": "Sungurlu",
+    "location": "Fatih Mah. Şehit Adil Yıldız Cad. No:14/B, Sungurlu, Çorum",
+    "phone": "+90 553 081 96 96",
+    "email": "info@caglanlojistik.com",
+    "website": "https://caglanlojistik.com/",
+    "services": {
+      "tr": "Kara, deniz ve hava yolu taşımacılığı ile proje kargo hizmetleri.",
+      "en": "Road, sea and air freight and project cargo services.",
+      "sr": "Drumski, pomorski i vazdušni transport i projektni teret."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://caglanlojistik.com/images/foto14.jpg"
+  },
+  {
+    "name": "Can Reklam ve Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Adnan Kahveci Mah. Alemdağ Cad. Centro Residence No:2/1-A81, Beylikdüzü, İstanbul",
+    "phone": "+90 532 541 70 20",
+    "email": "info@canreklamtabela.net",
+    "website": "https://canreklamtabela.net/",
+    "services": {
+      "tr": "Tabela, dijital baskı, matbaa ve kurumsal kimlik uygulamaları.",
+      "en": "Signage, digital printing and corporate identity applications.",
+      "sr": "Reklamne table, digitalna štampa i primena vizuelnog identiteta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canreklamtabela.net/images/projects/590841178220-11-WhatsApp%20Image%202022-06-14%20at%2015.11.45%20%281%29.jpeg"
   }
 ]

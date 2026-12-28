@@ -69027,5 +69027,67 @@
         "source": "https://gesplast.com/galeri/enjeksiyongaleri/"
       }
     ]
+  },
+  "kanberoglu demir nakliyat|kanberogludemirnakliyat.com": {
+    "kind": "project",
+    "source": "https://kanberogludemirnakliyat.com/resim-galerisi",
+    "photos": [
+      {
+        "src": "https://kanberogludemirnakliyat.com/trex/assets/img/galeri/2485327720.jpg",
+        "source": "https://kanberogludemirnakliyat.com/resim-galerisi"
+      },
+      {
+        "src": "https://kanberogludemirnakliyat.com/trex/assets/img/galeri/2439221177.jpg",
+        "source": "https://kanberogludemirnakliyat.com/resim-galerisi"
+      },
+      {
+        "src": "https://kanberogludemirnakliyat.com/trex/assets/img/slayt/25422.jpg",
+        "source": "https://kanberogludemirnakliyat.com/"
+      },
+      {
+        "src": "https://kanberogludemirnakliyat.com/trex/assets/img/hizmetler/2738231950.jpg",
+        "source": "https://kanberogludemirnakliyat.com/"
+      }
+    ]
+  },
+  "caglan lojistik|caglanlojistik.com": {
+    "kind": "project",
+    "source": "https://caglanlojistik.com/proje.html",
+    "photos": [
+      {
+        "src": "https://caglanlojistik.com/images/foto14.jpg",
+        "source": "https://caglanlojistik.com/proje.html"
+      },
+      {
+        "src": "https://caglanlojistik.com/images/foto15.jpg",
+        "source": "https://caglanlojistik.com/proje.html"
+      },
+      {
+        "src": "https://caglanlojistik.com/images/foto16.jpg",
+        "source": "https://caglanlojistik.com/proje.html"
+      }
+    ]
+  },
+  "can reklam ve tabela|canreklamtabela.net": {
+    "kind": "project",
+    "source": "https://canreklamtabela.net/projeler",
+    "photos": [
+      {
+        "src": "https://canreklamtabela.net/images/projects/590841178220-11-WhatsApp%20Image%202022-06-14%20at%2015.11.45%20%281%29.jpeg",
+        "source": "https://canreklamtabela.net/projeler"
+      },
+      {
+        "src": "https://canreklamtabela.net/images/projects/1866416967499-330-IMG-20201029-WA0055.jpg",
+        "source": "https://canreklamtabela.net/projeler"
+      },
+      {
+        "src": "https://canreklamtabela.net/images/projects/2800735198216-76-IMG-20201029-WA0027.jpg",
+        "source": "https://canreklamtabela.net/projeler"
+      },
+      {
+        "src": "https://canreklamtabela.net/images/projects/3260144206696-335-WhatsApp%20Image%202022-05-27%20at%2012.24.15.jpeg",
+        "source": "https://canreklamtabela.net/projeler"
+      }
+    ]
   }
 }
