@@ -59249,5 +59249,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://akcetinbakliyat.com.tr/dimg/haber/1095J6242OLBQ3077F8215FOEO9160A1593HEQK7748Y8843EPRC8085P.jpg"
+  },
+  {
+    "name": "Kara Trans",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "Alsancak, 1475 Sok. No:1 Kat:3/301, Konak, İzmir",
+    "phone": "+90 232 422 22 75",
+    "email": "karatrans@karatrans.com.tr",
+    "website": "https://karatrans.com.tr/",
+    "services": {
+      "tr": "Uluslararası karayolu, parsiyel ve ekspres minivan taşımacılığı.",
+      "en": "International road, partial-load and express minivan transport.",
+      "sr": "Međunarodni drumski, zbirni i ekspresni kombi transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karatrans.com.tr/img/gallery/new/2.jpg"
+  },
+  {
+    "name": "Global Optima",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Gaziantep",
+    "district": "Şahinbey",
+    "location": "Sanayi Mah. 60262 Cad. No:46/G, Şahinbey, Gaziantep",
+    "phone": "+90 535 109 23 23",
+    "email": "info@globaloptima.com.tr",
+    "website": "https://www.globaloptima.com.tr/",
+    "services": {
+      "tr": "PVC profilleri, kapı ve pencere aksesuarları ve hırdavat tedariki.",
+      "en": "PVC profiles, door and window fittings and hardware supply.",
+      "sr": "Dobava PVC profila, okova za vrata i prozore i alata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.globaloptima.com.tr/YuklenenDosyalar/GaleriResimleri/4e2ef2bf-ab6a-4e00-af3d-825c037dbf4d.jpg"
+  },
+  {
+    "name": "Avcı Polimer",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar OSB 3. Bölge, 83325 Sok. No:30, Şehitkamil, Gaziantep",
+    "phone": "+90 342 503 08 60",
+    "email": "info@avcipolimer.com",
+    "website": "https://avcipolimer.com/",
+    "services": {
+      "tr": "Plastik ve kâğıt-karton atıklarının toplanması ve geri dönüşümü.",
+      "en": "Collection and recycling of plastic and paper/cardboard waste.",
+      "sr": "Sakupljanje i reciklaža plastičnog i papirnog/kartonskog otpada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avcipolimer.com/images%5C12.jpg"
+  },
+  {
+    "name": "Pişkin Dekorasyon",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Küçükbakkalköy Mah., Aras Sok., Ataşehir, İstanbul",
+    "phone": "+90 546 208 11 71",
+    "email": "info@piskininsaat.com.tr",
+    "website": "https://piskininsaat.com.tr/",
+    "services": {
+      "tr": "Mimari tasarım, kurumsal dekorasyon ve tadilat uygulamaları.",
+      "en": "Architectural design, corporate interior fit-out and renovation.",
+      "sr": "Arhitektonsko projektovanje, uređenje poslovnih prostora i renoviranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://piskininsaat.com.tr/tema/genel/uploads/projeler/dji-0062-64412-347363.jpg"
+  },
+  {
+    "name": "Atacan Öztürk İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Tatlıcak Mah., D330 No:45 EF, Karatay, Konya",
+    "phone": "+90 542 282 15 82",
+    "email": "iletisim@atacanozturkinsaat.com",
+    "website": "https://atacanozturkinsaat.com/",
+    "services": {
+      "tr": "Anahtar teslim inşaat, çelik konstrüksiyon ve mimari uygulama.",
+      "en": "Turnkey construction, steel structures and architectural implementation.",
+      "sr": "Izgradnja po sistemu ključ u ruke, čelične konstrukcije i arhitektonska realizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atacanozturkinsaat.com/wp-content/uploads/2026/09/konya-ticari-yapilar-atacan-ozturk-1024x683.webp"
   }
 ]

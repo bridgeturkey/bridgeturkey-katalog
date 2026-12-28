@@ -70145,5 +70145,135 @@
         "source": "https://akcetinbakliyat.com.tr/"
       }
     ]
+  },
+  "kara trans|karatrans.com.tr": {
+    "kind": "project",
+    "source": "https://karatrans.com.tr/tr-TR/Galeri",
+    "photos": [
+      {
+        "src": "https://karatrans.com.tr/img/gallery/new/2.jpg",
+        "source": "https://karatrans.com.tr/tr-TR/Galeri"
+      },
+      {
+        "src": "https://karatrans.com.tr/img/gallery/new/3.jpg",
+        "source": "https://karatrans.com.tr/tr-TR/Galeri"
+      },
+      {
+        "src": "https://karatrans.com.tr/img/gallery/new/4.jpg",
+        "source": "https://karatrans.com.tr/tr-TR/Galeri"
+      },
+      {
+        "src": "https://karatrans.com.tr/img/gallery/new/5.jpg",
+        "source": "https://karatrans.com.tr/tr-TR/Galeri"
+      },
+      {
+        "src": "https://karatrans.com.tr/img/home2/section.jpeg",
+        "source": "https://karatrans.com.tr/"
+      },
+      {
+        "src": "https://karatrans.com.tr/img/cta-bg.jpg",
+        "source": "https://karatrans.com.tr/tr-TR/About"
+      }
+    ]
+  },
+  "global optima|globaloptima.com.tr": {
+    "kind": "project",
+    "source": "https://www.globaloptima.com.tr/resim-galerisi.html",
+    "photos": [
+      {
+        "src": "https://www.globaloptima.com.tr/YuklenenDosyalar/GaleriResimleri/4e2ef2bf-ab6a-4e00-af3d-825c037dbf4d.jpg",
+        "source": "https://www.globaloptima.com.tr/resim-galerisi.html"
+      },
+      {
+        "src": "https://www.globaloptima.com.tr/YuklenenDosyalar/GaleriResimleri/3a8240e6-8dc4-4587-88a3-2511d67ced3b.jpg",
+        "source": "https://www.globaloptima.com.tr/resim-galerisi.html"
+      },
+      {
+        "src": "https://www.globaloptima.com.tr/YuklenenDosyalar/GaleriResimleri/097cab4c-b468-4aab-bbd6-f04744f36106.jpg",
+        "source": "https://www.globaloptima.com.tr/resim-galerisi.html"
+      },
+      {
+        "src": "https://www.globaloptima.com.tr/YuklenenDosyalar/GaleriResimleri/b9e70ab5-3f68-4741-9d12-6835406b7d67.jpg",
+        "source": "https://www.globaloptima.com.tr/resim-galerisi.html"
+      },
+      {
+        "src": "https://www.globaloptima.com.tr/YuklenenDosyalar/GaleriResimleri/a6035346-dbaf-4abe-b764-a17572eea232.jpg",
+        "source": "https://www.globaloptima.com.tr/resim-galerisi.html"
+      },
+      {
+        "src": "https://www.globaloptima.com.tr/YuklenenDosyalar/GaleriResimleri/82c4ae2f-260c-46bc-8754-3b464b4116bf.jpg",
+        "source": "https://www.globaloptima.com.tr/resim-galerisi.html"
+      }
+    ]
+  },
+  "avci polimer|avcipolimer.com": {
+    "kind": "project",
+    "source": "https://avcipolimer.com/Galeri",
+    "photos": [
+      {
+        "src": "https://avcipolimer.com/images%5C12.jpg",
+        "source": "https://avcipolimer.com/Galeri"
+      },
+      {
+        "src": "https://avcipolimer.com/images%5C13.jpg",
+        "source": "https://avcipolimer.com/Galeri"
+      },
+      {
+        "src": "https://avcipolimer.com/images%5C14.jpg",
+        "source": "https://avcipolimer.com/Galeri"
+      },
+      {
+        "src": "https://avcipolimer.com/images%5C15.jpg",
+        "source": "https://avcipolimer.com/Galeri"
+      },
+      {
+        "src": "https://avcipolimer.com/images%5Ckurumsal-gorsel.jpg",
+        "source": "https://avcipolimer.com/Kurumsal"
+      }
+    ]
+  },
+  "piskin dekorasyon|piskininsaat.com.tr": {
+    "kind": "project",
+    "source": "https://piskininsaat.com.tr/projeler.html",
+    "photos": [
+      {
+        "src": "https://piskininsaat.com.tr/tema/genel/uploads/projeler/dji-0062-64412-347363.jpg",
+        "source": "https://piskininsaat.com.tr/projeler.html"
+      },
+      {
+        "src": "https://piskininsaat.com.tr/tema/genel/uploads/projeler/son-projelerimiz-15.jpeg",
+        "source": "https://piskininsaat.com.tr/projeler.html"
+      },
+      {
+        "src": "https://piskininsaat.com.tr/tema/genel/uploads/projeler/sekerbank-subeleri-tadilat-hizmetleri-1.jpg",
+        "source": "https://piskininsaat.com.tr/projeler.html"
+      },
+      {
+        "src": "https://piskininsaat.com.tr/tema/genel/uploads/projeler/garanti-bankasi-1.jpg",
+        "source": "https://piskininsaat.com.tr/projeler.html"
+      },
+      {
+        "src": "https://piskininsaat.com.tr/tema/genel/uploads/projeler/rossmann-magaza-tadilati-1.jpg",
+        "source": "https://piskininsaat.com.tr/projeler.html"
+      },
+      {
+        "src": "https://piskininsaat.com.tr/tema/genel/uploads/projeler/bantas-genel-mudurluk-ofis-tadilati-1.jpg",
+        "source": "https://piskininsaat.com.tr/projeler.html"
+      }
+    ]
+  },
+  "atacan ozturk insaat|atacanozturkinsaat.com": {
+    "kind": "project",
+    "source": "https://atacanozturkinsaat.com/",
+    "photos": [
+      {
+        "src": "https://atacanozturkinsaat.com/wp-content/uploads/2026/09/konya-ticari-yapilar-atacan-ozturk-1024x683.webp",
+        "source": "https://atacanozturkinsaat.com/"
+      },
+      {
+        "src": "https://atacanozturkinsaat.com/wp-content/uploads/2026/12/konya-celik-hangar-depo-insaati-1024x576.jpg",
+        "source": "https://atacanozturkinsaat.com/"
+      }
+    ]
   }
 }
