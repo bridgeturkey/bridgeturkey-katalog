@@ -69145,5 +69145,91 @@
         "source": "https://www.bursafasondikim.com/"
       }
     ]
+  },
+  "ulusan cadir|ulusancadir.com": {
+    "kind": "project",
+    "source": "https://ulusancadir.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://ulusancadir.com/wp-content/uploads/2024/03/mafsalli_tente-14.jpg",
+        "source": "https://ulusancadir.com/foto-galeri/"
+      },
+      {
+        "src": "https://ulusancadir.com/wp-content/uploads/2024/03/kis-bahcesi-cadiri-03.jpg",
+        "source": "https://ulusancadir.com/foto-galeri/"
+      },
+      {
+        "src": "https://ulusancadir.com/wp-content/uploads/2024/03/kis-bahcesi-cadiri-02.jpg",
+        "source": "https://ulusancadir.com/foto-galeri/"
+      },
+      {
+        "src": "https://ulusancadir.com/wp-content/uploads/2024/03/mafsalli_tente-20.jpg",
+        "source": "https://ulusancadir.com/foto-galeri/"
+      },
+      {
+        "src": "https://ulusancadir.com/wp-content/uploads/2024/03/mafsalli_tente-11.jpg",
+        "source": "https://ulusancadir.com/foto-galeri/"
+      }
+    ]
+  },
+  "birlik ahsap|birlikahsap.com": {
+    "kind": "project",
+    "source": "https://birlikahsap.com/",
+    "photos": [
+      {
+        "src": "https://birlikahsap.com/resimler/1_9.jpg",
+        "source": "https://birlikahsap.com/"
+      },
+      {
+        "src": "https://birlikahsap.com/resimler/4_3.jpg",
+        "source": "https://birlikahsap.com/"
+      },
+      {
+        "src": "https://birlikahsap.com/resimler/2_1_1.jpg",
+        "source": "https://birlikahsap.com/"
+      },
+      {
+        "src": "https://birlikahsap.com/resimler/1_10.jpg",
+        "source": "https://birlikahsap.com/"
+      },
+      {
+        "src": "https://birlikahsap.com/resimler/1_1_1.jpg",
+        "source": "https://birlikahsap.com/"
+      },
+      {
+        "src": "https://birlikahsap.com/resimler/S6300844.jpg",
+        "source": "https://birlikahsap.com/kategori-Ozel-projeler-124-sayfa-1.html"
+      }
+    ]
+  },
+  "innovia enerji insaat|innoviainsaat.com": {
+    "kind": "project",
+    "source": "https://innoviainsaat.com/projeler",
+    "photos": [
+      {
+        "src": "https://innoviainsaat.com/images/projects/project_WhatsApp-Image-2026-03-18-at-13.53.3966113318.jpeg",
+        "source": "https://innoviainsaat.com/projeler"
+      },
+      {
+        "src": "https://innoviainsaat.com/images/gallery/albumcover_WhatsApp-Image-2025-10-14-at-16.52.02528965676.jpeg",
+        "source": "https://innoviainsaat.com/foto-galeri"
+      },
+      {
+        "src": "https://innoviainsaat.com/images/gallery/albumcover_WhatsApp-Image-2025-10-14-at-16.53.46-1-395696234.jpeg",
+        "source": "https://innoviainsaat.com/foto-galeri"
+      },
+      {
+        "src": "https://innoviainsaat.com/images/gallery/albumcover_WhatsApp-Image-2025-10-14-at-16.54.20-2-307365806.jpeg",
+        "source": "https://innoviainsaat.com/foto-galeri"
+      },
+      {
+        "src": "https://innoviainsaat.com/images/gallery/albumcover_WhatsApp-Image-2025-10-14-at-16.57.33-2-342927891.jpeg",
+        "source": "https://innoviainsaat.com/foto-galeri"
+      },
+      {
+        "src": "https://innoviainsaat.com/images/projects/project_WhatsApp-Image-2026-12-05-at-13.07.0968573572.jpeg",
+        "source": "https://innoviainsaat.com/projeler"
+      }
+    ]
   }
 }

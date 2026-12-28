@@ -58369,5 +58369,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.bursafasondikim.com/images/bursa-fason-dikim-atolyesi.jpeg"
+  },
+  {
+    "name": "Ulusan Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kırıkkale",
+    "district": "Merkez",
+    "location": "Tepebaşı Mah. Mehmet Akif Cad. No:81/B, Merkez, Kırıkkale",
+    "phone": "+90 542 743 66 54",
+    "email": "ulusan@ulusancadir.com",
+    "website": "https://ulusancadir.com/",
+    "services": {
+      "tr": "Tente, branda ve kış bahçesi imalatı.",
+      "en": "Awning, tarpaulin and winter garden manufacturing.",
+      "sr": "Izrada tendi, cerada i zimskih bašti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ulusancadir.com/wp-content/uploads/2024/03/mafsalli_tente-14.jpg"
+  },
+  {
+    "name": "Birlik Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kastamonu",
+    "district": "Tosya",
+    "location": "Marangozlar Sanayi Sitesi 3. Sok. No:24, Tosya, Kastamonu",
+    "phone": "+90 366 313 65 79",
+    "email": "birlikahsap@birlikahsap.com",
+    "website": "https://birlikahsap.com/",
+    "services": {
+      "tr": "Ahşap mobilya, kamelya ve özel ahşap proje imalatı.",
+      "en": "Wooden furniture, gazebos and custom timber projects.",
+      "sr": "Izrada drvenog nameštaja, letnjikovaca i posebnih drvenih projekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://birlikahsap.com/resimler/1_9.jpg"
+  },
+  {
+    "name": "İnnovia Enerji İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Diyarbakır",
+    "district": "Yenişehir",
+    "location": "Fabrika Mah. Elazığ Blv. Liva Plaza B Blok No:225/1 İç Kapı No:25, Yenişehir, Diyarbakır",
+    "phone": "+90 536 636 07 55",
+    "email": "info@innoviainsaat.com",
+    "website": "https://innoviainsaat.com/",
+    "services": {
+      "tr": "Bina inşaatı, yol yapımı ve altyapı çalışmaları.",
+      "en": "Building construction, road construction and infrastructure works.",
+      "sr": "Izgradnja objekata, puteva i infrastrukturni radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://innoviainsaat.com/images/projects/project_WhatsApp-Image-2026-03-18-at-13.53.3966113318.jpeg"
   }
 ]
