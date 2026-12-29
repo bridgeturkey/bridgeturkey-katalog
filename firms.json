@@ -61649,5 +61649,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.floorcity.com.tr/wp-content/uploads/photo-gallery/MONTAJ/WhatsApp-Image-2023-12-12-at-15.33.45-6.jpeg?bwg=1707159675"
+  },
+  {
+    "name": "Bilir Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Bursa",
+    "district": "Gemlik",
+    "location": "Kayhan Mah. Salkım Söğüt Sok. No:10, Gemlik, Bursa",
+    "phone": "+90 224 514 24 35",
+    "email": "info@bilirbilgisayar.com",
+    "website": "https://bilirbilgisayar.com/",
+    "services": {
+      "tr": "Kurumsal web tasarımı, özel yazılım ve ağ altyapısı desteği.",
+      "en": "Business website design, custom software and network support.",
+      "sr": "Izrada poslovnih sajtova, namenski softver i podrška mrežnoj infrastrukturi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bilirbilgisayar.com/wp-content/uploads/2023/05/IMG_6307.jpg"
+  },
+  {
+    "name": "Akıl Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar (Organize) OSB Mah. OSB 2. Bölge 83235 No’lu Cad. No:8, Şehitkamil, Gaziantep",
+    "phone": "+90 555 068 83 49",
+    "email": "info@akilyazilim.com",
+    "website": "https://www.akilyazilim.com/",
+    "services": {
+      "tr": "Yapay zekâ, mobil uygulama, chatbot ve kurumsal web yazılımları.",
+      "en": "AI, mobile applications, chatbots and business web software.",
+      "sr": "Veštačka inteligencija, mobilne aplikacije, četbotovi i poslovni veb softver."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akilyazilim.com/images/blog/its-istanbul-2026/stand-ziyaret.jpg"
+  },
+  {
+    "name": "Kael Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Kemalpaşa OSB Mah. 78. Sok. No:10/1, Kemalpaşa, İzmir",
+    "phone": "+90 232 877 14 84",
+    "email": "info@kael.com.tr",
+    "website": "https://kael.com.tr/",
+    "services": {
+      "tr": "Reaktif güç kontrol röleleri, enerji analizörleri ve elektrik ölçüm cihazları.",
+      "en": "Reactive power controllers, energy analyzers and electrical measuring devices.",
+      "sr": "Regulatori reaktivne snage, analizatori energije i električni merni uređaji."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kael.com.tr/images/about.jpg"
+  },
+  {
+    "name": "Evreka",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Üniversiteler Mah. İhsan Doğramacı Blv. Halıcı Apt. No:33 Zemin Kat D:1, Çankaya, Ankara",
+    "phone": "+90 312 988 03 06",
+    "email": "info@evreka.co",
+    "website": "https://evreka.co/",
+    "services": {
+      "tr": "Atık toplama, geri dönüşüm ve operasyon yönetimine yönelik yazılım çözümleri.",
+      "en": "Software for waste collection, recycling and operations management.",
+      "sr": "Softver za sakupljanje otpada, reciklažu i upravljanje operacijama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://evreka.co/wp-content/uploads/2026/10/about-ifat.jpg"
+  },
+  {
+    "name": "Lugga",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Yenidoğan Mah. Yeniçeri Sok. No:16/A, Bayrampaşa, İstanbul",
+    "phone": "+90 212 544 94 58",
+    "email": "info@luggaa.com",
+    "website": "https://luggaa.com/",
+    "services": {
+      "tr": "Otel ve restoranlar için çatal, kaşık, bıçak ve masaüstü servis ekipmanları.",
+      "en": "Cutlery and tabletop service equipment for hotels and restaurants.",
+      "sr": "Pribor za jelo i oprema za serviranje za hotele i restorane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://luggaa.com/yuklenen/animasyonlar/1/b-luggaa-16933036883982.jpg"
+  },
+  {
+    "name": "Makfry",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Gökdere Cad. No:27/A, Bornova, İzmir",
+    "phone": "+90 232 207 21 51",
+    "email": "info@makfry.com",
+    "website": "https://www.makfry.com/",
+    "services": {
+      "tr": "Basınçlı ve açık fritözler, sıcak tutma, marinasyon ve paneleme makineleri.",
+      "en": "Pressure and open fryers, holding, marinating and breading equipment.",
+      "sr": "Friteze pod pritiskom i otvorene friteze, uređaji za održavanje toplote, mariniranje i paniranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.makfry.com/assets/back/ckeditor/kcfinder/upload/images/makfry_fabrika2.jpg"
+  },
+  {
+    "name": "Maskot",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Ulubaş Cad. No:29 B, Kağıthane, İstanbul",
+    "phone": "+90 212 278 12 16",
+    "email": "info@maskot.com.tr",
+    "website": "https://www.maskot.com.tr/",
+    "services": {
+      "tr": "Tanıtım ve etkinlikler için özel maskot, karakter ve animatronik tasarımı ve üretimi.",
+      "en": "Custom mascots, characters and animatronics for promotions and events.",
+      "sr": "Dizajn i proizvodnja maskota, likova i animatronike za promocije i događaje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.maskot.com.tr/Images/media/GalleryPhoto/img_NDk3.jpg"
   }
 ]

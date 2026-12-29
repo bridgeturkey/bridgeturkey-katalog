@@ -73093,5 +73093,103 @@
         "source": "https://www.floorcity.com.tr/montaj-uygulamalari/"
       }
     ]
+  },
+  "bilir bilgisayar|bilirbilgisayar.com": {
+    "kind": "project",
+    "source": "https://bilirbilgisayar.com/galeri/",
+    "photos": [
+      {
+        "src": "https://bilirbilgisayar.com/wp-content/uploads/2023/05/IMG_6307.jpg",
+        "source": "https://bilirbilgisayar.com/galeri/"
+      }
+    ]
+  },
+  "akil yazilim|akilyazilim.com": {
+    "kind": "project",
+    "source": "https://www.akilyazilim.com/blog/its-istanbul-2026-akil-yazilim-ruzgari",
+    "photos": [
+      {
+        "src": "https://www.akilyazilim.com/images/blog/its-istanbul-2026/stand-ziyaret.jpg",
+        "source": "https://www.akilyazilim.com/blog/its-istanbul-2026-akil-yazilim-ruzgari"
+      },
+      {
+        "src": "https://www.akilyazilim.com/images/blog/its-istanbul-2026/stand-kalabalik.jpg",
+        "source": "https://www.akilyazilim.com/blog/its-istanbul-2026-akil-yazilim-ruzgari"
+      },
+      {
+        "src": "https://www.akilyazilim.com/images/blog/its-istanbul-2026/birebir-gorusme.jpg",
+        "source": "https://www.akilyazilim.com/blog/its-istanbul-2026-akil-yazilim-ruzgari"
+      }
+    ]
+  },
+  "kael elektronik|kael.com.tr": {
+    "kind": "product",
+    "source": "https://kael.com.tr/hakkimizda.php",
+    "photos": [
+      {
+        "src": "https://www.kael.com.tr/images/about.jpg",
+        "source": "https://kael.com.tr/hakkimizda.php"
+      },
+      {
+        "src": "https://www.kael.com.tr/images/galeri/Astro%2Bcon3-6864743.png",
+        "source": "https://kael.com.tr/"
+      },
+      {
+        "src": "https://www.kael.com.tr/images/galeri/ser-tft-sd-5015870.png",
+        "source": "https://kael.com.tr/urunler/enerji-analizorleri.php"
+      }
+    ]
+  },
+  "evreka|evreka.co": {
+    "kind": "project",
+    "source": "https://evreka.co/about-us/",
+    "photos": [
+      {
+        "src": "https://evreka.co/wp-content/uploads/2026/10/about-ifat.jpg",
+        "source": "https://evreka.co/about-us/"
+      },
+      {
+        "src": "https://evreka.co/wp-content/uploads/2026/10/about-textile-visit.jpg",
+        "source": "https://evreka.co/about-us/"
+      }
+    ]
+  },
+  "lugga|luggaa.com": {
+    "kind": "project",
+    "source": "https://luggaa.com/",
+    "photos": [
+      {
+        "src": "https://luggaa.com/yuklenen/animasyonlar/1/b-luggaa-16933036883982.jpg",
+        "source": "https://luggaa.com/"
+      }
+    ]
+  },
+  "makfry|makfry.com": {
+    "kind": "project",
+    "source": "https://www.makfry.com/sayfa/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.makfry.com/assets/back/ckeditor/kcfinder/upload/images/makfry_fabrika2.jpg",
+        "source": "https://www.makfry.com/sayfa/hakkimizda"
+      }
+    ]
+  },
+  "maskot|maskot.com.tr": {
+    "kind": "project",
+    "source": "https://www.maskot.com.tr/galeri/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.maskot.com.tr/Images/media/GalleryPhoto/img_NDk3.jpg",
+        "source": "https://www.maskot.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://www.maskot.com.tr/Images/media/GalleryPhoto/img_NDg0.jpg",
+        "source": "https://www.maskot.com.tr/galeri/foto-galeri"
+      },
+      {
+        "src": "https://www.maskot.com.tr/Images/media/GalleryPhoto/img_NDgy.jpg",
+        "source": "https://www.maskot.com.tr/galeri/foto-galeri"
+      }
+    ]
   }
 }
