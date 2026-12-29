@@ -72245,5 +72245,221 @@
         "source": "https://kinlireklam.com/"
       }
     ]
+  },
+  "didonk korna|didonk.com": {
+    "kind": "product",
+    "source": "https://didonk.com/urunler",
+    "photos": [
+      {
+        "src": "https://didonk.com/products/air-horns/206-orjinal-ses-deve-boynu-korna/thumbs/hero-206-01.png",
+        "source": "https://didonk.com/urunler"
+      }
+    ]
+  },
+  "himpeks otomotiv|himpeks.com": {
+    "kind": "project",
+    "source": "https://himpeks.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://himpeks.com/wp-content/uploads/2025/01/2019.jpg",
+        "source": "https://himpeks.com/kurumsal/"
+      },
+      {
+        "src": "https://himpeks.com/wp-content/uploads/2025/01/2021.jpg",
+        "source": "https://himpeks.com/kurumsal/"
+      },
+      {
+        "src": "https://himpeks.com/wp-content/uploads/2025/01/2024.jpg",
+        "source": "https://himpeks.com/kurumsal/"
+      }
+    ]
+  },
+  "denge automotive|dengeautomotive.com": {
+    "kind": "project",
+    "source": "https://www.dengeautomotive.com/",
+    "photos": [
+      {
+        "src": "https://www.dengeautomotive.com/image/catalog/design/banners/win-with-us-denge-1.png",
+        "source": "https://www.dengeautomotive.com/"
+      },
+      {
+        "src": "https://www.dengeautomotive.com/image/catalog/design/banners/win-with-us-denge-3.png",
+        "source": "https://www.dengeautomotive.com/"
+      }
+    ]
+  },
+  "dayel diesel|dayeldiesel.com": {
+    "kind": "project",
+    "source": "https://dayeldiesel.com/about-us/",
+    "photos": [
+      {
+        "src": "https://dayeldiesel.com/wp-content/uploads/2020/07/about-us-foto.jpg",
+        "source": "https://dayeldiesel.com/about-us/"
+      }
+    ]
+  },
+  "hisar elektrik|hisarelektrik.biz": {
+    "kind": "project",
+    "source": "https://hisarelektrik.biz/uretim/",
+    "photos": [
+      {
+        "src": "https://hisarelektrik.biz/wp-content/uploads/2022/03/uretim-1.jpg",
+        "source": "https://hisarelektrik.biz/uretim/"
+      },
+      {
+        "src": "https://hisarelektrik.biz/wp-content/uploads/2022/03/uretim-2.jpg",
+        "source": "https://hisarelektrik.biz/uretim/"
+      },
+      {
+        "src": "https://hisarelektrik.biz/wp-content/uploads/2022/03/uretim-01.jpg",
+        "source": "https://hisarelektrik.biz/galeri/"
+      },
+      {
+        "src": "https://hisarelektrik.biz/wp-content/uploads/2022/03/uretim-02.jpg",
+        "source": "https://hisarelektrik.biz/galeri/"
+      },
+      {
+        "src": "https://hisarelektrik.biz/wp-content/uploads/2022/03/uretim-9.jpg",
+        "source": "https://hisarelektrik.biz/galeri/"
+      },
+      {
+        "src": "https://hisarelektrik.biz/wp-content/uploads/2022/03/uretim-10.jpg",
+        "source": "https://hisarelektrik.biz/galeri/"
+      }
+    ]
+  },
+  "hak yapi · otopark sundurma|otoparksundurma.com": {
+    "kind": "project",
+    "source": "https://otoparksundurma.com/",
+    "photos": [
+      {
+        "src": "https://otoparksundurma.com/tema/genel/uploads/projeler/kapak/Hak-Yap%C4%B1-Otopark-Sundurma-Referans-3.webp",
+        "source": "https://otoparksundurma.com/"
+      },
+      {
+        "src": "https://otoparksundurma.com/tema/genel/uploads/projeler/kapak/REFERANS-4.webp",
+        "source": "https://otoparksundurma.com/"
+      },
+      {
+        "src": "https://otoparksundurma.com/tema/genel/uploads/projeler/kapak/Hak-Yap%C4%B1-Otopark-Sundurma-Referans-8.webp",
+        "source": "https://otoparksundurma.com/"
+      },
+      {
+        "src": "https://otoparksundurma.com/tema/genel/uploads/projeler/kapak/Hak-Yap%C4%B1-Otopark-Sundurma-Referans-11.webp",
+        "source": "https://otoparksundurma.com/"
+      },
+      {
+        "src": "https://otoparksundurma.com/tema/genel/uploads/projeler/kapak/Hak-Yap%C4%B1-Otopark-Sundurma-Referans-13.webp",
+        "source": "https://otoparksundurma.com/"
+      },
+      {
+        "src": "https://otoparksundurma.com/tema/genel/uploads/projeler/kapak/Hak-Yap%C4%B1-Otopark-Sundurma-Referans-16.webp",
+        "source": "https://otoparksundurma.com/"
+      }
+    ]
+  },
+  "setawin|setawin.com": {
+    "kind": "project",
+    "source": "https://setawin.com/fotogaleri.html",
+    "photos": [
+      {
+        "src": "https://setawin.com/files/service/AI7zijDAr8BmTYuwAnvn.webp",
+        "source": "https://setawin.com/fotogaleri.html"
+      },
+      {
+        "src": "https://setawin.com/files/products/yuHIL14Z5PAsQ0leTv54.webp",
+        "source": "https://setawin.com/beka-beren-sitesi-84-projesi.html"
+      }
+    ]
+  },
+  "rollsis otomatik kapi|rollsis.com": {
+    "kind": "project",
+    "source": "https://rollsis.com/",
+    "photos": [
+      {
+        "src": "https://rollsis.com/wp-content/uploads/2017/05/%C4%B0ZM%C4%B0R-ADNAN-MENDERES-HAVAL%C4%B0MANI-FOTOSELL%C4%B0-KAPI.jpg",
+        "source": "https://rollsis.com/"
+      },
+      {
+        "src": "https://rollsis.com/wp-content/uploads/2017/05/Y%C3%9CKSEK-YATAKLAMALI-SEKS%C4%B0YONEL-KAPILAR.jpg",
+        "source": "https://rollsis.com/"
+      },
+      {
+        "src": "https://rollsis.com/wp-content/uploads/2017/05/VOLVO-OTOMOT%C4%B0V-SEKS%C4%B0YONEL-VE-BRANDA-KAPI-S%C4%B0STEMLER%C4%B0.jpg",
+        "source": "https://rollsis.com/"
+      },
+      {
+        "src": "https://rollsis.com/wp-content/uploads/2017/05/MANGO-MA%C4%9EAZASI-77-mm-Y%C3%9CKSEKL%C4%B0%C4%9E%C4%B0NDE-AL%C3%9CM%C4%B0NYUM-KEPENK-S%C4%B0STEM%C4%B0.jpg",
+        "source": "https://rollsis.com/"
+      },
+      {
+        "src": "https://rollsis.com/wp-content/uploads/2019/04/4-2.jpeg",
+        "source": "https://rollsis.com/"
+      },
+      {
+        "src": "https://rollsis.com/wp-content/uploads/2017/05/galvaniz.jpg",
+        "source": "https://rollsis.com/"
+      }
+    ]
+  },
+  "ustaoglu demir dograma|ustaoglumetal.com": {
+    "kind": "project",
+    "source": "https://ustaoglumetal.com/#referanslar",
+    "photos": [
+      {
+        "src": "https://ustaoglumetal.com/hizmetler/1.jpg",
+        "source": "https://ustaoglumetal.com/#referanslar"
+      },
+      {
+        "src": "https://ustaoglumetal.com/hizmetler/2.jpg",
+        "source": "https://ustaoglumetal.com/#referanslar"
+      },
+      {
+        "src": "https://ustaoglumetal.com/hizmetler/20315381-4b6c-42f4-8512-3dd174ce7938.JPG",
+        "source": "https://ustaoglumetal.com/#referanslar"
+      },
+      {
+        "src": "https://ustaoglumetal.com/hizmetler/7da416f2-5265-40ff-bb69-85f0aca5306d.JPG",
+        "source": "https://ustaoglumetal.com/#referanslar"
+      },
+      {
+        "src": "https://ustaoglumetal.com/hizmetler/d3b93283-c64a-4654-b2b2-21473efe69fe.JPG",
+        "source": "https://ustaoglumetal.com/#referanslar"
+      },
+      {
+        "src": "https://ustaoglumetal.com/hizmetler/e2a8b22c-d95b-4de4-97b3-7ba193aa0768.JPG",
+        "source": "https://ustaoglumetal.com/#referanslar"
+      }
+    ]
+  },
+  "kocabay grup metal yapi|metalyapisistemleri.com": {
+    "kind": "project",
+    "source": "https://metalyapisistemleri.com/",
+    "photos": [
+      {
+        "src": "https://metalyapisistemleri.com/tema/genel/uploads/slider/Lazer-Kesim-Kap%C4%B1-Sistemleri.jpg",
+        "source": "https://metalyapisistemleri.com/"
+      },
+      {
+        "src": "https://metalyapisistemleri.com/tema/genel/uploads/fotogaleri/kapak/Lazer-Kesim-Bahce-Kap%C4%B1s%C4%B1-Olculeri.jpg",
+        "source": "https://metalyapisistemleri.com/foto-galeri"
+      },
+      {
+        "src": "https://metalyapisistemleri.com/tema/genel/uploads/fotogaleri/kapak/Sakarya-Ah%C5%9Fap-Ferforje-Kap%C4%B1-Modelleri.jpg",
+        "source": "https://metalyapisistemleri.com/foto-galeri"
+      },
+      {
+        "src": "https://metalyapisistemleri.com/tema/genel/uploads/slider/Lazer-Kap%C4%B1-Sistemleri.jpg",
+        "source": "https://metalyapisistemleri.com/"
+      },
+      {
+        "src": "https://metalyapisistemleri.com/tema/genel/uploads/slider/Lazer-Kap%C4%B1-Sistemleri-Dekor.jpg",
+        "source": "https://metalyapisistemleri.com/"
+      },
+      {
+        "src": "https://metalyapisistemleri.com/tema/genel/uploads/fotogaleri/kapak/Haz%C4%B1r-Dekor-Sac-CNC.jpg",
+        "source": "https://metalyapisistemleri.com/foto-galeri"
+      }
+    ]
   }
 }
