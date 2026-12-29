@@ -60569,5 +60569,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.uzmannakliyat.com.tr/wp-content/uploads/2024/08/filo3.jpg"
+  },
+  {
+    "name": "Selamoğlu Metal",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Eyüpsultan",
+    "location": "Topçular Mah. Rami Kışla Cad. Teç Oto Sanayi Sitesi A Blok No:1/A, Eyüpsultan, İstanbul",
+    "phone": "+90 212 567 74 80",
+    "email": "",
+    "website": "https://www.selamoglumetal.com/",
+    "services": {
+      "tr": "Endüstriyel tava sapı, tencere kulpu ve mutfak gereçleri parçaları imalatı.",
+      "en": "Manufacture of industrial pan handles, pot handles and cookware components.",
+      "sr": "Proizvodnja industrijskih drški za tiganje i lonce i delova posuđa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.selamoglumetal.com/images/tel-bukme/cnc-tel-bukme3.jpg"
+  },
+  {
+    "name": "BYM Isı Rezistans · TRheat",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Demirci Mah. Dere Cad. No:25A, Nilüfer, Bursa",
+    "phone": "+90 224 233 08 88",
+    "email": "info@bymrezistans.com.tr",
+    "website": "https://www.bymrezistans.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak ve ısıtma ekipmanları için rezistans üretimi.",
+      "en": "Manufacture of heating elements for industrial kitchens and heating equipment.",
+      "sr": "Proizvodnja grejača za industrijske kuhinje i opremu za grejanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bymrezistans.com.tr/storage/banners/bym-isi-rezistans-fabrikamiz-eca261d6.webp"
+  },
+  {
+    "name": "Pro-Pack Plastik Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Türkgücü OSB Bülent Ecevit Blv. No:17/1, Çorlu, Tekirdağ",
+    "phone": "+90 282 685 40 41",
+    "email": "",
+    "website": "https://pro-pack.com.tr/",
+    "services": {
+      "tr": "Streç film, shrink film ve gıda ambalajı üretimi.",
+      "en": "Manufacture of stretch film, shrink film and food packaging.",
+      "sr": "Proizvodnja streč folije, termoskupljajuće folije i ambalaže za hranu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pro-pack.com.tr/uploads/images/fabrika-banner2.jpg"
+  },
+  {
+    "name": "Orbit Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Doğanlar Mah. 1605. Sok. No:31A, Bornova, İzmir",
+    "phone": "444 1 672",
+    "email": "bilgi@orbitenerji.com",
+    "website": "https://www.orbitenerji.com/",
+    "services": {
+      "tr": "Güneş enerjisi sistemleri ve lityum enerji depolama çözümleri.",
+      "en": "Solar energy systems and lithium energy storage solutions.",
+      "sr": "Solarni energetski sistemi i litijumska rešenja za skladištenje energije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.orbitenerji.com/assets/upload/tanitim.png"
+  },
+  {
+    "name": "Rex Computer",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Bahçelievler Mah. Mareşal Fevzi Çakmak Cad. No:58/C, Çankaya, Ankara",
+    "phone": "+90 312 212 59 60",
+    "email": "rexcomputer@mail.com",
+    "website": "https://www.rexcomputer.net/",
+    "services": {
+      "tr": "Bilgisayar teknik servisi, ağ çözümleri ve web tasarımı.",
+      "en": "Computer technical service, network solutions and web design.",
+      "sr": "Servis računara, mrežna rešenja i veb dizajn."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.rexcomputer.net/wp-content/uploads/2020/07/rex8.jpeg"
+  },
+  {
+    "name": "KLS Tente Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Sultanbeyli",
+    "location": "Mescidi Aksa Cad. Nurgül Sok. No:6, Sultanbeyli, İstanbul",
+    "phone": "+90 531 423 81 97",
+    "email": "info@klstente.com",
+    "website": "https://www.klstente.com/",
+    "services": {
+      "tr": "Tente, branda, çadır ve endüstriyel bölme uygulamaları.",
+      "en": "Awning, tarpaulin, tent and industrial partition installations.",
+      "sr": "Montaža tendi, cerada, šatora i industrijskih pregrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.klstente.com/images/gallery/78-663-cift-acilir-tente.webp"
+  },
+  {
+    "name": "Ankara Çadır Kiralama",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Ankara",
+    "district": "",
+    "location": "Ankara",
+    "phone": "+90 850 885 06 44",
+    "email": "destek@ankaracadirkiralama.com",
+    "website": "https://ankaracadirkiralama.com/",
+    "services": {
+      "tr": "Çadır, tente ve etkinlik gölgelendirme sistemleri satış ve kiralama.",
+      "en": "Tent, awning and event shading systems sales and rental.",
+      "sr": "Prodaja i iznajmljivanje šatora, tendi i sistema za zasenčenje događaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ankaracadirkiralama.com/cadirkiralama/cadirci-firmasi-kiralik-cadir-1.jpg"
   }
 ]
