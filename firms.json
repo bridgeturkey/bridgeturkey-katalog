@@ -60149,5 +60149,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/17/16/elver-makina-2013-fuarjpg-6283a12ee86eb.jpg"
+  },
+  {
+    "name": "İnci Makina · Serinletme",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Sümer Mah. 3. Sanayi Sitesi 35. Sok. No:1, Merkezefendi, Denizli",
+    "phone": "+90 258 268 93 89",
+    "email": "incimakine@windowslive.com",
+    "website": "https://www.inciserinletme.com/",
+    "services": {
+      "tr": "Endüstriyel nemlendirme, sisleme ve serinletme sistemleri.",
+      "en": "Industrial humidification, misting and cooling systems.",
+      "sr": "Industrijski sistemi za ovlaživanje, orošavanje i hlađenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.inciserinletme.com/resimler/baslik/45-1587035938.122621.jpg"
+  },
+  {
+    "name": "Bursa Pergola",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Yunuseli Mah. Kamelya Cad. No:4A, Osmangazi, Bursa",
+    "phone": "+90 224 453 00 61",
+    "email": "info@bursapergola.com",
+    "website": "https://bursapergola.com/",
+    "services": {
+      "tr": "Pergola, bioklimatik çatı, cam ve tente sistemleri.",
+      "en": "Pergolas, bioclimatic roofs, glass and awning systems.",
+      "sr": "Pergole, bioklimatski krovovi, stakleni sistemi i tende."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bursapergola.com/wp-content/uploads/2024/01/otomatik_pergola_sistemleri-14-e1770472439510.jpeg"
+  },
+  {
+    "name": "Vatan Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Şehreküstü Mah. Durak Cad. No:8/A, Osmangazi, Bursa",
+    "phone": "+90 536 411 59 54",
+    "email": "info@vatanbranda.com",
+    "website": "https://vatanbranda.com/",
+    "services": {
+      "tr": "Tente, branda ve şeffaf kış kaplaması uygulamaları.",
+      "en": "Awning, tarpaulin and transparent winter enclosure installations.",
+      "sr": "Montaža tendi, cerada i providnih zimskih obloga."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vatanbranda.com/gorsel/mafsalli-tente/mafsalli-tente-11.webp"
+  },
+  {
+    "name": "Lider Tente · Bursa",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Yunuseli Mah. Çamlık Cad. No:35/C, Osmangazi, Bursa",
+    "phone": "+90 546 115 61 53",
+    "email": "info@lidertente.com",
+    "website": "https://www.lidertente.com/",
+    "services": {
+      "tr": "Tente, pergola ve cam balkon uygulamaları.",
+      "en": "Awning, pergola and glazed balcony installations.",
+      "sr": "Montaža tendi, pergola i zastakljenih balkona."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lidertente.com/wp-content/uploads/2024/05/IMG_20221228_175629.jpg"
+  },
+  {
+    "name": "Odak Reklam · Aydın",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Aydın",
+    "district": "Efeler",
+    "location": "Güzelhisar Mah. Ulubatlı Cad. No:23, Fahrettin Öztürk Sarayı, Efeler, Aydın",
+    "phone": "+90 549 326 23 12",
+    "email": "info@odakreklam.com",
+    "website": "https://odakreklam.com/",
+    "services": {
+      "tr": "Tabela, araç giydirme ve reklam uygulamaları.",
+      "en": "Signage, vehicle wrapping and advertising installations.",
+      "sr": "Izrada reklamnih tabli, oblepljivanje vozila i reklamne instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://odakreklam.com/api/image/odak-reklam/1769117451190-e67fe88a-ea21.webp"
+  },
+  {
+    "name": "Anatolian Group",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Aydıntepe Mah. Aydın Cad. No:35, Tuzla, İstanbul",
+    "phone": "+90 216 494 38 36",
+    "email": "",
+    "website": "https://anatoliangrup.com/",
+    "services": {
+      "tr": "Gemi, yat, karavan ve mekânlara özel mobilya ve dekorasyon.",
+      "en": "Custom furniture and interior fit-outs for ships, yachts, caravans and buildings.",
+      "sr": "Nameštaj po meri i uređenje enterijera brodova, jahti, kamp vozila i objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://anatoliangrup.com/assets/images/proje-6.jpg"
+  },
+  {
+    "name": "Güvensan Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Yenidoğan Mah. Rami Kışla Cad. Emintaş Rami Sanayi Sitesi No:87/2B08, Bayrampaşa, İstanbul",
+    "phone": "+90 534 528 90 11",
+    "email": "info@guvensanmakina.com.tr",
+    "website": "https://www.guvensanmakina.com.tr/",
+    "services": {
+      "tr": "Fason CNC torna, freze ve endüstriyel yedek parça imalatı.",
+      "en": "Contract CNC turning, milling and industrial spare parts manufacture.",
+      "sr": "Uslužno CNC struganje, glodanje i proizvodnja industrijskih rezervnih delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.guvensanmakina.com.tr/wp-content/uploads/2023/04/fason-cnc-granur-makinasi-kafa-filtre-1.webp"
   }
 ]
