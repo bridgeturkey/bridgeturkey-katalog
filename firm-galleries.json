@@ -72613,5 +72613,111 @@
         "source": "https://elpagrup.com/galeri/"
       }
     ]
+  },
+  "van birlik nakliyat|vanbirliknakliyat.com": {
+    "kind": "project",
+    "source": "https://vanbirliknakliyat.com/kurumsal/hakkimizda-1.html",
+    "photos": [
+      {
+        "src": "https://vanbirliknakliyat.com/view/default/assets/img/kurumsal.jpg",
+        "source": "https://vanbirliknakliyat.com/kurumsal/hakkimizda-1.html"
+      }
+    ]
+  },
+  "elatli gida|elatli.com.tr": {
+    "kind": "project",
+    "source": "https://www.elatli.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.elatli.com.tr/wp-content/uploads/2026/02/g9.jpg",
+        "source": "https://www.elatli.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.elatli.com.tr/wp-content/uploads/2026/02/g5.jpg",
+        "source": "https://www.elatli.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.elatli.com.tr/wp-content/uploads/2026/02/g6.jpg",
+        "source": "https://www.elatli.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.elatli.com.tr/wp-content/uploads/2026/02/g1.jpg",
+        "source": "https://www.elatli.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.elatli.com.tr/wp-content/uploads/2026/02/g3.jpg",
+        "source": "https://www.elatli.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.elatli.com.tr/wp-content/uploads/2026/02/g8.jpg",
+        "source": "https://www.elatli.com.tr/galeri/"
+      }
+    ]
+  },
+  "ogut bakliyat|ogut.com.tr": {
+    "kind": "product",
+    "source": "https://ogut.com.tr/",
+    "photos": [
+      {
+        "src": "https://ogut.com.tr/wp-content/uploads/2020/01/%C3%96%C4%9F%C3%BCt-Bakliyat-Reyonlar-a0-5.jpg",
+        "source": "https://ogut.com.tr/"
+      }
+    ]
+  },
+  "kuzucu sut|kuzucusut.com": {
+    "kind": "project",
+    "source": "https://kuzucusut.com/tesis-ve-uretim",
+    "photos": [
+      {
+        "src": "https://kuzucusut.com/storage/gallery/files/1796899927_galeri-1-6b1a8457649f6921769884.webp",
+        "source": "https://kuzucusut.com/tesis-ve-uretim"
+      },
+      {
+        "src": "https://kuzucusut.com/storage/gallery/files/1796899915_galeri-1-6b1a844bb6bb4201743020.webp",
+        "source": "https://kuzucusut.com/tesis-ve-uretim"
+      },
+      {
+        "src": "https://kuzucusut.com/storage/gallery/files/1796899946_galeri-1-6b1a846a9245a001127600.webp",
+        "source": "https://kuzucusut.com/tesis-ve-uretim"
+      },
+      {
+        "src": "https://kuzucusut.com/storage/gallery/files/1796899963_galeri-1-6b1a847b2d100004826503.webp",
+        "source": "https://kuzucusut.com/tesis-ve-uretim"
+      },
+      {
+        "src": "https://kuzucusut.com/storage/gallery/files/1796899973_galeri-1-6b1a848531536718101630.webp",
+        "source": "https://kuzucusut.com/tesis-ve-uretim"
+      },
+      {
+        "src": "https://kuzucusut.com/storage/gallery/files/1796977761_galeri-1-6b1bb461a20d1353449618.webp",
+        "source": "https://kuzucusut.com/tesis-ve-uretim"
+      }
+    ]
+  },
+  "erkan elektronik|erkanelektronik.com.tr": {
+    "kind": "project",
+    "source": "https://erkanelektronik.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://erkanelektronik.com.tr/wp-content/uploads/2025/02/1-1-1536x865.jpeg",
+        "source": "https://erkanelektronik.com.tr/galeri/"
+      },
+      {
+        "src": "https://erkanelektronik.com.tr/wp-content/uploads/2025/02/2-1-1536x1226.jpeg",
+        "source": "https://erkanelektronik.com.tr/galeri/"
+      },
+      {
+        "src": "https://erkanelektronik.com.tr/wp-content/uploads/2025/02/7-1-1536x1152.jpeg",
+        "source": "https://erkanelektronik.com.tr/galeri/"
+      },
+      {
+        "src": "https://erkanelektronik.com.tr/wp-content/uploads/2025/02/3-1-1536x865.jpeg",
+        "source": "https://erkanelektronik.com.tr/galeri/"
+      },
+      {
+        "src": "https://erkanelektronik.com.tr/wp-content/uploads/2025/02/15-1536x865.jpeg",
+        "source": "https://erkanelektronik.com.tr/galeri/"
+      }
+    ]
   }
 }

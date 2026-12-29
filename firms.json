@@ -61209,5 +61209,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://elpagrup.com/assets/img/mushroom-harvest.webp"
+  },
+  {
+    "name": "Van Birlik Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "GATEM Nakliyatçılar Sitesi, J Blok No:12–13, Şehitkamil, Gaziantep",
+    "phone": "+90 342 238 26 60",
+    "email": "info@vanbirliknakliyat.com",
+    "website": "https://vanbirliknakliyat.com/",
+    "services": {
+      "tr": "Yurt içi ve uluslararası komple ve parsiyel yük taşımacılığı, depolama.",
+      "en": "Domestic and international full and partial load transport, warehousing.",
+      "sr": "Domaći i međunarodni kompletni i zbirni prevoz tereta, skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vanbirliknakliyat.com/view/default/assets/img/kurumsal.jpg"
+  },
+  {
+    "name": "Elatlı Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kırşehir",
+    "district": "Merkez",
+    "location": "OSB, Ahi Evran Bulvarı No:5/1, Merkez, Kırşehir",
+    "phone": "+90 386 212 42 02",
+    "email": "info@elatli.com.tr",
+    "website": "https://www.elatli.com.tr/",
+    "services": {
+      "tr": "Lavaş ve yufka üretimi, perakende ve toplu tüketim ürünleri.",
+      "en": "Lavash and yufka production for retail and foodservice.",
+      "sr": "Proizvodnja lavaša i jufke za maloprodaju i ugostiteljstvo."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elatli.com.tr/wp-content/uploads/2026/02/g9.jpg"
+  },
+  {
+    "name": "Öğüt Bakliyat",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Atatürk Mah., 2234. Sok. No:52 Kat:3, Esenyurt, İstanbul",
+    "phone": "+90 212 886 25 31",
+    "email": "",
+    "website": "https://ogut.com.tr/",
+    "services": {
+      "tr": "Pirinç, bulgur, bakliyat ve un üretimi ve paketleme.",
+      "en": "Rice, bulgur, pulses and flour production and packaging.",
+      "sr": "Proizvodnja i pakovanje pirinča, bulgura, mahunarki i brašna."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ogut.com.tr/wp-content/uploads/2020/01/%C3%96%C4%9F%C3%BCt-Bakliyat-Reyonlar-a0-5.jpg"
+  },
+  {
+    "name": "Kuzucu Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Konya",
+    "district": "Ereğli",
+    "location": "Cahı Mah., Konya Ereğli Cad. No:1929, Ereğli, Konya",
+    "phone": "+90 332 713 56 12",
+    "email": "bilgi@kuzucusut.com",
+    "website": "https://kuzucusut.com/",
+    "services": {
+      "tr": "Peynir, tereyağı ve krema üretimi.",
+      "en": "Cheese, butter and cream production.",
+      "sr": "Proizvodnja sira, maslaca i pavlake."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kuzucusut.com/storage/gallery/files/1796899927_galeri-1-6b1a8457649f6921769884.webp"
+  },
+  {
+    "name": "Erkan Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Bahçeşehir 2. Kısım, Şht. Asteğmen Furkan Işık Blv. No:21 BE, Tual 5 Parsel, Başakşehir, İstanbul",
+    "phone": "+90 212 429 04 04",
+    "email": "info@erkanelektronik.com.tr",
+    "website": "https://erkanelektronik.com.tr/",
+    "services": {
+      "tr": "Televizyon ve elektronik cihaz tamiri, ekran ve LED panel değişimi.",
+      "en": "TV and electronic device repair, screen and LED panel replacement.",
+      "sr": "Popravka televizora i elektronskih uređaja, zamena ekrana i LED panela."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erkanelektronik.com.tr/wp-content/uploads/2025/02/1-1-1536x865.jpeg"
   }
 ]
