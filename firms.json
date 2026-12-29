@@ -62249,5 +62249,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://rekasuturunleri.com/wp-content/uploads/elementor/thumbs/slider-2-sutun-yolculugu-rvt1oetrsg3pnwisdfownanb75klgl2uduyggd2t1s.jpg"
+  },
+  {
+    "name": "Özgözde Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Susuz Mah. Fatih Sultan Mehmet Bulv. No:221, Yenimahalle, Ankara",
+    "phone": "+90 312 354 03 47",
+    "email": "info@ozgozde.com.tr",
+    "website": "https://ozgozde.com.tr/",
+    "services": {
+      "tr": "Ticari araç satışı, servis ve yedek parça.",
+      "en": "Commercial vehicle sales, servicing and spare parts.",
+      "sr": "Prodaja komercijalnih vozila, servis i rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozgozde.com.tr/wp-content/uploads/2026/10/ankara-merkez-1989.jpg"
+  },
+  {
+    "name": "Genç Reklam · Balıkesir",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Paşaalanı Mah. 392. Sok. No:97, Karesi, Balıkesir",
+    "phone": "+90 266 249 29 16",
+    "email": "gencreklamblk@gmail.com",
+    "website": "https://gencreklam.com.tr/",
+    "services": {
+      "tr": "Tabela, baskı ve dış cephe reklam uygulamaları.",
+      "en": "Signage, printing and exterior advertising installations.",
+      "sr": "Reklamne table, štampa i spoljno oglašavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gencreklam.com.tr/gorsel/790x310/cropped/center/src/UserFiles/image/branda-germe-tabela_16056897039bb7a.png"
+  },
+  {
+    "name": "Galaksi Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Eski Sanayi, 48. Sok. No:2A, Kocasinan, Kayseri",
+    "phone": "+90 555 800 00 38",
+    "email": "info@galaksitente.com",
+    "website": "https://www.galaksitente.com/",
+    "services": {
+      "tr": "Tente, pergola, kış bahçesi, branda ve çadır imalatı.",
+      "en": "Awning, pergola, winter garden, tarpaulin and tent production.",
+      "sr": "Izrada tendi, pergola, zimskih bašti, cerada i šatora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.galaksitente.com/_astro/kayseri-pergola-tente-ahsap-kirisli-tavan-33.D1Y3AlgZ_OB3iq.webp"
+  },
+  {
+    "name": "Fennet Teknoloji",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Sanayi Mah. Teknopark Bulvarı No:1/1A 321, Pendik, İstanbul",
+    "phone": "+90 216 504 45 25",
+    "email": "info@fennet.com.tr",
+    "website": "https://fennet.com.tr/",
+    "services": {
+      "tr": "Elektronik kart, gömülü sistem ve endüstriyel bilgisayar geliştirme.",
+      "en": "Electronic boards, embedded systems and industrial computer development.",
+      "sr": "Razvoj elektronskih ploča, ugrađenih sistema i industrijskih računara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fennet.com.tr/PicProducts/FT6UL.png"
+  },
+  {
+    "name": "Aker Lighting · Ak Boru",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Merkez Mah. Prof. Dr. Mustafa Nevzat Pisak Cad. Küçük Doğu Sanayi Sitesi 1. Blok No:1, Yenibosna, Bahçelievler, İstanbul",
+    "phone": "+90 212 210 25 26",
+    "email": "info@akboru.com",
+    "website": "https://www.akboru.com/",
+    "services": {
+      "tr": "Havuz, bahçe ve yatlar için LED aydınlatma ürünleri.",
+      "en": "LED lighting products for pools, gardens and yachts.",
+      "sr": "LED rasveta za bazene, bašte i jahte."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akboru.com/fuarlar/2025-metstrade-amsterdam/01-k.webp"
   }
 ]
