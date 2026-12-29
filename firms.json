@@ -62509,5 +62509,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.stellatente.com/assets/images/product/product/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente_1.jpg"
+  },
+  {
+    "name": "Özdemir Mühendislik ve İnşaat",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Tekirdağ",
+    "district": "Süleymanpaşa",
+    "location": "Hürriyet Mah. Öğretmenler Cad. Güldalı Sok. No:32/1A, Süleymanpaşa, Tekirdağ",
+    "phone": "+90 532 646 59 53",
+    "email": "ozdemirinsaatlar@gmail.com",
+    "website": "https://www.ozdemirinsaatlar.com/",
+    "services": {
+      "tr": "Mimari ve statik proje, mühendislik, anahtar teslim inşaat.",
+      "en": "Architectural and structural design, engineering, turnkey construction.",
+      "sr": "Arhitektonsko i statičko projektovanje, inženjering i gradnja po sistemu ključ u ruke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozdemirinsaatlar.com/wp-content/uploads/2022/09/1.jpg"
+  },
+  {
+    "name": "Arfen Köprü",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Çerkeşli OSB Mah. İMES 3 Bulvarı No:27, Dilovası, Kocaeli",
+    "phone": "+90 262 502 03 82",
+    "email": "kopru@arfen.com.tr",
+    "website": "https://arfen.com.tr/",
+    "services": {
+      "tr": "Köprü mesnetleri ve genleşme derzleri.",
+      "en": "Bridge bearings and expansion joints.",
+      "sr": "Ležajevi i dilatacione spojnice za mostove."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arfen.com.tr/Uploads/1024x768/3b0f223c-5c8b-403f-a125-26d3b13bf56e.jpeg"
+  },
+  {
+    "name": "Erol Torna",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Akçaburgaz Mah. 3093 Sok. No:7, Esenyurt, İstanbul",
+    "phone": "+90 212 886 10 62",
+    "email": "info@eroltorna.com",
+    "website": "https://eroltorna.com/",
+    "services": {
+      "tr": "Elektrik bağlantı elemanları, klemens, perçin ve özel metal imalatı.",
+      "en": "Electrical connectors, terminals, rivets and custom metal manufacturing.",
+      "sr": "Električni spojni elementi, stezaljke, zakivci i posebna obrada metala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eroltorna.com/images/Slider-03-1920x1280.webp"
+  },
+  {
+    "name": "Teknim Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Dudullu OSB Mah. 1. Cad. No:6/1, Ümraniye, İstanbul",
+    "phone": "+90 216 455 88 46",
+    "email": "satis@teknim.com",
+    "website": "https://www.teknim.com/",
+    "services": {
+      "tr": "Yangın alarm ve elektronik güvenlik sistemlerinin üretimi.",
+      "en": "Manufacture of fire alarm and electronic security systems.",
+      "sr": "Proizvodnja protivpožarnih alarma i elektronskih bezbednosnih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teknim.com/storage/media/media_item/default/297/297/DSC01431.JPG"
+  },
+  {
+    "name": "Polde Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Çerkeşli OSB Mah. İMES 7. Cad. No:8, Dilovası, Kocaeli",
+    "phone": "444 9 271",
+    "email": "info@polde.com.tr",
+    "website": "https://polde.com.tr/",
+    "services": {
+      "tr": "Rotasyon ve şişirme kalıplama, polietilen depolar ve altyapı ürünleri.",
+      "en": "Rotational and blow moulding, polyethylene tanks and infrastructure products.",
+      "sr": "Rotaciono i duvano oblikovanje, polietilenski rezervoari i infrastrukturni proizvodi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://polde.com.tr/assets/img/about1-960.webp?v=1709157900"
+  },
+  {
+    "name": "Betasan Tıbbi Bant",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Muallimköy Mah. 4127 Sok. No:4, Gebze, Kocaeli",
+    "phone": "+90 262 759 10 70",
+    "email": "info@betasantibbi.com.tr",
+    "website": "https://betasantibbi.com.tr/",
+    "services": {
+      "tr": "Tıbbi flaster, yara bandı ve elastik bandaj üretimi.",
+      "en": "Manufacturing medical plasters, wound dressings and elastic bandages.",
+      "sr": "Proizvodnja medicinskih flastera, zavoja i elastičnih bandaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://betasantibbi.com.tr/images/brand-photo-betafix.webp"
+  },
+  {
+    "name": "Erfoma Lineer Hareket Sistemleri",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Metal İş Sanayi Sitesi 4A Blok No:35-37, Başakşehir, İstanbul",
+    "phone": "+90 212 503 94 13",
+    "email": "info@erfoma.com",
+    "website": "https://erfoma.com/",
+    "services": {
+      "tr": "Lineer hareket sistemleri, fabrika otomasyonu ve konveyörler.",
+      "en": "Linear motion systems, factory automation and conveyors.",
+      "sr": "Sistemi linearnog kretanja, fabrička automatizacija i transporteri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erfoma.com/wp-content/uploads/2026/06/otomasyon-tote-lift.jpg"
+  },
+  {
+    "name": "Dinamik Motor Redüktör",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İzmir",
+    "district": "Tire",
+    "location": "Tire OSB, 3. Yol Sok. No:21, Tire, İzmir",
+    "phone": "+90 232 513 50 30",
+    "email": "izmir@dgmr.com.tr",
+    "website": "https://dgmr.com.tr/",
+    "services": {
+      "tr": "Endüstriyel motor, redüktör ve fren sistemleri.",
+      "en": "Industrial motors, gear reducers and braking systems.",
+      "sr": "Industrijski motori, reduktori i kočioni sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dgmr.com.tr/Upload/Diger/galeri_enarc-fren-montaj-videosu.jpg"
   }
 ]
