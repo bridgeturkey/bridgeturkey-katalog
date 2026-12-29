@@ -61089,5 +61089,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://metalyapisistemleri.com/tema/genel/uploads/slider/Lazer-Kesim-Kap%C4%B1-Sistemleri.jpg"
+  },
+  {
+    "name": "Medisol Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Bakırköy",
+    "location": "Ataköy 2-5-6 Kısım Mah. Rauf Orbay Cad. No:4 C Blok D:55, Yalı Ataköy, Bakırköy, İstanbul",
+    "phone": "+90 212 302 75 93",
+    "email": "info@medisol.com.tr",
+    "website": "https://medisol.com.tr/",
+    "services": {
+      "tr": "Medikal ürün ihracatı, tıbbi atık sterilizasyonu ve Irak’ta üretim tesisi danışmanlığı.",
+      "en": "Medical product exports, medical waste sterilization and production facility consultancy in Iraq.",
+      "sr": "Izvoz medicinskih proizvoda, sterilizacija medicinskog otpada i savetovanje za proizvodne pogone u Iraku."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medisol.com.tr/wp-content/uploads/2021/10/image28-1024x768.jpeg"
+  },
+  {
+    "name": "Yayla Orman Ürünleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Sivas",
+    "district": "Suşehri",
+    "location": "Kemalpaşa Mah. Otogar karşısı No:1, Suşehri, Sivas",
+    "phone": "+90 535 569 05 58",
+    "email": "yaylayapi217@gmail.com",
+    "website": "https://yaylaormanurunleri.com/",
+    "services": {
+      "tr": "İnşaat malzemeleri, laminat parke, MDF ve kapı satışı ve montajı.",
+      "en": "Building materials, laminate flooring, MDF and door sales and installation.",
+      "sr": "Prodaja i ugradnja građevinskog materijala, laminata, MDF-a i vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yaylaormanurunleri.com/resimler/datae/WhatsApp_Image_2021_03_12_at_111148.jpeg"
+  },
+  {
+    "name": "Ayyıldız Mutfak · Sivas",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Demircilerardı Mah. Sait Paşa Cad. Onur Sitesi No:58/A, Merkez, Sivas",
+    "phone": "+90 553 812 42 58",
+    "email": "info@sivasayyildizmutfak.com",
+    "website": "https://sivasayyildizmutfak.com/",
+    "services": {
+      "tr": "Özel ölçü mutfak, gardırop, vestiyer ve banyo mobilyası üretimi.",
+      "en": "Custom kitchen, wardrobe, hallway and bathroom furniture manufacturing.",
+      "sr": "Izrada kuhinja, garderobera, predsoblja i kupatilskog nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sivasayyildizmutfak.com/uploads/b/mutfakdolabitasarimveuretimi-261105-19f464825b.webp"
+  },
+  {
+    "name": "Adal Tekstil · Arasan",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş OSB, Yıldız Sok. No:31, Osmangazi, Bursa",
+    "phone": "+90 224 261 58 71",
+    "email": "adal@adaltekstil.com",
+    "website": "https://adaltekstil.com/",
+    "services": {
+      "tr": "Kadın giyimine yönelik jakarlı, armürlü ve baskılı kumaş üretimi.",
+      "en": "Jacquard, dobby and printed fabrics for womenswear.",
+      "sr": "Proizvodnja žakard, dobby i štampanih tkanina za žensku odeću."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adaltekstil.com/images/galeri/arasan-sag-on.webp"
+  },
+  {
+    "name": "Han Kapitone",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Anadolu Mah. 1. Göçmen Sok. No:13/1, Yıldırım, Bursa",
+    "phone": "+90 532 786 94 07",
+    "email": "",
+    "website": "https://hankapitone.com/",
+    "services": {
+      "tr": "Kapitone kumaş, dokuma ve örme kumaş; fason tekstil üretimi.",
+      "en": "Quilted fabrics, woven and knitted fabrics; contract textile manufacturing.",
+      "sr": "Prošivene, tkane i pletene tkanine; uslužna proizvodnja tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hankapitone.com/example_works/img1.jpeg"
+  },
+  {
+    "name": "ELPA Grup",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Adana",
+    "district": "Yüreğir",
+    "location": "Gökçeli Mah. Karataş Cad. No:266, Yüreğir, Adana",
+    "phone": "+90 507 466 83 46",
+    "email": "info@elpagrup.com",
+    "website": "https://elpagrup.com/",
+    "services": {
+      "tr": "Mantar, yumurta üretimi ve tarım ürünleri tedariki.",
+      "en": "Mushroom and egg production and agricultural product supply.",
+      "sr": "Proizvodnja pečuraka i jaja i snabdevanje poljoprivrednim proizvodima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elpagrup.com/assets/img/mushroom-harvest.webp"
   }
 ]
