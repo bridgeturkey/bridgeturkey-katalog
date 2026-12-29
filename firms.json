@@ -61789,5 +61789,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.maskot.com.tr/Images/media/GalleryPhoto/img_NDk3.jpg"
+  },
+  {
+    "name": "Dinçel Door",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Tokat",
+    "district": "Erbaa",
+    "location": "Erek Mah. Mustafa Sabuncuoğlu Cad. No:13, Erbaa, Tokat",
+    "phone": "+90 535 785 29 27",
+    "email": "info@dinceldoor.com",
+    "website": "https://www.dinceldoor.com/",
+    "services": {
+      "tr": "Ahşap iç mekân kapıları ve ölçüye göre kapı imalatı.",
+      "en": "Interior wooden doors and made-to-measure door production.",
+      "sr": "Unutrašnja drvena vrata i proizvodnja vrata po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dinceldoor.com/wp-content/uploads/2019/05/DSC0001-1.jpg"
+  },
+  {
+    "name": "Ağcabay Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Hacıeyüplü Mah. 7504. Sok. No:3/1, Merkezefendi, Denizli",
+    "phone": "+90 258 371 31 31",
+    "email": "info@agcabay.com.tr",
+    "website": "https://agcabay.com.tr/",
+    "services": {
+      "tr": "Ev, otel ve hastane tekstili; havlu, bornoz ve promosyon tekstili üretimi.",
+      "en": "Home, hotel and hospital textiles; towels, bathrobes and promotional textiles.",
+      "sr": "Kućni, hotelski i bolnički tekstil; peškiri, bademantili i promotivni tekstil."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://agcabay.com.tr/resimler/slayt/bg-11798023130.95486.webp"
+  },
+  {
+    "name": "Eltes Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "OSB 12. Cad. No:23, Melikgazi, Kayseri",
+    "phone": "+90 352 231 85 44",
+    "email": "info@eltes.com.tr",
+    "website": "https://eltes.com.tr/",
+    "services": {
+      "tr": "Alçak gerilim panoları, elektrik taahhüt ve enerji otomasyonu.",
+      "en": "Low-voltage panels, electrical contracting and energy automation.",
+      "sr": "Niskonaponski razvodni ormari, elektroinstalacije i automatizacija energije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eltes.com.tr/wp-content/uploads/2019/01/0004_amasya.jpg"
+  },
+  {
+    "name": "Uğur Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Mimarsinan OSB 25. Cad. No:24, Melikgazi, Kayseri",
+    "phone": "+90 352 294 38 01",
+    "email": "info@ugurpano.com",
+    "website": "https://www.ugurpano.com/",
+    "services": {
+      "tr": "Elektrik panoları, özel kabinler, CNC lazer kesim ve abkant büküm.",
+      "en": "Electrical panels, custom enclosures, CNC laser cutting and bending.",
+      "sr": "Električni razvodni ormari, namenski ormarići, CNC lasersko sečenje i savijanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ugurpano.com/wp-content/uploads/2020/01/elektrik-pano-1500-%C3%97-1080-piksel-20-1024x851.jpg"
+  },
+  {
+    "name": "Wolfmar LED",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "Yenişehir Mah. 1249. Sok. No:12, Konak, İzmir",
+    "phone": "+90 232 431 01 01",
+    "email": "info@wolfmar.com",
+    "website": "https://wolfmar.com/",
+    "services": {
+      "tr": "LED aydınlatma ürünleri, LED modüller ve armatürler.",
+      "en": "LED lighting products, LED modules and luminaires.",
+      "sr": "LED rasveta, LED moduli i svetiljke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://wolfmar.com/wp-content/uploads/2022/12/urun-51-588x440.jpg"
+  },
+  {
+    "name": "Kommar Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Büyükkayacık OSB Mah. 502 No’lu Sok. No:7, Selçuklu, Konya",
+    "phone": "+90 332 342 35 63",
+    "email": "info@kommarauto.com",
+    "website": "https://kommarauto.com.tr/",
+    "services": {
+      "tr": "Ağır ticari araçlara yönelik motor ve mekanik yedek parça üretimi.",
+      "en": "Manufacture of engine and mechanical spare parts for heavy commercial vehicles.",
+      "sr": "Proizvodnja motornih i mehaničkih rezervnih delova za teška komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kommarauto.com.tr/panel/uploads/product_v/original/20-115.jpg"
+  },
+  {
+    "name": "Türkoğlu Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "2000. Sok. No:16, Kemalpaşa, İzmir",
+    "phone": "+90 232 871 54 88",
+    "email": "info@turkoglugrup.com",
+    "website": "https://turkogluotomotiv.net/",
+    "services": {
+      "tr": "Otomotiv vakum pompaları, mazot el pompaları ve metal yedek parçalar.",
+      "en": "Automotive vacuum pumps, manual fuel pumps and metal spare parts.",
+      "sr": "Automobilske vakuumske pumpe, ručne pumpe za gorivo i metalni rezervni delovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://turkogluotomotiv.net/Uploads/Q_1uhfOGU-5zf9LazbCMCl2bId4Ie5hlKkDNpz9O1Rk/images/ot-galeri-1-960.webp"
   }
 ]
