@@ -60449,5 +60449,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.nevhaninsaat.com.tr/images/galeri/alibeykoy-spor-kompleksi-img-3.jpg"
+  },
+  {
+    "name": "Modül Grup Mühendislik · Oxivent",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Keçiören",
+    "location": "Ovacık Mah. 2035. Sok. No:1/2A, Keçiören, Ankara",
+    "phone": "+90 312 354 03 73",
+    "email": "kalite@oxivent.com.tr",
+    "website": "https://modulmuhendislik.com.tr/",
+    "services": {
+      "tr": "Medikal ventilatör ve solunum cihazları üretimi.",
+      "en": "Manufacture of medical ventilators and respiratory devices.",
+      "sr": "Proizvodnja medicinskih ventilatora i respiratornih uređaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://modulmuhendislik.com.tr/images/fuar-genel-1.jpg"
+  },
+  {
+    "name": "Keskin Kurumsal Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Adana",
+    "district": "Sarıçam",
+    "location": "Acıdere OSB Mah. Cumhuriyet Blv. No:20, Sarıçam, Adana",
+    "phone": "+90 322 394 45 42",
+    "email": "keskinplastic@gmail.com",
+    "website": "https://www.keskinkurumsal.com/",
+    "services": {
+      "tr": "Plastik ambalaj, çöp torbası ve hijyen ürünleri üretimi.",
+      "en": "Manufacture of plastic packaging, refuse bags and hygiene products.",
+      "sr": "Proizvodnja plastične ambalaže, kesa za otpad i higijenskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.keskinkurumsal.com/images/services/549431559629-811-plasitk%20ambalaj.png"
+  },
+  {
+    "name": "Ela Ferforje",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Ihlamurkuyu Mah. Malazgirt Cad. No:1A, Ümraniye, İstanbul",
+    "phone": "+90 216 612 82 19",
+    "email": "",
+    "website": "https://www.elaferforje.com/",
+    "services": {
+      "tr": "Ferforje bahçe ve bina giriş kapısı imalatı ve montajı.",
+      "en": "Manufacture and installation of wrought iron garden and entrance gates.",
+      "sr": "Proizvodnja i montaža dvorišnih i ulaznih kapija od kovanog gvožđa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elaferforje.com/images/ferforje/ferforje-garaj-kapisi-19.jpg"
+  },
+  {
+    "name": "Midas Elektronik · Minare Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Sultangazi",
+    "location": "Cebeci Mah. 2458. Sok. No:28, Sultangazi, İstanbul",
+    "phone": "+90 850 302 90 70",
+    "email": "info@midaselektronik.com.tr",
+    "website": "https://www.minareaydinlatma.net/",
+    "services": {
+      "tr": "Minare, cami ve dış mekân LED aydınlatma armatürleri.",
+      "en": "LED lighting fixtures for minarets, mosques and outdoor spaces.",
+      "sr": "LED svetiljke za minarete, džamije i spoljne prostore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.minareaydinlatma.net/FileUpload/bs739146/UrunResim/31885884.jpg"
+  },
+  {
+    "name": "Direk Nakliyat ve Kargo",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Şirinevler Mah. Namık Kemal Cad. No:31/A, Bahçelievler, İstanbul",
+    "phone": "+90 212 551 62 22",
+    "email": "info@direknakliye.com",
+    "website": "https://www.direknakliye.com/",
+    "services": {
+      "tr": "Evden eve, şehirler arası ve Kıbrıs’a parça eşya taşımacılığı.",
+      "en": "Household removals, intercity transport and parcel delivery to Cyprus.",
+      "sr": "Selidbe, međugradski prevoz i prevoz pošiljaka do Kipra."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.direknakliye.com/image/sehirler-arasi-tasimacilik.jpg"
+  },
+  {
+    "name": "Uzman Nakliyat · Kayseri",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Gülük Mah. Şehit Miralay Nazım Bey Blv. No:40, Melikgazi, Kayseri",
+    "phone": "+90 352 606 03 83",
+    "email": "kayseri@uzmannakliyat.com.tr",
+    "website": "https://www.uzmannakliyat.com.tr/",
+    "services": {
+      "tr": "Evden eve ve şehirler arası eşya taşımacılığı.",
+      "en": "Household removals and intercity transport.",
+      "sr": "Selidbe i međugradski prevoz stvari."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uzmannakliyat.com.tr/wp-content/uploads/2024/08/filo3.jpg"
   }
 ]
