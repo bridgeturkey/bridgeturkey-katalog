@@ -60289,5 +60289,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.guvensanmakina.com.tr/wp-content/uploads/2023/04/fason-cnc-granur-makinasi-kafa-filtre-1.webp"
+  },
+  {
+    "name": "58 Yapı İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Aşağı Öveçler Mah. 1326. Cad. No:4/2, Çankaya, Ankara",
+    "phone": "+90 312 440 13 80",
+    "email": "info@58insaat.com.tr",
+    "website": "https://58insaat.com.tr/",
+    "services": {
+      "tr": "Baraj, sulama, su ve kanalizasyon altyapısı inşaatı.",
+      "en": "Dam, irrigation, water and sewer infrastructure construction.",
+      "sr": "Izgradnja brana, sistema za navodnjavanje, vodovoda i kanalizacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://58insaat.com.tr/images/aksifat/1.jpg"
+  },
+  {
+    "name": "Ünal Otomotiv · Ostim",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Yıldız Sanayi Sitesi 1586. Sok. No:27, Ostim, Yenimahalle, Ankara",
+    "phone": "+90 534 319 45 51",
+    "email": "",
+    "website": "https://unalotocikma.com/",
+    "services": {
+      "tr": "Orijinal ve çıkma otomobil yedek parça tedariği.",
+      "en": "Original and used automotive spare parts supply.",
+      "sr": "Nabavka originalnih i polovnih auto-delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://unalotocikma.com/images/Makale/%C3%9Cnal%20Otomotiv_cf77a.jpg"
+  },
+  {
+    "name": "Vika Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Bestekar Sok. No:9/C, Beylikdüzü, İstanbul",
+    "phone": "+90 530 681 31 92",
+    "email": "info@vikayapi.com",
+    "website": "https://vikayapi.com/",
+    "services": {
+      "tr": "Zemin kaplama, iç mekân tasarımı ve yapı uygulamaları.",
+      "en": "Flooring, interior design and building fit-outs.",
+      "sr": "Podne obloge, dizajn enterijera i građevinske izvedbe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vikayapi.com/wp-content/uploads/2025/07/85081278-f31e-48ab-b527-b8087dbb6355.jpeg"
+  },
+  {
+    "name": "Çelik İnşaat ve Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Bakırköy",
+    "location": "Yeşilköy Mah. Seyit Ali Sok. Saral İş Merkezi No:49, Kapı No:5, Bakırköy, İstanbul",
+    "phone": "+90 532 324 20 50",
+    "email": "info@celikinsaatmimarlik.com",
+    "website": "https://celikinsaatmimarlik.com/",
+    "services": {
+      "tr": "Mimari proje, kentsel dönüşüm ve yapı uygulamaları.",
+      "en": "Architectural projects, urban renewal and construction services.",
+      "sr": "Arhitektonski projekti, urbana obnova i građevinske usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://celikinsaatmimarlik.com/images/projects/project_Sultangazi-N-Caddesi-keskin-apt321880136.jpg"
+  },
+  {
+    "name": "Güneydoğu Galvaniz",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Organize Sanayi Bölgesi 83420 No’lu Cad. No:6, Şehitkamil, Gaziantep",
+    "phone": "+90 342 357 05 85",
+    "email": "info@gdg.tc",
+    "website": "https://gdg.tc/",
+    "services": {
+      "tr": "Elektrik iletim ve aydınlatma direkleri ile galvanizli çelik yapılar.",
+      "en": "Power transmission and lighting poles, galvanized steel structures.",
+      "sr": "Stubovi za prenos električne energije i rasvetu, pocinkovane čelične konstrukcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gdg.tc/dimg/galeri/galeri_1746772657_40475_0.jpg"
+  },
+  {
+    "name": "NASA Fidancılık ve Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Mıdık Mah. Şehit Kemal Yüzgeç Blv. No:489, Seyhan, Adana",
+    "phone": "+90 532 496 86 22",
+    "email": "info@nasafidancilik.com",
+    "website": "https://nasafidancilik.com/",
+    "services": {
+      "tr": "Fidan üretimi, peyzaj ve bahçe sulama uygulamaları.",
+      "en": "Sapling production, landscaping and garden irrigation.",
+      "sr": "Proizvodnja sadnica, uređenje zelenih površina i navodnjavanje vrtova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nasafidancilik.com/uploads/2016/08/fidan-dikim-ekibimiz-9.jpg"
+  },
+  {
+    "name": "Avşar Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Alavardı Mah. Aziz Mahmut Hüdai Cad. No:158, Meram, Konya",
+    "phone": "+90 506 766 14 99",
+    "email": "info@avsarpeyzaj.com",
+    "website": "https://avsarpeyzaj.com/",
+    "services": {
+      "tr": "Peyzaj tasarımı, düzenleme ve otomatik sulama.",
+      "en": "Landscape design, installation and automated irrigation.",
+      "sr": "Projektovanje i uređenje zelenih površina i automatsko navodnjavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://avsarpeyzaj.com/uploads/gallery_banner_2471527187.jpeg"
+  },
+  {
+    "name": "Nevhan İnşaat · Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Yenibosna Merkez Mah. Ladin Sok. Kuyumcukent Atölyeler Bloğu No:4/1211, Bahçelievler, İstanbul",
+    "phone": "+90 212 603 05 09",
+    "email": "info@nevhaninsaat.com.tr",
+    "website": "https://www.nevhaninsaat.com.tr/",
+    "services": {
+      "tr": "Peyzaj projelendirme, park, bahçe ve sulama uygulamaları.",
+      "en": "Landscape design, park and garden construction, irrigation.",
+      "sr": "Projektovanje zelenih površina, izgradnja parkova i vrtova, navodnjavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nevhaninsaat.com.tr/images/galeri/alibeykoy-spor-kompleksi-img-3.jpg"
   }
 ]
