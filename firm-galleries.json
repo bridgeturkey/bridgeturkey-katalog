@@ -73353,5 +73353,69 @@
         "source": "https://turkogluotomotiv.net/otomotiv-galeri"
       }
     ]
+  },
+  "mbc metal|mbcmetal.com": {
+    "kind": "project",
+    "source": "https://www.mbcmetal.com/kurumsal/",
+    "photos": [
+      {
+        "src": "https://www.mbcmetal.com/wp-content/uploads/2023/01/16748318696-1024x589.jpg",
+        "source": "https://www.mbcmetal.com/kurumsal/"
+      }
+    ]
+  },
+  "poyrazhan tekstil|poyrazhantekstil.com": {
+    "kind": "project",
+    "source": "https://poyrazhantekstil.com/foto-galeri.html",
+    "photos": [
+      {
+        "src": "https://poyrazhantekstil.com/galeri/4.jpg",
+        "source": "https://poyrazhantekstil.com/foto-galeri.html"
+      },
+      {
+        "src": "https://poyrazhantekstil.com/galeri/6.jpg",
+        "source": "https://poyrazhantekstil.com/foto-galeri.html"
+      },
+      {
+        "src": "https://poyrazhantekstil.com/galeri/12.jpg",
+        "source": "https://poyrazhantekstil.com/foto-galeri.html"
+      },
+      {
+        "src": "https://poyrazhantekstil.com/galeri/23.jpg",
+        "source": "https://poyrazhantekstil.com/foto-galeri.html"
+      },
+      {
+        "src": "https://poyrazhantekstil.com/galeri/25.jpg",
+        "source": "https://poyrazhantekstil.com/foto-galeri.html"
+      },
+      {
+        "src": "https://poyrazhantekstil.com/galeri/29.jpg",
+        "source": "https://poyrazhantekstil.com/foto-galeri.html"
+      }
+    ]
+  },
+  "kardesler nakliyat · giresun|kardeslernakliyat.org": {
+    "kind": "project",
+    "source": "https://kardeslernakliyat.org/",
+    "photos": [
+      {
+        "src": "https://kardeslernakliyat.org/resimler/resimler/Giresun_Kardesler_Nakliyat-Giresun_Evden_Eve_Tasima_Nakliyat_3.jpeg",
+        "source": "https://kardeslernakliyat.org/"
+      }
+    ]
+  },
+  "kacar nakliyat|kacarnakliyat.com": {
+    "kind": "project",
+    "source": "https://kacarnakliyat.com/tr/resimler",
+    "photos": [
+      {
+        "src": "https://kacarnakliyat.com/upload/resimler/07022026/whatsapp-image-2026-02-07-at-152738jpeg639060753863666277_1.jpeg",
+        "source": "https://kacarnakliyat.com/tr/resimler"
+      },
+      {
+        "src": "https://kacarnakliyat.com/upload/resimler/29012026/whatsapp-image-2026-01-22-at-115924jpeg639053058566567280_1.jpeg",
+        "source": "https://kacarnakliyat.com/tr/resimler"
+      }
+    ]
   }
 }

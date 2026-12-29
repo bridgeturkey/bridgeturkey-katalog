@@ -61929,5 +61929,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://turkogluotomotiv.net/Uploads/Q_1uhfOGU-5zf9LazbCMCl2bId4Ie5hlKkDNpz9O1Rk/images/ot-galeri-1-960.webp"
+  },
+  {
+    "name": "MBC Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Kayapa Mah. Mehmet Akif Ersoy Cad. No:10/2, Nilüfer, Bursa",
+    "phone": "+90 532 542 68 48",
+    "email": "info@mbcmetal.com",
+    "website": "https://www.mbcmetal.com/",
+    "services": {
+      "tr": "Metal taşıma kasaları, tekstil stoklama ekipmanları ve fason kaynaklı imalat.",
+      "en": "Metal transport racks, textile storage equipment and contract welding.",
+      "sr": "Metalni transportni kontejneri, oprema za skladištenje tekstila i uslužno zavarivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mbcmetal.com/wp-content/uploads/2023/01/16748318696-1024x589.jpg"
+  },
+  {
+    "name": "Poyrazhan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Tekirdağ",
+    "district": "Ergene",
+    "location": "Ulaş OSB Mah. Motor Yerleri Mevkii Küme Evler No:32, Ergene, Tekirdağ",
+    "phone": "+90 545 872 77 74",
+    "email": "planlama@poyrazhantekstil.com",
+    "website": "https://poyrazhantekstil.com/",
+    "services": {
+      "tr": "Örme kumaş, kadife, havlu, süprem ve interlok üretimi.",
+      "en": "Knitted fabrics, velvet, terry, jersey and interlock production.",
+      "sr": "Proizvodnja pletenina, somota, frotira, žerseja i interloka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://poyrazhantekstil.com/galeri/4.jpg"
+  },
+  {
+    "name": "Kardeşler Nakliyat · Giresun",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Giresun",
+    "district": "Merkez",
+    "location": "Şeyh Keramettin Mah. Gönül Sok. No:11/A, Merkez, Giresun",
+    "phone": "+90 538 690 82 02",
+    "email": "",
+    "website": "https://kardeslernakliyat.org/",
+    "services": {
+      "tr": "Evden eve, iş yeri, şehir içi ve şehirler arası eşya taşımacılığı.",
+      "en": "Household and office removals, local and intercity moving.",
+      "sr": "Selidbe domaćinstava i poslovnih prostora, lokalni i međugradski prevoz."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kardeslernakliyat.org/resimler/resimler/Giresun_Kardesler_Nakliyat-Giresun_Evden_Eve_Tasima_Nakliyat_3.jpeg"
+  },
+  {
+    "name": "Kacar Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Giresun",
+    "district": "Bulancak",
+    "location": "Sanayi Sitesi 3. Blok No:47, Bulancak, Giresun",
+    "phone": "+90 454 315 13 77",
+    "email": "info@kacarnakliyat.com",
+    "website": "https://kacarnakliyat.com/",
+    "services": {
+      "tr": "Uluslararası yük taşımacılığı, intermodal ve proje lojistiği.",
+      "en": "International freight, intermodal and project logistics.",
+      "sr": "Međunarodni prevoz tereta, intermodalna i projektna logistika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kacarnakliyat.com/upload/resimler/07022026/whatsapp-image-2026-02-07-at-152738jpeg639060753863666277_1.jpeg"
   }
 ]
