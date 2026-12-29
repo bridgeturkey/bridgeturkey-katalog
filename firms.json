@@ -60709,5 +60709,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ankaracadirkiralama.com/cadirkiralama/cadirci-firmasi-kiralik-cadir-1.jpg"
+  },
+  {
+    "name": "Atlıhan Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB, Melih Gökçek Blv. No:125/B, Yakın Plaza, Yenimahalle, Ankara",
+    "phone": "+90 530 834 21 01",
+    "email": "info@atlihanreklam.com.tr",
+    "website": "https://www.atlihanreklam.com.tr/",
+    "services": {
+      "tr": "Tabela, totem, yönlendirme ve UV dijital baskı.",
+      "en": "Signage, pylons, wayfinding and UV digital printing.",
+      "sr": "Reklamne table, totemi, signalizacija i UV digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atlihanreklam.com.tr/wp-content/uploads/atlihan-reklam-foto-galeri-2.webp"
+  },
+  {
+    "name": "Qurtuba Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Ziya Gökalp Mah. Süleyman Demirel Blv., Mall of İstanbul Ofis 7E/136, Başakşehir, İstanbul",
+    "phone": "+90 212 942 87 85",
+    "email": "info@qurtuba.com.tr",
+    "website": "https://www.qurtuba.com.tr/",
+    "services": {
+      "tr": "Elektrik projelendirme, danışmanlık ve taahhüt.",
+      "en": "Electrical engineering, consulting and contracting.",
+      "sr": "Elektroprojektovanje, konsulting i izvođenje radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.qurtuba.com.tr/wp-content/uploads/2019/07/Istanbul-American-Schools.png"
+  },
+  {
+    "name": "ATech Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Köseler Mah. Kobi OSB, 18. Cad. No:18, Dilovası, Kocaeli",
+    "phone": "+90 216 314 44 33",
+    "email": "info@atech.com.tr",
+    "website": "https://atech.com.tr/",
+    "services": {
+      "tr": "Alüminyum profil kesme, frezeleme ve CNC işleme makineleri üretimi.",
+      "en": "Manufacture of aluminum profile cutting, milling and CNC machining equipment.",
+      "sr": "Proizvodnja mašina za sečenje, glodanje i CNC obradu aluminijumskih profila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atech.com.tr/uploads/products/alupro-4-eksen-cnc-kontrollu-aluminyum-isleme-merkezi-7-2.webp"
+  },
+  {
+    "name": "Katre Yapı · Cam Balkon",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Erzurum",
+    "district": "Yakutiye",
+    "location": "1. Kurt Deresi Sok., Bahçekent Sitesi No:3/B, Yakutiye, Erzurum",
+    "phone": "+90 545 698 58 21",
+    "email": "info@erzurumkatreyapi.com",
+    "website": "https://katrecambalkon.com/",
+    "services": {
+      "tr": "Cam balkon, otomatik kapı ve duşakabin üretim ve montajı.",
+      "en": "Glass balcony systems, automatic doors and shower enclosure manufacture and installation.",
+      "sr": "Proizvodnja i montaža staklenih balkona, automatskih vrata i tuš kabina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://katrecambalkon.com/tema/kurumsal/uploads/videolar/IMG-20191219-WA0019.jpg"
+  },
+  {
+    "name": "Arslan Mobilya · Gölcük",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kocaeli",
+    "district": "Gölcük",
+    "location": "Çiftlik Mah. Polatkan Cad. No:1, İhsaniye, Gölcük, Kocaeli",
+    "phone": "+90 262 412 46 47",
+    "email": "info@golcukarslanmobilya.com",
+    "website": "https://golcukarslanmobilya.com/",
+    "services": {
+      "tr": "Özel ölçü mutfak, banyo ve ev mobilyası imalatı.",
+      "en": "Custom kitchen, bathroom and home furniture manufacturing.",
+      "sr": "Izrada kuhinjskog, kupatilskog i kućnog nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://golcukarslanmobilya.com/uploads/resimgaleri/gl-116-252432481630625310171553464230.jpeg"
+  },
+  {
+    "name": "Entacars",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "İstanbul",
+    "district": "Çekmeköy",
+    "location": "Merkez Mah. Çavuşbaşı Cad. No:42/1, Biçici İş Merkezi, Çekmeköy, İstanbul",
+    "phone": "+90 850 242 36 82",
+    "email": "rezervasyon@entacars.com",
+    "website": "https://www.entacars.com/",
+    "services": {
+      "tr": "Günlük, haftalık, aylık ve uzun dönem araç kiralama.",
+      "en": "Daily, weekly, monthly and long-term car rental.",
+      "sr": "Dnevno, nedeljno, mesečno i dugoročno iznajmljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.entacars.com/Upload/Dosyalar/resim-jpg/sabiha-gokcen-havalimani-arac-e443af60-6041-4688-9131-960ab9950d08.jpg?width=800&height=600&mode=crop&format=webp&quality=80"
+  },
+  {
+    "name": "Ceyhun Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Sümer Mah. 3. Sanayi Sitesi 25. Cad. No:115, Merkezefendi, Denizli",
+    "phone": "+90 258 251 39 23",
+    "email": "info@ceyhunreklam.com.tr",
+    "website": "https://ceyhunreklam.com.tr/",
+    "services": {
+      "tr": "Totem, ışıklı tabela, dijital baskı ve araç giydirme.",
+      "en": "Pylon signs, illuminated signage, digital printing and vehicle wrapping.",
+      "sr": "Totemi, svetleće reklame, digitalna štampa i oblepljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ceyhunreklam.com.tr/dosyalar/962017_161558.jpg"
+  },
+  {
+    "name": "Denizli Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Cumhuriyet Mah. Necipali Cad. No:29/A, Pamukkale, Denizli",
+    "phone": "+90 258 261 95 42",
+    "email": "info@denizlireklam.com",
+    "website": "https://www.denizlireklam.com/",
+    "services": {
+      "tr": "Tabela, totem, dijital baskı, araç giydirme ve fuar standı.",
+      "en": "Signage, pylons, digital printing, vehicle wrapping and exhibition stands.",
+      "sr": "Reklamne table, totemi, digitalna štampa, oblepljivanje vozila i sajamski štandovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.denizlireklam.com/wp-content/uploads/best-mode-krom-kutu-harf-tabela-740x555.jpg"
+  },
+  {
+    "name": "Kınlı Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Denizli",
+    "district": "Tavas",
+    "location": "Orta Mah. Necip Savcı Cad. No:8, Tavas, Denizli",
+    "phone": "+90 258 613 03 43",
+    "email": "",
+    "website": "https://kinlireklam.com/",
+    "services": {
+      "tr": "Tabela, totem, LED reklam, baskı ve araç kaplama.",
+      "en": "Signage, pylons, LED advertising, printing and vehicle wrapping.",
+      "sr": "Reklamne table, totemi, LED reklame, štampa i oblepljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kinlireklam.com/wp-content/uploads/154773723_10158949903174909_1177752418303837382_n.jpg"
   }
 ]
