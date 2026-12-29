@@ -62789,5 +62789,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.lornedecor.com/wp-content/uploads/2024/04/5-1-scaled.jpeg"
+  },
+  {
+    "name": "Ece Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "Sümer Mah. İlahiyat Cad. No:20/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 236 17 07",
+    "email": "info@eceambalaj.com.tr",
+    "website": "https://eceambalaj.com.tr/",
+    "services": {
+      "tr": "Plastik poşet, naylon torba, palet örtüsü ve shrink ambalaj üretimi.",
+      "en": "Manufacture of plastic bags, pallet covers and shrink packaging.",
+      "sr": "Proizvodnja plastičnih kesa, pokrivača za palete i termoskupljajuće ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eceambalaj.com.tr/wp-content/uploads/uretim-parkuru-05.jpg"
+  },
+  {
+    "name": "Deta Makine",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Muhsin Yazıcıoğlu Cad. No:8, Merkez, Çorum",
+    "phone": "+90 505 649 17 20",
+    "email": "deta@detamakine.com.tr",
+    "website": "https://www.detamakine.com.tr/",
+    "services": {
+      "tr": "Elektrikli hizmet araçları ve özel üstyapı imalatı.",
+      "en": "Manufacture of electric utility vehicles and custom vehicle bodies.",
+      "sr": "Proizvodnja električnih radnih vozila i posebnih nadogradnji."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.detamakine.com.tr/wp-content/uploads/2026/03/Deta-TCDD.webp"
+  },
+  {
+    "name": "CimPro Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Çorum Sanayi Sitesi 55. Sok. No:3, Merkez, Çorum",
+    "phone": "+90 364 666 12 34",
+    "email": "info@cimpro.com.tr",
+    "website": "https://cimpro.com.tr/",
+    "services": {
+      "tr": "Çimento ve maden sanayisi için konveyör, tasnif ve proses makineleri.",
+      "en": "Conveyors, sorting and process machinery for cement and mining industries.",
+      "sr": "Transporteri, mašine za sortiranje i procesna oprema za cementnu i rudarsku industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cimpro.com.tr/wp-content/uploads/2020/02/CimPro-Makina-Bilya-Tasnif-Makinas%C4%B1-005-1024x735.jpg"
+  },
+  {
+    "name": "Sesli Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "OSB 110. Cad. No:355, Merkez, Uşak",
+    "phone": "+90 276 266 79 79",
+    "email": "info@sesli.com.tr",
+    "website": "https://sesli.com.tr/",
+    "services": {
+      "tr": "İplik, battaniye, pike ve kilim üretimi.",
+      "en": "Yarn, blanket, bedspread and rug manufacturing.",
+      "sr": "Proizvodnja prediva, ćebadi, prekrivača i prostirki."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sesli.com.tr/assets/img/2025-08-dokuma01-768x540.webp"
+  },
+  {
+    "name": "Pozitif Boru",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Saray Mah. 606. Cad. No:2/A, Kahramankazan, Ankara",
+    "phone": "+90 312 219 58 36",
+    "email": "info@pozitifboru.com.tr",
+    "website": "https://pozitifboru.com.tr/",
+    "services": {
+      "tr": "Plastik altyapı boruları ve elektrik koruma boruları üretimi.",
+      "en": "Manufacture of plastic infrastructure pipes and electrical conduit.",
+      "sr": "Proizvodnja plastičnih infrastrukturnih cevi i zaštitnih cevi za električne instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://pozitifboru.com.tr/assets/uploads/2025/07/pozitif-boru-52.jpg"
+  },
+  {
+    "name": "Tongun Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Kırımlı OSB Mah. 15 Temmuz Şehitler Blv. No:70/1, Merkez, Aksaray",
+    "phone": "+90 262 729 33 60",
+    "email": "satis@tongunpano.com",
+    "website": "https://www.tongunpano.com/",
+    "services": {
+      "tr": "Elektrik panosu ve pano muhafazası üretimi.",
+      "en": "Manufacture of electrical panels and enclosures.",
+      "sr": "Proizvodnja električnih ormara i kućišta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tongunpano.com/wp-content/uploads/2025/11/tongunnn-e1762257379265-768x593.jpg"
+  },
+  {
+    "name": "Güçbir Jeneratör",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Şerifali Mah. Tavukçuyolu Cad. No:200, Ümraniye, İstanbul",
+    "phone": "+90 216 312 79 79",
+    "email": "info@gucbirjenerator.com",
+    "website": "https://www.gucbirjenerator.com/",
+    "services": {
+      "tr": "Dizel, portatif ve marin jeneratör üretimi; bakım ve servis.",
+      "en": "Diesel, portable and marine generator manufacturing, maintenance and service.",
+      "sr": "Proizvodnja dizel, prenosnih i brodskih agregata, održavanje i servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gucbirjenerator.com/wp-content/uploads/2025/02/jenerator-bakimi-510x239.jpg"
+  },
+  {
+    "name": "Hes Kablo",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kayseri",
+    "district": "Hacılar",
+    "location": "Erciyes Mah. Hes Cad. No:22, Hacılar, Kayseri",
+    "phone": "+90 352 207 45 00",
+    "email": "hes@hes.com.tr",
+    "website": "https://hes.com.tr/",
+    "services": {
+      "tr": "Enerji, haberleşme ve fiber optik kablo üretimi.",
+      "en": "Manufacture of power, communication and fibre-optic cables.",
+      "sr": "Proizvodnja energetskih, komunikacionih i optičkih kablova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hes.com.tr/assets/images/temp/makara_uretim_tesisi.png"
   }
 ]
