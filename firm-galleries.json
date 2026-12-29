@@ -73549,5 +73549,109 @@
         "source": "https://www.revart.com.tr/proje-the-peninsula-hotel-istanbul.html"
       }
     ]
+  },
+  "alkaplar iplik|alkaplariplik.com": {
+    "kind": "project",
+    "source": "https://www.alkaplariplik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.alkaplariplik.com/wp-content/uploads/2020/09/DSC00675-1024x575.jpg",
+        "source": "https://www.alkaplariplik.com/galeri/"
+      },
+      {
+        "src": "https://www.alkaplariplik.com/wp-content/uploads/2020/09/DSC00656-1024x575.jpg",
+        "source": "https://www.alkaplariplik.com/galeri/"
+      },
+      {
+        "src": "https://www.alkaplariplik.com/wp-content/uploads/2020/09/DSC00714-1024x575.jpg",
+        "source": "https://www.alkaplariplik.com/galeri/"
+      },
+      {
+        "src": "https://www.alkaplariplik.com/wp-content/uploads/2020/09/DSC00725-1024x575.jpg",
+        "source": "https://www.alkaplariplik.com/galeri/"
+      },
+      {
+        "src": "https://www.alkaplariplik.com/wp-content/uploads/2020/09/DSC00738-1024x575.jpg",
+        "source": "https://www.alkaplariplik.com/galeri/"
+      },
+      {
+        "src": "https://www.alkaplariplik.com/wp-content/uploads/2020/09/DSC00741-1024x575.jpg",
+        "source": "https://www.alkaplariplik.com/galeri/"
+      }
+    ]
+  },
+  "cam konfeksiyon · adiyaman|camkonfeksiyon.com.tr": {
+    "kind": "project",
+    "source": "https://camkonfeksiyon.com.tr/",
+    "photos": [
+      {
+        "src": "https://camkonfeksiyon.com.tr/theme/assets/images/banner/banner-1.jpg",
+        "source": "https://camkonfeksiyon.com.tr/"
+      }
+    ]
+  },
+  "hezar makina|hezar.com.tr": {
+    "kind": "product",
+    "source": "https://www.hezar.com.tr/tr/product/64/yem-makineleripeletleme-makinesi-pelet-yem-hazilma-makinesi-hayvan-yemleri-hayvan-yem-urutme-makinesi-palet-makinesi-palet-uretim-makinesi-ahsap-palet-makinesi-palet-uretim-hatti-palet-imalat-makinesi",
+    "photos": [
+      {
+        "src": "https://www.hezar.com.tr/upload/product/-4f206.jpg",
+        "source": "https://www.hezar.com.tr/tr/product/64/yem-makineleripeletleme-makinesi-pelet-yem-hazilma-makinesi-hayvan-yemleri-hayvan-yem-urutme-makinesi-palet-makinesi-palet-uretim-makinesi-ahsap-palet-makinesi-palet-uretim-hatti-palet-imalat-makinesi"
+      }
+    ]
+  },
+  "aybal plastik|aybal.com": {
+    "kind": "project",
+    "source": "https://www.aybal.com/",
+    "photos": [
+      {
+        "src": "https://www.aybal.com/uploaded/TR-uretim-ge6kd7gncb.jpg",
+        "source": "https://www.aybal.com/"
+      },
+      {
+        "src": "https://www.aybal.com/uploaded/aybal-plastik-1.jpg",
+        "source": "https://www.aybal.com/"
+      }
+    ]
+  },
+  "bicakcilar un fabrikasi|bicakcilarun.com.tr": {
+    "kind": "project",
+    "source": "https://bicakcilarun.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://bicakcilarun.com.tr/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-23-at-16.53.51-1.jpeg",
+        "source": "https://bicakcilarun.com.tr/galeri/"
+      },
+      {
+        "src": "https://bicakcilarun.com.tr/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-23-at-16.53.52.jpeg",
+        "source": "https://bicakcilarun.com.tr/galeri/"
+      },
+      {
+        "src": "https://bicakcilarun.com.tr/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-23-at-16.53.51.jpeg",
+        "source": "https://bicakcilarun.com.tr/galeri/"
+      },
+      {
+        "src": "https://bicakcilarun.com.tr/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-23-at-16.53.53-2.jpeg",
+        "source": "https://bicakcilarun.com.tr/galeri/"
+      },
+      {
+        "src": "https://bicakcilarun.com.tr/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-23-at-16.53.53-4.jpeg",
+        "source": "https://bicakcilarun.com.tr/galeri/"
+      },
+      {
+        "src": "https://bicakcilarun.com.tr/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-24-at-13.22.42.jpeg",
+        "source": "https://bicakcilarun.com.tr/galeri/"
+      }
+    ]
+  },
+  "reka sut urunleri · ada camli|rekasuturunleri.com": {
+    "kind": "project",
+    "source": "https://rekasuturunleri.com/",
+    "photos": [
+      {
+        "src": "https://rekasuturunleri.com/wp-content/uploads/elementor/thumbs/slider-2-sutun-yolculugu-rvt1oetrsg3pnwisdfownanb75klgl2uduyggd2t1s.jpg",
+        "source": "https://rekasuturunleri.com/"
+      }
+    ]
   }
 }

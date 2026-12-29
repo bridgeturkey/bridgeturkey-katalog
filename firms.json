@@ -62129,5 +62129,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.revart.com.tr/img/vinero-hotel-1.webp"
+  },
+  {
+    "name": "Alkaplar İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Onikişubat",
+    "location": "Avşar Mah. Batı Çevre Yolu Bulvarı No:229/B, Onikişubat, Kahramanmaraş",
+    "phone": "+90 344 216 11 37",
+    "email": "alteks@alteksboya.com.tr",
+    "website": "https://www.alkaplariplik.com/",
+    "services": {
+      "tr": "Pamuk, polyester ve viskon karışımlı open-end ve penye iplik üretimi.",
+      "en": "Open-end and combed yarns from cotton, polyester and viscose blends.",
+      "sr": "Proizvodnja open-end i češljanog prediva od pamuka, poliestera i viskoze."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alkaplariplik.com/wp-content/uploads/2020/09/DSC00675-1024x575.jpg"
+  },
+  {
+    "name": "Çam Konfeksiyon · Adıyaman",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Adıyaman",
+    "district": "Merkez",
+    "location": "Petrol Mah. Organize Sanayi Bölgesi 6. Cad. No:4, Merkez, Adıyaman",
+    "phone": "+90 416 202 34 65",
+    "email": "info@camkonfeksiyon.com.tr",
+    "website": "https://camkonfeksiyon.com.tr/",
+    "services": {
+      "tr": "Dokuma kumaştan hazır giyim ve ihracata yönelik fason konfeksiyon üretimi.",
+      "en": "Woven ready-to-wear garments and contract apparel manufacturing for export.",
+      "sr": "Proizvodnja konfekcije od tkanih materijala i uslužna izrada odeće za izvoz."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://camkonfeksiyon.com.tr/theme/assets/images/banner/banner-1.jpg"
+  },
+  {
+    "name": "Hezar Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Büyükkayacık OSB T. Ziyaeddin Akbulut Cad. No:13/1, Selçuklu, Konya",
+    "phone": "+90 537 953 18 60",
+    "email": "info@hezar.com.tr",
+    "website": "https://www.hezar.com.tr/",
+    "services": {
+      "tr": "Silaj paketleme, rulo balya ve yem üretim makineleri.",
+      "en": "Silage packaging, round balers and feed production machinery.",
+      "sr": "Mašine za pakovanje silaže, okruglo baliranje i proizvodnju stočne hrane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hezar.com.tr/upload/product/-4f206.jpg"
+  },
+  {
+    "name": "Aybal Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Organize Sanayi Bölgesi Prof. Dr. Orhan Işık Cad. No:6, Sincan, Ankara",
+    "phone": "+90 312 267 28 58",
+    "email": "aybal@aybal.com",
+    "website": "https://www.aybal.com/",
+    "services": {
+      "tr": "Plastik ambalaj, poşet ve çöp torbası üretimi.",
+      "en": "Plastic packaging, bags and refuse sacks manufacturing.",
+      "sr": "Proizvodnja plastične ambalaže, kesa i vreća za otpad."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aybal.com/uploaded/TR-uretim-ge6kd7gncb.jpg"
+  },
+  {
+    "name": "Bıçakçılar Un Fabrikası",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Tokat",
+    "district": "Artova",
+    "location": "Gazi Osman Paşa, Artova, Tokat",
+    "phone": "+90 356 611 22 06",
+    "email": "",
+    "website": "https://bicakcilarun.com.tr/",
+    "services": {
+      "tr": "Buğday unu üretimi ve toptan tedariki.",
+      "en": "Wheat flour manufacturing and wholesale supply.",
+      "sr": "Proizvodnja i veleprodaja pšeničnog brašna."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bicakcilarun.com.tr/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-23-at-16.53.51-1.jpeg"
+  },
+  {
+    "name": "Reka Süt Ürünleri · Ada Çamlı",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Sakarya",
+    "district": "Söğütlü",
+    "location": "3. Organize Sanayi Bölgesi 5. Yol No:11, Söğütlü, Sakarya",
+    "phone": "+90 506 994 00 22",
+    "email": "info@rekasuturunleri.com",
+    "website": "https://rekasuturunleri.com/",
+    "services": {
+      "tr": "Peynir, kaşar peyniri, tereyağı ve diğer süt ürünleri imalatı.",
+      "en": "Cheese, kashar cheese, butter and other dairy products.",
+      "sr": "Proizvodnja sira, kašara, maslaca i drugih mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rekasuturunleri.com/wp-content/uploads/elementor/thumbs/slider-2-sutun-yolculugu-rvt1oetrsg3pnwisdfownanb75klgl2uduyggd2t1s.jpg"
   }
 ]
