@@ -73833,5 +73833,107 @@
         "source": "https://ozturk-manisa.com/"
       }
     ]
+  },
+  "as yapi mimarlik|asyapi.org": {
+    "kind": "project",
+    "source": "https://www.asyapi.org/tamamlanan-projeler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/08a6aa_856af4ca722f42cf9292fb3581f56f68~mv2.jpg",
+        "source": "https://www.asyapi.org/tamamlanan-projeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/08a6aa_fb86b927c0394888a8853c2585317978~mv2.jpg",
+        "source": "https://www.asyapi.org/tamamlanan-projeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/08a6aa_07abbe1b1bfa4a9b91c19ea7d76dfd8c~mv2.jpg",
+        "source": "https://www.asyapi.org/tamamlanan-projeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/08a6aa_4b36d830f6e546f4afe6e0067a004fb1~mv2.jpg",
+        "source": "https://www.asyapi.org/tamamlanan-projeler"
+      }
+    ]
+  },
+  "atasayar teknoloji|atasayarteknoloji.com": {
+    "kind": "project",
+    "source": "https://atasayarteknoloji.com/atasayar-teknoloji-olarak-musiad-expo-2024te-yerimizi-aldik/",
+    "photos": [
+      {
+        "src": "https://atasayarteknoloji.com/wp-content/uploads/2025/01/DSC01129-min-1024x683.jpg",
+        "source": "https://atasayarteknoloji.com/atasayar-teknoloji-olarak-musiad-expo-2024te-yerimizi-aldik/"
+      },
+      {
+        "src": "https://atasayarteknoloji.com/wp-content/uploads/2026/10/kapak.jpg",
+        "source": "https://atasayarteknoloji.com/atasayar-teknoloji-olarak-musiad-expo-2024te-yerimizi-aldik/"
+      },
+      {
+        "src": "https://atasayarteknoloji.com/wp-content/uploads/2025/07/1.jpg",
+        "source": "https://atasayarteknoloji.com/atasayar-teknoloji-olarak-musiad-expo-2024te-yerimizi-aldik/"
+      }
+    ]
+  },
+  "akdeniz cadir ve tente|akdenizcadir.com.tr": {
+    "kind": "project",
+    "source": "https://akdenizcadir.com.tr/",
+    "photos": [
+      {
+        "src": "https://akdenizcadir.com.tr/resim/slayt/Fotograf0092.jpg",
+        "source": "https://akdenizcadir.com.tr/"
+      },
+      {
+        "src": "https://akdenizcadir.com.tr/resim/slayt/SAM_0912.JPG",
+        "source": "https://akdenizcadir.com.tr/"
+      }
+    ]
+  },
+  "form branda|formbranda.com": {
+    "kind": "project",
+    "source": "https://formbranda.com/",
+    "photos": [
+      {
+        "src": "https://formbranda.com/wp-content/uploads/2020/06/brandasi-2-1024x768.jpg",
+        "source": "https://formbranda.com/"
+      },
+      {
+        "src": "https://formbranda.com/wp-content/uploads/2020/06/brandasi-3-1024x768.jpg",
+        "source": "https://formbranda.com/"
+      },
+      {
+        "src": "https://formbranda.com/wp-content/uploads/2020/06/brandasi-8-1024x768.jpg",
+        "source": "https://formbranda.com/"
+      },
+      {
+        "src": "https://formbranda.com/wp-content/uploads/2020/06/brandasi-11-1024x768.jpg",
+        "source": "https://formbranda.com/"
+      },
+      {
+        "src": "https://formbranda.com/wp-content/uploads/2020/06/brandasi-13-1024x768.jpg",
+        "source": "https://formbranda.com/"
+      }
+    ]
+  },
+  "stella tente|stellatente.com": {
+    "kind": "project",
+    "source": "https://www.stellatente.com/tr/projeler/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente-ve-cam-sistemi",
+    "photos": [
+      {
+        "src": "https://www.stellatente.com/assets/images/product/product/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente_1.jpg",
+        "source": "https://www.stellatente.com/tr/projeler/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente-ve-cam-sistemi"
+      },
+      {
+        "src": "https://www.stellatente.com/assets/images/gallery/product/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente_1.jpg",
+        "source": "https://www.stellatente.com/tr/projeler/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente-ve-cam-sistemi"
+      },
+      {
+        "src": "https://www.stellatente.com/assets/images/gallery/product/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente_7.jpg",
+        "source": "https://www.stellatente.com/tr/projeler/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente-ve-cam-sistemi"
+      },
+      {
+        "src": "https://www.stellatente.com/assets/images/gallery/product/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente_14.jpg",
+        "source": "https://www.stellatente.com/tr/projeler/yasamkent-ozel-konut-bahcesi-havuz-ustu-pergola-tente-ve-cam-sistemi"
+      }
+    ]
   }
 }
