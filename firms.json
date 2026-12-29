@@ -62669,5 +62669,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://dgmr.com.tr/Upload/Diger/galeri_enarc-fren-montaj-videosu.jpg"
+  },
+  {
+    "name": "Özdemiroğlu Uluslararası Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Galericiler Sitesi 14. Sok. E Blok No:2/A, Merkez, Çorum",
+    "phone": "+90 532 396 20 12",
+    "email": "",
+    "website": "https://ozdemiroglutasimacilik.com/",
+    "services": {
+      "tr": "Uluslararası karayolu, parsiyel, komple ve ağır yük taşımacılığı.",
+      "en": "International road, partial, full-load and heavy cargo transport.",
+      "sr": "Međunarodni drumski, zbirni, kompletni i teški transport tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozdemiroglutasimacilik.com/wp-content/uploads/ozdemiroglu-uluslararasi-nakliyat-arac1.jpg"
+  },
+  {
+    "name": "Çağlayan Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "",
+    "location": "Konya",
+    "phone": "+90 332 321 18 70",
+    "email": "info@caglayanendustriyel.com",
+    "website": "https://caglayanendustriyel.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, satış ve proje uygulamaları.",
+      "en": "Commercial kitchen equipment, sales and project installations.",
+      "sr": "Oprema profesionalnih kuhinja, prodaja i izvođenje projekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://caglayanendustriyel.com/caglayan/urun/show/caglayan-endustriyel1.jpg"
+  },
+  {
+    "name": "Akyol Mobilya Dekorasyon",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Kağıthane",
+    "location": "Sultan Selim Mah. Baldıran Sk. No:7/A, Kağıthane, İstanbul",
+    "phone": "+90 212 278 55 19",
+    "email": "info@akyolmobilya.tr",
+    "website": "https://akyolmobilya.tr/",
+    "services": {
+      "tr": "Özel ölçü mobilya imalatı, mutfak ve iç mekân uygulamaları.",
+      "en": "Custom furniture production, kitchens and interior installations.",
+      "sr": "Izrada nameštaja po meri, kuhinje i uređenje enterijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akyolmobilya.tr/images/phocagallery/thumbs/phoca_thumb_l_6.jpeg"
+  },
+  {
+    "name": "Oza İnşaat",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Kadıköy",
+    "location": "Cenap Şahabettin Sk. No:75, Koşuyolu, Kadıköy, İstanbul",
+    "phone": "+90 216 428 17 09",
+    "email": "",
+    "website": "https://oza.com.tr/",
+    "services": {
+      "tr": "Mühendislik, iç mekân, dekorasyon ve anahtar teslim ticari proje uygulamaları.",
+      "en": "Engineering, interiors, decoration and turnkey commercial projects.",
+      "sr": "Inženjering, enterijer, dekoracija i komercijalni projekti ključ u ruke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oza.com.tr/images/projeler/starbucks/SbuxAdanaOptimum/2.jpeg"
+  },
+  {
+    "name": "Akın Metal Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Şerifali Mah. Dergah Sk. No:15, Ümraniye, İstanbul",
+    "phone": "+90 553 306 65 25",
+    "email": "bilgi@akinmetalmobilya.com",
+    "website": "https://akinmetalmobilya.com/",
+    "services": {
+      "tr": "Özel üretim metal mobilya, masalar ve masa ayakları.",
+      "en": "Custom metal furniture, tables and table bases.",
+      "sr": "Metalni nameštaj po meri, stolovi i postolja za stolove."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akinmetalmobilya.com/img/projeler/geometrik-yemek-masasi-1-640.webp"
+  },
+  {
+    "name": "Lorne Decor",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "NOSAB Atatürk Bulv. Zeytin Cad. No:4, Nilüfer, Bursa",
+    "phone": "+90 224 411 14 28",
+    "email": "info@lornedecor.com",
+    "website": "https://www.lornedecor.com/",
+    "services": {
+      "tr": "Özel tasarım mobilya, iç mekân projesi ve üretim.",
+      "en": "Custom furniture, interior projects and manufacturing.",
+      "sr": "Nameštaj po meri, projekti enterijera i proizvodnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lornedecor.com/wp-content/uploads/2024/04/5-1-scaled.jpeg"
   }
 ]
