@@ -61429,5 +61429,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.takdirmutfak.com.tr/upload/imalat/cmg_5079.jpg"
+  },
+  {
+    "name": "Çizgi Works · Çizgi Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Santral Garaj Mah. Ayok Cad. No:1/1A, Osmangazi, Bursa",
+    "phone": "+90 533 303 06 98",
+    "email": "proje@cizgiworks.com",
+    "website": "https://cizgiworks.com/",
+    "services": {
+      "tr": "Otel, konut ve ticari mekânlara özel mobilya üretimi ve montajı.",
+      "en": "Custom furniture manufacturing and installation for hotels, homes and commercial spaces.",
+      "sr": "Izrada i montaža nameštaja po meri za hotele, stanove i poslovne prostore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cizgiworks.com/wp-content/uploads/2026/07/work-bar.webp"
+  },
+  {
+    "name": "Akgün Yapı Mobilya · Bursa",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Küçükbalıklı Mah. 11. Ufuk Sok., Osmangazi, Bursa",
+    "phone": "+90 532 625 38 27",
+    "email": "info@akgunyapimobilya.com",
+    "website": "https://www.akgunyapimobilya.com/",
+    "services": {
+      "tr": "Ölçüye özel mutfak ve dolap imalatı, montaj ve tadilat.",
+      "en": "Custom kitchen and cabinet manufacturing, installation and renovation.",
+      "sr": "Izrada kuhinja i ormara po meri, montaža i renoviranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akgunyapimobilya.com/img/projeler/mutfak-krem-klasik-mutfak-01-800.webp?v=2"
+  },
+  {
+    "name": "Yeka Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Balıkesir",
+    "district": "Altıeylül",
+    "location": "Gaziosmanpaşa OSB, Haddeciler OSB 2. Sok. No:5, Altıeylül, Balıkesir",
+    "phone": "+90 541 843 71 46",
+    "email": "info@yekaplastik.com",
+    "website": "https://yekaplastik.com/",
+    "services": {
+      "tr": "Plastik şişirme ve endüstriyel ambalaj üretimi.",
+      "en": "Blow-molded plastic and industrial packaging manufacturing.",
+      "sr": "Proizvodnja duvane plastike i industrijske ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yekaplastik.com/WhatsApp%20Image%202026-08-26%20at%2018.43.36.jpeg"
+  },
+  {
+    "name": "Plastfer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. Büsan 4 OSB 10664. Sok. No:31/B, Karatay, Konya",
+    "phone": "+90 332 345 21 21",
+    "email": "info@plastfer.com.tr",
+    "website": "https://plastfer.com.tr/",
+    "services": {
+      "tr": "Plastik bahçe çiti, korkuluk ve ferforje görünümlü çit imalatı.",
+      "en": "Manufacture of plastic garden fences, railings and decorative fences.",
+      "sr": "Proizvodnja plastičnih baštenskih ograda, rukohvata i dekorativnih ograda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://plastfer.com.tr/dosyalar/plastfer14440711112025.jpg"
+  },
+  {
+    "name": "Hit Mutfak Ekipmanları",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Esenler",
+    "location": "Tuna Mah. Osmangazi Cad. 703. Çıkmaz Sok. No:1/1A, Esenler, İstanbul",
+    "phone": "+90 212 656 04 71",
+    "email": "info@hitmutfak.com",
+    "website": "https://hitmutfak.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları tedariki, takım silme makineleri ve teknik servis.",
+      "en": "Commercial kitchen equipment supply, cutlery polishing machines and technical service.",
+      "sr": "Nabavka opreme za profesionalne kuhinje, mašine za poliranje pribora i tehnički servis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hitmutfak.com/wp-content/uploads/2022/10/takimsilme-2-4.jpg"
   }
 ]

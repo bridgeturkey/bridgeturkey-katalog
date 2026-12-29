@@ -72859,5 +72859,99 @@
         "source": "https://www.takdirmutfak.com.tr/galeri"
       }
     ]
+  },
+  "cizgi works · cizgi mobilya|cizgiworks.com": {
+    "kind": "project",
+    "source": "https://cizgiworks.com/projeler/",
+    "photos": [
+      {
+        "src": "https://cizgiworks.com/wp-content/uploads/2026/07/work-bar.webp",
+        "source": "https://cizgiworks.com/projeler/"
+      },
+      {
+        "src": "https://cizgiworks.com/wp-content/uploads/2026/07/work-conference.webp",
+        "source": "https://cizgiworks.com/hilton-bursa-ahsap-uygulamalari/"
+      },
+      {
+        "src": "https://cizgiworks.com/wp-content/uploads/2026/07/work-factory-office-1024x768.webp",
+        "source": "https://cizgiworks.com/projeler/"
+      }
+    ]
+  },
+  "akgun yapi mobilya · bursa|akgunyapimobilya.com": {
+    "kind": "project",
+    "source": "https://www.akgunyapimobilya.com/projeler/",
+    "photos": [
+      {
+        "src": "https://www.akgunyapimobilya.com/img/projeler/mutfak-krem-klasik-mutfak-01-800.webp?v=2",
+        "source": "https://www.akgunyapimobilya.com/projeler/"
+      },
+      {
+        "src": "https://www.akgunyapimobilya.com/img/projeler/mutfak-beyaz-parlak-l-mutfak-01-800.webp?v=2",
+        "source": "https://www.akgunyapimobilya.com/projeler/"
+      },
+      {
+        "src": "https://www.akgunyapimobilya.com/img/projeler/giysi-dolabi-vizon-gardirop-yeni-01-800.webp?v=2",
+        "source": "https://www.akgunyapimobilya.com/projeler/"
+      }
+    ]
+  },
+  "yeka plastik|yekaplastik.com": {
+    "kind": "product",
+    "source": "https://yekaplastik.com/",
+    "photos": [
+      {
+        "src": "https://yekaplastik.com/WhatsApp%20Image%202026-08-26%20at%2018.43.36.jpeg",
+        "source": "https://yekaplastik.com/"
+      },
+      {
+        "src": "https://yekaplastik.com/slayt2.jpeg",
+        "source": "https://yekaplastik.com/kurumsal"
+      },
+      {
+        "src": "https://yekaplastik.com/slayt3.jpeg",
+        "source": "https://yekaplastik.com/"
+      }
+    ]
+  },
+  "plastfer|plastfer.com.tr": {
+    "kind": "project",
+    "source": "https://plastfer.com.tr/galeri.php?lang=tr",
+    "photos": [
+      {
+        "src": "https://plastfer.com.tr/dosyalar/plastfer14440711112025.jpg",
+        "source": "https://plastfer.com.tr/galeri.php?lang=tr"
+      },
+      {
+        "src": "https://plastfer.com.tr/dosyalar/plastfer14443311112025.jpg",
+        "source": "https://plastfer.com.tr/galeri.php?lang=tr"
+      },
+      {
+        "src": "https://plastfer.com.tr/dosyalar/plastfer14440111112025.jpg",
+        "source": "https://plastfer.com.tr/galeri.php?lang=tr"
+      },
+      {
+        "src": "https://plastfer.com.tr/dosyalar/plastfer1201132562025.jpg",
+        "source": "https://plastfer.com.tr/galeri.php?lang=tr"
+      },
+      {
+        "src": "https://plastfer.com.tr/dosyalar/plastfer1200522562025.jpg",
+        "source": "https://plastfer.com.tr/galeri.php?lang=tr"
+      },
+      {
+        "src": "https://plastfer.com.tr/dosyalar/plastfer094709842025.JPG",
+        "source": "https://plastfer.com.tr/galeri.php?lang=tr"
+      }
+    ]
+  },
+  "hit mutfak ekipmanlari|hitmutfak.com": {
+    "kind": "product",
+    "source": "https://hitmutfak.com/",
+    "photos": [
+      {
+        "src": "https://hitmutfak.com/wp-content/uploads/2022/10/takimsilme-2-4.jpg",
+        "source": "https://hitmutfak.com/"
+      }
+    ]
   }
 }
