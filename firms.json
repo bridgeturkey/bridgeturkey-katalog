@@ -60029,5 +60029,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://argigrup.com/Files/Catalog/1/1-argifix-csf-external-ventrikuler-drenaj-ve-icp-monitorizasyon-sistemi.jpg"
+  },
+  {
+    "name": "Çahan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş OSB, Mustafa Karaer Cad. No:47, Osmangazi, Bursa",
+    "phone": "+90 224 261 03 49",
+    "email": "info@cahan.com.tr",
+    "website": "https://www.cahan.com.tr/",
+    "services": {
+      "tr": "İplik ve kumaş boyama, dokuma, dijital baskı.",
+      "en": "Yarn and fabric dyeing, weaving and digital printing.",
+      "sr": "Bojenje pređe i tkanina, tkanje i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cahan.com.tr/assets/images/photos/1016/ASAL124-1600x1067.jpeg?v=1798109277"
+  },
+  {
+    "name": "Promega Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Ankara Cad. No:163/A, Özkanlar, Bornova, İzmir",
+    "phone": "+90 232 430 72 50",
+    "email": "info@promega.com.tr",
+    "website": "https://www.promega.com.tr/",
+    "services": {
+      "tr": "Web tasarım, yazılım, sunucu ve ağ hizmetleri.",
+      "en": "Web design, software, server and network services.",
+      "sr": "Veb dizajn, softver, serverske i mrežne usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.promega.com.tr/wp-content/uploads/promegaweb.jpg"
+  },
+  {
+    "name": "HSN Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Büyükçekmece",
+    "location": "Cumhuriyet Mah. D100 Karayolu Cad. First Avenue AVM C Blok No:59, Büyükçekmece, İstanbul",
+    "phone": "+90 530 021 37 62",
+    "email": "info@hsnbilisim.com",
+    "website": "https://hsnbilisim.com/",
+    "services": {
+      "tr": "ERP, sunucu hizmetleri ve bilişim danışmanlığı.",
+      "en": "ERP, server services and IT consultancy.",
+      "sr": "ERP, serverske usluge i IT konsalting."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hsnbilisim.com/img/haberler/nebim-planet-2026.jpg"
+  },
+  {
+    "name": "Unuvar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İzmir",
+    "district": "Buca",
+    "location": "OSB Mah. Yahya Kemal Beyatlı Cad. No:26, BEGOS 2. Bölge, Buca, İzmir",
+    "phone": "+90 232 431 01 65",
+    "email": "info@unuvartekstil.com",
+    "website": "https://www.unuvartekstil.com.tr/",
+    "services": {
+      "tr": "Örme hazır giyim üretimi.",
+      "en": "Knitted ready-to-wear manufacturing.",
+      "sr": "Proizvodnja pletene konfekcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.unuvartekstil.com.tr/wp-content/uploads/2025/12/Bu%CC%88yu%CC%88k-DSCF8074.jpeg"
+  },
+  {
+    "name": "ATS Buz",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Aydın",
+    "district": "Söke",
+    "location": "Gölbent Mah. Gölbent Sok. No:131, Kapello AVM, Söke, Aydın",
+    "phone": "+90 532 666 56 32",
+    "email": "satis@atsbuz.com.tr",
+    "website": "https://atsbuz.com.tr/",
+    "services": {
+      "tr": "Paketli küp buz ve endüstriyel buz üretimi.",
+      "en": "Packaged ice cubes and industrial ice production.",
+      "sr": "Proizvodnja pakovanog leda u kockicama i industrijskog leda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atsbuz.com.tr/image/5.jpg"
+  },
+  {
+    "name": "Elver Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Hanlı Sakarya Mah. Hanlı-1 Sok. No:92, Arifiye, Sakarya",
+    "phone": "+90 264 279 00 83",
+    "email": "info@elektriklienjeksiyon.com",
+    "website": "https://www.elektriklienjeksiyon.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon makineleri ve otomasyonlu üretim hatları.",
+      "en": "Plastic injection moulding machines and automated production lines.",
+      "sr": "Mašine za brizganje plastike i automatizovane proizvodne linije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/17/16/elver-makina-2013-fuarjpg-6283a12ee86eb.jpg"
   }
 ]

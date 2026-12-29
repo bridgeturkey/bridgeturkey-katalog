@@ -71147,5 +71147,157 @@
         "source": "https://argigrup.com/"
       }
     ]
+  },
+  "cahan tekstil|cahan.com.tr": {
+    "kind": "project",
+    "source": "https://www.cahan.com.tr/urunler/iplik-boya",
+    "photos": [
+      {
+        "src": "https://www.cahan.com.tr/assets/images/photos/1016/ASAL124-1600x1067.jpeg?v=1798109277",
+        "source": "https://www.cahan.com.tr/urunler/iplik-boya"
+      },
+      {
+        "src": "https://www.cahan.com.tr/assets/images/photos/1016/bukum_aktarma.jpeg?v=1798109278",
+        "source": "https://www.cahan.com.tr/urunler/iplik-boya"
+      },
+      {
+        "src": "https://www.cahan.com.tr/assets/images/photos/1017/kumas-boya-1600x1067.jpeg?v=1798109278",
+        "source": "https://www.cahan.com.tr/urunler/kumas-boya"
+      },
+      {
+        "src": "https://www.cahan.com.tr/assets/images/photos/1017/ramlar-1600x1067.jpeg?v=1798109280",
+        "source": "https://www.cahan.com.tr/urunler/kumas-boya"
+      },
+      {
+        "src": "https://www.cahan.com.tr/assets/images/photos/1018/dokuma-1600x1067.jpeg?v=1798109281",
+        "source": "https://www.cahan.com.tr/urunler/dokuma"
+      },
+      {
+        "src": "https://www.cahan.com.tr/assets/images/photos/1018/dokuma_bursa-1600x1067.jpeg?v=1798109281",
+        "source": "https://www.cahan.com.tr/urunler/dokuma"
+      }
+    ]
+  },
+  "promega bilisim|promega.com.tr": {
+    "kind": "project",
+    "source": "https://www.promega.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.promega.com.tr/wp-content/uploads/promegaweb.jpg",
+        "source": "https://www.promega.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.promega.com.tr/wp-content/uploads/webpromega.jpg",
+        "source": "https://www.promega.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.promega.com.tr/wp-content/uploads/websitesi-promega.jpg",
+        "source": "https://www.promega.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.promega.com.tr/wp-content/uploads/webtasarim-promega.jpg",
+        "source": "https://www.promega.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.promega.com.tr/wp-content/uploads/promega-web.jpg",
+        "source": "https://www.promega.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.promega.com.tr/wp-content/uploads/promegahosting.jpg",
+        "source": "https://www.promega.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "hsn bilisim|hsnbilisim.com": {
+    "kind": "project",
+    "source": "https://hsnbilisim.com/",
+    "photos": [
+      {
+        "src": "https://hsnbilisim.com/img/haberler/nebim-planet-2026.jpg",
+        "source": "https://hsnbilisim.com/"
+      },
+      {
+        "src": "https://hsnbilisim.com/img/haberler/nebim-cozum-ortaklari-zirvesi-2026.jpg",
+        "source": "https://hsnbilisim.com/"
+      }
+    ]
+  },
+  "unuvar tekstil|unuvartekstil.com.tr": {
+    "kind": "project",
+    "source": "https://www.unuvartekstil.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://www.unuvartekstil.com.tr/wp-content/uploads/2025/12/Bu%CC%88yu%CC%88k-DSCF8074.jpeg",
+        "source": "https://www.unuvartekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.unuvartekstil.com.tr/wp-content/uploads/2025/12/Bu%CC%88yu%CC%88k-DSCF7913.jpeg",
+        "source": "https://www.unuvartekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.unuvartekstil.com.tr/wp-content/uploads/2025/12/Bu%CC%88yu%CC%88k-DSCF7961.jpeg",
+        "source": "https://www.unuvartekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.unuvartekstil.com.tr/wp-content/uploads/2025/12/Bu%CC%88yu%CC%88k-DSCF8085.jpeg",
+        "source": "https://www.unuvartekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.unuvartekstil.com.tr/wp-content/uploads/2025/12/Bu%CC%88yu%CC%88k-DSCF8090.jpeg",
+        "source": "https://www.unuvartekstil.com.tr/galeri/"
+      },
+      {
+        "src": "https://www.unuvartekstil.com.tr/wp-content/uploads/2025/12/Bu%CC%88yu%CC%88k-DSCF8106.jpeg",
+        "source": "https://www.unuvartekstil.com.tr/galeri/"
+      }
+    ]
+  },
+  "ats buz|atsbuz.com.tr": {
+    "kind": "product",
+    "source": "https://atsbuz.com.tr/#gallery",
+    "photos": [
+      {
+        "src": "https://atsbuz.com.tr/image/5.jpg",
+        "source": "https://atsbuz.com.tr/#gallery"
+      },
+      {
+        "src": "https://atsbuz.com.tr/image/1.jpg",
+        "source": "https://atsbuz.com.tr/#gallery"
+      },
+      {
+        "src": "https://atsbuz.com.tr/image/2.jpg",
+        "source": "https://atsbuz.com.tr/#gallery"
+      }
+    ]
+  },
+  "elver makina|elektriklienjeksiyon.com": {
+    "kind": "project",
+    "source": "https://www.elektriklienjeksiyon.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/17/16/elver-makina-2013-fuarjpg-6283a12ee86eb.jpg",
+        "source": "https://www.elektriklienjeksiyon.com/foto-galeri"
+      },
+      {
+        "src": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/17/16/elver-makina-2014-fuar1-6283a23f9479e.jpg",
+        "source": "https://www.elektriklienjeksiyon.com/foto-galeri"
+      },
+      {
+        "src": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/17/16/elver-makina-2012-fuarjpg-6283a0e6b2c4d.jpg",
+        "source": "https://www.elektriklienjeksiyon.com/foto-galeri"
+      },
+      {
+        "src": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/12/09/plastic-bucket-line-627caf2bc7e39-560_400.jpg",
+        "source": "https://www.elektriklienjeksiyon.com/plastik-kova-ve-kap-komple-uretim-tesisleri-kurulumu"
+      },
+      {
+        "src": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/12/10/plastik-kova-iml-baski-627cb199efd1c-560_400.jpg",
+        "source": "https://www.elektriklienjeksiyon.com/plastik-kova-ve-kap-komple-uretim-tesisleri-kurulumu"
+      },
+      {
+        "src": "https://www.elektriklienjeksiyon.com/uploads/images/2022/05/12/12/ps-bardak-uretimi-627ccf8414c6b-560_400.jpg",
+        "source": "https://www.elektriklienjeksiyon.com/tek-kullanimlik-urun-hattlari"
+      }
+    ]
   }
 }
