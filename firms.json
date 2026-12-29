@@ -62009,5 +62009,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://kacarnakliyat.com/upload/resimler/07022026/whatsapp-image-2026-02-07-at-152738jpeg639060753863666277_1.jpeg"
+  },
+  {
+    "name": "Veralex · Gündüz Kardeşler",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Adana",
+    "district": "Yüreğir",
+    "location": "Güzelevler Mah. 2048 Sok. No:38, Yüreğir, Adana",
+    "phone": "+90 541 346 21 51",
+    "email": "satisdestek@gunduzkardesler.com.tr",
+    "website": "https://veralex.com.tr/",
+    "services": {
+      "tr": "Kapı kasası, pervaz, ahşap seren, panel ve kapı malzemeleri imalatı ve tedariki.",
+      "en": "Manufacturing and supply of door frames, trims, timber stiles and door panels.",
+      "sr": "Proizvodnja i nabavka dovratnika, lajsni, drvenih profila i panela za vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.veralex.com.tr/upload/Untitled-110.jpg"
+  },
+  {
+    "name": "Serhan Mutfak · Alberno",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Adana",
+    "district": "Yüreğir",
+    "location": "Güzelevler Mah. Mobilyacılar Sitesi Çınar Cad. No:53/A, Yüreğir, Adana",
+    "phone": "+90 532 432 65 89",
+    "email": "info@serhanmutfak.com.tr",
+    "website": "https://serhanmutfak.com.tr/",
+    "services": {
+      "tr": "Ahşap iç kapılar, mutfak ve banyo mobilyaları, modüler proje üretimi.",
+      "en": "Interior wooden doors, kitchen and bathroom furniture, modular project manufacturing.",
+      "sr": "Drvena unutrašnja vrata, kuhinjski i kupatilski nameštaj, modularna proizvodnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://serhanmutfak.com.tr/images/slider/kapi/1.jpg"
+  },
+  {
+    "name": "DIOT Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "İstiklal Mah. Zübeyde Hanım Cad. No:102 Kat:4, Pamukkale, Denizli",
+    "phone": "+90 554 945 30 92",
+    "email": "info@diot.com.tr",
+    "website": "https://diot.com.tr/",
+    "services": {
+      "tr": "Akıllı kontrol cihazları, elektronik kart tasarımı ve endüstriyel otomasyon.",
+      "en": "Smart control devices, electronic board design and industrial automation.",
+      "sr": "Pametni upravljački uređaji, dizajn elektronskih ploča i industrijska automatizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.diot.com.tr/foto/klima-1_diot.png"
+  },
+  {
+    "name": "Doğu Mobilya · Çorum",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Küçük Sanayi Sitesi 9. Cad. No:4, Merkez, Çorum",
+    "phone": "+90 364 666 00 20",
+    "email": "info@dogumobilya.com",
+    "website": "https://www.dogumobilya.com/",
+    "services": {
+      "tr": "Özel mobilya, mutfak dolabı ve butik iç mekân projeleri.",
+      "en": "Custom furniture, kitchen cabinetry and bespoke interior projects.",
+      "sr": "Nameštaj po meri, kuhinjski elementi i individualni projekti enterijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/1486f2_f8723b6612144179b259cb71b2e452aa~mv2.jpg/v1/fit/w_655%2Ch_492%2Cq_90%2Cenc_avif%2Cquality_auto/1486f2_f8723b6612144179b259cb71b2e452aa~mv2.jpg"
+  },
+  {
+    "name": "Mitelsan",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. 10721. Sok. Safakent Sanayi Sitesi D Blok No:22/A, Karatay, Konya",
+    "phone": "+90 850 550 42 42",
+    "email": "info@mitelsan.com",
+    "website": "https://www.mitelsan.com/",
+    "services": {
+      "tr": "Şarj adaptörleri, mobil cihaz aksesuarları ve SMD elektronik üretimi.",
+      "en": "Charging adapters, mobile device accessories and SMD electronics manufacturing.",
+      "sr": "Proizvodnja adaptera za punjenje, dodatne opreme za mobilne uređaje i SMD elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mitelsan.com/assets/front/images/mitelsan.jpeg"
+  },
+  {
+    "name": "Revart · Atıcı Ahşap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Balçık Mah. 3265. Sok. No:20, Gebze, Kocaeli",
+    "phone": "+90 850 532 92 18",
+    "email": "info@revart.com.tr",
+    "website": "https://www.revart.com.tr/",
+    "services": {
+      "tr": "Otel, restoran, spa, mağaza ve ofis projeleri için ölçüye özel mobilya üretimi.",
+      "en": "Custom contract furniture for hotels, restaurants, spas, shops and offices.",
+      "sr": "Proizvodnja ugovornog nameštaja po meri za hotele, restorane, spa centre, prodavnice i kancelarije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.revart.com.tr/img/vinero-hotel-1.webp"
   }
 ]
