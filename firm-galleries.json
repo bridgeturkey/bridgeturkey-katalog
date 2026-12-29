@@ -73771,5 +73771,67 @@
         "source": "https://www.akboru.com/urunler/pool-lighting/"
       }
     ]
+  },
+  "teknocer cerrahi aletler|teknocer.com.tr": {
+    "kind": "product",
+    "source": "https://www.teknocer.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.teknocer.com.tr/kullanici/icerik/vitrin_resimleri/1474964969806.jpg",
+        "source": "https://www.teknocer.com.tr/"
+      },
+      {
+        "src": "https://www.teknocer.com.tr/kullanici/icerik/vitrin_resimleri/1474965783223.jpg",
+        "source": "https://www.teknocer.com.tr/"
+      }
+    ]
+  },
+  "safak makina|safak.com": {
+    "kind": "project",
+    "source": "https://www.safak.com/2018/12/26/safak-duzce-fabrika/",
+    "photos": [
+      {
+        "src": "https://www.safak.com/wp-content/uploads/2024/12/DJI_0759-1536x864.jpg",
+        "source": "https://www.safak.com/2018/12/26/safak-duzce-fabrika/"
+      },
+      {
+        "src": "https://www.safak.com/wp-content/uploads/2026/09/1-1024x682.jpeg",
+        "source": "https://www.safak.com/"
+      },
+      {
+        "src": "https://www.safak.com/wp-content/uploads/2018/09/safak-makina-havsa-basma-ovalama-1024x768.jpg",
+        "source": "https://www.safak.com/"
+      },
+      {
+        "src": "https://www.safak.com/wp-content/uploads/2024/12/DJI_0764-scaled.jpg",
+        "source": "https://www.safak.com/"
+      },
+      {
+        "src": "https://www.safak.com/wp-content/uploads/2024/12/DSCF2735-scaled.jpg",
+        "source": "https://www.safak.com/"
+      }
+    ]
+  },
+  "ozturk endustriyel plastik|ozturk-manisa.com": {
+    "kind": "project",
+    "source": "https://ozturk-manisa.com/",
+    "photos": [
+      {
+        "src": "https://ozturk-manisa.com/uploads/img-7712-kopya-2-1.jpg",
+        "source": "https://ozturk-manisa.com/"
+      },
+      {
+        "src": "https://ozturk-manisa.com/uploads/DJI_0054_kopya3.jpg",
+        "source": "https://ozturk-manisa.com/kurumsal"
+      },
+      {
+        "src": "https://ozturk-manisa.com/uploads/f3873e0f-ad8b-4646-bee5-7c39f7bd64d8-1-1.jpeg",
+        "source": "https://ozturk-manisa.com/"
+      },
+      {
+        "src": "https://ozturk-manisa.com/uploads/ozturk-fuar1-1.jpg",
+        "source": "https://ozturk-manisa.com/"
+      }
+    ]
   }
 }

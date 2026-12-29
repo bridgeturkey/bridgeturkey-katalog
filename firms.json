@@ -62349,5 +62349,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.akboru.com/fuarlar/2025-metstrade-amsterdam/01-k.webp"
+  },
+  {
+    "name": "Teknocer Cerrahi Aletler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Samsun",
+    "district": "Canik",
+    "location": "Yenimahalle Mah. 7. Sok. No:26, Canik, Samsun",
+    "phone": "+90 362 228 63 39",
+    "email": "info@teknocer.com.tr",
+    "website": "https://www.teknocer.com.tr/",
+    "services": {
+      "tr": "Cerrahi el aletleri ve ekartör setleri üretimi.",
+      "en": "Surgical hand instruments and retractor sets.",
+      "sr": "Proizvodnja hirurških ručnih instrumenata i setova retraktora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teknocer.com.tr/kullanici/icerik/vitrin_resimleri/1474964969806.jpg"
+  },
+  {
+    "name": "Şafak Makina",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Düzce",
+    "district": "Merkez",
+    "location": "Cumhuriyet Mah. 2. OSB 1. Sok. No:1/A, Beyköy, Merkez, Düzce",
+    "phone": "+90 216 311 79 50",
+    "email": "info@safak.com",
+    "website": "https://www.safak.com/",
+    "services": {
+      "tr": "Otomotiv yedek parça ve metal işleme üretimi.",
+      "en": "Automotive spare parts and metal machining.",
+      "sr": "Proizvodnja rezervnih delova za automobile i obrada metala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.safak.com/wp-content/uploads/2024/12/DJI_0759-1536x864.jpg"
+  },
+  {
+    "name": "Öztürk Endüstriyel Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Manisa OSB 4. Kısım Dilaver Vardarer Cad. No:1, Yunusemre, Manisa",
+    "phone": "+90 236 213 07 10",
+    "email": "info@ozturk-manisa.com",
+    "website": "https://ozturk-manisa.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon, kalıp imalatı ve kablo gruplama.",
+      "en": "Plastic injection molding, toolmaking and cable assembly.",
+      "sr": "Brizganje plastike, izrada alata i sklapanje kablova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozturk-manisa.com/uploads/img-7712-kopya-2-1.jpg"
   }
 ]
