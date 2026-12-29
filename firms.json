@@ -61309,5 +61309,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://erkanelektronik.com.tr/wp-content/uploads/2025/02/1-1-1536x865.jpeg"
+  },
+  {
+    "name": "Nouval Mutfak Eşyaları",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Tekirdağ",
+    "district": "Malkara",
+    "location": "Çavuşköy Mah., Tuna Cad. No:6–8/A, Malkara OSB, Malkara, Tekirdağ",
+    "phone": "+90 282 437 70 74",
+    "email": "nouval@nouval.com.tr",
+    "website": "https://www.nouval.com.tr/",
+    "services": {
+      "tr": "Tencere, tava ve mutfak gereçleri üretimi.",
+      "en": "Manufacture of pots, pans and household cookware.",
+      "sr": "Proizvodnja lonaca, tiganja i kuhinjskog posuđa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.nouval.com.tr/uploads/slider/slaytr_ve__kurumsal__1.jpg"
+  },
+  {
+    "name": "Efo Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İzmir",
+    "district": "Çiğli",
+    "location": "AOSB Mah., 10046. Sok. No:10, Çiğli, İzmir",
+    "phone": "+90 232 376 83 05",
+    "email": "efo@efoelektrik.com",
+    "website": "https://efoelektrik.com/",
+    "services": {
+      "tr": "Orta gerilim sigortaları, ayırıcı ve yük ayırıcı imalatı.",
+      "en": "Manufacture of medium-voltage fuses, disconnectors and load-break switches.",
+      "sr": "Proizvodnja srednjenaponskih osigurača, rastavljača i sklopki."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://efoelektrik.com/wp-content/uploads/2026/05/about-us-1.webp"
+  },
+  {
+    "name": "Ekon Kondansatör",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Esenkent Mah., Şair Baki Sok. No:10, Ümraniye, İstanbul",
+    "phone": "+90 216 314 54 10",
+    "email": "asist@ekoncapacitor.com",
+    "website": "https://ekoncapacitor.com/",
+    "services": {
+      "tr": "Motor ve güç kondansatörleri, kompanzasyon ekipmanları üretimi.",
+      "en": "Manufacture of motor and power capacitors and power factor correction equipment.",
+      "sr": "Proizvodnja motornih i energetskih kondenzatora i opreme za kompenzaciju reaktivne energije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ekoncapacitor.com/wp-content/uploads/2019/05/Slide5.jpg"
+  },
+  {
+    "name": "System Sağlık",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Fatih",
+    "location": "Hobyar Mah., Hoca Kasım Köprüsü Sok., Besler Han No:3 Kat:3 İç Kapı:307, Fatih, İstanbul",
+    "phone": "+90 212 635 11 21",
+    "email": "info@systemsaglik.com",
+    "website": "https://systemsaglik.com/",
+    "services": {
+      "tr": "Tıbbi sarf malzemeleri ve yara bakım ürünleri tedariki.",
+      "en": "Supply of medical consumables and wound care products.",
+      "sr": "Snabdevanje medicinskim potrošnim materijalom i proizvodima za negu rana."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://systemsaglik.com/wp-content/uploads/2023/03/WhatsApp-Image-2023-03-31-at-14.12.39.jpeg"
+  },
+  {
+    "name": "Çetin Nakliyat · Denizli",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Denizli",
+    "district": "",
+    "location": "Merkez, Denizli",
+    "phone": "+90 534 082 46 63",
+    "email": "info@cetinevdenevenakliyat.com.tr",
+    "website": "https://cetinevdenevenakliyat.com.tr/",
+    "services": {
+      "tr": "Evden eve, ofis ve şehirler arası eşya taşımacılığı, asansörlü nakliyat.",
+      "en": "Home and office moves, intercity household transport and lift-assisted moving.",
+      "sr": "Selidbe domaćinstava i kancelarija, međugradski prevoz i selidbe uz teretni lift."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cetinevdenevenakliyat.com.tr/resimler/616-.webp"
+  },
+  {
+    "name": "Takdir Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Havzan Mah., Meram Sanayi Sitesi, Müceddet Sok. No:3, Meram, Konya",
+    "phone": "+90 332 322 69 96",
+    "email": "info@takdirmutfak.com.tr",
+    "website": "https://www.takdirmutfak.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak üretimi, proje, kurulum, pişirme ve soğutma ekipmanları.",
+      "en": "Commercial kitchen manufacturing, design, installation, cooking and refrigeration equipment.",
+      "sr": "Proizvodnja, projektovanje i montaža industrijskih kuhinja, oprema za kuvanje i hlađenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.takdirmutfak.com.tr/upload/imalat/cmg_5079.jpg"
   }
 ]
