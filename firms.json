@@ -61529,5 +61529,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://hitmutfak.com/wp-content/uploads/2022/10/takimsilme-2-4.jpg"
+  },
+  {
+    "name": "Jeomed · TTO",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Etimesgut",
+    "location": "Bahçekapı Mah. 2548. Sok. No:8, Jeoplaza, Etimesgut, Ankara",
+    "phone": "+90 312 223 83 03",
+    "email": "info@jeomed.com",
+    "website": "https://jeomed.com/",
+    "services": {
+      "tr": "Dermokozmetik ve kişisel bakım ürünlerinin geliştirilmesi ve üretimi.",
+      "en": "Development and manufacturing of dermocosmetics and personal care products.",
+      "sr": "Razvoj i proizvodnja dermokozmetike i proizvoda za ličnu negu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://jeomed.com/wp-content/uploads/2026/11/60_._tod_ulusal_sempozyumu.png"
+  },
+  {
+    "name": "Erboy Rent A Car · İzmir",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Adnan Menderes Havalimanı İç Hatlar Gelen Yolcu Salonu, Gaziemir, İzmir",
+    "phone": "+90 530 583 86 70",
+    "email": "info@erboycar.com.tr",
+    "website": "https://www.erboyrentacar.com/",
+    "services": {
+      "tr": "Günlük, aylık ve uzun dönem araç kiralama; İzmir Havalimanı iç hatlar ofisi.",
+      "en": "Daily, monthly and long-term car rental; Izmir Airport domestic terminal office.",
+      "sr": "Dnevni, mesečni i dugoročni najam vozila; poslovnica na domaćem terminalu aerodroma Izmir."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erboyrentacar.com/images/stations/erboy_izmir_arac_kiralama_ic_hat1.jpg"
+  },
+  {
+    "name": "Grup Tekel İnşaat",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Konur Sok. No:68/9, Bakanlıklar, Çankaya, Ankara",
+    "phone": "+90 312 424 14 85",
+    "email": "gruptekel@gmail.com",
+    "website": "https://www.gruptekel.com/",
+    "services": {
+      "tr": "Yapı hasar tespiti, güçlendirme projeleri ve uygulamaları.",
+      "en": "Structural damage assessment, strengthening design and implementation.",
+      "sr": "Procena oštećenja objekata, projektovanje i izvođenje ojačanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gruptekel.com/images/neler-yapariz/k-RV-5.jpg"
+  },
+  {
+    "name": "Emre Plastik · Gaziantep",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şahinbey",
+    "location": "Tekstilkent Mah. 47001 No’lu Sok. No:56, Şahinbey, Gaziantep",
+    "phone": "+90 533 282 34 88",
+    "email": "gaziantepemreplastik@gmail.com",
+    "website": "https://emreplastik.com.tr/",
+    "services": {
+      "tr": "PVC film üretimi, çanta fitili ve plastik çanta malzemeleri.",
+      "en": "PVC film manufacturing, bag piping and plastic bag components.",
+      "sr": "Proizvodnja PVC folija, paspula i plastičnih delova za torbe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emreplastik.com.tr/pictures/resim/pe-silte277709.png"
+  },
+  {
+    "name": "Berika Teknoloji Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Alakova Mah. Karaman Cad. No:812, Meram, Konya",
+    "phone": "+90 332 238 99 98",
+    "email": "office@berikamedikal.com.tr",
+    "website": "https://berikamedikal.com.tr/",
+    "services": {
+      "tr": "Tek kullanımlık medikal ürünler, şırınga ve serum seti üretimi.",
+      "en": "Manufacturing of disposable medical products, syringes and infusion sets.",
+      "sr": "Proizvodnja medicinskih proizvoda za jednokratnu upotrebu, špriceva i infuzionih setova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://berikamedikal.com.tr/assets/images/home/about-us/berika-web-fabrikalar-8.jpg"
+  },
+  {
+    "name": "Floorcity Parquet",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB Saraçlar Sanayi Sitesi S1 Blok No:5, Başakşehir, İstanbul",
+    "phone": "+90 212 549 50 84",
+    "email": "info@floorcity.com.tr",
+    "website": "https://www.floorcity.com.tr/",
+    "services": {
+      "tr": "Ahşap parke, zemin kaplama, merdiven ve montaj uygulamaları.",
+      "en": "Wood parquet, flooring, stairs and installation services.",
+      "sr": "Drveni parket, podne obloge, stepenice i usluge montaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.floorcity.com.tr/wp-content/uploads/photo-gallery/MONTAJ/WhatsApp-Image-2023-12-12-at-15.33.45-6.jpeg?bwg=1707159675"
   }
 ]
