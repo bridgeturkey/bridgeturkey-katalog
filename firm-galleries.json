@@ -77595,5 +77595,133 @@
         "source": "https://ybkyapi.com/kurumsal/tamamlanan-projelerimiz/"
       }
     ]
+  },
+  "oskar tekstil|oskartekstil.com.tr": {
+    "kind": "product",
+    "source": "https://www.oskartekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.oskartekstil.com.tr/wp-content/uploads/2016/01/oskar-slayt-bg-10.jpg",
+        "source": "https://www.oskartekstil.com.tr/"
+      },
+      {
+        "src": "https://www.oskartekstil.com.tr/wp-content/uploads/2016/01/oskar-slayt-bg-090.jpg",
+        "source": "https://www.oskartekstil.com.tr/"
+      },
+      {
+        "src": "https://www.oskartekstil.com.tr/wp-content/uploads/2015/12/oskar-slayt-bg-07.jpg",
+        "source": "https://www.oskartekstil.com.tr/"
+      },
+      {
+        "src": "https://www.oskartekstil.com.tr/wp-content/uploads/2016/01/oskar-slayt-bg-08.jpg",
+        "source": "https://www.oskartekstil.com.tr/"
+      },
+      {
+        "src": "https://www.oskartekstil.com.tr/wp-content/uploads/2016/01/oskar-slayt-bg-11.jpg",
+        "source": "https://www.oskartekstil.com.tr/"
+      }
+    ]
+  },
+  "mek tekstil|mektekstil.com.tr": {
+    "kind": "project",
+    "source": "https://mektekstil.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Boya-e1720546397552-465747191-e1720547960217-1200x800.jpg",
+        "source": "https://mektekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Apre-e1720546334663-127594736-e1720547987451-1200x800.jpg",
+        "source": "https://mektekstil.com.tr/uretim/"
+      },
+      {
+        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Orgu-e1720546367983-3697380519-e1720547982155-1200x800.jpg",
+        "source": "https://mektekstil.com.tr/uretim/"
+      }
+    ]
+  },
+  "orak plastik|orakplastik.com": {
+    "kind": "product",
+    "source": "https://www.orakplastik.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.orakplastik.com/upload/galeri/koseli.jpg",
+        "source": "https://www.orakplastik.com/galeri"
+      },
+      {
+        "src": "https://www.orakplastik.com/upload/orakplas1/koseli/HKO-2001_2000%20GR%20KASE/1.jpg",
+        "source": "https://www.orakplastik.com/urundetay/hko-2001"
+      },
+      {
+        "src": "https://www.orakplastik.com/upload/orakplas1/koseli/HKO-2001_2000%20GR%20KASE/2.jpg",
+        "source": "https://www.orakplastik.com/urundetay/hko-2001"
+      }
+    ]
+  },
+  "ekin plastik · mezpack|ekinplastik.com": {
+    "kind": "product",
+    "source": "https://www.ekinplastik.com/",
+    "photos": [
+      {
+        "src": "https://www.ekinplastik.com/storage/media/ekin/urunler/resim-442439.webp",
+        "source": "https://www.ekinplastik.com/"
+      },
+      {
+        "src": "https://www.ekinplastik.com/storage/media/ekin/urunler/resim-39420.webp",
+        "source": "https://www.ekinplastik.com/urunler.html"
+      }
+    ]
+  },
+  "do grup aydinlatma|dogrup.com.tr": {
+    "kind": "project",
+    "source": "https://dogrup.com.tr/galeri.php",
+    "photos": [
+      {
+        "src": "https://dogrup.com.tr/uploads/gallery/galeri-5.png",
+        "source": "https://dogrup.com.tr/galeri.php"
+      },
+      {
+        "src": "https://dogrup.com.tr/uploads/gallery/galeri-7.png",
+        "source": "https://dogrup.com.tr/galeri.php"
+      },
+      {
+        "src": "https://dogrup.com.tr/uploads/gallery/galeri-8.png",
+        "source": "https://dogrup.com.tr/galeri.php"
+      },
+      {
+        "src": "https://dogrup.com.tr/uploads/gallery/galeri-12.png",
+        "source": "https://dogrup.com.tr/galeri.php"
+      },
+      {
+        "src": "https://dogrup.com.tr/uploads/gallery/galeri-19.png",
+        "source": "https://dogrup.com.tr/galeri.php"
+      }
+    ]
+  },
+  "acar reklam · bursa|acarreklam.com": {
+    "kind": "project",
+    "source": "https://acarreklam.com/projeler",
+    "photos": [
+      {
+        "src": "https://acarreklam.com/images/projects/4405682920478-256-akbank-1%20%281%29.jpg",
+        "source": "https://acarreklam.com/projeler"
+      },
+      {
+        "src": "https://acarreklam.com/images/projects/9747930369339-786-4-cam_giydirme.jpg",
+        "source": "https://acarreklam.com/projeler"
+      },
+      {
+        "src": "https://acarreklam.com/images/projects/6953402119688-259-1836115818005044.jpg",
+        "source": "https://acarreklam.com/projeler"
+      },
+      {
+        "src": "https://acarreklam.com/images/projects/7615489014424-263-kutu-harf-tabela.png",
+        "source": "https://acarreklam.com/projeler"
+      },
+      {
+        "src": "https://acarreklam.com/images/gallery/8513183752074-952-233.jpeg",
+        "source": "https://acarreklam.com/foto-galeri"
+      }
+    ]
   }
 }

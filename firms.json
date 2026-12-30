@@ -65709,5 +65709,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ybkyapi.com/wp-content/uploads/2026/01/tamamlanan-isler-33.jpg"
+  },
+  {
+    "name": "Oskar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Kestel",
+    "location": "Kestel 2. Sanayi Bölgesi, A.V.P. Mah. Hünkar Cad. No:18, Kestel, Bursa",
+    "phone": "+90 224 372 10 10",
+    "email": "info@oskartekstil.com.tr",
+    "website": "https://www.oskartekstil.com.tr/",
+    "services": {
+      "tr": "Örme kumaş imalatı.",
+      "en": "Knitted fabric manufacturing.",
+      "sr": "Proizvodnja pletenih tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.oskartekstil.com.tr/wp-content/uploads/2016/01/oskar-slayt-bg-10.jpg"
+  },
+  {
+    "name": "Mek Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB Mah. Ali Yavuzçehre Cad. No:3, Honaz, Denizli",
+    "phone": "+90 533 130 66 06",
+    "email": "info@mektekstil.com.tr",
+    "website": "https://mektekstil.com.tr/",
+    "services": {
+      "tr": "Örme ve dokuma kumaş boyama, apre ve örme üretimi.",
+      "en": "Knitted and woven fabric dyeing, finishing and knitting.",
+      "sr": "Bojenje i dorada pletenih i tkanih materijala i pletenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Boya-e1720546397552-465747191-e1720547960217-1200x800.jpg"
+  },
+  {
+    "name": "Orak Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "5. OSB, 83525 No’lu Cad. No:12, Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 235 16 63",
+    "email": "info@orakplastik.com",
+    "website": "https://www.orakplastik.com/",
+    "services": {
+      "tr": "Enjeksiyon plastik ambalaj, PP kova ve kase üretimi.",
+      "en": "Injection-moulded plastic packaging, PP pails and tubs.",
+      "sr": "Proizvodnja brizgane plastične ambalaže, PP kanti i posuda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.orakplastik.com/upload/galeri/koseli.jpg"
+  },
+  {
+    "name": "Ekin Plastik · Mezpack",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar 4. OSB, 83414 No’lu Cad. No:15, Şehitkamil, Gaziantep",
+    "phone": "+90 342 239 04 27",
+    "email": "e-ticaret@ekinplastik.com",
+    "website": "https://www.ekinplastik.com/",
+    "services": {
+      "tr": "Plastik gıda kapları, kilitli torbalar ve ambalaj malzemeleri tedariki.",
+      "en": "Supply of plastic food containers, resealable bags and packaging materials.",
+      "sr": "Nabavka plastičnih posuda za hranu, zip kesa i ambalažnog materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekinplastik.com/storage/media/ekin/urunler/resim-442439.webp"
+  },
+  {
+    "name": "DO Grup Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Beşevler Mah. Büyük Sok. No:20, Ergaz 2 Sitesi A Blok Ö-1, Nilüfer, Bursa",
+    "phone": "+90 535 687 77 76",
+    "email": "info@dogrup.com.tr",
+    "website": "https://dogrup.com.tr/",
+    "services": {
+      "tr": "Ağaç ve palmiye LED aydınlatma sistemleri, dış mekân uygulamaları.",
+      "en": "LED tree and palm lighting systems and outdoor installations.",
+      "sr": "LED rasveta za drveće i palme i spoljašnje instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dogrup.com.tr/uploads/gallery/galeri-5.png"
+  },
+  {
+    "name": "Acar Reklam · Bursa",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Kemerçeşme Mah. İstanbul Yolu Cad. No:140, Osmangazi, Bursa",
+    "phone": "+90 224 253 09 05",
+    "email": "info@acarreklam.com",
+    "website": "https://acarreklam.com/",
+    "services": {
+      "tr": "Tabela, dijital baskı, cam ve araç giydirme uygulamaları.",
+      "en": "Signage, digital printing, window and vehicle graphics.",
+      "sr": "Reklamne table, digitalna štampa, oblaganje izloga i vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://acarreklam.com/images/projects/4405682920478-256-akbank-1%20%281%29.jpg"
   }
 ]
