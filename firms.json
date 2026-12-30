@@ -65809,5 +65809,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://acarreklam.com/images/projects/4405682920478-256-akbank-1%20%281%29.jpg"
+  },
+  {
+    "name": "Teknodizayn",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Teknopark Ankara, İvedik OSB, A Blok Kat:-3 No:104, Yenimahalle, Ankara",
+    "phone": "+90 312 988 15 00",
+    "email": "info@teknodizayn.com",
+    "website": "https://teknodizayn.com/",
+    "services": {
+      "tr": "SLS ve FFF 3D baskı, 3D yazıcı ve tarayıcı çözümleri.",
+      "en": "SLS and FFF 3D printing, 3D printers and scanners.",
+      "sr": "SLS i FFF 3D štampa, 3D štampači i skeneri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://teknodizayn.com/img/hero-buyuk-format-sls-makinesi-1600.webp"
+  },
+  {
+    "name": "Telform",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Gebze Plastikçiler OSB, Atatürk Blv. No:30, Gebze, Kocaeli",
+    "phone": "+90 262 751 44 20",
+    "email": "info@telform.com.tr",
+    "website": "https://www.telform.com.tr/",
+    "services": {
+      "tr": "Basma, çekme ve torsiyon yayları, hortum kelepçeleri ve tel parçalar.",
+      "en": "Compression, extension and torsion springs, hose clamps and formed wire parts.",
+      "sr": "Pritisne, zatezne i torzione opruge, obujmice i oblikovani delovi od žice."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.telform.com.tr/uploads/slider/7804-dji-0018.JPG"
+  },
+  {
+    "name": "Temel Conta",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İzmir",
+    "district": "",
+    "location": "Atatürk Cad. No:162 Tunç Han, İzmir",
+    "phone": "+90 232 436 10 81",
+    "email": "info@temelconta.com.tr",
+    "website": "https://temelconta.com.tr/",
+    "services": {
+      "tr": "Binek ve ticari araçlar için motor contaları ve sızdırmazlık ürünleri.",
+      "en": "Engine gaskets and sealing products for passenger and commercial vehicles.",
+      "sr": "Zaptivke motora i proizvodi za zaptivanje putničkih i komercijalnih vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://temelconta.com.tr/images/fotogaleri/20240306_130256_4e5d5.jpg"
+  },
+  {
+    "name": "Ünver Group",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Kayapa OSB Sarı Cad. No:4, Nilüfer, Bursa",
+    "phone": "+90 224 493 24 32",
+    "email": "info@unvergroup.com",
+    "website": "https://unvergroup.com/",
+    "services": {
+      "tr": "Otomotiv için kauçuk ve silikon hortumlar, şekillendirilmiş borular ve plastik parçalar.",
+      "en": "Automotive rubber and silicone hoses, formed pipes and plastic parts.",
+      "sr": "Gumena i silikonska creva, oblikovane cevi i plastični delovi za automobile."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://unvergroup.com/pic/galeri/32.jpg"
+  },
+  {
+    "name": "Uzman Global Logistics",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "İhsaniye Mah. Zeytinlibahçe Cad. 4903 Sok. Profit İş Merkezi Kat:3/18, Akdeniz, Mersin",
+    "phone": "+90 850 220 21 91",
+    "email": "project@uzmangloballogistics.com.tr",
+    "website": "https://uzmangloballogistics.com.tr/",
+    "services": {
+      "tr": "Proje kargo, ağır yük, karayolu ve transit taşımacılık.",
+      "en": "Project cargo, heavy haulage, road and transit transport.",
+      "sr": "Projektni teret, prevoz teških tereta, drumski i tranzitni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uzmangloballogistics.com.tr/img/baslik/iletisim.jpg"
+  },
+  {
+    "name": "Prestij Peyzaj · Ordu",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ordu",
+    "district": "",
+    "location": "Cumhuriyet Mah. 1442. Sok., Ordu",
+    "phone": "+90 544 524 56 12",
+    "email": "orduprestijpeyzaj@gmail.com",
+    "website": "https://prestijpeyzaj.com.tr/",
+    "services": {
+      "tr": "Peyzaj tasarımı, bahçe düzenleme, rulo çim ve sulama uygulamaları.",
+      "en": "Landscape design, garden landscaping, turf and irrigation.",
+      "sr": "Pejzažno projektovanje, uređenje vrtova, travnjaci i navodnjavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://prestijpeyzaj.com.tr/storage/projects/2026/08/KZQhYMSDjPDTy0z9wYvo.webp"
+  },
+  {
+    "name": "Bahçeset Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Çanakkale",
+    "district": "Merkez",
+    "location": "Çanakkale İzmir Yolu, 18 Mart Cad. No:2, Erenköy, Merkez, Çanakkale",
+    "phone": "+90 507 130 44 09",
+    "email": "bilgi@bahceset.com.tr",
+    "website": "https://bahceset.com.tr/",
+    "services": {
+      "tr": "Masif ahşap bahçe mobilyaları ve özel ölçü mobilya üretimi.",
+      "en": "Solid wood garden furniture and custom furniture manufacturing.",
+      "sr": "Baštenski nameštaj od masivnog drveta i proizvodnja nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bahceset.com.tr/wp-content/uploads/2025/10/bahceset-mobilya-1024x576.jpg"
   }
 ]
