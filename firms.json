@@ -64929,5 +64929,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://etien.com.tr/upload/sayfa/65d4c58e84739.jpg"
+  },
+  {
+    "name": "Ala Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Konya",
+    "district": "Çumra",
+    "location": "İstiklal OSB Mah. Alaaddin Cad. No:5, Çumra, Konya",
+    "phone": "+90 332 249 89 88",
+    "email": "info@alakapi.com.tr",
+    "website": "https://www.alakapi.com.tr/",
+    "services": {
+      "tr": "Ahşap iç oda kapıları ve kapı yarı mamulleri.",
+      "en": "Wooden interior doors and semi-finished door products.",
+      "sr": "Drvena unutrašnja vrata i poluproizvodi za vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alakapi.com.tr/wp-content/uploads/2024/02/ec4236d4-e502-4c80-ad24-a721647bed75.jpg"
+  },
+  {
+    "name": "Pars Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Maltepe Mah. Çifte Havuzlar Cad., Maltepe Sanayi Çarşısı No:1 No:151, Zeytinburnu, İstanbul",
+    "phone": "+90 541 228 83 66",
+    "email": "info@parslanmaz.com",
+    "website": "https://parslanmaz.com/",
+    "services": {
+      "tr": "Paslanmaz mutfak ekipmanları, imalat ve proje montajı.",
+      "en": "Stainless steel kitchen equipment, fabrication and installation.",
+      "sr": "Kuhinjska oprema od nerđajućeg čelika, izrada i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://parslanmaz.com/images/cozumler/anahtar-teslim-projeleri/pars-pisirme-hatti-davlumbaz-kanallar-ve-firin-dizilimi.webp"
+  },
+  {
+    "name": "Deniz Yalıtım",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 16. Cad. No:10, Merkez, Çorum",
+    "phone": "+90 364 225 58 23",
+    "email": "",
+    "website": "https://denizyalitim.com.tr/",
+    "services": {
+      "tr": "Isı yalıtım levhaları ve yapı kimyasalları.",
+      "en": "Thermal insulation boards and construction chemicals.",
+      "sr": "Termoizolacione ploče i građevinska hemija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://denizyalitim.com.tr/bizden-haberler/images/40-yapi-fuari-01.jpg"
+  },
+  {
+    "name": "Frank",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Esentepe Mah. Talat Paşa Cad. No:5 İç Kapı No:1, Şişli, İstanbul",
+    "phone": "+90 212 924 05 83",
+    "email": "hello@frank.com.tr",
+    "website": "https://www.frank.com.tr/",
+    "services": {
+      "tr": "Dijital ürün tasarımı, web ve mobil yazılım geliştirme.",
+      "en": "Digital product design, web and mobile software development.",
+      "sr": "Dizajn digitalnih proizvoda, razvoj veb i mobilnog softvera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.frank.com.tr/images/work/dogus-oto-web-site.webp"
+  },
+  {
+    "name": "İnanç Teknik · Inanc Cooling",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "İnönü Mah. Gebze Plastikçiler OSB, Cumhuriyet Cad. No:46, Gebze, Kocaeli",
+    "phone": "+90 262 653 00 33",
+    "email": "sales@inanccooling.com",
+    "website": "https://inancteknik.com.tr/",
+    "services": {
+      "tr": "Ticari soğutma, market teşhir dolapları ve soğutucu sistemler.",
+      "en": "Commercial refrigeration, supermarket display cabinets and cooling systems.",
+      "sr": "Komercijalno hlađenje, rashladne vitrine i rashladni sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://inancteknik.com.tr/wp-content/uploads/2026/06/REMOTE_SV_MULTIDECK_MARBELLA_SGD_1-1.webp"
+  },
+  {
+    "name": "Ena Chairs",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "Pancar OSB 2. Cad. No:13, Pancar, Torbalı, İzmir",
+    "phone": "+90 232 782 41 93",
+    "email": "info@enachairs.com",
+    "website": "https://enachairs.com/",
+    "services": {
+      "tr": "Ahşap ve metal sandalyeler, masalar ve oturma grupları.",
+      "en": "Wooden and metal chairs, tables and seating.",
+      "sr": "Drvene i metalne stolice, stolovi i garniture za sedenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://enachairs.com/wp-content/uploads/p-1-1.jpg"
+  },
+  {
+    "name": "Hot Star Isı",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Ankara",
+    "district": "Akyurt",
+    "location": "Güzelhisar Mah. Yunus Emre Cad. No:1/1, Akyurt, Ankara",
+    "phone": "+90 312 328 40 00",
+    "email": "info@hotstarisi.com",
+    "website": "https://www.hotstarisi.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ve fırın ısıtıcıları, rezistanslar.",
+      "en": "Heating elements for industrial kitchens and ovens.",
+      "sr": "Grejači za industrijske kuhinje i peći."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hotstarisi.com/wp-content/uploads/2024/05/623-fritoz-isitici-463x348.jpeg"
+  },
+  {
+    "name": "Penta Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Kartal",
+    "location": "Orta Mah. Kanuni Sok. No:1 Kat:3, Soğanlık, Kartal, İstanbul",
+    "phone": "+90 850 302 69 50",
+    "email": "satis@pentayazilim.com",
+    "website": "https://www.pentayazilim.com/",
+    "services": {
+      "tr": "Kurumsal web yazılımı, e-ticaret ve ERP entegrasyonları.",
+      "en": "Corporate web software, e-commerce and ERP integrations.",
+      "sr": "Poslovni veb softver, e-trgovina i ERP integracije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pentayazilim.com/storage/attachments/kvRs9zyKDCKqBS6a6aZzamHIBKBi2k8sNeFHx7ER.webp"
   }
 ]
