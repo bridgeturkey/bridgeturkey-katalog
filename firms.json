@@ -66249,5 +66249,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://asperaperdetasarim.com/wp-content/uploads/2025/10/Villa-perdeleri-5.jpg"
+  },
+  {
+    "name": "Bircan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Duaçınarı Mah. Uzun Cad. No:65-67/1, Yıldırım, Bursa",
+    "phone": "+90 224 364 40 58",
+    "email": "muhasebe@bircantekstil.com.tr",
+    "website": "https://bircantekstil.com.tr/",
+    "services": {
+      "tr": "İplik ve tekstil ürünleri üretimi.",
+      "en": "Yarn and textile production.",
+      "sr": "Proizvodnja prediva i tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bircantekstil.com.tr/wp-content/uploads/2022/04/bircan-tekstil-fotograflar-3.jpg"
+  },
+  {
+    "name": "EMH Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "2. OSB Vali Muammer Güler Blv. No:14/3, Şehitkamil, Gaziantep",
+    "phone": "+90 342 326 59 71",
+    "email": "info@emhtekstil.com",
+    "website": "https://emhtekstil.com/",
+    "services": {
+      "tr": "Dokuma şerit, çanta kolonu, kordon ve polipropilen iplik üretimi.",
+      "en": "Manufacture of woven tapes, bag straps, cords and polypropylene yarn.",
+      "sr": "Proizvodnja tkanih traka, kaiševa za torbe, uzica i polipropilenskog prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emhtekstil.com/Tema/Yuklenenler/Images/canta-kolonu%286%29.jpg"
+  },
+  {
+    "name": "De-Ka Elektroteknik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Manisa OSB 4. Kısım Keçiliköy OSB Mah. İsmail Kahraman Cad. No:8, Yunusemre, Manisa",
+    "phone": "+90 236 213 02 10",
+    "email": "order@de-ka.com",
+    "website": "https://de-ka.com/",
+    "services": {
+      "tr": "Fişli elektrik kabloları ve beyaz eşya bağlantı kabloları üretimi.",
+      "en": "Manufacture of power cords and wiring assemblies for appliances.",
+      "sr": "Proizvodnja napojnih kablova i kablovskih sklopova za kućne aparate."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://de-ka.com/content/userfiles/images/g2.jpg"
+  },
+  {
+    "name": "Üzeyir Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Nevşehir",
+    "district": "Merkez",
+    "location": "Bahçelievler Mah. Toptancılar Sitesi No:6, Merkez, Nevşehir",
+    "phone": "+90 384 212 96 95",
+    "email": "uzeyirreklam@hotmail.com",
+    "website": "https://uzeyirreklam.com/",
+    "services": {
+      "tr": "Tabela, araç giydirme, dijital baskı ve montaj hizmetleri.",
+      "en": "Signage, vehicle wrapping, digital printing and installation.",
+      "sr": "Reklamne table, brendiranje vozila, digitalna štampa i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uzeyirreklam.com/img/janet-hotel-kutu-harf-tabela.webp"
+  },
+  {
+    "name": "Show Reklam · Bodrum",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Muğla",
+    "district": "Bodrum",
+    "location": "Yeniköy Mah. Kıbrıs Şehitleri Cad. No:174/A, Bodrum, Muğla",
+    "phone": "+90 252 313 70 17",
+    "email": "info@showreklam.com.tr",
+    "website": "https://www.showreklam.com.tr/",
+    "services": {
+      "tr": "Işıklı tabela, dijital baskı, araç ve tekne yazıları.",
+      "en": "Illuminated signs, digital printing, vehicle and boat lettering.",
+      "sr": "Svetleće reklame, digitalna štampa, natpisi za vozila i plovila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.showreklam.com.tr/img/secim/isikli-tabela-kutu-harf-neon/isikli-tabela-kutu-harf-neon-52-k.jpg"
+  },
+  {
+    "name": "Buzçelik",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Aşağıpınarbaşı OSB Mah. 521 Sok. No:1/1, Selçuklu, Konya",
+    "phone": "+90 332 345 14 15",
+    "email": "bilgi@buzcelik.com",
+    "website": "https://buzcelik.com/",
+    "services": {
+      "tr": "Kondenser, evaporatör, soğutma üniteleri ve vitrin soğutucuları.",
+      "en": "Condensers, evaporators, refrigeration units and display coolers.",
+      "sr": "Kondenzatori, isparivači, rashladni uređaji i rashladne vitrine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://buzcelik.com/haber/buzcelik-sodex-2019-fuarinda-800-600.webp"
+  },
+  {
+    "name": "Maksa Reklam Malzemeleri",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Mithatpaşa Mah. 5519 Sok. No:2/A, Akdeniz, Mersin",
+    "phone": "+90 324 237 00 86",
+    "email": "info@maksareklam.com.tr",
+    "website": "https://www.maksareklam.com.tr/",
+    "services": {
+      "tr": "Reklam malzemeleri, folyo, levha, LED, trafo ve display ürünleri tedariki.",
+      "en": "Supply of signage materials, films, boards, LEDs, transformers and displays.",
+      "sr": "Snabdevanje reklamnim materijalom, folijama, pločama, LED rasvetom, transformatorima i displejima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.maksareklam.com.tr/content/upload/kurumsal/maksa_reklam_kurumal.jpg"
   }
 ]
