@@ -77287,5 +77287,93 @@
         "source": "https://www.biltay.com.tr/urunler/satnet-scm/"
       }
     ]
+  },
+  "sarar battaniye|sararbattaniye.com.tr": {
+    "kind": "project",
+    "source": "https://www.sararbattaniye.com.tr/fabrikalar",
+    "photos": [
+      {
+        "src": "https://www.sararbattaniye.com.tr/uploads/06e9b292c269f5cdccffb288d451c9fd.jpg",
+        "source": "https://www.sararbattaniye.com.tr/fabrikalar"
+      },
+      {
+        "src": "https://www.sararbattaniye.com.tr/uploads/27920fc8d8794a1c55b1de9982111bfb.jpg",
+        "source": "https://www.sararbattaniye.com.tr/fabrikalar"
+      },
+      {
+        "src": "https://www.sararbattaniye.com.tr/uploads/7e9af3cc88a34424eda82822f61653a5.jpg",
+        "source": "https://www.sararbattaniye.com.tr/fabrikalar"
+      },
+      {
+        "src": "https://www.sararbattaniye.com.tr/uploads/6f1b8fa79791303457815945dd3e5948.jpg",
+        "source": "https://www.sararbattaniye.com.tr/fabrikalar"
+      },
+      {
+        "src": "https://www.sararbattaniye.com.tr/uploads/6d7e9c585c43e6202853a4a0b2b9e6b2.jpg",
+        "source": "https://www.sararbattaniye.com.tr/"
+      },
+      {
+        "src": "https://www.sararbattaniye.com.tr/uploads/8ee43a7ef8a5768cdc14a82445bbaa23.jpg",
+        "source": "https://www.sararbattaniye.com.tr/"
+      }
+    ]
+  },
+  "egem ambalaj|egemambalaj.com.tr": {
+    "kind": "project",
+    "source": "https://www.egemambalaj.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.egemambalaj.com.tr/wp-content/uploads/revslider/slider15/Ana-Sayfa-2.jpg",
+        "source": "https://www.egemambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.egemambalaj.com.tr/wp-content/uploads/revslider/slider15/Ana-Sayfa-1.jpg",
+        "source": "https://www.egemambalaj.com.tr/"
+      },
+      {
+        "src": "https://www.egemambalaj.com.tr/wp-content/uploads/revslider/slider15/Ana-Sayfa-3.jpg",
+        "source": "https://www.egemambalaj.com.tr/"
+      }
+    ]
+  },
+  "kenmak|kenmak.com.tr": {
+    "kind": "product",
+    "source": "https://kenmak.com.tr/urunler/",
+    "photos": [
+      {
+        "src": "https://kenmak.com.tr/wp-content/uploads/2022/11/Guess201-1.jpg",
+        "source": "https://kenmak.com.tr/urunler/"
+      },
+      {
+        "src": "https://kenmak.com.tr/wp-content/uploads/2022/11/k034-2k-112-vip-black.jpg",
+        "source": "https://kenmak.com.tr/urunler/"
+      },
+      {
+        "src": "https://kenmak.com.tr/wp-content/uploads/2022/11/K076-S.jpg",
+        "source": "https://kenmak.com.tr/urunler/"
+      },
+      {
+        "src": "https://kenmak.com.tr/wp-content/uploads/2022/11/K019-opta-20.jpg",
+        "source": "https://kenmak.com.tr/urunler/"
+      },
+      {
+        "src": "https://kenmak.com.tr/wp-content/uploads/2022/11/K040-S.jpg",
+        "source": "https://kenmak.com.tr/urunler/"
+      },
+      {
+        "src": "https://kenmak.com.tr/wp-content/uploads/2022/11/Guess-503-K_png-1-768x499.jpg",
+        "source": "https://kenmak.com.tr/yeni-urunler/"
+      }
+    ]
+  },
+  "mespa|mespa.com.tr": {
+    "kind": "project",
+    "source": "https://mespa.com.tr/fuarlar.html",
+    "photos": [
+      {
+        "src": "https://mespa.com.tr/resizer.php?src=uploads/Expomed2024/IMG_6039.jpg&w=450&h=286&zc=1",
+        "source": "https://mespa.com.tr/fuarlar.html"
+      }
+    ]
   }
 }

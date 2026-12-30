@@ -65469,5 +65469,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.biltay.com.tr/assets/urun/nexus-ies/kart.webp"
+  },
+  {
+    "name": "Sarar Battaniye",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 102. Cad. No:117, Merkez, Uşak",
+    "phone": "+90 276 266 73 36",
+    "email": "",
+    "website": "https://www.sararbattaniye.com.tr/",
+    "services": {
+      "tr": "İplik, battaniye, kilim ve pike üretimi.",
+      "en": "Yarn, blanket, rug and bedspread production.",
+      "sr": "Proizvodnja prediva, ćebadi, prostirki i prekrivača."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sararbattaniye.com.tr/uploads/06e9b292c269f5cdccffb288d451c9fd.jpg"
+  },
+  {
+    "name": "Egem Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Manisa OSB, Ekrem Elginkan Cad. No:3, Yunusemre, Manisa",
+    "phone": "+90 236 213 04 24",
+    "email": "info@egemambalaj.com.tr",
+    "website": "https://www.egemambalaj.com.tr/",
+    "services": {
+      "tr": "Esnek ambalaj ve baskılı ambalaj üretimi.",
+      "en": "Flexible and printed packaging production.",
+      "sr": "Proizvodnja fleksibilne i štampane ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.egemambalaj.com.tr/wp-content/uploads/revslider/slider15/Ana-Sayfa-2.jpg"
+  },
+  {
+    "name": "Kenmak",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Sarnıç Yolu No:23, Gaziemir, İzmir",
+    "phone": "+90 232 274 17 17",
+    "email": "bilgi@kenmak.com.tr",
+    "website": "https://kenmak.com.tr/",
+    "services": {
+      "tr": "Hastane karyolaları, sedye, ameliyat masaları ve medikal ekipman.",
+      "en": "Hospital beds, stretchers, operating tables and medical equipment.",
+      "sr": "Bolnički kreveti, nosila, operacioni stolovi i medicinska oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kenmak.com.tr/wp-content/uploads/2022/11/Guess201-1.jpg"
+  },
+  {
+    "name": "Mespa",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Başpınar 2. OSB 83216 Cad. No:20, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 53 10",
+    "email": "mespa@mespa.com.tr",
+    "website": "https://mespa.com.tr/",
+    "services": {
+      "tr": "Hastane yatakları, hasta taşıma koltukları ve medikal ekipman.",
+      "en": "Hospital beds, patient transport chairs and medical equipment.",
+      "sr": "Bolnički kreveti, stolice za prevoz pacijenata i medicinska oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mespa.com.tr/resizer.php?src=uploads/Expomed2024/IMG_6039.jpg&w=450&h=286&zc=1"
   }
 ]
