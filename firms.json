@@ -63129,5 +63129,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://sentora.com.tr/assets/img/portfolio/kanban_2.png"
+  },
+  {
+    "name": "Değişim Prekast",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Bahçeli Kürkçü Mah. 36119. Sok. No:16/A, Akdeniz, Mersin",
+    "phone": "+90 324 456 36 55",
+    "email": "info@degisimprekast.com.tr",
+    "website": "https://www.degisimprekast.com.tr/",
+    "services": {
+      "tr": "Prekast cephe ve betonarme yapı elemanları.",
+      "en": "Precast facade and reinforced concrete building components.",
+      "sr": "Prefabrikovani fasadni i armiranobetonski građevinski elementi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.degisimprekast.com.tr/uploads/gallery/img_6a9f09f8c2a721.68425640.jpeg"
+  },
+  {
+    "name": "ETE Beton",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Van",
+    "district": "Tuşba",
+    "location": "Şemsibey OSB 1. Sok. No:5, Tuşba, Van",
+    "phone": "+90 432 226 02 02",
+    "email": "info@etebeton.com.tr",
+    "website": "https://etebeton.com.tr/",
+    "services": {
+      "tr": "Prefabrik beton yapılar ve altyapı elemanları.",
+      "en": "Prefabricated concrete structures and infrastructure components.",
+      "sr": "Prefabrikovane betonske konstrukcije i infrastrukturni elementi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.ticimax.cloud/80993/uploads/images/ete/van-gurpinar-ayakkabi-fabrikasi.jpg"
+  },
+  {
+    "name": "Maduca",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Cumhuriyet Mah. 66. Sok. No:7/K, İnegöl, Bursa",
+    "phone": "+90 224 715 10 85",
+    "email": "info@maduca.com.tr",
+    "website": "https://maducafurniture.com/",
+    "services": {
+      "tr": "Masa, sandalye, sehpa, konsol ve metal mobilya imalatı.",
+      "en": "Manufacture of tables, chairs, occasional tables, sideboards and metal furniture.",
+      "sr": "Proizvodnja stolova, stolica, klub stolova, komoda i metalnog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://maducafurniture.com/assets/img/maduca-fabrika.jpg"
+  },
+  {
+    "name": "Mimarin Design Studio",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Odunpazarı, Eskişehir",
+    "phone": "+90 551 419 10 68",
+    "email": "info@mimarindesign.com",
+    "website": "https://www.mimarindesign.com/",
+    "services": {
+      "tr": "İç mimari tasarım, proje ve uygulama.",
+      "en": "Interior architecture, design and fit-out.",
+      "sr": "Unutrašnja arhitektura, projektovanje i izvođenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mimarindesign.com/dosya/proje31621609.jpg"
+  },
+  {
+    "name": "Öz Kahramanmaraş Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kahramanmaraş",
+    "district": "Onikişubat",
+    "location": "Yeni Sebze Hali, Şazibey Mah. 1. Toptancılar Cad. No:104, Onikişubat, Kahramanmaraş",
+    "phone": "+90 543 614 10 53",
+    "email": "",
+    "website": "https://xn--zkahramanmarabranda-p6b23t.com.tr/",
+    "services": {
+      "tr": "Tente, branda, çadır ve şemsiye imalatı.",
+      "en": "Manufacture of awnings, tarpaulins, tents and umbrellas.",
+      "sr": "Proizvodnja tendi, cerada, šatora i suncobrana."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://xn--zkahramanmarabranda-p6b23t.com.tr/branda12.jpg"
+  },
+  {
+    "name": "Exo Door · İmaj Yapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Beykoz",
+    "location": "Zerzavatçı Mah. Şehit Aziz Cad. No:51/A, Beykoz, İstanbul",
+    "phone": "+90 216 319 47 83",
+    "email": "satis@exodoor.com.tr",
+    "website": "https://exodoor.com/",
+    "services": {
+      "tr": "Otomatik döner ve kayar kapı sistemleri.",
+      "en": "Automatic revolving and sliding door systems.",
+      "sr": "Automatski sistemi rotacionih i kliznih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://exodoor.com/files/galeri/taOAQwdJl3pk7N0p4Pc6.jpg"
+  },
+  {
+    "name": "Joker Door",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Ziya Gökalp Mah. İkitelli Demirciler Sitesi B:3 Blok No:89, Başakşehir, İstanbul",
+    "phone": "+90 212 671 16 50",
+    "email": "info@jokerdoor.com",
+    "website": "https://www.jokerdoor.com/",
+    "services": {
+      "tr": "Otomatik kapı, kepenk, seksiyonel kapı imalat ve montajı.",
+      "en": "Manufacture and installation of automatic doors, shutters and sectional doors.",
+      "sr": "Proizvodnja i montaža automatskih vrata, roletni i segmentnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.jokerdoor.com/otomatik-kapi/otomatik-kapi.jpg"
   }
 ]
