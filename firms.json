@@ -63789,5 +63789,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://akbil.com/medya/ekran/erp-pano.webp"
+  },
+  {
+    "name": "Alpi Araç Kiralama",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Çankırı",
+    "district": "Merkez",
+    "location": "Necip Fazıl Kısakürek Sok. Belediye İş Merkezi Kat:2 No:44, Merkez, Çankırı",
+    "phone": "+90 376 212 22 29",
+    "email": "alpiarackiralama.18@hotmail.com",
+    "website": "https://alpiarackiralama18.wixsite.com/arackiralama",
+    "services": {
+      "tr": "Binek araç kiralama.",
+      "en": "Passenger car rental.",
+      "sr": "Iznajmljivanje putničkih automobila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/264b0b_7b1702d967a44a508d0962eef6619054~mv2.jpg"
+  },
+  {
+    "name": "Dönmez Debriyaj",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Halilbeyli OSB Mah. Ege Cad. No:6, Bağyurdu OSB, Kemalpaşa, İzmir",
+    "phone": "+90 232 376 87 66",
+    "email": "info@donmezdebriyaj.com.tr",
+    "website": "https://www.donmezdebriyaj.com.tr/",
+    "services": {
+      "tr": "Debriyaj setleri ve otomotiv yedek parçalarının üretimi.",
+      "en": "Clutch sets and automotive spare parts manufacturing.",
+      "sr": "Proizvodnja setova kvačila i rezervnih auto-delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.donmezdebriyaj.com.tr/wp-content/uploads/2025/07/1aboutHomeLeft.jpg"
+  },
+  {
+    "name": "Ege Fren",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Pınarbaşı 7405/2 Sok. No:4, Bornova, İzmir",
+    "phone": "+90 232 397 36 00",
+    "email": "info@egefren.com.tr",
+    "website": "https://egefren.com.tr/",
+    "services": {
+      "tr": "Ticari araç fren ve otomotiv parçaları üretimi.",
+      "en": "Commercial vehicle brake and automotive components manufacturing.",
+      "sr": "Proizvodnja kočnica i automobilskih komponenti za komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egefren.com.tr/asset/imgs/intro.jpg"
+  },
+  {
+    "name": "Eren Balata",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Kemalpaşa OSB 13. Sok. No:6, Kemalpaşa, İzmir",
+    "phone": "+90 232 877 04 12",
+    "email": "info@erenbalata.com.tr",
+    "website": "https://www.erenbalata.com.tr/",
+    "services": {
+      "tr": "Disk ve kampana fren balataları üretimi.",
+      "en": "Disc and drum brake pads manufacturing.",
+      "sr": "Proizvodnja disk i doboš kočionih obloga."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erenbalata.com.tr/dosyalar/images/hakkimizda.jpg"
+  },
+  {
+    "name": "Marmara Elektrik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Beykoz",
+    "location": "Göksu Mah. Sadri Alışık Cad. İnişli Sok. No:15, Anadoluhisarı, Beykoz, İstanbul",
+    "phone": "+90 444 8 627",
+    "email": "marmara@marmara-electric.com",
+    "website": "https://www.marmara-electric.com/",
+    "services": {
+      "tr": "Saç kurutma makineleri ve küçük elektrikli ev aletleri.",
+      "en": "Hair dryers and small electrical household appliances.",
+      "sr": "Fenovi za kosu i mali električni kućni aparati."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/cdfeb4_897fbecba45a4e3cb927b40f1ef6da77~mv2.jpg"
+  },
+  {
+    "name": "Berat Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. 10728. Sok. No:37, Özel OSB, Karatay, Konya",
+    "phone": "+90 332 342 20 69",
+    "email": "info@beratsogutma.com",
+    "website": "https://www.beratsogutma.com/",
+    "services": {
+      "tr": "Market, restoran ve pastane soğutma ekipmanları.",
+      "en": "Refrigeration equipment for markets, restaurants and bakeries.",
+      "sr": "Rashladna oprema za markete, restorane i pekare."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.beratsogutma.com/img/y/fab.jpg"
+  },
+  {
+    "name": "Ergüven Endüstri",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Antalya",
+    "district": "Manavgat",
+    "location": "Sanayi Mah. 2059. Sok. No:9, Manavgat, Antalya",
+    "phone": "+90 242 743 02 76",
+    "email": "info@erguvenendustri.com",
+    "website": "https://erguvenendustri.com/",
+    "services": {
+      "tr": "Otel ve endüstriyel mutfak ekipmanları üretimi ve tedariki.",
+      "en": "Hotel and commercial kitchen equipment manufacturing and supply.",
+      "sr": "Proizvodnja i snabdevanje opremom za hotele i profesionalne kuhinje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erguvenendustri.com/images/showroom.1.jpg"
+  },
+  {
+    "name": "Debak",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB Şehit Astsubay Ömer Halisdemir Cad. No:16, Honaz, Denizli",
+    "phone": "+90 258 371 47 78",
+    "email": "info@debak.com.tr",
+    "website": "https://debak.com.tr/",
+    "services": {
+      "tr": "Termoplastik ve termoset plastik kalıplama ve endüstriyel parçalar.",
+      "en": "Thermoplastic and thermoset molding and industrial components.",
+      "sr": "Oblikovanje termoplastike i termoreaktivne plastike i industrijske komponente."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://debak.com.tr/wp-content/uploads/2025/04/sfsfsfsf-466x307.jpg"
+  },
+  {
+    "name": "Ekiphan",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Sinan Mah. Serik Cad. Havaalanı Yolu 10. km No:107, Altınova, Kepez, Antalya",
+    "phone": "+90 242 340 25 15",
+    "email": "info@ekiphan.com.tr",
+    "website": "https://www.ekiphan.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak, açık büfe ve otel ekipmanları.",
+      "en": "Commercial kitchen, buffet and hotel equipment.",
+      "sr": "Oprema za profesionalne kuhinje, bife i hotele."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ekiphan.com.tr/media/2026.12/5dd681dddbf545ee993a41508c79f18e/original/45d3fba4a5fb4a89ab1bb68adf28a9f8.jpg"
   }
 ]
