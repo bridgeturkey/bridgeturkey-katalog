@@ -63369,5 +63369,245 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://birliklojistik.com/proje/filomuz/06.jpg"
+  },
+  {
+    "name": "Kaya Plastik Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Silivri",
+    "location": "Fevzipaşa Mah. Söğüt Cad. No:7, Değirmenköy, Silivri, İstanbul",
+    "phone": "+90 212 735 39 40",
+    "email": "info@kayaplastik.com.tr",
+    "website": "https://kayaplastik.com.tr/",
+    "services": {
+      "tr": "PVC branda, tente ve çadır kumaşları üretimi.",
+      "en": "Manufacture of PVC tarpaulins, awning and tent fabrics.",
+      "sr": "Proizvodnja PVC cerada, platna za tende i šatore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayaplastik.com.tr/wp-content/uploads/2025/12/Teknik-Ustunluk-890x664.jpg"
+  },
+  {
+    "name": "İnan Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Yavuz Selim Mah. 968 Sok. No:9A, Bağcılar, İstanbul",
+    "phone": "+90 212 634 04 28",
+    "email": "info@inanreklam.com",
+    "website": "https://www.inanreklam.com/",
+    "services": {
+      "tr": "Açık hava reklamcılığı, tabela imalatı ve dijital baskı.",
+      "en": "Outdoor advertising, sign manufacturing and digital printing.",
+      "sr": "Spoljno oglašavanje, izrada reklama i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.inanreklam.com/wp-content/uploads/2020/08/3-1.jpg"
+  },
+  {
+    "name": "Uzman Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "İkitelli OSB Marmara Sanayi Sitesi B Blok No:4, Küçükçekmece, İstanbul",
+    "phone": "+90 212 494 34 08",
+    "email": "info@uzmantente.com.tr",
+    "website": "https://www.uzmantente.com/",
+    "services": {
+      "tr": "Pergola, tente ve kış bahçesi sistemlerinin imalatı.",
+      "en": "Manufacture of pergolas, awnings and winter garden systems.",
+      "sr": "Proizvodnja pergola, tendi i sistema zimskih bašti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uzmantente.com/wp-content/gallery/tente-fabrika/Pergola-Tente-Fabrikas%C4%B1-%C4%B0stanbul-6.jpg"
+  },
+  {
+    "name": "Kale Branda ve Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Çatalca",
+    "location": "Subaşı Mah. Muşmula Değirmen Sok. No:23, Çatalca, İstanbul",
+    "phone": "+90 212 532 33 52",
+    "email": "info@kalebranda.com",
+    "website": "https://www.kalebranda.com/",
+    "services": {
+      "tr": "Branda, depo çadırı, tente ve endüstriyel kapatma sistemleri.",
+      "en": "Tarpaulins, storage tents, awnings and industrial enclosure systems.",
+      "sr": "Cerade, skladišni šatori, tende i industrijski sistemi zatvaranja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kalebranda.com/wp-content/uploads/bahcem-market-otopark-02-1024x768.jpg"
+  },
+  {
+    "name": "Asta Reklam Ürünleri",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "Umurbey Mah. Liman Cad. Yanyolu No:40/2, Konak, İzmir",
+    "phone": "+90 850 441 58 27",
+    "email": "info@astareklam.com.tr",
+    "website": "https://www.astareklam.com.tr/",
+    "services": {
+      "tr": "Tabela ve reklam malzemeleri, levha, folyo ve dijital baskı malzemeleri tedariki.",
+      "en": "Supply of sign and advertising materials, sheets, vinyls and digital printing supplies.",
+      "sr": "Snabdevanje reklamnim materijalima, pločama, folijama i materijalom za digitalnu štampu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.astareklam.com.tr/images/subeler/izmir.webp"
+  },
+  {
+    "name": "Veta Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "2. OSB Dursun Bak Blv. No:8, Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 41 30",
+    "email": "info@vetatekstil.com.tr",
+    "website": "https://www.vetatekstil.com.tr/",
+    "services": {
+      "tr": "Tekstürize, bükümlü ve şönil iplik üretimi ile boyahane.",
+      "en": "Texturized, twisted and chenille yarn production and dyeing.",
+      "sr": "Proizvodnja teksturiranog, upredenog i šenil prediva, kao i bojenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vetatekstil.com.tr/images/2023/05/31/veta-tekstil-slider7.jpg"
+  },
+  {
+    "name": "Biska Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Niğde",
+    "district": "Merkez",
+    "location": "Fertek Mah. Organize Sanayi Bölgesi 12. Cad. No:8/1, Merkez, Niğde",
+    "phone": "+90 342 337 90 09",
+    "email": "info@biska.com.tr",
+    "website": "https://www.biska.com.tr/",
+    "services": {
+      "tr": "İplik üretimi ve tekstil sanayi; Niğde üretim tesisi.",
+      "en": "Yarn manufacturing and textile industry; Niğde production facility.",
+      "sr": "Proizvodnja prediva i tekstilna industrija; proizvodni pogon u Niğdeu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.biska.com.tr/wp-content/uploads/2020/01/hallac%CC%A7-2-1024x683.jpg"
+  },
+  {
+    "name": "Arı Reklam · Samsun",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Zafer Mah. Şevketiye Cad. No:20, İlkadım, Samsun",
+    "phone": "+90 362 233 10 57",
+    "email": "arireklam55@hotmail.com",
+    "website": "https://arireklam.com/",
+    "services": {
+      "tr": "Kutu harf, ışıklı tabela, yönlendirme ve plaket üretimi.",
+      "en": "Manufacture of channel letters, illuminated signs, wayfinding signs and plaques.",
+      "sr": "Izrada svetlećih reklama, kutijastih slova, putokaza i plaketa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arireklam.com/dosyalar/urunler/t3_npshuj_lcg90z6my3r2tav8e417bf5kd.jpg"
+  },
+  {
+    "name": "Kule Medya",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. Yayın Cad. No:91, Karatay, Konya",
+    "phone": "+90 332 350 11 28",
+    "email": "bilgi@kulemedya.com.tr",
+    "website": "https://kulemedya.com.tr/",
+    "services": {
+      "tr": "Reklam, tabela, fuar standı, mağaza ve eğlence alanı uygulamaları.",
+      "en": "Advertising, signage, exhibition stands, retail and entertainment space fit-outs.",
+      "sr": "Oglašavanje, svetleće reklame, izložbeni štandovi i uređenje prodajnih i zabavnih prostora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kulemedya.com.tr/user/pages/projeler/granitas-fuar-standi/Granitas%20%282%29.webp"
+  },
+  {
+    "name": "Provizyon Dijital",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Trabzon",
+    "district": "Ortahisar",
+    "location": "İskenderpaşa Mah. Hamamizade Sok. No:9, Ortahisar, Trabzon",
+    "phone": "+90 462 321 79 19",
+    "email": "info@provizyondijital.com.tr",
+    "website": "https://provizyondijital.com.tr/",
+    "services": {
+      "tr": "Dijital baskı, açık hava reklamları, tabela ve araç giydirme.",
+      "en": "Digital printing, outdoor advertising, signage and vehicle wraps.",
+      "sr": "Digitalna štampa, spoljno oglašavanje, reklame i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://provizyondijital.com.tr/assets/files/gallery/gallery-1-2-8.jpg"
+  },
+  {
+    "name": "Sakarya Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Yeni Mah. Toptancılar Çarşısı (TOPÇA) C Blok No:5/A, Erenler, Sakarya",
+    "phone": "+90 264 241 12 13",
+    "email": "",
+    "website": "https://sakaryareklam.com.tr/",
+    "services": {
+      "tr": "Tabela, kutu harf, kurumsal cephe uygulamaları ve araç giydirme.",
+      "en": "Signs, channel letters, corporate facade applications and vehicle wraps.",
+      "sr": "Reklame, kutijasta slova, uređenje poslovnih fasada i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sakaryareklam.com.tr/images/parallax-large/parallax-5.jpg"
+  },
+  {
+    "name": "Yasin Tabela Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Muhammed İkbal Cad. No:6, Karatay, Konya",
+    "phone": "+90 332 342 35 39",
+    "email": "yasintabela@hotmail.com",
+    "website": "https://yasintabela.com/",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabela, totem, araç kaplama ve dijital baskı.",
+      "en": "Illuminated and non-illuminated signs, pylons, vehicle wraps and digital printing.",
+      "sr": "Svetleće i nesvetleće reklame, piloni, brendiranje vozila i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yasintabela.com/upload/slaytlar/33.jpg"
   }
 ]
