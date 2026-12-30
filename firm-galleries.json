@@ -75744,32 +75744,6 @@
       }
     ]
   },
-  "guntas tekstil|guntas.com.tr": {
-    "kind": "project",
-    "source": "https://guntas.com.tr/uretim.html",
-    "photos": [
-      {
-        "src": "https://guntas.com.tr/images/uretim_rieter_iplik_makinalari.png",
-        "source": "https://guntas.com.tr/uretim.html"
-      },
-      {
-        "src": "https://guntas.com.tr/images/uretim_guntas_tesisi.png",
-        "source": "https://guntas.com.tr/uretim.html"
-      },
-      {
-        "src": "https://guntas.com.tr/images/ana_ekran_tekstil.jpg",
-        "source": "https://guntas.com.tr/"
-      },
-      {
-        "src": "https://guntas.com.tr/images/urunler_penye_compact_iplik.png",
-        "source": "https://guntas.com.tr/urunler.html"
-      },
-      {
-        "src": "https://guntas.com.tr/images/urunler_istanbul_iplik_fuari.png",
-        "source": "https://guntas.com.tr/urunler.html"
-      }
-    ]
-  },
   "fetih tekstil|fetihtekstil.com": {
     "kind": "project",
     "source": "https://www.fetihtekstil.com/fabrikalar/",
