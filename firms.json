@@ -65349,5 +65349,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://bilter.com.tr/storage/fotograflar/bilter-fotograf-ana-sayfa.jpg"
+  },
+  {
+    "name": "On2 Tasarım",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Giresun",
+    "district": "Merkez",
+    "location": "Teyyaredüzü Mah. Yeşilkent Sok. A Plaza No:1 Kat:9 Daire:909, Merkez, Giresun",
+    "phone": "+90 506 710 17 79",
+    "email": "zeynep@onikiartitasarim.com",
+    "website": "https://onikiartitasarim.com/",
+    "services": {
+      "tr": "Peyzaj mimarlığı, bahçe tasarımı ve uygulaması.",
+      "en": "Landscape architecture, garden design and implementation.",
+      "sr": "Pejzažna arhitektura, projektovanje i uređenje vrtova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://onikiartitasarim.com/assets/upload/portfolio/613f3b2bc93e3ab-003.jpg"
+  },
+  {
+    "name": "ETA Elektroteknik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Yeşiltepe Mah. Uluyol Cad. No:114, Erenler, Sakarya",
+    "phone": "+90 264 275 75 06",
+    "email": "info@etatek.com",
+    "website": "https://www.etatek.com/",
+    "services": {
+      "tr": "Elektrik pano imalatı, endüstriyel otomasyon ve devreye alma.",
+      "en": "Electrical panel manufacturing, industrial automation and commissioning.",
+      "sr": "Izrada elektroormara, industrijska automatizacija i puštanje u rad."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.etatek.com/img/banbury-mikser-hatti.jpg"
+  },
+  {
+    "name": "Göliplik Şeremet Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Yeniceköy Mah. Fatih Sultan Mehmet Han Blv. No:100, İnegöl, Bursa",
+    "phone": "+90 224 714 18 84",
+    "email": "pazarlama@goliplik.com.tr",
+    "website": "https://goliplik.com.tr/",
+    "services": {
+      "tr": "Karışımlı iplik üretimi.",
+      "en": "Blended yarn manufacturing.",
+      "sr": "Proizvodnja mešanog prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://goliplik.com.tr/images/kurumsal.jpg"
+  },
+  {
+    "name": "Ar Tuğra Çelik Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 23. Cad. No:47, Kayseri",
+    "phone": "+90 352 321 42 16",
+    "email": "info@artugra.com",
+    "website": "https://www.artugra.com/",
+    "services": {
+      "tr": "Çelik kapı üretimi ve satışı.",
+      "en": "Steel door manufacturing and sales.",
+      "sr": "Proizvodnja i prodaja čeličnih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.artugra.com/sablon/belgelerim/resimler/fuar/IMG_9887.jpg"
+  },
+  {
+    "name": "EGO Automation",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Malatya",
+    "district": "Yeşilyurt",
+    "location": "Tecde Mah. Alibey Sok. No:10/B, Yeşilyurt, Malatya",
+    "phone": "+90 507 998 99 95",
+    "email": "info@egoautomation.com",
+    "website": "https://egoautomation.com/",
+    "services": {
+      "tr": "Elektrik pano imalatı, PLC/SCADA otomasyonu ve saha devreye alma.",
+      "en": "Electrical panel production, PLC/SCADA automation and on-site commissioning.",
+      "sr": "Izrada elektroormara, PLC/SCADA automatizacija i puštanje u rad."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egoautomation.com/assets/page_14_img_5_X21.jpg"
+  },
+  {
+    "name": "BilTAY Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Sümer Mah. Babacan Sok. No:5, Odunpazarı, Eskişehir",
+    "phone": "+90 552 026 91 00",
+    "email": "info@biltay.com.tr",
+    "website": "https://www.biltay.com.tr/",
+    "services": {
+      "tr": "ERP, CRM, MES ve kurumsal yazılım çözümleri.",
+      "en": "ERP, CRM, MES and enterprise software solutions.",
+      "sr": "ERP, CRM, MES i poslovna softverska rešenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.biltay.com.tr/assets/urun/nexus-ies/kart.webp"
   }
 ]
