@@ -64789,5 +64789,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://guvenpanjur.com.tr/upload/fotografgaleri/IMG_20210120_WA0034.jpg"
+  },
+  {
+    "name": "Okuman Medikal Sistemler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Alcı OSB Mah. 2011. Cad. No:12, Sincan, Ankara",
+    "phone": "+90 312 384 05 20",
+    "email": "info@okuman.com.tr",
+    "website": "https://okuman.com.tr/",
+    "services": {
+      "tr": "Yenidoğan bakım cihazları, yoğun bakım ve ameliyathane ekipmanları.",
+      "en": "Neonatal care, intensive care and operating room equipment.",
+      "sr": "Oprema za neonatalnu negu, intenzivnu negu i operacione sale."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://okuman.com.tr/upload/constants/1.jpg"
+  },
+  {
+    "name": "Omesis Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Alınteri Blv. Gül 86 Yapı Koop. 1/46, Ostim, Yenimahalle, Ankara",
+    "phone": "+90 312 386 10 30",
+    "email": "mail@omesismedikal.com",
+    "website": "https://omesismedikal.com/",
+    "services": {
+      "tr": "Oftalmoloji cihazları ve vitreoretinal cerrahi aletleri.",
+      "en": "Ophthalmic equipment and vitreoretinal surgical instruments.",
+      "sr": "Oftalmološka oprema i vitreoretinalni hirurški instrumenti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://omesismedikal.com/uploads/blog/extra/MTY2NjgzYjdkMjgzMDA.png"
+  },
+  {
+    "name": "Ekip Steel",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Köseler Mah. KOBİ OSB 5. Cad. No:19, Dilovası, Kocaeli",
+    "phone": "+90 262 728 15 15",
+    "email": "ekipsteel@ekipsteel.com",
+    "website": "https://ekipsteel.com/",
+    "services": {
+      "tr": "Paslanmaz çelik servis merkezi ve çelik işleme.",
+      "en": "Stainless steel service centre and metal processing.",
+      "sr": "Servisni centar za nerđajući čelik i obrada metala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ekipsteel.com/wp-content/uploads/2015/02/Slider11.jpg"
+  },
+  {
+    "name": "Ege Ofset",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Manisa OSB IV. Kısım, İsmail Kahraman Cad. No:15, Yunusemre, Manisa",
+    "phone": "+90 236 233 04 46",
+    "email": "info@egeofset.com.tr",
+    "website": "https://egeofset.com.tr/",
+    "services": {
+      "tr": "Ofset, dijital ve etiket baskı hizmetleri.",
+      "en": "Offset, digital and label printing.",
+      "sr": "Ofset, digitalna i štampa etiketa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egeofset.com.tr/uploads/corporate/62877b76b7023.jpg"
+  },
+  {
+    "name": "Adea Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Bozburun Mah. 7068 Sok. No:21, Merkezefendi, Denizli",
+    "phone": "+90 258 371 07 00",
+    "email": "sales@adeatekstil.com",
+    "website": "https://adeatekstil.com/",
+    "services": {
+      "tr": "Yastık, yorgan, havlu ve yatak tekstili üretimi.",
+      "en": "Pillow, duvet, towel and bed linen manufacturing.",
+      "sr": "Proizvodnja jastuka, jorgana, peškira i posteljine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adeatekstil.com/wp-content/uploads/2026/11/adea-hometex-istanbul-visitors-06-full.jpg"
+  },
+  {
+    "name": "Plastika Plastik ve Kalıp",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Ahi Evran OSB Mah. Oğuz Cad. No:38, Sincan, Ankara",
+    "phone": "+90 312 267 55 32",
+    "email": "",
+    "website": "https://plastika.com.tr/",
+    "services": {
+      "tr": "Plastik enjeksiyon ve kalıp imalatı.",
+      "en": "Plastic injection moulding and mould manufacturing.",
+      "sr": "Brizganje plastike i proizvodnja kalupa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://plastika.com.tr/upload/galeri/2.webp?ver=1774800195"
+  },
+  {
+    "name": "Etien Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kocaeli",
+    "district": "Kartepe",
+    "location": "Acısu Mah. Vatan Cad. No:16, Kartepe, Kocaeli",
+    "phone": "+90 262 353 50 15",
+    "email": "info@etien.com.tr",
+    "website": "https://etien.com.tr/",
+    "services": {
+      "tr": "Elektrik dağıtım panoları, şalt ve aydınlatma ürünleri.",
+      "en": "Electrical distribution panels, switchgear and lighting products.",
+      "sr": "Električni razvodni ormari, rasklopna oprema i rasveta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://etien.com.tr/upload/sayfa/65d4c58e84739.jpg"
   }
 ]
