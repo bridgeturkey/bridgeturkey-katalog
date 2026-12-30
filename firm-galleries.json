@@ -77851,5 +77851,147 @@
         "source": "https://bahceset.com.tr/"
       }
     ]
+  },
+  "pandora yapi|pandorayapi.com.tr": {
+    "kind": "project",
+    "source": "https://pandorayapi.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://pandorayapi.com.tr/wp-content/uploads/2025/02/manusa-activa-pandora-yapi-1-1-1-1.jpg",
+        "source": "https://pandorayapi.com.tr/galeri/"
+      },
+      {
+        "src": "https://pandorayapi.com.tr/wp-content/uploads/2025/02/radec_otomatik_kapi-1-1-1-1.jpg",
+        "source": "https://pandorayapi.com.tr/galeri/"
+      },
+      {
+        "src": "https://pandorayapi.com.tr/wp-content/uploads/2025/02/fotoselli-kapi4-1-980x735-1.jpg",
+        "source": "https://pandorayapi.com.tr/galeri/"
+      },
+      {
+        "src": "https://pandorayapi.com.tr/wp-content/uploads/2025/02/fotoselli-kapi1-1-980x735-1.jpg",
+        "source": "https://pandorayapi.com.tr/galeri/"
+      },
+      {
+        "src": "https://pandorayapi.com.tr/wp-content/uploads/2025/02/fotoselli-kapi2-1-980x735-1.jpg",
+        "source": "https://pandorayapi.com.tr/galeri/"
+      },
+      {
+        "src": "https://pandorayapi.com.tr/wp-content/uploads/2025/02/fotoselli-kapi3-1-980x735-1.jpg",
+        "source": "https://pandorayapi.com.tr/galeri/"
+      }
+    ]
+  },
+  "sah otomatik kapi|sahotomatik.com": {
+    "kind": "project",
+    "source": "https://sahotomatik.com/",
+    "photos": [
+      {
+        "src": "https://sahotomatik.com/uploads/2025/12/152-Yana-Kayar-Bahce-kapisi.jpg",
+        "source": "https://sahotomatik.com/"
+      },
+      {
+        "src": "https://sahotomatik.com/uploads/2024/04/148-Yana-Kayar-Bahce-kapisi.jpg",
+        "source": "https://sahotomatik.com/"
+      },
+      {
+        "src": "https://sahotomatik.com/uploads/2025/07/151-Yana-Kayar-Bahce-kapisi.jpg",
+        "source": "https://sahotomatik.com/"
+      },
+      {
+        "src": "https://sahotomatik.com/uploads/2022/12/144-Yana-Kayar-Bahce-kapisi.jpg",
+        "source": "https://sahotomatik.com/"
+      }
+    ]
+  },
+  "power elektronik|powerelektronik.com.tr": {
+    "kind": "product",
+    "source": "https://powerelektronik.com.tr/power-elektronik-a-s-fabrika-acilisi",
+    "photos": [
+      {
+        "src": "https://powerelektronik.com.tr/uploads/images/webpthumbs/X-4e326c3dbca58ae365e729bbc3db022b.webp",
+        "source": "https://powerelektronik.com.tr/power-elektronik-a-s-fabrika-acilisi"
+      }
+    ]
+  },
+  "esis power|esis.com.tr": {
+    "kind": "product",
+    "source": "https://esis.com.tr/",
+    "photos": [
+      {
+        "src": "https://esis.com.tr/Uploads/GenelResim/k_2018-win-fuarinda-ilgi-odagi-olduk-26087.jpg",
+        "source": "https://esis.com.tr/"
+      },
+      {
+        "src": "https://esis.com.tr/Uploads/GenelResim/b_elit-k-15122.png",
+        "source": "https://esis.com.tr/urunlerimiz/"
+      },
+      {
+        "src": "https://esis.com.tr/Uploads/GenelResim/b_elit-c-500-kw-17850.png",
+        "source": "https://esis.com.tr/urunlerimiz/"
+      },
+      {
+        "src": "https://esis.com.tr/Uploads/GenelResim/b_bora-1-fazli-redresor-78310.png",
+        "source": "https://esis.com.tr/urunlerimiz/"
+      }
+    ]
+  },
+  "upset elektronik|upset.com.tr": {
+    "kind": "product",
+    "source": "https://upset.com.tr/",
+    "photos": [
+      {
+        "src": "https://upset.com.tr/wp-content/uploads/2023/11/PA-1.000-PA-SERISI-705x398.png",
+        "source": "https://upset.com.tr/"
+      },
+      {
+        "src": "https://upset.com.tr/wp-content/uploads/2023/11/UPSET-PA-6.000-10.000-ON-705x398.png",
+        "source": "https://upset.com.tr/"
+      },
+      {
+        "src": "https://upset.com.tr/wp-content/uploads/2023/08/DEFENDER-DSP-3.3-160200250-KVA-UPS-4-1-705x398.png",
+        "source": "https://upset.com.tr/"
+      }
+    ]
+  },
+  "usta un|ustaturkiye.com": {
+    "kind": "product",
+    "source": "https://ustaturkiye.com/arge-uretim/",
+    "photos": [
+      {
+        "src": "https://ustaturkiye.com/wp-content/uploads/usta-un-analiz-n1.jpg",
+        "source": "https://ustaturkiye.com/arge-uretim/"
+      },
+      {
+        "src": "https://ustaturkiye.com/wp-content/uploads/1544256851-yeni-33_thx.jpg",
+        "source": "https://ustaturkiye.com/arge-uretim/"
+      },
+      {
+        "src": "https://ustaturkiye.com/wp-content/uploads/1544256851-yeni-34_thx.jpg",
+        "source": "https://ustaturkiye.com/arge-uretim/"
+      },
+      {
+        "src": "https://ustaturkiye.com/wp-content/uploads/usta-un-uretim.jpg",
+        "source": "https://ustaturkiye.com/arge-uretim/"
+      },
+      {
+        "src": "https://ustaturkiye.com/wp-content/uploads/1544256509-yeni-29_th.jpg",
+        "source": "https://ustaturkiye.com/arge-uretim/"
+      },
+      {
+        "src": "https://ustaturkiye.com/wp-content/uploads/1544256509-yeni-30_th.jpg",
+        "source": "https://ustaturkiye.com/arge-uretim/"
+      }
+    ]
+  },
+  "tente branda dunyasi|tentebrandadunyasi.com": {
+    "kind": "project",
+    "source": "https://www.tentebrandadunyasi.com/",
+    "photos": [
+      {
+        "src": "https://www.tentebrandadunyasi.com/sites/default/files/styles/large/public/2019-12/pergola-tentebrandadunyasi-22_itok-S57f96oY.png",
+        "source": "https://www.tentebrandadunyasi.com/"
+      }
+    ]
   }
 }
