@@ -66089,5 +66089,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.tentebrandadunyasi.com/sites/default/files/styles/large/public/2019-12/pergola-tentebrandadunyasi-22_itok-S57f96oY.png"
+  },
+  {
+    "name": "Çemen Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "3. OSB Celal Doğan Blv. 26. Cad. No:11 Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 90 57",
+    "email": "info@cementekstil.com.tr",
+    "website": "https://www.cementekstil.com.tr/",
+    "services": {
+      "tr": "Akrilik ve karışımlı iplik üretimi.",
+      "en": "Acrylic and blended yarn manufacturing.",
+      "sr": "Proizvodnja akrilnog i mešanog prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cementekstil.com.tr/images/gallery/8.jpg"
+  },
+  {
+    "name": "Doratek Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Turgut Özal Mah. 1954. Cad. No:5A, Yenimahalle, Ankara",
+    "phone": "+90 312 394 37 33",
+    "email": "info@doratekmedikal.com",
+    "website": "https://doratekmedikal.com/",
+    "services": {
+      "tr": "Ortopedi, spinal ve spor cerrahisi için implant ve cerrahi alet üretimi.",
+      "en": "Manufacturing of implants and surgical instruments for orthopaedic, spinal and sports surgery.",
+      "sr": "Proizvodnja implantata i hirurških instrumenata za ortopedsku, spinalnu i sportsku hirurgiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://doratekmedikal.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-12.34.42-3.jpeg"
+  },
+  {
+    "name": "Albero Ray Dolap",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Maltepe",
+    "location": "Cevizli Mah. Bağdat Cad. Ofistanbul No:538/46, Maltepe, İstanbul",
+    "phone": "+90 216 399 49 15",
+    "email": "info@alberoraydolap.com",
+    "website": "https://www.alberoraydolap.com/",
+    "services": {
+      "tr": "Ölçüye özel ray dolap, giyinme odası ve mobilya üretimi.",
+      "en": "Custom sliding wardrobes, dressing rooms and furniture.",
+      "sr": "Izrada kliznih ormara, garderobera i nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.alberoraydolap.com/wp-content/uploads/2025/11/IMG_6480-1.jpeg"
+  },
+  {
+    "name": "Dikey Yapay Bahçe",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Nuripaşa Mah. Merv Cad. No:73/A, Zeytinburnu, İstanbul",
+    "phone": "+90 507 884 66 03",
+    "email": "info@dikeyyapaybahce.com",
+    "website": "https://dikeyyapaybahce.com/",
+    "services": {
+      "tr": "Yapay dikey bahçe, yosun duvar ve iç mekân bitki dekorasyonu uygulamaları.",
+      "en": "Artificial vertical gardens, moss walls and indoor plant decoration projects.",
+      "sr": "Veštačke vertikalne bašte, zidovi od mahovine i dekoracija enterijera biljkama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dikeyyapaybahce.com/assets/img/stephans-1.webp"
+  },
+  {
+    "name": "Irmaklar Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Yeni Mah. 5302 Sok. Port Plus Xlarge No:4 Kat:8 Daire:15, Akdeniz, Mersin",
+    "phone": "+90 324 238 30 15",
+    "email": "irmaklar@irmaklar.com",
+    "website": "https://www.irmaklar.com/",
+    "services": {
+      "tr": "Karayolu, denizyolu ve soğuk zincir taşımacılığı, depolama.",
+      "en": "Road and sea transport, cold chain logistics and warehousing.",
+      "sr": "Drumski i pomorski transport, hladni lanac i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.irmaklar.com/wp-content/uploads/2021/12/WhatsApp-Image-2021-11-29-at-14.42.56.jpeg"
+  },
+  {
+    "name": "Özerkan Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Yenişehir",
+    "location": "Güvenevler Mah. 1947 Sok. Optima İş Merkezi No:25/1 Kat:6 Daire:14, Yenişehir, Mersin",
+    "phone": "+90 324 239 27 21",
+    "email": "info@ozerkanlojistik.com",
+    "website": "https://www.ozerkanlojistik.com/",
+    "services": {
+      "tr": "Taze ve donmuş ürün, ilaç, çiçek ve elektronik taşımacılığı.",
+      "en": "Transport of fresh and frozen goods, pharmaceuticals, flowers and electronics.",
+      "sr": "Transport sveže i zamrznute robe, lekova, cveća i elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozerkanlojistik.com/wp-content/uploads/2023/11/ozerkan-lojistik-galeri-39.jpeg"
+  },
+  {
+    "name": "AssistoTech",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Avcılar",
+    "location": "Denizköşkler Mah. Ferah Çıkmazı Sok. No:2 İç Kapı No:1, Avcılar, İstanbul",
+    "phone": "+90 543 697 99 87",
+    "email": "developer@assistotech.com",
+    "website": "https://assistotech.com/",
+    "services": {
+      "tr": "Web, mobil uygulama, kurumsal yazılım ve oyun geliştirme.",
+      "en": "Web and mobile applications, business software and game development.",
+      "sr": "Razvoj veb i mobilnih aplikacija, poslovnog softvera i igara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assistotech.com/assets/images/isler/prismo/kapak.jpg"
+  },
+  {
+    "name": "Aspera Perde Tasarım",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İstanbul",
+    "district": "Bayrampaşa",
+    "location": "Yıldırım Mah. Aliya İzzet Begoviç Cad. No:72-74C, Bayrampaşa, İstanbul",
+    "phone": "+90 212 909 15 20",
+    "email": "info@asperaperdetasarim.com",
+    "website": "https://asperaperdetasarim.com/",
+    "services": {
+      "tr": "Ölçüye özel perde, motorlu perde ve sahne perdesi tasarım, dikim ve montajı.",
+      "en": "Custom curtains, motorised and stage curtains, design, sewing and fitting.",
+      "sr": "Dizajn, šivenje i montaža zavesa po meri, motorizovanih i scenskih zavesa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asperaperdetasarim.com/wp-content/uploads/2025/10/Villa-perdeleri-5.jpg"
   }
 ]
