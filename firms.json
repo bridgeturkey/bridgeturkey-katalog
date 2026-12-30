@@ -64249,5 +64249,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.elizanlife.com/images/kurumsal.jpg"
+  },
+  {
+    "name": "Kimpa Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "1. OSB 1. Cad. No:49, Arifiye, Sakarya",
+    "phone": "+90 264 502 67 24",
+    "email": "info@kimpametal.com",
+    "website": "https://kimpametal.com/",
+    "services": {
+      "tr": "Lazer kesim, abkant büküm, talaşlı imalat ve metal parça üretimi.",
+      "en": "Laser cutting, press bending, machining and metal parts production.",
+      "sr": "Lasersko sečenje, savijanje, mašinska obrada i proizvodnja metalnih delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kimpametal.com/public/img/1605174704.jpeg"
+  },
+  {
+    "name": "İleten Metal Kaplama",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Kemalpaşa OSB Mah. 41. Sok. No:16, Kemalpaşa, İzmir",
+    "phone": "+90 232 423 43 44",
+    "email": "info@iletenmetalkaplama.com",
+    "website": "https://iletenmetalkaplama.com/",
+    "services": {
+      "tr": "Endüstriyel metal yüzey kaplama ve kalite laboratuvarı.",
+      "en": "Industrial metal surface coating and quality laboratory.",
+      "sr": "Industrijsko prevlačenje metalnih površina i laboratorija kvaliteta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://iletenmetalkaplama.com/wp-content/uploads/2022/05/slider1.jpg"
+  },
+  {
+    "name": "Jantsa",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Aydın",
+    "district": "Efeler",
+    "location": "Umurlu Mah. 59. Cad. No:58/1, Organize Sanayi Bölgesi, Efeler, Aydın",
+    "phone": "+90 256 259 11 25",
+    "email": "info@jantsa.com.tr",
+    "website": "https://jantsa.com/",
+    "services": {
+      "tr": "Ticari taşıt, tarım ve sanayi araçları için jant üretimi.",
+      "en": "Wheel production for commercial, agricultural and industrial vehicles.",
+      "sr": "Proizvodnja felni za komercijalna, poljoprivredna i industrijska vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://jantsa.com/_cache/croped/content_2020-05-11_14-01-18-1000x672.jpg"
+  },
+  {
+    "name": "Ege Endüstri",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İzmir",
+    "district": "Gaziemir",
+    "location": "Zafer SB Mah. Defne Sok. No:7, Gaziemir, İzmir",
+    "phone": "+90 232 491 15 00",
+    "email": "info@egeendustri.com.tr",
+    "website": "https://egeendustri.com.tr/",
+    "services": {
+      "tr": "Ticari araç dingil kovanları ve süspansiyon sistemi bileşenleri.",
+      "en": "Commercial vehicle axle housings and suspension components.",
+      "sr": "Kućišta osovina i komponente vešanja za komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egeendustri.com.tr/asset/photo/refs/H5L15IQT94.jpg"
+  },
+  {
+    "name": "BRN Yatak",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Ambar Serbest Bölge Mah. 14. Cad. No:18, Melikgazi, Kayseri",
+    "phone": "+90 352 311 44 99",
+    "email": "info@brnyatak.com.tr",
+    "website": "https://brnyatak.com.tr/",
+    "services": {
+      "tr": "Yatak, baza ve ev tekstili üretimi.",
+      "en": "Mattress, bed base and home textile manufacturing.",
+      "sr": "Proizvodnja dušeka, baza za krevete i kućnog tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://brnyatak.com.tr/cdn/shop/files/Fabrika.png?v=1715351103&width=2400"
+  },
+  {
+    "name": "Punteks İzolasyon",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Manisa OSB VI. Kısım, Burhan Kurtoğlu Cad. No:13, Yunusemre, Manisa",
+    "phone": "+90 236 999 19 96",
+    "email": "info@punteks.com",
+    "website": "https://www.punteks.com/",
+    "services": {
+      "tr": "Keçe, akustik izolasyon, sünger ve sızdırmazlık malzemeleri üretimi.",
+      "en": "Felt, acoustic insulation, foam and sealing materials manufacturing.",
+      "sr": "Proizvodnja filca, akustične izolacije, pene i zaptivnih materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.punteks.com/wp-content/uploads/2025/06/punteks-uretim-yetkinligi-8.jpg"
+  },
+  {
+    "name": "Form Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Muradiye OSB, 31. Sok. No:23, Yunusemre, Manisa",
+    "phone": "+90 537 569 48 20",
+    "email": "info@formplastik.com.tr",
+    "website": "https://www.formplastik.com.tr/",
+    "services": {
+      "tr": "Beyaz eşya için plastik enjeksiyon parçaları ve montaj.",
+      "en": "Plastic injection molded parts and assembly for household appliances.",
+      "sr": "Brizgani plastični delovi i montaža za kućne aparate."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://static.wixstatic.com/media/711ed6_3259579766d3434d95e4151262dcad59~mv2.png"
+  },
+  {
+    "name": "ATP Yazılım ve Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Beşiktaş",
+    "location": "Emirhan Cad. No:109, Atakule Kat:9, Beşiktaş, İstanbul",
+    "phone": "+90 212 310 65 00",
+    "email": "info@atptech.com",
+    "website": "https://www.atptech.com/",
+    "services": {
+      "tr": "İş yazılımları, bulut bilişim, sistem çözümleri ve BT hizmetleri.",
+      "en": "Business software, cloud computing, system solutions and IT services.",
+      "sr": "Poslovni softver, računarstvo u oblaku, sistemska rešenja i IT usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atptech.com/wp-content/uploads/haber-ens.png"
+  },
+  {
+    "name": "Elba Basınçlı Döküm",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Organize Sanayi Bölgesi, 50. Yıl Cad. No:15, Yunusemre, Manisa",
+    "phone": "+90 236 233 06 00",
+    "email": "info@elba.com.tr",
+    "website": "https://elba.com.tr/",
+    "services": {
+      "tr": "Panel radyatör ve dekoratif ısıtma radyatörü üretimi.",
+      "en": "Panel and decorative heating radiator manufacturing.",
+      "sr": "Proizvodnja panelnih i dekorativnih radijatora za grejanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elba.com.tr/storage/media/44/media_ce44ea07-e906-49e8-aec3-498865e0bcc4.jpg"
   }
 ]
