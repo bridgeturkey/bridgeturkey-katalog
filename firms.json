@@ -64609,5 +64609,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://216furniture.com/img/product/bitter-koltuk-front.webp"
+  },
+  {
+    "name": "Özerhisar Ayran",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Balıkesir",
+    "district": "Altıeylül",
+    "location": "OSB 9. Cad. No:1, Altıeylül, Balıkesir",
+    "phone": "+90 266 221 15 26",
+    "email": "info@ozerhisar.com.tr",
+    "website": "https://ozerhisar.com.tr/",
+    "services": {
+      "tr": "Ayran ve süt ürünleri üretimi.",
+      "en": "Ayran and dairy products manufacturing.",
+      "sr": "Proizvodnja ajrana i mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozerhisar.com.tr/images/fabrika.jpg"
+  },
+  {
+    "name": "İtimat Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Bursa",
+    "district": "Yenişehir",
+    "location": "Bilecik Yolu 1. km No:5, Yenişehir, Bursa",
+    "phone": "+90 224 773 04 66",
+    "email": "destek@itimatsut.com.tr",
+    "website": "https://itimatsut.com.tr/",
+    "services": {
+      "tr": "Peynir, süt, yoğurt, ayran ve diğer süt ürünleri üretimi.",
+      "en": "Cheese, milk, yogurt, ayran and other dairy products manufacturing.",
+      "sr": "Proizvodnja sira, mleka, jogurta, ajrana i drugih mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://itimatsut.com.tr/img/itimatFabrika.jpg"
+  },
+  {
+    "name": "Kebir Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Trabzon",
+    "district": "Vakfıkebir",
+    "location": "Caferli Mah. Ramazanlı Küme Evleri No:4, Vakfıkebir, Trabzon",
+    "phone": "444 8 527",
+    "email": "bilgi@kebirsut.com.tr",
+    "website": "https://www.kebirsut.com.tr/",
+    "services": {
+      "tr": "Tereyağı, peynir, yoğurt ve ayran üretimi.",
+      "en": "Butter, cheese, yogurt and ayran manufacturing.",
+      "sr": "Proizvodnja maslaca, sira, jogurta i ajrana."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kebirsut.com.tr/dosyalar/page_17/img_11620737207.jpg"
+  },
+  {
+    "name": "Kaya Çiftliği",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Edirne",
+    "district": "İpsala",
+    "location": "İpsala-Keşan Karayolu 3. km No:283, İpsala, Edirne",
+    "phone": "+90 284 616 92 06",
+    "email": "iletisim@kayaciftligi.com.tr",
+    "website": "https://www.kayaciftligi.com.tr/",
+    "services": {
+      "tr": "Peynir, yoğurt, ayran ve diğer süt ürünleri üretimi.",
+      "en": "Cheese, yogurt, ayran and other dairy products manufacturing.",
+      "sr": "Proizvodnja sira, jogurta, ajrana i drugih mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kayaciftligi.com.tr/wp-content/uploads/uretim-tesisi-background.jpg"
+  },
+  {
+    "name": "Kınalı Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Isparta",
+    "district": "Gönen",
+    "location": "Süleyman Demirel OSB, Güneykent Beldesi, Baladız Mah. 106. Cad. No:10, Gönen, Isparta",
+    "phone": "+90 246 556 52 55",
+    "email": "info@kinalisut.com.tr",
+    "website": "https://kinalisut.com.tr/",
+    "services": {
+      "tr": "Klasik beyaz peynir ve yöresel süt ürünleri üretimi.",
+      "en": "Traditional white cheese and regional dairy products manufacturing.",
+      "sr": "Proizvodnja tradicionalnog belog sira i regionalnih mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kinalisut.com.tr/upload/galeri/uretim-tesislerimiz-1623323417-2.jpg"
+  },
+  {
+    "name": "Akfidan Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Alaaddinbey Mah. Taşlıpare Sok. No:69, Nilüfer, Bursa",
+    "phone": "+90 536 451 81 00",
+    "email": "info@akfidanpeyzaj.com.tr",
+    "website": "https://akfidanpeyzaj.com.tr/",
+    "services": {
+      "tr": "Peyzaj tasarımı, uygulama, sulama sistemleri ve bahçe bakımı.",
+      "en": "Landscape design, implementation, irrigation systems and garden maintenance.",
+      "sr": "Pejzažno projektovanje, izvođenje, sistemi navodnjavanja i održavanje vrtova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akfidanpeyzaj.com.tr/Resimler/9988266a61834deab8331349507e6e61.jpg"
+  },
+  {
+    "name": "Edremit Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Hamidiye Mah. 596. Sok. No:5/B, Edremit, Balıkesir",
+    "phone": "+90 532 410 47 75",
+    "email": "info@edremitpeyzaj.com.tr",
+    "website": "https://www.edremitpeyzaj.com.tr/",
+    "services": {
+      "tr": "Bahçe düzenleme, rulo çim, otomatik sulama, drenaj ve peyzaj projeleri.",
+      "en": "Landscaping, turf, automatic irrigation, drainage and landscape projects.",
+      "sr": "Uređenje vrtova, travni tepih, automatsko navodnjavanje, drenaža i pejzažni projekti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.edremitpeyzaj.com.tr/tema/genel/uploads/slider/edremitofis.jpg"
+  },
+  {
+    "name": "Ceytas İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Adana",
+    "district": "Çukurova",
+    "location": "Şambayadı, TOKİ 2. Etap, 25PG+X5, Çukurova, Adana",
+    "phone": "",
+    "email": "info@ceytasinsaat.com.tr",
+    "website": "https://ceytasinsaat.com.tr/",
+    "services": {
+      "tr": "Peyzaj ve çevre düzenleme, asfalt kaplama, altyapı ve sert zemin uygulamaları.",
+      "en": "Landscaping, asphalt paving, infrastructure and hardscape works.",
+      "sr": "Uređenje okoliša, asfaltiranje, infrastruktura i tvrde podloge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ceytasinsaat.com.tr/images/adana-saricam-landscape-1.jpg"
+  },
+  {
+    "name": "Güven Panjur",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Hacıyusufmescit Mah. Özkafa Sok. No:40/A-B, Aslım Sanayi Sitesi, Karatay, Konya",
+    "phone": "+90 332 342 52 24",
+    "email": "sales@guvenpanjur.com",
+    "website": "https://guvenpanjur.com.tr/",
+    "services": {
+      "tr": "Motorlu panjur, zip perde, otomatik kepenk ve gölgelendirme sistemleri.",
+      "en": "Motorized shutters, zip screens, automatic roller shutters and shading systems.",
+      "sr": "Motorne roletne, zip zavese, automatske roletne i sistemi za zasenčenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guvenpanjur.com.tr/upload/fotografgaleri/IMG_20210120_WA0034.jpg"
   }
 ]
