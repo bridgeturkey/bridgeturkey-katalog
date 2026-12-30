@@ -75787,5 +75787,177 @@
         "source": "https://asiselektronik.com.tr/"
       }
     ]
+  },
+  "altinkoy gida|altinkoy.com.tr": {
+    "kind": "product",
+    "source": "https://altinkoy.com.tr/Sayfa/1/Uretim",
+    "photos": [
+      {
+        "src": "https://altinkoy.com.tr/Admin/Pictures/0f6bd96f-73e4-4b5a-b00e-e1ee34e91ed34.jpg",
+        "source": "https://altinkoy.com.tr/Sayfa/1/Uretim"
+      },
+      {
+        "src": "https://altinkoy.com.tr/Admin/Pictures/6edf059b-b692-4d12-bf83-7f2fc4c940502.jpg",
+        "source": "https://altinkoy.com.tr/Sayfa/1/Uretim"
+      },
+      {
+        "src": "https://altinkoy.com.tr/Admin/Pictures/9cf3ddb0-e6fa-4e9b-b0a7-56fc5dfe95902.jpg",
+        "source": "https://altinkoy.com.tr/Sayfa/1/Uretim"
+      },
+      {
+        "src": "https://altinkoy.com.tr/Admin/Pictures/8b9843ed-6aba-478f-b9ba-125a8c80221b8.jpg",
+        "source": "https://altinkoy.com.tr/Sayfa/1/Uretim"
+      },
+      {
+        "src": "https://altinkoy.com.tr/Admin/Pictures/8f26f5ba-ce77-4152-9fce-d3fc3bcdf21a9.jpg",
+        "source": "https://altinkoy.com.tr/Sayfa/1/Uretim"
+      },
+      {
+        "src": "https://altinkoy.com.tr/Admin/Pictures/d8b11e69-d52e-41f0-ae7a-19b5965b08ca1.jpg",
+        "source": "https://altinkoy.com.tr/Sayfa/1/Uretim"
+      }
+    ]
+  },
+  "cayirova sut|cayirovasut.com": {
+    "kind": "product",
+    "source": "https://cayirovasut.com/tesislerimiz",
+    "photos": [
+      {
+        "src": "https://cayirovasut.com/fotogaleri/690cb7af0a831.webp",
+        "source": "https://cayirovasut.com/tesislerimiz"
+      },
+      {
+        "src": "https://cayirovasut.com/fotogaleri/690cb7a59139d.webp",
+        "source": "https://cayirovasut.com/tesislerimiz"
+      },
+      {
+        "src": "https://cayirovasut.com/fotogaleri/690cb7a811bc3.webp",
+        "source": "https://cayirovasut.com/tesislerimiz"
+      },
+      {
+        "src": "https://cayirovasut.com/fotogaleri/690cb7aa4d009.webp",
+        "source": "https://cayirovasut.com/tesislerimiz"
+      },
+      {
+        "src": "https://cayirovasut.com/fotogaleri/690cb7a267abf.webp",
+        "source": "https://cayirovasut.com/tesislerimiz"
+      },
+      {
+        "src": "https://cayirovasut.com/fotogaleri/690cb7b2b54ca.webp",
+        "source": "https://cayirovasut.com/tesislerimiz"
+      }
+    ]
+  },
+  "asas mobilya|asasmobilya.com.tr": {
+    "kind": "product",
+    "source": "https://asasmobilya.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://asasmobilya.com.tr/wp-content/uploads/2026/06/asas2-rs.jpg",
+        "source": "https://asasmobilya.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://asasmobilya.com.tr/wp-content/uploads/2026/06/asas1-rs.jpg",
+        "source": "https://asasmobilya.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "bigea mobilya|bigeakbaba.com": {
+    "kind": "project",
+    "source": "https://bigeakbaba.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://bigeakbaba.com/wp-content/uploads/2025/09/FUNDORA-RITIM-AVM-2.jpg",
+        "source": "https://bigeakbaba.com/projelerimiz/"
+      },
+      {
+        "src": "https://bigeakbaba.com/wp-content/uploads/2025/09/2-6-1200x900.jpg",
+        "source": "https://bigeakbaba.com/projelerimiz/"
+      },
+      {
+        "src": "https://bigeakbaba.com/wp-content/uploads/2025/09/FUNDORA-RITIM-AVM-22.jpg",
+        "source": "https://bigeakbaba.com/projelerimiz/"
+      },
+      {
+        "src": "https://bigeakbaba.com/wp-content/uploads/2025/09/OLIVIA-AVM-22-scaled.jpg",
+        "source": "https://bigeakbaba.com/projelerimiz/"
+      }
+    ]
+  },
+  "estdoor|estdoor.com": {
+    "kind": "product",
+    "source": "https://estdoor.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://estdoor.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-07-at-21.50.02.jpeg",
+        "source": "https://estdoor.com/hakkimizda/"
+      }
+    ]
+  },
+  "elatik mimarlik|elatikmimarlik.com": {
+    "kind": "project",
+    "source": "https://elatikmimarlik.com/portfolio/karaman-cavuspinar-koy-evi-projesi-u-planli-ranch-house-elatik-mimarlik/",
+    "photos": [
+      {
+        "src": "https://elatikmimarlik.com/wp-content/uploads/2026/10/karaman-cavuspinar-koy-evi-uygulama-01.webp.webp",
+        "source": "https://elatikmimarlik.com/portfolio/karaman-cavuspinar-koy-evi-projesi-u-planli-ranch-house-elatik-mimarlik/"
+      },
+      {
+        "src": "https://elatikmimarlik.com/wp-content/uploads/2026/10/karaman-u-planli-konut-uygulama-03.webp.webp",
+        "source": "https://elatikmimarlik.com/portfolio/karaman-cavuspinar-koy-evi-projesi-u-planli-ranch-house-elatik-mimarlik/"
+      },
+      {
+        "src": "https://elatikmimarlik.com/wp-content/uploads/2026/10/karaman-mustakil-ev-gercek-uygulama-04.webp.webp",
+        "source": "https://elatikmimarlik.com/portfolio/karaman-cavuspinar-koy-evi-projesi-u-planli-ranch-house-elatik-mimarlik/"
+      },
+      {
+        "src": "https://elatikmimarlik.com/wp-content/uploads/2026/10/karaman-cavuspinar-mustakil-ev-uygulama-06.webp.webp",
+        "source": "https://elatikmimarlik.com/portfolio/karaman-cavuspinar-koy-evi-projesi-u-planli-ranch-house-elatik-mimarlik/"
+      },
+      {
+        "src": "https://elatikmimarlik.com/wp-content/uploads/2026/10/karaman-cavuspinar-koy-evi-uygulama-02.webp.webp",
+        "source": "https://elatikmimarlik.com/#projeler-mimari-projeler"
+      }
+    ]
+  },
+  "aka peyzaj|akapeyzaj.com": {
+    "kind": "project",
+    "source": "https://akapeyzaj.com/galeri",
+    "photos": [
+      {
+        "src": "https://akapeyzaj.eleganzaajans.com.tr/img/galeri/e73cf12e92ee82af8a10.png",
+        "source": "https://akapeyzaj.com/galeri"
+      },
+      {
+        "src": "https://akapeyzaj.eleganzaajans.com.tr/img/galeri/8915977a2446efb02ea8.png",
+        "source": "https://akapeyzaj.com/galeri"
+      },
+      {
+        "src": "https://akapeyzaj.eleganzaajans.com.tr/img/galeri/89cf846473b05368fc6c.png",
+        "source": "https://akapeyzaj.com/galeri"
+      },
+      {
+        "src": "https://akapeyzaj.eleganzaajans.com.tr/img/galeri/d9fc456b7159100454d1.png",
+        "source": "https://akapeyzaj.com/galeri"
+      },
+      {
+        "src": "https://akapeyzaj.eleganzaajans.com.tr/img/galeri/b2806a19a7438cbc9652.png",
+        "source": "https://akapeyzaj.com/galeri"
+      },
+      {
+        "src": "https://akapeyzaj.eleganzaajans.com.tr/img/galeri/381c3ea5fe15985d8b36.png",
+        "source": "https://akapeyzaj.com/galeri"
+      }
+    ]
+  },
+  "elizanlife mobilya|elizanlife.com": {
+    "kind": "product",
+    "source": "https://www.elizanlife.com/tr/kurumsal",
+    "photos": [
+      {
+        "src": "https://www.elizanlife.com/images/kurumsal.jpg",
+        "source": "https://www.elizanlife.com/tr/kurumsal"
+      }
+    ]
   }
 }

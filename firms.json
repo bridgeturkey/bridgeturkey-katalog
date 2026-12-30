@@ -64109,5 +64109,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://asiselektronik.com.tr/wp-content/uploads/2026/09/IMG_20260922_094551-scaled-e1790594463535.jpg"
+  },
+  {
+    "name": "Altınköy Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Aydın",
+    "district": "Germencik",
+    "location": "Gümüşyeniköy Mah. 1002. Cad. No:4, Ortaklar OSB, Germencik, Aydın",
+    "phone": "+90 256 577 32 67",
+    "email": "info@altinkoy.com.tr",
+    "website": "https://altinkoy.com.tr/",
+    "services": {
+      "tr": "Peynir ve süt ürünleri üretimi.",
+      "en": "Manufacturing of cheese and dairy products.",
+      "sr": "Proizvodnja sira i mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://altinkoy.com.tr/Admin/Pictures/0f6bd96f-73e4-4b5a-b00e-e1ee34e91ed34.jpg"
+  },
+  {
+    "name": "Çayırova Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "Sanayi Mah. Fevzi Çakmak Cad. No:11/A, İzmit, Kocaeli",
+    "phone": "444 21 87",
+    "email": "bilgi@cayirovasut.com",
+    "website": "https://cayirovasut.com/",
+    "services": {
+      "tr": "Süt ve süt ürünleri üretimi ve dağıtımı.",
+      "en": "Dairy product manufacturing and distribution.",
+      "sr": "Proizvodnja i distribucija mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cayirovasut.com/fotogaleri/690cb7af0a831.webp"
+  },
+  {
+    "name": "Asaş Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Ankara",
+    "district": "Altındağ",
+    "location": "Önder Mah. Karacakaya Cad. No:157, Siteler, Altındağ, Ankara",
+    "phone": "+90 312 350 02 06",
+    "email": "info@asasmobilya.com.tr",
+    "website": "https://asasmobilya.com.tr/",
+    "services": {
+      "tr": "Koltuk, yemek ve yatak odası takımları.",
+      "en": "Sofas, dining and bedroom furniture.",
+      "sr": "Sofe, nameštaj za trpezarije i spavaće sobe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asasmobilya.com.tr/wp-content/uploads/2026/06/asas2-rs.jpg"
+  },
+  {
+    "name": "Bigea Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Akçaburgaz Mah. 1585. Sok. No:2, TEM34 İş Merkezi B2 Blok No:35, Esenyurt, İstanbul",
+    "phone": "+90 535 715 09 88",
+    "email": "siparis@bigeakbaba.com",
+    "website": "https://bigeakbaba.com/",
+    "services": {
+      "tr": "Mobilya koleksiyonları ve iç mekân proje uygulamaları.",
+      "en": "Furniture collections and interior project fit-outs.",
+      "sr": "Kolekcije nameštaja i realizacija enterijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bigeakbaba.com/wp-content/uploads/2025/09/FUNDORA-RITIM-AVM-2.jpg"
+  },
+  {
+    "name": "Estdoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Şanlıurfa",
+    "district": "Eyyübiye",
+    "location": "Koçören Mah. 2. OSB, 221. Cad. No:16, Eyyübiye, Şanlıurfa",
+    "phone": "+90 536 511 88 43",
+    "email": "info@estdoor.com",
+    "website": "https://estdoor.com/",
+    "services": {
+      "tr": "Kompozit, PVC ve MDF iç mekân kapısı üretimi.",
+      "en": "Composite, PVC and MDF interior door manufacturing.",
+      "sr": "Proizvodnja kompozitnih, PVC i MDF unutrašnjih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://estdoor.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-07-at-21.50.02.jpeg"
+  },
+  {
+    "name": "Elatik Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Mansurdede Mah. Atatürk Blv. 72. Sok. Kat:4, Merkez, Karaman",
+    "phone": "+90 553 428 97 46",
+    "email": "elatik0kerem@gmail.com",
+    "website": "https://elatikmimarlik.com/",
+    "services": {
+      "tr": "Mimari proje, iç mimari, inşaat takibi ve tadilat.",
+      "en": "Architecture, interior design, construction supervision and renovation.",
+      "sr": "Arhitektura, dizajn enterijera, nadzor gradnje i renoviranje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elatikmimarlik.com/wp-content/uploads/2026/10/karaman-cavuspinar-koy-evi-uygulama-01.webp.webp"
+  },
+  {
+    "name": "Aka Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Arifbey Mah. Emek Sok. No:60, Arifiye, Sakarya",
+    "phone": "+90 532 059 25 54",
+    "email": "info@akapeyzaj.com",
+    "website": "https://akapeyzaj.com/",
+    "services": {
+      "tr": "Peyzaj projelendirme, uygulama ve bitki temini.",
+      "en": "Landscape design, implementation and plant supply.",
+      "sr": "Projektovanje i izvođenje pejzaža i snabdevanje biljkama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akapeyzaj.eleganzaajans.com.tr/img/galeri/e73cf12e92ee82af8a10.png"
+  },
+  {
+    "name": "Elizanlife Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 43. Cad. No:34, Melikgazi, Kayseri",
+    "phone": "+90 352 321 45 10",
+    "email": "info@elizanlife.com",
+    "website": "https://www.elizanlife.com/",
+    "services": {
+      "tr": "Koltuk takımları ve modüler oturma grupları.",
+      "en": "Sofa sets and modular seating.",
+      "sr": "Garniture i modularni nameštaj za sedenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.elizanlife.com/images/kurumsal.jpg"
   }
 ]
