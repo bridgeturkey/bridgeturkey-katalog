@@ -77622,24 +77622,6 @@
       }
     ]
   },
-  "mek tekstil|mektekstil.com.tr": {
-    "kind": "project",
-    "source": "https://mektekstil.com.tr/uretim/",
-    "photos": [
-      {
-        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Boya-e1720546397552-465747191-e1720547960217-1200x800.jpg",
-        "source": "https://mektekstil.com.tr/uretim/"
-      },
-      {
-        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Apre-e1720546334663-127594736-e1720547987451-1200x800.jpg",
-        "source": "https://mektekstil.com.tr/uretim/"
-      },
-      {
-        "src": "https://mektekstil.com.tr/wp-content/uploads/2024/07/Orgu-e1720546367983-3697380519-e1720547982155-1200x800.jpg",
-        "source": "https://mektekstil.com.tr/uretim/"
-      }
-    ]
-  },
   "orak plastik|orakplastik.com": {
     "kind": "product",
     "source": "https://www.orakplastik.com/galeri",
