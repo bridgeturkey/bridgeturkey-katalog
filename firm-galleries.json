@@ -74777,5 +74777,121 @@
         "source": "https://www.jokerdoor.com/jokerdoor-hakkimizda.html"
       }
     ]
+  },
+  "buhari mimarlik|buharimimarlik.com": {
+    "kind": "project",
+    "source": "https://buharimimarlik.com/projeler.html",
+    "photos": [
+      {
+        "src": "https://buharimimarlik.com/img/projeler/pamukkale-zeytinkoy-ikiz-villa/02.webp",
+        "source": "https://buharimimarlik.com/projeler.html"
+      },
+      {
+        "src": "https://buharimimarlik.com/img/referanslar/preview-real/sultanbedir-1-thumb.webp",
+        "source": "https://buharimimarlik.com/referanslar.html"
+      }
+    ]
+  },
+  "kozal insaat ve mimarlik|kozalinsaat.com": {
+    "kind": "project",
+    "source": "https://kozalinsaat.com/projeler/5",
+    "photos": [
+      {
+        "src": "https://kozalinsaat.com/uploads/1789301328942-WhatsApp_Image_2026-09-13_at_15.04.59.jpeg",
+        "source": "https://kozalinsaat.com/projeler/5"
+      }
+    ]
+  },
+  "emge elektro mekanik|emge.com.tr": {
+    "kind": "product",
+    "source": "https://www.emge.com.tr/hakkimizda-icerik-14",
+    "photos": [
+      {
+        "src": "https://www.emge.com.tr/content/upload/attached-files/smd-dizgi-makinesi-20190320090219.jpg?width=800&height=500&mode=crop",
+        "source": "https://www.emge.com.tr/hakkimizda-icerik-14"
+      },
+      {
+        "src": "https://www.emge.com.tr/content/upload/attached-files/plastik-enjeksiyon-20190320090220.jpg?width=800&height=500&mode=crop",
+        "source": "https://www.emge.com.tr/hakkimizda-icerik-14"
+      },
+      {
+        "src": "https://www.emge.com.tr/content/upload/attached-files/talasli-imalat4-20190320090220.jpg?width=800&height=500&mode=crop",
+        "source": "https://www.emge.com.tr/hakkimizda-icerik-14"
+      }
+    ]
+  },
+  "arhan grup|arhangrup.com.tr": {
+    "kind": "product",
+    "source": "https://arhangrup.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://arhangrup.com.tr/wp-content/uploads/2022/11/0000_DSC09996.jpg",
+        "source": "https://arhangrup.com.tr/galeri/"
+      },
+      {
+        "src": "https://arhangrup.com.tr/wp-content/uploads/2022/11/0008_DSC00258.jpg",
+        "source": "https://arhangrup.com.tr/galeri/"
+      },
+      {
+        "src": "https://arhangrup.com.tr/wp-content/uploads/2022/11/0010_DSC00242.jpg",
+        "source": "https://arhangrup.com.tr/galeri/"
+      },
+      {
+        "src": "https://arhangrup.com.tr/wp-content/uploads/2022/11/0014_DSC00211.jpg",
+        "source": "https://arhangrup.com.tr/galeri/"
+      },
+      {
+        "src": "https://arhangrup.com.tr/wp-content/uploads/2022/11/insankaynaklari-1.jpg",
+        "source": "https://arhangrup.com.tr/galeri/"
+      },
+      {
+        "src": "https://arhangrup.com.tr/wp-content/uploads/2022/11/0021_DSC00167.jpg",
+        "source": "https://arhangrup.com.tr/galeri/"
+      }
+    ]
+  },
+  "atlas sunger|atlassunger.com": {
+    "kind": "product",
+    "source": "https://atlassunger.com/",
+    "photos": [
+      {
+        "src": "https://atlassunger.com/haberler/sunger-kesimi.jpg",
+        "source": "https://atlassunger.com/"
+      },
+      {
+        "src": "https://atlassunger.com/haberler/yeni-binamiz.jpg",
+        "source": "https://atlassunger.com/"
+      }
+    ]
+  },
+  "birlik lojistik|birliklojistik.com": {
+    "kind": "project",
+    "source": "https://birliklojistik.com/filomuz.html",
+    "photos": [
+      {
+        "src": "https://birliklojistik.com/proje/filomuz/06.jpg",
+        "source": "https://birliklojistik.com/filomuz.html"
+      },
+      {
+        "src": "https://birliklojistik.com/proje/filomuz/05.jpg",
+        "source": "https://birliklojistik.com/filomuz.html"
+      },
+      {
+        "src": "https://birliklojistik.com/proje/filomuz/07.jpg",
+        "source": "https://birliklojistik.com/filomuz.html"
+      },
+      {
+        "src": "https://birliklojistik.com/proje/filomuz/09.jpg",
+        "source": "https://birliklojistik.com/filomuz.html"
+      },
+      {
+        "src": "https://birliklojistik.com/proje/filomuz/14.jpg",
+        "source": "https://birliklojistik.com/filomuz.html"
+      },
+      {
+        "src": "https://birliklojistik.com/proje/home/01.jpg",
+        "source": "https://birliklojistik.com/"
+      }
+    ]
   }
 }

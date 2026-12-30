@@ -63249,5 +63249,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.jokerdoor.com/otomatik-kapi/otomatik-kapi.jpg"
+  },
+  {
+    "name": "Buhari Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Şemikler Mah. 3047/2 Sok. No:7 K:2 D:4, Merkezefendi, Denizli",
+    "phone": "+90 544 806 04 18",
+    "email": "info@buharimimarlik.com",
+    "website": "https://buharimimarlik.com/",
+    "services": {
+      "tr": "Mimari ve iç mimari tasarım, ruhsat projeleri ve uygulama takibi.",
+      "en": "Architectural and interior design, permit projects and implementation supervision.",
+      "sr": "Arhitektonsko i unutrašnje projektovanje, projekti za dozvole i praćenje izvođenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://buharimimarlik.com/img/projeler/pamukkale-zeytinkoy-ikiz-villa/02.webp"
+  },
+  {
+    "name": "Kozal İnşaat ve Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Samsun",
+    "district": "Atakum",
+    "location": "Körfez Mah. Toplu Konut Blv. No:93/A, Atakum, Samsun",
+    "phone": "+90 534 652 52 80",
+    "email": "info@kozalinsaat.com.tr",
+    "website": "https://kozalinsaat.com/",
+    "services": {
+      "tr": "Mimari tasarım, konut projeleri ve iç mekân uygulamaları.",
+      "en": "Architectural design, residential projects and interior fit-outs.",
+      "sr": "Arhitektonsko projektovanje, stambeni projekti i uređenje enterijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kozalinsaat.com/uploads/1789301328942-WhatsApp_Image_2026-09-13_at_15.04.59.jpeg"
+  },
+  {
+    "name": "Emge Elektro Mekanik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "HAB OSB Mah. G6 Cad. No:1/2, Kahramankazan, Ankara",
+    "phone": "+90 312 354 92 71",
+    "email": "satis@emge.com.tr",
+    "website": "https://www.emge.com.tr/",
+    "services": {
+      "tr": "Elektromekanik ürünler, elektronik kart dizgi ve endüstriyel parça imalatı.",
+      "en": "Electromechanical products, electronic board assembly and industrial parts manufacturing.",
+      "sr": "Elektromehanički proizvodi, montaža elektronskih ploča i proizvodnja industrijskih delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emge.com.tr/content/upload/attached-files/smd-dizgi-makinesi-20190320090219.jpg?width=800&height=500&mode=crop"
+  },
+  {
+    "name": "Arhan Grup",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "İstanbul Anadolu Yakası OSB 1. Sok. No:14, Tuzla, İstanbul",
+    "phone": "+90 216 593 13 01",
+    "email": "info@arhangrup.com.tr",
+    "website": "https://arhangrup.com.tr/",
+    "services": {
+      "tr": "Talaşlı imalat, metal ve plastik kalıp üretimi ve montaj.",
+      "en": "Machining, metal and plastic mould production and assembly.",
+      "sr": "Mašinska obrada, proizvodnja metalnih i plastičnih kalupa i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://arhangrup.com.tr/wp-content/uploads/2022/11/0000_DSC09996.jpg"
+  },
+  {
+    "name": "Atlas Sünger",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kırıkkale",
+    "district": "Yahşihan",
+    "location": "Kırıkkale OSB 6. Cad. No:2, Yahşihan, Kırıkkale",
+    "phone": "+90 530 678 90 88",
+    "email": "info@atlassunger.com",
+    "website": "https://atlassunger.com/",
+    "services": {
+      "tr": "Sünger üretimi ve kesimi, mobilya döşeme malzemeleri tedariki.",
+      "en": "Foam production and cutting, furniture upholstery material supply.",
+      "sr": "Proizvodnja i sečenje sunđera i snabdevanje materijalom za tapaciranje nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atlassunger.com/haberler/sunger-kesimi.jpg"
+  },
+  {
+    "name": "Birlik Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kocaeli",
+    "district": "Körfez",
+    "location": "Şirinyalı Mah. Karayolu Üzeri Üçevler Mevkii, Hereke, Körfez, Kocaeli",
+    "phone": "+90 262 528 24 45",
+    "email": "info@birliklojistik.com",
+    "website": "https://birliklojistik.com/",
+    "services": {
+      "tr": "Sıvı, likit ve dökme yüklerin karayoluyla taşınması.",
+      "en": "Road transportation of liquid and bulk cargo.",
+      "sr": "Drumski prevoz tečnog i rasutog tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://birliklojistik.com/proje/filomuz/06.jpg"
   }
 ]
