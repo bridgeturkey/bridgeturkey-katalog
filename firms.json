@@ -62949,5 +62949,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://hes.com.tr/assets/images/temp/makara_uretim_tesisi.png"
+  },
+  {
+    "name": "Gentinox Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Gazimuhtarpaşa Blv. No:52/D, Şehitkamil, Gaziantep",
+    "phone": "+90 342 323 20 50",
+    "email": "info@gentinox.com.tr",
+    "website": "https://www.gentinox.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak projeleri, soğutma ve profesyonel mutfak ekipmanları.",
+      "en": "Commercial kitchen projects, refrigeration and professional kitchen equipment.",
+      "sr": "Projekti profesionalnih kuhinja, rashladna i ugostiteljska oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gentinox.com.tr/wp-content/uploads/2016/07/ELECTROLUX-49-640x480_c.png"
+  },
+  {
+    "name": "Yağmur Reklam Tabela",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Yenikent Mah. 665. Sok. No:25/A, Esenyurt, İstanbul",
+    "phone": "+90 212 890 72 28",
+    "email": "info@yagmurreklamtabela.com.tr",
+    "website": "https://yagmurreklamtabela.com.tr/",
+    "services": {
+      "tr": "Işıklı tabela, kutu harf, dijital baskı ve tabela uygulamaları.",
+      "en": "Illuminated signage, channel letters, digital printing and sign installation.",
+      "sr": "Svetleće reklame, reljefna slova, digitalna štampa i montaža reklama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yagmurreklamtabela.com.tr/uploads/wp/2024/01/whatsapp-image-2024-01-12-at-001829.jpeg"
+  },
+  {
+    "name": "Ak Gıda · İçim",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 5. Cad., Merkez, Karaman",
+    "phone": "+90 338 224 16 00",
+    "email": "info@tr.lactalis.com",
+    "website": "https://www.akgida.com.tr/",
+    "services": {
+      "tr": "Süt, yoğurt, peynir ve diğer süt ürünleri üretimi.",
+      "en": "Milk, yoghurt, cheese and other dairy products.",
+      "sr": "Proizvodnja mleka, jogurta, sireva i drugih mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akgida.com.tr/wp-content/uploads/2023/10/karaman.jpg"
+  },
+  {
+    "name": "Emiroğlu Bakliyat",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Niğde",
+    "district": "Merkez",
+    "location": "Kayseri Yolu Üzeri 7. km, Aktaş Kavşağı, Merkez, Niğde",
+    "phone": "+90 388 237 54 09",
+    "email": "emiroglu_bakliyat51@hotmail.com.tr",
+    "website": "https://www.emiroglubakliyat.com.tr/",
+    "services": {
+      "tr": "Fasulye, barbunya, nohut ve yeşil mercimek işleme ve tedariki.",
+      "en": "Processing and supply of beans, chickpeas and green lentils.",
+      "sr": "Prerada i snabdevanje pasuljem, leblebijama i zelenim sočivom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.emiroglubakliyat.com.tr/wp-content/uploads/2015/11/services1-768x384.jpg"
+  },
+  {
+    "name": "Kartaş Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Kerimbey Mah. Organize Sanayi Blv. No:36, Tekkeköy, Samsun",
+    "phone": "+90 362 266 78 92",
+    "email": "operasyon@kartasnakliyat.com.tr",
+    "website": "https://kartasnakliyat.com.tr/",
+    "services": {
+      "tr": "Yurt içi ambar nakliyesi, parsiyel taşımacılık ve depolama.",
+      "en": "Domestic freight consolidation, groupage transport and warehousing.",
+      "sr": "Domaći zbirni transport, prevoz parcijalnih pošiljki i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kartasnakliyat.com.tr/img/galeri/genel/3.jpg"
+  },
+  {
+    "name": "İlker Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Beyoğlu",
+    "location": "Bankalar Cad. No:3/B, Karaköy, Beyoğlu, İstanbul",
+    "phone": "+90 212 245 45 00",
+    "email": "info@ilker.com.tr",
+    "website": "https://ilker.com.tr/",
+    "services": {
+      "tr": "LED aydınlatma bileşenleri, şerit LED ve güç kaynakları tedariki.",
+      "en": "Supply of LED lighting components, LED strips and power supplies.",
+      "sr": "Snabdevanje LED komponentama, LED trakama i napajanjima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ilker.com.tr/storage/sahneli-1796046573frMpn.jpg"
+  },
+  {
+    "name": "iOWA LED · Teka Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Balıkesir",
+    "district": "Dursunbey",
+    "location": "Dursunbey OSB 3 Nolu Sok. No:8, Dursunbey, Balıkesir",
+    "phone": "+90 266 502 06 14",
+    "email": "",
+    "website": "https://iowaled.com.tr/",
+    "services": {
+      "tr": "LED projektör ve LED aydınlatma ürünleri üretimi.",
+      "en": "Manufacture of LED floodlights and lighting products.",
+      "sr": "Proizvodnja LED reflektora i proizvoda za osvetljenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://iowaled.com.tr/wp-content/uploads/2026/12/17-1024x791.jpg"
+  },
+  {
+    "name": "Vip Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Fatih",
+    "location": "Cerrahpaşa Mah. Etyemez Tekke Sok. Merih İş Mrk. No:45 D/120, Kocamustafapaşa, Fatih, İstanbul",
+    "phone": "+90 212 586 04 66",
+    "email": "info@vipmedikal.com.tr",
+    "website": "https://vipmedikal.com.tr/",
+    "services": {
+      "tr": "Hastane sarf malzemeleri, solunum ve ortopedi ürünleri tedariki.",
+      "en": "Supply of hospital consumables, respiratory and orthopaedic products.",
+      "sr": "Snabdevanje bolničkim potrošnim materijalom, respiratornim i ortopedskim proizvodima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://vipmedikal.com.tr/images/used/AnasayfaVIP.jpg"
+  },
+  {
+    "name": "Sentora Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Altınova Mah. Fuar Cad. Buttim İş Mrk. E Blok Kat:5 No:5224, Osmangazi, Bursa",
+    "phone": "+90 224 211 06 36",
+    "email": "info@sentora.com.tr",
+    "website": "https://sentora.com.tr/",
+    "services": {
+      "tr": "Üretim takibi, kalite, envanter ve tedarikçi yönetimi yazılımları.",
+      "en": "Production tracking, quality, inventory and supplier management software.",
+      "sr": "Softver za praćenje proizvodnje, kvalitet, zalihe i upravljanje dobavljačima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sentora.com.tr/assets/img/portfolio/kanban_2.png"
   }
 ]
