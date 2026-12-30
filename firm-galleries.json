@@ -76580,24 +76580,6 @@
       }
     ]
   },
-  "adea tekstil|adeatekstil.com": {
-    "kind": "project",
-    "source": "https://adeatekstil.com/",
-    "photos": [
-      {
-        "src": "https://adeatekstil.com/wp-content/uploads/2026/11/adea-hometex-istanbul-visitors-06-full.jpg",
-        "source": "https://adeatekstil.com/"
-      },
-      {
-        "src": "https://adeatekstil.com/wp-content/uploads/2026/11/adea-china-turkiye-pavilion-02-full.jpg",
-        "source": "https://adeatekstil.com/"
-      },
-      {
-        "src": "https://adeatekstil.com/wp-content/uploads/2026/11/adea-heimtextil-germany-collection-05-full.jpg",
-        "source": "https://adeatekstil.com/"
-      }
-    ]
-  },
   "plastika plastik ve kalip|plastika.com.tr": {
     "kind": "project",
     "source": "https://plastika.com.tr/foto-galeri",
@@ -76617,20 +76599,6 @@
       {
         "src": "https://plastika.com.tr/upload/galeri/5.webp?ver=1774800196",
         "source": "https://plastika.com.tr/foto-galeri"
-      }
-    ]
-  },
-  "etien enerji|etien.com.tr": {
-    "kind": "project",
-    "source": "https://etien.com.tr/",
-    "photos": [
-      {
-        "src": "https://etien.com.tr/upload/sayfa/65d4c58e84739.jpg",
-        "source": "https://etien.com.tr/"
-      },
-      {
-        "src": "https://etien.com.tr/upload/sayfa/65d4c6f25298f.jpg",
-        "source": "https://etien.com.tr/"
       }
     ]
   },
