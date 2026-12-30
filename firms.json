@@ -65209,5 +65209,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://solinox.com.tr/wp-content/uploads/2025/10/Slider-04-v2-1280x540.webp"
+  },
+  {
+    "name": "Canozan Pano",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "29 Ekim Mah. 327 Sok. No:4, Torbalı, İzmir",
+    "phone": "+90 232 853 75 22",
+    "email": "info@canozanpano.com.tr",
+    "website": "https://canozanpano.com.tr/",
+    "services": {
+      "tr": "Elektrik dağıtım ve kumanda panoları, pano kabinleri üretimi.",
+      "en": "Manufacture of electrical distribution and control panels and cabinets.",
+      "sr": "Proizvodnja elektrodistributivnih i upravljačkih ormara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canozanpano.com.tr/upl/2018910113527622.jpg"
+  },
+  {
+    "name": "Aydın Elektrik · İnegöl",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Kemalpaşa Mah. Mahmut Esatbey Cad. No:201, İnegöl, Bursa",
+    "phone": "+90 224 713 50 02",
+    "email": "info@ae16.net",
+    "website": "https://www.aydinelektrik.com.tr/",
+    "services": {
+      "tr": "Elektrik tesisatı, pano montajı ve ticari aydınlatma uygulamaları.",
+      "en": "Electrical installations, panel installation and commercial lighting projects.",
+      "sr": "Elektroinstalacije, ugradnja razvodnih ormara i komercijalno osvetljenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aydinelektrik.com.tr/assets/galeri/WhatsApp%20Image%202026-07-31%20at%2001.09.47.jpeg"
+  },
+  {
+    "name": "Beyper İplik · Öztutuş Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Kestel",
+    "location": "Ahmet Vefik Paşa Mah. Gürsoy Cad. No:4, Kestel OSB, Kestel, Bursa",
+    "phone": "+90 224 372 02 75",
+    "email": "info@beyper.net",
+    "website": "https://beyper.net/",
+    "services": {
+      "tr": "İplik ve iplik büküm üretimi.",
+      "en": "Yarn production and twisting.",
+      "sr": "Proizvodnja i upredanje prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://beyper.net/resimler/827-quality-yarns-br-carefully-woven-br-span-fabrics.-span.webp"
+  },
+  {
+    "name": "Özbek Transport",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Hamidiye Mah. Atatürk Cad. Erku Apt. No:78/5, Akdeniz, Mersin",
+    "phone": "+90 324 231 11 96",
+    "email": "info@ozbektransport.com",
+    "website": "https://ozbektransport.com/",
+    "services": {
+      "tr": "Uluslararası karayolu, frigo ve proje taşımacılığı.",
+      "en": "International road freight, refrigerated and project transport.",
+      "sr": "Međunarodni drumski, hladnjačarski i projektni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozbektransport.com/wp-content/uploads/2024/03/ozbektransport-road-2.webp"
+  },
+  {
+    "name": "Trans Matur Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Kültür Mah. İ. İnönü Blv. Altın Anahtar Apt. D Blok Kat:9 No:27, Akdeniz, Mersin",
+    "phone": "+90 546 645 45 21",
+    "email": "transmatur@hotmail.com",
+    "website": "https://transmatur.net/",
+    "services": {
+      "tr": "Karayolu taşımacılığı ve lojistik hizmetleri.",
+      "en": "Road transport and logistics services.",
+      "sr": "Drumski transport i logističke usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://transmatur.net/uploads/galeri-1708679702-1655332313.JPG"
+  },
+  {
+    "name": "Serhan İlçe Ferforje",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Ostim 32. Sok. No:12/F, Yenimahalle, Ankara",
+    "phone": "+90 533 467 41 42",
+    "email": "info@serhanilce.com",
+    "website": "https://www.serhanilce.com/",
+    "services": {
+      "tr": "Ferforje bahçe, bina ve garaj kapıları ile korkuluk imalatı.",
+      "en": "Wrought iron garden, building and garage gates and railings.",
+      "sr": "Proizvodnja kapija, vrata i ograda od kovanog gvožđa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.serhanilce.com/resimler/galeri1/galeri_25.jpeg"
+  },
+  {
+    "name": "Bilter Terazi Otomasyon",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. 10761 Sok. No:2R, Atiker 2 Sanayi Sitesi, Karatay, Konya",
+    "phone": "+90 332 237 68 15",
+    "email": "bilter@bilter.com.tr",
+    "website": "https://bilter.com.tr/",
+    "services": {
+      "tr": "Elektronik tartım terazileri, basküller ve kantar sistemleri.",
+      "en": "Electronic scales, weighing platforms and weighing systems.",
+      "sr": "Elektronske vage, platforme i sistemi za merenje težine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bilter.com.tr/storage/fotograflar/bilter-fotograf-ana-sayfa.jpg"
   }
 ]
