@@ -68089,5 +68089,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.asmazahsap.com/assets/uploads/2020/09/Le_Meridien_Bodrum_50.jpg"
+  },
+  {
+    "name": "Nevzat Kahraman Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Sarayaltı Mah. Şehit Nevzat Yıldız Sok. No:9/A, Merkez, Uşak",
+    "phone": "+90 276 227 20 20",
+    "email": "nevzatkahramantekstil@hotmail.com",
+    "website": "https://nevzatkahraman.com/",
+    "services": {
+      "tr": "Yünlü, pamuk ve polyester rejenere iplik ve tekstil ürünleri.",
+      "en": "Recycled wool, cotton and polyester yarns and textile products.",
+      "sr": "Reciklirano vuneno, pamučno i poliestersko predivo i tekstilni proizvodi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nevzatkahraman.com/assets/photo/elm_resimleri/b17a989c6b273ed.jpg"
+  },
+  {
+    "name": "Uzman Grup Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Trabzon",
+    "district": "Ortahisar",
+    "location": "Akoluk Mah. Akoluk Küme Evleri No:8/2C, Ortahisar, Trabzon",
+    "phone": "+90 462 334 09 00",
+    "email": "uzman@uzmanelektriktasarim.com",
+    "website": "https://uzmanelektriktasarim.com/",
+    "services": {
+      "tr": "Elektrik tesisatı, aydınlatma ve yapı elektrifikasyon projeleri.",
+      "en": "Electrical installations, lighting and building electrification projects.",
+      "sr": "Elektroinstalacije, rasveta i elektrifikacija objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://uzmanelektriktasarim.com/Management/Resource/Photos/Large/Trabzon_Selcuk_Aydin_Saglikli_Yasam_Merkezi_979.jpg"
+  },
+  {
+    "name": "AKN Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "İnönü Mah. Muammer Aksoy Cad. Nivo İstanbul A Blok, Bağımsız Bölüm 262, Zemin Kat, Küçükçekmece, İstanbul",
+    "phone": "+90 532 428 24 05",
+    "email": "info@aknmimarlik.com.tr",
+    "website": "https://aknmimarlik.com.tr/",
+    "services": {
+      "tr": "Ticari mekânlar için mimari tasarım, iç mekân uygulaması ve proje yönetimi.",
+      "en": "Architectural design, interior fit-out and project management for commercial spaces.",
+      "sr": "Arhitektonsko projektovanje, uređenje enterijera i upravljanje projektima poslovnih prostora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aknmimarlik.com.tr/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-18-at-17.10.24.jpeg"
+  },
+  {
+    "name": "BayiData · Netsystem Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Macunköy, 209. Cad. No:15, Yenimahalle, Ankara",
+    "phone": "+90 850 346 55 49",
+    "email": "info@bayidata.com",
+    "website": "https://bayidata.com/",
+    "services": {
+      "tr": "B2B bayi yönetimi, stok ve depo yazılımı, pazaryeri entegrasyonları.",
+      "en": "B2B dealer management, inventory and warehouse software, marketplace integrations.",
+      "sr": "B2B upravljanje distributerima, softver za zalihe i skladišta, integracija platformi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bayidata.com/gorsel/ekran-genel.webp"
   }
 ]

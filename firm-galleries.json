@@ -80333,5 +80333,101 @@
         "source": "https://www.asmazahsap.com/uygulamalarimiz/acikhava-sinifi/"
       }
     ]
+  },
+  "nevzat kahraman tekstil|nevzatkahraman.com": {
+    "kind": "facility",
+    "source": "https://nevzatkahraman.com/galeri/",
+    "photos": [
+      {
+        "src": "https://nevzatkahraman.com/assets/photo/elm_resimleri/b17a989c6b273ed.jpg",
+        "source": "https://nevzatkahraman.com/galeri/"
+      },
+      {
+        "src": "https://nevzatkahraman.com/assets/photo/elm_resimleri/cbcd377ff9d9699.jpg",
+        "source": "https://nevzatkahraman.com/galeri/"
+      },
+      {
+        "src": "https://nevzatkahraman.com/assets/photo/elm_resimleri/428066c00f83c55.jpg",
+        "source": "https://nevzatkahraman.com/galeri/"
+      },
+      {
+        "src": "https://nevzatkahraman.com/assets/photo/elm_resimleri/d41ee2aa68b16f9.jpg",
+        "source": "https://nevzatkahraman.com/galeri/"
+      },
+      {
+        "src": "https://nevzatkahraman.com/assets/photo/elm_resimleri/57ceaaf91bd95d1.jpg",
+        "source": "https://nevzatkahraman.com/galeri/"
+      },
+      {
+        "src": "https://nevzatkahraman.com/assets/photo/elm_resimleri/581a3abbb2ea151.jpg",
+        "source": "https://nevzatkahraman.com/"
+      }
+    ]
+  },
+  "uzman grup elektrik|uzmanelektriktasarim.com": {
+    "kind": "project",
+    "source": "https://uzmanelektriktasarim.com/referanslarimiz",
+    "photos": [
+      {
+        "src": "https://uzmanelektriktasarim.com/Management/Resource/Photos/Large/Trabzon_Selcuk_Aydin_Saglikli_Yasam_Merkezi_979.jpg",
+        "source": "https://uzmanelektriktasarim.com/referanslarimiz"
+      },
+      {
+        "src": "https://uzmanelektriktasarim.com/Management/Resource/Photos/Large/Ardesen_Marie_Blu_Hotel_991.jpg",
+        "source": "https://uzmanelektriktasarim.com/referanslarimiz"
+      },
+      {
+        "src": "https://uzmanelektriktasarim.com/Management/Resource/Photos/Large/Bim_caglayan_Depo_Ek_Bina_%281000_m2%29_972.jpg",
+        "source": "https://uzmanelektriktasarim.com/referanslarimiz"
+      },
+      {
+        "src": "https://uzmanelektriktasarim.com/Management/Resource/Photos/Large/Akcaabat_Platana_Suite_Hotel_988.jpg",
+        "source": "https://uzmanelektriktasarim.com/referanslarimiz"
+      },
+      {
+        "src": "https://uzmanelektriktasarim.com/Management/Resource/Photos/Large/Trabzon_Nil_Suite_Hotel_989.jpg",
+        "source": "https://uzmanelektriktasarim.com/referanslarimiz"
+      }
+    ]
+  },
+  "akn mimarlik|aknmimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://aknmimarlik.com.tr/projelerimiz/yozgat-yimpas-avm-madame-coco/",
+    "photos": [
+      {
+        "src": "https://aknmimarlik.com.tr/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-18-at-17.10.24.jpeg",
+        "source": "https://aknmimarlik.com.tr/projelerimiz/yozgat-yimpas-avm-madame-coco/"
+      },
+      {
+        "src": "https://aknmimarlik.com.tr/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-18-at-17.10.25.jpeg",
+        "source": "https://aknmimarlik.com.tr/projelerimiz/yozgat-yimpas-avm-madame-coco/"
+      },
+      {
+        "src": "https://aknmimarlik.com.tr/wp-content/uploads/2024/06/WhatsApp-Gorsel-2024-06-07-saat-08.03.46_6c49d9ae.jpg",
+        "source": "https://aknmimarlik.com.tr/projelerimiz/canpark-avm-kigili/"
+      },
+      {
+        "src": "https://aknmimarlik.com.tr/wp-content/uploads/2024/06/WhatsApp-Gorsel-2024-06-07-saat-08.03.48_33ac21d1.jpg",
+        "source": "https://aknmimarlik.com.tr/projelerimiz/canpark-avm-kigili/"
+      }
+    ]
+  },
+  "bayidata · netsystem yazilim|bayidata.com": {
+    "kind": "product",
+    "source": "https://bayidata.com/ekranlar/",
+    "photos": [
+      {
+        "src": "https://bayidata.com/gorsel/ekran-genel.webp",
+        "source": "https://bayidata.com/ekranlar/"
+      },
+      {
+        "src": "https://bayidata.com/gorsel/ekran-stok.webp",
+        "source": "https://bayidata.com/ekranlar/"
+      },
+      {
+        "src": "https://bayidata.com/gorsel/ekran-satinalma.webp",
+        "source": "https://bayidata.com/ekranlar/"
+      }
+    ]
   }
 }
