@@ -68869,5 +68869,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://oztabakmakina.com/uploads/IMG-20190403-WA0014.jpg"
+  },
+  {
+    "name": "Elsan Hammadde",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Keçiliköy OSB Mah. 50. Yıl Cad. No:21, Yunusemre, Manisa",
+    "phone": "+90 236 233 34 96",
+    "email": "elsan@elsan.com.tr",
+    "website": "https://elsan.com.tr/",
+    "services": {
+      "tr": "Pirinç çubuk, profil ve döküm külçesi üretimi.",
+      "en": "Brass bars, profiles and cast ingots.",
+      "sr": "Proizvodnja mesinganih šipki, profila i livenih ingota."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elsan.com.tr/storage/media/72/media_7476375a-9f98-4e27-91b3-ff44c5006120.png"
+  },
+  {
+    "name": "Çukurova Kimya",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Keçiliköy OSB Mah. 50. Yıl Cad. No:10, Yunusemre, Manisa",
+    "phone": "+90 236 233 23 20",
+    "email": "info@cukurovakimya.com.tr",
+    "website": "https://cukurovakimya.com.tr/",
+    "services": {
+      "tr": "Döküm endüstrisi için reçine ve yardımcı malzeme, ısı yalıtım ürünleri.",
+      "en": "Resins and auxiliary materials for foundries, thermal insulation products.",
+      "sr": "Smole i pomoćni materijali za livnice, proizvodi za toplotnu izolaciju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cukurovakimya.com.tr/site/assets/files/8462/1.png"
+  },
+  {
+    "name": "Çapra Yapı Malzemeleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Organize Sanayi Bölgesi 1. Kısım Atatürk Blv. No:1, Yunusemre, Manisa",
+    "phone": "+90 236 233 97 87",
+    "email": "info@capra.com.tr",
+    "website": "https://capra.com.tr/",
+    "services": {
+      "tr": "Terrazzo, yer döşemesi ve prekast yapı elemanları üretimi.",
+      "en": "Terrazzo flooring and precast building elements.",
+      "sr": "Teraco podovi i prefabrikovani građevinski elementi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://capra.com.tr/images/anasayfa_hakkimizda.jpg"
+  },
+  {
+    "name": "Akplas Plastik Kalıp",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Dilovası OSB 3. Kısım D-3003 Sok. No:8, Dilovası, Kocaeli",
+    "phone": "+90 262 502 13 81",
+    "email": "info@akplas.com.tr",
+    "website": "https://akplas.com.tr/",
+    "services": {
+      "tr": "Otomotiv ve beyaz eşya için plastik enjeksiyon parçaları ve kalıp.",
+      "en": "Injection-moulded plastic parts and moulds for automotive and appliances.",
+      "sr": "Brizgani plastični delovi i kalupi za automobile i kućne aparate."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akplas.com.tr/media/images/banner_1.png"
   }
 ]

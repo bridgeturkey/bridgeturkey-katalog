@@ -81275,5 +81275,89 @@
         "source": "https://oztabakmakina.com/Galeri.asp"
       }
     ]
+  },
+  "elsan hammadde|elsan.com.tr": {
+    "kind": "product",
+    "source": "https://elsan.com.tr/",
+    "photos": [
+      {
+        "src": "https://elsan.com.tr/storage/media/72/media_7476375a-9f98-4e27-91b3-ff44c5006120.png",
+        "source": "https://elsan.com.tr/"
+      },
+      {
+        "src": "https://elsan.com.tr/storage/media/68/media_fdbe7246-670f-462d-8275-9fc07089d2c1.png",
+        "source": "https://elsan.com.tr/"
+      },
+      {
+        "src": "https://elsan.com.tr/storage/media/70/media_5d0a90d3-6c0d-43e5-8e28-5326084a2b75.png",
+        "source": "https://elsan.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://elsan.com.tr/storage/media/74/media_2133135d-0ebd-43c1-b373-b3cb0c98d413.png",
+        "source": "https://elsan.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://elsan.com.tr/storage/media/75/media_956fb831-218e-4bd8-9dca-4f9d99f7ec34.jpg",
+        "source": "https://elsan.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://elsan.com.tr/storage/media/76/media_2e8a10f2-4f1f-4691-9d85-9b40f7ff114e.jpg",
+        "source": "https://elsan.com.tr/urunlerimiz"
+      }
+    ]
+  },
+  "cukurova kimya|cukurovakimya.com.tr": {
+    "kind": "product",
+    "source": "https://cukurovakimya.com.tr/",
+    "photos": [
+      {
+        "src": "https://cukurovakimya.com.tr/site/assets/files/8462/1.png",
+        "source": "https://cukurovakimya.com.tr/"
+      },
+      {
+        "src": "https://cukurovakimya.com.tr/site/assets/files/8463/2.png",
+        "source": "https://cukurovakimya.com.tr/"
+      },
+      {
+        "src": "https://cukurovakimya.com.tr/site/assets/files/8464/4.png",
+        "source": "https://cukurovakimya.com.tr/"
+      },
+      {
+        "src": "https://cukurovakimya.com.tr/site/assets/files/8465/3.png",
+        "source": "https://cukurovakimya.com.tr/"
+      }
+    ]
+  },
+  "capra yapi malzemeleri|capra.com.tr": {
+    "kind": "product",
+    "source": "https://capra.com.tr/",
+    "photos": [
+      {
+        "src": "https://capra.com.tr/images/anasayfa_hakkimizda.jpg",
+        "source": "https://capra.com.tr/"
+      },
+      {
+        "src": "https://capra.com.tr/images/iletisim_kapak.jpg",
+        "source": "https://capra.com.tr/index.php?sayfa=iletisim"
+      },
+      {
+        "src": "https://capra.com.tr/images/hakkimizda.jpg",
+        "source": "https://capra.com.tr/index.php?sayfa=icerik&kategori_id=1&link=hakkimizda"
+      }
+    ]
+  },
+  "akplas plastik kalip|akplas.com.tr": {
+    "kind": "product",
+    "source": "https://akplas.com.tr/",
+    "photos": [
+      {
+        "src": "https://akplas.com.tr/media/images/banner_1.png",
+        "source": "https://akplas.com.tr/"
+      },
+      {
+        "src": "https://akplas.com.tr/media/images/banner_1.jpg",
+        "source": "https://akplas.com.tr/"
+      }
+    ]
   }
 }
