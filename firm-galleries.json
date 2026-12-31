@@ -79479,5 +79479,85 @@
         "source": "https://www.oggmakine.com/"
       }
     ]
+  },
+  "boztas premium|boztaspremium.com": {
+    "kind": "reference",
+    "source": "https://boztaspremium.com/iletisim",
+    "photos": [
+      {
+        "src": "https://boztaspremium.com/wp-content/uploads/2025/02/contact-img-22.jpg",
+        "source": "https://boztaspremium.com/iletisim"
+      },
+      {
+        "src": "https://boztaspremium.com/wp-content/uploads/2025/04/fuar-home-img-4.jpg",
+        "source": "https://boztaspremium.com/"
+      }
+    ]
+  },
+  "erturk otomasyon bobinaj|erturkotomasyon.com.tr": {
+    "kind": "reference",
+    "source": "https://erturkotomasyon.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://erturkotomasyon.com.tr/wp-content/uploads/foto-galeri-10.jpg",
+        "source": "https://erturkotomasyon.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://erturkotomasyon.com.tr/wp-content/uploads/foto-galeri-01.jpg",
+        "source": "https://erturkotomasyon.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://erturkotomasyon.com.tr/wp-content/uploads/foto-galeri-02.jpg",
+        "source": "https://erturkotomasyon.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://erturkotomasyon.com.tr/wp-content/uploads/foto-galeri-07.jpg",
+        "source": "https://erturkotomasyon.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://erturkotomasyon.com.tr/wp-content/uploads/foto-galeri-08.jpg",
+        "source": "https://erturkotomasyon.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://erturkotomasyon.com.tr/wp-content/uploads/konpanzasyon-panolari-tamir-1.jpg",
+        "source": "https://erturkotomasyon.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "sabit bims|sabitbims.com": {
+    "kind": "reference",
+    "source": "https://sabitbims.com/",
+    "photos": [
+      {
+        "src": "https://sabitbims.com/public/uploads/slider-5.jpg",
+        "source": "https://sabitbims.com/"
+      },
+      {
+        "src": "https://sabitbims.com/public/uploads/slider-6.jpg",
+        "source": "https://sabitbims.com/"
+      }
+    ]
+  },
+  "basaran dizayn mobilya|basaranmobilya.com.tr": {
+    "kind": "reference",
+    "source": "https://www.basaranmobilya.com.tr/?Syf=4&pt=Mobilya+Foto+Galeri",
+    "photos": [
+      {
+        "src": "https://www.basaranmobilya.com.tr/FileUpload/bs262336/Resim/whatsapp_image_2022-11-22_at_18.jpg",
+        "source": "https://www.basaranmobilya.com.tr/?Syf=4&pt=Mobilya+Foto+Galeri"
+      },
+      {
+        "src": "https://www.basaranmobilya.com.tr/FileUpload/bs262336/File/20160404_175647.jpg",
+        "source": "https://www.basaranmobilya.com.tr/"
+      },
+      {
+        "src": "https://www.basaranmobilya.com.tr/FileUpload/bs262336/File/53687908235xvnnlc.jpeg",
+        "source": "https://www.basaranmobilya.com.tr/"
+      },
+      {
+        "src": "https://www.basaranmobilya.com.tr/FileUpload/bs262336/File/img-20161025-wa0002.jpg",
+        "source": "https://www.basaranmobilya.com.tr/"
+      }
+    ]
   }
 }

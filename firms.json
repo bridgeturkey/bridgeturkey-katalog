@@ -67349,5 +67349,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.oggmakine.com/gallery_gen/d24ecfff91e2c30c9986324824bf75f5_fit.jpg?ts=1798140820"
+  },
+  {
+    "name": "Boztaş Premium",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Hamzabey OSB Mah. 9. Cad. No:3/1, İnegöl, Bursa",
+    "phone": "+90 224 714 86 43",
+    "email": "siparis@boztaspremium.com",
+    "website": "https://boztaspremium.com/",
+    "services": {
+      "tr": "Koltuk, yemek odası takımı ve duvar ünitesi üretimi.",
+      "en": "Production of sofas, dining room furniture and wall units.",
+      "sr": "Proizvodnja sofa, trpezarijskog nameštaja i zidnih elemenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://boztaspremium.com/wp-content/uploads/2025/02/contact-img-22.jpg"
+  },
+  {
+    "name": "Ertürk Otomasyon Bobinaj",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "1394. Sok. No:46, Yenimahalle, Ankara",
+    "phone": "+90 312 395 35 88",
+    "email": "info@erturkotomasyon.com.tr",
+    "website": "https://erturkotomasyon.com.tr/",
+    "services": {
+      "tr": "Elektrik motoru bobinajı, kumanda panosu imalatı ve onarımı.",
+      "en": "Electric motor rewinding, control panel manufacturing and repair.",
+      "sr": "Premotavanje elektromotora, proizvodnja i popravka upravljačkih ormara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erturkotomasyon.com.tr/wp-content/uploads/foto-galeri-10.jpg"
+  },
+  {
+    "name": "Sabit Bims",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Nevşehir",
+    "district": "Derinkuyu",
+    "location": "Baş Mah. Küçük Sanayi Sitesi No:1, Derinkuyu, Nevşehir",
+    "phone": "+90 384 381 28 89",
+    "email": "info@sabitbims.com",
+    "website": "https://sabitbims.com/",
+    "services": {
+      "tr": "Bims ve blok yapı malzemesi üretimi.",
+      "en": "Pumice and block building material production.",
+      "sr": "Proizvodnja građevinskih blokova od plovućca."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sabitbims.com/public/uploads/slider-5.jpg"
+  },
+  {
+    "name": "Başaran Dizayn Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kırklareli",
+    "district": "Merkez",
+    "location": "Demirtaş Mah. Fuat Umay Cad. No:30A, Merkez, Kırklareli",
+    "phone": "+90 288 212 57 82",
+    "email": "info@basaranmobilya.com.tr",
+    "website": "https://www.basaranmobilya.com.tr/",
+    "services": {
+      "tr": "Mutfak dolabı, yatak odası, vestiyer ve özel mobilya üretimi.",
+      "en": "Production of kitchen cabinets, bedroom furniture, hall units and custom furniture.",
+      "sr": "Proizvodnja kuhinjskih elemenata, spavaćih soba, predsoblja i nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.basaranmobilya.com.tr/FileUpload/bs262336/Resim/whatsapp_image_2022-11-22_at_18.jpg"
   }
 ]
