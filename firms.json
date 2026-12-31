@@ -68489,5 +68489,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi02.jpg"
+  },
+  {
+    "name": "Gülşan Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Nakışlar Mah. Yan Yol Cad. No:99, D-100 Karayolu, Erenler, Sakarya",
+    "phone": "+90 264 378 02 17",
+    "email": "info@gulsanbranda.com",
+    "website": "https://gulsanbranda.com/",
+    "services": {
+      "tr": "Tente, branda, pergola ve gölgelendirme sistemleri.",
+      "en": "Awnings, tarpaulins, pergolas and shading systems.",
+      "sr": "Tende, cerade, pergole i sistemi za zasenjivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gulsanbranda.com/wp-content/uploads/2024/08/Ekran-Resmi-2024-08-23-12.06.27-1920x1080.png"
+  },
+  {
+    "name": "Artbey",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "1. OSB Mah. 2. Cad. No:18, Arifiye, Sakarya",
+    "phone": "+90 264 229 00 80",
+    "email": "info@artbey.com",
+    "website": "https://www.artbey.com/",
+    "services": {
+      "tr": "Zip perde, bioklimatik pergola ve dış mekân cam sistemleri.",
+      "en": "Zip blinds, bioclimatic pergolas and outdoor glazing systems.",
+      "sr": "Zip roletne, bioklimatske pergole i sistemi spoljnog zastakljivanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.artbey.com/wp-content/uploads/2026/10/Yeni-Fabrika-1024x767.webp"
+  },
+  {
+    "name": "Gentuğ Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bolu",
+    "district": "Gerede",
+    "location": "Gerkonsan Organize Sanayi Bölgesi, Gerede, Bolu",
+    "phone": "+90 374 311 82 57",
+    "email": "info@gentug.com",
+    "website": "https://gentug.com/",
+    "services": {
+      "tr": "Teknik tekstil, dokumasız kumaş, ev ve medikal tekstil üretimi.",
+      "en": "Technical textiles, nonwoven fabrics, home and medical textiles.",
+      "sr": "Proizvodnja tehničkog tekstila, netkanih tkanina, kućnog i medicinskog tekstila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gentug.com/wp-content/uploads/geredefactory.jpg"
+  },
+  {
+    "name": "Karaca Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kocaeli",
+    "district": "Çayırova",
+    "location": "Cumhuriyet Mah. İsmet İnönü Cad. 12. Sok. No:33, Şekerpınar, Çayırova, Kocaeli",
+    "phone": "+90 262 658 24 95",
+    "email": "",
+    "website": "https://karacaplastik.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon parça, kalıp üretimi ve montaj.",
+      "en": "Plastic injection moulded parts, mould production and assembly.",
+      "sr": "Brizgani plastični delovi, proizvodnja kalupa i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karacaplastik.com/assets/facility-tr.png"
+  },
+  {
+    "name": "Domino Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Karacaağaç Mah. Karalar Sok. No:3/A, Merkez, Bolu",
+    "phone": "+90 374 245 17 17",
+    "email": "info@dominotekstil.com.tr",
+    "website": "https://dominotekstil.com.tr/",
+    "services": {
+      "tr": "Hazır giyim ve konfeksiyon üretimi.",
+      "en": "Ready-to-wear clothing and garment manufacturing.",
+      "sr": "Proizvodnja konfekcije i gotove odeće."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dominotekstil.com.tr/wp-content/uploads/2023/10/4-FABRIKA.jpg"
+  },
+  {
+    "name": "Abant Parke",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 3. Cad. No:15, Merkez, Bolu",
+    "phone": "+90 374 243 94 55",
+    "email": "info@abantparke.com.tr",
+    "website": "https://www.abantparke.com.tr/",
+    "services": {
+      "tr": "Masif parke, ahşap dış mekân döşemesi ve süpürgelik üretimi.",
+      "en": "Solid wood parquet, outdoor decking and skirting production.",
+      "sr": "Proizvodnja masivnog parketa, spoljnih drvenih podova i lajsni."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.abantparke.com.tr/images/uygulama-foto-01.jpg"
+  },
+  {
+    "name": "Boltek",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Bolu Karma ve Tekstil İhtisas OSB 6. Cad. No:8, Merkez, Bolu",
+    "phone": "+90 374 243 94 06",
+    "email": "info@boltek.com.tr",
+    "website": "https://boltek.com.tr/",
+    "services": {
+      "tr": "Elektrik kontrol cihazları, endüstriyel buton, şalter ve sinyal lambası üretimi.",
+      "en": "Electrical control devices, industrial pushbuttons, switches and indicator lights.",
+      "sr": "Proizvodnja električnih upravljačkih uređaja, tastera, prekidača i signalnih lampi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://boltek.com.tr/admin/photos/0201251514191.jpg"
+  },
+  {
+    "name": "Özbolu Orman Ürünleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık Köyü, Susuzkınık OSB 1. Cad. No:30, Merkez, Bolu",
+    "phone": "+90 374 243 95 00",
+    "email": "bilgi@ozboluorman.com.tr",
+    "website": "https://ozboluorman.com.tr/",
+    "services": {
+      "tr": "İnşaatlık ve doğramalık kereste, ahşap panel, palet ve sandık.",
+      "en": "Construction and joinery timber, wood panels, pallets and crates.",
+      "sr": "Građevinska i stolarska građa, drveni paneli, palete i sanduci."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozboluorman.com.tr/images/original/23310752414402177.jpg"
+  },
+  {
+    "name": "Atılım Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Bolu OSB, Susuzkınık Mevkii 11. Cad. No:14, Merkez, Bolu",
+    "phone": "+90 212 659 19 69",
+    "email": "atilim@atilimambalaj.com",
+    "website": "https://www.atilimambalaj.com/",
+    "services": {
+      "tr": "Gıda ambalajı, streç film ve alüminyum folyo üretimi.",
+      "en": "Food packaging, stretch film and aluminium foil production.",
+      "sr": "Proizvodnja ambalaže za hranu, streč folije i aluminijumske folije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.atilimambalaj.com/upload/big/image569137212bc4e.jpg"
   }
 ]

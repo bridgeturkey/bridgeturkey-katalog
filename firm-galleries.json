@@ -80821,5 +80821,219 @@
         "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm"
       }
     ]
+  },
+  "gulsan branda|gulsanbranda.com": {
+    "kind": "factory",
+    "source": "https://gulsanbranda.com/",
+    "photos": [
+      {
+        "src": "https://gulsanbranda.com/wp-content/uploads/2024/08/Ekran-Resmi-2024-08-23-12.06.27-1920x1080.png",
+        "source": "https://gulsanbranda.com/"
+      },
+      {
+        "src": "https://gulsanbranda.com/wp-content/uploads/2024/10/Gulsan01-1920x1080.jpg",
+        "source": "https://gulsanbranda.com/"
+      },
+      {
+        "src": "https://gulsanbranda.com/wp-content/uploads/2024/10/Gulsan02-1920x1080.jpg",
+        "source": "https://gulsanbranda.com/"
+      },
+      {
+        "src": "https://gulsanbranda.com/wp-content/uploads/2024/10/AW9A8361-kopya-1920x1080.jpg",
+        "source": "https://gulsanbranda.com/"
+      }
+    ]
+  },
+  "artbey|artbey.com": {
+    "kind": "factory",
+    "source": "https://www.artbey.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.artbey.com/wp-content/uploads/2026/10/Yeni-Fabrika-1024x767.webp",
+        "source": "https://www.artbey.com/hakkimizda/"
+      }
+    ]
+  },
+  "gentug tekstil|gentug.com": {
+    "kind": "factory",
+    "source": "https://gentug.com/uretim",
+    "photos": [
+      {
+        "src": "https://gentug.com/wp-content/uploads/geredefactory.jpg",
+        "source": "https://gentug.com/uretim"
+      },
+      {
+        "src": "https://gentug.com/wp-content/uploads/slide_2-1.jpg",
+        "source": "https://gentug.com/uretim"
+      },
+      {
+        "src": "https://gentug.com/wp-content/uploads/slide_3-1.jpg",
+        "source": "https://gentug.com/uretim"
+      },
+      {
+        "src": "https://gentug.com/wp-content/uploads/slide_4.jpg",
+        "source": "https://gentug.com/uretim"
+      },
+      {
+        "src": "https://gentug.com/wp-content/uploads/slide_5.jpg",
+        "source": "https://gentug.com/uretim"
+      }
+    ]
+  },
+  "karaca plastik|karacaplastik.com": {
+    "kind": "factory",
+    "source": "https://karacaplastik.com/",
+    "photos": [
+      {
+        "src": "https://karacaplastik.com/assets/facility-tr.png",
+        "source": "https://karacaplastik.com/"
+      },
+      {
+        "src": "https://karacaplastik.com/assets/kalip-1.jpg",
+        "source": "https://karacaplastik.com/uretim.html"
+      },
+      {
+        "src": "https://karacaplastik.com/assets/kalip-2.jpg",
+        "source": "https://karacaplastik.com/uretim.html"
+      },
+      {
+        "src": "https://karacaplastik.com/assets/kalip-3.jpg",
+        "source": "https://karacaplastik.com/uretim.html"
+      },
+      {
+        "src": "https://karacaplastik.com/assets/header-03.jpg",
+        "source": "https://karacaplastik.com/"
+      },
+      {
+        "src": "https://karacaplastik.com/assets/header-04.jpg",
+        "source": "https://karacaplastik.com/"
+      }
+    ]
+  },
+  "domino tekstil|dominotekstil.com.tr": {
+    "kind": "factory",
+    "source": "https://dominotekstil.com.tr/fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://dominotekstil.com.tr/wp-content/uploads/2023/10/4-FABRIKA.jpg",
+        "source": "https://dominotekstil.com.tr/fabrikamiz/"
+      }
+    ]
+  },
+  "abant parke|abantparke.com.tr": {
+    "kind": "project",
+    "source": "https://www.abantparke.com.tr/uygulama.html",
+    "photos": [
+      {
+        "src": "https://www.abantparke.com.tr/images/uygulama-foto-01.jpg",
+        "source": "https://www.abantparke.com.tr/uygulama.html"
+      },
+      {
+        "src": "https://www.abantparke.com.tr/images/uygulama-foto-02.jpg",
+        "source": "https://www.abantparke.com.tr/uygulama.html"
+      },
+      {
+        "src": "https://www.abantparke.com.tr/images/uygulama-foto-03.jpg",
+        "source": "https://www.abantparke.com.tr/uygulama.html"
+      },
+      {
+        "src": "https://www.abantparke.com.tr/images/uygulama-foto-04.jpg",
+        "source": "https://www.abantparke.com.tr/uygulama.html"
+      },
+      {
+        "src": "https://www.abantparke.com.tr/images/uygulama-foto-06.jpg",
+        "source": "https://www.abantparke.com.tr/uygulama.html"
+      },
+      {
+        "src": "https://www.abantparke.com.tr/images/uygulama-foto-07.jpg",
+        "source": "https://www.abantparke.com.tr/uygulama.html"
+      }
+    ]
+  },
+  "boltek|boltek.com.tr": {
+    "kind": "factory",
+    "source": "https://boltek.com.tr/galeri.php",
+    "photos": [
+      {
+        "src": "https://boltek.com.tr/admin/photos/0201251514191.jpg",
+        "source": "https://boltek.com.tr/galeri.php"
+      },
+      {
+        "src": "https://boltek.com.tr/admin/photos/0201251442031.jpg",
+        "source": "https://boltek.com.tr/galeri.php"
+      },
+      {
+        "src": "https://boltek.com.tr/admin/photos/0201251459151.jpg",
+        "source": "https://boltek.com.tr/galeri.php"
+      },
+      {
+        "src": "https://boltek.com.tr/admin/photos/0201251459188.jpg",
+        "source": "https://boltek.com.tr/galeri.php"
+      },
+      {
+        "src": "https://boltek.com.tr/admin/photos/0201251459433.jpg",
+        "source": "https://boltek.com.tr/galeri.php"
+      },
+      {
+        "src": "https://boltek.com.tr/admin/photos/0201251459445.jpg",
+        "source": "https://boltek.com.tr/galeri.php"
+      }
+    ]
+  },
+  "ozbolu orman urunleri|ozboluorman.com.tr": {
+    "kind": "factory",
+    "source": "https://ozboluorman.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://ozboluorman.com.tr/images/original/23310752414402177.jpg",
+        "source": "https://ozboluorman.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozboluorman.com.tr/images/original/233107157243148964.jpg",
+        "source": "https://ozboluorman.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozboluorman.com.tr/images/original/233107164006298163.jpg",
+        "source": "https://ozboluorman.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozboluorman.com.tr/images/original/23310781157831584.jpg",
+        "source": "https://ozboluorman.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozboluorman.com.tr/images/original/24140518872588240.jpg",
+        "source": "https://ozboluorman.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://ozboluorman.com.tr/images/original/233107164006299133.jpg",
+        "source": "https://ozboluorman.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "atilim ambalaj|atilimambalaj.com": {
+    "kind": "factory",
+    "source": "https://www.atilimambalaj.com/kurumsal/sirket-profili/",
+    "photos": [
+      {
+        "src": "https://www.atilimambalaj.com/upload/big/image569137212bc4e.jpg",
+        "source": "https://www.atilimambalaj.com/kurumsal/sirket-profili/"
+      },
+      {
+        "src": "https://www.atilimambalaj.com/upload/big/image5691372229cb4.jpg",
+        "source": "https://www.atilimambalaj.com/kurumsal/sirket-profili/"
+      },
+      {
+        "src": "https://www.atilimambalaj.com/upload/big/image5691372728a86.jpg",
+        "source": "https://www.atilimambalaj.com/kurumsal/sirket-profili/"
+      },
+      {
+        "src": "https://www.atilimambalaj.com/upload/big/image56913729278d1.jpg",
+        "source": "https://www.atilimambalaj.com/kurumsal/sirket-profili/"
+      },
+      {
+        "src": "https://www.atilimambalaj.com/upload/big/image5691371f6917a.jpg",
+        "source": "https://www.atilimambalaj.com/kurumsal/sirket-profili/"
+      }
+    ]
   }
 }
