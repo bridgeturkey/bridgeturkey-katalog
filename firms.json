@@ -66509,5 +66509,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.hd.com.tr/uploads/pictures/metak-kaucuk_64be8b3bb4b6b.jpg"
+  },
+  {
+    "name": "Osman Güney Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Erzurum",
+    "district": "Yakutiye",
+    "location": "Kurtuluş Mah. Toptancılar Sok. Blok 12 No:118, Yakutiye, Erzurum",
+    "phone": "+90 544 233 86 02",
+    "email": "",
+    "website": "https://osmanguneysut.com/",
+    "services": {
+      "tr": "Peynir, tereyağı ve yöresel gıda ürünleri.",
+      "en": "Cheese, butter and regional foods.",
+      "sr": "Sir, maslac i regionalni prehrambeni proizvodi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://osmanguneysut.com/wp-content/uploads/2024/04/IMG_1690-1-1088x800.jpeg"
+  },
+  {
+    "name": "Sarplast",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Samsun",
+    "district": "Tekkeköy",
+    "location": "Samsun-Ordu Karayolu No:151, Kutlukent, Tekkeköy, Samsun",
+    "phone": "+90 362 266 55 20",
+    "email": "info@sarplast.com.tr",
+    "website": "https://www.sarplast.com.tr/",
+    "services": {
+      "tr": "Plastik ve ambalaj ürünleri, sera örtüleri, streç film ve torba tedariki.",
+      "en": "Supply of plastic and packaging products, greenhouse films, stretch films and bags.",
+      "sr": "Snabdevanje plastičnom ambalažom, folijama za plastenike, streč folijama i kesama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sarplast.com.tr/images/moduls/actual/sarplast1.jpeg"
+  },
+  {
+    "name": "Sivpak Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Gültepe Mah. 53-14. Sok. No:44, Merkez, Sivas",
+    "phone": "+90 530 522 54 40",
+    "email": "info@sivpak.com.tr",
+    "website": "https://sivpak.com.tr/",
+    "services": {
+      "tr": "Toptan ambalaj, kullan-at servis ürünleri ve özel baskılı ambalaj tedariki.",
+      "en": "Wholesale packaging, disposable foodservice supplies and custom-printed packaging.",
+      "sr": "Veleprodaja ambalaže, jednokratnog ugostiteljskog pribora i štampane ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sivpak.com.tr/assets/images/urun-uygulamalari/thumb/sivpak-farkli-markalar-baskili-islak-mendil-ornekleri-01-thumb.webp"
+  },
+  {
+    "name": "Flatelli · Formet",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 2. Cad. No:13, Melikgazi, Kayseri",
+    "phone": "+90 352 503 00 55",
+    "email": "info@flatelli.com",
+    "website": "https://flatelli.com/",
+    "services": {
+      "tr": "Fırın, ocak, davlumbaz ve elektrikli ısıtıcı üretimi.",
+      "en": "Manufacturing ovens, cooktops, hoods and electric heaters.",
+      "sr": "Proizvodnja rerni, ploča za kuvanje, aspiratora i električnih grejalica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://flatelli.com/dosyalar/g/2/3/123.png"
+  },
+  {
+    "name": "Ades Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kırşehir",
+    "district": "Merkez",
+    "location": "Kılıçözü Sanayi Sitesi 7.B Blok No:15, Merkez, Kırşehir",
+    "phone": "+90 546 573 88 07",
+    "email": "info@adesprefabrik.com",
+    "website": "https://adesprefabrik.com.tr/",
+    "services": {
+      "tr": "Prefabrik konut, ofis, şantiye binası ve çelik konstrüksiyon.",
+      "en": "Prefabricated homes, offices, site buildings and steel structures.",
+      "sr": "Montažne kuće, kancelarije, gradilišni objekti i čelične konstrukcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adesprefabrik.com.tr/wp-content/uploads/2017/07/IMG_3514-705x529.jpg"
+  },
+  {
+    "name": "Arge Bozok Prefabrik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Yozgat",
+    "district": "Boğazlıyan",
+    "location": "Fuat Oktay OSB, Dereçepni, Boğazlıyan, Yozgat",
+    "phone": "+90 531 655 42 57",
+    "email": "",
+    "website": "https://argebozok.com/",
+    "services": {
+      "tr": "Betonarme prefabrik sanayi yapıları, fabrika ve depo projeleri.",
+      "en": "Precast reinforced concrete industrial, factory and warehouse projects.",
+      "sr": "Montažni armiranobetonski industrijski, fabrički i skladišni objekti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://img1.wsimg.com/isteam/ip/32b1e17d-1dd1-4557-b74e-3973d0da22e3/DJI_0168.JPG/:/rs=w:900,m"
   }
 ]
