@@ -80551,5 +80551,99 @@
         "source": "https://futurepolyester.com.tr/"
       }
     ]
+  },
+  "kirklar elektrik|kirklarelektrik.com": {
+    "kind": "factory",
+    "source": "https://kirklarelektrik.com/",
+    "photos": [
+      {
+        "src": "https://kirklarelektrik.com/yuklemeler/imaj/kirklar.jpg",
+        "source": "https://kirklarelektrik.com/"
+      }
+    ]
+  },
+  "atako tasimacilik|atako.com.tr": {
+    "kind": "factory",
+    "source": "https://atako.com.tr/",
+    "photos": [
+      {
+        "src": "https://atako.com.tr/upload/1707825980-65cb5b3c0a9c0.png",
+        "source": "https://atako.com.tr/"
+      },
+      {
+        "src": "https://atako.com.tr/upload/1707466764-65c5e00cb100e.jpg",
+        "source": "https://atako.com.tr/"
+      }
+    ]
+  },
+  "baspinar kalip plastik|baspinar.com.tr": {
+    "kind": "factory",
+    "source": "https://baspinar.com.tr/tr/uretim",
+    "photos": [
+      {
+        "src": "https://baspinar.com.tr/Projects/Frontend/Resources/Themes/Default/img/indexgaleri/index_g1.jpg",
+        "source": "https://baspinar.com.tr/tr/uretim"
+      },
+      {
+        "src": "https://baspinar.com.tr/Projects/Frontend/Resources/Themes/Default/img/indexgaleri/index_g5.jpg",
+        "source": "https://baspinar.com.tr/tr/uretim"
+      },
+      {
+        "src": "https://baspinar.com.tr/Projects/Frontend/Resources/Themes/Default/img/indexgaleri/index_g12.jpg",
+        "source": "https://baspinar.com.tr/tr/uretim"
+      },
+      {
+        "src": "https://baspinar.com.tr/Projects/Frontend/Resources/Themes/Default/img/indexgaleri/index_g14.jpg",
+        "source": "https://baspinar.com.tr/tr/uretim"
+      },
+      {
+        "src": "https://baspinar.com.tr/Projects/Frontend/Resources/Themes/Default/img/indexgaleri/index_g24.jpg",
+        "source": "https://baspinar.com.tr/tr/uretim"
+      },
+      {
+        "src": "https://baspinar.com.tr/Projects/Frontend/Resources/Themes/Default/img/indexgaleri/index_g25.jpg",
+        "source": "https://baspinar.com.tr/tr/uretim"
+      }
+    ]
+  },
+  "ideal reklam · balikesir|idealreklam10.com": {
+    "kind": "project",
+    "source": "https://www.idealreklam10.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.idealreklam10.com/images/galeri/6.jpg",
+        "source": "https://www.idealreklam10.com/galeri.html"
+      },
+      {
+        "src": "https://www.idealreklam10.com/images/galeri/24.jpg",
+        "source": "https://www.idealreklam10.com/galeri.html"
+      },
+      {
+        "src": "https://www.idealreklam10.com/images/galeri/31.jpg",
+        "source": "https://www.idealreklam10.com/galeri.html"
+      },
+      {
+        "src": "https://www.idealreklam10.com/images/galeri/38.jpg",
+        "source": "https://www.idealreklam10.com/galeri.html"
+      },
+      {
+        "src": "https://www.idealreklam10.com/images/galeri/40.jpg",
+        "source": "https://www.idealreklam10.com/galeri.html"
+      },
+      {
+        "src": "https://www.idealreklam10.com/images/galeri/42.jpg",
+        "source": "https://www.idealreklam10.com/galeri.html"
+      }
+    ]
+  },
+  "armodo endustriyel mutfak|armodo.com.tr": {
+    "kind": "factory",
+    "source": "https://armodo.com.tr/",
+    "photos": [
+      {
+        "src": "https://armodo.com.tr/images/armodo.jpg",
+        "source": "https://armodo.com.tr/"
+      }
+    ]
   }
 }

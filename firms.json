@@ -68269,5 +68269,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://futurepolyester.com.tr/assets/img/tesis-1.jpg"
+  },
+  {
+    "name": "Kırklar Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kırklareli",
+    "district": "Merkez",
+    "location": "Pınar Mah. Rauf Denktaş Blv. No:80/10, Merkez, Kırklareli",
+    "phone": "+90 288 502 58 39",
+    "email": "info@kirklarelektrik.com",
+    "website": "https://kirklarelektrik.com/",
+    "services": {
+      "tr": "Elektrik malzemeleri tedariği, pano ve endüstriyel otomasyon.",
+      "en": "Electrical supplies, panels and industrial automation.",
+      "sr": "Elektromaterijal, razvodni ormari i industrijska automatizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kirklarelektrik.com/yuklemeler/imaj/kirklar.jpg"
+  },
+  {
+    "name": "Atako Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Çankaya Mah. 4706 Sok. Atako No:8 İç Kapı No:10, Akdeniz, Mersin",
+    "phone": "+90 324 238 68 30",
+    "email": "mersin@atako.com.tr",
+    "website": "https://atako.com.tr/",
+    "services": {
+      "tr": "Karayolu, denizyolu ve havayolu taşımacılığı ile lojistik hizmetleri.",
+      "en": "Road, sea and air transport and logistics services.",
+      "sr": "Drumski, pomorski i vazdušni prevoz i logističke usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atako.com.tr/upload/1707825980-65cb5b3c0a9c0.png"
+  },
+  {
+    "name": "Başpınar Kalıp Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Aşağıpınarbaşı OSB Mah. 524 Sok. No:6/1, Selçuklu, Konya",
+    "phone": "+90 332 342 30 75",
+    "email": "info@baspinar.com.tr",
+    "website": "https://baspinar.com.tr/",
+    "services": {
+      "tr": "Kalıp imalatı ve plastik enjeksiyon üretimi.",
+      "en": "Mould manufacturing and plastic injection production.",
+      "sr": "Izrada kalupa i brizganje plastike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baspinar.com.tr/Projects/Frontend/Resources/Themes/Default/img/indexgaleri/index_g1.jpg"
+  },
+  {
+    "name": "İdeal Reklam · Balıkesir",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Yeni Sanayi Sitesi Cumhuriyet Cad. No:137, Karesi, Balıkesir",
+    "phone": "+90 266 244 24 19",
+    "email": "idealreklamblk@gmail.com",
+    "website": "https://www.idealreklam10.com/",
+    "services": {
+      "tr": "Tabela imalatı, reklam uygulamaları ve dijital baskı.",
+      "en": "Sign manufacturing, advertising installations and digital printing.",
+      "sr": "Izrada reklama i natpisa, montaža i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.idealreklam10.com/images/galeri/6.jpg"
+  },
+  {
+    "name": "Armodo Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Karatay, Konya",
+    "phone": "+90 332 333 00 58",
+    "email": "info@armodo.com.tr",
+    "website": "https://armodo.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, paslanmaz tezgah ve pişirme ekipmanı üretimi.",
+      "en": "Industrial kitchen equipment, stainless counters and cooking equipment.",
+      "sr": "Proizvodnja profesionalne kuhinjske opreme, inox radnih stolova i uređaja za kuvanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://armodo.com.tr/images/armodo.jpg"
   }
 ]
