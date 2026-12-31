@@ -80645,5 +80645,181 @@
         "source": "https://armodo.com.tr/"
       }
     ]
+  },
+  "oksimed medikal|oksimedmedical.com": {
+    "kind": "product",
+    "source": "https://oksimedmedical.com/",
+    "photos": [
+      {
+        "src": "https://oksimedmedical.com/wp-content/uploads/2023/03/oksijen-maskesi-1.png",
+        "source": "https://oksimedmedical.com/"
+      },
+      {
+        "src": "https://oksimedmedical.com/wp-content/uploads/2023/03/Nebulizer-Set-1.png",
+        "source": "https://oksimedmedical.com/"
+      },
+      {
+        "src": "https://oksimedmedical.com/wp-content/uploads/2023/03/Nebulizer-Set-Agizlikli-2.png",
+        "source": "https://oksimedmedical.com/"
+      },
+      {
+        "src": "https://oksimedmedical.com/wp-content/uploads/2023/03/nazal-oksijen-kanulu-2.png",
+        "source": "https://oksimedmedical.com/"
+      },
+      {
+        "src": "https://oksimedmedical.com/wp-content/uploads/2023/03/idrar-torbasi-musluklu-1.png",
+        "source": "https://oksimedmedical.com/"
+      },
+      {
+        "src": "https://oksimedmedical.com/wp-content/uploads/2023/03/boyunluk-1.png",
+        "source": "https://oksimedmedical.com/"
+      }
+    ]
+  },
+  "sy grup usak|sygrupusak.com": {
+    "kind": "project",
+    "source": "https://sygrupusak.com/insaat/can-apartmani-21-residence-projesi/",
+    "photos": [
+      {
+        "src": "https://sygrupusak.com/assets/img/can-apartmani-gece-led-cephe-800.webp",
+        "source": "https://sygrupusak.com/insaat/can-apartmani-21-residence-projesi/"
+      },
+      {
+        "src": "https://sygrupusak.com/assets/img/can-apartmani-peyzaj-son-dokunus-1600.webp",
+        "source": "https://sygrupusak.com/insaat/can-apartmani-21-residence-projesi/"
+      },
+      {
+        "src": "https://sygrupusak.com/assets/img/can-surec-5-perde-beton-600.webp",
+        "source": "https://sygrupusak.com/proje-taahhut/"
+      },
+      {
+        "src": "https://sygrupusak.com/assets/img/can-surec-6-temel-su-yalitimi-600.webp",
+        "source": "https://sygrupusak.com/proje-taahhut/"
+      },
+      {
+        "src": "https://sygrupusak.com/assets/img/banaz-kolon-kalip-1024.webp",
+        "source": "https://sygrupusak.com/proje-taahhut/"
+      },
+      {
+        "src": "https://sygrupusak.com/assets/img/banaz-insaat-son-durum-1400.webp",
+        "source": "https://sygrupusak.com/proje-taahhut/"
+      }
+    ]
+  },
+  "diyadin insaat|diyadininsaat.com": {
+    "kind": "project",
+    "source": "https://diyadininsaat.com/galeri",
+    "photos": [
+      {
+        "src": "https://diyadininsaat.com/images/galeri/3.jpeg",
+        "source": "https://diyadininsaat.com/galeri"
+      },
+      {
+        "src": "https://diyadininsaat.com/images/galeri/9.jpeg",
+        "source": "https://diyadininsaat.com/galeri"
+      },
+      {
+        "src": "https://diyadininsaat.com/images/galeri/13.jpeg",
+        "source": "https://diyadininsaat.com/galeri"
+      },
+      {
+        "src": "https://diyadininsaat.com/images/galeri/20.jpeg",
+        "source": "https://diyadininsaat.com/galeri"
+      },
+      {
+        "src": "https://diyadininsaat.com/images/galeri/28.jpeg",
+        "source": "https://diyadininsaat.com/galeri"
+      },
+      {
+        "src": "https://diyadininsaat.com/images/galeri/29.jpeg",
+        "source": "https://diyadininsaat.com/galeri"
+      }
+    ]
+  },
+  "mikro dijital olcu|mic-co.com.tr": {
+    "kind": "product",
+    "source": "https://mic-co.com.tr/",
+    "photos": [
+      {
+        "src": "https://mic-co.com.tr/system/img/2022/01/micco-ca-serisi-adim-kontrol-cihazlari.png",
+        "source": "https://mic-co.com.tr/"
+      },
+      {
+        "src": "https://mic-co.com.tr/system/img/2022/01/micco-ct100-proses-kontrol-cihazi.png",
+        "source": "https://mic-co.com.tr/"
+      },
+      {
+        "src": "https://mic-co.com.tr/system/img/2022/01/micco-ph500-ph-orp-kontrol-cihazlar-61d31b71ea810.png",
+        "source": "https://mic-co.com.tr/"
+      },
+      {
+        "src": "https://mic-co.com.tr/system/img/2022/01/micco-lk-serisi.png",
+        "source": "https://mic-co.com.tr/"
+      },
+      {
+        "src": "https://mic-co.com.tr/system/img/2022/01/micco-devir-hiz-gostergesi.png",
+        "source": "https://mic-co.com.tr/urun"
+      }
+    ]
+  },
+  "coskun branda · korfez|coskunbranda.com.tr": {
+    "kind": "project",
+    "source": "https://coskunbranda.com.tr/category/referanslarimiz/",
+    "photos": [
+      {
+        "src": "https://coskunbranda.com.tr/wp-content/uploads/2022/04/pergola-tente-34.jpg",
+        "source": "https://coskunbranda.com.tr/category/referanslarimiz/"
+      },
+      {
+        "src": "https://coskunbranda.com.tr/wp-content/uploads/2022/04/kamelya-tipi-tente-2.jpg",
+        "source": "https://coskunbranda.com.tr/urunlerimiz/tente-sistemleri/"
+      },
+      {
+        "src": "https://coskunbranda.com.tr/wp-content/uploads/2022/04/kamelya-tipi-tente-6.jpg",
+        "source": "https://coskunbranda.com.tr/urunlerimiz/tente-sistemleri/"
+      },
+      {
+        "src": "https://coskunbranda.com.tr/wp-content/uploads/2022/04/kamelya-tipi-tente-1.jpg",
+        "source": "https://coskunbranda.com.tr/urunlerimiz/tente-sistemleri/"
+      },
+      {
+        "src": "https://coskunbranda.com.tr/wp-content/uploads/2022/04/mafsalli-tente-resim-11.jpg",
+        "source": "https://coskunbranda.com.tr/urunlerimiz/mafsalli-tente/"
+      },
+      {
+        "src": "https://coskunbranda.com.tr/wp-content/uploads/2022/04/mafsalli-tente-18.jpg",
+        "source": "https://coskunbranda.com.tr/urunlerimiz/mafsalli-tente/"
+      }
+    ]
+  },
+  "han branda · konya|hanbranda.com": {
+    "kind": "project",
+    "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm",
+    "photos": [
+      {
+        "src": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi02.jpg",
+        "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm"
+      },
+      {
+        "src": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi03.jpg",
+        "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm"
+      },
+      {
+        "src": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi07.jpg",
+        "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm"
+      },
+      {
+        "src": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi08.jpg",
+        "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm"
+      },
+      {
+        "src": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi10.jpg",
+        "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm"
+      },
+      {
+        "src": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi11.jpg",
+        "source": "https://hanbranda.com/seffaf-perde-fabrika-perdesi-dilimli-perde-konya.htm"
+      }
+    ]
   }
 }

@@ -68369,5 +68369,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://armodo.com.tr/images/armodo.jpg"
+  },
+  {
+    "name": "Oksimed Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Karpuzsekisi Mah. OSB 32. Cad. No:7, Melikgazi, Kayseri",
+    "phone": "+90 352 322 03 22",
+    "email": "info@oksimedmedical.com",
+    "website": "https://oksimedmedical.com/",
+    "services": {
+      "tr": "Tek kullanımlık medikal sarf malzemeleri üretimi.",
+      "en": "Manufacture of disposable medical supplies.",
+      "sr": "Proizvodnja medicinskog potrošnog materijala za jednokratnu upotrebu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oksimedmedical.com/wp-content/uploads/2023/03/oksijen-maskesi-1.png"
+  },
+  {
+    "name": "SY Grup Uşak",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Sarayaltı Mah. Celal Bayar Cad. A1 Blok No:88/Z19, Merkez, Uşak",
+    "phone": "+90 276 502 10 00",
+    "email": "info@sygrupusak.com",
+    "website": "https://sygrupusak.com/",
+    "services": {
+      "tr": "Konut inşaatı, proje ve taahhüt hizmetleri.",
+      "en": "Residential construction, project and contracting services.",
+      "sr": "Stambena izgradnja, projektovanje i izvođenje radova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sygrupusak.com/assets/img/can-apartmani-gece-led-cephe-800.webp"
+  },
+  {
+    "name": "Diyadin İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Uşak",
+    "district": "Eşme",
+    "location": "Şehitalibey Mah. Hastane Cad. No:37 D, Eşme, Uşak",
+    "phone": "+90 552 404 62 56",
+    "email": "info@diyadininsaat.com",
+    "website": "https://diyadininsaat.com/",
+    "services": {
+      "tr": "Villa ve taş ev inşaatı, proje ve uygulama.",
+      "en": "Villa and stone house construction, design and implementation.",
+      "sr": "Izgradnja vila i kamenih kuća, projektovanje i izvođenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://diyadininsaat.com/images/galeri/3.jpeg"
+  },
+  {
+    "name": "Mikro Dijital Ölçü",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Yakuplu, Pirinççiler Sanayi Sitesi Leylak Sok. No:1/1, Beylikdüzü, İstanbul",
+    "phone": "+90 212 876 94 56",
+    "email": "info@mic-co.com.tr",
+    "website": "https://mic-co.com.tr/",
+    "services": {
+      "tr": "Endüstriyel dijital ölçüm ve proses kontrol cihazları üretimi.",
+      "en": "Manufacture of industrial digital measuring and process control devices.",
+      "sr": "Proizvodnja industrijskih digitalnih mernih i procesnih upravljačkih uređaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mic-co.com.tr/system/img/2022/01/micco-ca-serisi-adim-kontrol-cihazlari.png"
+  },
+  {
+    "name": "Coşkun Branda · Körfez",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kocaeli",
+    "district": "Körfez",
+    "location": "Barbaros Mah. Kılıç Sok. No:1, Körfez, Kocaeli",
+    "phone": "+90 262 527 64 90",
+    "email": "info@coskunbranda.com.tr",
+    "website": "https://coskunbranda.com.tr/",
+    "services": {
+      "tr": "Tente, pergola ve branda üretim ve uygulamaları.",
+      "en": "Awning, pergola and tarpaulin production and installation.",
+      "sr": "Proizvodnja i ugradnja tendi, pergola i cerada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://coskunbranda.com.tr/wp-content/uploads/2022/04/pergola-tente-34.jpg"
+  },
+  {
+    "name": "Han Branda · Konya",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Selçuklu, Konya",
+    "phone": "+90 536 477 03 93",
+    "email": "info@hanbranda.com",
+    "website": "https://hanbranda.com/",
+    "services": {
+      "tr": "Branda, çadır, tente ve PVC şeffaf perde imalatı.",
+      "en": "Tarpaulin, tent, awning and transparent PVC curtain production.",
+      "sr": "Proizvodnja cerada, šatora, tendi i providnih PVC zavesa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hanbranda.com/grup/perde/seffaf-perde-fabrikasi-perdesi02.jpg"
   }
 ]
