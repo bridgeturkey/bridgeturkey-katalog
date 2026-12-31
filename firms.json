@@ -67909,5 +67909,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.marmaramedikal.com/img/marmara-medikal-yatak.jpeg"
+  },
+  {
+    "name": "EVA Engineering & Automation",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "Yahyakaptan Mah. Akasyalar Cad. B Blok Sitesi No:24/1, İzmit, Kocaeli",
+    "phone": "+90 554 111 98 73",
+    "email": "info@evasistem.com.tr",
+    "website": "https://evasistem.com.tr/",
+    "services": {
+      "tr": "Endüstriyel elektrik, otomasyon, konveyör ve pano kurulum hizmetleri.",
+      "en": "Industrial electrical, automation, conveyor and control panel installation services.",
+      "sr": "Industrijske elektroinstalacije, automatizacija, transporteri i montaža upravljačkih ormara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://evasistem.com.tr/wp-content/uploads/2025/11/IMG_0958-scaled.jpeg"
+  },
+  {
+    "name": "ACS Tıbbi Tekstil",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Kastamonu",
+    "district": "Seydiler",
+    "location": "Seydiler OSB, 108 Ada 3 Parsel, Seydiler, Kastamonu",
+    "phone": "+90 366 668 47 21",
+    "email": "mby@acstekstil.com",
+    "website": "https://www.acstekstil.com/",
+    "services": {
+      "tr": "Hidrofil gazlı bez, kompres, sargı bezi ve pamuklu ped üretimi.",
+      "en": "Manufacture of absorbent gauze, compresses, bandages and cotton pads.",
+      "sr": "Proizvodnja hidrofilne gaze, kompresa, zavoja i pamučnih jastučića."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.acstekstil.com/wp-content/uploads/2022/12/gazli_bez-90cm_100mt-duz_ve_xrli.jpg"
+  },
+  {
+    "name": "Kasmer Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kastamonu",
+    "district": "Seydiler",
+    "location": "Seydiler OSB, Yivo Cad. No:9, Seydiler, Kastamonu",
+    "phone": "+90 366 222 23 24",
+    "email": "info@kasmer.com.tr",
+    "website": "https://kasmer.com.tr/",
+    "services": {
+      "tr": "Doğal mermer blokları ve farklı renk ve dokularda mermer ürünleri.",
+      "en": "Natural marble blocks and marble products in different colors and textures.",
+      "sr": "Blokovi prirodnog mermera i mermerni proizvodi u različitim bojama i teksturama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kasmer.com.tr/wp-content/uploads/2026/08/Crocodile-Light.jpeg"
+  },
+  {
+    "name": "Viakasta Orman Ürünleri",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kastamonu",
+    "district": "Seydiler",
+    "location": "Merkez OSB Mah. 2. Cad. No:25, Seydiler, Kastamonu",
+    "phone": "+90 366 212 60 00",
+    "email": "info@viakasta.com",
+    "website": "https://viakasta.com/",
+    "services": {
+      "tr": "Kayın kereste, masif panel ve mobilya sanayine yönelik ahşap ürünleri.",
+      "en": "Beech lumber, solid wood panels and wood products for furniture manufacturing.",
+      "sr": "Bukova građa, masivne drvene ploče i drveni proizvodi za industriju nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://viakasta.com/upload/viakasta-5_1752826517_bufjk7.webp"
+  },
+  {
+    "name": "Can Ağaç Kereste",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Karabük",
+    "district": "Safranbolu",
+    "location": "Tokatlı Köyü, Merkez Mevkii, Küme Evleri No:139, Safranbolu, Karabük",
+    "phone": "+90 370 712 70 03",
+    "email": "",
+    "website": "https://canagac.com/",
+    "services": {
+      "tr": "İnşaatlık ve mobilyalık kereste üretimi, özel ölçü kesim ve fırınlama.",
+      "en": "Construction and furniture lumber production, custom cutting and drying.",
+      "sr": "Proizvodnja građevinske i nameštajne građe, sečenje po meri i sušenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari10.jpeg?v=1"
   }
 ]

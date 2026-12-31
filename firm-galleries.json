@@ -80111,5 +80111,127 @@
         "source": "https://www.marmaramedikal.com/galeri/"
       }
     ]
+  },
+  "eva engineering & automation|evasistem.com.tr": {
+    "kind": "project",
+    "source": "https://evasistem.com.tr/referans-projeler/",
+    "photos": [
+      {
+        "src": "https://evasistem.com.tr/wp-content/uploads/2025/11/IMG_0958-scaled.jpeg",
+        "source": "https://evasistem.com.tr/referans-projeler/"
+      },
+      {
+        "src": "https://evasistem.com.tr/wp-content/uploads/2025/11/IMG_7720-scaled.jpeg",
+        "source": "https://evasistem.com.tr/referans-projeler/"
+      }
+    ]
+  },
+  "acs tibbi tekstil|acstekstil.com": {
+    "kind": "product",
+    "source": "https://www.acstekstil.com/",
+    "photos": [
+      {
+        "src": "https://www.acstekstil.com/wp-content/uploads/2022/12/gazli_bez-90cm_100mt-duz_ve_xrli.jpg",
+        "source": "https://www.acstekstil.com/"
+      },
+      {
+        "src": "https://www.acstekstil.com/wp-content/uploads/2022/12/6175314.jpg",
+        "source": "https://www.acstekstil.com/"
+      },
+      {
+        "src": "https://www.acstekstil.com/wp-content/uploads/2022/12/hidrofil-sargi_bezleri.jpg",
+        "source": "https://www.acstekstil.com/"
+      },
+      {
+        "src": "https://www.acstekstil.com/wp-content/uploads/2022/12/ambalajli-urunler-500x284.jpg",
+        "source": "https://www.acstekstil.com/urunlerimiz/"
+      },
+      {
+        "src": "https://www.acstekstil.com/wp-content/uploads/2022/12/gaz_kompresler.jpg",
+        "source": "https://www.acstekstil.com/urun-kategori/spanclar/"
+      },
+      {
+        "src": "https://www.acstekstil.com/wp-content/uploads/2022/12/elastik-bandajlar_havlu-dokuma.jpg",
+        "source": "https://www.acstekstil.com/urun-kategori/elastik-bandaj/"
+      }
+    ]
+  },
+  "kasmer mermer|kasmer.com.tr": {
+    "kind": "product",
+    "source": "https://kasmer.com.tr/",
+    "photos": [
+      {
+        "src": "https://kasmer.com.tr/wp-content/uploads/2026/08/Crocodile-Light.jpeg",
+        "source": "https://kasmer.com.tr/"
+      },
+      {
+        "src": "https://kasmer.com.tr/wp-content/uploads/2026/08/Crocile-dark.jpeg",
+        "source": "https://kasmer.com.tr/"
+      },
+      {
+        "src": "https://kasmer.com.tr/wp-content/uploads/2025/09/ali2-1.png",
+        "source": "https://kasmer.com.tr/"
+      },
+      {
+        "src": "https://kasmer.com.tr/wp-content/uploads/2025/09/aligreygold1-1.png",
+        "source": "https://kasmer.com.tr/"
+      },
+      {
+        "src": "https://kasmer.com.tr/wp-content/uploads/2025/09/olive.png",
+        "source": "https://kasmer.com.tr/"
+      },
+      {
+        "src": "https://kasmer.com.tr/wp-content/uploads/2025/09/prestige-1024x683.png",
+        "source": "https://kasmer.com.tr/"
+      }
+    ]
+  },
+  "viakasta orman urunleri|viakasta.com": {
+    "kind": "factory",
+    "source": "https://viakasta.com/",
+    "photos": [
+      {
+        "src": "https://viakasta.com/upload/viakasta-5_1752826517_bufjk7.webp",
+        "source": "https://viakasta.com/"
+      },
+      {
+        "src": "https://viakasta.com/upload/whatsapp_image_2026-04-01_at_20-46-31.jpg",
+        "source": "https://viakasta.com/galeri"
+      },
+      {
+        "src": "https://viakasta.com/upload/whatsapp_image_2026-04-01_at_20-45-49.jpg",
+        "source": "https://viakasta.com/galeri"
+      }
+    ]
+  },
+  "can agac kereste|canagac.com": {
+    "kind": "factory",
+    "source": "https://canagac.com/#galeri",
+    "photos": [
+      {
+        "src": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari10.jpeg?v=1",
+        "source": "https://canagac.com/#galeri"
+      },
+      {
+        "src": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari16.jpeg",
+        "source": "https://canagac.com/#galeri"
+      },
+      {
+        "src": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari11.jpeg",
+        "source": "https://canagac.com/#galeri"
+      },
+      {
+        "src": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari12.jpeg",
+        "source": "https://canagac.com/#galeri"
+      },
+      {
+        "src": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari18.jpeg",
+        "source": "https://canagac.com/#galeri"
+      },
+      {
+        "src": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari7.webp?v=1",
+        "source": "https://canagac.com/#galeri"
+      }
+    ]
   }
 }
