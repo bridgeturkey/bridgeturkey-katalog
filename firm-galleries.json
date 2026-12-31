@@ -78659,5 +78659,109 @@
         "source": "https://argebozok.com/projelerimiz"
       }
     ]
+  },
+  "daglar makine|daglarmakine.com.tr": {
+    "kind": "project",
+    "source": "https://daglarmakine.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://daglarmakine.com.tr/wp-content/uploads/2025/07/0.482940195346393-11-scaled.webp",
+        "source": "https://daglarmakine.com.tr/galeri/"
+      },
+      {
+        "src": "https://daglarmakine.com.tr/wp-content/uploads/2025/07/0.5023379167104383-6-scaled.webp",
+        "source": "https://daglarmakine.com.tr/galeri/"
+      }
+    ]
+  },
+  "ece yazilim|eceyazilim.com": {
+    "kind": "project",
+    "source": "https://eceyazilim.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://eceyazilim.com/wp-content/uploads/2025/08/lms_manisa_1.jpg",
+        "source": "https://eceyazilim.com/projelerimiz/"
+      },
+      {
+        "src": "https://eceyazilim.com/wp-content/uploads/2025/08/halk_ekmek1.jpeg",
+        "source": "https://eceyazilim.com/portfolio/corum-sosyal-kart-projesi/"
+      }
+    ]
+  },
+  "qsg bilgisayar|qsgbilgisayar.com": {
+    "kind": "product",
+    "source": "https://www.qsgbilgisayar.com/urunlerimiz.html",
+    "photos": [
+      {
+        "src": "https://www.qsgbilgisayar.com/assets/products/reports-demo-v2.png",
+        "source": "https://www.qsgbilgisayar.com/urunlerimiz.html"
+      },
+      {
+        "src": "https://www.qsgbilgisayar.com/assets/products/summary-demo-v2.png",
+        "source": "https://www.qsgbilgisayar.com/urunlerimiz.html"
+      }
+    ]
+  },
+  "sanat concept|sanatmobilya.com": {
+    "kind": "project",
+    "source": "https://sanatmobilya.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://sanatmobilya.com/wp-content/uploads/2024/09/hak-img.jpg",
+        "source": "https://sanatmobilya.com/hakkimizda/"
+      }
+    ]
+  },
+  "tulpar tibbi urunler|tulparmed.com": {
+    "kind": "project",
+    "source": "https://tulparmed.com/galeri",
+    "photos": [
+      {
+        "src": "https://tulparmed.com/storage/app/uploads/public/611/67a/2f2/61167a2f2ab89130906099.jpg",
+        "source": "https://tulparmed.com/galeri"
+      },
+      {
+        "src": "https://tulparmed.com/storage/app/uploads/public/611/67a/2e0/61167a2e058b8328269458.jpg",
+        "source": "https://tulparmed.com/galeri"
+      },
+      {
+        "src": "https://tulparmed.com/storage/app/uploads/public/60a/d01/0d2/60ad010d2586b064776888.jpg",
+        "source": "https://tulparmed.com/galeri"
+      },
+      {
+        "src": "https://tulparmed.com/storage/app/uploads/public/60a/d01/0d2/60ad010d258f1169027726.jpg",
+        "source": "https://tulparmed.com/galeri"
+      },
+      {
+        "src": "https://tulparmed.com/storage/app/uploads/public/611/67a/2b4/61167a2b4be37804909176.jpg",
+        "source": "https://tulparmed.com/galeri"
+      },
+      {
+        "src": "https://tulparmed.com/storage/app/uploads/public/611/67a/2dc/61167a2dc56ec291028739.jpg",
+        "source": "https://tulparmed.com/galeri"
+      }
+    ]
+  },
+  "venaporta medikal|venaporta.com": {
+    "kind": "product",
+    "source": "https://venaporta.com/",
+    "photos": [
+      {
+        "src": "https://venaporta.com/wp-content/uploads/2026/02/venaporta-ptfe-felt-pledgets-600x313.jpg",
+        "source": "https://venaporta.com/"
+      },
+      {
+        "src": "https://venaporta.com/wp-content/uploads/2026/02/venaporta-polyester-vascular-retraction-tape-600x242.jpg",
+        "source": "https://venaporta.com/"
+      },
+      {
+        "src": "https://venaporta.com/wp-content/uploads/2026/02/venaporta-eptfe-cardiovascular-patch-600x298.jpg",
+        "source": "https://venaporta.com/"
+      },
+      {
+        "src": "https://venaporta.com/wp-content/uploads/2026/02/venaporta-ptfe-felt-strip-600x301.png",
+        "source": "https://venaporta.com/"
+      }
+    ]
   }
 }

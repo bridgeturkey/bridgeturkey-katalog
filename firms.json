@@ -66629,5 +66629,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://img1.wsimg.com/isteam/ip/32b1e17d-1dd1-4557-b74e-3973d0da22e3/DJI_0168.JPG/:/rs=w:900,m"
+  },
+  {
+    "name": "Dağlar Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Ahmet Turangazi OSB Mah. 19. Sok. No:16/1, Merkez, Sivas",
+    "phone": "+90 346 502 51 50",
+    "email": "kaliteyonetim@daglarmakine.com.tr",
+    "website": "https://daglarmakine.com.tr/",
+    "services": {
+      "tr": "Tarım makineleri ve tarımsal römork üretimi.",
+      "en": "Agricultural machinery and farm trailer manufacturing.",
+      "sr": "Proizvodnja poljoprivrednih mašina i prikolica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://daglarmakine.com.tr/wp-content/uploads/2025/07/0.482940195346393-11-scaled.webp"
+  },
+  {
+    "name": "Ece Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi, Teknokent İdari Bina No:1/9, Merkez, Çorum",
+    "phone": "+90 364 333 01 33",
+    "email": "iletisim@eceyazilim.com",
+    "website": "https://eceyazilim.com/",
+    "services": {
+      "tr": "Elektronik bilet, RFID çamaşırhane ve sterilizasyon yönetimi yazılımları.",
+      "en": "Electronic ticketing, RFID laundry and sterilization management software.",
+      "sr": "Softver za elektronske karte, RFID upravljanje vešerajima i sterilizacijom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eceyazilim.com/wp-content/uploads/2025/08/lms_manisa_1.jpg"
+  },
+  {
+    "name": "QSG Bilgisayar",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Yeniyol Mah. 1. Gazi Sok. No:23, Merkez, Çorum",
+    "phone": "+90 533 493 85 57",
+    "email": "info@qsgbilgisayar.com",
+    "website": "https://www.qsgbilgisayar.com/",
+    "services": {
+      "tr": "ERP çözümleri, Axion web raporlama ve özel yazılım geliştirme.",
+      "en": "ERP solutions, Axion web reporting and custom software development.",
+      "sr": "ERP rešenja, Axion veb izveštavanje i razvoj softvera po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.qsgbilgisayar.com/assets/products/reports-demo-v2.png"
+  },
+  {
+    "name": "Sanat Concept",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "İnegöl Mobilya Ağaç İşleri İhtisas OSB 1. Cad. No:6, İnegöl, Bursa",
+    "phone": "+90 224 711 23 65",
+    "email": "info@sanatmobilya.com",
+    "website": "https://sanatmobilya.com/",
+    "services": {
+      "tr": "Koltuk, yatak odası, yemek odası, masa ve kişiye özel mobilya üretimi.",
+      "en": "Sofas, bedroom and dining room furniture, tables and custom furniture production.",
+      "sr": "Proizvodnja sofa, nameštaja za spavaće i trpezarijske sobe, stolova i nameštaja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sanatmobilya.com/wp-content/uploads/2024/09/hak-img.jpg"
+  },
+  {
+    "name": "Tulpar Tıbbi Ürünler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Macun Mah. 177. Cad. Timko Blokları No:19 L-2, Yenimahalle, Ankara",
+    "phone": "+90 312 219 70 47",
+    "email": "info@tulparmed.com",
+    "website": "https://tulparmed.com/",
+    "services": {
+      "tr": "Ortopedik implantlar, cerrahi enstrümanlar ve sabitleme sistemleri üretimi.",
+      "en": "Manufacturing of orthopaedic implants, surgical instruments and fixation systems.",
+      "sr": "Proizvodnja ortopedskih implantata, hirurških instrumenata i sistema za fiksaciju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tulparmed.com/storage/app/uploads/public/611/67a/2f2/61167a2f2ab89130906099.jpg"
+  },
+  {
+    "name": "Venaporta Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İVOGSAN, İvedik, 1453. Sok. No:3/2, Yenimahalle, Ankara",
+    "phone": "+90 312 394 24 05",
+    "email": "info@venaporta.com",
+    "website": "https://venaporta.com/",
+    "services": {
+      "tr": "Kardiyovasküler cerrahi için tıbbi keçe, şerit ve yama üretimi.",
+      "en": "Manufacturing of surgical felt, tapes and patches for cardiovascular surgery.",
+      "sr": "Proizvodnja hirurškog filca, traka i zakrpa za kardiovaskularnu hirurgiju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://venaporta.com/wp-content/uploads/2026/02/venaporta-ptfe-felt-pledgets-600x313.jpg"
   }
 ]
