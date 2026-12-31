@@ -80429,5 +80429,127 @@
         "source": "https://bayidata.com/ekranlar/"
       }
     ]
+  },
+  "knt kagit|kntkagit.com": {
+    "kind": "factory",
+    "source": "https://kntkagit.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://kntkagit.com/wp-content/uploads/2023/07/fluting-1.jpg",
+        "source": "https://kntkagit.com/foto-galeri/"
+      },
+      {
+        "src": "https://kntkagit.com/wp-content/uploads/2023/07/testliner-2.jpg",
+        "source": "https://kntkagit.com/foto-galeri/"
+      },
+      {
+        "src": "https://kntkagit.com/wp-content/uploads/2023/07/imitasyon-kraft-1.jpg",
+        "source": "https://kntkagit.com/foto-galeri/"
+      },
+      {
+        "src": "https://kntkagit.com/wp-content/uploads/2023/07/hakkimizda-1.jpg",
+        "source": "https://kntkagit.com/foto-galeri/"
+      },
+      {
+        "src": "https://kntkagit.com/wp-content/uploads/2023/07/imitasyon-kraft-2.jpg",
+        "source": "https://kntkagit.com/foto-galeri/"
+      },
+      {
+        "src": "https://kntkagit.com/wp-content/uploads/2023/07/kraft-1.jpg",
+        "source": "https://kntkagit.com/"
+      }
+    ]
+  },
+  "mf art seramik|mfseramik.com": {
+    "kind": "project",
+    "source": "https://www.mfseramik.com/",
+    "photos": [
+      {
+        "src": "https://www.mfseramik.com/wp-content/uploads/2026/11/dji_fly_20261023_160336_0132_1792762317106_photo-scaled.webp",
+        "source": "https://www.mfseramik.com/"
+      },
+      {
+        "src": "https://www.mfseramik.com/wp-content/uploads/2026/12/mf-proje-akbank-01-scaled.webp",
+        "source": "https://www.mfseramik.com/mimari-projeler/"
+      },
+      {
+        "src": "https://www.mfseramik.com/wp-content/uploads/2026/12/mf-proje-wilde-03.webp",
+        "source": "https://www.mfseramik.com/mimari-projeler/"
+      },
+      {
+        "src": "https://www.mfseramik.com/wp-content/uploads/2020/11/31dfb88c-1712-4a1f-8e52-012d056da350.jpeg",
+        "source": "https://www.mfseramik.com/"
+      },
+      {
+        "src": "https://www.mfseramik.com/wp-content/uploads/2017/09/Cukur-Altigen-e1619793193267.jpg",
+        "source": "https://www.mfseramik.com/"
+      }
+    ]
+  },
+  "oztas makina ve metal|oztasmakina.com.tr": {
+    "kind": "factory",
+    "source": "https://www.oztasmakina.com.tr/trhaberdetay/ges-gunes-enerji-sistemi-projemizi-tamamladik",
+    "photos": [
+      {
+        "src": "https://www.oztasmakina.com.tr/uploads/ges_projesi_oztas_makina.jpeg",
+        "source": "https://www.oztasmakina.com.tr/trhaberdetay/ges-gunes-enerji-sistemi-projemizi-tamamladik"
+      },
+      {
+        "src": "https://www.oztasmakina.com.tr/uploads/0%20-%20web.jpg",
+        "source": "https://www.oztasmakina.com.tr/trhaberdetay/kmk-kutahya-torba-fabrikasi-montaji-devam-ediyor"
+      },
+      {
+        "src": "https://www.oztasmakina.com.tr/uploads/upload/web_tozalti.jpg",
+        "source": "https://www.oztasmakina.com.tr/"
+      },
+      {
+        "src": "https://www.oztasmakina.com.tr/uploads/upload/silindirikbukme.jpg",
+        "source": "https://www.oztasmakina.com.tr/"
+      },
+      {
+        "src": "https://www.oztasmakina.com.tr/uploads/upload/torna.jpeg",
+        "source": "https://www.oztasmakina.com.tr/"
+      }
+    ]
+  },
+  "pikotech plastik|pikotech.net": {
+    "kind": "factory",
+    "source": "https://www.pikotech.net/kurumsal/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.pikotech.net/uploads/1654430495-Pikotech_Fabrika.jpg",
+        "source": "https://www.pikotech.net/kurumsal/hakkimizda"
+      }
+    ]
+  },
+  "future polyester|futurepolyester.com.tr": {
+    "kind": "factory",
+    "source": "https://futurepolyester.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://futurepolyester.com.tr/assets/img/tesis-1.jpg",
+        "source": "https://futurepolyester.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://futurepolyester.com.tr/assets/img/tesis-3.jpg",
+        "source": "https://futurepolyester.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://futurepolyester.com.tr/assets/img/tesis-2.jpg",
+        "source": "https://futurepolyester.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://futurepolyester.com.tr/assets/img/neden-biz.jpg",
+        "source": "https://futurepolyester.com.tr/"
+      },
+      {
+        "src": "https://futurepolyester.com.tr/assets/img/urunler/4d-51mm-low-melt-black.jpg",
+        "source": "https://futurepolyester.com.tr/"
+      },
+      {
+        "src": "https://futurepolyester.com.tr/assets/img/urunler/4d-51-mm-low-melt-white.jpg",
+        "source": "https://futurepolyester.com.tr/"
+      }
+    ]
   }
 }

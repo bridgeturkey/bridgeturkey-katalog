@@ -68169,5 +68169,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://bayidata.com/gorsel/ekran-genel.webp"
+  },
+  {
+    "name": "KNT Kağıt",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Ankara Yolu Blv., Merkez, Çorum",
+    "phone": "+90 850 317 07 77",
+    "email": "info@kntkagit.com",
+    "website": "https://kntkagit.com/",
+    "services": {
+      "tr": "Geri dönüştürülmüş kağıt, kraft ve testliner üretimi.",
+      "en": "Recycled paper, kraft and testliner production.",
+      "sr": "Proizvodnja recikliranog papira, krafta i testlinera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kntkagit.com/wp-content/uploads/2023/07/fluting-1.jpg"
+  },
+  {
+    "name": "MF Art Seramik",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "2. OSB, 4. Cad. No:25, Merkez, Kütahya",
+    "phone": "+90 532 289 90 69",
+    "email": "info@mfseramik.com",
+    "website": "https://www.mfseramik.com/",
+    "services": {
+      "tr": "El yapımı seramik karo ve projeye özel seramik üretimi.",
+      "en": "Handmade ceramic tiles and custom project production.",
+      "sr": "Ručno izrađene keramičke pločice i proizvodnja po projektu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.mfseramik.com/wp-content/uploads/2026/11/dji_fly_20261023_160336_0132_1792762317106_photo-scaled.webp"
+  },
+  {
+    "name": "Öztaş Makina ve Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "30 Ağustos OSB, Çalca OSB Mah. 1. Cad. No:4, Merkez, Kütahya",
+    "phone": "+90 274 232 07 20",
+    "email": "oztas@oztasmakina.com.tr",
+    "website": "https://www.oztasmakina.com.tr/",
+    "services": {
+      "tr": "Endüstriyel çelik imalatı, talaşlı imalat ve tesis kurulumu.",
+      "en": "Industrial steel fabrication, machining and plant installation.",
+      "sr": "Industrijska izrada čeličnih konstrukcija, obrada i montaža postrojenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.oztasmakina.com.tr/uploads/ges_projesi_oztas_makina.jpeg"
+  },
+  {
+    "name": "Pikotech Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "30 Ağustos OSB, 1. Cad. No:4/8, Merkez, Kütahya",
+    "phone": "+90 274 502 00 03",
+    "email": "info@pikotech.net",
+    "website": "https://www.pikotech.net/",
+    "services": {
+      "tr": "Sıvı sabun pompası ve püskürtücü üretimi.",
+      "en": "Manufacture of liquid soap pumps and trigger sprayers.",
+      "sr": "Proizvodnja pumpica za tečni sapun i raspršivača."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pikotech.net/uploads/1654430495-Pikotech_Fabrika.jpg"
+  },
+  {
+    "name": "Future Polyester",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kilis",
+    "district": "Merkez",
+    "location": "OSB Mah. 28 No’lu Cad. Future İdari No:31, Merkez, Kilis",
+    "phone": "+90 342 324 26 67",
+    "email": "export@futurepolyester.com.tr",
+    "website": "https://futurepolyester.com.tr/",
+    "services": {
+      "tr": "Polyester elyaf ve düşük erime noktalı polyester elyaf üretimi.",
+      "en": "Polyester fibre and low-melt polyester production.",
+      "sr": "Proizvodnja poliesterskih vlakana i vlakana niske tačke topljenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://futurepolyester.com.tr/assets/img/tesis-1.jpg"
   }
 ]
