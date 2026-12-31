@@ -79937,5 +79937,105 @@
         "source": "https://etiketin.com.tr/"
       }
     ]
+  },
+  "onlar elektrik|onlarelektrik.com": {
+    "kind": "project",
+    "source": "https://onlarelektrik.com/",
+    "photos": [
+      {
+        "src": "https://onlarelektrik.com/wp-content/uploads/2021/11/108-1024x576.jpg",
+        "source": "https://onlarelektrik.com/"
+      },
+      {
+        "src": "https://onlarelektrik.com/wp-content/uploads/2021/11/115-1024x768.jpg",
+        "source": "https://onlarelektrik.com/"
+      },
+      {
+        "src": "https://onlarelektrik.com/wp-content/uploads/2021/11/114-1024x768.jpg",
+        "source": "https://onlarelektrik.com/"
+      },
+      {
+        "src": "https://onlarelektrik.com/wp-content/uploads/2021/11/96-1024x768.jpg",
+        "source": "https://onlarelektrik.com/"
+      },
+      {
+        "src": "https://onlarelektrik.com/wp-content/uploads/2021/11/65-1024x768.jpg",
+        "source": "https://onlarelektrik.com/"
+      },
+      {
+        "src": "https://onlarelektrik.com/wp-content/uploads/2021/11/56-1024x768.jpg",
+        "source": "https://onlarelektrik.com/"
+      }
+    ]
+  },
+  "restech electric|restechelectric.com": {
+    "kind": "project",
+    "source": "https://restechelectric.com/elektrik-pano-projelerimiz",
+    "photos": [
+      {
+        "src": "https://restechelectric.com/up-media/image/50kva-panolar.webp?v=1.0.1",
+        "source": "https://restechelectric.com/elektrik-pano-projelerimiz"
+      },
+      {
+        "src": "https://restechelectric.com/up-media/image/100kva-panolar.webp?v=1.0.1",
+        "source": "https://restechelectric.com/elektrik-pano-projelerimiz"
+      },
+      {
+        "src": "https://restechelectric.com/up-media/image/160kva-panolar.webp?v=1.0.1",
+        "source": "https://restechelectric.com/elektrik-pano-projelerimiz"
+      },
+      {
+        "src": "https://restechelectric.com/up-media/image/250kva-panolar.webp?v=1.0.1",
+        "source": "https://restechelectric.com/elektrik-pano-projelerimiz"
+      },
+      {
+        "src": "https://restechelectric.com/up-media/image/400kva-panolar.webp?v=1.0.1",
+        "source": "https://restechelectric.com/elektrik-pano-projelerimiz"
+      },
+      {
+        "src": "https://restechelectric.com/up-media/image/klemens-baglanti-isciligi.webp?v=1.0.1",
+        "source": "https://restechelectric.com/projelerimiz"
+      }
+    ]
+  },
+  "markan ambalaj|markanambalaj.com": {
+    "kind": "facility",
+    "source": "https://markanambalaj.com/uretim-tesisimiz",
+    "photos": [
+      {
+        "src": "https://markanambalaj.com/storage/facility/facility_6ab521f95247c7.09634473.jpg",
+        "source": "https://markanambalaj.com/uretim-tesisimiz"
+      },
+      {
+        "src": "https://markanambalaj.com/storage/facility/facility_6ab521f8f197e3.62506644.jpg",
+        "source": "https://markanambalaj.com/uretim-tesisimiz"
+      },
+      {
+        "src": "https://markanambalaj.com/storage/facility/facility_6ab521fa4d70c6.79664389.jpg",
+        "source": "https://markanambalaj.com/uretim-tesisimiz"
+      },
+      {
+        "src": "https://markanambalaj.com/storage/facility/facility_6ab521fa99c275.63270379.jpg",
+        "source": "https://markanambalaj.com/uretim-tesisimiz"
+      },
+      {
+        "src": "https://markanambalaj.com/storage/facility/facility_6ab521fb85f461.18677136.jpg",
+        "source": "https://markanambalaj.com/uretim-tesisimiz"
+      },
+      {
+        "src": "https://markanambalaj.com/storage/facility/facility_6ab521fd224719.61021526.jpg",
+        "source": "https://markanambalaj.com/uretim-tesisimiz"
+      }
+    ]
+  },
+  "erka doors|erkadoors.com": {
+    "kind": "project",
+    "source": "https://erkadoors.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://erkadoors.com/wp-content/uploads/2026/02/IMG_6173-1-scaled-e1771830030630.jpeg",
+        "source": "https://erkadoors.com/projelerimiz/"
+      }
+    ]
   }
 }

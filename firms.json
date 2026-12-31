@@ -67769,5 +67769,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://etiketin.com.tr/up-media/uploads/2025/09/damla-etiket.webp?v=1.0.2"
+  },
+  {
+    "name": "Onlar Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Hanlı Merkez Mah. Savcı Sok., Tuzla Sanayi Sitesi, Arifiye, Sakarya",
+    "phone": "0264 419 00 39",
+    "email": "info@onlarelektrik.com",
+    "website": "https://onlarelektrik.com/",
+    "services": {
+      "tr": "Endüstriyel elektrik tesisatı, güç dağıtımı ve otomasyon projeleri.",
+      "en": "Industrial electrical installations, power distribution and automation projects.",
+      "sr": "Industrijske električne instalacije, distribucija energije i projekti automatizacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://onlarelektrik.com/wp-content/uploads/2021/11/108-1024x576.jpg"
+  },
+  {
+    "name": "Restech Electric",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Erenler Mah. 1193 Sok. No:45 A1 Blok Meydan 54 AVM, Erenler, Sakarya",
+    "phone": "0264 503 12 00",
+    "email": "info@restechelectric.com",
+    "website": "https://restechelectric.com/",
+    "services": {
+      "tr": "Elektrik panosu üretimi ve enerji sistemleri, elektrik taahhüt.",
+      "en": "Electrical panel manufacturing, energy systems and electrical contracting.",
+      "sr": "Proizvodnja električnih ormara, energetski sistemi i elektroinstalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://restechelectric.com/up-media/image/50kva-panolar.webp?v=1.0.1"
+  },
+  {
+    "name": "Markan Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Süleymaniye Mah. Donji Vakuf Sok. No:5, İnegöl, Bursa",
+    "phone": "0224 714 84 77",
+    "email": "info@markanambalaj.com",
+    "website": "https://markanambalaj.com/",
+    "services": {
+      "tr": "Oluklu mukavva, karton kutu, koli ve ambalaj üretimi.",
+      "en": "Corrugated cardboard, cartons, boxes and packaging manufacturing.",
+      "sr": "Proizvodnja valovitog kartona, kutija i ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://markanambalaj.com/storage/facility/facility_6ab521f95247c7.09634473.jpg"
+  },
+  {
+    "name": "Erka Doors",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Bakırköy",
+    "location": "Terraki Cad. Karacaoğlan Sok. No:7/1, Bakırköy, İstanbul",
+    "phone": "0212 660 07 43",
+    "email": "info@erkadoors.com",
+    "website": "https://erkadoors.com/",
+    "services": {
+      "tr": "Otomatik garaj kapıları, cam kayar kapılar ve kepenk sistemleri.",
+      "en": "Automatic garage doors, sliding glass doors and shutters.",
+      "sr": "Automatska garažna vrata, klizna staklena vrata i rolo sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erkadoors.com/wp-content/uploads/2026/02/IMG_6173-1-scaled-e1771830030630.jpeg"
   }
 ]
