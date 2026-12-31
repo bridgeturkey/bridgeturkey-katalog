@@ -68669,5 +68669,205 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.atilimambalaj.com/upload/big/image569137212bc4e.jpg"
+  },
+  {
+    "name": "Balorman INT",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık Köyü, Susuzkınık OSB Mevkii 10. Cad. No:10/1, Merkez, Bolu",
+    "phone": "+90 374 243 94 92",
+    "email": "info@balormanint.com",
+    "website": "https://www.balormanint.com/",
+    "services": {
+      "tr": "Modüler mobilya, kereste ve ambalaj destek malzemeleri üretimi.",
+      "en": "Modular furniture, timber and packaging support materials.",
+      "sr": "Proizvodnja modularnog nameštaja, drvne građe i pomoćnih materijala za ambalažu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.balormanint.com/assets/media/2026/08/slider-balorman-int-1.webp"
+  },
+  {
+    "name": "Decorita",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık OSB 4. Cad. No:6, Merkez, Bolu",
+    "phone": "+90 532 375 30 14",
+    "email": "info@decorita.com.tr",
+    "website": "https://www.decorita.com.tr/",
+    "services": {
+      "tr": "Dekoratif cam tablolar, mutfak tezgah arası cam ve cam aksesuarları.",
+      "en": "Decorative glass pictures, kitchen splashbacks and glass accessories.",
+      "sr": "Dekorativne staklene slike, kuhinjske staklene obloge i stakleni pribor."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.decorita.com.tr/assets/img/referans/tablo/1.jpg"
+  },
+  {
+    "name": "Ens Kids Collection",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık Köyü, OSB 4. Cad. No:4, Merkez, Bolu",
+    "phone": "+90 374 243 88 18",
+    "email": "info@enskids.com.tr",
+    "website": "https://www.enskids.com.tr/",
+    "services": {
+      "tr": "Ahşap anaokulu mobilyaları, masa, sandalye ve Montessori ürünleri.",
+      "en": "Wooden preschool furniture, tables, chairs and Montessori products.",
+      "sr": "Drveni nameštaj za vrtiće, stolovi, stolice i Montessori proizvodi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.enskids.com.tr/wp-content/uploads/2023/11/enskids-2-1024x576.jpg"
+  },
+  {
+    "name": "Kayış Kereste",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Eski İstanbul Cad. No:59, Merkez, Bolu",
+    "phone": "+90 374 215 11 73",
+    "email": "",
+    "website": "https://kayiskereste.com/",
+    "services": {
+      "tr": "İnşaatlık ve doğramalık kereste, lambri ve ahşap döşeme.",
+      "en": "Construction and joinery timber, panelling and wooden flooring.",
+      "sr": "Građevinska i stolarska građa, drvene obloge i podovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayiskereste.com/images/kayis/galleri/024.jpg"
+  },
+  {
+    "name": "Bolçi",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 1. Cad. No:38, Merkez, Bolu",
+    "phone": "+90 374 243 89 95",
+    "email": "bolci@bolci.com.tr",
+    "website": "https://www.bolci.com.tr/",
+    "services": {
+      "tr": "Çikolata, tablet, madlen ve hediyelik çikolata üretimi.",
+      "en": "Chocolate, bars, squares and gift chocolates.",
+      "sr": "Proizvodnja čokolade, tabli, pralina i poklon čokolade."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bolci.com.tr/dacegug/2023/03/Bolu-Cikolatasi2-1.jpg"
+  },
+  {
+    "name": "Mepak",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık OSB Mevkii 11. Cad. No:7, Merkez, Bolu",
+    "phone": "+90 374 243 96 37",
+    "email": "info@mepak.com.tr",
+    "website": "https://mepak.com.tr/",
+    "services": {
+      "tr": "Otomotiv ve beyaz eşya sanayisi için hassas metal parça ve CNC işleme.",
+      "en": "Precision metal components and CNC machining for automotive and appliance industries.",
+      "sr": "Precizni metalni delovi i CNC obrada za automobilsku industriju i belu tehniku."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mepak.com.tr/images/curated/factory-front.jpg"
+  },
+  {
+    "name": "5K Karavan",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık OSB 11. Cad. No:16, Merkez, Bolu",
+    "phone": "+90 850 590 55 55",
+    "email": "info@5kkaravan.com",
+    "website": "https://www.5kkaravan.com/",
+    "services": {
+      "tr": "Motokaravan ve çekme karavan üretimi, karavan dönüşümü.",
+      "en": "Motorhome and caravan manufacturing and camper conversion.",
+      "sr": "Proizvodnja autodomova i kamp prikolica, prerada vozila u kampere."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.5kkaravan.com/wp-content/uploads/2024/11/5k-karavan-kurumsal-hakkimizda.jpg"
+  },
+  {
+    "name": "Petek Metal Plastik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Susuzkınık Köyü, Susuzkınık OSB Mevkii 10. Cad. No:19, Merkez, Bolu",
+    "phone": "+90 374 212 27 41",
+    "email": "petek@petekas.com.tr",
+    "website": "https://petekas.com.tr/",
+    "services": {
+      "tr": "Beyaz eşya parçaları, serigrafi ve tampon baskı, parça montajı.",
+      "en": "Home appliance components, screen and pad printing, parts assembly.",
+      "sr": "Delovi za belu tehniku, sito i tampon štampa, montaža delova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://petekas.com.tr/gallery/10MM3_210N/drone_4_1661244543.png"
+  },
+  {
+    "name": "Alsa Brode Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 10. Cad. No:21, Merkez, Bolu",
+    "phone": "+90 374 270 01 96",
+    "email": "info@alsa.com.tr",
+    "website": "https://alsatekstil.com/",
+    "services": {
+      "tr": "Jakarlı brode, brode kumaş, güpür ve perdelik tekstil üretimi.",
+      "en": "Jacquard embroidery, embroidered fabric, guipure and curtain textiles.",
+      "sr": "Proizvodnja žakard veza, vezenih tkanina, gipura i tekstila za zavese."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alsatekstil.com/ajan360-content/themes/ajans360/assets/img/ALI_2993.jpg"
+  },
+  {
+    "name": "Öztabak Makine Kalıp",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Küçükberk Köyü, Sultan Köyü Yolu No:8, Merkez, Bolu",
+    "phone": "+90 374 212 31 53",
+    "email": "info@oztabakmakina.com",
+    "website": "https://oztabakmakina.com/",
+    "services": {
+      "tr": "Ocak ızgaraları, kalıp ve üretim makineleri imalatı.",
+      "en": "Cooker pan supports, moulds and production machinery.",
+      "sr": "Proizvodnja rešetki za šporete, kalupa i proizvodnih mašina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oztabakmakina.com/uploads/IMG-20190403-WA0014.jpg"
   }
 ]

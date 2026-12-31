@@ -81031,5 +81031,249 @@
         "source": "https://www.atilimambalaj.com/kurumsal/sirket-profili/"
       }
     ]
+  },
+  "balorman int|balormanint.com": {
+    "kind": "factory",
+    "source": "https://www.balormanint.com/bolu-fabrika/",
+    "photos": [
+      {
+        "src": "https://www.balormanint.com/assets/media/2026/08/slider-balorman-int-1.webp",
+        "source": "https://www.balormanint.com/bolu-fabrika/"
+      }
+    ]
+  },
+  "decorita|decorita.com.tr": {
+    "kind": "project",
+    "source": "https://www.decorita.com.tr/referans_tablo",
+    "photos": [
+      {
+        "src": "https://www.decorita.com.tr/assets/img/referans/tablo/1.jpg",
+        "source": "https://www.decorita.com.tr/referans_tablo"
+      },
+      {
+        "src": "https://www.decorita.com.tr/assets/img/referans/tablo/18.jpg",
+        "source": "https://www.decorita.com.tr/referans_tablo"
+      },
+      {
+        "src": "https://www.decorita.com.tr/assets/img/referans/tablo/8.jpg",
+        "source": "https://www.decorita.com.tr/referans_tablo"
+      },
+      {
+        "src": "https://www.decorita.com.tr/assets/img/referans/tablo/11.jpg",
+        "source": "https://www.decorita.com.tr/referans_tablo"
+      },
+      {
+        "src": "https://www.decorita.com.tr/assets/img/referans/tablo/12.jpg",
+        "source": "https://www.decorita.com.tr/referans_tablo"
+      },
+      {
+        "src": "https://www.decorita.com.tr/assets/img/referans/tablo/14.jpg",
+        "source": "https://www.decorita.com.tr/referans_tablo"
+      }
+    ]
+  },
+  "ens kids collection|enskids.com.tr": {
+    "kind": "factory",
+    "source": "https://www.enskids.com.tr/video-galeri/",
+    "photos": [
+      {
+        "src": "https://www.enskids.com.tr/wp-content/uploads/2023/11/enskids-2-1024x576.jpg",
+        "source": "https://www.enskids.com.tr/video-galeri/"
+      },
+      {
+        "src": "https://www.enskids.com.tr/wp-content/uploads/2023/01/dss-1024x576.png",
+        "source": "https://www.enskids.com.tr/video-galeri/"
+      }
+    ]
+  },
+  "kayis kereste|kayiskereste.com": {
+    "kind": "factory",
+    "source": "https://kayiskereste.com/photo-gallery",
+    "photos": [
+      {
+        "src": "https://kayiskereste.com/images/kayis/galleri/024.jpg",
+        "source": "https://kayiskereste.com/photo-gallery"
+      },
+      {
+        "src": "https://kayiskereste.com/images/kayis/galleri/001.jpg",
+        "source": "https://kayiskereste.com/photo-gallery"
+      },
+      {
+        "src": "https://kayiskereste.com/images/kayis/galleri/004.jpg",
+        "source": "https://kayiskereste.com/photo-gallery"
+      },
+      {
+        "src": "https://kayiskereste.com/images/kayis/galleri/005.jpg",
+        "source": "https://kayiskereste.com/photo-gallery"
+      },
+      {
+        "src": "https://kayiskereste.com/images/kayis/galleri/008.jpg",
+        "source": "https://kayiskereste.com/photo-gallery"
+      },
+      {
+        "src": "https://kayiskereste.com/images/kayis/galleri/013.jpg",
+        "source": "https://kayiskereste.com/photo-gallery"
+      }
+    ]
+  },
+  "bolci|bolci.com.tr": {
+    "kind": "product",
+    "source": "https://www.bolci.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.bolci.com.tr/dacegug/2023/03/Bolu-Cikolatasi2-1.jpg",
+        "source": "https://www.bolci.com.tr/"
+      },
+      {
+        "src": "https://www.bolci.com.tr/dacegug/2023/03/Tablet2-1.jpg",
+        "source": "https://www.bolci.com.tr/"
+      },
+      {
+        "src": "https://www.bolci.com.tr/dacegug/2023/03/Kirmizi-2.jpg",
+        "source": "https://www.bolci.com.tr/"
+      },
+      {
+        "src": "https://www.bolci.com.tr/dacegug/2023/03/Spesiyal.jpg",
+        "source": "https://www.bolci.com.tr/"
+      },
+      {
+        "src": "https://www.bolci.com.tr/dacegug/2023/03/Madlen1300x585.jpg",
+        "source": "https://www.bolci.com.tr/"
+      },
+      {
+        "src": "https://www.bolci.com.tr/dacegug/2023/03/Beyoglu-Cikolatasi2-2.jpg",
+        "source": "https://www.bolci.com.tr/"
+      }
+    ]
+  },
+  "mepak|mepak.com.tr": {
+    "kind": "factory",
+    "source": "https://mepak.com.tr/iletisim/",
+    "photos": [
+      {
+        "src": "https://mepak.com.tr/images/curated/factory-front.jpg",
+        "source": "https://mepak.com.tr/iletisim/"
+      },
+      {
+        "src": "https://mepak.com.tr/images/curated/factory-exterior.jpg",
+        "source": "https://mepak.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://mepak.com.tr/images/curated/production-floor.jpg",
+        "source": "https://mepak.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://mepak.com.tr/uploads/8.jpg",
+        "source": "https://mepak.com.tr/"
+      }
+    ]
+  },
+  "5k karavan|5kkaravan.com": {
+    "kind": "factory",
+    "source": "https://www.5kkaravan.com/hakkimizda-5k-karavan/",
+    "photos": [
+      {
+        "src": "https://www.5kkaravan.com/wp-content/uploads/2024/11/5k-karavan-kurumsal-hakkimizda.jpg",
+        "source": "https://www.5kkaravan.com/hakkimizda-5k-karavan/"
+      },
+      {
+        "src": "https://www.5kkaravan.com/wp-content/uploads/2025/01/5k-1-830x535.jpg",
+        "source": "https://www.5kkaravan.com/"
+      },
+      {
+        "src": "https://www.5kkaravan.com/wp-content/uploads/2025/01/off-road-blog-1-876x535.jpg",
+        "source": "https://www.5kkaravan.com/"
+      }
+    ]
+  },
+  "petek metal plastik|petekas.com.tr": {
+    "kind": "factory",
+    "source": "https://petekas.com.tr/galeri/97/17",
+    "photos": [
+      {
+        "src": "https://petekas.com.tr/gallery/10MM3_210N/drone_4_1661244543.png",
+        "source": "https://petekas.com.tr/galeri/97/17"
+      },
+      {
+        "src": "https://petekas.com.tr/gallery/10MM3_210N/drone_7_1661244545.png",
+        "source": "https://petekas.com.tr/galeri/97/17"
+      },
+      {
+        "src": "https://petekas.com.tr/gallery/10MM3_210N/20150930_131932_1661244720.jpg",
+        "source": "https://petekas.com.tr/galeri/97/17"
+      },
+      {
+        "src": "https://petekas.com.tr/gallery/10MM3_210N/DSC04502_1661244709.JPG",
+        "source": "https://petekas.com.tr/galeri/97/17"
+      },
+      {
+        "src": "https://petekas.com.tr/gallery/10MM3_210N/20150624_113051_1661244715.jpg",
+        "source": "https://petekas.com.tr/galeri/97/17"
+      },
+      {
+        "src": "https://petekas.com.tr/gallery/10MM3_210N/petek_20_1661244722.JPG",
+        "source": "https://petekas.com.tr/galeri/97/17"
+      }
+    ]
+  },
+  "alsa brode tekstil|alsatekstil.com": {
+    "kind": "factory",
+    "source": "https://alsatekstil.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://alsatekstil.com/ajan360-content/themes/ajans360/assets/img/ALI_2993.jpg",
+        "source": "https://alsatekstil.com/hakkimizda/"
+      },
+      {
+        "src": "https://alsatekstil.com/ajan360-content/themes/ajans360/assets/img/slider-2.jpg",
+        "source": "https://alsatekstil.com/"
+      },
+      {
+        "src": "https://alsatekstil.com/ajan360-content/themes/ajans360/assets/img/slider-3.jpg",
+        "source": "https://alsatekstil.com/"
+      },
+      {
+        "src": "https://alsatekstil.com/ajan360-content/uploads/2021/11/F111.png",
+        "source": "https://alsatekstil.com/urunler/bant-vual/"
+      },
+      {
+        "src": "https://alsatekstil.com/ajan360-content/uploads/2021/11/F108.png",
+        "source": "https://alsatekstil.com/urunler/bant-vual/"
+      },
+      {
+        "src": "https://alsatekstil.com/ajan360-content/uploads/2021/11/Gupur-3.png",
+        "source": "https://alsatekstil.com/urunler/gupur/"
+      }
+    ]
+  },
+  "oztabak makine kalip|oztabakmakina.com": {
+    "kind": "factory",
+    "source": "https://oztabakmakina.com/Galeri.asp",
+    "photos": [
+      {
+        "src": "https://oztabakmakina.com/uploads/IMG-20190403-WA0014.jpg",
+        "source": "https://oztabakmakina.com/Galeri.asp"
+      },
+      {
+        "src": "https://oztabakmakina.com/uploads/IMG-20190403-WA0034.jpg",
+        "source": "https://oztabakmakina.com/Galeri.asp"
+      },
+      {
+        "src": "https://oztabakmakina.com/uploads/IMG-20190403-WA0033.jpg",
+        "source": "https://oztabakmakina.com/Galeri.asp"
+      },
+      {
+        "src": "https://oztabakmakina.com/uploads/IMG-20190403-WA0030.jpg",
+        "source": "https://oztabakmakina.com/Galeri.asp"
+      },
+      {
+        "src": "https://oztabakmakina.com/uploads/IMG-20190403-WA0027.jpg",
+        "source": "https://oztabakmakina.com/Galeri.asp"
+      },
+      {
+        "src": "https://oztabakmakina.com/uploads/IMG-20190326-WA0019.jpg",
+        "source": "https://oztabakmakina.com/Galeri.asp"
+      }
+    ]
   }
 }
