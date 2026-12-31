@@ -67209,5 +67209,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.sehzadelojistik.com/upload/picture/resim9.jpg"
+  },
+  {
+    "name": "2A Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "ASO 2-3 Alcı OSB Mah. 2013. Cad. No:11, Sincan, Ankara",
+    "phone": "+90 312 503 23 06",
+    "email": "info@2alighting.com.tr",
+    "website": "https://2alighting.com.tr/",
+    "services": {
+      "tr": "Dış mekân, yol, endüstriyel ve dekoratif aydınlatma armatürleri.",
+      "en": "Outdoor, road, industrial and decorative lighting fixtures.",
+      "sr": "Spoljna, putna, industrijska i dekorativna rasvetna tela."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://2alighting.com.tr/UserFiles/Document/fuaryapi-b97.jpg"
+  },
+  {
+    "name": "Lavin Lighting · Letlucent",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Ahi Evran OSB Mah. Anadolu Cad. No:25/2, Sincan, Ankara",
+    "phone": "+90 312 267 56 57",
+    "email": "info@lavinlight.com",
+    "website": "https://www.lavinlight.com/",
+    "services": {
+      "tr": "LED iç ve dış mekân aydınlatması, güneş enerjili armatürler.",
+      "en": "Indoor and outdoor LED lighting, solar luminaires.",
+      "sr": "Unutrašnja i spoljašnja LED rasveta, solarna rasvetna tela."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lavinlight.com/storage/2026/01/22/c69878302922e6eef9fa6b6c6d0d993d1cb6b805.webp"
+  },
+  {
+    "name": "Konzade",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Meram",
+    "location": "Toprak Sarnıç Mah. Meram Sanayi, Anadolu Sok. No:1, Meram, Konya",
+    "phone": "+90 332 320 12 20",
+    "email": "info@konzade.com",
+    "website": "https://konzade.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ekipmanları, pişirme ve hazırlık makineleri.",
+      "en": "Commercial kitchen equipment, cooking and preparation machines.",
+      "sr": "Profesionalna kuhinjska oprema, uređaji za kuvanje i pripremu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://konzade.com/uploads/projeler_v/images/proje-1/k80hPonOJi_photo-2020-10-16-13-09-58.jpg"
+  },
+  {
+    "name": "Elit Dizayn Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Karabağlar",
+    "location": "4306. Sok. No:10, Karabağlar, İzmir",
+    "phone": "+90 232 253 53 76",
+    "email": "info@elitdzn.com",
+    "website": "https://elitdzn.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak ve soğutma sistemleri, açık büfe uygulamaları.",
+      "en": "Commercial kitchen and refrigeration systems, buffet installations.",
+      "sr": "Profesionalni kuhinjski i rashladni sistemi, bife instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elitdzn.com/img/bufe.jpg"
+  },
+  {
+    "name": "Karamürsel Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kocaeli",
+    "district": "Karamürsel",
+    "location": "Kayacık Mah. Amiral Cad. No:477, Karamürsel, Kocaeli",
+    "phone": "+90 262 454 11 70",
+    "email": "info@karamurselbranda.com",
+    "website": "https://karamurselbranda.com/",
+    "services": {
+      "tr": "Araç brandaları, tente, şeffaf kaplama ve şemsiye sistemleri.",
+      "en": "Vehicle tarpaulins, awnings, transparent enclosures and umbrellas.",
+      "sr": "Cerade za vozila, tende, providne pregrade i suncobrani."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karamurselbranda.com/wp-content/uploads/2022/07/20190713_184933-1024x498.jpg"
+  },
+  {
+    "name": "Borpanel",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Samsun Serbest Bölge, 19 Mayıs Blv. No:18, İlkadım, Samsun",
+    "phone": "+90 362 445 19 74",
+    "email": "info@borpanel.com.tr",
+    "website": "https://www.borpanel.com.tr/",
+    "services": {
+      "tr": "Ahşap kapı, mutfak, banyo ve projeye özel mobilya üretimi.",
+      "en": "Wooden doors, kitchens, bathrooms and bespoke project furniture.",
+      "sr": "Drvena vrata, kuhinje, kupatila i nameštaj po projektu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.borpanel.com.tr/images/referanslar/istanbulvadisehir3.jpeg"
+  },
+  {
+    "name": "OGG Makine ve Otomasyon",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl OSB, 107. Cad. No:4, Odunpazarı, Eskişehir",
+    "phone": "+90 552 152 92 78",
+    "email": "info@oggmakine.com",
+    "website": "https://www.oggmakine.com/",
+    "services": {
+      "tr": "Konveyör, özel makine ve endüstriyel otomasyon sistemleri.",
+      "en": "Conveyors, custom machinery and industrial automation systems.",
+      "sr": "Transporteri, namenske mašine i industrijska automatizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.oggmakine.com/gallery_gen/d24ecfff91e2c30c9986324824bf75f5_fit.jpg?ts=1798140820"
   }
 ]
