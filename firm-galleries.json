@@ -79695,5 +79695,103 @@
         "source": "https://abirsove.com/tr/hakkimizda"
       }
     ]
+  },
+  "gulcam|bartingulcam.com": {
+    "kind": "reference",
+    "source": "https://bartingulcam.com/referanslar/detay/cam-balkon",
+    "photos": [
+      {
+        "src": "https://bartingulcam.com/img/1920/images/uygulamalar/8207d2963c12cad6.webp",
+        "source": "https://bartingulcam.com/referanslar/detay/cam-balkon"
+      },
+      {
+        "src": "https://bartingulcam.com/img/1920/images/uygulamalar/fd48c0896c4154df.webp",
+        "source": "https://bartingulcam.com/referanslar/detay/cam-balkon"
+      },
+      {
+        "src": "https://bartingulcam.com/img/1920/images/uygulamalar/d07dea3daf6d47ce.webp",
+        "source": "https://bartingulcam.com/referanslar/detay/cam-balkon"
+      },
+      {
+        "src": "https://bartingulcam.com/img/1920/images/uygulamalar/9982366e7ee196f5.webp",
+        "source": "https://bartingulcam.com/referanslar/detay/cam-balkon"
+      },
+      {
+        "src": "https://bartingulcam.com/img/1920/images/uygulamalar/14164257c778ad05.webp",
+        "source": "https://bartingulcam.com/referanslar/detay/cam-balkon"
+      },
+      {
+        "src": "https://bartingulcam.com/img/1920/images/uygulamalar/3c78d39bc01917a2.webp",
+        "source": "https://bartingulcam.com/referanslar/detay/cam-balkon"
+      }
+    ]
+  },
+  "kutsal plastik ambalaj|kutsalplastik.com": {
+    "kind": "product",
+    "source": "https://www.kutsalplastik.com/Kutsal-Plastik-&-Ambalaj-|-Hakkimizda.html",
+    "photos": [
+      {
+        "src": "https://www.kutsalplastik.com/uploads/840x/1L8W0G1I0T7W0Y6O.JPG",
+        "source": "https://www.kutsalplastik.com/Kutsal-Plastik-&-Ambalaj-|-Hakkimizda.html"
+      }
+    ]
+  },
+  "ma epsilon otomasyon|epsilonotomasyon.com": {
+    "kind": "reference",
+    "source": "https://epsilonotomasyon.com/Galerimiz.html",
+    "photos": [
+      {
+        "src": "https://epsilonotomasyon.com/images/galerimiz/big/16.jpg",
+        "source": "https://epsilonotomasyon.com/Galerimiz.html"
+      },
+      {
+        "src": "https://epsilonotomasyon.com/images/galerimiz/big/7.jpg",
+        "source": "https://epsilonotomasyon.com/Galerimiz.html"
+      },
+      {
+        "src": "https://epsilonotomasyon.com/images/galerimiz/big/14.jpg",
+        "source": "https://epsilonotomasyon.com/Galerimiz.html"
+      },
+      {
+        "src": "https://epsilonotomasyon.com/images/galerimiz/big/15.jpg",
+        "source": "https://epsilonotomasyon.com/Galerimiz.html"
+      },
+      {
+        "src": "https://epsilonotomasyon.com/images/galerimiz/big/17.jpg",
+        "source": "https://epsilonotomasyon.com/Galerimiz.html"
+      },
+      {
+        "src": "https://epsilonotomasyon.com/images/galerimiz/big/20.jpg",
+        "source": "https://epsilonotomasyon.com/Galerimiz.html"
+      },
+      {
+        "src": "https://epsilonotomasyon.com/images/galerimiz/big/21.jpg",
+        "source": "https://epsilonotomasyon.com/Galerimiz.html"
+      }
+    ]
+  },
+  "respect elektrik|respectelektrik.com": {
+    "kind": "reference",
+    "source": "https://respectelektrik.com/galeri/",
+    "photos": [
+      {
+        "src": "https://respectelektrik.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-03-at-23.32.50-e1733544794933.jpeg",
+        "source": "https://respectelektrik.com/galeri/"
+      },
+      {
+        "src": "https://respectelektrik.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-03-at-23.32.17-1.jpeg",
+        "source": "https://respectelektrik.com/galeri/"
+      }
+    ]
+  },
+  "yavuzpack|yavuzpack.com": {
+    "kind": "product",
+    "source": "https://yavuzpack.com/galeri",
+    "photos": [
+      {
+        "src": "https://yavuzpack.com/asset/yavuzpack/img/galeri-1.jpg",
+        "source": "https://yavuzpack.com/galeri"
+      }
+    ]
   }
 }

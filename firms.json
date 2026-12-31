@@ -67549,5 +67549,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://abirsove.com/uploads/media/uygulamalar/uygulama-02.jpg"
+  },
+  {
+    "name": "Gülcam",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Bartın",
+    "district": "Merkez",
+    "location": "Orta Mah. Hendekyanı Cad. No:110/1, Merkez, Bartın",
+    "phone": "+90 378 228 55 15",
+    "email": "info@bartingulcam.com",
+    "website": "https://bartingulcam.com/",
+    "services": {
+      "tr": "Cam balkon, PVC pencere ve kapı, panjur ve kepenk sistemleri.",
+      "en": "Balcony glazing, PVC windows and doors, shutters.",
+      "sr": "Zastakljivanje balkona, PVC prozori i vrata, roletne."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bartingulcam.com/img/1920/images/uygulamalar/8207d2963c12cad6.webp"
+  },
+  {
+    "name": "Kutsal Plastik Ambalaj",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "2. Organize Sanayi Bölgesi, Celal Doğan Blv. No:18, Şehitkamil, Gaziantep",
+    "phone": "+90 532 591 46 42",
+    "email": "info@kutsalplastik.com",
+    "website": "https://www.kutsalplastik.com/",
+    "services": {
+      "tr": "Plastik film ve ambalaj üretimi.",
+      "en": "Plastic film and packaging production.",
+      "sr": "Proizvodnja plastičnih folija i ambalaže."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kutsalplastik.com/uploads/840x/1L8W0G1I0T7W0Y6O.JPG"
+  },
+  {
+    "name": "MA Epsilon Otomasyon",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "İlbade Mah. 127. Sok. No:12/A, Merkezefendi, Denizli",
+    "phone": "+90 258 263 22 32",
+    "email": "info@epsilonotomasyon.com",
+    "website": "https://epsilonotomasyon.com/",
+    "services": {
+      "tr": "Endüstriyel makine ve süreç otomasyonu, kontrol panoları.",
+      "en": "Industrial machine and process automation, control panels.",
+      "sr": "Industrijska automatizacija mašina i procesa, upravljački ormari."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://epsilonotomasyon.com/images/galerimiz/big/16.jpg"
+  },
+  {
+    "name": "Respect Elektrik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Dokuzkavaklar Mah. 2036. Sok. No:64/A, Pamukkale, Denizli",
+    "phone": "+90 541 411 07 94",
+    "email": "info@respectelektrik.com",
+    "website": "https://respectelektrik.com/",
+    "services": {
+      "tr": "Elektrik altyapısı, endüstriyel otomasyon ve güneş enerjisi uygulamaları.",
+      "en": "Electrical infrastructure, industrial automation and solar energy installations.",
+      "sr": "Elektroinstalacije, industrijska automatizacija i solarni sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://respectelektrik.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-03-at-23.32.50-e1733544794933.jpeg"
+  },
+  {
+    "name": "Yavuzpack",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Ova Mah. 44318. Sok. No:14/A, Seyhan, Adana",
+    "phone": "+90 532 178 01 56",
+    "email": "info@yavuzpack.com",
+    "website": "https://yavuzpack.com/",
+    "services": {
+      "tr": "Plastik poşet, film ve geri dönüşüm granülü üretimi.",
+      "en": "Manufacture of plastic bags, film and recycled granules.",
+      "sr": "Proizvodnja plastičnih kesa, folija i recikliranih granulata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yavuzpack.com/asset/yavuzpack/img/galeri-1.jpg"
   }
 ]
