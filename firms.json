@@ -67849,5 +67849,65 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://erkadoors.com/wp-content/uploads/2026/02/IMG_6173-1-scaled-e1771830030630.jpeg"
+  },
+  {
+    "name": "Nateksu Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Yozgat",
+    "district": "Boğazlıyan",
+    "location": "Şevket Hokkaömeroğlu Blv. No:3, Boğazlıyan, Yozgat",
+    "phone": "+90 354 502 68 68",
+    "email": "info@nateksu.com",
+    "website": "https://nateksu.com/",
+    "services": {
+      "tr": "Yağmurlama ve damla sulama boruları ile bağlantı parçaları üretimi.",
+      "en": "Manufacture of sprinkler and drip irrigation pipes and fittings.",
+      "sr": "Proizvodnja cevi i spojnih elemenata za prskanje i navodnjavanje kap po kap."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nateksu.com/zones/files/media/u1.jpeg"
+  },
+  {
+    "name": "Çağın Kapı · Leondoor",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Yunuseli Mah. Cüneyt Yıldız Cad. No:149/A, Osmangazi, Bursa",
+    "phone": "+90 224 233 33 80",
+    "email": "info@caginkapi.com.tr",
+    "website": "https://caginkapi.com.tr/",
+    "services": {
+      "tr": "Otomatik kapı imalatı, montajı, servis ve Leondoor yedek parçaları.",
+      "en": "Manufacture, installation and maintenance of automatic doors and Leondoor spare parts.",
+      "sr": "Proizvodnja, montaža i servis automatskih vrata i rezervnih delova Leondoor."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://caginkapi.com.tr/_astro/leondoor-100w-kapi-motoru.BmYJCNDa_23MbAd.webp"
+  },
+  {
+    "name": "Marmara Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "İstiklal Mah. Şair Nesimi Sok. No:26/E, Ümraniye, İstanbul",
+    "phone": "+90 216 631 22 75",
+    "email": "bilgi@marmaramedikal.com",
+    "website": "https://www.marmaramedikal.com/",
+    "services": {
+      "tr": "Hasta karyolası ve havalı yatak satışı ve kiralama.",
+      "en": "Sales and rental of patient beds and air mattresses.",
+      "sr": "Prodaja i iznajmljivanje bolničkih kreveta i vazdušnih dušeka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.marmaramedikal.com/img/marmara-medikal-yatak.jpeg"
   }
 ]

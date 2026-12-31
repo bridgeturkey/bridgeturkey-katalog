@@ -80037,5 +80037,79 @@
         "source": "https://erkadoors.com/projelerimiz/"
       }
     ]
+  },
+  "nateksu plastik|nateksu.com": {
+    "kind": "factory",
+    "source": "https://nateksu.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://nateksu.com/zones/files/media/u1.jpeg",
+        "source": "https://nateksu.com/galeri.html"
+      },
+      {
+        "src": "https://nateksu.com/zones/files/media/u9.jpeg",
+        "source": "https://nateksu.com/galeri.html"
+      },
+      {
+        "src": "https://nateksu.com/zones/files/media/u8.jpeg",
+        "source": "https://nateksu.com/galeri.html"
+      },
+      {
+        "src": "https://nateksu.com/zones/files/media/u11.jpeg",
+        "source": "https://nateksu.com/galeri.html"
+      },
+      {
+        "src": "https://nateksu.com/zones/files/media/u10.jpg",
+        "source": "https://nateksu.com/galeri.html"
+      },
+      {
+        "src": "https://nateksu.com/zones/files/media/u6.jpeg",
+        "source": "https://nateksu.com/galeri.html"
+      }
+    ]
+  },
+  "cagin kapi · leondoor|caginkapi.com.tr": {
+    "kind": "product",
+    "source": "https://caginkapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://caginkapi.com.tr/_astro/leondoor-100w-kapi-motoru.BmYJCNDa_23MbAd.webp",
+        "source": "https://caginkapi.com.tr/"
+      },
+      {
+        "src": "https://caginkapi.com.tr/_astro/leondoor-mikroislemci-ana-kart.Cb1tdi56_ZOFv2a.webp",
+        "source": "https://caginkapi.com.tr/"
+      },
+      {
+        "src": "https://caginkapi.com.tr/_astro/leondoor-makara.DcX7uIKg_Z14TEiD.webp",
+        "source": "https://caginkapi.com.tr/"
+      },
+      {
+        "src": "https://caginkapi.com.tr/_astro/leondoor-triger-kayisi.DEP4a-Sa_ZA9zpk.webp",
+        "source": "https://caginkapi.com.tr/"
+      }
+    ]
+  },
+  "marmara medikal|marmaramedikal.com": {
+    "kind": "product",
+    "source": "https://www.marmaramedikal.com/",
+    "photos": [
+      {
+        "src": "https://www.marmaramedikal.com/img/marmara-medikal-yatak.jpeg",
+        "source": "https://www.marmaramedikal.com/"
+      },
+      {
+        "src": "https://www.marmaramedikal.com/img/gallery/hasta-yatagi-kurulum-1.jpeg",
+        "source": "https://www.marmaramedikal.com/galeri/"
+      },
+      {
+        "src": "https://www.marmaramedikal.com/img/gallery/hasta-yatagi-kurulum-2.jpeg",
+        "source": "https://www.marmaramedikal.com/galeri/"
+      },
+      {
+        "src": "https://www.marmaramedikal.com/img/gallery/hasta-yatagi-kurulum-4.jpeg",
+        "source": "https://www.marmaramedikal.com/galeri/"
+      }
+    ]
   }
 }
