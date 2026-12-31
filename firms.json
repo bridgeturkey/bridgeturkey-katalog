@@ -68949,5 +68949,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://akplas.com.tr/media/images/banner_1.png"
+  },
+  {
+    "name": "Physmart Solutions",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Söğütözü Mah. 2179. Sok. No:4, 9-10, LHUSTEK, Çankaya, Ankara",
+    "phone": "+90 501 369 17 79",
+    "email": "info@physmart.com.tr",
+    "website": "https://physmart.com.tr/",
+    "services": {
+      "tr": "Sağlık kuruluşları için kişisel dozimetri ve doz takip hizmetleri.",
+      "en": "Personal dosimetry and dose monitoring services for healthcare facilities.",
+      "sr": "Usluge lične dozimetrije i praćenja doze za zdravstvene ustanove."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://physmart.com.tr/assets/img/6c3c7efa99.jpg"
+  },
+  {
+    "name": "Sistem Dental",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Melih Gökçek Blv. 32. Sok. No:3, Yenikent, Sincan, Ankara",
+    "phone": "+90 312 395 54 00",
+    "email": "info@sistemdental.com",
+    "website": "https://www.sistemdental.com/",
+    "services": {
+      "tr": "Diş üniteleri, klinik ve laboratuvar ekipmanları üretimi.",
+      "en": "Dental units, clinic and laboratory equipment manufacturing.",
+      "sr": "Proizvodnja stomatoloških jedinica, opreme za klinike i laboratorije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sistemdental.com/wp-content/uploads/2021/01/IMG_9018-scaled-1-1024x768.jpg"
+  },
+  {
+    "name": "TMS Tıbbi Cihaz",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Malıköy Anadolu OSB Mah. 30 Ağustos Cad. No:65, Sincan, Ankara",
+    "phone": "+90 312 385 77 71",
+    "email": "info@tms-medical.com",
+    "website": "https://tms-medical.com/",
+    "services": {
+      "tr": "Tıbbi cihaz, hastane ekipmanı ve mobil sağlık klinikleri.",
+      "en": "Medical devices, hospital equipment and mobile healthcare clinics.",
+      "sr": "Medicinski uređaji, bolnička oprema i mobilne zdravstvene klinike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tms-medical.com/wp-content/uploads/2022/09/tms-medical-hakkimizda-800x400.jpeg"
+  },
+  {
+    "name": "Yılnak Proje Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Dağyaka Mah. Fatih Sultan Mehmet Blv. No:432, Kahramankazan, Ankara",
+    "phone": "444 4 956",
+    "email": "yilnak@yilnak.com.tr",
+    "website": "https://yilnak.com.tr/",
+    "services": {
+      "tr": "Ağır ve gabari dışı yük taşımacılığı, proje lojistiği ve depolama.",
+      "en": "Heavy and oversized cargo transport, project logistics and warehousing.",
+      "sr": "Prevoz teških i vangabaritnih tereta, projektna logistika i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yilnak.com.tr/wp-content/uploads/2024/02/agir-ve-gabari-yuk-tasimaciligi-e1715086710568.jpeg"
+  },
+  {
+    "name": "CNC Group · CNC Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "3. OSB 83301 No’lu Cad. No:8, Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 82 20",
+    "email": "info@cncgroup.com.tr",
+    "website": "https://www.cncgroup.com.tr/",
+    "services": {
+      "tr": "Dokuma çuval, branda ve ambalaj ürünleri üretimi.",
+      "en": "Manufacturing woven sacks, tarpaulins and packaging products.",
+      "sr": "Proizvodnja tkanih vreća, cerada i ambalažnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cncgroup.com.tr/wp-content/uploads/2024/03/videokapak-1024x576.jpg"
+  },
+  {
+    "name": "Camping Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Kızılarık Mah. Kızılırmak Cad. No:48/A, Muratpaşa, Antalya",
+    "phone": "+90 242 326 58 02",
+    "email": "info@campingcadir.com",
+    "website": "https://www.campingcadir.com/",
+    "services": {
+      "tr": "Çadır, branda, tente ve şişme dış mekân ürünleri imalatı.",
+      "en": "Manufacturing tents, tarpaulins, awnings and outdoor inflatable products.",
+      "sr": "Proizvodnja šatora, cerada, tendi i proizvoda na naduvavanje za spoljne prostore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.campingcadir.com/wp-content/uploads/2014/12/urunler_sisme_cadir_2_s_w-495x400.jpg"
   }
 ]
