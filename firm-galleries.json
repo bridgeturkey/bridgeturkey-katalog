@@ -78763,5 +78763,187 @@
         "source": "https://venaporta.com/"
       }
     ]
+  },
+  "bag yapi otomatik kapi|bagyapi.com.tr": {
+    "kind": "project",
+    "source": "https://bagyapi.com.tr/foto-galeri/projelerimiz",
+    "photos": [
+      {
+        "src": "https://bagyapi.com.tr/uploads/kit-bag-yapi-g17-e07b4a.webp",
+        "source": "https://bagyapi.com.tr/foto-galeri/projelerimiz"
+      },
+      {
+        "src": "https://bagyapi.com.tr/uploads/kit-bag-yapi-g24-db1963.webp",
+        "source": "https://bagyapi.com.tr/foto-galeri/projelerimiz"
+      },
+      {
+        "src": "https://bagyapi.com.tr/uploads/kit-bag-yapi-g31-66007e.webp",
+        "source": "https://bagyapi.com.tr/foto-galeri/projelerimiz"
+      },
+      {
+        "src": "https://bagyapi.com.tr/uploads/kit-bag-yapi-g34-9e3223.webp",
+        "source": "https://bagyapi.com.tr/foto-galeri/projelerimiz"
+      },
+      {
+        "src": "https://bagyapi.com.tr/uploads/kit-bag-yapi-g53-2cfecf.webp",
+        "source": "https://bagyapi.com.tr/foto-galeri/projelerimiz"
+      },
+      {
+        "src": "https://bagyapi.com.tr/uploads/kit-bag-yapi-g113-997d75.webp",
+        "source": "https://bagyapi.com.tr/foto-galeri/projelerimiz"
+      }
+    ]
+  },
+  "kar yapi|karyapi.com.tr": {
+    "kind": "project",
+    "source": "https://www.karyapi.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://static.wixstatic.com/media/cf9fcb_aeb2ebee6ba6471ba3fe7ad352a0431e~mv2.jpg/v1/fit/w_960%2Ch_541%2Cq_90%2Cusm_21.40_0.75_0.00%2Cenc_avif%2Cquality_auto/cf9fcb_aeb2ebee6ba6471ba3fe7ad352a0431e~mv2.jpg",
+        "source": "https://www.karyapi.com.tr/projeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/cf9fcb_7212a029ef194c55ab371c6277f9eecc~mv2.jpg/v1/fit/w_960%2Ch_541%2Cq_90%2Cusm_21.40_0.75_0.00%2Cenc_avif%2Cquality_auto/cf9fcb_7212a029ef194c55ab371c6277f9eecc~mv2.jpg",
+        "source": "https://www.karyapi.com.tr/projeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/cf9fcb_99c14068c0ff483097e426a5ed339635~mv2.jpg/v1/fit/w_960%2Ch_541%2Cq_90%2Cusm_21.40_0.75_0.00%2Cenc_avif%2Cquality_auto/cf9fcb_99c14068c0ff483097e426a5ed339635~mv2.jpg",
+        "source": "https://www.karyapi.com.tr/projeler"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/cf9fcb_c780975746fa4dd3803ac89850642110~mv2.jpg/v1/fit/w_960%2Ch_541%2Cq_90%2Cusm_21.40_0.75_0.00%2Cenc_avif%2Cquality_auto/cf9fcb_c780975746fa4dd3803ac89850642110~mv2.jpg",
+        "source": "https://www.karyapi.com.tr/projeler"
+      }
+    ]
+  },
+  "elis tente|elistente.com": {
+    "kind": "project",
+    "source": "https://elistente.com/#referans",
+    "photos": [
+      {
+        "src": "https://elistente.com/wp-content/uploads/2024/02/20230506_155648-scaled.jpg",
+        "source": "https://elistente.com/#referans"
+      },
+      {
+        "src": "https://elistente.com/wp-content/uploads/2024/02/EBCA0D70-DBC4-49CF-BE2A-5441A60D5166-scaled.jpg",
+        "source": "https://elistente.com/#referans"
+      },
+      {
+        "src": "https://elistente.com/wp-content/uploads/2024/02/pergola-1.jpg",
+        "source": "https://elistente.com/#referans"
+      }
+    ]
+  },
+  "mentes rent a car|mentesrentacar.com": {
+    "kind": "project",
+    "source": "https://mentesrentacar.com/#xl_xr_page_gallery",
+    "photos": [
+      {
+        "src": "https://mentesrentacar.com/index_html_files/1193.jpg",
+        "source": "https://mentesrentacar.com/#xl_xr_page_gallery"
+      },
+      {
+        "src": "https://mentesrentacar.com/index_html_files/1162.jpg",
+        "source": "https://mentesrentacar.com/#xl_xr_page_gallery"
+      },
+      {
+        "src": "https://mentesrentacar.com/index_html_files/1158.jpg",
+        "source": "https://mentesrentacar.com/#xl_xr_page_gallery"
+      },
+      {
+        "src": "https://mentesrentacar.com/index_html_files/1159.jpg",
+        "source": "https://mentesrentacar.com/#xl_xr_page_gallery"
+      },
+      {
+        "src": "https://mentesrentacar.com/index_html_files/1160.jpg",
+        "source": "https://mentesrentacar.com/#xl_xr_page_gallery"
+      }
+    ]
+  },
+  "iks yapi|iksyapi.com.tr": {
+    "kind": "product",
+    "source": "https://iksyapi.com.tr/",
+    "photos": [
+      {
+        "src": "https://iksyapi.com.tr/media/sarmal-kapi-1.webp",
+        "source": "https://iksyapi.com.tr/"
+      },
+      {
+        "src": "https://iksyapi.com.tr/media/katlanir-kapi-03.webp",
+        "source": "https://iksyapi.com.tr/"
+      },
+      {
+        "src": "https://iksyapi.com.tr/media/hibrit-kapi-3.webp",
+        "source": "https://iksyapi.com.tr/"
+      },
+      {
+        "src": "https://iksyapi.com.tr/media/endustriyel-kepenk-2.webp",
+        "source": "https://iksyapi.com.tr/urunler/"
+      },
+      {
+        "src": "https://iksyapi.com.tr/media/yukleme-korugu-1.webp",
+        "source": "https://iksyapi.com.tr/urunler/"
+      },
+      {
+        "src": "https://iksyapi.com.tr/media/mobil-rampa-2.webp",
+        "source": "https://iksyapi.com.tr/urunler/"
+      }
+    ]
+  },
+  "arteast mimarlik|arteast.com.tr": {
+    "kind": "project",
+    "source": "https://arteast.com.tr/proje/sile-soft-villalari",
+    "photos": [
+      {
+        "src": "https://arteast.com.tr/resimler/proje-sss/toplu_resim/17097983043/gorseller-galeri-17097992523-7732.webp",
+        "source": "https://arteast.com.tr/proje/sile-soft-villalari"
+      },
+      {
+        "src": "https://arteast.com.tr/resimler/proje-sss/toplu_resim/17097983043/gorseller-galeri-17097993533-8695.webp",
+        "source": "https://arteast.com.tr/proje/sile-soft-villalari"
+      },
+      {
+        "src": "https://arteast.com.tr/resimler/proje-sss/toplu_resim/17097983043/gorseller-galeri-17097992824-3033.webp",
+        "source": "https://arteast.com.tr/proje/sile-soft-villalari"
+      },
+      {
+        "src": "https://arteast.com.tr/resimler/proje-sss/toplu_resim/17097983043/gorseller-galeri-17097992961-4233.webp",
+        "source": "https://arteast.com.tr/proje/sile-soft-villalari"
+      },
+      {
+        "src": "https://arteast.com.tr/resimler/proje-sss/toplu_resim/17097983043/gorseller-galeri-17097993121-7058.webp",
+        "source": "https://arteast.com.tr/proje/sile-soft-villalari"
+      },
+      {
+        "src": "https://arteast.com.tr/resimler/proje-sss/toplu_resim/17097983043/gorseller-galeri-17097993380-5128.webp",
+        "source": "https://arteast.com.tr/proje/sile-soft-villalari"
+      }
+    ]
+  },
+  "decorder yapi mimarlik|decorderyapimimarlik.com.tr": {
+    "kind": "project",
+    "source": "https://decorderyapimimarlik.com.tr/fotograf-galerimiz/",
+    "photos": [
+      {
+        "src": "https://decorderyapimimarlik.com.tr/wp-content/uploads/2026/08/5dec39fa-c38e-4de6-b9ea-4da2d06affec-1.jpg",
+        "source": "https://decorderyapimimarlik.com.tr/fotograf-galerimiz/"
+      },
+      {
+        "src": "https://decorderyapimimarlik.com.tr/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-14-at-16.43.58-5.jpeg",
+        "source": "https://decorderyapimimarlik.com.tr/fotograf-galerimiz/"
+      },
+      {
+        "src": "https://decorderyapimimarlik.com.tr/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-14-at-16.43.58-4.jpeg",
+        "source": "https://decorderyapimimarlik.com.tr/fotograf-galerimiz/"
+      },
+      {
+        "src": "https://decorderyapimimarlik.com.tr/wp-content/uploads/2026/08/8a55ecfa-edfc-48d3-9fbe-36898ec2be2f.jpg",
+        "source": "https://decorderyapimimarlik.com.tr/fotograf-galerimiz/"
+      },
+      {
+        "src": "https://decorderyapimimarlik.com.tr/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-14-at-16.43.58-6.jpeg",
+        "source": "https://decorderyapimimarlik.com.tr/fotograf-galerimiz/"
+      }
+    ]
   }
 }
