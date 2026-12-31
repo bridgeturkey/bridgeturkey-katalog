@@ -66389,5 +66389,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.maksareklam.com.tr/content/upload/kurumsal/maksa_reklam_kurumal.jpg"
+  },
+  {
+    "name": "Tuğra Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Hürriyet Mah. Cumhuriyet Cad. Güneşli Kavşağı 3/2, Bağcılar, İstanbul",
+    "phone": "+90 212 812 44 99",
+    "email": "info@tugrareklam.com",
+    "website": "https://tugrareklam.com/",
+    "services": {
+      "tr": "Dijital baskı, tabela, totem ve cam giydirme.",
+      "en": "Digital printing, signage, pylon signs and window graphics.",
+      "sr": "Digitalna štampa, reklame, totemi i brendiranje stakla."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tugrareklam.com/assets/uploads/media-uploader/header51669708108.png"
+  },
+  {
+    "name": "Hiper Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Hatay",
+    "district": "Antakya",
+    "location": "Akasya Mah. 186. Sok. No:4 İç Kapı No:74, Antakya, Hatay",
+    "phone": "+90 551 504 74 77",
+    "email": "info@hiperlojistik.com",
+    "website": "https://www.hiperlojistik.com/",
+    "services": {
+      "tr": "Uluslararası karayolu, denizyolu, havayolu ve parsiyel taşımacılık.",
+      "en": "International road, sea, air and partial-load transport.",
+      "sr": "Međunarodni drumski, pomorski, vazdušni i zbirni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hiperlojistik.com/wp-content/uploads/2026/11/dubai-nakliye-karayolu-tir-teslimat.webp"
+  },
+  {
+    "name": "Ceta Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Camişerif Mah. 5232. Sok. Uğur Plaza Kat:5 Blok No:16 İç Kapı No:19, Akdeniz, Mersin",
+    "phone": "+90 324 239 00 73",
+    "email": "project@cetalojistik.com.tr",
+    "website": "https://www.cetalojistik.com.tr/",
+    "services": {
+      "tr": "Proje, konteyner, karayolu ve denizyolu yük taşımacılığı.",
+      "en": "Project, container, road and sea freight.",
+      "sr": "Projektni, kontejnerski, drumski i pomorski transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cetalojistik.com.tr/File_Uploadx/Sayfa/buyuk/ceta-lojistik-proje-tasimaciligi-793065.JPG"
+  },
+  {
+    "name": "Atatrans Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Kale Mah. Ziya Paşa Sok. Fatih Temiz İş Merkezi B Blok No:4/16 Kat:10, İlkadım, Samsun",
+    "phone": "+90 362 503 55 51",
+    "email": "info@atatranslogistics.com",
+    "website": "https://atatranslogistics.com/",
+    "services": {
+      "tr": "Liman ve uluslararası yük lojistiği hizmetleri.",
+      "en": "Port and international freight logistics.",
+      "sr": "Lučka i međunarodna teretna logistika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://atatranslogistics.com/wp-content/uploads/2023/04/WhatsApp-Image-2023-03-24-at-14.11.16-1.jpeg"
+  },
+  {
+    "name": "Manisa Kardan Cemmer",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Keçiliköy OSB Mah. İsmail Tiryaki Cad. No:4, Yunusemre, Manisa",
+    "phone": "+90 236 213 14 15",
+    "email": "info@cemmer.com.tr",
+    "website": "https://www.cemmer.com/",
+    "services": {
+      "tr": "Kardan mili, aks mili ve aktarma parçaları imalatı.",
+      "en": "Driveshaft, axle shaft and transmission component manufacturing.",
+      "sr": "Proizvodnja kardanskih i poluosovina i delova prenosa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cemmer.com/templates/front/images/cemmer-tanitim-poster.png"
+  },
+  {
+    "name": "HD Kauçuk",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Bozburun Mah. 7101. Sok. Ateş Otomotiv Sitesi No:18 İç Kapı No:2, Merkezefendi, Denizli",
+    "phone": "+90 258 371 71 91",
+    "email": "info@hd.com.tr",
+    "website": "https://www.hd.com.tr/",
+    "services": {
+      "tr": "Otomotiv kauçuk ve metal parçaları, burçlar ve hava körükleri.",
+      "en": "Automotive rubber and metal parts, bushings and air springs.",
+      "sr": "Gumeni i metalni auto-delovi, čaure i vazdušne opruge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hd.com.tr/uploads/pictures/metak-kaucuk_64be8b3bb4b6b.jpg"
   }
 ]
