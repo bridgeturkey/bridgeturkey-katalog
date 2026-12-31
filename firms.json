@@ -67429,5 +67429,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.basaranmobilya.com.tr/FileUpload/bs262336/Resim/whatsapp_image_2022-11-22_at_18.jpg"
+  },
+  {
+    "name": "Gentek Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Şerifali Mah. Barbaros Cad. No:60, Ümraniye, İstanbul",
+    "phone": "+90 216 599 01 23",
+    "email": "info@gentekelektronik.com.tr",
+    "website": "https://www.gentekelektronik.com.tr/",
+    "services": {
+      "tr": "Endüstriyel ölçüm cihazları, debimetre, sensör ve proses otomasyonu.",
+      "en": "Industrial measuring devices, flowmeters, sensors and process automation.",
+      "sr": "Industrijski merni uređaji, merači protoka, senzori i automatizacija procesa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gentekelektronik.com.tr/Upload/Dosyalar/resim-png/b1-db6b84b4-0fe2-47d4-af27-f30c25db82f6.png?width=524&height=237&mode=crop&format=webx&quality=80"
+  },
+  {
+    "name": "Fipronet Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Tepeüstü Mah. Manidar Sk. No:6B, Ümraniye, İstanbul",
+    "phone": "+90 549 649 25 05",
+    "email": "info@fipronet.com",
+    "website": "https://www.fipronet.com/",
+    "services": {
+      "tr": "Güneş enerjili aydınlatma armatürleri, direkler ve dış mekân aydınlatması.",
+      "en": "Solar-powered luminaires, poles and outdoor lighting.",
+      "sr": "Solarne svetiljke, stubovi i spoljna rasveta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fipronet.com/wp-content/uploads/gina14.png"
+  },
+  {
+    "name": "Görüş Bakliyat · Gümüşsan",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Çilek Mah. 162. Cad. No:31/A, Akdeniz, Mersin",
+    "phone": "+90 324 234 11 49",
+    "email": "info@gumussanbakliyat.com.tr",
+    "website": "https://gorusbakliyat.com/",
+    "services": {
+      "tr": "Bakliyat işleme, paketleme ve tedariki.",
+      "en": "Pulse processing, packaging and supply.",
+      "sr": "Prerada, pakovanje i snabdevanje mahunarkama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gorusbakliyat.com/uploads/referans/large/MTYwODJhYjk3MTM1ZmQ.jpg"
+  },
+  {
+    "name": "Mega Yapı Urla",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İzmir",
+    "district": "Urla",
+    "location": "Çamlıçay Mah. Mareşal Fevzi Çakmak Blv. No:100 D:A, Urla, İzmir",
+    "phone": "+90 546 406 85 80",
+    "email": "",
+    "website": "https://megayapiurla.com.tr/",
+    "services": {
+      "tr": "Cam balkon, giyotin cam, pergola, kapı-pencere ve dış cephe uygulamaları.",
+      "en": "Glazed balconies, sliding glass, pergolas, doors, windows and facade installations.",
+      "sr": "Zastakljivanje balkona, klizno staklo, pergole, vrata, prozori i fasadni radovi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://megayapiurla.com.tr/medya/giyotin-cam-ig-dgmp0pakmz-1.webp"
+  },
+  {
+    "name": "Biçerer Krom Dekorasyon",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Çarşı Mah. Hacı Hayri Cad. No:11/L, Merkez, Elazığ",
+    "phone": "+90 424 212 21 68",
+    "email": "info@bicererkrom.com",
+    "website": "https://bicererkrom.com/",
+    "services": {
+      "tr": "Paslanmaz çelik korkuluk, dekorasyon ve özel krom imalatı.",
+      "en": "Stainless steel railings, decorative and custom chrome fabrication.",
+      "sr": "Ograde od nerđajućeg čelika, dekorativna i posebna izrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bicererkrom.com/Resimler/Slider/1221154310412.jpg"
+  },
+  {
+    "name": "A.Bir Söve",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Ravza Sok. No:7, Karatay, Konya",
+    "phone": "+90 332 342 70 74",
+    "email": "info@abirsove.com",
+    "website": "https://abirsove.com/",
+    "services": {
+      "tr": "EPS dış cephe söveleri, dekoratif kaplama ve yalıtım ürünleri üretimi.",
+      "en": "Production of EPS facade mouldings, decorative cladding and insulation products.",
+      "sr": "Proizvodnja EPS fasadnih lajsni, dekorativnih obloga i izolacionih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://abirsove.com/uploads/media/uygulamalar/uygulama-02.jpg"
   }
 ]
