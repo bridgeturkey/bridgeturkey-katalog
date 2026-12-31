@@ -67049,5 +67049,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ciftcileryem.com/uploads/galeri/83fa299183611c31.jpg"
+  },
+  {
+    "name": "Adaland Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş OSB, Papatya Sok. No:5, Osmangazi, Bursa",
+    "phone": "+90 224 501 18 30",
+    "email": "info@adalandtekstil.com",
+    "website": "https://adalandtekstil.com.tr/",
+    "services": {
+      "tr": "Dokuma kumaş, şal ve giyimlik kumaş üretimi.",
+      "en": "Woven fabrics, shawls and apparel fabrics.",
+      "sr": "Proizvodnja tkanina, šalova i materijala za odeću."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adalandtekstil.com.tr/usr/prod/photo-15.png"
+  },
+  {
+    "name": "Batmaz Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Kestel",
+    "location": "Ahmet Vefik Paşa OSB, Uludağ Cad. No:3, Kestel, Bursa",
+    "phone": "+90 224 372 21 31",
+    "email": "batmaz@batmaztekstil.com.tr",
+    "website": "https://www.batmaztekstil.com.tr/",
+    "services": {
+      "tr": "Tekstüre iplik, dokuma kumaş, iplik ve kumaş boyama.",
+      "en": "Textured yarn, woven fabrics, yarn and fabric dyeing.",
+      "sr": "Teksturirano predivo, tkanine i bojenje prediva i tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.batmaztekstil.com.tr/wp-content/uploads/2025/08/Dokuma.jpg"
+  },
+  {
+    "name": "Eğretli Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Minareliçavuş OSB, NOSAB 113. Sok. No:13, Nilüfer, Bursa",
+    "phone": "+90 224 411 23 23",
+    "email": "info@egretlitekstil.com.tr",
+    "website": "https://www.egretlitekstil.com.tr/",
+    "services": {
+      "tr": "Perdelik jakarlı kumaş, flok ve dijital baskı üretimi.",
+      "en": "Jacquard curtain fabrics, flock and digital printing.",
+      "sr": "Žakardne tkanine za zavese, flok i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.egretlitekstil.com.tr/wp-content/uploads/2023/11/egretli-tekstil-footer.jpg"
+  },
+  {
+    "name": "Akare Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Samanlı Mah. Kocaali Cad. No:109/3/1, Yıldırım, Bursa",
+    "phone": "+90 507 911 14 10",
+    "email": "info@akaretekstil.com.tr",
+    "website": "https://akaretekstil.com.tr/",
+    "services": {
+      "tr": "Ham kumaş, şal, eşarp ve tekstil aksesuarları üretimi.",
+      "en": "Greige fabrics, scarves, shawls and textile accessories.",
+      "sr": "Proizvodnja sirovih tkanina, marama, šalova i tekstilnih dodataka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akaretekstil.com.tr/pictures/20210923-DSC09905.jpg"
+  },
+  {
+    "name": "Çağ Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Kestel",
+    "location": "Barakfakih OSB, 8. Cad. No:1, Kestel, Bursa",
+    "phone": "+90 224 215 20 23",
+    "email": "info@cagtextile.com.tr",
+    "website": "https://cagtextile.com.tr/",
+    "services": {
+      "tr": "Jakarlı masa örtüsü, perde, pike ve dokuma kumaş üretimi.",
+      "en": "Jacquard tablecloths, curtains, bedspreads and woven fabrics.",
+      "sr": "Proizvodnja žakard stolnjaka, zavesa, prekrivača i tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cagtextile.com.tr/uploads/2021/04/Resim021021122109.webp"
+  },
+  {
+    "name": "BMY · Başaran Motor",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "6. OSB, 600. Cad. No:7, Selçuklu, Konya",
+    "phone": "+90 332 251 55 65",
+    "email": "bmy@bmy.com.tr",
+    "website": "https://bmy.com.tr/",
+    "services": {
+      "tr": "Motor biyel kolu ve otomotiv yedek parça üretimi.",
+      "en": "Connecting rods and automotive spare parts manufacturing.",
+      "sr": "Proizvodnja klipnjača i rezervnih delova za vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bmy.com.tr/storage/galleries/August2024/HK9xOw39ZdND9QIqWaPV.JPG"
+  },
+  {
+    "name": "Asaş Filtre · Belen",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Hatay",
+    "district": "Belen",
+    "location": "İssume Mah. 39. Cad. No:2/3, Belen, Hatay",
+    "phone": "+90 326 456 15 60",
+    "email": "",
+    "website": "https://asasfilter.com/",
+    "services": {
+      "tr": "Yağ, yakıt, hava ve kabin filtreleri üretimi.",
+      "en": "Oil, fuel, air and cabin filter manufacturing.",
+      "sr": "Proizvodnja filtera za ulje, gorivo, vazduh i kabinu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://asasfilter.com/wp-content/uploads/2020/04/header0-1500x500.jpg"
+  },
+  {
+    "name": "Şehzade Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Hatay",
+    "district": "Antakya",
+    "location": "Odabaşı Mah. Atatürk Blv. No:127, H. Ocak Apt. Kat:5, Antakya, Hatay",
+    "phone": "+90 326 503 24 24",
+    "email": "sehzade@sehzadelojistik.com",
+    "website": "https://www.sehzadelojistik.com/",
+    "services": {
+      "tr": "Uluslararası karayolu ve proje taşımacılığı.",
+      "en": "International road freight and project transportation.",
+      "sr": "Međunarodni drumski i projektni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sehzadelojistik.com/upload/picture/resim9.jpg"
   }
 ]
