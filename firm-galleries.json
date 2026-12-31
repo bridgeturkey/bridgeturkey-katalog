@@ -80233,5 +80233,105 @@
         "source": "https://canagac.com/#galeri"
       }
     ]
+  },
+  "barem ambalaj|baremambalaj.com": {
+    "kind": "facility",
+    "source": "https://www.baremambalaj.com/",
+    "photos": [
+      {
+        "src": "https://www.baremambalaj.com/assets/img/tes-karaman.webp",
+        "source": "https://www.baremambalaj.com/"
+      },
+      {
+        "src": "https://www.baremambalaj.com/assets/img/tesis/baski-salonu.webp",
+        "source": "https://www.baremambalaj.com/"
+      },
+      {
+        "src": "https://www.baremambalaj.com/assets/img/vitrin/makine-yapistirma.webp",
+        "source": "https://www.baremambalaj.com/"
+      },
+      {
+        "src": "https://www.baremambalaj.com/assets/img/vitrin/depo-sevkiyat.webp",
+        "source": "https://www.baremambalaj.com/"
+      },
+      {
+        "src": "https://www.baremambalaj.com/assets/img/tesis/bobst-hat.webp",
+        "source": "https://www.baremambalaj.com/"
+      },
+      {
+        "src": "https://www.baremambalaj.com/assets/img/tesis/kesim-salonu.webp",
+        "source": "https://www.baremambalaj.com/"
+      }
+    ]
+  },
+  "ormak tarim makinalari|ormaktarim.com": {
+    "kind": "facility",
+    "source": "https://www.ormaktarim.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://www.ormaktarim.com/wp-content/uploads/2018/04/ormaktarim.jpg",
+        "source": "https://www.ormaktarim.com/hakkimizda"
+      }
+    ]
+  },
+  "rsi marble · royal stones international|rsimarble.com": {
+    "kind": "facility",
+    "source": "https://rsimarble.com/#galeri",
+    "photos": [
+      {
+        "src": "https://rsimarble.com/assets/factory/factory_drone_day.jpg",
+        "source": "https://rsimarble.com/#galeri"
+      },
+      {
+        "src": "https://rsimarble.com/assets/factory/machines/plaka_silim_14kafa.jpg",
+        "source": "https://rsimarble.com/#galeri"
+      },
+      {
+        "src": "https://rsimarble.com/assets/factory/machines/firca_epoksi_hatti.jpg",
+        "source": "https://rsimarble.com/#galeri"
+      },
+      {
+        "src": "https://rsimarble.com/assets/factory/machines/trimming_baskesme.jpg",
+        "source": "https://rsimarble.com/#galeri"
+      },
+      {
+        "src": "https://rsimarble.com/assets/factory/machines/kenar_fircalama_eskitme.jpg",
+        "source": "https://rsimarble.com/#galeri"
+      },
+      {
+        "src": "https://rsimarble.com/assets/factory/ispm15_sandiklama_real.jpg",
+        "source": "https://rsimarble.com/#galeri"
+      }
+    ]
+  },
+  "asmaz ahsap|asmazahsap.com": {
+    "kind": "project",
+    "source": "https://www.asmazahsap.com/uygulamalarimiz/le-meridien-bodrum-pergola-uygulamalari/",
+    "photos": [
+      {
+        "src": "https://www.asmazahsap.com/assets/uploads/2020/09/Le_Meridien_Bodrum_50.jpg",
+        "source": "https://www.asmazahsap.com/uygulamalarimiz/le-meridien-bodrum-pergola-uygulamalari/"
+      },
+      {
+        "src": "https://www.asmazahsap.com/assets/uploads/2020/09/Le_Meridien_Bodrum_31.jpg",
+        "source": "https://www.asmazahsap.com/uygulamalarimiz/le-meridien-bodrum-pergola-uygulamalari/"
+      },
+      {
+        "src": "https://www.asmazahsap.com/assets/uploads/2020/09/Le_Meridien_Bodrum_30.jpg",
+        "source": "https://www.asmazahsap.com/uygulamalarimiz/le-meridien-bodrum-pergola-uygulamalari/"
+      },
+      {
+        "src": "https://www.asmazahsap.com/assets/uploads/2020/09/Le_Meridien_Bodrum_52.jpg",
+        "source": "https://www.asmazahsap.com/uygulamalarimiz/le-meridien-bodrum-peninsula-bar/"
+      },
+      {
+        "src": "https://www.asmazahsap.com/assets/uploads/2020/09/Le_Meridien_Bodrum_29.jpg",
+        "source": "https://www.asmazahsap.com/uygulamalarimiz/le-meridien-bodrum-peninsula-bar/"
+      },
+      {
+        "src": "https://www.asmazahsap.com/assets/uploads/2020/09/Ahsap_Struktur_Acikhava_Sinifi_66.jpg",
+        "source": "https://www.asmazahsap.com/uygulamalarimiz/acikhava-sinifi/"
+      }
+    ]
   }
 }

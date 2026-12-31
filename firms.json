@@ -68009,5 +68009,85 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://canagac.com/assets/img/canagacfabrika/canagackerestefabrikalari10.jpeg?v=1"
+  },
+  {
+    "name": "Barem Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Karaman",
+    "district": "Merkez",
+    "location": "Karaman OSB 11. Sok. No:6, Merkez, Karaman",
+    "phone": "+90 338 224 16 46",
+    "email": "pazarlama@baremambalaj.com",
+    "website": "https://www.baremambalaj.com/",
+    "services": {
+      "tr": "Ofset baskılı karton kutu, sıvamalı oluklu kutu ve karton teşhir standı üretimi.",
+      "en": "Offset-printed folding cartons, laminated corrugated boxes and cardboard displays.",
+      "sr": "Proizvodnja ofset štampanih kartonskih kutija, kaširanih valovitih kutija i kartonskih displeja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.baremambalaj.com/assets/img/tes-karaman.webp"
+  },
+  {
+    "name": "Ormak Tarım Makinaları",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Burdur",
+    "district": "Merkez",
+    "location": "1. OSB 30. Sok. No:5, Kışla, Merkez, Burdur",
+    "phone": "+90 248 252 98 33",
+    "email": "ormaktarim15@gmail.com",
+    "website": "https://www.ormaktarim.com/",
+    "services": {
+      "tr": "Yem karma, balya yükleme ve fide dikme makineleri üretimi.",
+      "en": "Manufacture of feed mixers, bale loaders and seedling planters.",
+      "sr": "Proizvodnja mešalica za stočnu hranu, utovarivača bala i sadilica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ormaktarim.com/wp-content/uploads/2018/04/ormaktarim.jpg"
+  },
+  {
+    "name": "RSI Marble · Royal Stones International",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Burdur",
+    "district": "Karamanlı",
+    "location": "Hürriyet Mah. Yeşilova Cad. No:108, Karamanlı, Burdur",
+    "phone": "+90 532 480 42 15",
+    "email": "info@rsimarble.com",
+    "website": "https://rsimarble.com/",
+    "services": {
+      "tr": "Doğal mermer blok, plaka ve ebatlı taş üretimi.",
+      "en": "Natural marble blocks, slabs and cut-to-size stone.",
+      "sr": "Proizvodnja blokova, ploča i prirodnog mermera po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rsimarble.com/assets/factory/factory_drone_day.jpg"
+  },
+  {
+    "name": "Asmaz Ahşap",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Muğla",
+    "district": "Milas",
+    "location": "Güneş Mah. Labranda Blv. No:89, Milas, Muğla",
+    "phone": "+90 252 512 77 70",
+    "email": "info@asmaz.com.tr",
+    "website": "https://www.asmazahsap.com/",
+    "services": {
+      "tr": "Yapısal lamine ahşap, ahşap yapı ve pergola uygulamaları.",
+      "en": "Structural laminated timber, timber construction and pergola installations.",
+      "sr": "Konstrukcijsko lamelirano drvo, drvene konstrukcije i pergole."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.asmazahsap.com/assets/uploads/2020/09/Le_Meridien_Bodrum_50.jpg"
   }
 ]
