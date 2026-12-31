@@ -79793,5 +79793,149 @@
         "source": "https://yavuzpack.com/galeri"
       }
     ]
+  },
+  "t-max proses|fabrika.t-max.com.tr": {
+    "kind": "product",
+    "source": "https://fabrika.t-max.com.tr/",
+    "photos": [
+      {
+        "src": "https://fabrika.t-max.com.tr/_tepro/factory/silo/1.webp",
+        "source": "https://fabrika.t-max.com.tr/"
+      },
+      {
+        "src": "https://fabrika.t-max.com.tr/_tepro/factory/silo/3.webp",
+        "source": "https://fabrika.t-max.com.tr/"
+      },
+      {
+        "src": "https://fabrika.t-max.com.tr/_tepro/factory/silo/2.webp",
+        "source": "https://fabrika.t-max.com.tr/"
+      },
+      {
+        "src": "https://fabrika.t-max.com.tr/_tepro/factory/silo/8.webp",
+        "source": "https://fabrika.t-max.com.tr/uretim-tesisimiz/"
+      },
+      {
+        "src": "https://fabrika.t-max.com.tr/_tepro/factory/machines/column-boom-welding.webp",
+        "source": "https://fabrika.t-max.com.tr/uretim-tesisimiz/"
+      }
+    ]
+  },
+  "cyber otomasyon|cyberotomasyon.com": {
+    "kind": "reference",
+    "source": "https://cyberotomasyon.com/",
+    "photos": [
+      {
+        "src": "https://cyberotomasyon.com/images/hkmzda2-p-800.webp",
+        "source": "https://cyberotomasyon.com/"
+      },
+      {
+        "src": "https://cyberotomasyon.com/images/hkmzda-p-800.webp",
+        "source": "https://cyberotomasyon.com/"
+      },
+      {
+        "src": "https://cyberotomasyon.com/images/hkmzda3-p-800.webp",
+        "source": "https://cyberotomasyon.com/"
+      }
+    ]
+  },
+  "cokay plastik|cokayplastik.com.tr": {
+    "kind": "product",
+    "source": "https://cokayplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://cokayplastik.com.tr/images/urun/3861342179-Kahvalt%C4%B1%20taba%C4%9F%C4%B1%2012%20li.jpg",
+        "source": "https://cokayplastik.com.tr/"
+      },
+      {
+        "src": "https://cokayplastik.com.tr/images/urun/1751938340-dilimlikasar.jpg",
+        "source": "https://cokayplastik.com.tr/"
+      },
+      {
+        "src": "https://cokayplastik.com.tr/images/urun/2583543746-d%C3%BCr%C3%BCm%20kase%202%20b%C3%B6lmeli.jpg",
+        "source": "https://cokayplastik.com.tr/"
+      },
+      {
+        "src": "https://cokayplastik.com.tr/images/urun/2689839148-kaymak%20kase%20h30%20mm%20copy.jpg",
+        "source": "https://cokayplastik.com.tr/"
+      },
+      {
+        "src": "https://cokayplastik.com.tr/images/urun/2172416879-mezekabi.jpg",
+        "source": "https://cokayplastik.com.tr/"
+      },
+      {
+        "src": "https://cokayplastik.com.tr/images/urun/4546035960-sandvic.jpg",
+        "source": "https://cokayplastik.com.tr/"
+      }
+    ]
+  },
+  "baris tente|baristente.com.tr": {
+    "kind": "reference",
+    "source": "https://www.baristente.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://www.baristente.com.tr/wp-content/uploads/2023/05/niyazi-balik-alacati-marina.jpg",
+        "source": "https://www.baristente.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.baristente.com.tr/wp-content/uploads/2023/05/urit-restaurant-urla.jpg",
+        "source": "https://www.baristente.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.baristente.com.tr/wp-content/uploads/2023/05/noa-hotels-kusadasi.jpg",
+        "source": "https://www.baristente.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.baristente.com.tr/wp-content/uploads/2023/05/ferdi-baba-restaurant-cesme.jpg",
+        "source": "https://www.baristente.com.tr/projeler/"
+      }
+    ]
+  },
+  "pak mobilya|pakmobilya.com": {
+    "kind": "reference",
+    "source": "https://www.pakmobilya.com/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.pakmobilya.com/wp-content/uploads/2025/07/IMG-20250527-WA0022.jpg",
+        "source": "https://www.pakmobilya.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.pakmobilya.com/wp-content/uploads/2025/07/IMG-20250527-WA0020.jpg",
+        "source": "https://www.pakmobilya.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.pakmobilya.com/wp-content/uploads/2025/07/IMG-20250527-WA0017.jpg",
+        "source": "https://www.pakmobilya.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.pakmobilya.com/wp-content/uploads/2025/07/IMG-20250527-WA0016.jpg",
+        "source": "https://www.pakmobilya.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.pakmobilya.com/wp-content/uploads/2025/07/IMG-20250527-WA0014.jpg",
+        "source": "https://www.pakmobilya.com/hakkimizda/"
+      }
+    ]
+  },
+  "etiketin|etiketin.com.tr": {
+    "kind": "product",
+    "source": "https://etiketin.com.tr/",
+    "photos": [
+      {
+        "src": "https://etiketin.com.tr/up-media/uploads/2025/09/damla-etiket.webp?v=1.0.2",
+        "source": "https://etiketin.com.tr/"
+      },
+      {
+        "src": "https://etiketin.com.tr/up-media/uploads/2025/10/damla-etiket-2.webp?v=1.0.2",
+        "source": "https://etiketin.com.tr/"
+      },
+      {
+        "src": "https://etiketin.com.tr/up-media/uploads/2025/10/damla-etiket.webp?v=1.0.2",
+        "source": "https://etiketin.com.tr/"
+      },
+      {
+        "src": "https://etiketin.com.tr/up-media/uploads/2025/09/makine-etiketi-4.webp?v=1.0.2",
+        "source": "https://etiketin.com.tr/"
+      }
+    ]
   }
 }

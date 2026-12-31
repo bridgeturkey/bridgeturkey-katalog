@@ -67649,5 +67649,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://yavuzpack.com/asset/yavuzpack/img/galeri-1.jpg"
+  },
+  {
+    "name": "T-Max Proses",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Balıkesir",
+    "district": "Altıeylül",
+    "location": "Gaziosmanpaşa OSB Mah. 17. Cad. No:5/1, Altıeylül, Balıkesir",
+    "phone": "+90 850 606 96 60",
+    "email": "info@t-max.com.tr",
+    "website": "https://fabrika.t-max.com.tr/",
+    "services": {
+      "tr": "Plastik işleme, silo, dozajlama ve karıştırma ekipmanları üretimi.",
+      "en": "Plastics processing, silo, dosing and mixing equipment manufacturing.",
+      "sr": "Proizvodnja opreme za preradu plastike, silosa, doziranje i mešanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fabrika.t-max.com.tr/_tepro/factory/silo/1.webp"
+  },
+  {
+    "name": "Cyber Otomasyon",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Balıkesir",
+    "district": "Karesi",
+    "location": "Paşaalanı Mah. 36. Cad. E Blok No:2/1B, Karesi, Balıkesir",
+    "phone": "+90 552 803 45 49",
+    "email": "info@cyberotomasyon.com",
+    "website": "https://cyberotomasyon.com/",
+    "services": {
+      "tr": "Kümes iklimlendirme otomasyonu ve çiftlik yönetim yazılımı.",
+      "en": "Poultry climate automation and farm management software.",
+      "sr": "Automatizacija klime u živinarnicima i softver za upravljanje farmama."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cyberotomasyon.com/images/hkmzda2-p-800.webp"
+  },
+  {
+    "name": "Çokay Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Çaykışla Mah. D100 Yan Yol No:361, Erenler, Sakarya",
+    "phone": "+90 264 279 00 49",
+    "email": "info@cokayplastik.com.tr",
+    "website": "https://cokayplastik.com.tr/",
+    "services": {
+      "tr": "Gıda için plastik ambalaj kapları üretimi.",
+      "en": "Manufacture of plastic food packaging containers.",
+      "sr": "Proizvodnja plastične ambalaže za hranu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cokayplastik.com.tr/images/urun/3861342179-Kahvalt%C4%B1%20taba%C4%9F%C4%B1%2012%20li.jpg"
+  },
+  {
+    "name": "Barış Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İzmir",
+    "district": "",
+    "location": "İzmir, Türkiye",
+    "phone": "+90 232 274 15 15",
+    "email": "info@baristente.com.tr",
+    "website": "https://www.baristente.com.tr/",
+    "services": {
+      "tr": "Tente, pergola, açılır tavan ve stor gölgelendirme sistemleri.",
+      "en": "Awnings, pergolas, retractable roofs and roller shading systems.",
+      "sr": "Tende, pergole, pokretni krovovi i sistemi zasenjivanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.baristente.com.tr/wp-content/uploads/2023/05/niyazi-balik-alacati-marina.jpg"
+  },
+  {
+    "name": "Pak Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Balıkesir",
+    "district": "Edremit",
+    "location": "Yolören Mah. 867. Sok. No:4, Edremit, Balıkesir",
+    "phone": "+90 546 418 78 28",
+    "email": "info@pakmobilya.com",
+    "website": "https://www.pakmobilya.com/",
+    "services": {
+      "tr": "Ölçüye özel mobilya, mutfak ve iç mekân dekorasyonu.",
+      "en": "Custom furniture, kitchens and interior decoration.",
+      "sr": "Nameštaj po meri, kuhinje i uređenje enterijera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pakmobilya.com/wp-content/uploads/2025/07/IMG-20250527-WA0022.jpg"
+  },
+  {
+    "name": "Etiketin",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "1. Organize Sanayi Bölgesi 12. Cad. No:5 Blok No:2/5, Arifiye, Sakarya",
+    "phone": "+90 264 277 90 01",
+    "email": "bilgi@etiketin.com.tr",
+    "website": "https://etiketin.com.tr/",
+    "services": {
+      "tr": "Rulo etiket, dijital baskı ve damla etiket üretimi.",
+      "en": "Roll labels, digital printing and domed label production.",
+      "sr": "Proizvodnja etiketa u rolni, digitalna štampa i 3D etikete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://etiketin.com.tr/up-media/uploads/2025/09/damla-etiket.webp?v=1.0.2"
   }
 ]
