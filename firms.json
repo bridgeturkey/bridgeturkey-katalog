@@ -71749,5 +71749,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://lf-tr.com/media/widgetkit/lf-tr-fabrika-3-0dc645008e32e8246d59b9f8bfc1d4ab.jpg"
+  },
+  {
+    "name": "Kusina · Gürçelik",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İzmir",
+    "district": "Torbalı",
+    "location": "Bahçelievler Mah. Sakarya Cad. No:11, Yazıbaşı, Torbalı, İzmir",
+    "phone": "+90 232 853 92 00",
+    "email": "info@kusina.com.tr",
+    "website": "https://kusina.com.tr/",
+    "services": {
+      "tr": "Endüstriyel pişirme cihazları, banket arabaları ve profesyonel mutfak ekipmanları üretimi.",
+      "en": "Manufacture of commercial cooking appliances, banquet trolleys and professional kitchen equipment.",
+      "sr": "Proizvodnja profesionalnih uređaja za kuvanje, banket kolica i kuhinjske opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kusina.com.tr/images/fotogaleri/factory_8267830x452_034a2.jpg.720p.jpg"
+  },
+  {
+    "name": "Afyon Yumurta",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "OSB Mah. 1. Cad. 10. Sok. No:9, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 20 40",
+    "email": "info@afyonyumurta.com.tr",
+    "website": "https://afyonyumurta.com.tr/",
+    "services": {
+      "tr": "Yumurta paketleme, tedarik ve ihracatı; yumurta viyolü üretimi.",
+      "en": "Egg packing, supply and export; manufacture of egg trays.",
+      "sr": "Pakovanje, snabdevanje i izvoz jaja; proizvodnja ambalažnih podložaka za jaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://afyonyumurta.com.tr/images/blog/afyon%20yumurta%20GES.JPG"
+  },
+  {
+    "name": "Yelpaze Tente",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Sancaktepe",
+    "location": "Abdurrahman Gazi Mah. Park Sok. No:8/3, Sancaktepe, İstanbul",
+    "phone": "+90 532 355 22 20",
+    "email": "info@yelpazetente.com",
+    "website": "https://yelpazetente.com/",
+    "services": {
+      "tr": "Yelpaze açılır tente ve dış mekân şemsiye sistemleri tasarım ve uygulaması.",
+      "en": "Design and installation of fan-shaped awnings and outdoor umbrella systems.",
+      "sr": "Projektovanje i montaža lepezastih tendi i spoljašnjih suncobrana."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yelpazetente.com/wp-content/uploads/2024/05/Yelpze-Tente-Afrika-Benin-Tanitim-Montaj-min.jpg"
+  },
+  {
+    "name": "Kardinero Medikal Sistemler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Üniversiteler Mah. İhsan Doğramacı Bul. No:29, ODTÜ Teknokent Gümüş Blok BK-7/B, Çankaya, Ankara",
+    "phone": "+90 312 210 18 10",
+    "email": "info@kardinero.com.tr",
+    "website": "https://www.kardinero.com.tr/",
+    "services": {
+      "tr": "EKG, efor EKG sistemleri ve tıbbi cihaz yazılımlarının geliştirilmesi ve üretimi.",
+      "en": "Development and manufacture of ECG and exercise ECG systems and medical device software.",
+      "sr": "Razvoj i proizvodnja EKG sistema, sistema za EKG pri opterećenju i softvera za medicinske uređaje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.kardinero.com.tr/uploads/images/efor-ekg-3-2.jpg"
+  },
+  {
+    "name": "Erfadent · Macros Implant",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Orhaniye Mah. 614. Cad., Kahramankazan, Ankara",
+    "phone": "+90 312 418 93 72",
+    "email": "sales@erfadent.com",
+    "website": "https://erfadent.com/",
+    "services": {
+      "tr": "Dental implant sistemleri ve diş hekimliği malzemeleri üretimi.",
+      "en": "Manufacture of dental implant systems and dental materials.",
+      "sr": "Proizvodnja dentalnih implantata i stomatoloških materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erfadent.com/wp-content/uploads/2026/09/our-team-kopya.webp"
+  },
+  {
+    "name": "Yalçın Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Anbar Mah. 2993. Sok. No:10/A, Melikgazi, Kayseri",
+    "phone": "+90 352 326 19 97",
+    "email": "yalcinbranda@hotmail.com",
+    "website": "https://www.yalcinbranda.com/",
+    "services": {
+      "tr": "Pergola, bioklimatik sistem, zip perde, giyotin cam ve kasetli tente uygulamaları.",
+      "en": "Pergolas, bioclimatic systems, zip screens, guillotine glazing and cassette awnings.",
+      "sr": "Pergole, bioklimatski sistemi, zip roletne, klizno staklo i kasetne tende."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yalcinbranda.com/wp-content/uploads/2020/12/pergola-4-1.jpeg"
+  },
+  {
+    "name": "Teksan Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Yenibosna Merkez Mah. 29 Ekim Cad. No:3, İstanbul Vizyon Park A1 Blok Kat:3 D:32-33-36-37-38, Bahçelievler, İstanbul",
+    "phone": "+90 212 452 96 64",
+    "email": "info@teksanlojistik.com.tr",
+    "website": "https://www.teksanlojistik.com.tr/",
+    "services": {
+      "tr": "Karayolu, havayolu ve denizyolu yük taşımacılığı, lojistik hizmetleri.",
+      "en": "Road, air and sea freight forwarding and logistics services.",
+      "sr": "Drumski, vazdušni i pomorski teretni transport i logističke usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.teksanlojistik.com.tr/storage/2024/09/teksan-tir-4.jpeg"
+  },
+  {
+    "name": "Taymandos Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "OSB Mah. 4. Cad. 5. Sok. No:6, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 16 10",
+    "email": "info@taymandosmarble.net",
+    "website": "https://www.taymandosmarble.net/",
+    "services": {
+      "tr": "Doğal taş ve mermer ocakçılığı, işleme ve ihracat.",
+      "en": "Natural stone and marble quarrying, processing and export.",
+      "sr": "Vađenje, obrada i izvoz prirodnog kamena i mermera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.taymandosmarble.net/wp-content/uploads/2019/12/fabrika-1.jpg"
   }
 ]
