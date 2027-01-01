@@ -83409,5 +83409,143 @@
         "source": "https://www.karakayabranda.com/urun/sabit-tente/"
       }
     ]
+  },
+  "helena wood art|helena.com.tr": {
+    "kind": "product",
+    "source": "https://helena.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://helena.com.tr/wp-content/uploads/2025/08/helena-mobilya-magazaici2.jpg",
+        "source": "https://helena.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://helena.com.tr/wp-content/uploads/2025/08/HELENA-MOBILYA-BINA-.jpg",
+        "source": "https://helena.com.tr/hakkimizda/"
+      },
+      {
+        "src": "https://helena.com.tr/wp-content/uploads/2025/09/s-satranc.png",
+        "source": "https://helena.com.tr/"
+      }
+    ]
+  },
+  "modelin mobilya|modelin.com.tr": {
+    "kind": "product",
+    "source": "https://modelin.com.tr/kurumsal/kalite-ve-cevre-politikalarimiz",
+    "photos": [
+      {
+        "src": "https://modelin.com.tr/upload/content/kalite-ve-cevre-politikalarimiz.jpg",
+        "source": "https://modelin.com.tr/kurumsal/kalite-ve-cevre-politikalarimiz"
+      }
+    ]
+  },
+  "ersan kaucuk|ersankaucuk.com": {
+    "kind": "product",
+    "source": "https://ersankaucuk.com/",
+    "photos": [
+      {
+        "src": "https://ersankaucuk.com/img/slayt/parcalar3.png",
+        "source": "https://ersankaucuk.com/"
+      },
+      {
+        "src": "https://ersankaucuk.com/img/slayt/parcalar1.png",
+        "source": "https://ersankaucuk.com/"
+      },
+      {
+        "src": "https://ersankaucuk.com/img/slayt/parcalar4.png",
+        "source": "https://ersankaucuk.com/"
+      }
+    ]
+  },
+  "farba otomotiv|farba.com.tr": {
+    "kind": "product",
+    "source": "https://farba.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.farba.com.tr/images/sliders/arka-stop-74699938.jpg",
+        "source": "https://farba.com.tr/"
+      },
+      {
+        "src": "https://www.farba.com.tr/images/sliders/farba-301654337.jpg",
+        "source": "https://farba.com.tr/"
+      },
+      {
+        "src": "https://www.farba.com.tr/images/sliders/test-2-136284825.jpg",
+        "source": "https://farba.com.tr/"
+      },
+      {
+        "src": "https://www.farba.com.tr/images/sliders/production-950716437.jpg",
+        "source": "https://farba.com.tr/"
+      },
+      {
+        "src": "https://www.farba.com.tr/images/sliders/fabrika-200027553.jpg",
+        "source": "https://farba.com.tr/"
+      },
+      {
+        "src": "https://www.farba.com.tr/images/sliders/deneme-723357206.jpg",
+        "source": "https://farba.com.tr/"
+      }
+    ]
+  },
+  "feka otomotiv|fekaautomotive.com": {
+    "kind": "product",
+    "source": "https://fekaautomotive.com/iletisim",
+    "photos": [
+      {
+        "src": "https://fekaautomotive.com/panel/datas/veri1/15/images/adsiz_tasarim__58__min.png",
+        "source": "https://fekaautomotive.com/iletisim"
+      }
+    ]
+  },
+  "mikroterm termostat|mikroterm.com": {
+    "kind": "product",
+    "source": "https://mikroterm.com/urunler/b99-isi-kontrollu-termostat/",
+    "photos": [
+      {
+        "src": "https://mikroterm.com/wp-content/uploads/2021/02/B99-ISI-KONTROLLU-TERMOSTAT1.png",
+        "source": "https://mikroterm.com/urunler/b99-isi-kontrollu-termostat/"
+      },
+      {
+        "src": "https://mikroterm.com/wp-content/uploads/2021/02/LT-02-LIMIT-TERMOSTAT5.png",
+        "source": "https://mikroterm.com/"
+      },
+      {
+        "src": "https://mikroterm.com/wp-content/uploads/2021/02/20200225105135.png",
+        "source": "https://mikroterm.com/"
+      },
+      {
+        "src": "https://mikroterm.com/wp-content/uploads/2021/02/20200224204326.png",
+        "source": "https://mikroterm.com/"
+      }
+    ]
+  },
+  "rcon termostat · rcs elektronik|rcon.com.tr": {
+    "kind": "product",
+    "source": "https://rcon.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://rcon.com.tr/wp-content/uploads/2026/09/RCON07-scaled.jpeg",
+        "source": "https://rcon.com.tr/uretim/"
+      },
+      {
+        "src": "https://rcon.com.tr/wp-content/uploads/2026/09/RCON09-scaled.jpeg",
+        "source": "https://rcon.com.tr/uretim/"
+      },
+      {
+        "src": "https://rcon.com.tr/wp-content/uploads/2026/09/RCON12-scaled.jpeg",
+        "source": "https://rcon.com.tr/uretim/"
+      },
+      {
+        "src": "https://rcon.com.tr/wp-content/uploads/2026/09/RCON13-scaled.jpeg",
+        "source": "https://rcon.com.tr/uretim/"
+      },
+      {
+        "src": "https://rcon.com.tr/wp-content/uploads/2026/09/RCON05-scaled.jpeg",
+        "source": "https://rcon.com.tr/uretim/"
+      },
+      {
+        "src": "https://rcon.com.tr/wp-content/uploads/2026/09/RCON04-scaled.jpeg",
+        "source": "https://rcon.com.tr/uretim/"
+      }
+    ]
   }
 }
