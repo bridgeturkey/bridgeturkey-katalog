@@ -82561,5 +82561,111 @@
         "source": "https://ikielmakinasanayi.com.tr/foto-galeri/"
       }
     ]
+  },
+  "giysun tekstil|giysun.com.tr": {
+    "kind": "factory",
+    "source": "https://giysun.com.tr/gallery.html",
+    "photos": [
+      {
+        "src": "https://giysun.com.tr/assets/img/foto/giteks-kesimhane.jpg",
+        "source": "https://giysun.com.tr/gallery.html"
+      },
+      {
+        "src": "https://giysun.com.tr/assets/img/foto/giteks-kesimhane2.jpg",
+        "source": "https://giysun.com.tr/gallery.html"
+      },
+      {
+        "src": "https://giysun.com.tr/assets/img/foto/giteks-hammadde-depo.jpg",
+        "source": "https://giysun.com.tr/gallery.html"
+      },
+      {
+        "src": "https://giysun.com.tr/assets/img/foto/giteks-dikimhane2.jpg",
+        "source": "https://giysun.com.tr/gallery.html"
+      },
+      {
+        "src": "https://giysun.com.tr/assets/img/foto/giteks-preshane.jpg",
+        "source": "https://giysun.com.tr/gallery.html"
+      },
+      {
+        "src": "https://giysun.com.tr/assets/img/foto/giteks-fizikseltest2.jpg",
+        "source": "https://giysun.com.tr/gallery.html"
+      }
+    ]
+  },
+  "forgemobili|forgemobili.com": {
+    "kind": "project",
+    "source": "https://www.forgemobili.com/projects/",
+    "photos": [
+      {
+        "src": "https://www.forgemobili.com/wp-content/uploads/2025/03/banner.jpg",
+        "source": "https://www.forgemobili.com/projects/"
+      },
+      {
+        "src": "https://www.forgemobili.com/wp-content/uploads/2025/03/1.jpg",
+        "source": "https://www.forgemobili.com/projects/"
+      },
+      {
+        "src": "https://www.forgemobili.com/wp-content/uploads/2025/03/2.jpg",
+        "source": "https://www.forgemobili.com/projects/"
+      },
+      {
+        "src": "https://www.forgemobili.com/wp-content/uploads/2025/03/3.jpg",
+        "source": "https://www.forgemobili.com/projects/"
+      },
+      {
+        "src": "https://www.forgemobili.com/wp-content/uploads/2025/03/4.jpg",
+        "source": "https://www.forgemobili.com/projects/"
+      }
+    ]
+  },
+  "gala mobilya|galamobilya.com": {
+    "kind": "factory",
+    "source": "https://www.galamobilya.com/",
+    "photos": [
+      {
+        "src": "https://www.galamobilya.com/upload/img//2024/03/28/009526a2-dd21-4104-ab0b-888477bd3c5b.jpg",
+        "source": "https://www.galamobilya.com/"
+      }
+    ]
+  },
+  "capri sogutma|capri.com.tr": {
+    "kind": "factory",
+    "source": "https://www.capri.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.capri.com.tr/uploads/pages/5/image-4-tr_TR.jpg?_=1709015505",
+        "source": "https://www.capri.com.tr/"
+      }
+    ]
+  },
+  "mekar lokum · meka gida|mekarlokum.com.tr": {
+    "kind": "product",
+    "source": "https://mekarlokum.com.tr/",
+    "photos": [
+      {
+        "src": "https://mekarlokum.com.tr/images/my_pictures/galeri/-18122018d5h2220.JPG",
+        "source": "https://mekarlokum.com.tr/"
+      },
+      {
+        "src": "https://mekarlokum.com.tr/images/my_pictures/galeri/-18122018J7t5523.JPG",
+        "source": "https://mekarlokum.com.tr/"
+      },
+      {
+        "src": "https://mekarlokum.com.tr/images/my_pictures/galeri/-18122018Rrj4397.JPG",
+        "source": "https://mekarlokum.com.tr/"
+      },
+      {
+        "src": "https://mekarlokum.com.tr/images/my_pictures/galeri/-18122018kmo4090.JPG",
+        "source": "https://mekarlokum.com.tr/"
+      },
+      {
+        "src": "https://mekarlokum.com.tr/images/my_pictures/galeri/-18122018P226052.JPG",
+        "source": "https://mekarlokum.com.tr/i/urunler.html"
+      },
+      {
+        "src": "https://mekarlokum.com.tr/images/my_pictures/galeri/-181220180991.JPG",
+        "source": "https://mekarlokum.com.tr/i/urunler.html"
+      }
+    ]
   }
 }

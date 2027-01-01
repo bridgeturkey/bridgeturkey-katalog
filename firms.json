@@ -70089,5 +70089,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ikielmakinasanayi.com.tr/wp-content/uploads/2025/03/IMALAT-1536x864.jpg"
+  },
+  {
+    "name": "Giysun Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Giresun",
+    "district": "Merkez",
+    "location": "Aksu Mah. 51 No’lu Sok. No:6/C, Merkez, Giresun",
+    "phone": "+90 454 225 83 21",
+    "email": "info@giysun.com.tr",
+    "website": "https://giysun.com.tr/",
+    "services": {
+      "tr": "Gömlek ve erkek hazır giyim üretimi.",
+      "en": "Shirt and menswear manufacturing.",
+      "sr": "Proizvodnja košulja i muške konfekcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://giysun.com.tr/assets/img/foto/giteks-kesimhane.jpg"
+  },
+  {
+    "name": "Forgemobili",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Yenigöl Mah. Defne Sok. No:9/1-2, Muratpaşa, Antalya",
+    "phone": "+90 242 323 00 24",
+    "email": "marketing@forgemobili.com",
+    "website": "https://www.forgemobili.com/",
+    "services": {
+      "tr": "Dış mekân ve otel mobilyaları tasarımı, üretimi.",
+      "en": "Outdoor and hospitality furniture design and manufacture.",
+      "sr": "Dizajn i proizvodnja baštenskog i hotelskog nameštaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.forgemobili.com/wp-content/uploads/2025/03/banner.jpg"
+  },
+  {
+    "name": "Gala Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "İnegöl Mobilya Ağaç İşleri İhtisas OSB 1. Cad. No:21, İnegöl, Bursa",
+    "phone": "+90 224 714 15 90",
+    "email": "export2@gala.com.tr",
+    "website": "https://www.galamobilya.com/",
+    "services": {
+      "tr": "Yatak, yemek odası ve oturma grupları üretimi.",
+      "en": "Bedroom, dining and living room furniture manufacturing.",
+      "sr": "Proizvodnja nameštaja za spavaće, trpezarijske i dnevne sobe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.galamobilya.com/upload/img//2024/03/28/009526a2-dd21-4104-ab0b-888477bd3c5b.jpg"
+  },
+  {
+    "name": "Capri Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Hasanağa OSB 1. Cad. No:10, Nilüfer, Bursa",
+    "phone": "+90 224 484 31 15",
+    "email": "",
+    "website": "https://www.capri.com.tr/",
+    "services": {
+      "tr": "Endüstriyel soğutma, teşhir dolapları ve mutfak ekipmanları.",
+      "en": "Industrial refrigeration, display cabinets and kitchen equipment.",
+      "sr": "Industrijsko hlađenje, rashladne vitrine i kuhinjska oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.capri.com.tr/uploads/pages/5/image-4-tr_TR.jpg?_=1709015505"
+  },
+  {
+    "name": "Mekar Lokum · Meka Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Tokat",
+    "district": "Merkez",
+    "location": "OSB 2. Kısım Recep Yazıcıoğlu Blv. No:17, Merkez, Tokat",
+    "phone": "+90 356 214 19 75",
+    "email": "info@mekarlokum.com.tr",
+    "website": "https://mekarlokum.com.tr/",
+    "services": {
+      "tr": "Lokum ve şekerleme üretimi, kurumsal ve toptan satış.",
+      "en": "Turkish delight and confectionery production, corporate and wholesale sales.",
+      "sr": "Proizvodnja ratluka i slatkiša, korporativna i veleprodaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mekarlokum.com.tr/images/my_pictures/galeri/-18122018d5h2220.JPG"
   }
 ]
