@@ -71909,5 +71909,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.taymandosmarble.net/wp-content/uploads/2019/12/fabrika-1.jpg"
+  },
+  {
+    "name": "Üç Yıldız İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Uşak",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 114. Cad. No:356, Merkez, Uşak",
+    "phone": "+90 276 266 74 54",
+    "email": "bilgi@ucyildiziplik.com",
+    "website": "https://ucyildiziplik.com/",
+    "services": {
+      "tr": "Rejenere ve optik dokuma ipliği üretimi.",
+      "en": "Recycled and optical weaving yarn production.",
+      "sr": "Proizvodnja recikliranog i optičkog prediva za tkanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ucyildiziplik.com/wp-content/uploads/2022/06/galeri-3.jpg"
+  },
+  {
+    "name": "Cadde Reklam · Keşan",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Edirne",
+    "district": "Keşan",
+    "location": "Efes Ticaret Merkezi E Blok No:12, Keşan, Edirne",
+    "phone": "+90 284 712 10 10",
+    "email": "info@caddereklam.com.tr",
+    "website": "https://www.caddereklam.com.tr/",
+    "services": {
+      "tr": "Totem, kutu harf tabela, araç ve cephe giydirme.",
+      "en": "Totem signs, channel letters, vehicle and façade wraps.",
+      "sr": "Totem reklame, svetleća slova, oblaganje vozila i fasada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.caddereklam.com.tr/uploads/hizmetler/arac-giydirme.webp"
+  },
+  {
+    "name": "Soylu Reklam ve Dekorasyon",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Balıkesir",
+    "district": "Bandırma",
+    "location": "600 Evler Mah. 1300. Sok. No:43, Bandırma, Balıkesir",
+    "phone": "+90 266 721 42 01",
+    "email": "",
+    "website": "https://www.soyluart.com/",
+    "services": {
+      "tr": "Araç kaplama, totem, ışıklı tabela ve dekorasyon uygulamaları.",
+      "en": "Vehicle wraps, totems, illuminated signs and decoration.",
+      "sr": "Oblaganje vozila, totemi, svetleće reklame i dekoracija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.soyluart.com/wp-content/uploads/2025/12/ARAC-KAPLAMA-1.jpg"
+  },
+  {
+    "name": "Özer Reklam · Denizli",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Akçeşme Mah. Zafer Cad. No:108, Gümüşler, Merkezefendi, Denizli",
+    "phone": "",
+    "email": "",
+    "website": "https://www.ozerreklam.com.tr/",
+    "services": {
+      "tr": "Tabela imalatı, kurumsal reklam ve dijital baskı uygulamaları.",
+      "en": "Sign manufacturing, corporate signage and digital printing.",
+      "sr": "Izrada reklama, poslovne oznake i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozerreklam.com.tr/wp-content/uploads/2026/07/1537798674KOCAER_KROM_2-1.jpg"
+  },
+  {
+    "name": "Balmahmut Marble",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 2. Cad. No:34, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 11 10",
+    "email": "info@balmahmutmarble.com",
+    "website": "https://www.balmahmutmarble.com/",
+    "services": {
+      "tr": "Mermer ve traverten ocakları, blok ve plaka tedariği.",
+      "en": "Marble and travertine quarries, block and slab supply.",
+      "sr": "Kamenolomi mermera i travertina, blokovi i ploče."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.balmahmutmarble.com/wp-content/uploads/2023/04/tundra-grey-quarry-2-700x460.jpg"
+  },
+  {
+    "name": "Cumhuriyet Sucukları · Afyon Et",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 4. Cad. 6. Sok. No:4, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 18 26",
+    "email": "info@afyonet.com.tr",
+    "website": "https://www.cumhuriyetsucuklari.com.tr/",
+    "services": {
+      "tr": "Sucuk, pastırma ve kavurma üretimi.",
+      "en": "Production of sucuk, pastirma and kavurma.",
+      "sr": "Proizvodnja sudžuka, pastrme i kavurme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cumhuriyetsucuklari.com.tr/media/hreavx3a/1-cumhuriyet.jpg"
+  },
+  {
+    "name": "Dervişoğlu Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 4. Cad. 6. Sok. No:14/1, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 22 55",
+    "email": "info@dervisogluambalaj.com",
+    "website": "https://www.dervisogluambalaj.com/",
+    "services": {
+      "tr": "Oluklu mukavva koli, karton kutu ve plastik levha üretimi.",
+      "en": "Corrugated cardboard boxes, cartons and plastic sheet production.",
+      "sr": "Proizvodnja kutija od valovitog kartona i plastičnih ploča."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dervisogluambalaj.com/wp-content/uploads/2018/03/d_ambalaj_slide-1.jpg"
+  },
+  {
+    "name": "Delta Marble",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 1. Cad. 11. Sok. No:5, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 14 40",
+    "email": "info@deltamarble.com",
+    "website": "https://www.deltamarble.com/",
+    "services": {
+      "tr": "Doğal taş ve mermer işleme, plaka ve blok tedariği.",
+      "en": "Natural stone and marble processing, slab and block supply.",
+      "sr": "Obrada prirodnog kamena i mermera, isporuka ploča i blokova."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.deltamarble.com/wp-content/uploads/2017/05/factory-14.jpg"
+  },
+  {
+    "name": "Alimoğlu Marble",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 1. Cad. 3. Sok. No:7, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 10 55",
+    "email": "info@alimoglumarble.com",
+    "website": "https://alimoglumarble.com/",
+    "services": {
+      "tr": "Mermer, traverten ve doğal taş üretimi; taş ocağı ve mozaik koleksiyonları.",
+      "en": "Marble, travertine and natural stone production; quarries and mosaic collections.",
+      "sr": "Proizvodnja mermera, travertina i prirodnog kamena; kamenolomi i kolekcije mozaika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alimoglumarble.com/images/ocak/ocak2611729269.png"
   }
 ]
