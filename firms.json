@@ -70329,5 +70329,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.akbaysan.com.tr/wp-content/uploads/2025/07/akbaysan3.webp"
+  },
+  {
+    "name": "Tatküpü Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Amasya",
+    "district": "Suluova",
+    "location": "Amasya–Samsun Karayolu 12. km, Kurnaz Köyü, Suluova, Amasya",
+    "phone": "+90 358 417 10 63",
+    "email": "tatkupugida@zennunlar.com.tr",
+    "website": "https://www.zennunlar.com.tr/",
+    "services": {
+      "tr": "Toz ve küp şeker, tahin, helva ve lokum.",
+      "en": "Granulated and cube sugar, tahini, halva and Turkish delight.",
+      "sr": "Šećer u prahu i kockama, tahini, halva i ratluk."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zennunlar.com.tr/idea/qm/21/themes/selftpl_67e5124da48c9/assets/uploads/slider_4.png?revision=8.4.4.4-6-1776418825"
+  },
+  {
+    "name": "Ada Global Forwarding",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İzmir",
+    "district": "Bayraklı",
+    "location": "Adalet Mah. Anadolu Cad. No:41 D:081, Megapol Tower, Bayraklı, İzmir",
+    "phone": "+90 232 700 22 37",
+    "email": "info@adagloballogistics.com.tr",
+    "website": "https://adagloballogistics.com.tr/",
+    "services": {
+      "tr": "Deniz, kara, hava, minivan ve proje taşımacılığı.",
+      "en": "Sea, road, air, minivan and project freight.",
+      "sr": "Pomorski, drumski, avio, kombi i projektni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adagloballogistics.com.tr/im/hak01.jpg"
+  },
+  {
+    "name": "Fidanlı Uluslararası Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Hatay",
+    "district": "Samandağ",
+    "location": "Fidanlı Mah. 2714. Sk. No:2 İç Kapı No:1, Samandağ, Hatay",
+    "phone": "+90 212 798 35 20",
+    "email": "info@fidanlinak.com",
+    "website": "https://fidanlinak.com/",
+    "services": {
+      "tr": "Uluslararası frigorifik komple, parsiyel ve soğuk zincir taşımacılığı.",
+      "en": "International full and partial refrigerated loads and cold-chain transport.",
+      "sr": "Međunarodni kompletni i zbirni rashladni transport i hladni lanac."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fidanlinak.com/assets/img/galeri/5.jpg"
+  },
+  {
+    "name": "Kırmızılar Uluslararası Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "İncilipınar Mah. Nail Bilen Cad. Uğur Plaza İş Merkezi Kat:4 No:406, Şehitkamil, Gaziantep",
+    "phone": "+90 342 326 56 50",
+    "email": "info@kirmizilar.com.tr",
+    "website": "https://kirmizilar.com.tr/",
+    "services": {
+      "tr": "Uluslararası komple, parsiyel, proje ve ağır yük taşımacılığı.",
+      "en": "International full, partial, project and heavy freight transport.",
+      "sr": "Međunarodni kompletni, zbirni, projektni i teški teretni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kirmizilar.com.tr/img/galeri5.jpg"
+  },
+  {
+    "name": "Soğuksan",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Üçevler Mah. 20. (220) Sk. No:34/1, Nilüfer, Bursa",
+    "phone": "+90 224 441 29 88",
+    "email": "info@soguksan.com",
+    "website": "https://soguksan.com/",
+    "services": {
+      "tr": "Endüstriyel sebze yıkama, doğrama, kurutma makineleri ve konveyörlü fritözler.",
+      "en": "Industrial vegetable washers, cutters, dryers and conveyor fryers.",
+      "sr": "Industrijske mašine za pranje, sečenje i sušenje povrća i transportne friteze."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://soguksan.com/dimg/urun_kapak/soguksan-cf-24-konveyorlu-fritoz.jpg"
   }
 ]

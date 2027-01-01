@@ -82797,5 +82797,107 @@
         "source": "https://www.akbaysan.com.tr/"
       }
     ]
+  },
+  "tatkupu gida|zennunlar.com.tr": {
+    "kind": "product",
+    "source": "https://www.zennunlar.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.zennunlar.com.tr/idea/qm/21/themes/selftpl_67e5124da48c9/assets/uploads/slider_4.png?revision=8.4.4.4-6-1776418825",
+        "source": "https://www.zennunlar.com.tr/"
+      }
+    ]
+  },
+  "ada global forwarding|adagloballogistics.com.tr": {
+    "kind": "product",
+    "source": "https://adagloballogistics.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://adagloballogistics.com.tr/im/hak01.jpg",
+        "source": "https://adagloballogistics.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://adagloballogistics.com.tr/im/hak02.jpg",
+        "source": "https://adagloballogistics.com.tr/hakkimizda"
+      },
+      {
+        "src": "https://adagloballogistics.com.tr/im/hak03.jpg",
+        "source": "https://adagloballogistics.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "fidanli uluslararasi tasimacilik|fidanlinak.com": {
+    "kind": "product",
+    "source": "https://fidanlinak.com/galeri.php",
+    "photos": [
+      {
+        "src": "https://fidanlinak.com/assets/img/galeri/5.jpg",
+        "source": "https://fidanlinak.com/galeri.php"
+      },
+      {
+        "src": "https://fidanlinak.com/assets/img/galeri/1.jpg",
+        "source": "https://fidanlinak.com/galeri.php"
+      },
+      {
+        "src": "https://fidanlinak.com/assets/img/galeri/2.jpg",
+        "source": "https://fidanlinak.com/galeri.php"
+      },
+      {
+        "src": "https://fidanlinak.com/assets/img/galeri/7.jpg",
+        "source": "https://fidanlinak.com/galeri.php"
+      },
+      {
+        "src": "https://fidanlinak.com/assets/img/galeri/9.jpg",
+        "source": "https://fidanlinak.com/galeri.php"
+      },
+      {
+        "src": "https://fidanlinak.com/assets/img/galeri/12.jpg",
+        "source": "https://fidanlinak.com/galeri.php"
+      }
+    ]
+  },
+  "kirmizilar uluslararasi tasimacilik|kirmizilar.com.tr": {
+    "kind": "product",
+    "source": "https://kirmizilar.com.tr/Galeri.html",
+    "photos": [
+      {
+        "src": "https://kirmizilar.com.tr/img/galeri5.jpg",
+        "source": "https://kirmizilar.com.tr/Galeri.html"
+      },
+      {
+        "src": "https://kirmizilar.com.tr/img/galeri1.jpg",
+        "source": "https://kirmizilar.com.tr/Galeri.html"
+      },
+      {
+        "src": "https://kirmizilar.com.tr/img/galeri2.jpg",
+        "source": "https://kirmizilar.com.tr/Galeri.html"
+      },
+      {
+        "src": "https://kirmizilar.com.tr/img/galeri3.jpg",
+        "source": "https://kirmizilar.com.tr/Galeri.html"
+      },
+      {
+        "src": "https://kirmizilar.com.tr/img/galeri4.jpg",
+        "source": "https://kirmizilar.com.tr/Galeri.html"
+      }
+    ]
+  },
+  "soguksan|soguksan.com": {
+    "kind": "product",
+    "source": "https://soguksan.com/",
+    "photos": [
+      {
+        "src": "https://soguksan.com/dimg/urun_kapak/soguksan-cf-24-konveyorlu-fritoz.jpg",
+        "source": "https://soguksan.com/"
+      },
+      {
+        "src": "https://soguksan.com/dimg/urun_kat_kapak/1773130436_urun_kat_kapak_domates_yikama-1920x900w.jpg",
+        "source": "https://soguksan.com/"
+      },
+      {
+        "src": "https://soguksan.com/dimg/urun_kat_kapak/1773130738_urun_kat_kapak_kesim.png",
+        "source": "https://soguksan.com/"
+      }
+    ]
   }
 }
