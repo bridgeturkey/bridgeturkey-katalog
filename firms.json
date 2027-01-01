@@ -70549,5 +70549,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.vilkon.com.tr/uploads/c03c987f2659930274746fb80bd7a34c.jpg"
+  },
+  {
+    "name": "Çetin Metal · Çorum",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Çorum",
+    "district": "Merkez",
+    "location": "Mimar Sinan Mah. Çorum Sanayi Sitesi 22. Sok. No:5, Merkez, Çorum",
+    "phone": "+90 546 601 51 43",
+    "email": "",
+    "website": "https://cetinmetalcorum.com/",
+    "services": {
+      "tr": "Çelik konstrüksiyon, ferforje ve otomatik kapı imalatı ve montajı.",
+      "en": "Steel structures, wrought iron and automatic gate fabrication and installation.",
+      "sr": "Izrada i montaža čeličnih konstrukcija, kovane bravarije i automatskih kapija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cetinmetalcorum.com/wp-content/uploads/2026/08/celik-konstruksiyon-krallar-yapi-802.jpg"
+  },
+  {
+    "name": "Proktes Havalandırma",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Saraylar Mah. 1. Sanayi Sitesi 155. Sok. No:23, Merkezefendi, Denizli",
+    "phone": "+90 258 265 60 83",
+    "email": "info@proktes.com",
+    "website": "https://www.proktes.com/",
+    "services": {
+      "tr": "Havalandırma kanalları, fanlar ve endüstriyel iklimlendirme uygulamaları.",
+      "en": "Ventilation ducts, fans and industrial HVAC projects.",
+      "sr": "Ventilacioni kanali, ventilatori i industrijski sistemi klimatizacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.proktes.com/resimler/slayt/bg-11-jpg1642673713.63179.jpg"
+  },
+  {
+    "name": "Kalp Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Eskişehir",
+    "district": "Tepebaşı",
+    "location": "Işıklar Mah. Kırım Cad. No:106/A, Tepebaşı, Eskişehir",
+    "phone": "+90 530 041 00 26",
+    "email": "destek@kalpmedikal.com",
+    "website": "https://kalpmedikal.com/",
+    "services": {
+      "tr": "Medikal ürün tedariki ve cihaz kiralama hizmetleri.",
+      "en": "Medical supplies and equipment rental.",
+      "sr": "Snabdevanje medicinskim proizvodima i iznajmljivanje opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kalpmedikal.com/images/store/v1/magaza-cephe-1440.webp"
+  },
+  {
+    "name": "ABS Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Eskişehir",
+    "district": "Tepebaşı",
+    "location": "Kumlubel Mah. Aydınlı Sok. No:62, Tepebaşı, Eskişehir",
+    "phone": "+90 552 625 55 55",
+    "email": "iletisim@absmedikal.com",
+    "website": "https://absmedikal.com/",
+    "services": {
+      "tr": "Medikal malzeme ve tıbbi gereç tedariki.",
+      "en": "Medical supplies and equipment distribution.",
+      "sr": "Distribucija medicinskog materijala i opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://absmedikal.com/wp-content/uploads/2023/11/absmedikal5-1024x768.jpeg"
+  },
+  {
+    "name": "Günay Çadır",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Ankara",
+    "district": "Mamak",
+    "location": "Ortaköy Mah. Mermerciler Sanayi Sitesi 2353. Cad. No:44-43, Mamak, Ankara",
+    "phone": "+90 534 641 62 53",
+    "email": "info@gunaycadir.com",
+    "website": "https://gunaycadir.com/",
+    "services": {
+      "tr": "Depo, fuar ve tarımsal kullanım için çadır üretimi ve montajı.",
+      "en": "Manufacture and installation of warehouse, exhibition and agricultural tents.",
+      "sr": "Proizvodnja i montaža šatora za skladišta, sajmove i poljoprivredu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gunaycadir.com/storage/products/makasli-cadir-1-dec4d3.jpg"
+  },
+  {
+    "name": "Akkaya Elektronik · Samsun",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Samsun",
+    "district": "İlkadım",
+    "location": "Liman Mah. 100. Yıl Blv. No:20/B, İlkadım, Samsun",
+    "phone": "+90 532 453 38 22",
+    "email": "akkayaasur@gmail.com",
+    "website": "https://akkayanyazi.com/",
+    "services": {
+      "tr": "LED ekran, neon tabela ve kayan yazı sistemleri üretimi.",
+      "en": "Manufacture of LED displays, neon signs and scrolling text displays.",
+      "sr": "Proizvodnja LED ekrana, neonskih reklama i displeja sa pokretnim tekstom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://akkayanyazi.com/uploads/extra/kresim3.png"
   }
 ]

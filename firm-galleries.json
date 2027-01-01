@@ -83031,5 +83031,129 @@
         "source": "https://www.vilkon.com.tr/"
       }
     ]
+  },
+  "cetin metal · corum|cetinmetalcorum.com": {
+    "kind": "project",
+    "source": "https://cetinmetalcorum.com/projects/",
+    "photos": [
+      {
+        "src": "https://cetinmetalcorum.com/wp-content/uploads/2026/08/celik-konstruksiyon-krallar-yapi-802.jpg",
+        "source": "https://cetinmetalcorum.com/projects/"
+      },
+      {
+        "src": "https://cetinmetalcorum.com/wp-content/uploads/2026/08/ferforje-otomatik-rayli-kapi-12.jpg",
+        "source": "https://cetinmetalcorum.com/projects/"
+      }
+    ]
+  },
+  "proktes havalandirma|proktes.com": {
+    "kind": "project",
+    "source": "https://www.proktes.com/",
+    "photos": [
+      {
+        "src": "https://www.proktes.com/resimler/slayt/bg-11-jpg1642673713.63179.jpg",
+        "source": "https://www.proktes.com/"
+      },
+      {
+        "src": "https://www.proktes.com/resimler/slayt/bg-2-jpg1642673631.94663.jpg",
+        "source": "https://www.proktes.com/"
+      },
+      {
+        "src": "https://www.proktes.com/resimler/slayt/bg-12-jpg1642673721.39728.jpg",
+        "source": "https://www.proktes.com/"
+      },
+      {
+        "src": "https://www.proktes.com/resimler/slayt/bg-13-jpg1642673729.30221.jpg",
+        "source": "https://www.proktes.com/"
+      },
+      {
+        "src": "https://www.proktes.com/resimler/slayt/bg-14-jpg1642673948.04572.jpg",
+        "source": "https://www.proktes.com/"
+      },
+      {
+        "src": "https://www.proktes.com/resimler/slayt/bg-photo-2020-08-14-10-30-30-jpg1642678299.11918.jpg",
+        "source": "https://www.proktes.com/"
+      }
+    ]
+  },
+  "kalp medikal|kalpmedikal.com": {
+    "kind": "product",
+    "source": "https://kalpmedikal.com/",
+    "photos": [
+      {
+        "src": "https://kalpmedikal.com/images/store/v1/magaza-cephe-1440.webp",
+        "source": "https://kalpmedikal.com/"
+      },
+      {
+        "src": "https://kalpmedikal.com/images/store/v1/magaza-sokak-1440.webp",
+        "source": "https://kalpmedikal.com/iletisim"
+      }
+    ]
+  },
+  "abs medikal|absmedikal.com": {
+    "kind": "product",
+    "source": "https://absmedikal.com/",
+    "photos": [
+      {
+        "src": "https://absmedikal.com/wp-content/uploads/2023/11/absmedikal5-1024x768.jpeg",
+        "source": "https://absmedikal.com/"
+      },
+      {
+        "src": "https://absmedikal.com/wp-content/uploads/2023/12/absmedikal6-1024x768.jpg",
+        "source": "https://absmedikal.com/"
+      }
+    ]
+  },
+  "gunay cadir|gunaycadir.com": {
+    "kind": "project",
+    "source": "https://gunaycadir.com/urun/makasli-cadir-fiyatlari",
+    "photos": [
+      {
+        "src": "https://gunaycadir.com/storage/products/makasli-cadir-1-dec4d3.jpg",
+        "source": "https://gunaycadir.com/urun/makasli-cadir-fiyatlari"
+      },
+      {
+        "src": "https://gunaycadir.com/storage/products/ardiye-cadiri-1-cb7977.jpg",
+        "source": "https://gunaycadir.com/"
+      },
+      {
+        "src": "https://gunaycadir.com/storage/products/depo-cadiri-1-500b9c.jpg",
+        "source": "https://gunaycadir.com/"
+      },
+      {
+        "src": "https://gunaycadir.com/storage/products/hangar-cadiri-2-bee67d.jpg",
+        "source": "https://gunaycadir.com/urun/hangar-cadiri"
+      },
+      {
+        "src": "https://gunaycadir.com/storage/products/hangar-cadiri-3-ec3344.jpg",
+        "source": "https://gunaycadir.com/urun/hangar-cadiri"
+      },
+      {
+        "src": "https://gunaycadir.com/storage/products/sera-cadiri-1-88cc08.jpg",
+        "source": "https://gunaycadir.com/urun/makasli-cadir-fiyatlari"
+      }
+    ]
+  },
+  "akkaya elektronik · samsun|akkayanyazi.com": {
+    "kind": "product",
+    "source": "https://akkayanyazi.com/",
+    "photos": [
+      {
+        "src": "https://akkayanyazi.com/uploads/extra/kresim3.png",
+        "source": "https://akkayanyazi.com/"
+      },
+      {
+        "src": "https://akkayanyazi.com/uploads/hizmet/large/php1SRcCP.png",
+        "source": "https://akkayanyazi.com/"
+      },
+      {
+        "src": "https://akkayanyazi.com/uploads/hizmet/large/phpJzKQwc.jpg",
+        "source": "https://akkayanyazi.com/"
+      },
+      {
+        "src": "https://akkayanyazi.com/uploads/urun/large/phpItDYS8.jpg",
+        "source": "https://akkayanyazi.com/"
+      }
+    ]
   }
 }
