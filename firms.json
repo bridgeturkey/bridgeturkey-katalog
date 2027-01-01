@@ -69569,5 +69569,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.homesolutionstr.com/upload/galeri/homesolutions_factory9.jpg"
+  },
+  {
+    "name": "SYK Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Güzeloba Mah. 2102. Sok. Eryılmaz Apt., Muratpaşa, Antalya",
+    "phone": "+90 532 771 50 17",
+    "email": "info@sykmimarlik.com",
+    "website": "https://sykmimarlik.com/",
+    "services": {
+      "tr": "Mimari ve iç mimari tasarım, tadilat ve uygulama.",
+      "en": "Architecture, interior design, renovation and implementation.",
+      "sr": "Arhitektonsko i enterijersko projektovanje, renoviranje i izvođenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sykmimarlik.com/assets/img/ozdogan-sitesi-1-1600.webp"
+  },
+  {
+    "name": "Decozoom İç Mimarlık",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İzmir",
+    "district": "",
+    "location": "İzmir",
+    "phone": "+90 532 285 91 94",
+    "email": "info@decozoom.com.tr",
+    "website": "https://decozoom.com.tr/",
+    "services": {
+      "tr": "İç mimari proje, konut ve ticari mekân tasarımı, uygulama.",
+      "en": "Interior architecture, residential and commercial design and implementation.",
+      "sr": "Projektovanje enterijera, stambenih i poslovnih prostora i izvođenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://decozoom.com.tr/assets/img/garanti-koza-tenis-localari.jpeg"
+  },
+  {
+    "name": "Onay Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB 1365. Sok. No:2, Yenimahalle, Ankara",
+    "phone": "+90 530 083 54 32",
+    "email": "info@onaypeyzaj.com",
+    "website": "https://www.onaypeyzaj.com/",
+    "services": {
+      "tr": "Bahçe peyzajı, çim, bitkilendirme, otomatik sulama ve yürüyüş yolları.",
+      "en": "Garden landscaping, lawns, planting, irrigation and walkways.",
+      "sr": "Uređenje vrtova, travnjaci, sadnja, navodnjavanje i staze."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.onaypeyzaj.com/wp-content/uploads/2026/05/Adsiz-tasarim-4-1-768x538.jpg"
+  },
+  {
+    "name": "Demirler Botanik Peyzaj",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Boğazköy İstiklal Mah. Gülsema Sok. No:3, Arnavutköy, İstanbul",
+    "phone": "+90 532 543 91 24",
+    "email": "demirlerbotanik@gmail.com",
+    "website": "https://demirlerbotanik.com/",
+    "services": {
+      "tr": "Peyzaj tasarımı, uygulama, bitki tedariği, sulama ve bakım.",
+      "en": "Landscape design, implementation, plant supply, irrigation and maintenance.",
+      "sr": "Projektovanje i uređenje pejzaža, biljke, navodnjavanje i održavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://demirlerbotanik.com//images/bitkisel-peyjaz-uygulama/bitkisel-peyzaj-uygulama01.jpg"
+  },
+  {
+    "name": "Himteks Mensucat",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "İstasyon Mah. Gazi Mustafa Kemal Blv. No:65/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 235 26 09",
+    "email": "pazarlama@himteks.com.tr",
+    "website": "https://himteks.com.tr/",
+    "services": {
+      "tr": "Örme kumaş üretimi, boya ve terbiye.",
+      "en": "Knitted fabric manufacturing, dyeing and finishing.",
+      "sr": "Proizvodnja pletenih tkanina, bojenje i završna obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://himteks.com.tr/wp-content/uploads/2022/03/himteks_galeri-4-1274x800.jpeg"
+  },
+  {
+    "name": "Kaptan Alüminyum",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Muratpaşa",
+    "location": "Topçular Mah. Gazi Blv. No:744, Muratpaşa, Antalya",
+    "phone": "+90 242 339 15 15",
+    "email": "info@kaptanaluminyum.com",
+    "website": "https://kaptanaluminyum.com/",
+    "services": {
+      "tr": "Pergola, tente, cam ve gölgelendirme sistemleri için alüminyum profiller ve aksesuarlar.",
+      "en": "Aluminum profiles and accessories for pergolas, awnings, glazing and shading systems.",
+      "sr": "Aluminijumski profili i pribor za pergole, tende, zastakljivanje i zasenjivanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kaptanaluminyum.com/Uploads/Slider/1920/Kaptan1_583472.jpg"
+  },
+  {
+    "name": "Guhher Alüminyum",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Büyükdikili Mah. 93015. Sok. No:57/A, Seyhan, Adana",
+    "phone": "+90 533 949 74 59",
+    "email": "info@guhher.com",
+    "website": "https://guhher.com/",
+    "services": {
+      "tr": "Pergola, hareketli çatı, sürme ve giyotin cam sistemleri üretimi ve uygulaması.",
+      "en": "Manufacture and installation of pergolas, retractable roofs, sliding and vertical glazing.",
+      "sr": "Proizvodnja i ugradnja pergola, pokretnih krovova, kliznih i vertikalnih staklenih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://guhher.com/assets/img/gallery/pergola-yeni-06.webp"
   }
 ]
