@@ -82199,5 +82199,125 @@
         "source": "https://guhher.com/galeri.html"
       }
     ]
+  },
+  "kurul makina muhendislik|kurulmakina.com.tr": {
+    "kind": "product",
+    "source": "https://kurulmakina.com.tr/hakkimizda.php",
+    "photos": [
+      {
+        "src": "https://kurulmakina.com.tr/tema/img/genel/hakkimizdaresim.jpg",
+        "source": "https://kurulmakina.com.tr/hakkimizda.php"
+      },
+      {
+        "src": "https://kurulmakina.com.tr/tema/img/slider/s1.jpg",
+        "source": "https://kurulmakina.com.tr/"
+      }
+    ]
+  },
+  "seymaksan makina|seymaksan.com.tr": {
+    "kind": "product",
+    "source": "https://seymaksan.com.tr/",
+    "photos": [
+      {
+        "src": "https://seymaksan.com.tr/resimler/796-plastik-enjeksiyon-kaliplari.webp",
+        "source": "https://seymaksan.com.tr/"
+      }
+    ]
+  },
+  "model 91|model91.com": {
+    "kind": "product",
+    "source": "https://model91.com/hakkimizda.html#referanslarimiz",
+    "photos": [
+      {
+        "src": "https://model91.com/images/mekan/2.jpg",
+        "source": "https://model91.com/hakkimizda.html#referanslarimiz"
+      },
+      {
+        "src": "https://model91.com/images/mekan/4.JPG",
+        "source": "https://model91.com/hakkimizda.html#referanslarimiz"
+      },
+      {
+        "src": "https://model91.com/images/mekan/1.JPG",
+        "source": "https://model91.com/hakkimizda.html#referanslarimiz"
+      },
+      {
+        "src": "https://model91.com/images/ahsapmodel/23.jpg",
+        "source": "https://model91.com/urun-gruplari-galeri.html"
+      },
+      {
+        "src": "https://model91.com/images/ahsapmodel/24.jpg",
+        "source": "https://model91.com/urun-gruplari-galeri.html"
+      }
+    ]
+  },
+  "weger motorlu araclar|weger.com.tr": {
+    "kind": "factory",
+    "source": "https://weger.com.tr/",
+    "photos": [
+      {
+        "src": "https://weger.com.tr/assets/08d84afd9134ff35121e.jpg",
+        "source": "https://weger.com.tr/"
+      },
+      {
+        "src": "https://weger.com.tr/assets/41b5754758263135b042.jpg",
+        "source": "https://weger.com.tr/"
+      },
+      {
+        "src": "https://weger.com.tr/assets/decdb355bdb710593cd9.jpg",
+        "source": "https://weger.com.tr/"
+      },
+      {
+        "src": "https://weger.com.tr/assets/94bbd13fa174c5bdba16.jpg",
+        "source": "https://weger.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://weger.com.tr/assets/f5d5466459579655b24a.jpg",
+        "source": "https://weger.com.tr/foto-galeri"
+      },
+      {
+        "src": "https://weger.com.tr/assets/bb4762fd6d1c69f66fec.jpg",
+        "source": "https://weger.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "tatsan celik konstruksiyon|tatsan.com.tr": {
+    "kind": "factory",
+    "source": "https://tatsan.com.tr/",
+    "photos": [
+      {
+        "src": "https://tatsan.com.tr/wp-content/uploads/2025/07/DJI_20250315103045_0325_D-1.jpg",
+        "source": "https://tatsan.com.tr/"
+      },
+      {
+        "src": "https://tatsan.com.tr/wp-content/uploads/2026/10/tatsann.jpeg",
+        "source": "https://tatsan.com.tr/"
+      },
+      {
+        "src": "https://tatsan.com.tr/wp-content/uploads/2025/07/GALVENIZLEME-2.jpg",
+        "source": "https://tatsan.com.tr/"
+      },
+      {
+        "src": "https://tatsan.com.tr/wp-content/uploads/2025/07/rampa2.jpg",
+        "source": "https://tatsan.com.tr/"
+      }
+    ]
+  },
+  "ofishci ofis mobilyalari|ofishci.com": {
+    "kind": "product",
+    "source": "https://ofishci.com/proje-koltuklari.html",
+    "photos": [
+      {
+        "src": "https://ofishci.com/urunler/proje-koltuklari/active/1.jpg",
+        "source": "https://ofishci.com/proje-koltuklari.html"
+      },
+      {
+        "src": "https://ofishci.com/urunler/proje-koltuklari/inca/1.jpg",
+        "source": "https://ofishci.com/proje-koltuklari.html"
+      },
+      {
+        "src": "https://ofishci.com/urunler/proje-koltuklari/sera/1.jpg",
+        "source": "https://ofishci.com/proje-koltuklari.html"
+      }
+    ]
   }
 }

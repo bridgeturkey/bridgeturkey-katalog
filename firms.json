@@ -69709,5 +69709,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://guhher.com/assets/img/gallery/pergola-yeni-06.webp"
+  },
+  {
+    "name": "Kurul Makina Mühendislik",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kayseri",
+    "district": "Kocasinan",
+    "location": "Şeker Mah. Nayman Sk. No:12, Kocasinan, Kayseri",
+    "phone": "+90 539 693 75 44",
+    "email": "info@kurulmakina.com.tr",
+    "website": "https://kurulmakina.com.tr/",
+    "services": {
+      "tr": "Sac şekillendirme makineleri, presler, kalıplar ve beyaz eşya üretim hatları.",
+      "en": "Sheet metal forming machines, presses, dies and appliance production lines.",
+      "sr": "Mašine za oblikovanje lima, prese, alati i proizvodne linije za belu tehniku."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kurulmakina.com.tr/tema/img/genel/hakkimizdaresim.jpg"
+  },
+  {
+    "name": "Seymaksan Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Sarıhamzalı Mah. 47173 Sok. Demir Yazlamaz Sanayi Sitesi No:18-6/C, Seyhan, Adana",
+    "phone": "+90 322 428 51 80",
+    "email": "info@seymaksan.com.tr",
+    "website": "https://seymaksan.com.tr/",
+    "services": {
+      "tr": "Plastik enjeksiyon kalıpları ve talaşlı imalat.",
+      "en": "Plastic injection molds and machining.",
+      "sr": "Kalupi za brizganje plastike i mašinska obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://seymaksan.com.tr/resimler/796-plastik-enjeksiyon-kaliplari.webp"
+  },
+  {
+    "name": "Model 91",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevzi Çakmak Mah. Hüdai Cad. 10604 Sk. No:1/3, Karatay, Konya",
+    "phone": "+90 332 237 88 29",
+    "email": "bilgi@model91.com",
+    "website": "https://model91.com/",
+    "services": {
+      "tr": "Döküm modelleri, ahşap ve alüminyum modeller, talaşlı imalat.",
+      "en": "Casting patterns, wooden and aluminum patterns, machining.",
+      "sr": "Modeli za livenje, drveni i aluminijumski modeli, mašinska obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://model91.com/images/mekan/2.jpg"
+  },
+  {
+    "name": "Weger Motorlu Araçlar",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Hatip Mah. Sarı Salkım Sok. No:8/1, Çorlu, Tekirdağ",
+    "phone": "444 3 947",
+    "email": "info@weger.com.tr",
+    "website": "https://weger.com.tr/",
+    "services": {
+      "tr": "Otomotiv fren diskleri, balatalar ve volanlar.",
+      "en": "Automotive brake discs, pads and flywheels.",
+      "sr": "Kočioni diskovi, pločice i zamajci za vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://weger.com.tr/assets/08d84afd9134ff35121e.jpg"
+  },
+  {
+    "name": "Tatsan Çelik Konstrüksiyon",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Zonguldak",
+    "district": "Karadeniz Ereğli",
+    "location": "Hamzafakıhlı Mah. OSB Yaşar Tetiker Blv. No:13, Karadeniz Ereğli, Zonguldak",
+    "phone": "+90 372 316 37 40",
+    "email": "info@tatsan.com.tr",
+    "website": "https://tatsan.com.tr/",
+    "services": {
+      "tr": "Endüstriyel çelik konstrüksiyon üretimi ve montajı.",
+      "en": "Industrial steel structure fabrication and installation.",
+      "sr": "Izrada i montaža industrijskih čeličnih konstrukcija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tatsan.com.tr/wp-content/uploads/2025/07/DJI_20250315103045_0325_D-1.jpg"
+  },
+  {
+    "name": "Ofishci Ofis Mobilyaları",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Süleymaniye Mah. OSB 4. Cad. No:32, İnegöl, Bursa",
+    "phone": "+90 224 715 83 15",
+    "email": "ofispazarlama@gmail.com",
+    "website": "https://ofishci.com/",
+    "services": {
+      "tr": "Ofis koltukları ve proje koltukları.",
+      "en": "Office chairs and project seating.",
+      "sr": "Kancelarijske stolice i projektni nameštaj za sedenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ofishci.com/urunler/proje-koltuklari/active/1.jpg"
   }
 ]
