@@ -81795,5 +81795,159 @@
         "source": "https://yenmak.com.tr/tr/hakkimizda"
       }
     ]
+  },
+  "atilim orman urunleri|boluatilimkereste.com": {
+    "kind": "project",
+    "source": "https://boluatilimkereste.com/foto-galeri",
+    "photos": [
+      {
+        "src": "https://boluatilimkereste.com/resim/upload/33d.jpg",
+        "source": "https://boluatilimkereste.com/foto-galeri"
+      },
+      {
+        "src": "https://boluatilimkereste.com/resim/upload/33a.jpg",
+        "source": "https://boluatilimkereste.com/foto-galeri"
+      },
+      {
+        "src": "https://boluatilimkereste.com/resim/upload/32e.jpg",
+        "source": "https://boluatilimkereste.com/foto-galeri"
+      },
+      {
+        "src": "https://boluatilimkereste.com/resim/upload/32b.jpg",
+        "source": "https://boluatilimkereste.com/foto-galeri"
+      },
+      {
+        "src": "https://boluatilimkereste.com/resim/upload/32f.jpg",
+        "source": "https://boluatilimkereste.com/foto-galeri"
+      },
+      {
+        "src": "https://boluatilimkereste.com/resim/upload/37a.png",
+        "source": "https://boluatilimkereste.com/foto-galeri"
+      }
+    ]
+  },
+  "mis bulgur|misbulgur.com.tr": {
+    "kind": "project",
+    "source": "https://misbulgur.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://misbulgur.com.tr/static/assets/img/hakkimizda.webp?v=1794066308",
+        "source": "https://misbulgur.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "arpacioglu gida|arpacioglu.com.tr": {
+    "kind": "product",
+    "source": "https://www.arpacioglu.com.tr/arpacioglugida/tr/urunlerimiz",
+    "photos": [
+      {
+        "src": "https://www.arpacioglu.com.tr/uploads/images/1511779870-1.JPG",
+        "source": "https://www.arpacioglu.com.tr/arpacioglugida/tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.arpacioglu.com.tr/uploads/images/1511780316-1.JPG",
+        "source": "https://www.arpacioglu.com.tr/arpacioglugida/tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.arpacioglu.com.tr/uploads/images/1511780623-1.JPG",
+        "source": "https://www.arpacioglu.com.tr/arpacioglugida/tr/urunlerimiz"
+      },
+      {
+        "src": "https://www.arpacioglu.com.tr/uploads/images/1511780892-1.JPG",
+        "source": "https://www.arpacioglu.com.tr/arpacioglugida/tr/urunlerimiz"
+      }
+    ]
+  },
+  "alaska sogutma|alaskasogutma.com": {
+    "kind": "project",
+    "source": "https://alaskasogutma.com/",
+    "photos": [
+      {
+        "src": "https://alaskasogutma.com/wp-content/uploads/2025/12/ornek2.jpg",
+        "source": "https://alaskasogutma.com/"
+      },
+      {
+        "src": "https://alaskasogutma.com/wp-content/uploads/2025/12/ornek3-e1770986178404.jpg",
+        "source": "https://alaskasogutma.com/"
+      }
+    ]
+  },
+  "bsf enerji|bsf-enerji.com": {
+    "kind": "project",
+    "source": "https://www.bsf-enerji.com/projeler",
+    "photos": [
+      {
+        "src": "https://www.bsf-enerji.com/assets/projeler/sakarya-1-osb-mir-yapi-1000kva-trafo-montaji-ve-tum-fabrika-1-k.jpg",
+        "source": "https://www.bsf-enerji.com/projeler"
+      },
+      {
+        "src": "https://www.bsf-enerji.com/assets/projeler/sakarya-1-osb-mir-yapi-1000kva-trafo-montaji-ve-tum-fabrika-2-k.jpg",
+        "source": "https://www.bsf-enerji.com/projeler"
+      },
+      {
+        "src": "https://www.bsf-enerji.com/assets/projeler/geoart-arifiye-hanli-400kva-trafo-og-altyapi-ve-tum-fabrika-5-k.jpg",
+        "source": "https://www.bsf-enerji.com/projeler"
+      },
+      {
+        "src": "https://www.bsf-enerji.com/assets/projeler/geoart-arifiye-hanli-400kva-trafo-og-altyapi-ve-tum-fabrika-6.jpg",
+        "source": "https://www.bsf-enerji.com/projeler"
+      },
+      {
+        "src": "https://www.bsf-enerji.com/assets/projeler/cadde-54-avm-orta-gerilim-altyapisi-ve-4-adet-kuru-tip-2-k.jpg",
+        "source": "https://www.bsf-enerji.com/projeler"
+      },
+      {
+        "src": "https://www.bsf-enerji.com/assets/projeler/cadde-54-avm-orta-gerilim-altyapisi-ve-4-adet-kuru-tip-3-k.jpg",
+        "source": "https://www.bsf-enerji.com/projeler"
+      }
+    ]
+  },
+  "tekno pano · sakarya pano imalati|sakaryapanoimalati.com": {
+    "kind": "product",
+    "source": "https://sakaryapanoimalati.com/urunlerimiz",
+    "photos": [
+      {
+        "src": "https://sakaryapanoimalati.com/media/image/elektrik-panolari-1.jpg",
+        "source": "https://sakaryapanoimalati.com/urunlerimiz"
+      },
+      {
+        "src": "https://sakaryapanoimalati.com/media/image/sac-panolar-1.jpg",
+        "source": "https://sakaryapanoimalati.com/urunlerimiz"
+      },
+      {
+        "src": "https://sakaryapanoimalati.com/media/image/kiosk-tipi-panolar-1.jpg",
+        "source": "https://sakaryapanoimalati.com/urunlerimiz"
+      },
+      {
+        "src": "https://sakaryapanoimalati.com/media/image/dogalgaz-panolari-1.jpg",
+        "source": "https://sakaryapanoimalati.com/urunlerimiz"
+      },
+      {
+        "src": "https://sakaryapanoimalati.com/media/image/su-saat-kabinleri.jpg",
+        "source": "https://sakaryapanoimalati.com/urunlerimiz"
+      }
+    ]
+  },
+  "sakarya prefabrik yapim merkezi|sakaryaprefabrikyapimmerkezi.com": {
+    "kind": "project",
+    "source": "https://sakaryaprefabrikyapimmerkezi.com/",
+    "photos": [
+      {
+        "src": "https://sakaryaprefabrikyapimmerkezi.com/images/saha/bahceli-tek-katli-yapi-960.webp",
+        "source": "https://sakaryaprefabrikyapimmerkezi.com/"
+      },
+      {
+        "src": "https://sakaryaprefabrikyapimmerkezi.com/images/saha/cift-katli-yapi-balkon-yan-gorunum-1200.webp",
+        "source": "https://sakaryaprefabrikyapimmerkezi.com/"
+      },
+      {
+        "src": "https://sakaryaprefabrikyapimmerkezi.com/images/saha/gri-cepheli-tek-katli-yapi-960.webp",
+        "source": "https://sakaryaprefabrikyapimmerkezi.com/"
+      },
+      {
+        "src": "https://sakaryaprefabrikyapimmerkezi.com/images/saha/verandali-yapi-montaj-1200.webp",
+        "source": "https://sakaryaprefabrikyapimmerkezi.com/"
+      }
+    ]
   }
 }

@@ -69309,5 +69309,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://yenmak.com.tr/Upload/linerUretim01.jpg"
+  },
+  {
+    "name": "Atılım Orman Ürünleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Bolu",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi No:1, Merkez, Bolu",
+    "phone": "+90 374 243 90 88",
+    "email": "info@boluatilimkereste.com",
+    "website": "https://boluatilimkereste.com/",
+    "services": {
+      "tr": "Kereste, emprenye, ahşap kaplama ve yapı malzemeleri üretimi.",
+      "en": "Timber, treated wood, cladding and building materials.",
+      "sr": "Proizvodnja rezane građe, impregniranog drveta, obloga i građevinskog materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://boluatilimkereste.com/resim/upload/33d.jpg"
+  },
+  {
+    "name": "Mis Bulgur",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "2. OSB, Vali Muammer Güler Blv. No:22, Başpınar, Şehitkamil, Gaziantep",
+    "phone": "+90 342 337 28 45",
+    "email": "info@misbulgur.com.tr",
+    "website": "https://misbulgur.com.tr/",
+    "services": {
+      "tr": "Bulgur, bakliyat ve tahıl ürünleri üretimi ve paketlemesi.",
+      "en": "Bulgur, pulse and grain production and packaging.",
+      "sr": "Proizvodnja i pakovanje bulgura, mahunarki i žitarica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://misbulgur.com.tr/static/assets/img/hakkimizda.webp?v=1794066308"
+  },
+  {
+    "name": "Arpacıoğlu Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Yaprak Mah. Mehmet Kurt Sok. No:13, Şehitkamil, Gaziantep",
+    "phone": "+90 342 324 45 45",
+    "email": "info@arpacioglu.com.tr",
+    "website": "https://www.arpacioglu.com.tr/",
+    "services": {
+      "tr": "Kırmızı mercimek üretimi ve toptan tedariki.",
+      "en": "Red lentil production and wholesale supply.",
+      "sr": "Proizvodnja i veleprodaja crvenog sočiva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.arpacioglu.com.tr/uploads/images/1511779870-1.JPG"
+  },
+  {
+    "name": "Alaska Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Sanayi Mah. 60723 Cad. No:23, Şehitkamil, Gaziantep",
+    "phone": "+90 342 328 94 04",
+    "email": "info@alaskasogutma.com",
+    "website": "https://alaskasogutma.com/",
+    "services": {
+      "tr": "Market soğutma dolapları, teşhir reyonları ve soğuk oda sistemleri.",
+      "en": "Commercial refrigeration cabinets, display counters and cold rooms.",
+      "sr": "Komercijalne rashladne vitrine, pultovi i rashladne komore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://alaskasogutma.com/wp-content/uploads/2025/12/ornek2.jpg"
+  },
+  {
+    "name": "BSF Enerji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Sakarya",
+    "district": "Serdivan",
+    "location": "İstiklal Mah. Değirmen Sok. No:16, Serdivan, Sakarya",
+    "phone": "+90 537 464 88 79",
+    "email": "info@bsf-enerji.com",
+    "website": "https://www.bsf-enerji.com/",
+    "services": {
+      "tr": "Endüstriyel elektrik tesisatı, trafo kurulumu ve pano imalatı.",
+      "en": "Industrial electrical installations, transformer installation and panel manufacturing.",
+      "sr": "Industrijske elektroinstalacije, ugradnja transformatora i proizvodnja razvodnih ormara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bsf-enerji.com/assets/projeler/sakarya-1-osb-mir-yapi-1000kva-trafo-montaji-ve-tum-fabrika-1-k.jpg"
+  },
+  {
+    "name": "Tekno Pano · Sakarya Pano İmalatı",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Erenler Mah. 1292. Sok., Güney Mobilyacılar Sanayi Sitesi, Erenler, Sakarya",
+    "phone": "+90 544 843 41 09",
+    "email": "info@sakaryapanoimalati.com",
+    "website": "https://sakaryapanoimalati.com/",
+    "services": {
+      "tr": "Elektrik panoları, sac pano ve kabin imalatı.",
+      "en": "Electrical switchboards, sheet-metal panels and enclosure manufacturing.",
+      "sr": "Proizvodnja elektroormara, limenih panela i kućišta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sakaryapanoimalati.com/media/image/elektrik-panolari-1.jpg"
+  },
+  {
+    "name": "Sakarya Prefabrik Yapım Merkezi",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Sakarya",
+    "district": "",
+    "location": "Hasanbey, 23. Cad. No:22, Sakarya",
+    "phone": "+90 539 879 48 60",
+    "email": "celikyapimmerkezii@gmail.com",
+    "website": "https://sakaryaprefabrikyapimmerkezi.com/",
+    "services": {
+      "tr": "Prefabrik konut ve hafif çelik yapı üretimi, sevkiyatı ve kurulumu.",
+      "en": "Manufacture, delivery and installation of prefabricated homes and light steel structures.",
+      "sr": "Proizvodnja, isporuka i montaža montažnih kuća i lakih čeličnih konstrukcija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sakaryaprefabrikyapimmerkezi.com/images/saha/bahceli-tek-katli-yapi-960.webp"
   }
 ]
