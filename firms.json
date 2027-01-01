@@ -71309,5 +71309,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://yeraltisudepolari.com/images/2023/11/1000x400.jpg"
+  },
+  {
+    "name": "Çağan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Yenişafak Mah. 1166 Sok. No:19/A, Merkezefendi, Denizli",
+    "phone": "+90 258 365 01 65",
+    "email": "info@cagantekstil.com",
+    "website": "https://cagantekstil.com/",
+    "services": {
+      "tr": "Otel ve hastane tekstili, çarşaf, nevresim ve önlük üretimi.",
+      "en": "Hotel and hospital textiles, bed sheets, duvet covers and gowns.",
+      "sr": "Proizvodnja hotelskog i bolničkog tekstila, čaršava, navlaka i zaštitnih mantila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cagantekstil.com/upload/1581672252.jpg"
+  },
+  {
+    "name": "Aktif İnşaat · Eskişehir",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Deliklitaş Cad., Gündoğdu Apt. No:5/1, Odunpazarı, Eskişehir",
+    "phone": "+90 222 220 33 31",
+    "email": "",
+    "website": "https://aktifinsaateskisehir.com/",
+    "services": {
+      "tr": "Endüstriyel yapılar, konut, kamusal yapılar ve inşaat uygulamaları.",
+      "en": "Industrial, residential and public building construction.",
+      "sr": "Izgradnja industrijskih, stambenih i javnih objekata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aktifinsaateskisehir.com/assets/img/p/slider-03-960.webp"
+  },
+  {
+    "name": "Durmuş Alüminyum",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Sakarya",
+    "district": "Karasu",
+    "location": "Aziziye Mah., Şehit Atıf Ödül Cad. No:76/A, A13, Karasu, Sakarya",
+    "phone": "+90 533 046 62 04",
+    "email": "durmusaluminyum@gmail.com",
+    "website": "https://durmusaluminyum.com.tr/",
+    "services": {
+      "tr": "Pergola, kış bahçesi, cam balkon ve gölgelendirme uygulamaları.",
+      "en": "Pergolas, winter gardens, balcony glazing and shading installations.",
+      "sr": "Pergole, zimske bašte, zastakljivanje balkona i sistemi za zasenčenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://durmusaluminyum.com.tr/media/images/projeler/kapak/Pergola%20Tente%20Karasu.png"
+  },
+  {
+    "name": "Çoban Mermer",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Kocabaş, Honaz, Denizli",
+    "phone": "+90 258 814 58 88",
+    "email": "info@cobanmermer.com",
+    "website": "https://cobanmermer.com/",
+    "services": {
+      "tr": "Traverten ve doğal taş üretimi, kesim ve yüzey işleme.",
+      "en": "Travertine and natural stone production, cutting and surface processing.",
+      "sr": "Proizvodnja, sečenje i obrada travertina i prirodnog kamena."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cobanmermer.com/images/slide1.jpg"
+  },
+  {
+    "name": "İsmak Group",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Aydınlı Mah., Birlik OSB 1. Cad. 6. Sok. No:4, Tuzla, İstanbul",
+    "phone": "+90 216 499 14 31",
+    "email": "info@ismakgroup.com.tr",
+    "website": "https://ismakgroup.com.tr/",
+    "services": {
+      "tr": "Otomotiv plastik parçaları, enjeksiyon kalıpları ve montaj.",
+      "en": "Automotive plastic components, injection molds and assembly.",
+      "sr": "Automobilski plastični delovi, kalupi za brizganje i montaža."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ismakgroup.com.tr/media/salon-960.jpg"
+  },
+  {
+    "name": "İnsu Teknik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Kestel",
+    "location": "Turanköy Mah., Turan Cad. No:7/1, Kestel, Bursa",
+    "phone": "+90 224 371 23 63",
+    "email": "info@insuteknik.com",
+    "website": "https://insuteknik.com/",
+    "services": {
+      "tr": "Otomotiv için gazlı amortisörler ve damperler.",
+      "en": "Gas springs and dampers for automotive applications.",
+      "sr": "Gasne opruge i prigušivači za automobilsku industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://insuteknik.com/tr/images/galeri/2/fg_005.jpg"
   }
 ]

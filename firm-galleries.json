@@ -83811,5 +83811,141 @@
         "source": "https://flotekssudeposu.com/"
       }
     ]
+  },
+  "cagan tekstil|cagantekstil.com": {
+    "kind": "product",
+    "source": "https://cagantekstil.com/",
+    "photos": [
+      {
+        "src": "https://cagantekstil.com/upload/1581672252.jpg",
+        "source": "https://cagantekstil.com/"
+      },
+      {
+        "src": "https://cagantekstil.com/upload/1581666639.jpg",
+        "source": "https://cagantekstil.com/"
+      },
+      {
+        "src": "https://cagantekstil.com/upload/1581666249.jpg",
+        "source": "https://cagantekstil.com/"
+      },
+      {
+        "src": "https://cagantekstil.com/upload/1581671868.jpg",
+        "source": "https://cagantekstil.com/"
+      }
+    ]
+  },
+  "aktif insaat · eskisehir|aktifinsaateskisehir.com": {
+    "kind": "project",
+    "source": "https://aktifinsaateskisehir.com/",
+    "photos": [
+      {
+        "src": "https://aktifinsaateskisehir.com/assets/img/p/slider-03-960.webp",
+        "source": "https://aktifinsaateskisehir.com/"
+      },
+      {
+        "src": "https://aktifinsaateskisehir.com/assets/img/p/slider-01-960.webp",
+        "source": "https://aktifinsaateskisehir.com/"
+      },
+      {
+        "src": "https://aktifinsaateskisehir.com/assets/img/p/00-5-480.webp",
+        "source": "https://aktifinsaateskisehir.com/"
+      }
+    ]
+  },
+  "durmus aluminyum|durmusaluminyum.com.tr": {
+    "kind": "project",
+    "source": "https://durmusaluminyum.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://durmusaluminyum.com.tr/media/images/projeler/kapak/Pergola%20Tente%20Karasu.png",
+        "source": "https://durmusaluminyum.com.tr/projeler"
+      },
+      {
+        "src": "https://durmusaluminyum.com.tr/media/images/projeler/kapak/K%C4%B1%C5%9F%20Bah%C3%A7esi-1.png",
+        "source": "https://durmusaluminyum.com.tr/projeler"
+      },
+      {
+        "src": "https://durmusaluminyum.com.tr/media/images/projeler/kapak/kocaali%20slidemaster%20kapak.png",
+        "source": "https://durmusaluminyum.com.tr/projeler"
+      },
+      {
+        "src": "https://durmusaluminyum.com.tr/media/images/projeler/kapak/ozanlar%20katlan%C4%B1r%20kapak.png",
+        "source": "https://durmusaluminyum.com.tr/projeler"
+      },
+      {
+        "src": "https://durmusaluminyum.com.tr/media/images/projeler/kapak/kapak.png",
+        "source": "https://durmusaluminyum.com.tr/projeler"
+      },
+      {
+        "src": "https://durmusaluminyum.com.tr/media/images/projeler/kapak/Ads%C4%B1z%20tasar%C4%B1m1.png",
+        "source": "https://durmusaluminyum.com.tr/projeler"
+      }
+    ]
+  },
+  "coban mermer|cobanmermer.com": {
+    "kind": "factory",
+    "source": "https://cobanmermer.com/",
+    "photos": [
+      {
+        "src": "https://cobanmermer.com/images/slide1.jpg",
+        "source": "https://cobanmermer.com/"
+      },
+      {
+        "src": "https://cobanmermer.com/images/slide2.jpg",
+        "source": "https://cobanmermer.com/"
+      }
+    ]
+  },
+  "ismak group|ismakgroup.com.tr": {
+    "kind": "factory",
+    "source": "https://ismakgroup.com.tr/",
+    "photos": [
+      {
+        "src": "https://ismakgroup.com.tr/media/salon-960.jpg",
+        "source": "https://ismakgroup.com.tr/"
+      },
+      {
+        "src": "https://ismakgroup.com.tr/media/bmw-960.jpg",
+        "source": "https://ismakgroup.com.tr/"
+      },
+      {
+        "src": "https://ismakgroup.com.tr/media/robot-960.jpg",
+        "source": "https://ismakgroup.com.tr/"
+      },
+      {
+        "src": "https://ismakgroup.com.tr/media/makine-960.jpg",
+        "source": "https://ismakgroup.com.tr/"
+      },
+      {
+        "src": "https://ismakgroup.com.tr/media/kontrol-960.jpg",
+        "source": "https://ismakgroup.com.tr/"
+      },
+      {
+        "src": "https://ismakgroup.com.tr/media/istasyon-960.jpg",
+        "source": "https://ismakgroup.com.tr/"
+      }
+    ]
+  },
+  "insu teknik|insuteknik.com": {
+    "kind": "factory",
+    "source": "https://insuteknik.com/tr/galeri",
+    "photos": [
+      {
+        "src": "https://insuteknik.com/tr/images/galeri/2/fg_005.jpg",
+        "source": "https://insuteknik.com/tr/galeri"
+      },
+      {
+        "src": "https://insuteknik.com/tr/images/galeri/2/fg_003.jpg",
+        "source": "https://insuteknik.com/tr/galeri"
+      },
+      {
+        "src": "https://insuteknik.com/tr/images/galeri/2/fg_004.jpg",
+        "source": "https://insuteknik.com/tr/galeri"
+      },
+      {
+        "src": "https://insuteknik.com/tr/images/galeri/1/fg_006.jpg",
+        "source": "https://insuteknik.com/tr/galeri"
+      }
+    ]
   }
 }
