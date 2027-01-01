@@ -82899,5 +82899,137 @@
         "source": "https://soguksan.com/"
       }
     ]
+  },
+  "gestas aydinlatma|gestas.com.tr": {
+    "kind": "product",
+    "source": "https://www.gestas.com.tr/urunler/grup/led-projektor-cephe-aydinlatma",
+    "photos": [
+      {
+        "src": "https://www.gestas.com.tr/uploads/legacy/uploads_services_thumb_service_thumb_1626086176.png",
+        "source": "https://www.gestas.com.tr/urunler/grup/led-projektor-cephe-aydinlatma"
+      },
+      {
+        "src": "https://www.gestas.com.tr/uploads/legacy/uploads_services_thumb_service_thumb_1563453874.jpg",
+        "source": "https://www.gestas.com.tr/projeler"
+      }
+    ]
+  },
+  "ogas sekerleme|ogas.com.tr": {
+    "kind": "product",
+    "source": "https://www.ogas.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.ogas.com.tr/wp-content/uploads/2020/07/lokumkarisik.png",
+        "source": "https://www.ogas.com.tr/"
+      },
+      {
+        "src": "https://www.ogas.com.tr/wp-content/uploads/2020/07/paralax-1.jpg",
+        "source": "https://www.ogas.com.tr/"
+      }
+    ]
+  },
+  "baris et ve et urunleri|bariset.com.tr": {
+    "kind": "product",
+    "source": "https://www.bariset.com.tr/galeri",
+    "photos": [
+      {
+        "src": "https://www.bariset.com.tr/image/cache/catalog/urunler/pismis/mix-900x600.jpg",
+        "source": "https://www.bariset.com.tr/galeri"
+      },
+      {
+        "src": "https://www.bariset.com.tr/image/cache/catalog/urunler/pismis/iskembe-pismis-2-900x600.jpg",
+        "source": "https://www.bariset.com.tr/galeri"
+      },
+      {
+        "src": "https://www.bariset.com.tr/image/cache/catalog/urunler/pismis/tuzlama-pismis-900x600.jpg",
+        "source": "https://www.bariset.com.tr/galeri"
+      },
+      {
+        "src": "https://www.bariset.com.tr/image/cache/catalog/urunler/pismis/dil-pismis-2-900x600.jpg",
+        "source": "https://www.bariset.com.tr/galeri"
+      }
+    ]
+  },
+  "hisar et ve et urunleri|hisaret.com": {
+    "kind": "product",
+    "source": "https://www.hisaret.com/",
+    "photos": [
+      {
+        "src": "https://www.hisaret.com/assets/uploads/anasayfa/kahraman-1440.jpg",
+        "source": "https://www.hisaret.com/"
+      },
+      {
+        "src": "https://www.hisaret.com/assets/uploads/galeri/kesim-hatti-960.webp",
+        "source": "https://www.hisaret.com/galeri/"
+      },
+      {
+        "src": "https://www.hisaret.com/assets/uploads/galeri/soguk-hava-960.webp",
+        "source": "https://www.hisaret.com/galeri/"
+      },
+      {
+        "src": "https://www.hisaret.com/assets/uploads/galeri/lobi-960.webp",
+        "source": "https://www.hisaret.com/galeri/"
+      },
+      {
+        "src": "https://www.hisaret.com/assets/uploads/galeri/kesim-alani-960.webp",
+        "source": "https://www.hisaret.com/galeri/"
+      }
+    ]
+  },
+  "dehsetiler makina|dehsetiler.com": {
+    "kind": "project",
+    "source": "https://www.dehsetiler.com/referans-projeler/",
+    "photos": [
+      {
+        "src": "https://www.dehsetiler.com/wp-content/uploads/2024/05/refprj_ISKENDERUN_PORT.jpg",
+        "source": "https://www.dehsetiler.com/referans-projeler/"
+      },
+      {
+        "src": "https://www.dehsetiler.com/wp-content/uploads/2024/05/refprj_101_2177.jpg",
+        "source": "https://www.dehsetiler.com/referans-projeler/"
+      },
+      {
+        "src": "https://www.dehsetiler.com/wp-content/uploads/2024/05/refprj_AZERBAIJAN_.jpg",
+        "source": "https://www.dehsetiler.com/referans-projeler/"
+      },
+      {
+        "src": "https://www.dehsetiler.com/wp-content/uploads/2024/05/refprj_AZERBAIJAN_2.jpg",
+        "source": "https://www.dehsetiler.com/referans-projeler/"
+      },
+      {
+        "src": "https://www.dehsetiler.com/wp-content/uploads/2024/05/refprj_EGYPT.jpg",
+        "source": "https://www.dehsetiler.com/referans-projeler/"
+      },
+      {
+        "src": "https://www.dehsetiler.com/wp-content/uploads/2024/05/refprj_KAZAKHSTAN_1.jpg",
+        "source": "https://www.dehsetiler.com/referans-projeler/"
+      }
+    ]
+  },
+  "vilkon celik yapi|vilkon.com.tr": {
+    "kind": "project",
+    "source": "https://www.vilkon.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.vilkon.com.tr/uploads/c03c987f2659930274746fb80bd7a34c.jpg",
+        "source": "https://www.vilkon.com.tr/"
+      },
+      {
+        "src": "https://www.vilkon.com.tr/uploads/9fa9b3d48afa8f841349f7661830b8e8.jpg",
+        "source": "https://www.vilkon.com.tr/"
+      },
+      {
+        "src": "https://www.vilkon.com.tr/uploads/0950ba72eed0c1160a58c81e4b10e1dd.jpeg",
+        "source": "https://www.vilkon.com.tr/"
+      },
+      {
+        "src": "https://www.vilkon.com.tr/uploads/b5cfd9d8ca208b9017d7f13a793f64db.jpeg",
+        "source": "https://www.vilkon.com.tr/"
+      },
+      {
+        "src": "https://www.vilkon.com.tr/uploads/ca445461e6819bc2ce83d2f045a406b7.jpeg",
+        "source": "https://www.vilkon.com.tr/"
+      }
+    ]
   }
 }

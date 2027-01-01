@@ -70429,5 +70429,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://soguksan.com/dimg/urun_kapak/soguksan-cf-24-konveyorlu-fritoz.jpg"
+  },
+  {
+    "name": "Gestaş Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kırklareli",
+    "district": "Vize",
+    "location": "Akıncılar Kümeevler No:97, Vize, Kırklareli",
+    "phone": "+90 212 483 37 77",
+    "email": "info@gestas.com.tr",
+    "website": "https://www.gestas.com.tr/",
+    "services": {
+      "tr": "LED armatürler, aydınlatma direkleri ve enerji sistemleri.",
+      "en": "LED luminaires, lighting poles and energy systems.",
+      "sr": "LED svetiljke, stubovi za rasvetu i energetski sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gestas.com.tr/uploads/legacy/uploads_services_thumb_service_thumb_1626086176.png"
+  },
+  {
+    "name": "Ogaş Şekerleme",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 1. Cad. 1. Sok. No:27, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 12 15",
+    "email": "info@ogas.com.tr",
+    "website": "https://www.ogas.com.tr/",
+    "services": {
+      "tr": "Lokum ve şekerleme üretimi.",
+      "en": "Turkish delight and confectionery manufacturing.",
+      "sr": "Proizvodnja ratluka i slatkiša."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ogas.com.tr/wp-content/uploads/2020/07/lokumkarisik.png"
+  },
+  {
+    "name": "Barış Et ve Et Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 3. Cad. No:11, Merkez, Afyonkarahisar",
+    "phone": "+90 272 222 21 13",
+    "email": "info@bariset.com.tr",
+    "website": "https://www.bariset.com.tr/",
+    "services": {
+      "tr": "Pişmiş ve çiğ et, sakatat ürünleri üretimi ve toptan satışı.",
+      "en": "Production and wholesale of cooked and raw meat and offal.",
+      "sr": "Proizvodnja i veleprodaja kuvanog i sirovog mesa i iznutrica."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bariset.com.tr/image/cache/catalog/urunler/pismis/mix-900x600.jpg"
+  },
+  {
+    "name": "Hisar Et ve Et Ürünleri",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 1. Cad. 13. Sok. No:6, Merkez, Afyonkarahisar",
+    "phone": "+90 272 502 04 00",
+    "email": "info@hisaret.com",
+    "website": "https://www.hisaret.com/",
+    "services": {
+      "tr": "Et ve et ürünleri üretimi, soğuk hava depolama.",
+      "en": "Meat and meat products manufacturing, cold storage.",
+      "sr": "Proizvodnja mesa i mesnih proizvoda, hladnjače."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hisaret.com/assets/uploads/anasayfa/kahraman-1440.jpg"
+  },
+  {
+    "name": "Dehşetiler Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi 2. Cad. No:18, Merkez, Afyonkarahisar",
+    "phone": "+90 272 221 12 61",
+    "email": "info@dehsetiler.com",
+    "website": "https://www.dehsetiler.com/",
+    "services": {
+      "tr": "Tahıl depolama siloları, taşıma ve kurutma sistemleri.",
+      "en": "Grain storage silos, conveying and drying systems.",
+      "sr": "Silosi za žitarice, transportni sistemi i sušare."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.dehsetiler.com/wp-content/uploads/2024/05/refprj_ISKENDERUN_PORT.jpg"
+  },
+  {
+    "name": "Vilkon Çelik Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "OSB Mah. 1. Cad. 12/1 Sok. No:1, Merkez, Afyonkarahisar",
+    "phone": "+90 545 227 40 60",
+    "email": "info@vilkon.com.tr",
+    "website": "https://www.vilkon.com.tr/",
+    "services": {
+      "tr": "Çelik konstrüksiyon, hafif çelik, sandviç panel ve prefabrik yapı imalatı ve montajı.",
+      "en": "Steel structures, light steel, sandwich panels and prefabricated buildings.",
+      "sr": "Čelične konstrukcije, laki čelik, sendvič paneli i montažni objekti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vilkon.com.tr/uploads/c03c987f2659930274746fb80bd7a34c.jpg"
   }
 ]
