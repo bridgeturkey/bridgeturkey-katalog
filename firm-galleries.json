@@ -83283,5 +83283,131 @@
         "source": "https://www.gurbulaknakliyat.com.tr/"
       }
     ]
+  },
+  "gastrokaravan|gastrokaravan.com": {
+    "kind": "project",
+    "source": "https://gastrokaravan.com/#gallery",
+    "photos": [
+      {
+        "src": "https://gastrokaravan.com/static/assets/img/gastrokaravan_Fryvan.jpeg",
+        "source": "https://gastrokaravan.com/#gallery"
+      }
+    ]
+  },
+  "erx technologies|erxtechnologies.com": {
+    "kind": "product",
+    "source": "https://erxtechnologies.com/about/",
+    "photos": [
+      {
+        "src": "https://erxtechnologies.com/wp-content/uploads/2025/10/IMG_2252-750x400.jpg",
+        "source": "https://erxtechnologies.com/about/"
+      }
+    ]
+  },
+  "advent air|adventair.com.tr": {
+    "kind": "product",
+    "source": "https://adventair.com.tr/kurumsal.aspx",
+    "photos": [
+      {
+        "src": "https://adventair.com.tr/images/about/pic3.jpg",
+        "source": "https://adventair.com.tr/kurumsal.aspx"
+      },
+      {
+        "src": "https://adventair.com.tr/images/galeri/1.png",
+        "source": "https://adventair.com.tr/uygulamalar.aspx"
+      },
+      {
+        "src": "https://adventair.com.tr/images/galeri/2.png",
+        "source": "https://adventair.com.tr/uygulamalar.aspx"
+      },
+      {
+        "src": "https://adventair.com.tr/images/galeri/5.png",
+        "source": "https://adventair.com.tr/uygulamalar.aspx"
+      },
+      {
+        "src": "https://adventair.com.tr/images/galeri/6.png",
+        "source": "https://adventair.com.tr/uygulamalar.aspx"
+      },
+      {
+        "src": "https://adventair.com.tr/images/galeri/93.png",
+        "source": "https://adventair.com.tr/uygulamalar.aspx"
+      }
+    ]
+  },
+  "burak ambalaj · bor|burakambalaj.com.tr": {
+    "kind": "product",
+    "source": "https://burakambalaj.com.tr/kurumsal/tarihce/",
+    "photos": [
+      {
+        "src": "https://burakambalaj.com.tr/wp-content/uploads/2026/05/bor-burak-ambalaj.webp",
+        "source": "https://burakambalaj.com.tr/kurumsal/tarihce/"
+      }
+    ]
+  },
+  "erpa teknoloji|erpateknoloji.com": {
+    "kind": "project",
+    "source": "https://erpateknoloji.com/projects",
+    "photos": [
+      {
+        "src": "https://erpateknoloji.com/cdn-cgi/image/width=2560%2Cquality=90%2Cformat=auto%2Cfit=scale-down%2Conerror=redirect/api/media/file/gunaydin-restaurant-menuboard.png",
+        "source": "https://erpateknoloji.com/projects"
+      },
+      {
+        "src": "https://erpateknoloji.com/cdn-cgi/image/width=2560%2Cquality=90%2Cformat=auto%2Cfit=scale-down%2Conerror=redirect/api/media/file/sr-doner-menuboard.jpg",
+        "source": "https://erpateknoloji.com/projects"
+      },
+      {
+        "src": "https://erpateknoloji.com/cdn-cgi/image/width=2560%2Cquality=90%2Cformat=auto%2Cfit=scale-down%2Conerror=redirect/api/media/file/menuboard-david-people.jpg",
+        "source": "https://erpateknoloji.com/projects"
+      },
+      {
+        "src": "https://erpateknoloji.com/cdn-cgi/image/width=2560%2Cquality=90%2Cformat=auto%2Cfit=scale-down%2Conerror=redirect/api/media/file/yurticikargo-kiosk.jpg",
+        "source": "https://erpateknoloji.com/projects"
+      },
+      {
+        "src": "https://erpateknoloji.com/cdn-cgi/image/width=2560%2Cquality=90%2Cformat=auto%2Cfit=scale-down%2Conerror=redirect/api/media/file/sutlu-cup-menuboard.png",
+        "source": "https://erpateknoloji.com/projects"
+      },
+      {
+        "src": "https://erpateknoloji.com/cdn-cgi/image/width=2560%2Cquality=90%2Cformat=auto%2Cfit=scale-down%2Conerror=redirect/api/media/file/sapphire-avm-kiosk-1.jpg",
+        "source": "https://erpateknoloji.com/projects"
+      }
+    ]
+  },
+  "ozsahin elektrik ve elektronik|ozsahinelektrik.com.tr": {
+    "kind": "product",
+    "source": "https://ozsahinelektrik.com.tr/",
+    "photos": [
+      {
+        "src": "https://ozsahinelektrik.com.tr/assets/images/hizmetler/aktif-reaktif-kompanzasyon-panosu-konya.jpg",
+        "source": "https://ozsahinelektrik.com.tr/"
+      },
+      {
+        "src": "https://ozsahinelektrik.com.tr/assets/images/hizmetler/buyuk-osos-kuyu-panosu-konya.jpg",
+        "source": "https://ozsahinelektrik.com.tr/"
+      },
+      {
+        "src": "https://ozsahinelektrik.com.tr/assets/images/hizmetler/kucuk-osos-kuyu-panosu-konya.jpg",
+        "source": "https://ozsahinelektrik.com.tr/"
+      },
+      {
+        "src": "https://ozsahinelektrik.com.tr/assets/images/hizmetler/makina-kumanda-panosu-konya.jpg",
+        "source": "https://ozsahinelektrik.com.tr/"
+      },
+      {
+        "src": "https://ozsahinelektrik.com.tr/assets/images/hizmetler/jenerator-regulator-avr-konya.jpg",
+        "source": "https://ozsahinelektrik.com.tr/"
+      }
+    ]
+  },
+  "karakaya branda|karakayabranda.com": {
+    "kind": "project",
+    "source": "https://www.karakayabranda.com/urun/sabit-tente/",
+    "photos": [
+      {
+        "src": "https://www.karakayabranda.com/wp-content/uploads/2026/11/sabit-tente-uygulama-1-1024x769.webp",
+        "source": "https://www.karakayabranda.com/urun/sabit-tente/"
+      }
+    ]
   }
 }

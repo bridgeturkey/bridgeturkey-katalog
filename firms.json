@@ -70789,5 +70789,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.gurbulaknakliyat.com.tr/Uploads/Global/IMG-20240531-WA0074.webp"
+  },
+  {
+    "name": "GastroKaravan",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. Okyar Cad. No:20 D:2H, Karatay, Konya",
+    "phone": "+90 541 521 41 66",
+    "email": "info@gastrokaravan.com",
+    "website": "https://gastrokaravan.com/",
+    "services": {
+      "tr": "Mobil mutfak, yemek karavanı ve yemek römorku üretimi.",
+      "en": "Manufacture of mobile kitchens, food trucks and catering trailers.",
+      "sr": "Proizvodnja mobilnih kuhinja, vozila i prikolica za pripremu hrane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://gastrokaravan.com/static/assets/img/gastrokaravan_Fryvan.jpeg"
+  },
+  {
+    "name": "ERX Technologies",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Fevziçakmak Mah. 10686. Sok. No:19, Karatay, Konya",
+    "phone": "+90 554 146 57 42",
+    "email": "contact@erxtechnologies.com",
+    "website": "https://erxtechnologies.com/",
+    "services": {
+      "tr": "Endüstriyel elektronik kart tasarımı ve akıllı kontrol sistemleri.",
+      "en": "Industrial electronic board design and smart control systems.",
+      "sr": "Dizajn industrijskih elektronskih ploča i pametni upravljački sistemi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erxtechnologies.com/wp-content/uploads/2025/10/IMG_2252-750x400.jpg"
+  },
+  {
+    "name": "Advent Air",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Akkapı Mah. 12254. Sok. No:204/A, Seyhan, Adana",
+    "phone": "+90 507 463 33 67",
+    "email": "info@adventair.com.tr",
+    "website": "https://adventair.com.tr/",
+    "services": {
+      "tr": "Portatif endüstriyel havalandırma ve sivil yangın duman tahliye fanlarının üretimi.",
+      "en": "Manufacture of portable industrial ventilation and civilian fire smoke extraction fans.",
+      "sr": "Proizvodnja prenosnih industrijskih ventilatora i ventilatora za odvod dima u civilnoj zaštiti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://adventair.com.tr/images/about/pic3.jpg"
+  },
+  {
+    "name": "Burak Ambalaj · Bor",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Niğde",
+    "district": "Bor",
+    "location": "Bor OSB Mah. 34 Nolu Yol No:3, Bor, Niğde",
+    "phone": "+90 388 502 23 27",
+    "email": "bor@burakambalaj.com.tr",
+    "website": "https://burakambalaj.com.tr/",
+    "services": {
+      "tr": "Oluklu mukavva kutu, ofset ambalaj ve karton stand üretimi.",
+      "en": "Corrugated boxes, offset printed packaging and cardboard display stand manufacture.",
+      "sr": "Proizvodnja kutija od valovitog kartona, ofset ambalaže i kartonskih stalaka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://burakambalaj.com.tr/wp-content/uploads/2026/05/bor-burak-ambalaj.webp"
+  },
+  {
+    "name": "ERPA Teknoloji",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "Halkalı Merkez Mah. Basın Ekspres Cad. No:25 D:1 A Kat:2, Küçükçekmece, İstanbul",
+    "phone": "+90 212 293 58 26",
+    "email": "info@erpateknoloji.com",
+    "website": "https://erpateknoloji.com/",
+    "services": {
+      "tr": "Dijital menü ekranları, kiosk, totem ve endüstriyel ekran çözümleri.",
+      "en": "Digital menu boards, kiosks, totems and industrial display solutions.",
+      "sr": "Digitalni meniji, kiosci, totemi i industrijska rešenja za ekrane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://erpateknoloji.com/cdn-cgi/image/width=2560%2Cquality=90%2Cformat=auto%2Cfit=scale-down%2Conerror=redirect/api/media/file/gunaydin-restaurant-menuboard.png"
+  },
+  {
+    "name": "Özşahin Elektrik ve Elektronik",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Konya",
+    "district": "Karatay",
+    "location": "Büsan OSB Demir Cad. 10668. Sok. No:25/A-2, Karatay, Konya",
+    "phone": "+90 530 940 08 12",
+    "email": "bilgiozsahin@gmail.com",
+    "website": "https://ozsahinelektrik.com.tr/",
+    "services": {
+      "tr": "Elektrik panosu imalatı, fabrika elektrik tesisatı ve endüstriyel elektrik servisi.",
+      "en": "Electrical panel manufacturing, factory electrical installations and industrial electrical service.",
+      "sr": "Izrada elektroormana, fabričke električne instalacije i industrijski elektroservis."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozsahinelektrik.com.tr/assets/images/hizmetler/aktif-reaktif-kompanzasyon-panosu-konya.jpg"
+  },
+  {
+    "name": "Karakaya Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Fatih",
+    "location": "Hacı Kadın Mah. Atatürk Bulvarı No:66-68 İMÇ 5. Blok Dükkan No:5736, Fatih, İstanbul",
+    "phone": "+90 533 390 41 11",
+    "email": "info@karakayabranda.com",
+    "website": "https://www.karakayabranda.com/",
+    "services": {
+      "tr": "Tente, pergola ve branda sistemleri imalatı ve montajı.",
+      "en": "Awning, pergola and tarpaulin system manufacture and installation.",
+      "sr": "Proizvodnja i montaža tendi, pergola i sistema cerada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.karakayabranda.com/wp-content/uploads/2026/11/sabit-tente-uygulama-1-1024x769.webp"
   }
 ]
