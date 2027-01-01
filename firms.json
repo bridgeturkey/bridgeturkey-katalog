@@ -69069,5 +69069,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.campingcadir.com/wp-content/uploads/2014/12/urunler_sisme_cadir_2_s_w-495x400.jpg"
+  },
+  {
+    "name": "Sivas Çınar Tur · Rent A Car",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Ece Mah. Hayri Sığırcı Cad. Pınar Apt. Altı No:3B/3C, Merkez, Sivas",
+    "phone": "+90 346 223 08 58",
+    "email": "sivascinartur@gmail.com",
+    "website": "https://sivascinartur.com/",
+    "services": {
+      "tr": "Araç kiralama, turizm ve personel taşımacılığı.",
+      "en": "Car rental, tourist and staff transportation.",
+      "sr": "Iznajmljivanje vozila, turistički i prevoz zaposlenih."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sivascinartur.com/public/admin/uploads/galeri/sivas-cinar-tur-tasimacilik-dis.jpg"
+  },
+  {
+    "name": "Feza Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Organize Sanayi Bölgesi 10. Cad. No:39, Melikgazi, Kayseri",
+    "phone": "+90 352 321 14 20",
+    "email": "info@fezareklam.com.tr",
+    "website": "https://fezareklam.com.tr/",
+    "services": {
+      "tr": "Açık hava reklamcılığı, cephe tabela uygulamaları ve dijital baskı.",
+      "en": "Outdoor advertising, façade signage and digital printing.",
+      "sr": "Spoljno oglašavanje, fasadne reklame i digitalna štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fezareklam.com.tr/tema/img/referans/emar%20cephe1.jpg"
+  },
+  {
+    "name": "Detay Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Çanakkale",
+    "district": "Merkez",
+    "location": "İsmetpaşa Mah. Troya Cad. No:146/A, Merkez, Çanakkale",
+    "phone": "+90 286 217 34 17",
+    "email": "info@detayreklam.com",
+    "website": "https://detayreklam.com/",
+    "services": {
+      "tr": "Totem, kabartma harf, tabela ve iç mekân reklam uygulamaları.",
+      "en": "Totem signs, raised letters, signage and indoor advertising installations.",
+      "sr": "Totemske reklame, reljefna slova, oznake i unutrašnje reklamne instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://detayreklam.com/dosyalar/Detayreklam/ic-mekan-uygulamalar_233_1024.jpg"
+  },
+  {
+    "name": "Ajans 9 Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Adana",
+    "district": "Seyhan",
+    "location": "Tepebağ Mah. Çakmak Cad. 27040 Sok. No:7, Seyhan, Adana",
+    "phone": "+90 322 363 22 63",
+    "email": "info@ajans9.com.tr",
+    "website": "https://ajans9.com.tr/",
+    "services": {
+      "tr": "Tabela, dijital baskı, matbaa ve yönlendirme uygulamaları.",
+      "en": "Signage, digital printing, print production and wayfinding.",
+      "sr": "Reklamne oznake, digitalna štampa, štamparske usluge i signalizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ajans9.com.tr/upload/2022/02/dijital-baski-ve-uygulama-merkezi-2022.jpg"
+  },
+  {
+    "name": "Aytaş Home",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Sakarya",
+    "district": "Akyazı",
+    "location": "Yağcılar Mah. Yağcılar Cad., Akyazı, Sakarya",
+    "phone": "+90 264 419 00 83",
+    "email": "info@aytashome.com",
+    "website": "https://aytashome.com/",
+    "services": {
+      "tr": "Koltuk, yemek ve yatak odası mobilyaları.",
+      "en": "Living room, dining room and bedroom furniture.",
+      "sr": "Nameštaj za dnevne sobe, trpezarije i spavaće sobe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aytashome.com/site/assets/about-image.jpeg"
   }
 ]

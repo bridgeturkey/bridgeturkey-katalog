@@ -81503,5 +81503,115 @@
         "source": "https://www.campingcadir.com/?portfolio_entries=sisme-urunler"
       }
     ]
+  },
+  "sivas cinar tur · rent a car|sivascinartur.com": {
+    "kind": "project",
+    "source": "https://sivascinartur.com/galeri",
+    "photos": [
+      {
+        "src": "https://sivascinartur.com/public/admin/uploads/galeri/sivas-cinar-tur-tasimacilik-dis.jpg",
+        "source": "https://sivascinartur.com/galeri"
+      },
+      {
+        "src": "https://sivascinartur.com/public/admin/uploads/galeri/sivas-cinar-tur-magaza.jpg",
+        "source": "https://sivascinartur.com/galeri"
+      },
+      {
+        "src": "https://sivascinartur.com/public/admin/uploads/galeri/sivas-cinar-tur-tasimacilik-arac.jpg",
+        "source": "https://sivascinartur.com/galeri"
+      },
+      {
+        "src": "https://sivascinartur.com/public/admin/uploads/galeri/sivas-cinar-tur-tasimacilik-firma.jpg",
+        "source": "https://sivascinartur.com/galeri"
+      }
+    ]
+  },
+  "feza reklam|fezareklam.com.tr": {
+    "kind": "project",
+    "source": "https://fezareklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://fezareklam.com.tr/tema/img/referans/emar%20cephe1.jpg",
+        "source": "https://fezareklam.com.tr/"
+      },
+      {
+        "src": "https://fezareklam.com.tr/tema/img/referans/2.jpg",
+        "source": "https://fezareklam.com.tr/"
+      },
+      {
+        "src": "https://fezareklam.com.tr/tema/img/referans/4.jpg",
+        "source": "https://fezareklam.com.tr/"
+      },
+      {
+        "src": "https://fezareklam.com.tr/tema/img/referans/5.jpg",
+        "source": "https://fezareklam.com.tr/"
+      },
+      {
+        "src": "https://fezareklam.com.tr/tema/img/referans/enzimo.jpg",
+        "source": "https://fezareklam.com.tr/"
+      },
+      {
+        "src": "https://fezareklam.com.tr/tema/img/referans/alenda1.jpg",
+        "source": "https://fezareklam.com.tr/"
+      }
+    ]
+  },
+  "detay reklam|detayreklam.com": {
+    "kind": "project",
+    "source": "https://detayreklam.com/calismalarimiz/ic-mekan-uygulamalar",
+    "photos": [
+      {
+        "src": "https://detayreklam.com/dosyalar/Detayreklam/ic-mekan-uygulamalar_233_1024.jpg",
+        "source": "https://detayreklam.com/calismalarimiz/ic-mekan-uygulamalar"
+      },
+      {
+        "src": "https://detayreklam.com/dosyalar/Detayreklam/ayakkabi-online_369_1024.jpg",
+        "source": "https://detayreklam.com/calismalarimiz/ic-mekan-uygulamalar"
+      },
+      {
+        "src": "https://detayreklam.com/dosyalar/Detayreklam/ic-mekan-uygulamalar_230_1024.jpg",
+        "source": "https://detayreklam.com/calismalarimiz/ic-mekan-uygulamalar"
+      },
+      {
+        "src": "https://detayreklam.com/dosyalar/Detayreklam/ic-mekan-uygulamalar_232_1024.jpg",
+        "source": "https://detayreklam.com/calismalarimiz/ic-mekan-uygulamalar"
+      },
+      {
+        "src": "https://detayreklam.com/dosyalar/Detayreklam/ic-mekan-uygulamalar_236_1024.jpg",
+        "source": "https://detayreklam.com/calismalarimiz/ic-mekan-uygulamalar"
+      },
+      {
+        "src": "https://detayreklam.com/dosyalar/Detayreklam/campus_241_1024.jpg",
+        "source": "https://detayreklam.com/calismalarimiz/ic-mekan-uygulamalar"
+      }
+    ]
+  },
+  "ajans 9 reklam|ajans9.com.tr": {
+    "kind": "project",
+    "source": "https://ajans9.com.tr/duyurular/dijital-baski-ve-uygulama-merkezi",
+    "photos": [
+      {
+        "src": "https://ajans9.com.tr/upload/2022/02/dijital-baski-ve-uygulama-merkezi-2022.jpg",
+        "source": "https://ajans9.com.tr/duyurular/dijital-baski-ve-uygulama-merkezi"
+      },
+      {
+        "src": "https://ajans9.com.tr/upload/2024/04/6.jpg",
+        "source": "https://ajans9.com.tr/"
+      },
+      {
+        "src": "https://ajans9.com.tr/upload/2021/10/3.jpg",
+        "source": "https://ajans9.com.tr/"
+      }
+    ]
+  },
+  "aytas home|aytashome.com": {
+    "kind": "product",
+    "source": "https://aytashome.com/hakkimizda",
+    "photos": [
+      {
+        "src": "https://aytashome.com/site/assets/about-image.jpeg",
+        "source": "https://aytashome.com/hakkimizda"
+      }
+    ]
   }
 }
