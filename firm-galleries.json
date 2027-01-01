@@ -81613,5 +81613,187 @@
         "source": "https://aytashome.com/hakkimizda"
       }
     ]
+  },
+  "erdal etiket|erdaletiket.com": {
+    "kind": "product",
+    "source": "https://www.erdaletiket.com/uretim.aspx",
+    "photos": [
+      {
+        "src": "https://www.erdaletiket.com/images/sayfalargaleri/dsc_0952-buyuk_58d7c.jpg",
+        "source": "https://www.erdaletiket.com/uretim.aspx"
+      },
+      {
+        "src": "https://www.erdaletiket.com/images/menu/dsc_0702-orta_c80df.jpg",
+        "source": "https://www.erdaletiket.com/uretim.aspx"
+      },
+      {
+        "src": "https://www.erdaletiket.com/images/menu/dsc_0665-orta_47a39.jpg",
+        "source": "https://www.erdaletiket.com/uretim.aspx"
+      },
+      {
+        "src": "https://www.erdaletiket.com/images/menu/dsc_0846-orta_d75a1.jpg",
+        "source": "https://www.erdaletiket.com/uretim.aspx"
+      },
+      {
+        "src": "https://www.erdaletiket.com/images/fotogaleri/dsc_0861-orta_2466e.jpg",
+        "source": "https://www.erdaletiket.com/"
+      },
+      {
+        "src": "https://www.erdaletiket.com/images/fotogaleri/dsc_0533-orta_b6118.jpg",
+        "source": "https://www.erdaletiket.com/"
+      }
+    ]
+  },
+  "egemet ege metal dovme|egemetforge.com": {
+    "kind": "product",
+    "source": "https://egemetforge.com/",
+    "photos": [
+      {
+        "src": "https://egemetforge.com/upload/orta_anapreoses3.jpg",
+        "source": "https://egemetforge.com/"
+      },
+      {
+        "src": "https://egemetforge.com/upload/orta_anapreoses1.jpg",
+        "source": "https://egemetforge.com/"
+      },
+      {
+        "src": "https://egemetforge.com/upload/orta_anakalite1.jpg",
+        "source": "https://egemetforge.com/"
+      },
+      {
+        "src": "https://egemetforge.com/upload/orta_anakalite3.jpg",
+        "source": "https://egemetforge.com/"
+      },
+      {
+        "src": "https://egemetforge.com/upload/orta_anakalite4_1.jpg",
+        "source": "https://egemetforge.com/"
+      },
+      {
+        "src": "https://egemetforge.com/upload/orta_haber5.jpg",
+        "source": "https://egemetforge.com/"
+      }
+    ]
+  },
+  "kros otomotiv|krosotomotiv.com.tr": {
+    "kind": "product",
+    "source": "https://krosotomotiv.com.tr/",
+    "photos": [
+      {
+        "src": "https://krosotomotiv.com.tr/wp-content/uploads/2017/05/Slide-1-bg-a.jpg",
+        "source": "https://krosotomotiv.com.tr/"
+      },
+      {
+        "src": "https://krosotomotiv.com.tr/wp-content/uploads/2016/08/sirket-profili-foto-1.jpg",
+        "source": "https://krosotomotiv.com.tr/kurumsal/index.html"
+      },
+      {
+        "src": "https://krosotomotiv.com.tr/wp-content/uploads/2016/11/kros-kurumsal-9.jpg",
+        "source": "https://krosotomotiv.com.tr/kurumsal/index.html"
+      },
+      {
+        "src": "https://krosotomotiv.com.tr/wp-content/uploads/2017/02/kros-kurumsal-001.jpg",
+        "source": "https://krosotomotiv.com.tr/kurumsal/index.html"
+      },
+      {
+        "src": "https://krosotomotiv.com.tr/wp-content/uploads/2017/02/kros-kurumsal-004.jpg",
+        "source": "https://krosotomotiv.com.tr/kurumsal/index.html"
+      },
+      {
+        "src": "https://krosotomotiv.com.tr/wp-content/uploads/2017/02/kros-kurumsal-006.jpg",
+        "source": "https://krosotomotiv.com.tr/kurumsal/index.html"
+      }
+    ]
+  },
+  "lucas elektrik|lucaselektrik.com": {
+    "kind": "product",
+    "source": "https://lucaselektrik.com/kurumsal/74-uretim",
+    "photos": [
+      {
+        "src": "https://lucaselektrik.com/upload/gallery/6ea42-1f624-g50g0-3g24c-882b4.jpg?v=9.203",
+        "source": "https://lucaselektrik.com/kurumsal/74-uretim"
+      },
+      {
+        "src": "https://lucaselektrik.com/upload/gallery/8047f-41050-28b2d-53e78-abde0.jpg?v=9.203",
+        "source": "https://lucaselektrik.com/kurumsal/74-uretim"
+      },
+      {
+        "src": "https://lucaselektrik.com/upload/gallery/eag66-9bb47-71514-bc86f-f48d8.jpg?v=9.203",
+        "source": "https://lucaselektrik.com/kurumsal/74-uretim"
+      },
+      {
+        "src": "https://lucaselektrik.com/upload/gallery/ad103-5eef5-338c1-7fa0d-b6a75.jpg?v=9.203",
+        "source": "https://lucaselektrik.com/kurumsal/54-kalite-ve-cevre"
+      }
+    ]
+  },
+  "mebant otomotiv|mebant.com.tr": {
+    "kind": "product",
+    "source": "https://mebant.com.tr/urun/",
+    "photos": [
+      {
+        "src": "https://mebant.com.tr/wp-content/uploads/2024/03/kece.png",
+        "source": "https://mebant.com.tr/urun/"
+      }
+    ]
+  },
+  "ozay dokum|ozaydokum.com": {
+    "kind": "product",
+    "source": "https://ozaydokum.com/",
+    "photos": [
+      {
+        "src": "https://ozaydokum.com/dosyalar/Animasyon/ozay-dokum-2_27.webp",
+        "source": "https://ozaydokum.com/"
+      },
+      {
+        "src": "https://ozaydokum.com/dosyalar/Animasyon/ozay-dokum-1_25.webp",
+        "source": "https://ozaydokum.com/"
+      },
+      {
+        "src": "https://ozaydokum.com/dosyalar/Animasyon/ozay-dokum-3_29.webp",
+        "source": "https://ozaydokum.com/"
+      },
+      {
+        "src": "https://ozaydokum.com/dosyalar/Animasyon/ozay-dokum-4_118.webp",
+        "source": "https://ozaydokum.com/"
+      },
+      {
+        "src": "https://ozaydokum.com/dosyalar/Birim/quality_82.webp",
+        "source": "https://ozaydokum.com/"
+      },
+      {
+        "src": "https://ozaydokum.com/dosyalar/Birim/production_83.webp",
+        "source": "https://ozaydokum.com/"
+      }
+    ]
+  },
+  "yenmak|yenmak.com.tr": {
+    "kind": "product",
+    "source": "https://yenmak.com.tr/tr/gomlek-uretimi",
+    "photos": [
+      {
+        "src": "https://yenmak.com.tr/Upload/linerUretim01.jpg",
+        "source": "https://yenmak.com.tr/tr/gomlek-uretimi"
+      },
+      {
+        "src": "https://yenmak.com.tr/Upload/18012013gomlek67.jpg",
+        "source": "https://yenmak.com.tr/tr/gomlek-uretimi"
+      },
+      {
+        "src": "https://yenmak.com.tr/Upload/PistonUretim02_15042020-101158.jpg",
+        "source": "https://yenmak.com.tr/tr/piston-uretimi"
+      },
+      {
+        "src": "https://yenmak.com.tr/Upload/2015-03-piston-031.jpg",
+        "source": "https://yenmak.com.tr/tr/piston-uretimi"
+      },
+      {
+        "src": "https://yenmak.com.tr/Upload/fabrika_genelMerk.jpg",
+        "source": "https://yenmak.com.tr/tr/hakkimizda"
+      },
+      {
+        "src": "https://yenmak.com.tr/Upload/fabrika_piston.jpg",
+        "source": "https://yenmak.com.tr/tr/hakkimizda"
+      }
+    ]
   }
 }

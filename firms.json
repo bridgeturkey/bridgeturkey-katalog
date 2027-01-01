@@ -69169,5 +69169,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://aytashome.com/site/assets/about-image.jpeg"
+  },
+  {
+    "name": "Erdal Etiket",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Kemalpaşa OSB 19. Sok. No:7, Kemalpaşa, İzmir",
+    "phone": "+90 232 435 36 41",
+    "email": "info@erdaletiket.com",
+    "website": "https://www.erdaletiket.com/",
+    "services": {
+      "tr": "Endüstriyel etiket, baskı ve işaretleme ürünleri üretimi.",
+      "en": "Industrial label, printing and marking product manufacturing.",
+      "sr": "Proizvodnja industrijskih etiketa, štampe i proizvoda za označavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.erdaletiket.com/images/sayfalargaleri/dsc_0952-buyuk_58d7c.jpg"
+  },
+  {
+    "name": "Egemet Ege Metal Dövme",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İzmir",
+    "district": "Kemalpaşa",
+    "location": "Halilbeyli OSB Mah. Nif Cad. No:31, BAYOSB, Kemalpaşa, İzmir",
+    "phone": "+90 232 877 10 49",
+    "email": "info@egemetforge.com",
+    "website": "https://egemetforge.com/",
+    "services": {
+      "tr": "Ticari araçlar, tarım ve iş makineleri için sanayi parçaları.",
+      "en": "Industrial parts for commercial vehicles, agricultural and construction machinery.",
+      "sr": "Industrijski delovi za komercijalna vozila, poljoprivredne i građevinske mašine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://egemetforge.com/upload/orta_anapreoses3.jpg"
+  },
+  {
+    "name": "Kros Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kütahya",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi, Alayunt, Merkez, Kütahya",
+    "phone": "+90 274 266 25 00",
+    "email": "info@krosotomotiv.com.tr",
+    "website": "https://krosotomotiv.com.tr/",
+    "services": {
+      "tr": "Otomotiv yan sanayi için boru ve bağlantı bileşenleri üretimi.",
+      "en": "Manufacturing tube and connection components for the automotive industry.",
+      "sr": "Proizvodnja cevnih i spojnih komponenti za automobilsku industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://krosotomotiv.com.tr/wp-content/uploads/2017/05/Slide-1-bg-a.jpg"
+  },
+  {
+    "name": "Lucas Elektrik",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Sakarya",
+    "district": "Arifiye",
+    "location": "Sakarya 1. OSB 3 No’lu Yol No:3, Arifiye, Sakarya",
+    "phone": "+90 264 276 87 50",
+    "email": "info@lucaselektrik.com",
+    "website": "https://lucaselektrik.com/",
+    "services": {
+      "tr": "Otomotiv ve endüstriyel uygulamalar için marş motoru ve alternatör.",
+      "en": "Starters and alternators for automotive and industrial applications.",
+      "sr": "Starteri i alternatori za automobilske i industrijske primene."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lucaselektrik.com/upload/gallery/6ea42-1f624-g50g0-3g24c-882b4.jpg?v=9.203"
+  },
+  {
+    "name": "Mebant Otomotiv",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl OSB Mah. 23. Cad. No:1-3, Odunpazarı, Eskişehir",
+    "phone": "+90 222 236 22 86",
+    "email": "bilgi@mebant.com.tr",
+    "website": "https://mebant.com.tr/",
+    "services": {
+      "tr": "Sanayi için keçe ve dokunmamış kumaş, bant ve sünger ürünleri.",
+      "en": "Felt, nonwoven textiles, tapes and foam products for industry.",
+      "sr": "Filc, netkani tekstil, trake i proizvodi od pene za industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mebant.com.tr/wp-content/uploads/2024/03/kece.png"
+  },
+  {
+    "name": "Özay Döküm",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Muradiye OSB Sanayi Cad. No:10, Yunusemre, Manisa",
+    "phone": "+90 236 214 06 50",
+    "email": "satis@ozaydokum.com",
+    "website": "https://ozaydokum.com/",
+    "services": {
+      "tr": "Otomotiv ve sivil endüstri için alüminyum döküm parçaları.",
+      "en": "Aluminium castings for automotive and civilian industry.",
+      "sr": "Aluminijumski odlivci za automobilsku i civilnu industriju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozaydokum.com/dosyalar/Animasyon/ozay-dokum-2_27.webp"
+  },
+  {
+    "name": "Yenmak",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Büyük Kayacık Mah. İhsan Dede Cad. 9. Sok. No:5, Selçuklu, Konya",
+    "phone": "+90 332 239 24 24",
+    "email": "",
+    "website": "https://yenmak.com.tr/",
+    "services": {
+      "tr": "Otomotiv motor gömleği, piston ve motor yedek parçaları.",
+      "en": "Automotive cylinder liners, pistons and engine spare parts.",
+      "sr": "Cilindarske košuljice, klipovi i rezervni delovi motora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yenmak.com.tr/Upload/linerUretim01.jpg"
   }
 ]
