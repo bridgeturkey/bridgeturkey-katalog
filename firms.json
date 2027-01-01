@@ -71189,5 +71189,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.login.com.tr/assets/ekran/acilis/3-planlama.webp"
+  },
+  {
+    "name": "Karınca Reklam · Sivas",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Sivas",
+    "district": "Merkez",
+    "location": "Gültepe Mah., 4 Eylül Sanayi Sitesi, 14. Sanayi Sok. No:1/A, Merkez, Sivas",
+    "phone": "+90 533 577 35 26",
+    "email": "info@karincareklam.com.tr",
+    "website": "https://karincareklam.com.tr/",
+    "services": {
+      "tr": "Tabela, ışıklı kutu harf, cephe kaplama ve araç giydirme.",
+      "en": "Signage, illuminated letters, facade cladding and vehicle wrapping.",
+      "sr": "Reklamni natpisi, svetleća slova, oblaganje fasada i brendiranje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://karincareklam.com.tr/uploads/b/sivas-diamond-mobilya-cephe-tabelasi.webp"
+  },
+  {
+    "name": "Galsan Plastik ve Kalıp",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Makine İhtisas OSB, 5. Cad. No:1, Dilovası, Kocaeli",
+    "phone": "+90 262 677 75 75",
+    "email": "info@galsan.com",
+    "website": "https://www.galsan.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon ve otomotiv için plastik parça üretimi.",
+      "en": "Plastic injection molding and automotive plastic parts.",
+      "sr": "Brizganje plastike i proizvodnja plastičnih delova za automobile."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.galsan.com/picture/1006202213310817454.jpg"
+  },
+  {
+    "name": "Haksan Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Minareliçavuş Bursa OSB Mah., Sarı Cad. No:34, Nilüfer, Bursa",
+    "phone": "+90 224 411 11 34",
+    "email": "haksan@haksanotomotiv.com",
+    "website": "https://www.haksanotomotiv.com/",
+    "services": {
+      "tr": "Otomotiv için kauçuk, plastik ve hortum parçaları üretimi.",
+      "en": "Automotive rubber, plastic and hose components.",
+      "sr": "Proizvodnja gumenih, plastičnih delova i creva za automobile."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.haksanotomotiv.com/upload/img/2019/05/20/acd719c0-2743-422e-8853-98fddfb44e83.jpg"
+  },
+  {
+    "name": "Güler Kapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Kastamonu",
+    "district": "Tosya",
+    "location": "Suluca Sanayi Sitesi, İstanbul Yolu 9. km No:123/1, Tosya, Kastamonu",
+    "phone": "+90 366 314 86 93",
+    "email": "info@gulerkapi.com",
+    "website": "https://www.gulerkapi.com/",
+    "services": {
+      "tr": "PVC membran, Amerikan, melamin ve lake kapı üretimi.",
+      "en": "PVC membrane, American-panel, melamine and lacquered door production.",
+      "sr": "Proizvodnja PVC membranskih, panelnih, melaminskih i lakiranih vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gulerkapi.com/wp-content/uploads/2016/11/guler_img021.jpg"
+  },
+  {
+    "name": "RSS Lav Metal",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Tekirdağ",
+    "district": "Çorlu",
+    "location": "Türkgücü Mah., Yılmaz Alpaslan Cad. No:37/2, Çorlu, Tekirdağ",
+    "phone": "+90 282 681 82 54",
+    "email": "info@rsslavmetal.com",
+    "website": "https://rsslavmetal.com/",
+    "services": {
+      "tr": "Döküm pişirme gereçleri, kek kalıpları ve mutfak el aletleri üretimi.",
+      "en": "Cast cookware, baking molds and kitchen utensils.",
+      "sr": "Proizvodnja livenog posuđa, kalupa za pečenje i kuhinjskog pribora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rsslavmetal.com/img/recais/638484659587499249.jpg"
+  },
+  {
+    "name": "Floteks Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş Dumlupınar OSB Mah., Fulya Sok. No:7, Osmangazi, Bursa",
+    "phone": "+90 224 261 01 57",
+    "email": "info@floteks.com.tr",
+    "website": "https://floteks.com.tr/",
+    "services": {
+      "tr": "Rotasyon kalıplama yöntemiyle plastik parçalar ve su depoları üretimi.",
+      "en": "Rotationally molded plastic components and water tanks.",
+      "sr": "Proizvodnja plastičnih delova i rezervoara za vodu rotacionim livenjem."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://yeraltisudepolari.com/images/2023/11/1000x400.jpg"
   }
 ]
