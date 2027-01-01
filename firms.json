@@ -70669,5 +70669,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://akkayanyazi.com/uploads/extra/kresim3.png"
+  },
+  {
+    "name": "Umut Rent A Car · Elazığ",
+    "sector": "Araç Kiralama",
+    "sector_en": "Car Rental",
+    "sector_sr": "Iznajmljivanje vozila",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "İzzet Paşa Mah. Şehit İlhanlar Cad. No:54/C, Merkez, Elazığ",
+    "phone": "+90 539 585 23 62",
+    "email": "umutotokiralama23@gmail.com",
+    "website": "https://elazigumutotokiralama.com/",
+    "services": {
+      "tr": "Günlük, haftalık ve aylık araç kiralama.",
+      "en": "Daily, weekly and monthly car rental.",
+      "sr": "Dnevno, nedeljno i mesečno iznajmljivanje vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elazigumutotokiralama.com/wp-content/uploads/2025/03/Elazig-oto-kiralama-4.jpg"
+  },
+  {
+    "name": "Med Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Diyarbakır",
+    "district": "Kayapınar",
+    "location": "Mezopotamya Mah. 327. Sok. Hacı Halit Sitesi altı, Kayapınar, Diyarbakır",
+    "phone": "+90 553 224 52 59",
+    "email": "info@medyazilim.com.tr",
+    "website": "https://medyazilim.com.tr/",
+    "services": {
+      "tr": "B2B bayilik yönetimi, POS yazılımı, ERP entegrasyonu ve özel yazılım çözümleri.",
+      "en": "B2B dealer management, POS software, ERP integration and custom software.",
+      "sr": "B2B upravljanje distributerima, POS softver, ERP integracija i namenski softver."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://medyazilim.com.tr/uploads/product-gallery/4e4e30c8de8e8775a283588781132a6a4748f046.jpg"
+  },
+  {
+    "name": "Bestank · Besler Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Bekirpaşa Mah. Pirahmetler Mevkii D-100 No:80, Erenler, Sakarya",
+    "phone": "+90 531 086 17 77",
+    "email": "info@beslermetal.com",
+    "website": "https://besttank.com.tr/",
+    "services": {
+      "tr": "Genleşme tankları, hidrofor tankları ve ilgili ekipman üretimi.",
+      "en": "Expansion tanks, booster tanks and related equipment manufacture.",
+      "sr": "Proizvodnja ekspanzionih i hidroforskih posuda i prateće opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://besttank.com.tr/tema/genel/uploads/fotogaleri/kapak/best-tank-3.png"
+  },
+  {
+    "name": "Engin Botanik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Bursa",
+    "district": "Gürsu",
+    "location": "Adaköy Mah. Tarla Sok. No:23, Gürsu, Bursa",
+    "phone": "+90 535 691 94 92",
+    "email": "info@enginbotanik.com",
+    "website": "https://enginbotanik.com/",
+    "services": {
+      "tr": "Fidancılık, peyzaj bitkileri üretimi ve tedariki.",
+      "en": "Nursery production and supply of landscaping plants.",
+      "sr": "Proizvodnja rasadničkog i pejzažnog bilja i snabdevanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/VqcxUbPu8x2aMmgY/dji-757EKoy2Qb2SPeO9.jpg"
+  },
+  {
+    "name": "Nur Cami Avizesi",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Karapınar Mah. B151 Sok. No:22/A, Yıldırım, Bursa",
+    "phone": "+90 533 476 21 43",
+    "email": "info@nurcamiavizesi.com",
+    "website": "https://nurcamiavizesi.com/",
+    "services": {
+      "tr": "Cami avizeleri, kandilli aydınlatmalar ve şamdan imalatı.",
+      "en": "Manufacture of mosque chandeliers, pendant lights and candle stands.",
+      "sr": "Proizvodnja lustera za džamije, visećih svetiljki i svećnjaka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nurcamiavizesi.com/assets/img/product/3b8870d58147d401efc9f50098b6d75b.webp"
+  },
+  {
+    "name": "Gürbulak Nakliyat",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kocaeli",
+    "district": "Dilovası",
+    "location": "Dilovası OSB 5. Kısım Aras Cad. No:13, Dilovası, Kocaeli",
+    "phone": "+90 262 754 73 92",
+    "email": "info@gurbulaknakliyat.com",
+    "website": "https://www.gurbulaknakliyat.com.tr/",
+    "services": {
+      "tr": "Konteyner, tenteli, rulo sac ve proje yükü taşımacılığı.",
+      "en": "Container, curtain-sided, steel coil and project cargo transport.",
+      "sr": "Kontejnerski, ceradni, transport čeličnih koturova i projektnog tereta."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gurbulaknakliyat.com.tr/Uploads/Global/IMG-20240531-WA0074.webp"
   }
 ]
