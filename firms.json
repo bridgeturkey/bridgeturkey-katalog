@@ -71429,5 +71429,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://insuteknik.com/tr/images/galeri/2/fg_005.jpg"
+  },
+  {
+    "name": "Revo Endüstriyel Reklamcılık",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Postane Mah. Dalgakıran Sok. No:5/A, Tuzla, İstanbul",
+    "phone": "+90 545 440 75 91",
+    "email": "sales@revoreklam.com",
+    "website": "https://revoreklam.com/",
+    "services": {
+      "tr": "Tabela, cephe, fuar standı ve reklam uygulamaları.",
+      "en": "Signage, facade, exhibition stand and advertising installations.",
+      "sr": "Reklamne table, fasade, sajamski štandovi i reklamne instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://revoreklam.com/wp-content/themes/revo/assets/img/cet.jpg"
+  },
+  {
+    "name": "Yetişir Kauçuk",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Nilüfer Ticaret Merkezi, Üçevler Mah. 56. Sok. No:10/C, Nilüfer, Bursa",
+    "phone": "+90 224 443 69 17",
+    "email": "info@yetisirkaucuk.com",
+    "website": "https://www.yetisirkaucuk.com/",
+    "services": {
+      "tr": "Kauçuk parça ve kalıp üretimi.",
+      "en": "Manufacture of rubber parts and molds.",
+      "sr": "Proizvodnja gumenih delova i kalupa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.yetisirkaucuk.com/dimg/site_galeri/1707648726_site_galeri_site_galeri_uretim3.jpeg"
+  },
+  {
+    "name": "Gür Kalıp · GPA",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Amasya",
+    "district": "Merzifon",
+    "location": "Kümbethatun Mah., Merzifon OSB, Merzifon, Amasya",
+    "phone": "+90 358 513 82 82",
+    "email": "info@gpa.com.tr",
+    "website": "https://www.gpa.com.tr/",
+    "services": {
+      "tr": "Plastik boru bağlantı parçaları ve vana üretimi.",
+      "en": "Manufacture of plastic pipe fittings and valves.",
+      "sr": "Proizvodnja plastičnih cevnih spojnica i ventila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.gpa.com.tr/wp-content/uploads/gpa-fabrika-4.jpg"
+  },
+  {
+    "name": "Şahin Kardeşler · Zile",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Tokat",
+    "district": "Zile",
+    "location": "2. Organize Sanayi Bölgesi, 1. Cad. No:1, Zile, Tokat",
+    "phone": "+90 530 114 92 45",
+    "email": "info@sahinkardeslerltd.com",
+    "website": "https://www.sahinkardeslerltd.com/",
+    "services": {
+      "tr": "Traktör yükleyicileri ve tarım ekipmanları imalatı.",
+      "en": "Manufacture of tractor loaders and agricultural equipment.",
+      "sr": "Proizvodnja traktorskih utovarivača i poljoprivredne opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sahinkardeslerltd.com/images/gallery/08616519078145272342565_4832660506817011_5242339638369050671_n.jpg"
+  },
+  {
+    "name": "Armel Endüstri",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Amasya",
+    "district": "Merzifon",
+    "location": "Kümbethatun Mah., 2. Bulvar No:25/1, Merzifon OSB, Merzifon, Amasya",
+    "phone": "+90 358 502 00 40",
+    "email": "info@armelendustri.com",
+    "website": "https://armelendustri.com/",
+    "services": {
+      "tr": "Ankastre aksesuarları, karbon filtreler ve plastik parçalar.",
+      "en": "Built-in appliance accessories, carbon filters and plastic components.",
+      "sr": "Dodatna oprema za ugradne aparate, ugljeni filteri i plastične komponente."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://armelendustri.com/wp-content/uploads/2021/05/karbon-filtre-137-scaled.jpg"
+  },
+  {
+    "name": "Sağlam Fırça",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Amasya",
+    "district": "Merzifon",
+    "location": "Kümbethatun OSB Mah. 4. Cad. No:17, Merzifon, Amasya",
+    "phone": "+90 358 513 27 51",
+    "email": "info@saglamfirca.com",
+    "website": "https://saglamfirca.com/",
+    "services": {
+      "tr": "Endüstriyel temizlik ve süpürme fırçaları üretimi.",
+      "en": "Manufacture of industrial cleaning and sweeping brushes.",
+      "sr": "Proizvodnja industrijskih četki za čišćenje i metenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://saglamfirca.com/wp-content/uploads/2020/06/fabrika-ic-2-scaled.jpg"
+  },
+  {
+    "name": "TPM Asansör",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Giresun",
+    "district": "Bulancak",
+    "location": "Giresun 2. Organize Sanayi Bölgesi, 3. Cad. No:4, Bulancak, Giresun",
+    "phone": "+90 454 502 49 20",
+    "email": "siparis@tpmasansor.com",
+    "website": "https://tpmasansor.com/",
+    "services": {
+      "tr": "Asansör makaraları ve bağlantı parçaları üretimi.",
+      "en": "Manufacture of elevator rollers and connecting parts.",
+      "sr": "Proizvodnja valjaka i spojnih delova za liftove."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tpmasansor.com/content/images/web/1-1.jpeg"
+  },
+  {
+    "name": "Takım Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Giresun",
+    "district": "Bulancak",
+    "location": "Pazarsuyu Köyü, 2. OSB, 3. Cad. No:18, Bulancak, Giresun",
+    "phone": "+90 454 355 56 57",
+    "email": "info@takimmakina.com",
+    "website": "https://www.takimmakina.com/",
+    "services": {
+      "tr": "Beton makinaları ve santral yedek parçaları imalatı.",
+      "en": "Manufacture of concrete machinery and batching-plant spare parts.",
+      "sr": "Proizvodnja rezervnih delova za mašine i postrojenja za beton."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.takimmakina.com/Upload/Slider/slider_yeni_v2jpg_tr940604_19.jpg?v=1.3"
   }
 ]
