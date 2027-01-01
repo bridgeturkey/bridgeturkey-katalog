@@ -81949,5 +81949,121 @@
         "source": "https://sakaryaprefabrikyapimmerkezi.com/"
       }
     ]
+  },
+  "koca panda yazilim|kocapanda.com": {
+    "kind": "product",
+    "source": "https://kocapanda.com/projeler/altin-panda/",
+    "photos": [
+      {
+        "src": "https://kocapanda.com/assets/img/galeri/altin-panda-4.webp",
+        "source": "https://kocapanda.com/projeler/altin-panda/"
+      }
+    ]
+  },
+  "kod elektronik · codesec|codesec.com.tr": {
+    "kind": "product",
+    "source": "https://www.codesec.com.tr/hakkimizda/",
+    "photos": [
+      {
+        "src": "https://www.codesec.com.tr/wp-content/uploads/2015/04/hakkimizda-gorsel.jpg",
+        "source": "https://www.codesec.com.tr/hakkimizda/"
+      }
+    ]
+  },
+  "asel auto insaat|aselautoinsaat.com": {
+    "kind": "project",
+    "source": "https://aselautoinsaat.com/",
+    "photos": [
+      {
+        "src": "https://aselautoinsaat.com/upload/kurumsal/_67c3ea0997.jpg.webp",
+        "source": "https://aselautoinsaat.com/"
+      },
+      {
+        "src": "https://aselautoinsaat.com/upload/kurumsal/_f84231b531.jpg.webp",
+        "source": "https://aselautoinsaat.com/"
+      },
+      {
+        "src": "https://aselautoinsaat.com/upload/kurumsal/_e1fc2434d9.jpg.webp",
+        "source": "https://aselautoinsaat.com/"
+      }
+    ]
+  },
+  "smt yapi tasarim|smtyapi.com": {
+    "kind": "project",
+    "source": "https://smtyapi.com/galeri/",
+    "photos": [
+      {
+        "src": "https://smtyapi.com/up/kucuk/1137q72/09nj0-f7f6286c.webp",
+        "source": "https://smtyapi.com/galeri/"
+      },
+      {
+        "src": "https://smtyapi.com/up/kucuk/1280q72/1o4ct-2739f551.webp",
+        "source": "https://smtyapi.com/galeri/"
+      },
+      {
+        "src": "https://smtyapi.com/up/kucuk/1210q72/xdq0r-cb0cb7a8.webp",
+        "source": "https://smtyapi.com/galeri/"
+      },
+      {
+        "src": "https://smtyapi.com/up/kucuk/1280q72/ep2ht-00f8b586.webp",
+        "source": "https://smtyapi.com/galeri/"
+      },
+      {
+        "src": "https://smtyapi.com/up/kucuk/1137q72/3vgc4-7e69ee6c.webp",
+        "source": "https://smtyapi.com/galeri/"
+      }
+    ]
+  },
+  "tezel metal|tezelmetal.com": {
+    "kind": "project",
+    "source": "https://tezelmetal.com/uygulamalarimiz.html",
+    "photos": [
+      {
+        "src": "https://tezelmetal.com/upload/product_cat/BHC_1769945632.jpg",
+        "source": "https://tezelmetal.com/uygulamalarimiz.html"
+      },
+      {
+        "src": "https://tezelmetal.com/upload/product_cat/WhatsApp%20Image%202026-01-24%20at%2011_1769636325.jpg",
+        "source": "https://tezelmetal.com/uygulamalarimiz.html"
+      },
+      {
+        "src": "https://tezelmetal.com/upload/product_cat/WhatsApp%20Image%202026-01-24%20at%2011_1769945897.jpg",
+        "source": "https://tezelmetal.com/uygulamalarimiz.html"
+      },
+      {
+        "src": "https://tezelmetal.com/upload/product_cat/45922f01-1fd7-4b77-b64e-50de81894012_1769949047.jpg",
+        "source": "https://tezelmetal.com/uygulamalarimiz.html?cate=68"
+      },
+      {
+        "src": "https://tezelmetal.com/upload/product_cat/WhatsApp%20Image%202026-01-24%20at%2011_1769949893.jpg",
+        "source": "https://tezelmetal.com/"
+      },
+      {
+        "src": "https://tezelmetal.com/upload/general/files/HAK1.png",
+        "source": "https://tezelmetal.com/hakkimizda.html"
+      }
+    ]
+  },
+  "home solutions · 23s|homesolutionstr.com": {
+    "kind": "product",
+    "source": "https://www.homesolutionstr.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.homesolutionstr.com/upload/galeri/homesolutions_factory9.jpg",
+        "source": "https://www.homesolutionstr.com/galeri"
+      },
+      {
+        "src": "https://www.homesolutionstr.com/upload/galeri/makineler/homesolutions_machine17.jpg",
+        "source": "https://www.homesolutionstr.com/galeri"
+      },
+      {
+        "src": "https://www.homesolutionstr.com/upload/galeri/makineler/polisaj.jpg",
+        "source": "https://www.homesolutionstr.com/galeri"
+      },
+      {
+        "src": "https://www.homesolutionstr.com/upload/galeri/makineler/imren.jpg",
+        "source": "https://www.homesolutionstr.com/galeri"
+      }
+    ]
   }
 }

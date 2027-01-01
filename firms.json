@@ -69449,5 +69449,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://sakaryaprefabrikyapimmerkezi.com/images/saha/bahceli-tek-katli-yapi-960.webp"
+  },
+  {
+    "name": "Koca Panda Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Zeytinburnu",
+    "location": "Merkezefendi Mah. Mevlana Cad. Tercüman Sitesi A2 Blok No:134/75, Zeytinburnu, İstanbul",
+    "phone": "+90 212 984 76 44",
+    "email": "info@kocapanda.com",
+    "website": "https://kocapanda.com/",
+    "services": {
+      "tr": "Üretim, depo, saha, finans ve ERP yazılımları.",
+      "en": "Production, warehouse, field, finance and ERP software.",
+      "sr": "Softver za proizvodnju, skladište, terenski rad, finansije i ERP."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kocapanda.com/assets/img/galeri/altin-panda-4.webp"
+  },
+  {
+    "name": "Kod Elektronik · Codesec",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Bağcılar",
+    "location": "Mahmutbey Mah. Aybars Sok. No:15/Z1, Bağcılar, İstanbul",
+    "phone": "+90 212 320 95 95",
+    "email": "info@codesec.com.tr",
+    "website": "https://www.codesec.com.tr/",
+    "services": {
+      "tr": "Yangın ve karbonmonoksit algılama sistemleri.",
+      "en": "Fire and carbon monoxide detection systems.",
+      "sr": "Sistemi detekcije požara i ugljen-monoksida."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.codesec.com.tr/wp-content/uploads/2015/04/hakkimizda-gorsel.jpg"
+  },
+  {
+    "name": "Asel Auto İnşaat",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Afyonkarahisar",
+    "district": "Merkez",
+    "location": "Karşıyaka Mah. Hamm Şehri Blv. No:2/A, Merkez, Afyonkarahisar",
+    "phone": "+90 544 820 82 01",
+    "email": "info@aselautoinsaat.com",
+    "website": "https://aselautoinsaat.com/",
+    "services": {
+      "tr": "Konut projeleri ve anahtar teslim inşaat.",
+      "en": "Residential projects and turnkey construction.",
+      "sr": "Stambeni projekti i gradnja po sistemu ključ u ruke."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://aselautoinsaat.com/upload/kurumsal/_67c3ea0997.jpg.webp"
+  },
+  {
+    "name": "SMT Yapı Tasarım",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Adem Yavuz Mah. Nilay Sok. No:4, Ümraniye, İstanbul",
+    "phone": "+90 216 611 24 54",
+    "email": "info@smtyapi.com",
+    "website": "https://smtyapi.com/",
+    "services": {
+      "tr": "Ferforje, otomatik kapı, kepenk ve doğrama uygulamaları.",
+      "en": "Wrought iron, automatic doors, shutters and joinery installations.",
+      "sr": "Kovano gvožđe, automatska vrata, roletne i stolarija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://smtyapi.com/up/kucuk/1137q72/09nj0-f7f6286c.webp"
+  },
+  {
+    "name": "Tezel Metal",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Namık Kemal Mah. İnönü Cad. No:46, Osmangazi, Bursa",
+    "phone": "+90 224 253 05 56",
+    "email": "tezel@tezelmetal.com",
+    "website": "https://tezelmetal.com/",
+    "services": {
+      "tr": "Alüminyum doğrama, metal yapı, çelik çatı ve kapı uygulamaları.",
+      "en": "Aluminum joinery, metal structures, steel roofs and door installations.",
+      "sr": "Aluminijumska stolarija, metalne konstrukcije, čelični krovovi i vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tezelmetal.com/upload/product_cat/BHC_1769945632.jpg"
+  },
+  {
+    "name": "Home Solutions · 23S",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Gebze Plastikçiler OSB 4. Cad. No:8, Gebze, Kocaeli",
+    "phone": "+90 262 502 75 09",
+    "email": "info@homesolutionstr.com",
+    "website": "https://www.homesolutionstr.com/",
+    "services": {
+      "tr": "Çay ve kahve makineleri, semaver ve beyaz eşya komponentleri üretimi.",
+      "en": "Manufacture of tea and coffee makers, samovars and appliance components.",
+      "sr": "Proizvodnja aparata za čaj i kafu, samovara i komponenti kućnih aparata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.homesolutionstr.com/upload/galeri/homesolutions_factory9.jpg"
   }
 ]
