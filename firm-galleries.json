@@ -83543,5 +83543,139 @@
         "source": "https://rcon.com.tr/uretim/"
       }
     ]
+  },
+  "hanset celik mobilya|hanset.com.tr": {
+    "kind": "product",
+    "source": "https://hanset.com.tr/",
+    "photos": [
+      {
+        "src": "https://hanset.com.tr/tema/genel/uploads/slider/slider-1.jpg",
+        "source": "https://hanset.com.tr/"
+      },
+      {
+        "src": "https://hanset.com.tr/tema/genel/uploads/fotogaleri/kapak/DJI_0209-copy.jpg.jpeg",
+        "source": "https://hanset.com.tr/foto-galeri"
+      }
+    ]
+  },
+  "selko ates tugla|selko.com.tr": {
+    "kind": "product",
+    "source": "https://selko.com.tr/",
+    "photos": [
+      {
+        "src": "https://selko.com.tr/wp-content/uploads/2022/08/selko-yeni-1.png",
+        "source": "https://selko.com.tr/"
+      },
+      {
+        "src": "https://selko.com.tr/wp-content/uploads/2022/07/Seramik-Yolluk.jpg",
+        "source": "https://selko.com.tr/"
+      },
+      {
+        "src": "https://selko.com.tr/wp-content/uploads/2022/07/Ates-tuglasi.jpg",
+        "source": "https://selko.com.tr/"
+      },
+      {
+        "src": "https://selko.com.tr/wp-content/uploads/2022/07/Basliksiz-14.jpg",
+        "source": "https://selko.com.tr/"
+      },
+      {
+        "src": "https://selko.com.tr/wp-content/uploads/2022/07/Nozul-Tuglalari.jpg",
+        "source": "https://selko.com.tr/"
+      },
+      {
+        "src": "https://selko.com.tr/wp-content/uploads/2022/07/Basliksiz-27.jpg",
+        "source": "https://selko.com.tr/"
+      }
+    ]
+  },
+  "turkova sut urunleri|turkova.com.tr": {
+    "kind": "product",
+    "source": "https://www.turkova.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.turkova.com.tr/sites/default/files/2022-07/TURKOVA_DILIMLI_KASAR_700GR_46DILIM_2.png",
+        "source": "https://www.turkova.com.tr/"
+      },
+      {
+        "src": "https://www.turkova.com.tr/sites/default/files/2022-07/TURKOVA_DILIMLI_TOST_200GR_14DILIM_2.png",
+        "source": "https://www.turkova.com.tr/"
+      },
+      {
+        "src": "https://www.turkova.com.tr/sites/default/files/2022-07/TURKOVA_KUP_PEMOZZARELLA_2000GR%20%28KIRMIZI%29_1.png",
+        "source": "https://www.turkova.com.tr/"
+      },
+      {
+        "src": "https://www.turkova.com.tr/sites/default/files/2023-05/TURKOVA_DILIMLI_CHEDDAR_BURGER_1000GR_0%202_0.png",
+        "source": "https://www.turkova.com.tr/"
+      },
+      {
+        "src": "https://www.turkova.com.tr/sites/default/files/2022-07/TURKOVA_PIKNIK_KASAR_400GR_0.png",
+        "source": "https://www.turkova.com.tr/urunler/taze-kasar-peyniri"
+      }
+    ]
+  },
+  "cemilogullari ferforje|cemilogullariferforje.com": {
+    "kind": "project",
+    "source": "https://www.cemilogullariferforje.com/galeri/",
+    "photos": [
+      {
+        "src": "https://www.cemilogullariferforje.com/wp-content/gallery/ga/WhatsApp-Image-2026-08-18-at-17.08.41.jpeg",
+        "source": "https://www.cemilogullariferforje.com/galeri/"
+      },
+      {
+        "src": "https://www.cemilogullariferforje.com/wp-content/gallery/ga/WhatsApp-Image-2026-08-19-at-18.41.16-1.jpeg",
+        "source": "https://www.cemilogullariferforje.com/galeri/"
+      },
+      {
+        "src": "https://www.cemilogullariferforje.com/wp-content/gallery/ga/WhatsApp-Image-2026-08-19-at-18.41.15-1.jpeg",
+        "source": "https://www.cemilogullariferforje.com/galeri/"
+      },
+      {
+        "src": "https://www.cemilogullariferforje.com/wp-content/gallery/ga/WhatsApp-Image-2026-08-19-at-18.41.15.jpeg",
+        "source": "https://www.cemilogullariferforje.com/galeri/"
+      },
+      {
+        "src": "https://www.cemilogullariferforje.com/wp-content/gallery/ga/WhatsApp-Image-2026-08-18-at-17.08.43-2.jpeg",
+        "source": "https://www.cemilogullariferforje.com/galeri/"
+      },
+      {
+        "src": "https://www.cemilogullariferforje.com/wp-content/gallery/ga/WhatsApp-Image-2026-08-18-at-17.08.42.jpeg",
+        "source": "https://www.cemilogullariferforje.com/galeri/"
+      }
+    ]
+  },
+  "elci mimarlik ve muhendislik|elcimuhendislik.com.tr": {
+    "kind": "project",
+    "source": "https://elcimuhendislik.com.tr/projeler",
+    "photos": [
+      {
+        "src": "https://elcimuhendislik.com.tr/storage/whatsapp-image-2026-05-24-at-204750.jpeg",
+        "source": "https://elcimuhendislik.com.tr/projeler"
+      }
+    ]
+  },
+  "kadersan reklam · van|vankadersanreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.vankadersanreklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.vankadersanreklam.com.tr/images/30113210572431030423onedental.jpg",
+        "source": "https://www.vankadersanreklam.com.tr/"
+      },
+      {
+        "src": "https://www.vankadersanreklam.com.tr/images/20105298272802024902neon.jpg",
+        "source": "https://www.vankadersanreklam.com.tr/"
+      }
+    ]
+  },
+  "login yazilim|login.com.tr": {
+    "kind": "product",
+    "source": "https://www.login.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.login.com.tr/assets/ekran/acilis/3-planlama.webp",
+        "source": "https://www.login.com.tr/"
+      }
+    ]
   }
 }
