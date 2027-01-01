@@ -84131,5 +84131,165 @@
         "source": "https://www.takimmakina.com/"
       }
     ]
+  },
+  "montel mobilya|montel.com.tr": {
+    "kind": "project",
+    "source": "https://www.montel.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.montel.com.tr/upload/buton_313231472.png",
+        "source": "https://www.montel.com.tr/"
+      },
+      {
+        "src": "https://www.montel.com.tr/upload/buton_8122611501.png",
+        "source": "https://www.montel.com.tr/"
+      }
+    ]
+  },
+  "nevi mobilya|nevimobilya.com": {
+    "kind": "project",
+    "source": "https://nevimobilya.com/",
+    "photos": [
+      {
+        "src": "https://nevimobilya.com/upload/img/2025/01/16/1ff5ce03-e384-4a2a-89ad-df8b4e088f1e.jpeg",
+        "source": "https://nevimobilya.com/"
+      }
+    ]
+  },
+  "oznil mobilya|oznil.com": {
+    "kind": "project",
+    "source": "https://oznil.com/",
+    "photos": [
+      {
+        "src": "https://oznil.com/wp-content/uploads/2023/06/hakkimizda-oznill.jpg",
+        "source": "https://oznil.com/"
+      }
+    ]
+  },
+  "side iplik|sideiplik.com": {
+    "kind": "factory",
+    "source": "https://sideiplik.com/",
+    "photos": [
+      {
+        "src": "https://sideiplik.com/resimler/slayt/bg-6-jpg1531315255.21166.jpg",
+        "source": "https://sideiplik.com/"
+      },
+      {
+        "src": "https://sideiplik.com/resimler/slayt/bg-5-jpg1531315245.27543.jpg",
+        "source": "https://sideiplik.com/"
+      },
+      {
+        "src": "https://sideiplik.com/resimler/slayt/bg-7-jpg1531315261.98138.jpg",
+        "source": "https://sideiplik.com/"
+      }
+    ]
+  },
+  "bayburt bahce botanik|bayburtbotanik.com.tr": {
+    "kind": "project",
+    "source": "https://bayburtbotanik.com.tr/galeri.html",
+    "photos": [
+      {
+        "src": "https://bayburtbotanik.com.tr/galeri/1.jpg",
+        "source": "https://bayburtbotanik.com.tr/galeri.html"
+      },
+      {
+        "src": "https://bayburtbotanik.com.tr/galeri/4.jpg",
+        "source": "https://bayburtbotanik.com.tr/galeri.html"
+      },
+      {
+        "src": "https://bayburtbotanik.com.tr/galeri/9.jpg",
+        "source": "https://bayburtbotanik.com.tr/galeri.html"
+      },
+      {
+        "src": "https://bayburtbotanik.com.tr/galeri/13.jpg",
+        "source": "https://bayburtbotanik.com.tr/galeri.html"
+      },
+      {
+        "src": "https://bayburtbotanik.com.tr/galeri/18.jpg",
+        "source": "https://bayburtbotanik.com.tr/galeri.html"
+      },
+      {
+        "src": "https://bayburtbotanik.com.tr/galeri/20.jpg",
+        "source": "https://bayburtbotanik.com.tr/galeri.html"
+      }
+    ]
+  },
+  "pasco endustriyel gida makinalari|pasco.com.tr": {
+    "kind": "product",
+    "source": "https://www.pasco.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.pasco.com.tr/FileUpload/bs514413/UrunResim/49901580.jpg",
+        "source": "https://www.pasco.com.tr/"
+      },
+      {
+        "src": "https://www.pasco.com.tr/FileUpload/bs514413/UrunResim/49901675.jpg",
+        "source": "https://www.pasco.com.tr/"
+      },
+      {
+        "src": "https://www.pasco.com.tr/FileUpload/bs514413/UrunResim/49910671.jpg",
+        "source": "https://www.pasco.com.tr/"
+      },
+      {
+        "src": "https://www.pasco.com.tr/FileUpload/bs514413/UrunResim/49901831.jpg",
+        "source": "https://www.pasco.com.tr/"
+      },
+      {
+        "src": "https://www.pasco.com.tr/FileUpload/bs514413/UrunResim/25821982.jpg",
+        "source": "https://www.pasco.com.tr/"
+      },
+      {
+        "src": "https://www.pasco.com.tr/FileUpload/bs514413/UrunResim/24232646.jpg",
+        "source": "https://www.pasco.com.tr/?newUrun=1&Id=1021922&CatId=bs514413&Fstate=&/(D15)-15-FOGGY-CHICKEN-ROASTING-MACHINE"
+      }
+    ]
+  },
+  "ren sogutma|rensogutma.com": {
+    "kind": "project",
+    "source": "https://rensogutma.com/",
+    "photos": [
+      {
+        "src": "https://rensogutma.com/uploads/news/1764750144_89adb14e832281423cb4.jpeg",
+        "source": "https://rensogutma.com/"
+      },
+      {
+        "src": "https://rensogutma.com/uploads/news/1764749482_4bd5e568173e3542ec49.jpeg",
+        "source": "https://rensogutma.com/"
+      },
+      {
+        "src": "https://rensogutma.com/uploads/products/1757499224_a2d9a65739ae9a77c479.png",
+        "source": "https://rensogutma.com/"
+      }
+    ]
+  },
+  "lf endustriyel magaza sistemleri|lf-tr.com": {
+    "kind": "factory",
+    "source": "https://lf-tr.com/index.php/iletisim",
+    "photos": [
+      {
+        "src": "https://lf-tr.com/media/widgetkit/lf-tr-fabrika-3-0dc645008e32e8246d59b9f8bfc1d4ab.jpg",
+        "source": "https://lf-tr.com/index.php/iletisim"
+      },
+      {
+        "src": "https://lf-tr.com/media/widgetkit/lf-tr-fabrika-2-1928b51514e13a30786f6f68d912f869.jpg",
+        "source": "https://lf-tr.com/index.php/iletisim"
+      },
+      {
+        "src": "https://lf-tr.com/media/widgetkit/lf-tr-fabrika-4-15dfbe8a4094b9958c86568f46c13b82.jpg",
+        "source": "https://lf-tr.com/index.php/iletisim"
+      },
+      {
+        "src": "https://lf-tr.com/media/widgetkit/lf-tr-fabrika-5-2d370c7bfe002e765fb7bd1aafb1be18.jpg",
+        "source": "https://lf-tr.com/index.php/iletisim"
+      },
+      {
+        "src": "https://lf-tr.com/media/widgetkit/lf-tr-fabrika-6-2bd4ffcdcf8fbe06f256000186666d3b.jpg",
+        "source": "https://lf-tr.com/index.php/iletisim"
+      },
+      {
+        "src": "https://lf-tr.com/media/widgetkit/pastane-dolaplari-uygulama-05-26d6689e87b1cf11b5f8d884dd57410d.jpg",
+        "source": "https://lf-tr.com/index.php/pastane-reyonlari/unlu-mamul-reyon-ozel-uretim"
+      }
+    ]
   }
 }

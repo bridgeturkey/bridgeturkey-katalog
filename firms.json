@@ -71589,5 +71589,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.takimmakina.com/Upload/Slider/slider_yeni_v2jpg_tr940604_19.jpg?v=1.3"
+  },
+  {
+    "name": "Montel Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kocaeli",
+    "district": "Kartepe",
+    "location": "İbrikdere Mah. D-100 Karayolu Cad. No:352, Kartepe, Kocaeli",
+    "phone": "+90 262 371 57 00",
+    "email": "info@montel.com.tr",
+    "website": "https://www.montel.com.tr/",
+    "services": {
+      "tr": "Koltuk, yatak odası ve yemek odası mobilyası üretimi.",
+      "en": "Manufacture of sofas, bedroom and dining room furniture.",
+      "sr": "Proizvodnja sofa, nameštaja za spavaće sobe i trpezarije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.montel.com.tr/upload/buton_313231472.png"
+  },
+  {
+    "name": "Nevi Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Çankırı",
+    "district": "Eldivan",
+    "location": "Topraklık Mah. Aşağı Çayır Küme Evleri No:129, Eldivan, Çankırı",
+    "phone": "+90 376 213 23 42",
+    "email": "info@nevimobilya.com",
+    "website": "https://nevimobilya.com/",
+    "services": {
+      "tr": "Yatak, yemek, genç odası ve oturma grubu mobilyaları.",
+      "en": "Bedroom, dining, youth and living room furniture.",
+      "sr": "Nameštaj za spavaće, trpezarijske, dečje i dnevne sobe."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nevimobilya.com/upload/img/2025/01/16/1ff5ce03-e384-4a2a-89ad-df8b4e088f1e.jpeg"
+  },
+  {
+    "name": "Öznil Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "İnegöl",
+    "location": "Ağaç İşleri Bölgesi, Tandoğan 24. Mobilya Sok. No:3, İnegöl, Bursa",
+    "phone": "+90 224 718 54 90",
+    "email": "pazarlama@oznilmobilya.com",
+    "website": "https://oznil.com/",
+    "services": {
+      "tr": "Yatak ve yemek odası mobilyaları, oturma grupları.",
+      "en": "Bedroom and dining furniture, seating collections.",
+      "sr": "Nameštaj za spavaće sobe, trpezarije i garniture za sedenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oznil.com/wp-content/uploads/2023/06/hakkimizda-oznill.jpg"
+  },
+  {
+    "name": "Side İplik",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB Mah. Bayram Şit Cad. No:2, Honaz, Denizli",
+    "phone": "+90 258 269 20 06",
+    "email": "info@sideiplik.com",
+    "website": "https://sideiplik.com/",
+    "services": {
+      "tr": "Rejenere iplik üretimi.",
+      "en": "Manufacture of recycled yarn.",
+      "sr": "Proizvodnja recikliranog prediva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sideiplik.com/resimler/slayt/bg-6-jpg1531315255.21166.jpg"
+  },
+  {
+    "name": "Bayburt Bahçe Botanik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Bayburt",
+    "district": "Merkez",
+    "location": "Merkez, Bayburt",
+    "phone": "+90 458 333 22 22",
+    "email": "info@bayburtbotanik.com",
+    "website": "https://bayburtbotanik.com.tr/",
+    "services": {
+      "tr": "Peyzaj tasarımı, ahşap bahçe uygulamaları ve fidan tedariki.",
+      "en": "Landscape design, wooden garden installations and plant supply.",
+      "sr": "Projektovanje pejzaža, drvene baštenske instalacije i sadnice."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bayburtbotanik.com.tr/galeri/1.jpg"
+  },
+  {
+    "name": "Pasco Endüstriyel Gıda Makinaları",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Beylikdüzü",
+    "location": "Beylikdüzü OSB, Birlik Sanayi Sitesi 3. Cad. No:115, Beylikdüzü, İstanbul",
+    "phone": "+90 212 875 30 65",
+    "email": "info@pasco.com.tr",
+    "website": "https://www.pasco.com.tr/",
+    "services": {
+      "tr": "Endüstriyel pişirme, ızgara ve piliç çevirme ekipmanları.",
+      "en": "Industrial cooking, grilling and rotisserie equipment.",
+      "sr": "Industrijska oprema za kuvanje, roštiljanje i pečenje pilića."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pasco.com.tr/FileUpload/bs514413/UrunResim/49901580.jpg"
+  },
+  {
+    "name": "Ren Soğutma",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Orhangazi Mah. ISISO Sanayi Sitesi 13. Yol No:5, Esenyurt, İstanbul",
+    "phone": "+90 212 623 04 03",
+    "email": "info@rensogutma.com",
+    "website": "https://rensogutma.com/",
+    "services": {
+      "tr": "Endüstriyel soğutma, kondenser ve soğuk oda evaporatörleri.",
+      "en": "Industrial refrigeration, condensers and cold-room evaporators.",
+      "sr": "Industrijsko hlađenje, kondenzatori i isparivači za hladnjače."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rensogutma.com/uploads/news/1764750144_89adb14e832281423cb4.jpeg"
+  },
+  {
+    "name": "LF Endüstriyel Mağaza Sistemleri",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "İstanbul",
+    "district": "Silivri",
+    "location": "Selimpaşa Mah. 5008 Sok. No:20/A, Silivri, İstanbul",
+    "phone": "+90 212 672 27 18",
+    "email": "info@lf-tr.com",
+    "website": "https://lf-tr.com/",
+    "services": {
+      "tr": "Pastane teşhir dolapları, fırın reyonları ve üretim ekipmanları.",
+      "en": "Bakery display cases, bread counters and production equipment.",
+      "sr": "Rashladne vitrine za poslastičarnice, pekarski pultovi i proizvodna oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://lf-tr.com/media/widgetkit/lf-tr-fabrika-3-0dc645008e32e8246d59b9f8bfc1d4ab.jpg"
   }
 ]
