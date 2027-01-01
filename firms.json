@@ -69829,5 +69829,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ofishci.com/urunler/proje-koltuklari/active/1.jpg"
+  },
+  {
+    "name": "Süleyman Sezer Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Konya OSB, Yaylacık Cad. No:21, Selçuklu, Konya",
+    "phone": "+90 332 248 10 39",
+    "email": "satis@ssambalaj.com.tr",
+    "website": "https://ssambalaj.com.tr/",
+    "services": {
+      "tr": "PVC ve OPP ambalaj filmleri, baskı, metalizasyon ve laminasyon.",
+      "en": "PVC and OPP packaging films, printing, metallization and lamination.",
+      "sr": "PVC i OPP folije za ambalažu, štampa, metalizacija i laminacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ssambalaj.com.tr/images/uretim/resized_13172269_IMG_0042.JPG"
+  },
+  {
+    "name": "İkon Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Muradiye OSB, Eski Menemen Cad. No:1, Yunusemre, Manisa",
+    "phone": "+90 236 214 06 77",
+    "email": "ikon@ikonambalaj.com.tr",
+    "website": "https://fp.ikonambalaj.com.tr/",
+    "services": {
+      "tr": "Gıda, hijyen ve diğer ürünler için esnek ambalaj üretimi.",
+      "en": "Flexible packaging for food, hygiene and other products.",
+      "sr": "Proizvodnja fleksibilne ambalaže za hranu, higijenu i druge proizvode."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fp.ikonambalaj.com.tr/uploads/homepage/64b788fa86d19.jpg"
+  },
+  {
+    "name": "Decoiz Aydınlatma Direkleri",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Saray Mah. 688. Cad. No:6/A, Kahramankazan, Ankara",
+    "phone": "+90 850 305 0 329",
+    "email": "info@decoiz.com.tr",
+    "website": "https://www.decoiz.com.tr/",
+    "services": {
+      "tr": "Dekoratif, park, bahçe ve yol aydınlatma direkleri üretimi.",
+      "en": "Manufacture of decorative, park, garden and road lighting poles.",
+      "sr": "Proizvodnja dekorativnih stubova za osvetljenje parkova, vrtova i puteva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.decoiz.com.tr/foto/uretim-lazer-b.webp"
+  },
+  {
+    "name": "Oxymak Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Saray Sanayi Bölgesi, 50. Cad. No:11/A, Kahramankazan, Ankara",
+    "phone": "+90 312 435 92 13",
+    "email": "info@oxymak.com.tr",
+    "website": "https://oxymak.com.tr/",
+    "services": {
+      "tr": "Medikal oksijen üretim sistemleri, kuru hava ve vakum sistemleri.",
+      "en": "Medical oxygen generation, dry air and vacuum systems.",
+      "sr": "Sistemi za proizvodnju medicinskog kiseonika, suvog vazduha i vakuuma."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oxymak.com.tr/uploads/img/a78d6266-83c8-4c94-9994-a1db3459f0c5_1.jpg"
+  },
+  {
+    "name": "Nemli Taşımacılık",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl (Sultandere) Mah. 11229 Sok. C Blok No:1, Odunpazarı, Eskişehir",
+    "phone": "+90 222 234 44 74",
+    "email": "info@nemlitasimacilik.com",
+    "website": "https://nemlitasimacilik.com/",
+    "services": {
+      "tr": "Yurt içi hafriyat ve yük taşımacılığı, personel servis taşımacılığı.",
+      "en": "Domestic excavation haulage, freight and staff shuttle transport.",
+      "sr": "Domaći prevoz iskopnog materijala i tereta, prevoz zaposlenih."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nemlitasimacilik.com/storage/images/82f5ddedf9524f878e930d383006ea4d.jpg"
+  },
+  {
+    "name": "Işık Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "75. Yıl Mah. Oto Sanayiciler Sitesi 11229 Sok. No:106, Odunpazarı, Eskişehir",
+    "phone": "+90 530 166 76 30",
+    "email": "info@isiklojistik.com",
+    "website": "https://www.isiklojistik.com/",
+    "services": {
+      "tr": "Yurt içi ve uluslararası yük taşımacılığı, depolama hizmetleri.",
+      "en": "Domestic and international freight transport and warehousing.",
+      "sr": "Domaći i međunarodni transport tereta i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.isiklojistik.com/upload/fotograf-galeri.jpg"
   }
 ]

@@ -82319,5 +82319,101 @@
         "source": "https://ofishci.com/proje-koltuklari.html"
       }
     ]
+  },
+  "suleyman sezer ambalaj|ssambalaj.com.tr": {
+    "kind": "project",
+    "source": "https://ssambalaj.com.tr/uretim-Metalizasyon_37",
+    "photos": [
+      {
+        "src": "https://ssambalaj.com.tr/images/uretim/resized_13172269_IMG_0042.JPG",
+        "source": "https://ssambalaj.com.tr/uretim-Metalizasyon_37"
+      },
+      {
+        "src": "https://ssambalaj.com.tr/images/uretim/resized_16400327_IMG_0027.JPG",
+        "source": "https://ssambalaj.com.tr/uretim-Laminasyon_39"
+      },
+      {
+        "src": "https://ssambalaj.com.tr/images/uretim/resized_15915555_IMG_0046.JPG",
+        "source": "https://ssambalaj.com.tr/uretim-Sevkiyat_40"
+      }
+    ]
+  },
+  "ikon ambalaj|fp.ikonambalaj.com.tr": {
+    "kind": "project",
+    "source": "https://fp.ikonambalaj.com.tr/",
+    "photos": [
+      {
+        "src": "https://fp.ikonambalaj.com.tr/uploads/homepage/64b788fa86d19.jpg",
+        "source": "https://fp.ikonambalaj.com.tr/"
+      },
+      {
+        "src": "https://fp.ikonambalaj.com.tr/slides/services/64d3425c6b341.jpg",
+        "source": "https://fp.ikonambalaj.com.tr/teknolojiler/uygulamalar"
+      },
+      {
+        "src": "https://fp.ikonambalaj.com.tr/uploads/services/64ccf23aa6b31.jpeg",
+        "source": "https://fp.ikonambalaj.com.tr/teknolojiler/uygulamalar"
+      },
+      {
+        "src": "https://fp.ikonambalaj.com.tr/uploads/services/64ccf24d0207f.jpg",
+        "source": "https://fp.ikonambalaj.com.tr/"
+      }
+    ]
+  },
+  "decoiz aydinlatma direkleri|decoiz.com.tr": {
+    "kind": "project",
+    "source": "https://www.decoiz.com.tr/uretim/",
+    "photos": [
+      {
+        "src": "https://www.decoiz.com.tr/foto/uretim-lazer-b.webp",
+        "source": "https://www.decoiz.com.tr/uretim/"
+      }
+    ]
+  },
+  "oxymak medikal|oxymak.com.tr": {
+    "kind": "product",
+    "source": "https://oxymak.com.tr/27--Oxymak-Medikal-Oksijen-Uretim-Sistemleri-paketleme",
+    "photos": [
+      {
+        "src": "https://oxymak.com.tr/uploads/img/a78d6266-83c8-4c94-9994-a1db3459f0c5_1.jpg",
+        "source": "https://oxymak.com.tr/27--Oxymak-Medikal-Oksijen-Uretim-Sistemleri-paketleme"
+      },
+      {
+        "src": "https://oxymak.com.tr/uploads/img/oxymak-o-1000v2_2.jpg",
+        "source": "https://oxymak.com.tr/1-Oxymak-Medikal-Oksijen-Uretim-Sistemleri-anasayfa"
+      }
+    ]
+  },
+  "nemli tasimacilik|nemlitasimacilik.com": {
+    "kind": "project",
+    "source": "https://nemlitasimacilik.com/arac-filomuz",
+    "photos": [
+      {
+        "src": "https://nemlitasimacilik.com/storage/images/82f5ddedf9524f878e930d383006ea4d.jpg",
+        "source": "https://nemlitasimacilik.com/arac-filomuz"
+      },
+      {
+        "src": "https://nemlitasimacilik.com/storage/images/ba09c40c302647cfb977d5db6d8b04b6.jpg",
+        "source": "https://nemlitasimacilik.com/arac-filomuz"
+      },
+      {
+        "src": "https://nemlitasimacilik.com/storage/images/b9a0a5087fed43649a0a2049b0ae7152.jpg",
+        "source": "https://nemlitasimacilik.com/arac-filomuz"
+      },
+      {
+        "src": "https://nemlitasimacilik.com/storage/images/f9c7d4b712f246949585dbd42324fafd.jpg",
+        "source": "https://nemlitasimacilik.com/"
+      }
+    ]
+  },
+  "isik lojistik|isiklojistik.com": {
+    "kind": "project",
+    "source": "https://www.isiklojistik.com/fotograf-galeri",
+    "photos": [
+      {
+        "src": "https://www.isiklojistik.com/upload/fotograf-galeri.jpg",
+        "source": "https://www.isiklojistik.com/fotograf-galeri"
+      }
+    ]
   }
 }
