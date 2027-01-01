@@ -70189,5 +70189,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://mekarlokum.com.tr/images/my_pictures/galeri/-18122018d5h2220.JPG"
+  },
+  {
+    "name": "AVC Ambalaj",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kırklareli",
+    "district": "Merkez",
+    "location": "Kırklareli OSB, Merkez, Kırklareli",
+    "phone": "+90 288 502 12 30",
+    "email": "avcambalaj@gmail.com",
+    "website": "https://www.avcambalaj.com/",
+    "services": {
+      "tr": "Kağıt ve karton gıda ambalajı, bardak ve yemek kutusu üretimi.",
+      "en": "Paper and cardboard food packaging, cups and meal boxes.",
+      "sr": "Proizvodnja papirne i kartonske ambalaže za hranu, čaša i kutija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.avcambalaj.com/i/mach_bobst.jpg"
+  },
+  {
+    "name": "ETU Endüstriyel",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Karabük",
+    "district": "Merkez",
+    "location": "Hürriyet Mah. Zonguldak Cad. Çağrı İş Merkezi B Blok No:32, Merkez, Karabük",
+    "phone": "+90 850 305 18 78",
+    "email": "info@etuendustriyel.com.tr",
+    "website": "https://etuendustriyel.com.tr/",
+    "services": {
+      "tr": "Endüstriyel vinç imalatı, bakım ve elektrik panoları.",
+      "en": "Industrial crane manufacturing, maintenance and control cabinets.",
+      "sr": "Proizvodnja i održavanje industrijskih dizalica i elektro ormara."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://etuendustriyel.com.tr/wp-content/uploads/2023/07/tekkoprumonoray4-720x405.jpg"
+  },
+  {
+    "name": "Eksal Alüminyum Kalıp",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Akçaburgaz Mah. Alkop Sanayi Sitesi C4 Blok No:5-6, Esenyurt, İstanbul",
+    "phone": "+90 212 858 01 85",
+    "email": "info@eksal.com.tr",
+    "website": "https://eksal.com.tr/",
+    "services": {
+      "tr": "Alüminyum ekstrüzyon kalıpları tasarımı ve üretimi.",
+      "en": "Aluminium extrusion die design and manufacture.",
+      "sr": "Projektovanje i proizvodnja alata za ekstruziju aluminijuma."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://eksal.com.tr/Upload/Icerikler/Detay/2222022105657310.jpg"
+  },
+  {
+    "name": "EMG Plastik",
+    "sector": "Plastik ve Ambalaj",
+    "sector_en": "Plastics & Packaging",
+    "sector_sr": "Plastika i ambalaža",
+    "province": "Kocaeli",
+    "district": "Çayırova",
+    "location": "Şekerpınar Mah. Ayçiçek Sok. No:10, Çayırova, Kocaeli",
+    "phone": "+90 262 658 24 65",
+    "email": "info@emgplastik.com",
+    "website": "https://emgplastik.com/",
+    "services": {
+      "tr": "Plastik enjeksiyon ve montajlı komponent üretimi.",
+      "en": "Plastic injection moulding and assembled component manufacturing.",
+      "sr": "Brizganje plastike i proizvodnja sklopljenih komponenti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://emgplastik.com/assets/images/sliders/rev/man-bib.jpg"
+  },
+  {
+    "name": "ENA Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş Dumlupınar OSB Mah. Çiğdem 1. Sok. No:23, Osmangazi, Bursa",
+    "phone": "+90 224 261 18 60",
+    "email": "info@enatextile.com",
+    "website": "https://enatextile.com/",
+    "services": {
+      "tr": "İplik üretimi, bobin boyama ve dokuma kumaş üretimi.",
+      "en": "Yarn manufacturing, bobbin dyeing and woven fabric production.",
+      "sr": "Proizvodnja prediva, bojenje kalemova i proizvodnja tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://enatextile.com/_tema/images/newiplik.jpg"
+  },
+  {
+    "name": "Ayme Giyim Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Bartın",
+    "district": "Merkez",
+    "location": "OSB Kurtköy Mevkii 7 No’lu Sok. MŞ Tekstil Blok No:2, Yanaz Köyü, Merkez, Bartın",
+    "phone": "+90 378 266 11 11",
+    "email": "info@aymetekstil.com.tr",
+    "website": "https://aymetekstil.com.tr/",
+    "services": {
+      "tr": "Kadın üst giyim fason konfeksiyon üretimi.",
+      "en": "Contract manufacturing of women’s apparel.",
+      "sr": "Uslužna proizvodnja ženske konfekcije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.aymetekstil.com.tr/files/app/2021-08/3jpg_50uh1.jpg"
+  },
+  {
+    "name": "Akbaysan Makine",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Giresun",
+    "district": "Merkez",
+    "location": "Kayadibi Mah. OSB 2. Cad. No:12, Merkez, Giresun",
+    "phone": "+90 454 230 00 33",
+    "email": "info@akbaysan.com",
+    "website": "https://www.akbaysan.com.tr/",
+    "services": {
+      "tr": "Fındık, kuruyemiş ve çikolata işleme makineleri üretimi.",
+      "en": "Hazelnut, nut and chocolate processing machinery manufacturing.",
+      "sr": "Proizvodnja mašina za preradu lešnika, orašastih plodova i čokolade."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.akbaysan.com.tr/wp-content/uploads/2025/07/akbaysan3.webp"
   }
 ]

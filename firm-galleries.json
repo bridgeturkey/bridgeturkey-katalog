@@ -82667,5 +82667,135 @@
         "source": "https://mekarlokum.com.tr/i/urunler.html"
       }
     ]
+  },
+  "avc ambalaj|avcambalaj.com": {
+    "kind": "factory",
+    "source": "https://www.avcambalaj.com/uretimimiz.html",
+    "photos": [
+      {
+        "src": "https://www.avcambalaj.com/i/mach_bobst.jpg",
+        "source": "https://www.avcambalaj.com/uretimimiz.html"
+      },
+      {
+        "src": "https://www.avcambalaj.com/i/proc_form.jpg",
+        "source": "https://www.avcambalaj.com/uretimimiz.html"
+      },
+      {
+        "src": "https://www.avcambalaj.com/i/proc_qc.jpg",
+        "source": "https://www.avcambalaj.com/uretimimiz.html"
+      },
+      {
+        "src": "https://www.avcambalaj.com/i/mach_punch.jpg",
+        "source": "https://www.avcambalaj.com/uretimimiz.html"
+      },
+      {
+        "src": "https://www.avcambalaj.com/i/mach_slit.jpg",
+        "source": "https://www.avcambalaj.com/uretimimiz.html"
+      },
+      {
+        "src": "https://www.avcambalaj.com/i/mach_form.jpg",
+        "source": "https://www.avcambalaj.com/uretimimiz.html"
+      }
+    ]
+  },
+  "etu endustriyel|etuendustriyel.com.tr": {
+    "kind": "project",
+    "source": "https://etuendustriyel.com.tr/category/urunlerimiz/",
+    "photos": [
+      {
+        "src": "https://etuendustriyel.com.tr/wp-content/uploads/2023/07/tekkoprumonoray4-720x405.jpg",
+        "source": "https://etuendustriyel.com.tr/category/urunlerimiz/"
+      },
+      {
+        "src": "https://etuendustriyel.com.tr/wp-content/uploads/2023/11/pano-imalati-768x576.jpeg",
+        "source": "https://etuendustriyel.com.tr/"
+      }
+    ]
+  },
+  "eksal aluminyum kalip|eksal.com.tr": {
+    "kind": "factory",
+    "source": "https://eksal.com.tr/hakkimizda",
+    "photos": [
+      {
+        "src": "https://eksal.com.tr/Upload/Icerikler/Detay/2222022105657310.jpg",
+        "source": "https://eksal.com.tr/hakkimizda"
+      }
+    ]
+  },
+  "emg plastik|emgplastik.com": {
+    "kind": "factory",
+    "source": "https://emgplastik.com/",
+    "photos": [
+      {
+        "src": "https://emgplastik.com/assets/images/sliders/rev/man-bib.jpg",
+        "source": "https://emgplastik.com/"
+      },
+      {
+        "src": "https://emgplastik.com/assets/images/sliders/rev/bglight.jpg",
+        "source": "https://emgplastik.com/"
+      }
+    ]
+  },
+  "ena tekstil|enatextile.com": {
+    "kind": "factory",
+    "source": "https://enatextile.com/#uretim",
+    "photos": [
+      {
+        "src": "https://enatextile.com/_tema/images/newiplik.jpg",
+        "source": "https://enatextile.com/#uretim"
+      },
+      {
+        "src": "https://enatextile.com/_tema/images/newiplik-boya.jpg",
+        "source": "https://enatextile.com/#uretim"
+      },
+      {
+        "src": "https://enatextile.com/_tema/images/dokuma_icerik.png",
+        "source": "https://enatextile.com/#uretim"
+      },
+      {
+        "src": "https://enatextile.com/webkod/ena-boya-02.jpg",
+        "source": "https://enatextile.com/#uretim"
+      },
+      {
+        "src": "https://enatextile.com/webkod/ena-iplik-03.jpg",
+        "source": "https://enatextile.com/#uretim"
+      }
+    ]
+  },
+  "ayme giyim tekstil|aymetekstil.com.tr": {
+    "kind": "factory",
+    "source": "https://aymetekstil.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.aymetekstil.com.tr/files/app/2021-08/3jpg_50uh1.jpg",
+        "source": "https://aymetekstil.com.tr/"
+      },
+      {
+        "src": "https://www.aymetekstil.com.tr/files/app/2021-08/1jpg_fbjvB.jpg",
+        "source": "https://aymetekstil.com.tr/"
+      },
+      {
+        "src": "https://www.aymetekstil.com.tr/files/app/2021-08/2jpg_klEug.jpg",
+        "source": "https://aymetekstil.com.tr/"
+      },
+      {
+        "src": "https://www.aymetekstil.com.tr/files/app/2021-08/4jpg_UyV0J.jpg",
+        "source": "https://aymetekstil.com.tr/"
+      }
+    ]
+  },
+  "akbaysan makine|akbaysan.com.tr": {
+    "kind": "factory",
+    "source": "https://www.akbaysan.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.akbaysan.com.tr/wp-content/uploads/2025/07/akbaysan3.webp",
+        "source": "https://www.akbaysan.com.tr/"
+      },
+      {
+        "src": "https://www.akbaysan.com.tr/wp-content/uploads/2025/07/akbaysan-1.jpg",
+        "source": "https://www.akbaysan.com.tr/"
+      }
+    ]
   }
 }
