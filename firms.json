@@ -69949,5 +69949,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.isiklojistik.com/upload/fotograf-galeri.jpg"
+  },
+  {
+    "name": "Uzmanlar Otomasyon",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB, Merkez Sanayi Sitesi 586. Sok. No:6, Yenimahalle, Ankara",
+    "phone": "+90 312 395 79 90",
+    "email": "info@uzmanlarotomasyon.com",
+    "website": "https://www.uzmanlarotomasyon.com/",
+    "services": {
+      "tr": "Otomatik garaj, sanayi, bahçe ve fotoselli kapılar, panjur ve kepenk sistemleri.",
+      "en": "Automatic garage, industrial, garden and sensor doors, shutters.",
+      "sr": "Automatska garažna, industrijska, dvorišna i senzorska vrata, roletne."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.uzmanlarotomasyon.com/images/slide/slider-6.jpg"
+  },
+  {
+    "name": "Retelman Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Muradiye Mah. OSB 24. Sok. No:6, Yunusemre, Manisa",
+    "phone": "+90 236 214 22 14",
+    "email": "info@retelman.com.tr",
+    "website": "https://retelman.com.tr/",
+    "services": {
+      "tr": "Beyaz eşya, ısıtma ve soğutma için kablo grupları ve elektronik üretimi.",
+      "en": "Cable assemblies and electronic manufacturing for appliances, heating and cooling.",
+      "sr": "Kablovski sklopovi i elektronska proizvodnja za belu tehniku, grejanje i hlađenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://retelman.com.tr/templates/yootheme/cache/image-01-3-10bfab6c.jpeg"
+  },
+  {
+    "name": "Sava Platform",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "",
+    "location": "İstanbul",
+    "phone": "+90 534 223 10 36",
+    "email": "info@sava.company",
+    "website": "https://sava.company/",
+    "services": {
+      "tr": "ERP, CRM ve iş akışı yönetimi yazılımı.",
+      "en": "ERP, CRM and workflow management software.",
+      "sr": "ERP, CRM i softver za upravljanje poslovnim tokovima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sava.company/product/dashboard-studio.webp"
+  },
+  {
+    "name": "Buyasoft Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Fatih Sultan Mehmet Mah. Balkan Cad. No:62A, JUSTWork Ofis Kampüs, Ümraniye, İstanbul",
+    "phone": "+90 216 277 70 80",
+    "email": "support@buyasoft.com",
+    "website": "https://buyasoft.com/",
+    "services": {
+      "tr": "B2B bayi satış portalı, CRM ve depo yönetim yazılımları.",
+      "en": "B2B dealer sales portal, CRM and warehouse management software.",
+      "sr": "B2B portal za prodaju distributera, CRM i softver za upravljanje skladištem."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://buyasoft.com/assets/img/buyasoft-dashboard-tr-603.webp"
+  },
+  {
+    "name": "Sentez Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "Kartaltepe Mah. Malazgirt Cad. Menderes Sk. No:67-71 Kat:3, Küçükçekmece, İstanbul",
+    "phone": "+90 212 452 15 15",
+    "email": "info@sentez.com",
+    "website": "https://www.sentez.com/",
+    "services": {
+      "tr": "ERP, CRM ve sektörel işletme yazılımları.",
+      "en": "ERP, CRM and sector-specific business software.",
+      "sr": "ERP, CRM i poslovni softver za različite sektore."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.sentez.com/assets/uploads/iletisim-bina.jpg"
+  },
+  {
+    "name": "Hakbilenler Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Macun Mah. 187. Cad. No:54/12, Gimat, Yenimahalle, Ankara",
+    "phone": "+90 312 387 35 55",
+    "email": "info@hakbilenler.com",
+    "website": "https://hakbilenler.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak projeleri, teşhir ve servis ekipmanları.",
+      "en": "Industrial kitchen projects, display and service equipment.",
+      "sr": "Projekti industrijskih kuhinja, izložbena i servisna oprema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hakbilenler.com.tr/wp-content/uploads/2024/04/WhatsApp-Image-2024-01-17-at-16.31.05-1.jpeg"
+  },
+  {
+    "name": "İkiel Makina Sanayi",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Malatya",
+    "district": "Yeşilyurt",
+    "location": "2. OSB, 9. Cad. No:13/1, Yeşilyurt, Malatya",
+    "phone": "+90 422 238 17 44",
+    "email": "info@ikielmakinasanayi.com.tr",
+    "website": "https://ikielmakinasanayi.com.tr/",
+    "services": {
+      "tr": "Tekstil iplik hazırlama, halat açma ve sarma makineleri üretimi.",
+      "en": "Textile yarn preparation, rope opening and winding machinery.",
+      "sr": "Proizvodnja mašina za pripremu tekstilnog prediva, otvaranje i namotavanje užadi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ikielmakinasanayi.com.tr/wp-content/uploads/2025/03/IMALAT-1536x864.jpg"
   }
 ]
