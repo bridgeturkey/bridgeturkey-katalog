@@ -74289,5 +74289,185 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://maxlog.com.tr/wp-content/uploads/2026/07/galeri-resimleri-13.jpeg"
+  },
+  {
+    "name": "Radon Tıbbi Malzemeler",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Batı Sitesi Mah. Tahsin Karaman Cad. No:115, Yenimahalle, Ankara",
+    "phone": "+90 312 395 87 62",
+    "email": "",
+    "website": "https://radonmedical.com.tr/",
+    "services": {
+      "tr": "Radyoterapi için hasta konumlandırma, termoplastik maskeler ve kalıplama ekipmanları üretimi.",
+      "en": "Manufacturing radiotherapy patient positioning equipment, thermoplastic masks and moulding equipment.",
+      "sr": "Proizvodnja opreme za pozicioniranje pacijenata u radioterapiji, termoplastičnih maski i opreme za oblikovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://radonmedical.com.tr/uploads/__icerik/WhatsApp%20Image%202025-12-29%20at%2014-26-33.jpg"
+  },
+  {
+    "name": "OUNO",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Tuzla",
+    "location": "Tepeören Mah. Demokrasi Cad. No:137, Tuzla, İstanbul",
+    "phone": "+90 216 466 68 66",
+    "email": "info@ouno.com.tr",
+    "website": "https://ouno.com.tr/",
+    "services": {
+      "tr": "Tüketici elektroniği cihazlarının üretimi, dağıtımı, lojistiği ve satış sonrası servis hizmetleri.",
+      "en": "Consumer electronics manufacturing, distribution, logistics and after-sales service.",
+      "sr": "Proizvodnja, distribucija, logistika i servis potrošačke elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ouno.com.tr/gorsel/ouno-manufacturing.jpg"
+  },
+  {
+    "name": "BPAS Pencere Açkı Sistemleri",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Dudullu OSB Mah. DES Sanayi Sitesi 112. Sok. No:42, Ümraniye, İstanbul",
+    "phone": "+90 216 660 06 12",
+    "email": "info@bpas.com.tr",
+    "website": "https://bpas.com.tr/",
+    "services": {
+      "tr": "Otomatik pencere ve çatı açma, havalandırma ve kontrol sistemleri.",
+      "en": "Automatic window and roof opening, ventilation and control systems.",
+      "sr": "Automatski sistemi otvaranja prozora i krovova, ventilacije i upravljanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bpas.com.tr/wp-content/uploads/2021/12/y16-1024x578-1-800x578.jpg"
+  },
+  {
+    "name": "Burak Alüminyum",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kırklareli",
+    "district": "Lüleburgaz",
+    "location": "Yeni Mah. 15. Sok. No:3, Büyükkarıştıran, Lüleburgaz, Kırklareli",
+    "phone": "+90 288 444 37 40",
+    "email": "info@burak.com.tr",
+    "website": "https://www.burak.com.tr/",
+    "services": {
+      "tr": "Alüminyum profil, cephe, pencere, korkuluk ve yapı sistemleri üretimi.",
+      "en": "Manufacturing aluminium profiles, façades, window, railing and building systems.",
+      "sr": "Proizvodnja aluminijumskih profila, fasada, prozorskih sistema, ograda i građevinskih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.burak.com.tr/wp-content/uploads/2025/07/fabrika.webp"
+  },
+  {
+    "name": "Dam Çelik",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Organize Sanayi Bölgesi Recep Tayyip Erdoğan Blv. 6. Sok. No:9/E, Merkez, Aksaray",
+    "phone": "+90 382 266 20 71",
+    "email": "bilgi@damcelik.com.tr",
+    "website": "https://damcelik.com.tr/",
+    "services": {
+      "tr": "PVC ve alüminyum kapı-pencere profilleri için bağlantı elemanları ve orta kayıt bağlantı takozları üretimi.",
+      "en": "Manufacture of connectors and mullion joining blocks for PVC and aluminium door and window profiles.",
+      "sr": "Proizvodnja spojnih elemenata i blokova za PVC i aluminijumske profile vrata i prozora."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://damcelik.com.tr/images/image/dam-celik-uretim08.jpg"
+  },
+  {
+    "name": "Bypergo",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Esenler Oto Sanayi Sitesi 18. Blok No:9, Başakşehir, İstanbul",
+    "phone": "+90 535 761 33 91",
+    "email": "info@bypergo.com",
+    "website": "https://www.bypergo.com/",
+    "services": {
+      "tr": "Pergola, tente ve giyotin cam sistemleri üretim ve montaj uygulamaları.",
+      "en": "Manufacturing and installation of pergolas, awnings and guillotine glazing systems.",
+      "sr": "Proizvodnja i ugradnja pergola, tendi i vertikalno kliznih staklenih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.bypergo.com/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-07-at-15.44.07-2.jpeg"
+  },
+  {
+    "name": "Fair Mekanik",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "Çamlıca Mah. 145. Cad. No:10/4, Yenimahalle, Ankara",
+    "phone": "+90 312 230 10 22",
+    "email": "info@fairmekanik.com",
+    "website": "https://www.fairmekanik.com/",
+    "services": {
+      "tr": "Endüstriyel mutfak egzoz havalandırması, elektrostatik filtre ve otomatik yıkama sistemleri.",
+      "en": "Industrial kitchen exhaust ventilation, electrostatic filters and automatic washing systems.",
+      "sr": "Izduvna ventilacija industrijskih kuhinja, elektrostatički filteri i automatski sistemi pranja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fairmekanik.com/wp-content/uploads/2019/07/image004-1.jpg"
+  },
+  {
+    "name": "Çağdaş Metal",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Eskişehir",
+    "district": "Odunpazarı",
+    "location": "Organize Sanayi Bölgesi İbrahim Şenlikçi Blv. 12. Cad. No:1, Odunpazarı, Eskişehir",
+    "phone": "+90 222 236 09 10",
+    "email": "cagdasmetal@cagdasmetal.com.tr",
+    "website": "https://cagdasmetal.com.tr/",
+    "services": {
+      "tr": "Sanayi tipi demir-çelik hurdası, metal işleme ve geri dönüşüm hizmetleri.",
+      "en": "Industrial iron and steel scrap handling, metal processing and recycling services.",
+      "sr": "Industrijska obrada gvozdenog i čeličnog otpada, obrada i reciklaža metala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://cagdasmetal.com.tr/Public/Images/kurumsal.jpg"
+  },
+  {
+    "name": "Canas Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Samanlı Mah. Hassa Sok. No:68, Yıldırım, Bursa",
+    "phone": "+90 532 793 58 18",
+    "email": "info@canasmakina.com",
+    "website": "https://canasmakina.com/",
+    "services": {
+      "tr": "PVC ve alüminyum profil kesme ve işleme makineleri üretimi.",
+      "en": "Manufacture of PVC and aluminium profile cutting and processing machinery.",
+      "sr": "Proizvodnja mašina za sečenje i obradu PVC i aluminijumskih profila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://canasmakina.com/wp-content/uploads/Pencere-Fuari-Avrasya-Cam-2017.jpg"
   }
 ]
