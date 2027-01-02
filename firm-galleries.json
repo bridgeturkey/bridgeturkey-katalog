@@ -87015,5 +87015,137 @@
         "source": "https://www.ataisi.com.tr/"
       }
     ]
+  },
+  "baykar mobilya|baykarmobilya.com": {
+    "kind": "project",
+    "source": "https://baykarmobilya.com/uygulamalarimiz/",
+    "photos": [
+      {
+        "src": "https://baykarmobilya.com/wp-content/uploads/2025/02/baykar-mobilya-uygulamalar-1.jpeg",
+        "source": "https://baykarmobilya.com/uygulamalarimiz/"
+      },
+      {
+        "src": "https://baykarmobilya.com/wp-content/uploads/2026/05/bkm-mobilya-elazig-ticaret-fuari-2026-1300x578.jpeg",
+        "source": "https://baykarmobilya.com/"
+      }
+    ]
+  },
+  "matay otomotiv|matay.com.tr": {
+    "kind": "project",
+    "source": "https://www.matay.com.tr/tr/uretim-surecleri",
+    "photos": [
+      {
+        "src": "https://www.matay.com.tr/tr/images/surecler/1/list.jpg",
+        "source": "https://www.matay.com.tr/tr/uretim-surecleri"
+      },
+      {
+        "src": "https://www.matay.com.tr/tr/images/surecler/2/list.jpg",
+        "source": "https://www.matay.com.tr/tr/uretim-surecleri"
+      },
+      {
+        "src": "https://www.matay.com.tr/tr/images/surecler/3/list.jpg",
+        "source": "https://www.matay.com.tr/tr/uretim-surecleri"
+      },
+      {
+        "src": "https://www.matay.com.tr/tr/images/surecler/4/list.jpg",
+        "source": "https://www.matay.com.tr/tr/uretim-surecleri"
+      },
+      {
+        "src": "https://www.matay.com.tr/tr/images/surecler/5/list.jpg",
+        "source": "https://www.matay.com.tr/tr/uretim-surecleri"
+      },
+      {
+        "src": "https://www.matay.com.tr/tr/images/surecler/7/list.jpg",
+        "source": "https://www.matay.com.tr/tr/uretim-surecleri"
+      }
+    ]
+  },
+  "olimpia oto camlari|olimpia.com.tr": {
+    "kind": "project",
+    "source": "https://www.olimpia.com.tr/hakkimizda/uretim-tesisleri",
+    "photos": [
+      {
+        "src": "https://www.olimpia.com.tr/application/files/2216/4853/8182/gebze-1600.jpg",
+        "source": "https://www.olimpia.com.tr/hakkimizda/uretim-tesisleri"
+      },
+      {
+        "src": "https://www.olimpia.com.tr/application/files/2616/4853/8098/slider.jpg",
+        "source": "https://www.olimpia.com.tr/"
+      },
+      {
+        "src": "https://www.olimpia.com.tr/application/files/1916/4689/7744/slider2.jpg",
+        "source": "https://www.olimpia.com.tr/"
+      },
+      {
+        "src": "https://www.olimpia.com.tr/application/files/1316/4853/8118/slider3.jpg",
+        "source": "https://www.olimpia.com.tr/"
+      },
+      {
+        "src": "https://www.olimpia.com.tr/application/files/8016/4853/8129/slider4.jpg",
+        "source": "https://www.olimpia.com.tr/"
+      },
+      {
+        "src": "https://www.olimpia.com.tr/application/files/2417/0057/3275/Agritechnica-2023-3-TR.jpg",
+        "source": "https://www.olimpia.com.tr/"
+      }
+    ]
+  },
+  "orsan arac sistemleri|orsantr.com": {
+    "kind": "project",
+    "source": "https://www.orsantr.com/index.php/contact/",
+    "photos": [
+      {
+        "src": "https://www.orsantr.com/wp-content/uploads/2022/09/contact-aksaray.jpg",
+        "source": "https://www.orsantr.com/index.php/contact/"
+      },
+      {
+        "src": "https://www.orsantr.com/wp-content/uploads/2022/09/op210_3.png",
+        "source": "https://www.orsantr.com/"
+      },
+      {
+        "src": "https://www.orsantr.com/wp-content/uploads/2022/09/check-out-our-quality-and-certified-products.jpg",
+        "source": "https://www.orsantr.com/"
+      }
+    ]
+  },
+  "itt logistics|itt.com.tr": {
+    "kind": "project",
+    "source": "https://www.itt.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.itt.com.tr/assets/images/mask-showcase/itt-logistics-anasayfa-4.jpg",
+        "source": "https://www.itt.com.tr/"
+      }
+    ]
+  },
+  "maxlog logistics|maxlog.com.tr": {
+    "kind": "project",
+    "source": "https://maxlog.com.tr/galeri/",
+    "photos": [
+      {
+        "src": "https://maxlog.com.tr/wp-content/uploads/2026/07/galeri-resimleri-13.jpeg",
+        "source": "https://maxlog.com.tr/galeri/"
+      },
+      {
+        "src": "https://maxlog.com.tr/wp-content/uploads/2026/07/galeri-resimleri-17.jpeg",
+        "source": "https://maxlog.com.tr/galeri/"
+      },
+      {
+        "src": "https://maxlog.com.tr/wp-content/uploads/2026/07/galeri-resimleri-16.jpeg",
+        "source": "https://maxlog.com.tr/galeri/"
+      },
+      {
+        "src": "https://maxlog.com.tr/wp-content/uploads/2026/07/banner-2-1.jpeg",
+        "source": "https://maxlog.com.tr/galeri/"
+      },
+      {
+        "src": "https://maxlog.com.tr/wp-content/uploads/2026/07/banner-1-1.jpeg",
+        "source": "https://maxlog.com.tr/galeri/"
+      },
+      {
+        "src": "https://maxlog.com.tr/wp-content/uploads/2026/07/banner-11.jpeg",
+        "source": "https://maxlog.com.tr/galeri/"
+      }
+    ]
   }
 }

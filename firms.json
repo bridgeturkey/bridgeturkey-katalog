@@ -74189,5 +74189,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ataisi.com.tr/uploads/images/custom/category/boru-6254.jpeg"
+  },
+  {
+    "name": "Baykar Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Yeni Karma Sanayi Sitesi 11. Sok. No:17, Akçakiraz, Merkez, Elazığ",
+    "phone": "+90 533 352 69 23",
+    "email": "info@baykarmobilya.com",
+    "website": "https://baykarmobilya.com/",
+    "services": {
+      "tr": "Modüler mobilya, dolap ve özel ölçü uygulamaları.",
+      "en": "Modular furniture, cabinets and custom-sized installations.",
+      "sr": "Modularni nameštaj, ormari i ugradnja po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://baykarmobilya.com/wp-content/uploads/2025/02/baykar-mobilya-uygulamalar-1.jpeg"
+  },
+  {
+    "name": "Matay Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Görükle Dumlupınar Mah. Laleli Cad. No:1, Nilüfer, Bursa",
+    "phone": "+90 224 483 35 50",
+    "email": "info@matay.com.tr",
+    "website": "https://www.matay.com.tr/tr/",
+    "services": {
+      "tr": "Otomotiv egzoz sistemleri ve metal işleme üretimi.",
+      "en": "Manufacture of automotive exhaust systems and metalworking.",
+      "sr": "Proizvodnja automobilskih izduvnih sistema i obrada metala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.matay.com.tr/tr/images/surecler/1/list.jpg"
+  },
+  {
+    "name": "Olimpia Oto Camları",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Köşklüçeşme Mah. 562. Sok. No:6, Gebze, Kocaeli",
+    "phone": "+90 262 781 70 00",
+    "email": "info@olimpia.com.tr",
+    "website": "https://www.olimpia.com.tr/",
+    "services": {
+      "tr": "Binek ve ticari araçlar için lamine ve temperli otomotiv camları.",
+      "en": "Laminated and tempered glass for passenger and commercial vehicles.",
+      "sr": "Laminirano i kaljeno automobilsko staklo za putnička i komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.olimpia.com.tr/application/files/2216/4853/8182/gebze-1600.jpg"
+  },
+  {
+    "name": "Orsan Araç Sistemleri",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Aksaray",
+    "district": "Merkez",
+    "location": "Erenler OSB Mah. 26. Sok. No:2, Merkez, Aksaray",
+    "phone": "+90 382 502 10 00",
+    "email": "info@orsantr.com",
+    "website": "https://www.orsantr.com/",
+    "services": {
+      "tr": "Ticari araç fren sistemleri ve ilgili parça üretimi.",
+      "en": "Commercial vehicle brake systems and related component manufacturing.",
+      "sr": "Proizvodnja kočionih sistema i povezanih komponenti za komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.orsantr.com/wp-content/uploads/2022/09/contact-aksaray.jpg"
+  },
+  {
+    "name": "ITT Logistics",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Balçık Mah. 3207. Sok. No:9, Gebze, Kocaeli",
+    "phone": "+90 262 751 00 31",
+    "email": "info@itt.com.tr",
+    "website": "https://www.itt.com.tr/",
+    "services": {
+      "tr": "Yurt içi ve uluslararası tank konteyner taşımacılığı, depolama ve bakım hizmetleri.",
+      "en": "Domestic and international tank container transport, storage and maintenance services.",
+      "sr": "Domaći i međunarodni prevoz tank-kontejnera, skladištenje i održavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.itt.com.tr/assets/images/mask-showcase/itt-logistics-anasayfa-4.jpg"
+  },
+  {
+    "name": "Maxlog Logistics",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "İsmet Kaptan Mah. 1362. Sok. No:30, Konak, İzmir",
+    "phone": "+90 232 966 06 80",
+    "email": "sales@maxlog.com.tr",
+    "website": "https://maxlog.com.tr/",
+    "services": {
+      "tr": "Deniz, hava, kara ve demiryolu taşımacılığı; intermodal ve proje lojistiği.",
+      "en": "Sea, air, road and rail transport; intermodal and project logistics.",
+      "sr": "Pomorski, vazdušni, drumski i železnički prevoz; intermodalna i projektna logistika."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://maxlog.com.tr/wp-content/uploads/2026/07/galeri-resimleri-13.jpeg"
   }
 ]
