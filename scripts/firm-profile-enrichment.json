@@ -1,0 +1,56 @@
+{
+  "dirmak makina|dirmakmakina.com": {
+    "checked": "2027-01-02",
+    "services": {
+      "tr": "Fırın, pastane ve endüstriyel mutfaklar için planet mikser, spiral ve çatallı hamur yoğurma, hamur açma ve ekmek dilimleme makinelerinin üretimi.",
+      "en": "Manufacturing of planetary mixers, spiral and fork dough mixers, dough sheeters and bread slicers for bakeries, pastry shops and commercial kitchens.",
+      "sr": "Proizvodnja planetarnih miksera, spiralnih i viljuškastih mesilica, mašina za razvlačenje testa i rezanje hleba za pekare, poslastičarnice i profesionalne kuhinje."
+    },
+    "sources": ["https://www.dirmakmakina.com/hakkimizda", "https://www.dirmakmakina.com/iletisim"]
+  },
+  "nuve|nuve.com.tr": {
+    "checked": "2027-01-02",
+    "services": {
+      "tr": "Laboratuvar test, analiz ve numune saklama ekipmanları; sterilizatör, santrifüj, derin dondurucu ve laboratuvar etüvleri üretimi.",
+      "en": "Laboratory equipment for testing, analysis and sample storage; manufacturing of sterilizers, centrifuges, deep freezers and laboratory ovens.",
+      "sr": "Laboratorijska oprema za ispitivanje, analizu i čuvanje uzoraka; proizvodnja sterilizatora, centrifuga, dubokih zamrzivača i laboratorijskih peći."
+    },
+    "sources": ["https://nuve.com.tr/index.php/tr/home", "https://www.nuve.com.tr/tr/iletisim-bilgileri"]
+  },
+  "joker yazilim|jokeryazilim.com.tr": {
+    "checked": "2027-01-02",
+    "services": {
+      "tr": "KOBİ'ler için ERP, muhasebe, üretim ve sipariş takibi, e-fatura ve sektörel yazılım çözümleri; kurulum ve teknik destek.",
+      "en": "ERP, accounting, production and order tracking, e-invoicing and sector-specific software solutions for SMEs, with installation and technical support.",
+      "sr": "ERP, računovodstvo, praćenje proizvodnje i porudžbina, elektronsko fakturisanje i sektorska softverska rešenja za mala i srednja preduzeća, uz instalaciju i tehničku podršku."
+    },
+    "sources": ["https://www.jokeryazilim.com.tr/joker-erp/", "https://www.jokeryazilim.com.tr/iletisim/"]
+  },
+  "novussi|novussishop.com": {
+    "checked": "2027-01-02",
+    "services": {
+      "tr": "Bahçe, teras, kafe ve restoranlarda kullanılabilen rattan görünümlü ve plastik sandalye, masa ve dış mekân oturma grupları.",
+      "en": "Rattan-effect and plastic chairs, tables and outdoor seating sets for gardens, terraces, cafés and restaurants.",
+      "sr": "Plastične stolice i stolovi sa izgledom ratana, kao i garniture za bašte, terase, kafiće i restorane."
+    },
+    "sources": ["https://www.novussishop.com/collections/all", "https://www.novussishop.com/pages/contact"]
+  },
+  "qlux ideas plastik|qluxideas.com": {
+    "checked": "2027-01-02",
+    "services": {
+      "tr": "Ev, mutfak ve banyo için plastik saklama kapları, düzenleyiciler, askılar ve günlük kullanım gereçlerinin üretimi ve toptan satışı.",
+      "en": "Manufacturing and wholesale of plastic storage containers, organizers, hangers and everyday accessories for home, kitchen and bathroom.",
+      "sr": "Proizvodnja i veleprodaja plastičnih posuda za odlaganje, organizatora, vešalica i pribora za svakodnevnu upotrebu u domu, kuhinji i kupatilu."
+    },
+    "sources": ["https://www.qluxideas.com/plastik-ev-gerecleri", "https://www.qluxideas.com/iletisim"]
+  },
+  "gurun tente|guruntente.com": {
+    "checked": "2027-01-02",
+    "services": {
+      "tr": "Özel ölçülü bioklimatik pergola, hareketli tente, zip perde ve giyotin cam sistemlerinin tasarımı, üretimi ve montajı.",
+      "en": "Design, manufacture and installation of made-to-measure bioclimatic pergolas, retractable awnings, zip screens and guillotine glazing systems.",
+      "sr": "Projektovanje, proizvodnja i ugradnja bioklimatskih pergola po meri, pokretnih tendi, zip roletni i giljotinskih staklenih sistema."
+    },
+    "sources": ["https://www.guruntente.com/"]
+  }
+}

@@ -140,8 +140,8 @@
     "name": "Novussi",
     "sector": "furniture",
     "province": "Kayseri",
-    "indexable": false,
-    "reason": "Hizmet açıklaması eksik"
+    "indexable": true,
+    "reason": ""
   },
   {
     "key": "sancrea|sancrea.com",
@@ -230,8 +230,8 @@
     "name": "Gürün Tente",
     "sector": "outdoor",
     "province": "Aydın",
-    "indexable": false,
-    "reason": "Hizmet açıklaması eksik"
+    "indexable": true,
+    "reason": ""
   },
   {
     "key": "dc design coop|dcdesigncoop.com.tr",
@@ -527,8 +527,8 @@
     "name": "Qlux Ideas Plastik",
     "sector": "plastic",
     "province": "Tekirdağ",
-    "indexable": false,
-    "reason": "Hizmet açıklaması eksik"
+    "indexable": true,
+    "reason": ""
   },
   {
     "key": "depo toptan zuccaciye|depoo.com.tr",
@@ -1310,8 +1310,8 @@
     "name": "Dirmak Makina",
     "sector": "industrialKitchen",
     "province": "İzmir",
-    "indexable": false,
-    "reason": "Hizmet açıklaması eksik"
+    "indexable": true,
+    "reason": ""
   },
   {
     "key": "caglar paslanmaz|caglarpaslanmaz.com",
@@ -4514,8 +4514,8 @@
     "name": "Nüve",
     "sector": "healthMedical",
     "province": "Ankara",
-    "indexable": false,
-    "reason": "Hizmet açıklaması eksik"
+    "indexable": true,
+    "reason": ""
   },
   {
     "key": "sterilmed medical|sterilmed.com.tr",
@@ -10229,8 +10229,8 @@
     "name": "Joker Yazılım",
     "sector": "informationTechnology",
     "province": "Kayseri",
-    "indexable": false,
-    "reason": "Hizmet açıklaması eksik"
+    "indexable": true,
+    "reason": ""
   },
   {
     "key": "dilamed tibbi urunler|dilamedtibbi.com",
@@ -37724,6 +37724,285 @@
     "name": "Ata Isı Rezistans",
     "sector": "electronics",
     "province": "Bursa",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "baykar mobilya|baykarmobilya.com",
+    "slug": "baykar-mobilya",
+    "name": "Baykar Mobilya",
+    "sector": "furniture",
+    "province": "Elazığ",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "matay otomotiv|matay.com.tr",
+    "slug": "matay-otomotiv",
+    "name": "Matay Otomotiv",
+    "sector": "automotive",
+    "province": "Bursa",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "olimpia oto camlari|olimpia.com.tr",
+    "slug": "olimpia-oto-camlari",
+    "name": "Olimpia Oto Camları",
+    "sector": "automotive",
+    "province": "Kocaeli",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "orsan arac sistemleri|orsantr.com",
+    "slug": "orsan-arac-sistemleri",
+    "name": "Orsan Araç Sistemleri",
+    "sector": "automotive",
+    "province": "Aksaray",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "maxlog logistics|maxlog.com.tr",
+    "slug": "maxlog-logistics",
+    "name": "Maxlog Logistics",
+    "sector": "logistics",
+    "province": "İzmir",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "ouno|ouno.com.tr",
+    "slug": "ouno",
+    "name": "Ouno",
+    "sector": "electronics",
+    "province": "İstanbul",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "bpas pencere acki sistemleri|bpas.com.tr",
+    "slug": "bpas-pencere-acki-sistemleri",
+    "name": "Bpas Pencere Açkı Sistemleri",
+    "sector": "construction",
+    "province": "İstanbul",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "burak aluminyum|burak.com.tr",
+    "slug": "burak-aluminyum",
+    "name": "Burak Alüminyum",
+    "sector": "construction",
+    "province": "Kırklareli",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "dam celik|damcelik.com.tr",
+    "slug": "dam-celik",
+    "name": "Dam Çelik",
+    "sector": "doors",
+    "province": "Aksaray",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "bypergo|bypergo.com",
+    "slug": "bypergo",
+    "name": "Bypergo",
+    "sector": "outdoor",
+    "province": "İstanbul",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "fair mekanik|fairmekanik.com",
+    "slug": "fair-mekanik",
+    "name": "Fair Mekanik",
+    "sector": "industrialKitchen",
+    "province": "Ankara",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "cagdas metal|cagdasmetal.com.tr",
+    "slug": "cagdas-metal",
+    "name": "Çağdaş Metal",
+    "sector": "machinery",
+    "province": "Eskişehir",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "canas makina|canasmakina.com",
+    "slug": "canas-makina",
+    "name": "Canas Makina",
+    "sector": "machinery",
+    "province": "Bursa",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "desa plastik|desapvc.com.tr",
+    "slug": "desa-plastik",
+    "name": "Desa Plastik",
+    "sector": "doors",
+    "province": "İstanbul",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "burtek kayis|burtekkayis.com",
+    "slug": "burtek-kayis",
+    "name": "Burtek Kayış",
+    "sector": "machinery",
+    "province": "Bursa",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "omak ev gerecleri · decobella|decobella.com.tr",
+    "slug": "omak-ev-gerecleri-decobella",
+    "name": "Omak Ev Gereçleri · Decobella",
+    "sector": "plastic",
+    "province": "Ankara",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "troya plastik · toka deposu|troyaplastik.com.tr",
+    "slug": "troya-plastik-toka-deposu",
+    "name": "Troya Plastik · Toka Deposu",
+    "sector": "plastic",
+    "province": "Manisa",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "kavsan plastik · zucci|kavsan.com",
+    "slug": "kavsan-plastik-zucci",
+    "name": "Kavsan Plastik · Zucci",
+    "sector": "plastic",
+    "province": "İstanbul",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "albayrak peyzaj|albayrakpeyzaj.com",
+    "slug": "albayrak-peyzaj",
+    "name": "Albayrak Peyzaj",
+    "sector": "architectureEngineering",
+    "province": "İzmir",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "rengin mimarlik|renginmimarlik.com",
+    "slug": "rengin-mimarlik",
+    "name": "Rengin Mimarlık",
+    "sector": "architectureEngineering",
+    "province": "Mersin",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "salihoglu ahsap · sas door|salihogluahsap.com",
+    "slug": "salihoglu-ahsap-sas-door",
+    "name": "Salihoğlu Ahşap · Sas Door",
+    "sector": "doors",
+    "province": "Sakarya",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "nehir lojistik|nehirlojistik.com.tr",
+    "slug": "nehir-lojistik",
+    "name": "Nehir Lojistik",
+    "sector": "logistics",
+    "province": "Gaziantep",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "tufan lojistik|tufanlojistik.com.tr",
+    "slug": "tufan-lojistik",
+    "name": "Tufan Lojistik",
+    "sector": "logistics",
+    "province": "Gaziantep",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "ayan ambulans|ayanambulans.com",
+    "slug": "ayan-ambulans",
+    "name": "Ayan Ambulans",
+    "sector": "healthMedical",
+    "province": "Ankara",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "cyg bilisim|cygbilisim.net",
+    "slug": "cyg-bilisim",
+    "name": "Cyg Bilişim",
+    "sector": "informationTechnology",
+    "province": "Kırıkkale",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "m&a yazilim|mayazilim.com",
+    "slug": "m-a-yazilim",
+    "name": "M&A Yazılım",
+    "sector": "informationTechnology",
+    "province": "İstanbul",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "hattat yazilim|hattatyazilim.com.tr",
+    "slug": "hattat-yazilim",
+    "name": "Hattat Yazılım",
+    "sector": "informationTechnology",
+    "province": "Kayseri",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "evsa ev tekstil|evsa.com.tr",
+    "slug": "evsa-ev-tekstil",
+    "name": "Evsa Ev Tekstil",
+    "sector": "textile",
+    "province": "Denizli",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "6k medikal|6kmedikal.com",
+    "slug": "6k-medikal",
+    "name": "6k Medikal",
+    "sector": "healthMedical",
+    "province": "Ankara",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "soni teknoloji elektrik ve aydinlatma|soniteknoloji.com",
+    "slug": "soni-teknoloji-elektrik-ve-aydinlatma",
+    "name": "Soni Teknoloji Elektrik Ve Aydınlatma",
+    "sector": "lighting",
+    "province": "Bursa",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "arc sut ve sut urunleri|arcsut.com.tr",
+    "slug": "arc-sut-ve-sut-urunleri",
+    "name": "Arc Süt Ve Süt Ürünleri",
+    "sector": "food",
+    "province": "Konya",
     "indexable": true,
     "reason": ""
   }
