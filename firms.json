@@ -72509,5 +72509,225 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://mesarch.studio/img/sant-siva-2.webp"
+  },
+  {
+    "name": "Bezsan Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB Mah. Mehmet Feridun Alpat Cad. No:21, Honaz, Denizli",
+    "phone": "+90 258 290 81 60",
+    "email": "info@bezsan.com",
+    "website": "https://bezsan.com/",
+    "services": {
+      "tr": "Dokuma kumaş, iplik büküm ve haşıl üretimi.",
+      "en": "Woven fabrics, yarn twisting and sizing.",
+      "sr": "Proizvodnja tkanina, uvijanje pređe i šlihtovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bezsan.com/wp-content/uploads/2026/07/Anasayfa-Hakkimizda2-1024x575.jpg"
+  },
+  {
+    "name": "Özgü Kumaş · Çağdaş Dokuma",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "İstanbul",
+    "district": "Bahçelievler",
+    "location": "Yenibosna Merkez Mah. 1. Asena Sok. Karat34 Sitesi D Blok No:62, Bahçelievler, İstanbul",
+    "phone": "+90 212 483 52 00",
+    "email": "info@ozgukumas.com",
+    "website": "https://www.ozgukumas.com/",
+    "services": {
+      "tr": "Moda ve teknik dokuma kumaş üretimi ve ihracatı; Denizli üretim tesisi.",
+      "en": "Fashion and technical woven fabric production and export, with Denizli manufacturing.",
+      "sr": "Proizvodnja i izvoz modnih i tehničkih tkanina, proizvodni pogon u Denizliju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozgukumas.com/images/uploads/uretim1.jpeg"
+  },
+  {
+    "name": "Rateks Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Merkezefendi",
+    "location": "Bozburun Mah. 7050 Sok. No:3, Merkezefendi, Denizli",
+    "phone": "+90 258 371 34 35",
+    "email": "sales@goldstarteks.com",
+    "website": "https://rateks.com.tr/",
+    "services": {
+      "tr": "Ev tekstili, dokuma, konfeksiyon, nakış, iplik boyama ve baskı.",
+      "en": "Home textiles, weaving, garment production, embroidery, yarn dyeing and printing.",
+      "sr": "Kućni tekstil, tkanje, konfekcija, vez, bojenje pređe i štampa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://rateks.com.tr/storage/129/Ekran-Resmi-2021-04-05-13.55.41.jpg"
+  },
+  {
+    "name": "Denbassan Baskı Boya",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB 1. Kısım, Fahri Karaca Cad. No:2/1, Honaz, Denizli",
+    "phone": "+90 258 269 17 77",
+    "email": "",
+    "website": "https://denbassan.com/",
+    "services": {
+      "tr": "Kumaş ön terbiye, baskı, boyama ve apre hizmetleri.",
+      "en": "Fabric pretreatment, printing, dyeing and finishing services.",
+      "sr": "Predobrada, štampa, bojenje i dorada tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://denbassan.com/public/upload/fabrika26482654927.webp"
+  },
+  {
+    "name": "Deniz Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Organize Sanayi Bölgesi 1. Kısım, Nevzat Koru Cad. No:3, Honaz, Denizli",
+    "phone": "+90 258 269 24 33",
+    "email": "pazarlama@deniztekstil.com.tr",
+    "website": "https://www.deniztekstil.com.tr/",
+    "services": {
+      "tr": "İplik, örme, boyama, baskı ve konfeksiyon üretimi.",
+      "en": "Yarn, knitting, dyeing, printing and garment manufacturing.",
+      "sr": "Proizvodnja pređe, pletenje, bojenje, štampa i konfekcija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.deniztekstil.com.tr/resimler/baslik/1-1-1615310653.660501.jpg"
+  },
+  {
+    "name": "Ebrar Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Denizli OSB Mah. Hüsnü Örnek Cad. No:21, Honaz, Denizli",
+    "phone": "+90 258 269 30 30",
+    "email": "",
+    "website": "https://www.ebrartekstil.com/",
+    "services": {
+      "tr": "Pamuk ve karışımlı dokuma kumaş üretimi, koleksiyon geliştirme.",
+      "en": "Cotton and blended woven fabric production and collection development.",
+      "sr": "Proizvodnja pamučnih i mešanih tkanina i razvoj kolekcija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ebrartekstil.com/src/img/about-factory.webp"
+  },
+  {
+    "name": "Doruk Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Organize Sanayi Bölgesi Feridun Alpat Cad. No:13, Honaz, Denizli",
+    "phone": "+90 258 269 18 01",
+    "email": "info@doruktextile.com",
+    "website": "https://www.doruktextile.com/",
+    "services": {
+      "tr": "Bambu ve pamuklu havlu, otel havlusu ve pike üretimi.",
+      "en": "Manufacture of bamboo and cotton towels, hotel towels and pique blankets.",
+      "sr": "Proizvodnja bambusovih i pamučnih peškira, hotelskih peškira i pike prekrivača."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.doruktextile.com/upload/manset/doruktekstil1.jpg"
+  },
+  {
+    "name": "Fiesta Tekstil",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Pamukkale",
+    "location": "Pınarkent, Cafer Sadık Abalıoğlu Blv. No:91 İç Kapı No:1, Pamukkale, Denizli",
+    "phone": "+90 258 372 19 41",
+    "email": "info@fiestatekstil.com.tr",
+    "website": "https://www.fiestatekstil.com.tr/",
+    "services": {
+      "tr": "Havlu, bornoz, aile setleri ve banyo tekstili.",
+      "en": "Towels, bathrobes, family sets and bathroom textiles.",
+      "sr": "Peškiri, bade mantili, porodični kompleti i tekstil za kupatilo."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.fiestatekstil.com.tr/textileimages/havlu_slide_01.jpg"
+  },
+  {
+    "name": "Afyon Tekstil Boyama",
+    "sector": "Tekstil ve Giyim",
+    "sector_en": "Textiles & Clothing",
+    "sector_sr": "Tekstil i odeća (textile)",
+    "province": "Denizli",
+    "district": "Honaz",
+    "location": "Organize Sanayi Bölgesi 2. Kısım No:7, Honaz, Denizli",
+    "phone": "+90 258 269 11 59",
+    "email": "",
+    "website": "https://afyontekstil.com.tr/",
+    "services": {
+      "tr": "Tekstil boyama ve kumaş terbiye hizmetleri.",
+      "en": "Textile dyeing and fabric finishing services.",
+      "sr": "Bojenje tekstila i dorada tkanina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://afyontekstil.com.tr/wp-content/themes/afyon-tekstil-boyama-v2/assets/images/kurumsal-1.jpg"
+  },
+  {
+    "name": "Doğsan",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "Trabzon",
+    "district": "Ortahisar",
+    "location": "Yalıncak, Rize Cad. No:151, Ortahisar, Trabzon",
+    "phone": "+90 462 334 06 90",
+    "email": "info@dogsan.com.tr",
+    "website": "https://dogsan.com.tr/",
+    "services": {
+      "tr": "Cerrahi sütür, hemostat ve ilgili tıbbi malzemelerin üretimi.",
+      "en": "Manufacture of surgical sutures, hemostats and related medical supplies.",
+      "sr": "Proizvodnja hirurških konaca, hemostatika i medicinskog materijala."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://dogsan.com.tr/wp-content/uploads/2026/05/dogsan-trabzon-324-scaled.jpg"
+  },
+  {
+    "name": "HB Lux Teknoloji",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Yenimahalle",
+    "location": "İvedik OSB Mah. Havalandırmacılar Cad. No:70, Yenimahalle, Ankara",
+    "phone": "+90 507 257 03 08",
+    "email": "info@hb-lux.com",
+    "website": "https://www.hb-lux.com/",
+    "services": {
+      "tr": "İç ve dış mekân LED armatür, cephe ve peyzaj aydınlatma ürünleri tasarımı ve üretimi.",
+      "en": "Design and manufacture of indoor and outdoor LED luminaires, facade and landscape lighting.",
+      "sr": "Projektovanje i proizvodnja unutrašnjih i spoljašnjih LED svetiljki, fasadne i pejzažne rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.hb-lux.com/wp-content/uploads/2022/08/cnc1.jpg"
   }
 ]
