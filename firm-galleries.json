@@ -87108,16 +87108,6 @@
       }
     ]
   },
-  "itt logistics|itt.com.tr": {
-    "kind": "project",
-    "source": "https://www.itt.com.tr/",
-    "photos": [
-      {
-        "src": "https://www.itt.com.tr/assets/images/mask-showcase/itt-logistics-anasayfa-4.jpg",
-        "source": "https://www.itt.com.tr/"
-      }
-    ]
-  },
   "maxlog logistics|maxlog.com.tr": {
     "kind": "project",
     "source": "https://maxlog.com.tr/galeri/",
