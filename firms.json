@@ -73249,5 +73249,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://ankyrareklam.com.tr/images/slide3.jpg"
+  },
+  {
+    "name": "MSM Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Ankara",
+    "district": "Sincan",
+    "location": "Başkent OSB, 20. Cad. No:4, Malıköy, Sincan, Ankara",
+    "phone": "+90 312 354 97 84",
+    "email": "info@msmaydinlatma.com.tr",
+    "website": "https://www.msmaydinlatma.com.tr/",
+    "services": {
+      "tr": "Dış mekân, sokak, peyzaj ve özel iç mekân aydınlatma armatürleri üretimi.",
+      "en": "Production of outdoor, street, landscape and custom indoor lighting fixtures.",
+      "sr": "Proizvodnja spoljne, ulične, pejzažne i posebne unutrašnje rasvete."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.msmaydinlatma.com.tr/wp-content/uploads/2022/11/40-scaled-e1667457180182.jpg"
+  },
+  {
+    "name": "Ekaldes Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Kocaeli",
+    "district": "İzmit",
+    "location": "Sanayi Mah. Kuru Sok. No:2, İzmit, Kocaeli",
+    "phone": "+90 262 325 84 74",
+    "email": "info@ekaldes.com.tr",
+    "website": "https://ekaldes.com/",
+    "services": {
+      "tr": "Kent, sokak ve dekoratif dış mekân aydınlatma çözümleri.",
+      "en": "Urban, street and decorative outdoor lighting solutions.",
+      "sr": "Rešenja za gradsku, uličnu i dekorativnu spoljnu rasvetu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ekaldes.com/wp-content/uploads/2025/12/ONE-CIKARILAN-6.webp"
+  },
+  {
+    "name": "Arge Light",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Ataşehir",
+    "location": "Aşık Veysel Mah. 3056. Sok. No:74, Ataşehir, İstanbul",
+    "phone": "+90 216 573 08 07",
+    "email": "info@argelight.com",
+    "website": "https://argelight.com/",
+    "services": {
+      "tr": "İç ve dış mekân, endüstriyel ve dekoratif LED aydınlatma çözümleri.",
+      "en": "Indoor, outdoor, industrial and decorative LED lighting solutions.",
+      "sr": "Rešenja za unutrašnju, spoljnu, industrijsku i dekorativnu LED rasvetu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://argelight.com/arge/wp-content/uploads/2018/04/ottomare2.png"
+  },
+  {
+    "name": "İkom Bilişim",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Ümraniye",
+    "location": "Fatih Sultan Mehmet Mah. Poligon Cad. No:8/C, Buyaka 2 Sitesi Kule 3/89, Ümraniye, İstanbul",
+    "phone": "+90 216 514 77 70",
+    "email": "info@ikombilisim.com",
+    "website": "https://ikombilisim.com/",
+    "services": {
+      "tr": "Otomatik sayaç okuma sistemleri, modem ve ölçüm elektroniği üretimi.",
+      "en": "Automatic meter reading systems, modem and measurement electronics production.",
+      "sr": "Automatsko očitavanje brojila, proizvodnja modema i merne elektronike."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ikombilisim.com/img/hizmetler/ikom3.jpg"
+  },
+  {
+    "name": "Letta Teknoloji",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "Kocaeli",
+    "district": "Gebze",
+    "location": "Bilişim Vadisi Teknopark, Muallim Mah. Deniz Cad. No:143/5, A7 Blok No:12/13/14, Gebze, Kocaeli",
+    "phone": "+90 262 641 20 20",
+    "email": "info@letta.com.tr",
+    "website": "https://letta.com.tr/",
+    "services": {
+      "tr": "Elektronik ürün geliştirme, SMD dizgi ve otomat yönetim çözümleri.",
+      "en": "Electronic product development, SMD assembly and vending machine management solutions.",
+      "sr": "Razvoj elektronskih proizvoda, SMD montaža i upravljanje prodajnim automatima."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://letta.com.tr/sunum/slide-06-1.png"
+  },
+  {
+    "name": "Sanova Ofis Mobilyaları",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Kayseri OSB Mah. 10. Cad. No:41, Melikgazi, Kayseri",
+    "phone": "+90 352 321 46 40",
+    "email": "info@sanovaoffice.com",
+    "website": "https://sanovaoffice.com/",
+    "services": {
+      "tr": "Ofis koltukları, konferans oturma grupları ve ofis mobilya çözümleri.",
+      "en": "Office chairs, conference seating and office furniture solutions.",
+      "sr": "Kancelarijske stolice, konferencijska sedišta i rešenja za kancelarijski nameštaj."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sanovaoffice.com/Uploads/twufGlu935.jpg"
+  },
+  {
+    "name": "Özyurt Yapı Elemanları",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Kayseri OSB Mah. 16. Cad. No:48, Melikgazi, Kayseri",
+    "phone": "+90 352 321 12 43",
+    "email": "yapielemanlari@ozyurtas.com",
+    "website": "https://ozyurtas.com/",
+    "services": {
+      "tr": "Beton parke taşı, bordür, bims ve prefabrik yapı elemanları üretimi.",
+      "en": "Production of concrete pavers, curbs, pumice blocks and precast building elements.",
+      "sr": "Proizvodnja betonskih ploča, ivičnjaka, blokova od plovućca i montažnih građevinskih elemenata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozyurtas.com/uploads/slider/zyurt_slider_11.jpg"
+  },
+  {
+    "name": "Tocsan · Han Fasteners",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "OSB 6. Cad. No:30, Melikgazi, Kayseri",
+    "phone": "+90 352 321 16 60",
+    "email": "info@tocsan.com",
+    "website": "https://hanfasteners.com/",
+    "services": {
+      "tr": "Cıvata, somun, saplama ve özel bağlantı parçaları üretimi; soğuk şekillendirme ve talaşlı imalat.",
+      "en": "Production of bolts, nuts, studs and customized fasteners; cold forming and machining.",
+      "sr": "Proizvodnja vijaka, matica, svornjaka i posebnih spojnih elemenata; hladno oblikovanje i mašinska obrada."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://hanfasteners.com/depo/_0002_uretim_xMzA.jpg"
   }
 ]
