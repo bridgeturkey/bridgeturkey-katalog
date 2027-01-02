@@ -72829,5 +72829,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.turkuazsaglik.com.tr/img/uretim-hero.jpg"
+  },
+  {
+    "name": "Metronak Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Yenimahalle İsmet İnönü Bulv. Klas Plaza A Blok No:70 Kat:2, Akdeniz, Mersin",
+    "phone": "+90 324 239 25 25",
+    "email": "info@metronak.com.tr",
+    "website": "https://www.metronak.com.tr/",
+    "services": {
+      "tr": "Yurt içi ve uluslararası karayolu, frigorifik, parsiyel ve proje taşımacılığı.",
+      "en": "Domestic and international road, refrigerated, partial-load and project freight transport.",
+      "sr": "Domaći i međunarodni drumski, hladnjački, zbirni i projektni transport."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.metronak.com.tr/wp-content/uploads/metronak-44.webp"
+  },
+  {
+    "name": "Paksan Makina",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Bilecik",
+    "district": "Osmaneli",
+    "location": "Selimiye OSB Mah. Selimiye Cad. No:10/1 İç Kapı No:1, Osmaneli, Bilecik",
+    "phone": "+90 228 202 02 00",
+    "email": "paksanmakina@paksan.com.tr",
+    "website": "https://paksan.com.tr/",
+    "services": {
+      "tr": "Otomotiv, hidrolik ve tarım makineleri için talaşlı imalat, seri üretim ve prototip.",
+      "en": "Machining, series production and prototypes for automotive, hydraulics and agricultural machinery.",
+      "sr": "Mašinska obrada, serijska proizvodnja i prototipovi za automobilsku industriju, hidrauliku i poljoprivredne mašine."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://paksan.com.tr/img/uretim/uretim1-1.png"
+  },
+  {
+    "name": "Renk Label",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Manisa",
+    "district": "Yunusemre",
+    "location": "Güzelyurt Mah. Orta Ölçekli Sanayi Bölgesi 5762 Sok. No:2, Yunusemre, Manisa",
+    "phone": "+90 236 232 17 17",
+    "email": "info@renklabel.com",
+    "website": "https://renklabel.com/",
+    "services": {
+      "tr": "Endüstriyel etiket, dijital ve serigrafi baskı, lazer markalama ve levha çözümleri.",
+      "en": "Industrial labels, digital and screen printing, laser marking and signage.",
+      "sr": "Industrijske etikete, digitalna i sito štampa, lasersko obeležavanje i table."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://renklabel.com/uploads/content/renklabel-762640ca.jpg"
+  },
+  {
+    "name": "Keskinkaya Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "İstanbul",
+    "district": "Küçükçekmece",
+    "location": "İkitelli OSB Mah. Marmara Sanayi Sitesi I Blok No:2, Küçükçekmece, İstanbul",
+    "phone": "+90 212 494 34 50",
+    "email": "info@keskinkaya.com.tr",
+    "website": "https://keskinkaya.com.tr/",
+    "services": {
+      "tr": "Tereyağı, krema, peynir ve süt tozu üretimi ve toptan tedariki.",
+      "en": "Production and wholesale supply of butter, cream, cheese and milk powder.",
+      "sr": "Proizvodnja i veleprodaja maslaca, pavlake, sira i mleka u prahu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://keskinkaya.com.tr/assets/img/urun/dogal-tereyagi-1.webp"
+  },
+  {
+    "name": "Marasta Dondurma",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Kahramanmaraş",
+    "district": "Dulkadiroğlu",
+    "location": "İstasyon Mah. 78014 Sok. No:23/A, Dulkadiroğlu, Kahramanmaraş",
+    "phone": "+90 344 237 77 70",
+    "email": "marastadondurma@hotmail.com",
+    "website": "https://marasta.com.tr/",
+    "services": {
+      "tr": "Maraş dondurması ve farklı aromalı dondurma ürünleri.",
+      "en": "Maraş ice cream and a range of flavoured ice cream products.",
+      "sr": "Maraš sladoled i sladoledi različitih ukusa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://marasta.com.tr/images/kampanya/limonlu-resimJS-7.png"
+  },
+  {
+    "name": "Most İdea Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Bahçeşehir 1. Kısım Mah. Fırat 1 Cad. Bahçecity’s Residence K13, Başakşehir, İstanbul",
+    "phone": "+90 212 909 19 04",
+    "email": "info@mostidea.com.tr",
+    "website": "https://mostidea.com.tr/",
+    "services": {
+      "tr": "Özel yazılım, mobil uygulama, kurumsal web ve ERP entegrasyon çözümleri.",
+      "en": "Custom software, mobile apps, corporate websites and ERP integration solutions.",
+      "sr": "Softver po meri, mobilne aplikacije, poslovni veb sajtovi i ERP integracija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mostidea.com.tr/assets/img/case-studies/rixos-bonus-hotel-market.webp"
+  },
+  {
+    "name": "Railport",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Kocaeli",
+    "district": "Kartepe",
+    "location": "Sarımeşe Mah. Kırlalesi Sok. No:17/5, Kartepe, Kocaeli",
+    "phone": "+90 262 305 13 05",
+    "email": "info@railport.com.tr",
+    "website": "https://railport.com.tr/",
+    "services": {
+      "tr": "Demiryolu ve karayolu entegre intermodal terminal, konteyner elleçleme ve depolama.",
+      "en": "Rail and road intermodal terminal, container handling and warehousing.",
+      "sr": "Intermodalni železnički i drumski terminal, manipulacija kontejnerima i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://railport.com.tr/_next/static/media/mega-menu.f97eecef.jpg"
   }
 ]

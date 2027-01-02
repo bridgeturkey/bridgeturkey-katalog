@@ -85567,5 +85567,147 @@
         "source": "https://www.turkuazsaglik.com.tr/#uretim"
       }
     ]
+  },
+  "metronak lojistik|metronak.com.tr": {
+    "kind": "project",
+    "source": "https://www.metronak.com.tr/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://www.metronak.com.tr/wp-content/uploads/metronak-44.webp",
+        "source": "https://www.metronak.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.metronak.com.tr/wp-content/uploads/metronak-13.webp",
+        "source": "https://www.metronak.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.metronak.com.tr/wp-content/uploads/metronak-27.webp",
+        "source": "https://www.metronak.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.metronak.com.tr/wp-content/uploads/metronak-23.webp",
+        "source": "https://www.metronak.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.metronak.com.tr/wp-content/uploads/metronak-2.webp",
+        "source": "https://www.metronak.com.tr/foto-galeri/"
+      },
+      {
+        "src": "https://www.metronak.com.tr/wp-content/uploads/metronak-16.webp",
+        "source": "https://www.metronak.com.tr/foto-galeri/"
+      }
+    ]
+  },
+  "paksan makina|paksan.com.tr": {
+    "kind": "factory",
+    "source": "https://paksan.com.tr/uretim.html",
+    "photos": [
+      {
+        "src": "https://paksan.com.tr/img/uretim/uretim1-1.png",
+        "source": "https://paksan.com.tr/uretim.html"
+      },
+      {
+        "src": "https://paksan.com.tr/img/uretim/porya1.png",
+        "source": "https://paksan.com.tr/uretim.html"
+      },
+      {
+        "src": "https://paksan.com.tr/img/uretim/robo1.png",
+        "source": "https://paksan.com.tr/uretim.html"
+      },
+      {
+        "src": "https://paksan.com.tr/img/uretim/akson1.png",
+        "source": "https://paksan.com.tr/uretim.html"
+      },
+      {
+        "src": "https://paksan.com.tr/img/uretim/yikama1.png",
+        "source": "https://paksan.com.tr/uretim.html"
+      },
+      {
+        "src": "https://paksan.com.tr/img/uretim/ta1.png",
+        "source": "https://paksan.com.tr/uretim.html"
+      }
+    ]
+  },
+  "renk label|renklabel.com": {
+    "kind": "factory",
+    "source": "https://renklabel.com/",
+    "photos": [
+      {
+        "src": "https://renklabel.com/uploads/content/renklabel-762640ca.jpg",
+        "source": "https://renklabel.com/"
+      },
+      {
+        "src": "https://renklabel.com/uploads/content/renklabel-712ac980.jpg",
+        "source": "https://renklabel.com/"
+      }
+    ]
+  },
+  "keskinkaya gida|keskinkaya.com.tr": {
+    "kind": "product",
+    "source": "https://keskinkaya.com.tr/",
+    "photos": [
+      {
+        "src": "https://keskinkaya.com.tr/assets/img/urun/dogal-tereyagi-1.webp",
+        "source": "https://keskinkaya.com.tr/"
+      },
+      {
+        "src": "https://keskinkaya.com.tr/assets/img/urun/iskenderlik-tereyagi-1.webp",
+        "source": "https://keskinkaya.com.tr/"
+      },
+      {
+        "src": "https://keskinkaya.com.tr/assets/img/urun/krema.webp",
+        "source": "https://keskinkaya.com.tr/"
+      },
+      {
+        "src": "https://keskinkaya.com.tr/assets/img/urun/sut-tozu.webp",
+        "source": "https://keskinkaya.com.tr/"
+      },
+      {
+        "src": "https://keskinkaya.com.tr/assets/img/urun/misstera-1.webp",
+        "source": "https://keskinkaya.com.tr/"
+      },
+      {
+        "src": "https://keskinkaya.com.tr/assets/img/urun/doyum-1.webp",
+        "source": "https://keskinkaya.com.tr/"
+      }
+    ]
+  },
+  "marasta dondurma|marasta.com.tr": {
+    "kind": "product",
+    "source": "https://marasta.com.tr/",
+    "photos": [
+      {
+        "src": "https://marasta.com.tr/images/kampanya/limonlu-resimJS-7.png",
+        "source": "https://marasta.com.tr/"
+      },
+      {
+        "src": "https://marasta.com.tr/images/kampanya/urmudutlu-resimJS-8.jpg",
+        "source": "https://marasta.com.tr/"
+      },
+      {
+        "src": "https://marasta.com.tr/images/kampanya/sade-portakal2-resimJS-6.png",
+        "source": "https://marasta.com.tr/"
+      }
+    ]
+  },
+  "most idea yazilim|mostidea.com.tr": {
+    "kind": "project",
+    "source": "https://mostidea.com.tr/projeler/rixos",
+    "photos": [
+      {
+        "src": "https://mostidea.com.tr/assets/img/case-studies/rixos-bonus-hotel-market.webp",
+        "source": "https://mostidea.com.tr/projeler/rixos"
+      }
+    ]
+  },
+  "railport|railport.com.tr": {
+    "kind": "project",
+    "source": "https://railport.com.tr/",
+    "photos": [
+      {
+        "src": "https://railport.com.tr/_next/static/media/mega-menu.f97eecef.jpg",
+        "source": "https://railport.com.tr/"
+      }
+    ]
   }
 }
