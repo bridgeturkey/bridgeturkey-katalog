@@ -85905,5 +85905,151 @@
         "source": "https://www.otat.com.tr/urunler/taze-peynir/"
       }
     ]
+  },
+  "tekay|tekay.com.tr": {
+    "kind": "product",
+    "source": "https://tekay.com.tr/",
+    "photos": [
+      {
+        "src": "https://tekay.com.tr/yuklemeler/2020/03/isilislem.jpg",
+        "source": "https://tekay.com.tr/"
+      },
+      {
+        "src": "https://tekay.com.tr/yuklemeler/2020/04/U_Civata-1-600x400.jpg",
+        "source": "https://tekay.com.tr/"
+      }
+    ]
+  },
+  "trakya dokum|trakyadokum.com.tr": {
+    "kind": "product",
+    "source": "https://trakyadokum.com.tr/",
+    "photos": [
+      {
+        "src": "https://trakyadokum.com.tr/assets/img/slider/homeSlider1.jpg",
+        "source": "https://trakyadokum.com.tr/"
+      },
+      {
+        "src": "https://trakyadokum.com.tr/assets/img/slider/homeSlider3.png",
+        "source": "https://trakyadokum.com.tr/"
+      }
+    ]
+  },
+  "tri-wall turkiye|tri-wall.com.tr": {
+    "kind": "product",
+    "source": "https://tri-wall.com.tr/galeri.asp",
+    "photos": [
+      {
+        "src": "https://tri-wall.com.tr/images/galeri/1a.jpg",
+        "source": "https://tri-wall.com.tr/galeri.asp"
+      },
+      {
+        "src": "https://tri-wall.com.tr/images/galeri/2a.jpg",
+        "source": "https://tri-wall.com.tr/galeri.asp"
+      },
+      {
+        "src": "https://tri-wall.com.tr/images/galeri/3a.jpg",
+        "source": "https://tri-wall.com.tr/galeri.asp"
+      },
+      {
+        "src": "https://tri-wall.com.tr/images/galeri/4a.jpg",
+        "source": "https://tri-wall.com.tr/galeri.asp"
+      },
+      {
+        "src": "https://tri-wall.com.tr/images/galeri/15a.jpg",
+        "source": "https://tri-wall.com.tr/galeri.asp"
+      },
+      {
+        "src": "https://tri-wall.com.tr/images/liftvan_1_b.jpg",
+        "source": "https://tri-wall.com.tr/galeri.asp"
+      }
+    ]
+  },
+  "deha reklam|deha.com.tr": {
+    "kind": "product",
+    "source": "https://www.deha.com.tr/kurumsal/uretim-tesislerimiz/",
+    "photos": [
+      {
+        "src": "https://www.deha.com.tr/wp-content/uploads/2024/05/sevkiyat-web.jpg",
+        "source": "https://www.deha.com.tr/kurumsal/uretim-tesislerimiz/"
+      },
+      {
+        "src": "https://www.deha.com.tr/wp-content/uploads/2024/05/dijital-reklam.jpg",
+        "source": "https://www.deha.com.tr/kurumsal/uretim-tesislerimiz/"
+      },
+      {
+        "src": "https://www.deha.com.tr/wp-content/uploads/2024/05/dograma.jpg",
+        "source": "https://www.deha.com.tr/kurumsal/uretim-tesislerimiz/"
+      },
+      {
+        "src": "https://www.deha.com.tr/wp-content/uploads/2024/05/folyo-kesim-1.jpg",
+        "source": "https://www.deha.com.tr/kurumsal/uretim-tesislerimiz/"
+      },
+      {
+        "src": "https://www.deha.com.tr/wp-content/uploads/2024/05/folyo-cekimi-1024x715.jpg",
+        "source": "https://www.deha.com.tr/kurumsal/uretim-tesislerimiz/"
+      }
+    ]
+  },
+  "tar-sha lojistik|tar-sha.com": {
+    "kind": "project",
+    "source": "https://www.tar-sha.com/galeri",
+    "photos": [
+      {
+        "src": "https://www.tar-sha.com/assets/uploads/about/gallery/314_1.jpg",
+        "source": "https://www.tar-sha.com/galeri"
+      },
+      {
+        "src": "https://www.tar-sha.com/assets/uploads/about/gallery/185_11.jpg",
+        "source": "https://www.tar-sha.com/galeri"
+      },
+      {
+        "src": "https://www.tar-sha.com/assets/uploads/about/gallery/295_1.jpg",
+        "source": "https://www.tar-sha.com/galeri"
+      },
+      {
+        "src": "https://www.tar-sha.com/assets/uploads/about/gallery/352_3.jpg",
+        "source": "https://www.tar-sha.com/galeri"
+      },
+      {
+        "src": "https://www.tar-sha.com/assets/uploads/about/gallery/586_8.jpg",
+        "source": "https://www.tar-sha.com/galeri"
+      },
+      {
+        "src": "https://www.tar-sha.com/assets/uploads/about/gallery/326_9.jpg",
+        "source": "https://www.tar-sha.com/galeri"
+      }
+    ]
+  },
+  "creamobile|creamobile.com": {
+    "kind": "product",
+    "source": "https://creamobile.com/tr/urunlerimiz/69/web-uygulama-gelistirme",
+    "photos": [
+      {
+        "src": "https://creamobile.com/uploads/data/images/mobilplusweb.png",
+        "source": "https://creamobile.com/tr/urunlerimiz/69/web-uygulama-gelistirme"
+      }
+    ]
+  },
+  "ankyra reklam|ankyrareklam.com.tr": {
+    "kind": "project",
+    "source": "https://ankyrareklam.com.tr/",
+    "photos": [
+      {
+        "src": "https://ankyrareklam.com.tr/images/slide3.jpg",
+        "source": "https://ankyrareklam.com.tr/"
+      },
+      {
+        "src": "https://ankyrareklam.com.tr/images/slide4.jpg",
+        "source": "https://ankyrareklam.com.tr/"
+      },
+      {
+        "src": "https://ankyrareklam.com.tr/images/slide2.jpg",
+        "source": "https://ankyrareklam.com.tr/"
+      },
+      {
+        "src": "https://ankyrareklam.com.tr/images/slide1.jpg",
+        "source": "https://ankyrareklam.com.tr/"
+      }
+    ]
   }
 }

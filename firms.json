@@ -73129,5 +73129,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.otat.com.tr/Uploads/Large/firma-tanitim-MH4SG6MYEDyi.jpg"
+  },
+  {
+    "name": "Tekay",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Osmangazi Mah. Gazi Cad. No:3, Esenyurt, İstanbul",
+    "phone": "+90 212 689 13 13",
+    "email": "info@tekay.com.tr",
+    "website": "https://tekay.com.tr/",
+    "services": {
+      "tr": "Ticari araçlar için U cıvataları, makas burçları ve süspansiyon bağlantı parçaları.",
+      "en": "U-bolts, spring bushings and suspension fasteners for commercial vehicles.",
+      "sr": "U-vijci, čaure opruga i elementi vešanja za komercijalna vozila."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tekay.com.tr/yuklemeler/2020/03/isilislem.jpg"
+  },
+  {
+    "name": "Trakya Döküm",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "Kırklareli",
+    "district": "Lüleburgaz",
+    "location": "Yeni Mah. D-100 Karayolu Cad. 1. Yan Sok. No:3, Büyükkarıştıran OSB, Lüleburgaz, Kırklareli",
+    "phone": "+90 288 436 14 03",
+    "email": "info@trakyadokum.com.tr",
+    "website": "https://trakyadokum.com.tr/",
+    "services": {
+      "tr": "Demir döküm, talaşlı imalat, ısıl işlem ve yüzey kaplama.",
+      "en": "Iron casting, machining, heat treatment and surface coating.",
+      "sr": "Livenje gvožđa, mašinska obrada, termička obrada i površinska zaštita."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://trakyadokum.com.tr/assets/img/slider/homeSlider1.jpg"
+  },
+  {
+    "name": "Tri-Wall Türkiye",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Kocaeli",
+    "district": "Başiskele",
+    "location": "Yaylacık Mah. Kanalyolu Cad. No:81, Başiskele, Kocaeli",
+    "phone": "+90 262 349 66 67",
+    "email": "turkey.sales@tri-wall.com.tr",
+    "website": "https://tri-wall.com.tr/",
+    "services": {
+      "tr": "Endüstriyel oluklu mukavva ve özel tasarım taşıma ambalajları.",
+      "en": "Industrial corrugated cardboard and custom transport packaging.",
+      "sr": "Industrijski valoviti karton i transportna ambalaža po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tri-wall.com.tr/images/galeri/1a.jpg"
+  },
+  {
+    "name": "Deha Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "OSB 30. Cad. No:39, Melikgazi, Kayseri",
+    "phone": "+90 352 322 22 22",
+    "email": "deha@deha.com.tr",
+    "website": "https://www.deha.com.tr/",
+    "services": {
+      "tr": "Açık hava reklamcılığı, tabela, cephe giydirme ve yönlendirme sistemleri üretimi.",
+      "en": "Outdoor advertising, signage, facade cladding and wayfinding systems.",
+      "sr": "Spoljno oglašavanje, reklamne table, obloge fasada i sistemi usmeravanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.deha.com.tr/wp-content/uploads/2024/05/sevkiyat-web.jpg"
+  },
+  {
+    "name": "Tar-Sha Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "İşçi Blokları Mah. Muhsin Yazıcıoğlu Cad. No:57, Regnum Sky Tower Kat:20 D:77, Çankaya, Ankara",
+    "phone": "+90 312 354 59 01",
+    "email": "info@tar-sha.com",
+    "website": "https://www.tar-sha.com/",
+    "services": {
+      "tr": "Uluslararası kara, deniz, hava ve proje taşımacılığı, depolama.",
+      "en": "International road, sea, air and project logistics, warehousing.",
+      "sr": "Međunarodni drumski, pomorski i avionski transport, projektna logistika i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tar-sha.com/assets/uploads/about/gallery/314_1.jpg"
+  },
+  {
+    "name": "Creamobile",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Mersin",
+    "district": "Yenişehir",
+    "location": "Çiftlikköy Mah. Mersin Üniversitesi Teknopark No:35A/B3-B4, Yenişehir, Mersin",
+    "phone": "+90 850 885 17 99",
+    "email": "info@creamobile.com",
+    "website": "https://creamobile.com/",
+    "services": {
+      "tr": "Mobil ve web yazılım geliştirme, iş süreçleri yazılımları ve IoT uygulamaları.",
+      "en": "Mobile and web software development, business process software and IoT applications.",
+      "sr": "Razvoj mobilnih i veb aplikacija, softver za poslovne procese i IoT aplikacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://creamobile.com/uploads/data/images/mobilplusweb.png"
+  },
+  {
+    "name": "Ankyra Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Ankara",
+    "district": "Mamak",
+    "location": "Kayaş Mah. 19 Mayıs Bulvarı No:693, Mamak, Ankara",
+    "phone": "+90 312 372 79 38",
+    "email": "ankyra@ankyrareklam.com.tr",
+    "website": "https://ankyrareklam.com.tr/",
+    "services": {
+      "tr": "Tabela, totem, açık hava reklam alanları, dijital baskı ve cephe uygulamaları.",
+      "en": "Signs, totems, outdoor advertising spaces, digital printing and facade applications.",
+      "sr": "Reklamne table, totemi, spoljni oglasni prostori, digitalna štampa i fasadne aplikacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ankyrareklam.com.tr/images/slide3.jpg"
   }
 ]
