@@ -72969,5 +72969,165 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://railport.com.tr/_next/static/media/mega-menu.f97eecef.jpg"
+  },
+  {
+    "name": "Şahince Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Işıktepe OSB, Platin Sok. No:4, Nilüfer, Bursa",
+    "phone": "+90 224 242 61 00",
+    "email": "sahince@sahince.com.tr",
+    "website": "https://sahince.com.tr/",
+    "services": {
+      "tr": "Otomotiv yan sanayi parçaları, pres, kalıp ve kaynaklı imalat.",
+      "en": "Automotive components, pressing, tooling and welded manufacturing.",
+      "sr": "Automobilske komponente, presovanje, alati i zavarena proizvodnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sahince.com.tr/wp-content/uploads/2023/04/2500tonhidrolikpres.jpg"
+  },
+  {
+    "name": "Şahinkul Makina",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş OSB, Ali Osman Sönmez Cad. No:9, Osmangazi, Bursa",
+    "phone": "+90 224 261 15 30",
+    "email": "sahinkulmakina@sahinkulmakina.com.tr",
+    "website": "https://sahinkulmakina.com.tr/",
+    "services": {
+      "tr": "Binek ve ticari araç parçaları, soğuk şekillendirme ve kaynaklı imalat.",
+      "en": "Passenger and commercial vehicle parts, cold forming and welded manufacturing.",
+      "sr": "Delovi za putnička i komercijalna vozila, hladno oblikovanje i zavarena proizvodnja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://sahinkulmakina.com.tr/assets/img/about-2.png"
+  },
+  {
+    "name": "Navimar Food",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Karaduvar Mah. Serbest Bölge 10. Cad. No:15, Akdeniz, Mersin",
+    "phone": "+90 324 232 66 90",
+    "email": "nvm@navimarfood.com",
+    "website": "https://navimarfood.com/",
+    "services": {
+      "tr": "Labne, mozzarella, hellim, kaşar ve diğer peynir çeşitleri üretimi.",
+      "en": "Production of labneh, mozzarella, halloumi, kashar and other cheeses.",
+      "sr": "Proizvodnja labneha, mocarele, halumija, kašara i drugih sireva."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://navimarfood.com/images/Slider_n_22.jpg"
+  },
+  {
+    "name": "Özışık Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Balıkesir",
+    "district": "Altıeylül",
+    "location": "Gümüşçeşme Mah. 158. Sok. No:86, Altıeylül, Balıkesir",
+    "phone": "+90 266 294 74 04",
+    "email": "info@ozisiksut.com.tr",
+    "website": "https://www.ozisiksut.tr/",
+    "services": {
+      "tr": "Geleneksel ve yöresel peynirler, tereyağı ve süt ürünleri üretimi.",
+      "en": "Traditional and regional cheeses, butter and dairy production.",
+      "sr": "Proizvodnja tradicionalnih i regionalnih sireva, maslaca i mlečnih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozisiksut.tr/wp-content/uploads/2021/11/slider-uretim.jpg"
+  },
+  {
+    "name": "Özkök Temel Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Ankara",
+    "district": "Kahramankazan",
+    "location": "Saray Mah. Gimat Depolama Alanı 99. Cad. No:12, Kahramankazan, Ankara",
+    "phone": "+90 312 815 21 55",
+    "email": "info@ozkoktemelgida.com.tr",
+    "website": "https://ozkoktemelgida.com.tr/",
+    "services": {
+      "tr": "Tereyağı ve sade yağ üretimi.",
+      "en": "Butter and clarified butter production.",
+      "sr": "Proizvodnja maslaca i prečišćenog maslaca."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://ozkoktemelgida.com.tr/images/tesisimiz/HM9A0899.jpg"
+  },
+  {
+    "name": "Lavinya Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Hatay",
+    "district": "Antakya",
+    "location": "Açıkdere Mah. Mobilyacılar Sitesi 2. Sok. No:11, Antakya, Hatay",
+    "phone": "+90 326 221 79 93",
+    "email": "info@lavinyamobilya.com",
+    "website": "https://www.lavinyamobilya.com/",
+    "services": {
+      "tr": "Koltuk, kanepe, köşe takımı ve yemek odası mobilyaları üretimi.",
+      "en": "Production of sofas, couches, corner sofas and dining room furniture.",
+      "sr": "Proizvodnja sofa, kauča, ugaonih garnitura i nameštaja za trpezarije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.lavinyamobilya.com/cms-uploads/2024/04/IMG_20240124_101900.jpg"
+  },
+  {
+    "name": "Mirel Süt",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Konya",
+    "district": "Ereğli",
+    "location": "Kargacı Mah. 5. Cad. No:8, Ereğli, Konya",
+    "phone": "+90 332 717 00 72",
+    "email": "info@mirelsut.com",
+    "website": "https://mirelsut.com/",
+    "services": {
+      "tr": "Süt tozu, peynir altı suyu tozu ve süt bileşenleri üretimi.",
+      "en": "Production of milk powder, whey powder and dairy ingredients.",
+      "sr": "Proizvodnja mleka u prahu, surutke u prahu i mlečnih sastojaka."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mirelsut.com/assets/uploads/media/m/image_7.webp"
+  },
+  {
+    "name": "Otat Gıda",
+    "sector": "Gıda ve İçecek",
+    "sector_en": "Food & Beverage",
+    "sector_sr": "Hrana i piće (food)",
+    "province": "Samsun",
+    "district": "Havza",
+    "location": "Değirmenüstü Mah. Yeni Cad. No:80, Havza, Samsun",
+    "phone": "+90 362 714 62 62",
+    "email": "otat@otat.com.tr",
+    "website": "https://www.otat.com.tr/",
+    "services": {
+      "tr": "Peynir, yoğurt, ayran, tereyağı ve dondurma üretimi.",
+      "en": "Production of cheese, yogurt, ayran, butter and ice cream.",
+      "sr": "Proizvodnja sira, jogurta, ajrana, maslaca i sladoleda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.otat.com.tr/Uploads/Large/firma-tanitim-MH4SG6MYEDyi.jpg"
   }
 ]
