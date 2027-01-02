@@ -72389,5 +72389,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://novirobotics.com/images/2023/11/08/programlama2.jpg"
+  },
+  {
+    "name": "Horasan Restorasyon",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Şanlıurfa",
+    "district": "Karaköprü",
+    "location": "Atakent Mah. Narlık Cad. No:64/A, Karaköprü, Şanlıurfa",
+    "phone": "+90 533 529 63 63",
+    "email": "info@horasanrestorasyon.com",
+    "website": "https://horasanrestorasyon.com/",
+    "services": {
+      "tr": "Tarihi yapı restorasyonu, rölöve, restitüsyon, cephe yenileme ve koruma uygulamaları.",
+      "en": "Historic building restoration, surveys, restitution, facade renovation and conservation.",
+      "sr": "Restauracija istorijskih objekata, snimanje, restitucija, obnova fasada i konzervacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://horasanrestorasyon.com/_astro/1.BQqVitEG.webp"
+  },
+  {
+    "name": "Anse Mimarlık ve Mühendislik",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "Ankara",
+    "district": "Çankaya",
+    "location": "Mustafa Kemal Mah. 2140 Cad. No:18/10, Demirler Plaza, Çankaya, Ankara",
+    "phone": "+90 312 219 41 22",
+    "email": "bilgi@anse.com.tr",
+    "website": "https://anse.com.tr/",
+    "services": {
+      "tr": "Mimarlık, mühendislik, inşaat, proje yönetimi ve danışmanlık.",
+      "en": "Architecture, engineering, construction, project management and consultancy.",
+      "sr": "Arhitektura, inženjering, izgradnja, upravljanje projektima i savetovanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://anse.com.tr/wp-content/uploads/2026/09/WhatsApp-Image-2023-04-01-at-15.01.48-1.jpeg"
+  },
+  {
+    "name": "Logex Lojistik",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Demirtaş Dumlupınar OSB Mah. Kasımpatı Sok. A Blok No:25/2E, Osmangazi, Bursa",
+    "phone": "+90 224 322 05 85",
+    "email": "sales@log-ex.com",
+    "website": "https://log-ex.com/",
+    "services": {
+      "tr": "Uluslararası ve yurt içi taşımacılık, depolama, tedarik zinciri yönetimi.",
+      "en": "International and domestic transport, warehousing and supply chain management.",
+      "sr": "Međunarodni i domaći transport, skladištenje i upravljanje lancem snabdevanja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://log-ex.com/tr/images/galeri/2/fg_b_01.jpg"
+  },
+  {
+    "name": "Üstünler Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İzmir",
+    "district": "Bornova",
+    "location": "Karacaoğlan Mah. 6170. Sok. No:8/5, Bornova, İzmir",
+    "phone": "+90 232 472 06 42",
+    "email": "ustunler@ustunlerreklam.com.tr",
+    "website": "https://www.ustunlerreklam.com.tr/",
+    "services": {
+      "tr": "Işıklı ve ışıksız tabelalar, kutu harf, totem ve dış mekân reklam uygulamaları.",
+      "en": "Illuminated and non-illuminated signage, channel letters, pylons and outdoor advertising.",
+      "sr": "Svetleće i nesvetleće reklame, 3D slova, reklamni stubovi i spoljno oglašavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ustunlerreklam.com.tr/wp-content/uploads/2026/01/ankastre-dunyasi.jpg"
+  },
+  {
+    "name": "Vata Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İstanbul",
+    "district": "Esenler",
+    "location": "Oruçreis Mah. Giyimkent 8. Sok. No:84A, Esenler, İstanbul",
+    "phone": "+90 212 506 30 26",
+    "email": "info@vatareklam.com.tr",
+    "website": "https://www.vatareklam.com.tr/",
+    "services": {
+      "tr": "Dijital baskı, filo araç kaplama, tabela ve cephe reklam uygulamaları.",
+      "en": "Digital printing, fleet vehicle wraps, signage and facade advertising.",
+      "sr": "Digitalna štampa, brendiranje voznih parkova, reklame i fasadno oglašavanje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.vatareklam.com.tr/upload/galeri/14.jpg"
+  },
+  {
+    "name": "Mes.arch",
+    "sector": "Mimarlık ve Mühendislik",
+    "sector_en": "Architecture & Engineering",
+    "sector_sr": "Arhitektura i inženjerstvo",
+    "province": "İstanbul",
+    "district": "",
+    "location": "İstanbul",
+    "phone": "+90 506 106 74 98",
+    "email": "mes.arch.tr@gmail.com",
+    "website": "https://mesarch.studio/",
+    "services": {
+      "tr": "İç mimari, teknik çizim, konut ve ticari mekân projeleri, uygulama danışmanlığı.",
+      "en": "Interior architecture, technical drawings, residential and commercial design, implementation consultancy.",
+      "sr": "Unutrašnja arhitektura, tehnički crteži, stambeni i poslovni projekti i savetovanje pri izvođenju."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mesarch.studio/img/sant-siva-2.webp"
   }
 ]
