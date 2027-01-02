@@ -86417,5 +86417,129 @@
         "source": "https://www.ozkardeslerbranda.com/detay/6096/fabrika-ici-bolme-fabrika-ara-bolme-brandasi"
       }
     ]
+  },
+  "kon-cak metal|koncakmetal.com": {
+    "kind": "project",
+    "source": "https://koncakmetal.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://koncakmetal.com/wp-content/uploads/2025/02/Kon-Cak-Metal-Isletme-3-scaled.jpg",
+        "source": "https://koncakmetal.com/foto-galeri/"
+      },
+      {
+        "src": "https://koncakmetal.com/wp-content/uploads/2025/02/Kon-Cak-Metal-Isletme-4-1-scaled.jpg",
+        "source": "https://koncakmetal.com/foto-galeri/"
+      },
+      {
+        "src": "https://koncakmetal.com/wp-content/uploads/2025/02/Kon-Cak-Metal-Isletme-5-scaled.jpg",
+        "source": "https://koncakmetal.com/foto-galeri/"
+      }
+    ]
+  },
+  "mono design|monodesign.com.tr": {
+    "kind": "project",
+    "source": "https://www.monodesign.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://mrfklvlcmzbekfdmoezn.supabase.co/storage/v1/object/public/onizlemeler/uretim/b68015c3-c91e-4677-8581-33d3bd811f66-uretim-10.jpg",
+        "source": "https://www.monodesign.com.tr/uretim"
+      },
+      {
+        "src": "https://mrfklvlcmzbekfdmoezn.supabase.co/storage/v1/object/public/onizlemeler/uretim/6314a3fb-5b13-4ec6-985d-fd56da58da03-uretim-4.jpg",
+        "source": "https://www.monodesign.com.tr/uretim"
+      },
+      {
+        "src": "https://mrfklvlcmzbekfdmoezn.supabase.co/storage/v1/object/public/onizlemeler/uretim/904f1bc6-659f-441e-8ea1-15c2deff204e-uretim-16.jpg",
+        "source": "https://www.monodesign.com.tr/uretim"
+      },
+      {
+        "src": "https://mrfklvlcmzbekfdmoezn.supabase.co/storage/v1/object/public/onizlemeler/uretim/140a1c79-c3e9-489d-9417-4fc3ca08afb9-uretim-19.jpg",
+        "source": "https://www.monodesign.com.tr/uretim"
+      },
+      {
+        "src": "https://mrfklvlcmzbekfdmoezn.supabase.co/storage/v1/object/public/onizlemeler/uretim/ee40de0c-958a-4ed3-9230-4ba02b950838-uretim-28.jpg",
+        "source": "https://www.monodesign.com.tr/uretim"
+      },
+      {
+        "src": "https://mrfklvlcmzbekfdmoezn.supabase.co/storage/v1/object/public/onizlemeler/uretim/198d17f4-9d9e-425b-bad8-c8b39b17c528-uretim-23.jpg",
+        "source": "https://www.monodesign.com.tr/uretim"
+      }
+    ]
+  },
+  "semih mobilya|semihmobilya.com": {
+    "kind": "project",
+    "source": "https://www.semihmobilya.com/uretim-tesisimiz/",
+    "photos": [
+      {
+        "src": "https://www.semihmobilya.com/resources/files/uretim-tesisi/uretim-tesisi-1.jpg",
+        "source": "https://www.semihmobilya.com/uretim-tesisimiz/"
+      }
+    ]
+  },
+  "zugaps yazilim|zugaps.com.tr": {
+    "kind": "product",
+    "source": "https://www.zugaps.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.zugaps.com.tr/wp-content/uploads/2026/08/zugaps-medical-canvas-regulasyon-teknik-dosya-platformu-scaled.png",
+        "source": "https://www.zugaps.com.tr/"
+      }
+    ]
+  },
+  "fec reklam|fecreklam.com": {
+    "kind": "project",
+    "source": "https://fecreklam.com/",
+    "photos": [
+      {
+        "src": "https://fecreklam.com/wp-content/uploads/2022/03/fec-is-8.jpg",
+        "source": "https://fecreklam.com/"
+      },
+      {
+        "src": "https://fecreklam.com/wp-content/uploads/2022/03/fec-is-6.jpg",
+        "source": "https://fecreklam.com/"
+      },
+      {
+        "src": "https://fecreklam.com/wp-content/uploads/2022/03/fec-is-11.jpg",
+        "source": "https://fecreklam.com/"
+      },
+      {
+        "src": "https://fecreklam.com/wp-content/uploads/2022/03/fec-is-10.jpg",
+        "source": "https://fecreklam.com/"
+      },
+      {
+        "src": "https://fecreklam.com/wp-content/uploads/2022/03/fec-is-7.jpg",
+        "source": "https://fecreklam.com/"
+      },
+      {
+        "src": "https://fecreklam.com/wp-content/uploads/2022/03/fec-is-5.jpg",
+        "source": "https://fecreklam.com/"
+      }
+    ]
+  },
+  "tekin reklam|tekinreklam.com.tr": {
+    "kind": "project",
+    "source": "https://www.tekinreklam.com.tr/projeler/",
+    "photos": [
+      {
+        "src": "https://www.tekinreklam.com.tr/wp-content/uploads/2026/12/bigshefs-kurumsal-reklam-uygulamalari.webp",
+        "source": "https://www.tekinreklam.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tekinreklam.com.tr/wp-content/uploads/2027/01/dois-doner-gazipasa-restoran-reklam-uygulamalari.webp",
+        "source": "https://www.tekinreklam.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tekinreklam.com.tr/wp-content/uploads/2026/12/avsallar-meydan-projesi-dekoratif-mimari-yapi.webp",
+        "source": "https://www.tekinreklam.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tekinreklam.com.tr/wp-content/uploads/2026/12/alanya-uluslararasi-plaj-sporlari-tesisi-reklam-uygulamari.webp",
+        "source": "https://www.tekinreklam.com.tr/projeler/"
+      },
+      {
+        "src": "https://www.tekinreklam.com.tr/wp-content/uploads/2026/12/23-project-c-lounge-insaat-totem-lightbox-uygulamasi.webp",
+        "source": "https://www.tekinreklam.com.tr/projeler/"
+      }
+    ]
   }
 }

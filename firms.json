@@ -73649,5 +73649,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.ozkardeslerbranda.com/resimler/kat/fabrika-brandasi153-1.jpg"
+  },
+  {
+    "name": "Kon-Çak Metal",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Yozgat",
+    "district": "Sarıkaya",
+    "location": "Bahçelievler Mah. Nevzat Şener Blv. No:422/1001, Sarıkaya, Yozgat",
+    "phone": "+90 537 679 74 96",
+    "email": "info@koncakmetal.com",
+    "website": "https://koncakmetal.com/",
+    "services": {
+      "tr": "Metal yapı malzemeleri, çelik çatı, kapı ve özel metal imalatı.",
+      "en": "Metal building materials, steel roofing, gates and custom metal fabrication.",
+      "sr": "Metalni građevinski materijal, čelični krovovi, kapije i izrada metalnih proizvoda po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://koncakmetal.com/wp-content/uploads/2025/02/Kon-Cak-Metal-Isletme-3-scaled.jpg"
+  },
+  {
+    "name": "Mono Design",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Bursa",
+    "district": "Yıldırım",
+    "location": "Samanlı Mah. Sevgi Cad. No:11/A, Yıldırım, Bursa",
+    "phone": "+90 533 457 61 55",
+    "email": "mono@monodesign.com.tr",
+    "website": "https://www.monodesign.com.tr/",
+    "services": {
+      "tr": "Ölçüye özel konut, ofis ve restoran mobilyaları üretimi.",
+      "en": "Custom residential, office and restaurant furniture manufacturing.",
+      "sr": "Proizvodnja nameštaja po meri za stanove, kancelarije i restorane."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mrfklvlcmzbekfdmoezn.supabase.co/storage/v1/object/public/onizlemeler/uretim/b68015c3-c91e-4677-8581-33d3bd811f66-uretim-10.jpg"
+  },
+  {
+    "name": "Semih Mobilya",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Isparta",
+    "district": "Merkez",
+    "location": "Sanayi Mah. 3223. Sok. No:16, Merkez, Isparta",
+    "phone": "+90 501 109 06 61",
+    "email": "iletisim@semihmobilya.com",
+    "website": "https://www.semihmobilya.com/",
+    "services": {
+      "tr": "Özel tasarım, modüler ve fason mobilya imalatı, panel işleme hizmetleri.",
+      "en": "Custom, modular and contract furniture manufacturing and panel processing.",
+      "sr": "Proizvodnja nameštaja po meri, modularnog nameštaja, ugovorna proizvodnja i obrada ploča."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.semihmobilya.com/resources/files/uretim-tesisi/uretim-tesisi-1.jpg"
+  },
+  {
+    "name": "ZugaPs Yazılım",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Rize",
+    "district": "Merkez",
+    "location": "Teknokent Ar-Ge Ofisi, Fener Mah. Atatürk Cad. No:28/2, Merkez, Rize",
+    "phone": "+90 554 120 35 52",
+    "email": "info@zugaps.com.tr",
+    "website": "https://www.zugaps.com.tr/",
+    "services": {
+      "tr": "Tıbbi cihaz kalite ve regülasyon süreçleri için dijital yönetim yazılımı.",
+      "en": "Digital management software for medical-device quality and regulatory processes.",
+      "sr": "Softver za digitalno upravljanje kvalitetom i regulatornim procesima medicinskih uređaja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.zugaps.com.tr/wp-content/uploads/2026/08/zugaps-medical-canvas-regulasyon-teknik-dosya-platformu-scaled.png"
+  },
+  {
+    "name": "Fec Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "İzmir",
+    "district": "Konak",
+    "location": "Umurbey Mah. 1512 Sok. No:31/A, Alsancak, Konak, İzmir",
+    "phone": "+90 232 464 58 50",
+    "email": "info@fecreklam.com",
+    "website": "https://fecreklam.com/",
+    "services": {
+      "tr": "Açık hava reklamları, tabela, totem, cephe giydirme ve yönlendirme uygulamaları.",
+      "en": "Outdoor advertising, signage, pylons, facade cladding and wayfinding installations.",
+      "sr": "Spoljno oglašavanje, reklamne table, piloni, oblaganje fasada i signalizacija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fecreklam.com/wp-content/uploads/2022/03/fec-is-8.jpg"
+  },
+  {
+    "name": "Tekin Reklam",
+    "sector": "Reklam ve Tabela",
+    "sector_en": "Advertising & Signage",
+    "sector_sr": "Reklame i natpisi (advertising)",
+    "province": "Antalya",
+    "district": "Alanya",
+    "location": "Saray Mah. Sugözü Cad. Şerifalizade Apt. No:33/C, Alanya, Antalya",
+    "phone": "+90 242 512 40 80",
+    "email": "info@tekinreklam.com.tr",
+    "website": "https://www.tekinreklam.com.tr/",
+    "services": {
+      "tr": "Tabela, dijital baskı, kutu harf ve kurumsal reklam uygulamaları.",
+      "en": "Signage, digital printing, channel letters and corporate advertising installations.",
+      "sr": "Reklamne table, digitalna štampa, svetleća slova i korporativne reklamne instalacije."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.tekinreklam.com.tr/wp-content/uploads/2026/12/bigshefs-kurumsal-reklam-uygulamalari.webp"
   }
 ]
