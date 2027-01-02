@@ -87581,5 +87581,99 @@
         "source": "https://www.hattatyazilim.com.tr/urunler/hattat-mevzuat/"
       }
     ]
+  },
+  "bezsan tekstil|bezsan.com": {
+    "kind": "project",
+    "source": "https://bezsan.com/",
+    "photos": [
+      {
+        "src": "https://bezsan.com/wp-content/uploads/2026/07/Anasayfa-Hakkimizda2-1024x575.jpg",
+        "source": "https://bezsan.com/"
+      },
+      {
+        "src": "https://bezsan.com/wp-content/uploads/2026/07/Yeni2.jpg",
+        "source": "https://bezsan.com/"
+      },
+      {
+        "src": "https://bezsan.com/wp-content/uploads/2026/07/dokuma3.jpg",
+        "source": "https://bezsan.com/uretim/"
+      },
+      {
+        "src": "https://bezsan.com/wp-content/uploads/2026/08/hasil-5.jpg",
+        "source": "https://bezsan.com/uretim/"
+      },
+      {
+        "src": "https://bezsan.com/wp-content/uploads/2026/07/hasil-3.jpg",
+        "source": "https://bezsan.com/uretim/"
+      },
+      {
+        "src": "https://bezsan.com/wp-content/uploads/2026/08/bukum-4.jpg",
+        "source": "https://bezsan.com/uretim/"
+      }
+    ]
+  },
+  "evsa ev tekstil|evsa.com.tr": {
+    "kind": "product",
+    "source": "https://evsa.com.tr/urunlerimiz",
+    "photos": [
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/evsa-tekstil-denizli-denizli-havlu/optimized/e67faebdd6208f93dbb35f31a81291a2ba46ffa8.webp",
+        "source": "https://evsa.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/evsa-tekstil-denizli-denizli-havlu/optimized/4210b5dcb67e957afd25687bf2685411295d92ce.webp",
+        "source": "https://evsa.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/evsa-tekstil-denizli-denizli-havlu/optimized/b879940f916bd8dccbab09e89adf91a092a30771.webp",
+        "source": "https://evsa.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/evsa-tekstil-denizli-denizli-havlu/optimized/063fa85ed3eb18b0fc5a089345f5ff87f9d3e7c3.webp",
+        "source": "https://evsa.com.tr/urunlerimiz"
+      },
+      {
+        "src": "https://d53d480twn6f2.cloudfront.net/evsa-tekstil-denizli-denizli-havlu/optimized/d0ba7c9cc038665db3864d50f045c50f49db5bfb.webp",
+        "source": "https://evsa.com.tr/urunlerimiz"
+      }
+    ]
+  },
+  "6k medikal|6kmedikal.com": {
+    "kind": "project",
+    "source": "https://6kmedikal.com/",
+    "photos": [
+      {
+        "src": "https://6kmedikal.com/wp-content/uploads/2023/02/20230130_103209760_iOS.jpg",
+        "source": "https://6kmedikal.com/"
+      }
+    ]
+  },
+  "soni teknoloji elektrik ve aydinlatma|soniteknoloji.com": {
+    "kind": "project",
+    "source": "https://soniteknoloji.com/portfolio/swiss-otel-bursa/",
+    "photos": [
+      {
+        "src": "https://soniteknoloji.com/medya/2026/04/emr04036-1.jpg",
+        "source": "https://soniteknoloji.com/portfolio/swiss-otel-bursa/"
+      },
+      {
+        "src": "https://soniteknoloji.com/medya/2023/01/hilton.jpg",
+        "source": "https://soniteknoloji.com/portfolio/hilton-otel-bursa/"
+      }
+    ]
+  },
+  "arc sut ve sut urunleri|arcsut.com.tr": {
+    "kind": "project",
+    "source": "https://arcsut.com.tr/#galeri",
+    "photos": [
+      {
+        "src": "https://arcsut.com.tr/assets/upload/img/uretim.png",
+        "source": "https://arcsut.com.tr/#galeri"
+      },
+      {
+        "src": "https://arcsut.com.tr/assets/upload/img/uretim2.png",
+        "source": "https://arcsut.com.tr/#galeri"
+      }
+    ]
   }
 }
