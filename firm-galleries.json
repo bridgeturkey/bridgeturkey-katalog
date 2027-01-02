@@ -84865,5 +84865,171 @@
         "source": "https://www.starmetal.com.tr/proje-referanslari/"
       }
     ]
+  },
+  "turkay plastik|turkay.com": {
+    "kind": "product",
+    "source": "https://turkay.com/",
+    "photos": [
+      {
+        "src": "https://turkay.com/uploads/2024/11/Ekran-Resmi-2024-11-25-13.45.49-648x500.png",
+        "source": "https://turkay.com/"
+      },
+      {
+        "src": "https://turkay.com/assets/fairs/booth.jpg",
+        "source": "https://turkay.com/"
+      }
+    ]
+  },
+  "uno endustriyel|unoendustriyel.com": {
+    "kind": "project",
+    "source": "https://www.unoendustriyel.com/#referanslar",
+    "photos": [
+      {
+        "src": "https://www.unoendustriyel.com/wp-content/uploads/2026/10/uno-referans-marka-gizli-32.png",
+        "source": "https://www.unoendustriyel.com/#referanslar"
+      },
+      {
+        "src": "https://www.unoendustriyel.com/wp-content/uploads/2026/10/uno-referans-marka-gizli-33.png",
+        "source": "https://www.unoendustriyel.com/#referanslar"
+      },
+      {
+        "src": "https://www.unoendustriyel.com/wp-content/uploads/2026/10/uno-referans-marka-gizli-34.png",
+        "source": "https://www.unoendustriyel.com/#referanslar"
+      },
+      {
+        "src": "https://www.unoendustriyel.com/wp-content/uploads/2026/10/akbank-03.png",
+        "source": "https://www.unoendustriyel.com/#referanslar"
+      },
+      {
+        "src": "https://www.unoendustriyel.com/wp-content/uploads/2026/11/little-pika-temiz.png",
+        "source": "https://www.unoendustriyel.com/#referanslar"
+      },
+      {
+        "src": "https://www.unoendustriyel.com/wp-content/uploads/2026/11/ramada-diyarbakir-camasirhane.jpg",
+        "source": "https://www.unoendustriyel.com/#referanslar"
+      }
+    ]
+  },
+  "sacan mermer|sacanmermer.com": {
+    "kind": "product",
+    "source": "https://www.sacanmermer.com/fabrikamiz/",
+    "photos": [
+      {
+        "src": "https://www.sacanmermer.com/wp-content/uploads/2022/11/Fabrika-2.jpg",
+        "source": "https://www.sacanmermer.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.sacanmermer.com/wp-content/uploads/2022/11/Fabrika.jpg",
+        "source": "https://www.sacanmermer.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.sacanmermer.com/wp-content/uploads/2022/11/Fabrika-ic2.jpg",
+        "source": "https://www.sacanmermer.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.sacanmermer.com/wp-content/uploads/2022/11/Fabrika-ic.jpg",
+        "source": "https://www.sacanmermer.com/fabrikamiz/"
+      },
+      {
+        "src": "https://www.sacanmermer.com/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-01-at-10.33.11-2-1024x768.jpeg",
+        "source": "https://www.sacanmermer.com/galeri/"
+      },
+      {
+        "src": "https://www.sacanmermer.com/wp-content/uploads/2022/02/neypryr-1024x768.jpg",
+        "source": "https://www.sacanmermer.com/galeri/"
+      }
+    ]
+  },
+  "sucuk sarayi|sucuksarayi.com.tr": {
+    "kind": "product",
+    "source": "https://sucuksarayi.com.tr/",
+    "photos": [
+      {
+        "src": "https://sucuksarayi.com.tr/wp-content/uploads/2021/05/haber_6-750x521.jpg",
+        "source": "https://sucuksarayi.com.tr/"
+      },
+      {
+        "src": "https://sucuksarayi.com.tr/wp-content/uploads/2021/05/parmaksucuk-550x367.jpg",
+        "source": "https://sucuksarayi.com.tr/"
+      },
+      {
+        "src": "https://sucuksarayi.com.tr/wp-content/uploads/2021/05/0e203aac-afaa-4104-a8a8-e2850c4911d7-550x361.jpg",
+        "source": "https://sucuksarayi.com.tr/"
+      },
+      {
+        "src": "https://sucuksarayi.com.tr/wp-content/uploads/2021/05/pastirma-550x366.jpg",
+        "source": "https://sucuksarayi.com.tr/"
+      },
+      {
+        "src": "https://sucuksarayi.com.tr/wp-content/uploads/2021/05/kangalsucuk-550x367.jpg",
+        "source": "https://sucuksarayi.com.tr/"
+      }
+    ]
+  },
+  "msk forge|mskforge.com": {
+    "kind": "product",
+    "source": "https://www.mskforge.com/cevreci-uretim/",
+    "photos": [
+      {
+        "src": "https://www.mskforge.com/wp-content/uploads/2024/05/gen3-scaled.jpg",
+        "source": "https://www.mskforge.com/cevreci-uretim/"
+      },
+      {
+        "src": "https://www.mskforge.com/wp-content/uploads/2024/05/gen1.png",
+        "source": "https://www.mskforge.com/cevreci-uretim/"
+      },
+      {
+        "src": "https://www.mskforge.com/wp-content/uploads/2024/05/gen2-1-scaled.jpg",
+        "source": "https://www.mskforge.com/cevreci-uretim/"
+      },
+      {
+        "src": "https://www.mskforge.com/wp-content/uploads/2024/05/index2-scaled.jpg",
+        "source": "https://www.mskforge.com/"
+      },
+      {
+        "src": "https://www.mskforge.com/wp-content/uploads/2024/05/hak11-min-scaled.jpg",
+        "source": "https://www.mskforge.com/hakkimizda/"
+      },
+      {
+        "src": "https://www.mskforge.com/wp-content/uploads/2024/05/hak4-min-scaled.jpg",
+        "source": "https://www.mskforge.com/hakkimizda/"
+      }
+    ]
+  },
+  "mazsan makina|mazsan.com": {
+    "kind": "product",
+    "source": "https://www.mazsan.com/kurumsal",
+    "photos": [
+      {
+        "src": "https://www.mazsan.com/1979/7.jpg",
+        "source": "https://www.mazsan.com/kurumsal"
+      },
+      {
+        "src": "https://www.mazsan.com/1979/images/-70e807729ad44bcdbd9696f7f667e04f.png",
+        "source": "https://www.mazsan.com/"
+      },
+      {
+        "src": "https://www.mazsan.com/1979/images/-d69508927c03491f90225ba58ce28ae9.png",
+        "source": "https://www.mazsan.com/"
+      },
+      {
+        "src": "https://www.mazsan.com/1979/images/-6bc111ea66db4d8299f394d5c4ff1f38.png",
+        "source": "https://www.mazsan.com/"
+      },
+      {
+        "src": "https://www.mazsan.com/1979/images/-4f8c97b498ee40559ee6a6e75a4b1607.jpg",
+        "source": "https://www.mazsan.com/"
+      }
+    ]
+  },
+  "novi robot teknolojileri|novirobotics.com": {
+    "kind": "project",
+    "source": "https://novirobotics.com/index.php/urun-ve-hizmetler/projelendirme",
+    "photos": [
+      {
+        "src": "https://novirobotics.com/images/2023/11/08/programlama2.jpg",
+        "source": "https://novirobotics.com/index.php/urun-ve-hizmetler/projelendirme"
+      }
+    ]
   }
 }
