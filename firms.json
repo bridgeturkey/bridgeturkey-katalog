@@ -73509,5 +73509,145 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://grupimaj.com/wp-content/uploads/2024/11/asd-1.webp"
+  },
+  {
+    "name": "Evorino Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bursa",
+    "district": "Osmangazi",
+    "location": "Küçükbalıklı Mah. 1. Katip Sok. Nejdet Ünal İş Merkezi No:10-H, Osmangazi, Bursa",
+    "phone": "+90 542 450 60 80",
+    "email": "info@evorino.com",
+    "website": "https://evorino.com/",
+    "services": {
+      "tr": "İç ve dış mekân aydınlatma armatürleri ve proje çözümleri.",
+      "en": "Indoor and outdoor lighting fixtures and project solutions.",
+      "sr": "Svetiljke za unutrašnju i spoljnu rasvetu i projektna rešenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://evorino.com/Upload/Project/1%20-%20IZAKA%20-%20EVORINO.jpg"
+  },
+  {
+    "name": "Litpa Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Haraççı Mah. Haraççı-Hadımköy Yolu Cad. No:15, Arnavutköy, İstanbul",
+    "phone": "+90 212 683 09 87",
+    "email": "info@litpa.com",
+    "website": "https://litpa.com.tr/",
+    "services": {
+      "tr": "İç, dış ve endüstriyel aydınlatma armatürleri üretimi.",
+      "en": "Production of indoor, outdoor and industrial lighting fixtures.",
+      "sr": "Proizvodnja svetiljki za unutrašnju, spoljnu i industrijsku rasvetu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://litpa.com.tr/Upload/Dosyalar/resim-jpg/uretim-2-fe89b8e0-93cc-453a-a760-64fdf61078a1.jpg?kirp=ok&format=webp&quality=80"
+  },
+  {
+    "name": "Tabit Tarımsal Teknoloji",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Aydın",
+    "district": "Efeler",
+    "location": "Zafer Mah. 152. Cad. No:39, Efeler, Aydın",
+    "phone": "+90 212 909 43 21",
+    "email": "crm@tabit.com.tr",
+    "website": "https://tabit.com.tr/",
+    "services": {
+      "tr": "Tarımsal dijitalleşme, akıllı köy ve kırsal teknoloji projeleri.",
+      "en": "Agricultural digitalization, smart village and rural technology projects.",
+      "sr": "Digitalizacija poljoprivrede, pametna sela i ruralni tehnološki projekti."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://tabit.com.tr/web/image/82798/tabit-hero-drone.jpg"
+  },
+  {
+    "name": "FabMetrics · Simtera Bilişim",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "İstanbul",
+    "district": "Pendik",
+    "location": "Ramazanoğlu Mah. Sanayi Cad. No:9, Pendik, İstanbul",
+    "phone": "+90 216 378 00 38",
+    "email": "info@fabmetrics.net",
+    "website": "https://fabmetrics.tech/",
+    "services": {
+      "tr": "Üretim verisi analitiği, fabrika IoT ve üretim yönetim yazılımı.",
+      "en": "Manufacturing data analytics, factory IoT and production management software.",
+      "sr": "Analitika proizvodnih podataka, industrijski IoT i softver za upravljanje proizvodnjom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://fabmetrics.tech/images/dashboard.png?v=1"
+  },
+  {
+    "name": "Kirpisoft",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Çanakkale",
+    "district": "Merkez",
+    "location": "Barbaros Mah. Şehit Gürol Cad., Merkez, Çanakkale",
+    "phone": "+90 552 486 17 17",
+    "email": "info@kirpisoft.com",
+    "website": "https://kirpisoft.com/",
+    "services": {
+      "tr": "Web ve mobil yazılım, e-ticaret ve kurumsal yazılım çözümleri.",
+      "en": "Web and mobile software, e-commerce and enterprise software solutions.",
+      "sr": "Veb i mobilni softver, elektronska trgovina i poslovna softverska rešenja."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kirpisoft.com/assets/media/2026/ana/galeri-aryahome.webp"
+  },
+  {
+    "name": "Euro-Sa Endüstriyel Mutfak",
+    "sector": "Endüstriyel Mutfak Ekipmanları",
+    "sector_en": "Industrial Kitchen Equipment",
+    "sector_sr": "Oprema za industrijske kuhinje",
+    "province": "Gaziantep",
+    "district": "Şehitkamil",
+    "location": "Mücahitler Mah. Abdulkadir Behçet Sok. No:38/A, Şehitkamil, Gaziantep",
+    "phone": "+90 542 358 73 15",
+    "email": "eurosamutfak@gmail.com",
+    "website": "https://www.euro-sa.com.tr/",
+    "services": {
+      "tr": "Endüstriyel mutfak, soğuk hava deposu ve teşhir ünitesi projeleri.",
+      "en": "Commercial kitchen, cold storage and display unit projects.",
+      "sr": "Projekti profesionalnih kuhinja, hladnjača i izložbenih vitrina."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.euro-sa.com.tr/wp-content/uploads/2025/10/1.jpg"
+  },
+  {
+    "name": "Kardeşler Branda ve Reklam · Kayseri",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Kayseri",
+    "district": "Melikgazi",
+    "location": "Anbar Mah. Nakliyeciler Sitesi Altınok Cad. No:50, Melikgazi, Kayseri",
+    "phone": "+90 352 326 94 90",
+    "email": "ozkardeslerbranda38@gmail.com",
+    "website": "https://www.ozkardeslerbranda.com/",
+    "services": {
+      "tr": "Branda, fabrika bölme, çadır ve tente sistemleri imalatı.",
+      "en": "Manufacturing of tarpaulin, factory dividers, tent and awning systems.",
+      "sr": "Proizvodnja cerada, fabričkih pregrada, šatora i tendi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ozkardeslerbranda.com/resimler/kat/fabrika-brandasi153-1.jpg"
   }
 ]
