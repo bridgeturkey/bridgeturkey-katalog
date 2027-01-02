@@ -87313,5 +87313,123 @@
         "source": "https://canasmakina.com/urun/ern011-o450mm-tam-otomatik-doner-tabla-kesim-makinasi/"
       }
     ]
+  },
+  "desa plastik|desapvc.com.tr": {
+    "kind": "project",
+    "source": "https://www.desapvc.com.tr/",
+    "photos": [
+      {
+        "src": "https://www.desapvc.com.tr/panel/Sayfalar/bloglar/0aef2dd7488f35f604fd97db9391ed.jpg",
+        "source": "https://www.desapvc.com.tr/"
+      },
+      {
+        "src": "https://www.desapvc.com.tr/panel/Sayfalar/bloglar/41926f04982423e03576b116e69fbc.jpg",
+        "source": "https://www.desapvc.com.tr/"
+      }
+    ]
+  },
+  "burtek kayis|burtekkayis.com": {
+    "kind": "project",
+    "source": "https://burtekkayis.com/",
+    "photos": [
+      {
+        "src": "https://www.burtekkayis.com/assets/images/kim.jpg",
+        "source": "https://burtekkayis.com/"
+      }
+    ]
+  },
+  "omak ev gerecleri · decobella|decobella.com.tr": {
+    "kind": "project",
+    "source": "https://decobella.com.tr/fabrika/",
+    "photos": [
+      {
+        "src": "https://decobella.com.tr/wp-content/uploads/2024/06/omak-fabrika-9.jpg",
+        "source": "https://decobella.com.tr/fabrika/"
+      },
+      {
+        "src": "https://decobella.com.tr/wp-content/uploads/2022/06/fabrika-0008.jpg",
+        "source": "https://decobella.com.tr/fabrika/"
+      },
+      {
+        "src": "https://decobella.com.tr/wp-content/uploads/2022/06/fabrika-0017.jpg",
+        "source": "https://decobella.com.tr/fabrika/"
+      },
+      {
+        "src": "https://decobella.com.tr/wp-content/uploads/2024/06/omak-fabrika-3.jpg",
+        "source": "https://decobella.com.tr/fabrika/"
+      },
+      {
+        "src": "https://decobella.com.tr/wp-content/uploads/2024/06/omak-fabrika-5.jpg",
+        "source": "https://decobella.com.tr/fabrika/"
+      },
+      {
+        "src": "https://decobella.com.tr/wp-content/uploads/2022/06/fabrika-0010.jpg",
+        "source": "https://decobella.com.tr/fabrika/"
+      }
+    ]
+  },
+  "troya plastik · toka deposu|troyaplastik.com.tr": {
+    "kind": "project",
+    "source": "https://troyaplastik.com.tr/",
+    "photos": [
+      {
+        "src": "https://troyaplastik.com.tr/img/lojistik.jpg",
+        "source": "https://troyaplastik.com.tr/"
+      },
+      {
+        "src": "https://troyaplastik.com.tr/img/plastik-enjeksiyon.jpg",
+        "source": "https://troyaplastik.com.tr/"
+      }
+    ]
+  },
+  "kavsan plastik · zucci|kavsan.com": {
+    "kind": "project",
+    "source": "https://zucci.com.tr/",
+    "photos": [
+      {
+        "src": "https://zucci.com.tr/wp-content/uploads/2022/03/hostistanbul-500x300-1.jpg",
+        "source": "https://zucci.com.tr/"
+      },
+      {
+        "src": "https://zucci.com.tr/wp-content/uploads/2022/01/fabrika-1.jpeg",
+        "source": "https://zucci.com.tr/"
+      },
+      {
+        "src": "https://www.zucci.com.tr/wp-content/uploads/2022/01/about.jpg",
+        "source": "https://zucci.com.tr/"
+      }
+    ]
+  },
+  "albayrak peyzaj|albayrakpeyzaj.com": {
+    "kind": "project",
+    "source": "https://albayrakpeyzaj.com/projelerimiz/",
+    "photos": [
+      {
+        "src": "https://albayrakpeyzaj.com/wp-content/uploads/2026/06/1047691938053-47-Albayrak-Peyzaj-002-1-1024x576.jpg",
+        "source": "https://albayrakpeyzaj.com/projelerimiz/"
+      },
+      {
+        "src": "https://albayrakpeyzaj.com/wp-content/uploads/2026/08/Albayrak-Peyzaj-001-1024x638.png",
+        "source": "https://albayrakpeyzaj.com/projelerimiz/"
+      }
+    ]
+  },
+  "rengin mimarlik|renginmimarlik.com": {
+    "kind": "project",
+    "source": "https://www.renginmimarlik.com/portfolio/pepsico-tarsus-uretim-fabrikasi/",
+    "photos": [
+      {
+        "src": "https://www.renginmimarlik.com/wp-content/uploads/2022/04/20210921_171832.jpg",
+        "source": "https://www.renginmimarlik.com/portfolio/pepsico-tarsus-uretim-fabrikasi/"
+      },
+      {
+        "src": "https://www.renginmimarlik.com/wp-content/uploads/2024/07/20240125_104928-scaled-e1720964911799-700x466.jpg",
+        "source": "https://www.renginmimarlik.com/projelerimiz/"
+      },
+      {
+        "src": "https://www.renginmimarlik.com/wp-content/uploads/2022/04/20210921_171709-1-700x466.jpg",
+        "source": "https://www.renginmimarlik.com/projelerimiz/"
+      }
+    ]
   }
 }
