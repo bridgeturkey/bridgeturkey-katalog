@@ -87582,36 +87582,6 @@
       }
     ]
   },
-  "bezsan tekstil|bezsan.com": {
-    "kind": "project",
-    "source": "https://bezsan.com/",
-    "photos": [
-      {
-        "src": "https://bezsan.com/wp-content/uploads/2026/07/Anasayfa-Hakkimizda2-1024x575.jpg",
-        "source": "https://bezsan.com/"
-      },
-      {
-        "src": "https://bezsan.com/wp-content/uploads/2026/07/Yeni2.jpg",
-        "source": "https://bezsan.com/"
-      },
-      {
-        "src": "https://bezsan.com/wp-content/uploads/2026/07/dokuma3.jpg",
-        "source": "https://bezsan.com/uretim/"
-      },
-      {
-        "src": "https://bezsan.com/wp-content/uploads/2026/08/hasil-5.jpg",
-        "source": "https://bezsan.com/uretim/"
-      },
-      {
-        "src": "https://bezsan.com/wp-content/uploads/2026/07/hasil-3.jpg",
-        "source": "https://bezsan.com/uretim/"
-      },
-      {
-        "src": "https://bezsan.com/wp-content/uploads/2026/08/bukum-4.jpg",
-        "source": "https://bezsan.com/uretim/"
-      }
-    ]
-  },
   "evsa ev tekstil|evsa.com.tr": {
     "kind": "product",
     "source": "https://evsa.com.tr/urunlerimiz",
