@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.rotafirma.com/sitemap.xml
+
+Sitemap: https://www.rotafirma.com/sitemap-firmalar.xml

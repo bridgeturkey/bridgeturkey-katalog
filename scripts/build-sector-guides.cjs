@@ -211,6 +211,7 @@ for(const guide of guides){
 totals.sort((a,b)=>collator.compare(a.name,b.name));
 const dir=origin+'/sektorler/';
 const hubSchema={'@context':'https://schema.org','@type':'CollectionPage',name:'Türkiye Sektör Rehberleri',url:dir,inLanguage:'tr'};
+const profileDirectory=fs.existsSync(path.join(root,'firmalar','index.html'))||fs.existsSync(path.join(root,'firm-profiles.json'));
 const hub=`<!doctype html>
 <html lang="tr">
 <head>
@@ -236,7 +237,7 @@ const hub=`<!doctype html>
 <main class="wrap">
 <nav class="crumb" aria-label="Sayfa konumu"><a href="../">Katalog</a><span aria-hidden="true">/</span><span aria-current="page">Sektör Rehberleri</span></nav>
 <section class="hero" aria-labelledby="heading">
- <div><p class="eyebrow">RotaFirma Kataloğu</p><h1 id="heading">Türkiye Sektör Rehberleri</h1><p class="intro">Bir sektör seçin; üreticileri, tedarikçileri ve hizmet firmalarını illere göre inceleyin. Her rehberde firmaların bağlantıları ve teklif almadan önce sorabileceğiniz sektöre özel sorular var.</p><div class="hero-actions"><a class="primary" href="#sektorler">Sektörleri incele</a><a class="secondary" href="../">Tüm firma kataloğu</a></div></div>
+ <div><p class="eyebrow">RotaFirma Kataloğu</p><h1 id="heading">Türkiye Sektör Rehberleri</h1><p class="intro">Bir sektör seçin; üreticileri, tedarikçileri ve hizmet firmalarını illere göre inceleyin. Her rehberde firmaların bağlantıları ve teklif almadan önce sorabileceğiniz sektöre özel sorular var.</p><div class="hero-actions"><a class="primary" href="#sektorler">Sektörleri incele</a><a class="secondary" href="../">Tüm firma kataloğu</a>${profileDirectory?`<a class="secondary" href="/firmalar/">Firma isimleri rehberi</a>`:''}</div></div>
  <div class="coverage"><span><b>${totals.length}</b> sektör</span><small>RotaFirma katalog kayıtları</small></div>
 </section>
 <section id="sektorler" class="firm-section" aria-labelledby="sektor-baslik">

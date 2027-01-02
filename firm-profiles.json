@@ -1,0 +1,29 @@
+[
+  {
+    "key": "caris design|caris.com.tr",
+    "slug": "caris-design",
+    "name": "Caris Design",
+    "sector": "furniture",
+    "province": "İstanbul",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "erginoks endustriyel mutfak|erginoks.com",
+    "slug": "erginoks-endustriyel-mutfak",
+    "name": "Erginoks Endüstriyel Mutfak",
+    "sector": "industrialKitchen",
+    "province": "Adana",
+    "indexable": true,
+    "reason": ""
+  },
+  {
+    "key": "asintel muhendislik|asintel.com.tr",
+    "slug": "asintel-muhendislik",
+    "name": "Asintel Mühendislik",
+    "sector": "electronics",
+    "province": "Kahramanmaraş",
+    "indexable": true,
+    "reason": ""
+  }
+]
