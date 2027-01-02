@@ -87645,5 +87645,127 @@
         "source": "https://arcsut.com.tr/#galeri"
       }
     ]
+  },
+  "nergis mobilya · tekirdag|nergismobilya.com": {
+    "kind": "project",
+    "source": "https://nergismobilya.com/galeri",
+    "photos": [
+      {
+        "src": "https://nergismobilya.com/uploads/projeler/kir-evi-adali-mutfak-1.webp",
+        "source": "https://nergismobilya.com/galeri"
+      },
+      {
+        "src": "https://nergismobilya.com/uploads/projeler/mermer-desenli-adali-mutfak-1.webp",
+        "source": "https://nergismobilya.com/galeri"
+      },
+      {
+        "src": "https://nergismobilya.com/uploads/projeler/altin-kulplu-beyaz-mutfak-2.webp",
+        "source": "https://nergismobilya.com/galeri"
+      },
+      {
+        "src": "https://nergismobilya.com/uploads/projeler/antrasit-parlak-mutfak-1.webp",
+        "source": "https://nergismobilya.com/galeri"
+      },
+      {
+        "src": "https://nergismobilya.com/uploads/projeler/siyah-beyaz-kose-mutfak-1.webp",
+        "source": "https://nergismobilya.com/galeri"
+      }
+    ]
+  },
+  "my medikal|mymedikal.com.tr": {
+    "kind": "product",
+    "source": "https://mymedikal.com.tr/",
+    "photos": [
+      {
+        "src": "https://mymedikal.com.tr/uploads/slider/391cd1.jpg",
+        "source": "https://mymedikal.com.tr/"
+      },
+      {
+        "src": "https://mymedikal.com.tr/uploads/slider/25be12.jpg",
+        "source": "https://mymedikal.com.tr/"
+      },
+      {
+        "src": "https://mymedikal.com.tr/uploads/kurumsal/89d2afirma-profili-2.jpg",
+        "source": "https://mymedikal.com.tr/kurumsal/firma-profili"
+      }
+    ]
+  },
+  "koputan elektrik · erdogdu palet|koputanelektrik.com": {
+    "kind": "product",
+    "source": "https://www.koputanelektrik.com/galeri.html",
+    "photos": [
+      {
+        "src": "https://www.koputanelektrik.com/galeri/35.jpg",
+        "source": "https://www.koputanelektrik.com/galeri.html"
+      },
+      {
+        "src": "https://www.koputanelektrik.com/galeri/9.jpeg",
+        "source": "https://www.koputanelektrik.com/galeri.html"
+      },
+      {
+        "src": "https://www.koputanelektrik.com/galeri/4.jpeg",
+        "source": "https://www.koputanelektrik.com/galeri.html"
+      },
+      {
+        "src": "https://www.koputanelektrik.com/galeri/47.jpg",
+        "source": "https://www.koputanelektrik.com/galeri.html"
+      },
+      {
+        "src": "https://www.koputanelektrik.com/galeri/5.jpeg",
+        "source": "https://www.koputanelektrik.com/galeri.html"
+      },
+      {
+        "src": "https://www.koputanelektrik.com/galeri/41.jpg",
+        "source": "https://www.koputanelektrik.com/galeri.html"
+      }
+    ]
+  },
+  "presmetal otomotiv|presmetal.com.tr": {
+    "kind": "product",
+    "source": "https://presmetal.com.tr/kalip-tasarim-ve-uretim/",
+    "photos": [
+      {
+        "src": "https://presmetal.com.tr/wp-content/uploads/2026/10/KALIP-TASARIM-VE-URETIM-FOTO.jpg",
+        "source": "https://presmetal.com.tr/kalip-tasarim-ve-uretim/"
+      },
+      {
+        "src": "https://presmetal.com.tr/wp-content/uploads/2026/10/KALIP-TASARIM-VE-URETIM-FOTO-01.jpg",
+        "source": "https://presmetal.com.tr/kalip-tasarim-ve-uretim/"
+      },
+      {
+        "src": "https://presmetal.com.tr/wp-content/uploads/2026/10/KALIP-TASARIM-VE-URETIM-FOTO-02.jpg",
+        "source": "https://presmetal.com.tr/kalip-tasarim-ve-uretim/"
+      },
+      {
+        "src": "https://presmetal.com.tr/wp-content/uploads/2026/10/KALIP-TASARIM-VE-URETIM-FOTO-03.jpg",
+        "source": "https://presmetal.com.tr/kalip-tasarim-ve-uretim/"
+      },
+      {
+        "src": "https://presmetal.com.tr/wp-content/uploads/2026/10/KALIP-TASARIM-VE-URETIM-FOTO-04.jpg",
+        "source": "https://presmetal.com.tr/kalip-tasarim-ve-uretim/"
+      },
+      {
+        "src": "https://presmetal.com.tr/wp-content/uploads/2026/10/KALIP-TASARIM-VE-URETIM-FOTO-05.jpg",
+        "source": "https://presmetal.com.tr/kalip-tasarim-ve-uretim/"
+      }
+    ]
+  },
+  "idea elektronik|ideaproje.co": {
+    "kind": "project",
+    "source": "https://www.ideaproje.co/",
+    "photos": [
+      {
+        "src": "https://www.ideaproje.co/wp-content/uploads/2025/02/manisa-turgutlu-stadi.jpg",
+        "source": "https://www.ideaproje.co/"
+      },
+      {
+        "src": "https://www.ideaproje.co/wp-content/uploads/2025/02/magnolia-shop-1.jpg",
+        "source": "https://www.ideaproje.co/"
+      },
+      {
+        "src": "https://www.ideaproje.co/wp-content/uploads/2022/05/Hakkimizda-idea-by-ertekin-gorsel.jpg",
+        "source": "https://www.ideaproje.co/hakkimizda/"
+      }
+    ]
   }
 }

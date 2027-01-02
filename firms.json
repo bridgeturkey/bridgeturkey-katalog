@@ -74809,5 +74809,105 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://arcsut.com.tr/assets/upload/img/uretim.png"
+  },
+  {
+    "name": "Nergis Mobilya · Tekirdağ",
+    "sector": "Mobilya ve Dekorasyon",
+    "sector_en": "Furniture & Decoration",
+    "sector_sr": "Nameštaj i dekoracija (Furniture)",
+    "province": "Tekirdağ",
+    "district": "Süleymanpaşa",
+    "location": "Çiftlikönü Mah. Burhanettin Peker Sok. No:3/A, Süleymanpaşa, Tekirdağ",
+    "phone": "+90 535 965 08 10",
+    "email": "",
+    "website": "https://nergismobilya.com/",
+    "services": {
+      "tr": "Ölçüye özel mutfak, gardırop, vestiyer, TV ünitesi, kitaplık ve banyo dolabı.",
+      "en": "Custom kitchens, wardrobes, hall cabinets, TV units, bookcases and bathroom cabinetry.",
+      "sr": "Kuhinje po meri, ormari, predsoblje, TV komode, police i kupatilski nameštaj."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://nergismobilya.com/uploads/projeler/kir-evi-adali-mutfak-1.webp"
+  },
+  {
+    "name": "My Medikal",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Arnavutköy",
+    "location": "Ömerli Mah. General Şükrü Koraltı Cad. No:33, Arnavutköy, İstanbul",
+    "phone": "+90 212 438 20 64",
+    "email": "info@mymedikal.com.tr",
+    "website": "https://mymedikal.com.tr/",
+    "services": {
+      "tr": "Gazlı bez, steril yara bakım ürünleri, eldiven, enjektör ve maske gibi medikal sarf malzemeleri.",
+      "en": "Medical consumables including gauze, sterile wound dressings, gloves, syringes and masks.",
+      "sr": "Medicinski potrošni materijal, gaze, sterilne obloge, rukavice, špricevi i maske."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mymedikal.com.tr/uploads/slider/391cd1.jpg"
+  },
+  {
+    "name": "Koputan Elektrik · Erdoğdu Palet",
+    "sector": "Makine ve Sanayi",
+    "sector_en": "Machinery & Industry",
+    "sector_sr": "Mašine i industrija (machinery)",
+    "province": "İzmir",
+    "district": "Karabağlar",
+    "location": "4017. Sok. No:14/A, Karabağlar, İzmir",
+    "phone": "+90 232 237 48 98",
+    "email": "info@koputanelektrik.com",
+    "website": "https://www.koputanelektrik.com/",
+    "services": {
+      "tr": "Ahşap ve palet dahil endüstriyel malzemeler için ısıl işlem, kurutma fırınları ve otomasyon.",
+      "en": "Industrial heat treatment and drying kilns for wood and pallets, with automation systems.",
+      "sr": "Industrijske komore za termičku obradu i sušenje drveta i paleta, sa automatizacijom."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.koputanelektrik.com/galeri/35.jpg"
+  },
+  {
+    "name": "Presmetal Otomotiv",
+    "sector": "Otomotiv ve Ulaşım",
+    "sector_en": "Automotive & Transport",
+    "sector_sr": "Automobilska industrija i transport (vozila)",
+    "province": "Bursa",
+    "district": "Nilüfer",
+    "location": "Hasanağa OSB Mah. 3. Cad. No:2, Nilüfer, Bursa",
+    "phone": "+90 224 484 30 30",
+    "email": "presmetal@presmetal.com.tr",
+    "website": "https://presmetal.com.tr/",
+    "services": {
+      "tr": "Otomotiv sac gövde parçaları, kaynaklı parçalar, sac şekillendirme ve kalıp üretimi.",
+      "en": "Automotive sheet metal body components, welded parts, metal forming and tooling.",
+      "sr": "Limeni delovi karoserije, zavareni delovi, oblikovanje lima i izrada alata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://presmetal.com.tr/wp-content/uploads/2026/10/KALIP-TASARIM-VE-URETIM-FOTO.jpg"
+  },
+  {
+    "name": "İdea Elektronik",
+    "sector": "Elektronik ve Ev Aletleri",
+    "sector_en": "Electronics & Home Appliances",
+    "sector_sr": "Elektronika i kućni aparati (Electronics)",
+    "province": "İstanbul",
+    "district": "Şişli",
+    "location": "Halil Rıfat Paşa Mah. Yüzer Havuz Sok. Perpa Ticaret Merkezi B Blok Kat:11 No:1640, Şişli, İstanbul",
+    "phone": "+90 212 245 77 18",
+    "email": "info@ideaelektronik.com.tr",
+    "website": "https://www.ideaproje.co/",
+    "services": {
+      "tr": "Profesyonel ses, ışık, görüntü ve otomasyon sistemlerinin projelendirilmesi, kurulumu ve teknik desteği.",
+      "en": "Design, installation and support of professional audio, lighting, video and automation systems.",
+      "sr": "Projektovanje, instalacija i podrška profesionalnih audio, svetlosnih, video i automatizacionih sistema."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.ideaproje.co/wp-content/uploads/2025/02/manisa-turgutlu-stadi.jpg"
   }
 ]
