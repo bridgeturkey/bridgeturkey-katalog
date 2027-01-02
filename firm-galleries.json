@@ -85423,5 +85423,149 @@
         "source": "https://www.hb-lux.com/about-us/"
       }
     ]
+  },
+  "pidok plastik|pidok.com.tr": {
+    "kind": "factory",
+    "source": "https://www.pidok.com.tr/uretim",
+    "photos": [
+      {
+        "src": "https://www.pidok.com.tr/cms-uploads/pidok-uretim-sayfasi-galeri-img4.jpg",
+        "source": "https://www.pidok.com.tr/uretim"
+      },
+      {
+        "src": "https://www.pidok.com.tr/cms-uploads/production-bg.jpg",
+        "source": "https://www.pidok.com.tr/uretim"
+      },
+      {
+        "src": "https://www.pidok.com.tr/cms-uploads/pidok-uretim-sayfasi-galeri-img1.jpg",
+        "source": "https://www.pidok.com.tr/uretim"
+      },
+      {
+        "src": "https://www.pidok.com.tr/cms-uploads/pidok-uretim-sayfasi-galeri-img2.jpg",
+        "source": "https://www.pidok.com.tr/uretim"
+      }
+    ]
+  },
+  "cebeci yapi|cebeciyapi.com.tr": {
+    "kind": "project",
+    "source": "https://www.cebeciyapi.com.tr/Referanslar",
+    "photos": [
+      {
+        "src": "https://www.cebeciyapi.com.tr/Resimler/Buyuk/-23410.jpg",
+        "source": "https://www.cebeciyapi.com.tr/Referanslar"
+      },
+      {
+        "src": "https://www.cebeciyapi.com.tr/Resimler/Buyuk/-87780.jpg",
+        "source": "https://www.cebeciyapi.com.tr/Referanslar"
+      },
+      {
+        "src": "https://www.cebeciyapi.com.tr/Resimler/Buyuk/-39066.jpg",
+        "source": "https://www.cebeciyapi.com.tr/Referanslar"
+      },
+      {
+        "src": "https://www.cebeciyapi.com.tr/Resimler/Buyuk/-28861.jpg",
+        "source": "https://www.cebeciyapi.com.tr/Referanslar"
+      },
+      {
+        "src": "https://www.cebeciyapi.com.tr/Resimler/Buyuk/-46673.jpg",
+        "source": "https://www.cebeciyapi.com.tr/Referanslar"
+      },
+      {
+        "src": "https://www.cebeciyapi.com.tr/Resimler/Buyuk/-23881.jpg",
+        "source": "https://www.cebeciyapi.com.tr/Referanslar"
+      }
+    ]
+  },
+  "bilev yapi|bilevyapi.com": {
+    "kind": "showroom",
+    "source": "https://bilevyapi.com/#galeri",
+    "photos": [
+      {
+        "src": "https://bilevyapi.com/assets/img/cephe.jpg",
+        "source": "https://bilevyapi.com/#galeri"
+      },
+      {
+        "src": "https://bilevyapi.com/assets/img/cephe-2.jpg",
+        "source": "https://bilevyapi.com/#galeri"
+      }
+    ]
+  },
+  "kaya branda|kayabranda.com": {
+    "kind": "project",
+    "source": "https://kayabranda.com/",
+    "photos": [
+      {
+        "src": "https://kayabranda.com/img/works/ull5zxipbekbz3r/800/cadir_yuvarlak_buyuk_dron_vvq7wexxkp.jpg.webp",
+        "source": "https://kayabranda.com/"
+      },
+      {
+        "src": "https://kayabranda.com/img/works/xfsp66p56ahi0y3/800/sahil_golgelik_uzun_sira_3mx9fbdrwq.jpg.webp",
+        "source": "https://kayabranda.com/"
+      },
+      {
+        "src": "https://kayabranda.com/img/works/zqu01gl4oo6p2z2/800/iskele_kahverengi_golgelik_z7ecnfhkl9.jpg.webp",
+        "source": "https://kayabranda.com/"
+      },
+      {
+        "src": "https://kayabranda.com/img/works/wxaqgmzd8s8lbl8/800/otel_avlu_tenteler_dron_5v85rwe9tz.jpg.webp",
+        "source": "https://kayabranda.com/"
+      },
+      {
+        "src": "https://kayabranda.com/img/works/wi4wsngqrzhdga6/800/otopark_golgelik_yagmurlu_t5tr7z5br8.jpg.webp",
+        "source": "https://kayabranda.com/"
+      },
+      {
+        "src": "https://kayabranda.com/img/works/lnjueu2vauo86c7/800/otopark_golgelik_kemerli_7sk5ga36wo.jpg.webp",
+        "source": "https://kayabranda.com/"
+      }
+    ]
+  },
+  "kalesoft|kalesoft.com": {
+    "kind": "project",
+    "source": "https://kalesoft.com/referanslarimiz.html",
+    "photos": [
+      {
+        "src": "https://kalesoft.com/assets/refshots/akyurek-com.jpg?v=2",
+        "source": "https://kalesoft.com/referanslarimiz.html"
+      },
+      {
+        "src": "https://kalesoft.com/assets/refshots/biletfest-com.jpg",
+        "source": "https://kalesoft.com/referanslarimiz.html"
+      },
+      {
+        "src": "https://kalesoft.com/assets/refshots/ankyradental-com.jpg",
+        "source": "https://kalesoft.com/referanslarimiz.html"
+      }
+    ]
+  },
+  "turkuaz saglik|turkuazsaglik.com.tr": {
+    "kind": "factory",
+    "source": "https://www.turkuazsaglik.com.tr/#uretim",
+    "photos": [
+      {
+        "src": "https://www.turkuazsaglik.com.tr/img/uretim-hero.jpg",
+        "source": "https://www.turkuazsaglik.com.tr/#uretim"
+      },
+      {
+        "src": "https://www.turkuazsaglik.com.tr/img/fuar/erospain-2026-barselona.webp",
+        "source": "https://www.turkuazsaglik.com.tr/#uretim"
+      },
+      {
+        "src": "https://www.turkuazsaglik.com.tr/img/fuar/hida-2026-chicago.webp",
+        "source": "https://www.turkuazsaglik.com.tr/#uretim"
+      },
+      {
+        "src": "https://www.turkuazsaglik.com.tr/img/fuar/ewma-2026-bremen.webp",
+        "source": "https://www.turkuazsaglik.com.tr/#uretim"
+      },
+      {
+        "src": "https://www.turkuazsaglik.com.tr/img/fuar/eau26-londra.webp",
+        "source": "https://www.turkuazsaglik.com.tr/#uretim"
+      },
+      {
+        "src": "https://www.turkuazsaglik.com.tr/img/fuar/medica-2025-dusseldorf.webp",
+        "source": "https://www.turkuazsaglik.com.tr/#uretim"
+      }
+    ]
   }
 }

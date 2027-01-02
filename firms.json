@@ -72709,5 +72709,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://www.hb-lux.com/wp-content/uploads/2022/08/cnc1.jpg"
+  },
+  {
+    "name": "Pidok Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Adana",
+    "district": "Sarıçam",
+    "location": "Acıdere OSB Mah. Seyhan Cad. No:14, Sarıçam, Adana",
+    "phone": "+90 322 394 37 67",
+    "email": "info@pidok.com.tr",
+    "website": "https://www.pidok.com.tr/",
+    "services": {
+      "tr": "Dokuma plastik çuval, gölgeleme tülü ve tarımsal ip üretimi.",
+      "en": "Woven plastic sacks, shade nets and agricultural twine manufacturing.",
+      "sr": "Proizvodnja tkanih plastičnih vreća, mreža za zasenu i poljoprivrednog kanapa."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.pidok.com.tr/cms-uploads/pidok-uretim-sayfasi-galeri-img4.jpg"
+  },
+  {
+    "name": "Cebeci Yapı",
+    "sector": "İnşaat ve Yapı",
+    "sector_en": "Construction & Building",
+    "sector_sr": "Građevinarstvo (construction)",
+    "province": "Sakarya",
+    "district": "Erenler",
+    "location": "Yeşiltepe Mah. Orhangazi Cad. No:195, Erenler, Sakarya",
+    "phone": "+90 264 282 23 52",
+    "email": "info@cebeciyapi.com.tr",
+    "website": "https://www.cebeciyapi.com.tr/",
+    "services": {
+      "tr": "Alüminyum doğrama, cephe giydirme, pencere ve otomatik kapı sistemleri.",
+      "en": "Aluminium joinery, facade cladding, window and automatic door systems.",
+      "sr": "Aluminijumska stolarija, obloge fasada, prozori i automatska vrata."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.cebeciyapi.com.tr/Resimler/Buyuk/-23410.jpg"
+  },
+  {
+    "name": "Bilev Yapı",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Edirne",
+    "district": "Merkez",
+    "location": "İstasyon Mah. Atatürk Bulv. No:217, Daire Z03, Merkez, Edirne",
+    "phone": "+90 537 371 07 36",
+    "email": "",
+    "website": "https://bilevyapi.com/",
+    "services": {
+      "tr": "İç kapı, çelik kapı, parke, seramik ve banyo ürünleri satışı.",
+      "en": "Interior and steel doors, flooring, ceramics and bathroom products.",
+      "sr": "Prodaja unutrašnjih i čeličnih vrata, podnih obloga, keramike i kupatilskih proizvoda."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://bilevyapi.com/assets/img/cephe.jpg"
+  },
+  {
+    "name": "Kaya Branda",
+    "sector": "Tente ve Dış Mekân",
+    "sector_en": "Awnings & Outdoor",
+    "sector_sr": "Tende i eksterijer (awnings)",
+    "province": "Antalya",
+    "district": "Kepez",
+    "location": "Şafak Mah. Yeni Sanayi Sitesi 5002 Sok. No:8, Kepez, Antalya",
+    "phone": "+90 242 346 16 58",
+    "email": "info@kayabranda.com",
+    "website": "https://kayabranda.com/",
+    "services": {
+      "tr": "Ölçüye özel tente, gölgelik, çadır örtüsü ve branda üretimi.",
+      "en": "Custom awnings, shade structures, tent covers and tarpaulins.",
+      "sr": "Izrada tendi, senila, šatorskih pokrivača i cerada po meri."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kayabranda.com/img/works/ull5zxipbekbz3r/800/cadir_yuvarlak_buyuk_dron_vvq7wexxkp.jpg.webp"
+  },
+  {
+    "name": "Kalesoft",
+    "sector": "Bilişim ve Teknoloji",
+    "sector_en": "IT & Technology",
+    "sector_sr": "IT i tehnologija",
+    "province": "Mersin",
+    "district": "Akdeniz",
+    "location": "Ahmet Ersoy Cad. Yeni Adliye Civarı, Salih Usta Apt. Kat:3/5, Akdeniz, Mersin",
+    "phone": "+90 324 325 39 37",
+    "email": "destek@kalesoft.com",
+    "website": "https://kalesoft.com/",
+    "services": {
+      "tr": "Web tasarımı, kurumsal yazılım, e-ticaret ve hosting hizmetleri.",
+      "en": "Web design, enterprise software, e-commerce and hosting services.",
+      "sr": "Veb dizajn, poslovni softver, e-trgovina i hosting usluge."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://kalesoft.com/assets/refshots/akyurek-com.jpg?v=2"
+  },
+  {
+    "name": "Turkuaz Sağlık",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Esenyurt",
+    "location": "Akçaburgaz Mah. Muhsin Yazıcıoğlu Cad. No:45, Esenyurt, İstanbul",
+    "phone": "+90 212 428 68 48",
+    "email": "info@turkuazsaglik.com.tr",
+    "website": "https://www.turkuazsaglik.com.tr/",
+    "services": {
+      "tr": "Medikal jel, steril solüsyon ve enfeksiyon önleme ürünleri üretimi.",
+      "en": "Manufacturing medical gels, sterile solutions and infection prevention products.",
+      "sr": "Proizvodnja medicinskih gelova, sterilnih rastvora i proizvoda za prevenciju infekcija."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.turkuazsaglik.com.tr/img/uretim-hero.jpg"
   }
 ]
