@@ -86179,5 +86179,101 @@
         "source": "https://hanfasteners.com/uretim"
       }
     ]
+  },
+  "elazig saray ahsap|elazigsarayahsap.com": {
+    "kind": "project",
+    "source": "https://elazigsarayahsap.com/foto-galeri/",
+    "photos": [
+      {
+        "src": "https://elazigsarayahsap.com/wp-content/uploads/2026/04/IMG_7197.jpg",
+        "source": "https://elazigsarayahsap.com/foto-galeri/"
+      },
+      {
+        "src": "https://elazigsarayahsap.com/wp-content/uploads/2026/04/IMG_7205.jpg",
+        "source": "https://elazigsarayahsap.com/foto-galeri/"
+      },
+      {
+        "src": "https://elazigsarayahsap.com/wp-content/uploads/2026/04/IMG_7237.jpg",
+        "source": "https://elazigsarayahsap.com/foto-galeri/"
+      },
+      {
+        "src": "https://elazigsarayahsap.com/wp-content/uploads/2026/04/IMG_7230.jpg",
+        "source": "https://elazigsarayahsap.com/foto-galeri/"
+      },
+      {
+        "src": "https://elazigsarayahsap.com/wp-content/uploads/2026/04/IMG_7289-1.jpg",
+        "source": "https://elazigsarayahsap.com/foto-galeri/"
+      },
+      {
+        "src": "https://elazigsarayahsap.com/wp-content/uploads/2026/04/IMG_7276.jpg",
+        "source": "https://elazigsarayahsap.com/foto-galeri/"
+      }
+    ]
+  },
+  "mucit plastik|mucit.com": {
+    "kind": "project",
+    "source": "https://mucit.com/haberdetay/58/tuyap-tarim-fuari-22",
+    "photos": [
+      {
+        "src": "https://mucit.com/upload/haber/resized_14447762_IMG-0039.jpg",
+        "source": "https://mucit.com/haberdetay/58/tuyap-tarim-fuari-22"
+      }
+    ]
+  },
+  "elektro-mag|elektro-mag.com": {
+    "kind": "project",
+    "source": "https://elektro-mag.com/tr/arab-health-2024-fuari-bitti/",
+    "photos": [
+      {
+        "src": "https://elektro-mag.com/tr/wp-content/uploads/2023/11/emag-2-1024x478.jpeg",
+        "source": "https://elektro-mag.com/tr/arab-health-2024-fuari-bitti/"
+      }
+    ]
+  },
+  "etkin tibbi cihazlar|etkintibbi.com": {
+    "kind": "project",
+    "source": "https://etkintibbi.com/tr/haber-ve-duyurular/whx-johannesburg-dayiz/",
+    "photos": [
+      {
+        "src": "https://www.etkintibbi.com/dosyalar/whatsapp_image_2026-10-06_at_17.04.01.jpg?1791372569477",
+        "source": "https://etkintibbi.com/tr/haber-ve-duyurular/whx-johannesburg-dayiz/"
+      },
+      {
+        "src": "https://www.etkintibbi.com/dosyalar/whatsapp_image_2026-10-06_at_17.04.55_1.jpg?1791372550657",
+        "source": "https://etkintibbi.com/tr/haber-ve-duyurular/whx-johannesburg-dayiz/"
+      },
+      {
+        "src": "https://www.etkintibbi.com/dosyalar/whatsapp_image_2026-10-06_at_17.03.59.jpg?1791372592521",
+        "source": "https://etkintibbi.com/tr/haber-ve-duyurular/whx-johannesburg-dayiz/"
+      },
+      {
+        "src": "https://www.etkintibbi.com/dosyalar/whatsapp_image_2026-10-06_at_17.03.58_1.jpg?1791372607657",
+        "source": "https://etkintibbi.com/tr/haber-ve-duyurular/whx-johannesburg-dayiz/"
+      }
+    ]
+  },
+  "oskar grup|oskargrup.com": {
+    "kind": "project",
+    "source": "https://oskargrup.com/",
+    "photos": [
+      {
+        "src": "https://oskargrup.com/wp-content/uploads/2023/04/A16-scaled.jpg",
+        "source": "https://oskargrup.com/"
+      }
+    ]
+  },
+  "grup imaj aydinlatma|grupimaj.com": {
+    "kind": "project",
+    "source": "https://grupimaj.com/",
+    "photos": [
+      {
+        "src": "https://grupimaj.com/wp-content/uploads/2024/11/asd-1.webp",
+        "source": "https://grupimaj.com/"
+      },
+      {
+        "src": "https://grupimaj.com/wp-content/uploads/2024/11/7481b143-63c9-4992-b2f7-fdbf599f0be1_mobile.webp",
+        "source": "https://grupimaj.com/"
+      }
+    ]
   }
 }

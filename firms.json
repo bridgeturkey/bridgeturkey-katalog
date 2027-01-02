@@ -73389,5 +73389,125 @@
     "profile": "",
     "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
     "image": "https://hanfasteners.com/depo/_0002_uretim_xMzA.jpg"
+  },
+  {
+    "name": "Elazığ Saray Ahşap",
+    "sector": "Kapı",
+    "sector_en": "Doors",
+    "sector_sr": "Vrata",
+    "province": "Elazığ",
+    "district": "Merkez",
+    "location": "Yeşil Kuşak Mah. 706 Sok. No:87, Akçakiraz, Merkez, Elazığ",
+    "phone": "+90 532 650 39 32",
+    "email": "info@elazigsarayahsap.com",
+    "website": "https://elazigsarayahsap.com/",
+    "services": {
+      "tr": "Ahşap ve panel kapı, mutfak dolabı ve vestiyer üretimi.",
+      "en": "Wooden and panel doors, kitchen cabinets and wardrobes.",
+      "sr": "Proizvodnja drvenih i panel vrata, kuhinjskih elemenata i garderobera."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elazigsarayahsap.com/wp-content/uploads/2026/04/IMG_7197.jpg"
+  },
+  {
+    "name": "Mucit Plastik",
+    "sector": "Plastik ve Ev Gereçleri",
+    "sector_en": "Plastic & Household Goods",
+    "sector_sr": "Plastika i kućni proizvodi (plastic)",
+    "province": "Konya",
+    "district": "Selçuklu",
+    "location": "Büyükkayacık OSB, Sarıçiçek Sok. No:6, Selçuklu, Konya",
+    "phone": "+90 332 239 16 00",
+    "email": "bilgi@mucit.com",
+    "website": "https://mucit.com/",
+    "services": {
+      "tr": "Tarım, değirmen ve forklift ekipmanları için plastik parçalar.",
+      "en": "Plastic components for agricultural, milling and forklift equipment.",
+      "sr": "Plastični delovi za poljoprivrednu, mlinarsku i viljuškarsku opremu."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://mucit.com/upload/haber/resized_14447762_IMG-0039.jpg"
+  },
+  {
+    "name": "Elektro-Mag",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "İkitelli OSB, Demirciler Sitesi B:7 Blok No:153, Başakşehir, İstanbul",
+    "phone": "+90 212 549 55 25",
+    "email": "export@elektro-mag.com",
+    "website": "https://elektro-mag.com/",
+    "services": {
+      "tr": "Laboratuvar cihazları ve medikal ekipman üretimi.",
+      "en": "Manufacture of laboratory devices and medical equipment.",
+      "sr": "Proizvodnja laboratorijskih uređaja i medicinske opreme."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://elektro-mag.com/tr/wp-content/uploads/2023/11/emag-2-1024x478.jpeg"
+  },
+  {
+    "name": "Etkin Tıbbi Cihazlar",
+    "sector": "Sağlık ve Medikal",
+    "sector_en": "Health & Medical",
+    "sector_sr": "Zdravstvo i medicinska oprema",
+    "province": "İzmir",
+    "district": "Çiğli",
+    "location": "Atatürk OSB, 10052 Sok. No:10, Çiğli, İzmir",
+    "phone": "+90 232 464 00 20",
+    "email": "etkintibbi@etkintibbi.com",
+    "website": "https://etkintibbi.com/",
+    "services": {
+      "tr": "Ameliyat, muayene ve müdahale lambaları üretimi.",
+      "en": "Manufacture of surgical, examination and procedure lights.",
+      "sr": "Proizvodnja operacionih, preglednih i intervencijskih lampi."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://www.etkintibbi.com/dosyalar/whatsapp_image_2026-10-06_at_17.04.01.jpg?1791372569477"
+  },
+  {
+    "name": "Oskar Grup",
+    "sector": "Lojistik ve Gümrükleme",
+    "sector_en": "Logistics & Customs",
+    "sector_sr": "Logistika i carinjenje",
+    "province": "İstanbul",
+    "district": "Başakşehir",
+    "location": "Giyim Sanatkarları Sitesi 4. Ada B Blok Kat:5 No:509, İkitelli, Başakşehir, İstanbul",
+    "phone": "444 60 27",
+    "email": "info@oskargrup.com",
+    "website": "https://oskargrup.com/",
+    "services": {
+      "tr": "Gümrük müşavirliği, yurtiçi ve uluslararası taşıma, depolama.",
+      "en": "Customs brokerage, domestic and international freight, warehousing.",
+      "sr": "Carinsko posredovanje, domaći i međunarodni transport i skladištenje."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://oskargrup.com/wp-content/uploads/2023/04/A16-scaled.jpg"
+  },
+  {
+    "name": "Grup İmaj Aydınlatma",
+    "sector": "Aydınlatma ve Elektrik",
+    "sector_en": "Lighting & Electrical",
+    "sector_sr": "Rasveta i elektrika (lighting)",
+    "province": "Bilecik",
+    "district": "Merkez",
+    "location": "Fatih Mah. Küçük Sanayi 1. Sok. No:17, Bayırköy, Merkez, Bilecik",
+    "phone": "+90 228 214 46 25",
+    "email": "info@grupimaj.com",
+    "website": "https://grupimaj.com/",
+    "services": {
+      "tr": "Yol, saha, endüstriyel ve tesis aydınlatma armatürleri üretimi.",
+      "en": "Production of road, area, industrial and facility lighting luminaires.",
+      "sr": "Proizvodnja svetiljki za puteve, otvorene površine i industrijske objekte."
+    },
+    "profile": "",
+    "note": "Firma bilgileri resmî web sitesinden doğrulanmıştır.",
+    "image": "https://grupimaj.com/wp-content/uploads/2024/11/asd-1.webp"
   }
 ]
